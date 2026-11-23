@@ -1,0 +1,59 @@
+[
+  {
+    "width": 390,
+    "initial": {
+      "opacity": "0",
+      "top": 886.8125,
+      "height": 992
+    },
+    "result": {
+      "stopped": true,
+      "progress": [
+        100
+      ],
+      "opacity": "1",
+      "text": "Thank you",
+      "remaining": 0,
+      "visible": true,
+      "galleryImagesDecoded": 16
+    }
+  },
+  {
+    "width": 768,
+    "initial": {
+      "opacity": "0",
+      "top": 820.359375,
+      "height": 974
+    },
+    "result": {
+      "stopped": true,
+      "progress": [
+        100
+      ],
+      "opacity": "1",
+      "text": "Thank you",
+      "remaining": 0,
+      "visible": true,
+      "galleryImagesDecoded": 16
+    }
+  },
+  {
+    "width": 1280,
+    "initial": {
+      "opacity": "0",
+      "top": 820.359375,
+      "height": 974
+    },
+    "result": {
+      "stopped": true,
+      "progress": [
+        100
+      ],
+      "opacity": "1",
+      "text": "Thank you",
+      "remaining": 0,
+      "visible": true,
+      "galleryImagesDecoded": 16
+    }
+  }
+]

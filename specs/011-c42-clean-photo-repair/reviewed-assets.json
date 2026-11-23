@@ -1,0 +1,170 @@
+[
+  {
+    "sourceKey": "templates/assets/5731de59-c0f3-4fa7-9860-e5e47b829ce3/0660702c-af3c-42e6-8978-b23bf1e51c39",
+    "sourceSha256": "55189485e5f7e2697890ca02bda649033a8d80be2895b3b0ec683e8eb2f9d295",
+    "url": "/legacy/cinelove/repaired/55189485e5f7e2697890ca02-v2.webp",
+    "size": [
+      1280,
+      748
+    ],
+    "outputSha256": "1873b0a3a02a1d3eb02cbfb80e64f9acbbf9c31a1aecb763b8dd09f394397d23",
+    "review": "accepted",
+    "method": "localized built-in image_gen repair"
+  },
+  {
+    "sourceKey": "templates/assets/5731de59-c0f3-4fa7-9860-e5e47b829ce3/518b1a1e-e31e-4733-8d27-d3c81b90a3ce",
+    "sourceSha256": "ad0f143931a00abacb7a03b2bbbac1bcb835593d9a74052c966affac6ba8ba49",
+    "url": "/legacy/cinelove/repaired/ad0f143931a00abacb7a03b2-v2.webp",
+    "size": [
+      1280,
+      1689
+    ],
+    "outputSha256": "83f9c4db4689351c7ec2ddc07fd4e070815ea545729462d0ab331eb8ccee7de7",
+    "review": "accepted",
+    "method": "localized built-in image_gen repair"
+  },
+  {
+    "sourceKey": "templates/assets/5731de59-c0f3-4fa7-9860-e5e47b829ce3/9a1e2fa8-7139-4191-9205-54eb6027ee1e",
+    "sourceSha256": "9decb33bcf975110948b1cd4c4d4f65c1b44d31a86911b3a8a068ccaac330862",
+    "url": "/legacy/cinelove/inpainted/9decb33bcf975110948b1cd4.webp",
+    "size": [
+      1280,
+      692
+    ],
+    "outputSha256": "a07a5cb2b8d3ae9799ed9915675c9097c666488220dc1d1e392417e8490e16de",
+    "review": "accepted",
+    "method": "visually reviewed existing clean asset"
+  },
+  {
+    "sourceKey": "templates/assets/5731de59-c0f3-4fa7-9860-e5e47b829ce3/8ae958e7-d30a-4200-b1f3-187c1f95cda2",
+    "sourceSha256": "e713bf2fe96b4c412e36b898a208672a73c886d5d182b97233f27dfdda334171",
+    "url": "/legacy/cinelove/repaired/e713bf2fe96b4c412e36b898-v2.webp",
+    "size": [
+      1000,
+      1000
+    ],
+    "outputSha256": "289752b95ebedf1048b5505c3f29dab0ff80aebd1651d28d923599268ba9079e",
+    "review": "accepted",
+    "method": "localized built-in image_gen repair"
+  },
+  {
+    "sourceKey": "templates/assets/5731de59-c0f3-4fa7-9860-e5e47b829ce3/9881034c-0645-4b24-9855-f600d9426515",
+    "sourceSha256": "ec727ae6766cb8962c99adecc7b79ac02890f978fa0e67684f993d6b8e6e84a7",
+    "url": "/legacy/cinelove/repaired/ec727ae6766cb8962c99adec-v2.webp",
+    "size": [
+      1024,
+      1024
+    ],
+    "outputSha256": "f729c537a3e5f474dce5c905ade0f781f6f95f77f1090e49f2f8d2c70aa2e050",
+    "review": "accepted",
+    "method": "localized built-in image_gen repair"
+  },
+  {
+    "sourceKey": "templates/assets/5731de59-c0f3-4fa7-9860-e5e47b829ce3/7e576579-ef79-493a-ae38-702d72a11170",
+    "sourceSha256": "077ca1fe3a75e764ce7ac89f9292e55307ce8ed1dc40f35cd2b82a91cffc60f0",
+    "url": "/legacy/cinelove/inpainted/077ca1fe3a75e764ce7ac89f.webp",
+    "size": [
+      1280,
+      746
+    ],
+    "outputSha256": "a1fcd344a721e5a6e6cd34af17d277d8ca4489709e85fe3f812714e383ea898e",
+    "review": "accepted",
+    "method": "visually reviewed existing clean asset"
+  },
+  {
+    "sourceKey": "templates/assets/5731de59-c0f3-4fa7-9860-e5e47b829ce3/37877611-5c5b-4643-834b-e9757c0d48d6",
+    "sourceSha256": "167b88585d342c1fe061ef7f189e90a928142a566daf35a6b9554a710cc67430",
+    "url": "/legacy/cinelove/inpainted/167b88585d342c1fe061ef7f.webp",
+    "size": [
+      506,
+      668
+    ],
+    "outputSha256": "b7363d2b7f0f0d5f33d8c7b300ebc0e4d8929df46077414e1450074cc0e8e638",
+    "review": "accepted",
+    "method": "visually reviewed existing clean asset"
+  },
+  {
+    "sourceKey": "templates/assets/5731de59-c0f3-4fa7-9860-e5e47b829ce3/9d1297eb-5afd-4986-9345-b32439fa3c91",
+    "sourceSha256": "a54218b161ebbea382506e13bc4e9da61d4df95d63abc6845c2c8ec3c68759ee",
+    "url": "/legacy/cinelove/repaired/a54218b161ebbea382506e13-v2.webp",
+    "size": [
+      1280,
+      692
+    ],
+    "outputSha256": "a614b1ca958e0479b2edd37b7003d99c23e0245b8b5abb01b9a673786cfc2355",
+    "review": "accepted",
+    "method": "registered clean pixels from same photograph"
+  },
+  {
+    "sourceKey": "templates/assets/5731de59-c0f3-4fa7-9860-e5e47b829ce3/87716a41-53d0-42e1-a0ba-8469b4dac41b",
+    "sourceSha256": "8ffd2fea70b0f57afaf3980f3bf6d9571a485fb7f5f1c7bd354e0fb06b988372",
+    "url": "/legacy/cinelove/inpainted/8ffd2fea70b0f57afaf3980f.webp",
+    "size": [
+      1160,
+      1160
+    ],
+    "outputSha256": "576a010e2061f7a248b9dc6ce47b880fbf7e8e7d8fdd8d6ed430c299138e838c",
+    "review": "accepted",
+    "method": "visually reviewed existing clean asset"
+  },
+  {
+    "sourceKey": "templates/assets/5731de59-c0f3-4fa7-9860-e5e47b829ce3/1d098419-b484-480d-b04b-7474a34aebf0",
+    "sourceSha256": "479944638553f1ba178096522d1ae1039b61216a95de3c08f25b33c64b4996e2",
+    "url": "/legacy/cinelove/inpainted/479944638553f1ba17809652.webp",
+    "size": [
+      627,
+      941
+    ],
+    "outputSha256": "846f87a27ad25bf1fc25e5cf6394b8e5eddc9053c8bdb2ea4210e4fbbf46e5d7",
+    "review": "accepted",
+    "method": "visually reviewed existing clean asset"
+  },
+  {
+    "sourceKey": "templates/assets/5731de59-c0f3-4fa7-9860-e5e47b829ce3/c6d2e020-6354-4551-941d-2b4a6d05820b",
+    "sourceSha256": "413058eba2e74cadeadd79a6b961408b5139b3a6566158edd26ebc4650471c6f",
+    "url": "/legacy/cinelove/restored/5731de59-c0f3-4fa7-9860-e5e47b829ce3/c6d2e020-6354-4551-941d-2b4a6d05820b.png",
+    "size": [
+      259,
+      207
+    ],
+    "outputSha256": "413058eba2e74cadeadd79a6b961408b5139b3a6566158edd26ebc4650471c6f",
+    "review": "accepted",
+    "method": "unmarked design resource"
+  },
+  {
+    "sourceKey": "templates/assets/5731de59-c0f3-4fa7-9860-e5e47b829ce3/a37a0a9f-3eb1-40d7-9998-d81feaad1570",
+    "sourceSha256": "a2ac13211d7010ebe875d0b4dd9fae3d94bbac61a0e28fd6582f20e0a7bc1d56",
+    "url": "/legacy/cinelove/restored/5731de59-c0f3-4fa7-9860-e5e47b829ce3/a37a0a9f-3eb1-40d7-9998-d81feaad1570.png",
+    "size": [
+      800,
+      526
+    ],
+    "outputSha256": "a2ac13211d7010ebe875d0b4dd9fae3d94bbac61a0e28fd6582f20e0a7bc1d56",
+    "review": "accepted",
+    "method": "unmarked design resource"
+  },
+  {
+    "sourceKey": "templates/assets/5731de59-c0f3-4fa7-9860-e5e47b829ce3/f9a1916a-869c-4bc2-b2c1-f01b95c3729a",
+    "sourceSha256": "1ebc0fe11e43d893306bc6b1d58fd1bb1558f1aed04163f0d0795becd0b22d6a",
+    "url": "/legacy/cinelove/inpainted/1ebc0fe11e43d893306bc6b1.webp",
+    "size": [
+      633,
+      950
+    ],
+    "outputSha256": "ecc7b6b6e69441c6d2b18e1e5323e9412812055971208a4e177f24d056ea9d65",
+    "review": "accepted",
+    "method": "visually reviewed existing clean asset"
+  },
+  {
+    "sourceKey": "templates/assets/5731de59-c0f3-4fa7-9860-e5e47b829ce3/c4d45265-947c-414c-b53f-f291586faeea",
+    "sourceSha256": "cf9a57e86329b9226fa19daad85edbc1e891bdb841ed6872152f3e925b4096c0",
+    "url": "/legacy/cinelove/inpainted/cf9a57e86329b9226fa19daa.webp",
+    "size": [
+      1280,
+      1280
+    ],
+    "outputSha256": "1bec475f3ac6430d7cfbb358c3e1b8f544f9e88f74d48319a544cd1fce71b6df",
+    "review": "accepted",
+    "method": "visually reviewed existing clean asset"
+  }
+]

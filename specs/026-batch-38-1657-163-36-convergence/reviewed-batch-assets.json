@@ -1,0 +1,275 @@
+[
+  {
+    "sourceKey": "templates/assets/7e64b0eb-9b5b-497f-b09e-3d3024571dfa/c22c2c02-e235-4b12-b586-30ff0aa282e9",
+    "sourceSha256": "73f7fda3ccf8398e450002d1098e6658de0c8778d779825bf92ed682e6e55af6",
+    "url": "/legacy/cinelove/repaired/73f7fda3ccf8398e450002d1-v2.webp",
+    "size": [
+      1080,
+      692
+    ],
+    "outputSha256": "5da17b3134dbdb86c0104952d05808d3c7a6106074e1e9f748726a45f20edb03",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c38 Jacobi Laplace repair (c22c2c02 red backdrop & suit)"
+  },
+  {
+    "sourceKey": "templates/assets/7e64b0eb-9b5b-497f-b09e-3d3024571dfa/d47fa49f-620b-4a07-a895-554146edb299",
+    "sourceSha256": "bd20191eab6c5b73724323e2eb4f2510d94216c6fa68b8eeddb872a61b6a71a8",
+    "url": "/legacy/cinelove/repaired/bd20191eab6c5b73724323e2-v2.webp",
+    "size": [
+      1080,
+      691
+    ],
+    "outputSha256": "4ed7aa6acd01c9b36bd2bd43d187299acfedc4c558cc7d98ba91ac22b6aff66b",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c38 Jacobi Laplace repair (d47fa49f red backdrop)"
+  },
+  {
+    "sourceKey": "templates/assets/6e435cd6-d240-4228-af2f-fdcb408e2ac0/1e231b09-2684-4c48-843c-4a114ba6233c",
+    "sourceSha256": "60349461a0c0f9371211e52f85c1c219015a5653cab6cc0ea9caa80ca2535cbd",
+    "url": "/legacy/cinelove/repaired/60349461a0c0f9371211e52f-v2.webp",
+    "size": [
+      1160,
+      661
+    ],
+    "outputSha256": "ac576185bb63cd64976a0eae2ef332173c6c1ef834d499850ece7a0b4955d128",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c165 Laplace wall + direct image-generator eye/suit"
+  },
+  {
+    "sourceKey": "templates/assets/6e435cd6-d240-4228-af2f-fdcb408e2ac0/3f3a4cf5-bcff-456a-8b7d-cde582e01c54",
+    "sourceSha256": "9bd4e08eb6129a46be76cf03e1c89601f3c82baef656db96c1596e09189ae536",
+    "url": "/legacy/cinelove/repaired/9bd4e08eb6129a46be76cf03-v2.webp",
+    "size": [
+      580,
+      872
+    ],
+    "outputSha256": "a6758d2b21a03c684bd89c7f056ecc244a2ab6be000d1ce688b1c15d95b502be",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c165 image-generator portrait repair"
+  },
+  {
+    "sourceKey": "templates/assets/6e435cd6-d240-4228-af2f-fdcb408e2ac0/72b7b5a2-46f1-4258-8e53-635b5e1e1dea",
+    "sourceSha256": "0c936265dbd487553ed0d47ca7c9cb7f0b52ea84442d9c988aefffd32838336f",
+    "url": "/legacy/cinelove/repaired/0c936265dbd487553ed0d47c-v2.webp",
+    "size": [
+      1160,
+      659
+    ],
+    "outputSha256": "b1f6fb26dd1be71fee70e9130cb5105faa1bc2af7ea4139eaae12c4aaac68b2c",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c165 Laplace wall + image-generator veil repair"
+  },
+  {
+    "sourceKey": "templates/assets/6e435cd6-d240-4228-af2f-fdcb408e2ac0/265cb318-f716-482a-b4e3-f95df605cebf",
+    "sourceSha256": "8a76c846d38f42c0a68421f669b0db6020246687b1e33d291570bedb33ceb2c8",
+    "url": "/legacy/cinelove/repaired/8a76c846d38f42c0a68421f6-v2.webp",
+    "size": [
+      580,
+      869
+    ],
+    "outputSha256": "3393b90c65c37b95c707b9efbc52a10e668729869947e7bcfdca9dff3ad9a941",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c165 Laplace wall dots"
+  },
+  {
+    "sourceKey": "templates/assets/6e435cd6-d240-4228-af2f-fdcb408e2ac0/66e5c2a0-4e2f-4d98-99f4-87426e458b41",
+    "sourceSha256": "bddf2afa008b4d39a52e626ebdfd9e9d19848f7367b42e1e3ec8627a2cd04d01",
+    "url": "/legacy/cinelove/repaired/bddf2afa008b4d39a52e626e-v2.webp",
+    "size": [
+      1160,
+      655
+    ],
+    "outputSha256": "d3ff8d0956a46c57afd620a16dece591f31cbe2efef44249ba118fa85d548db9",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c165 Laplace wall text smudge"
+  },
+  {
+    "sourceKey": "templates/assets/6e435cd6-d240-4228-af2f-fdcb408e2ac0/896bb579-8a49-4851-9dbc-b8190d57d02f",
+    "sourceSha256": "a7246b0f69b99a96370d8563b9ef9d7b6792423002ccfd398cf9b9962a70607f",
+    "url": "/legacy/cinelove/repaired/a7246b0f69b99a96370d8563-v2.webp",
+    "size": [
+      904,
+      1365
+    ],
+    "outputSha256": "1ed99089872daf61874a39824d1ed10e0f8c54b659310dc3cd46b63666c67a47",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c165 Laplace wall & floor scars"
+  },
+  {
+    "sourceKey": "templates/assets/6e435cd6-d240-4228-af2f-fdcb408e2ac0/b37e65ae-8dc0-4fed-beba-f10180747b09",
+    "sourceSha256": "2f7e5c0b5d80a5246c1fe6832a855112bfcc38876956360c96684b116e3cf002",
+    "url": "/legacy/cinelove/repaired/2f7e5c0b5d80a5246c1fe683-v2.webp",
+    "size": [
+      580,
+      882
+    ],
+    "outputSha256": "033f5e4ab46abf813420e612698d0b78e5c1946fe6bad772ac956abc668b00c3",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c165 Laplace wall spots"
+  },
+  {
+    "sourceKey": "templates/assets/37aaa8e8-36f3-4743-9426-56d035b82d19/2a2f5fdb-c9f0-467c-b3c1-e2dd39db0f1d",
+    "sourceSha256": "6940c85d85e0e0df3c7a803920086df848497b554f4bf5a206c48d131eb38dd9",
+    "url": "/legacy/cinelove/repaired/6940c85d85e0e0df3c7a8039-v2.webp",
+    "size": [
+      1216,
+      1824
+    ],
+    "outputSha256": "e421c136a17f79474091fdb34c30b175317171a34486592f718734aa17f9a211",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c157 Laplace sky cloud smudge"
+  },
+  {
+    "sourceKey": "templates/assets/37aaa8e8-36f3-4743-9426-56d035b82d19/6b2c94a2-eb19-4bfb-83fe-e050b94993cc",
+    "sourceSha256": "a65866ab772491f1654c1897d7e5e7474649d1f01ced992aa5936d091d25f49b",
+    "url": "/legacy/cinelove/repaired/a65866ab772491f1654c1897-v2.webp",
+    "size": [
+      1155,
+      1732
+    ],
+    "outputSha256": "eddf4c8b3b0a2cdc68abc53c4ce2625fa6f643428610b6b4abe0d5e60b74a775",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c157 Laplace sky spot"
+  },
+  {
+    "sourceKey": "templates/assets/e554cdff-72d4-4657-863a-68cf83b61fe3/7f59b85a-f61a-47b2-b0ca-e575e058a0fc",
+    "sourceSha256": "3cd61656a24a4340bc6f4f3cae81ebced14b49dccff5d4493362b3dee363b28e",
+    "url": "/legacy/cinelove/repaired/3cd61656a24a4340bc6f4f3c-v2.webp",
+    "size": [
+      957,
+      635
+    ],
+    "outputSha256": "cc9c7643c87e8f498b31fa2bb4aabd5c24e012855586db24f0b1d1a26e05d235",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c36 Laplace wall + image-generator rose/chin repair"
+  },
+  {
+    "sourceKey": "templates/assets/e554cdff-72d4-4657-863a-68cf83b61fe3/5116cc29-50bb-4f3d-9036-ced719dcb3d7",
+    "sourceSha256": "8bef1de724ca8eaca2499adb0b61718561cb3b11b9ac0f3de314fe8fae62a50f",
+    "url": "/legacy/cinelove/repaired/8bef1de724ca8eaca2499adb-v2.webp",
+    "size": [
+      957,
+      957
+    ],
+    "outputSha256": "7d0692ca91314b78374dd979cc30b39138ca0c3812c87ab42afa290790fac1ec",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c36 Laplace cheek scar"
+  },
+  {
+    "sourceKey": "templates/assets/e554cdff-72d4-4657-863a-68cf83b61fe3/5be25e39-9c32-4eb7-9d83-f9b8a56d444f",
+    "sourceSha256": "82dc7f3114986273b9c382161a024640c13ef36323ca0e53c14711dc982a5630",
+    "url": "/legacy/cinelove/repaired/82dc7f3114986273b9c38216-v2.webp",
+    "size": [
+      957,
+      635
+    ],
+    "outputSha256": "4e4aa4c04a4b23c0eca8900b35ab4b3cd0aa244b81377ab8a8dcbd143fec0c2f",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c36 Laplace wall dots"
+  },
+  {
+    "sourceKey": "templates/assets/e554cdff-72d4-4657-863a-68cf83b61fe3/d55a35ae-220c-4de1-9554-9a42bca83f77",
+    "sourceSha256": "0acd94fc13260bc93874474c2261d51c24ea493c7a5ddfc1613750dad0c3d9e4",
+    "url": "/legacy/cinelove/repaired/0acd94fc13260bc93874474c-v2.webp",
+    "size": [
+      957,
+      635
+    ],
+    "outputSha256": "4df839611e9178d1c08a342dff801fed9d2cbce4acb9e4e2dd7d8d734f2e54f0",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c36 Laplace wall dots"
+  },
+  {
+    "sourceKey": "templates/assets/e554cdff-72d4-4657-863a-68cf83b61fe3/07db4a95-6171-4df7-ad85-38ebb189593d",
+    "sourceSha256": "4c7516827c690317702feb634f146b969431d2820143fef6408f84fa54b2d547",
+    "url": "/legacy/cinelove/repaired/4c7516827c690317702feb63-v2.webp",
+    "size": [
+      957,
+      1439
+    ],
+    "outputSha256": "69712389f30e97e001a46d955755027c43d9ea42fc0427a1b12859943736aed1",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c36 Laplace wall & veil spots"
+  },
+  {
+    "sourceKey": "templates/assets/e554cdff-72d4-4657-863a-68cf83b61fe3/6ffcf1ae-39a3-4aa7-bcce-47f7619a7596",
+    "sourceSha256": "c1f11a07a62509ec46632fb308ee578ba3bc7e1bc4f7c817a7dba116888fc318",
+    "url": "/legacy/cinelove/repaired/c1f11a07a62509ec46632fb3-v2.webp",
+    "size": [
+      957,
+      1439
+    ],
+    "outputSha256": "6a1295ae305150c41c20c94bedc6eee0cba541ad10aa13e3961825e94f4b003f",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c36 Laplace wall & dress spots"
+  },
+  {
+    "sourceKey": "templates/assets/e554cdff-72d4-4657-863a-68cf83b61fe3/b93d7f01-b94f-4e55-9922-5ba94298e419",
+    "sourceSha256": "133fadb11a2adff3d9d45530a773772a2b2c46ce4e376a7813ee6f629cce147a",
+    "url": "/legacy/cinelove/repaired/133fadb11a2adff3d9d45530-v2.webp",
+    "size": [
+      898,
+      1299
+    ],
+    "outputSha256": "b526b06d3a82533f0401bd430799b54109845c0a8eef5b3fd5cf45e8f0993cc8",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c36 Laplace wall text"
+  },
+  {
+    "sourceKey": "templates/assets/e554cdff-72d4-4657-863a-68cf83b61fe3/c29815e3-1648-43ff-97ff-904465473bc5",
+    "sourceSha256": "98c9cd7740f59545b7cee38a41d3025b6803597d5adc2fcf38ee7e6c3142b36d",
+    "url": "/legacy/cinelove/repaired/98c9cd7740f59545b7cee38a-v2.webp",
+    "size": [
+      957,
+      1439
+    ],
+    "outputSha256": "145289449480cdd2fdd9c9c8f76fd55faab7205e551db882de4df6cc99dcfa3c",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c36 Laplace dress spot"
+  },
+  {
+    "sourceKey": "templates/assets/e554cdff-72d4-4657-863a-68cf83b61fe3/7c17d848-672c-4fd4-a55c-da505cb26cde",
+    "sourceSha256": "d9cd7988bbc93a80c20594c0add1451c065c6ee127b09b06cfc75e2890f3979d",
+    "url": "/legacy/cinelove/repaired/d9cd7988bbc93a80c20594c0-v2.webp",
+    "size": [
+      766,
+      766
+    ],
+    "outputSha256": "48342eaf41232f3bf3b5705f88c171283f3167b59d640b6ae8b44d7c2339ab3b",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c36 image-generator bride cheek/smile repair (7c17d848)"
+  },
+  {
+    "sourceKey": "templates/assets/7e64b0eb-9b5b-497f-b09e-3d3024571dfa/94eeda2e-dd37-409a-bfa9-e95f9d615e85",
+    "sourceSha256": "80bf2bf8358aa1d2e78ed3eb7d16871581aacbf120725fc8530129f1caef0343",
+    "url": "/legacy/cinelove/repaired/80bf2bf8358aa1d2e78ed3eb-v2.png",
+    "size": [
+      896,
+      1152
+    ],
+    "outputSha256": "39e1d9eeab8608c334ab92ad83cc3b480ab7382fcbdb790b1f7bfccd0ab538a9",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c38 image-generator cutout groom hair repair (80bf2bf8)"
+  }
+]

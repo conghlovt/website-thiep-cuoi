@@ -1,0 +1,2 @@
+﻿# Detail preview messages
+Add a message icon to the detail preview with a seed wish/message feed matching the earlier recording: compact bubbles, names, message composer and count. Keep preview controls and two primary actions. Demo data must be clearly distinguished from actual guest messages, scoped per template, retained in the current browsing session, and reusable by video demo. Do not send messages to any external service. The panel must work on mobile and keyboard, reject empty messages and render input as text.

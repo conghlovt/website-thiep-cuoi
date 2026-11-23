@@ -1,0 +1,2 @@
+﻿# Template detail inline preview
+Replace the static left image in the template detail popup with a live scrolling invitation preview, matching the existing video-demo experience. Retain exactly the two main actions. Add local pause/resume and replay controls; allow manual scroll, mute embedded media and clean up on close or switch to full demo. Respect reduced motion and preserve catalog-hover behavior.

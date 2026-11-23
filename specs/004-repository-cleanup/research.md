@@ -1,0 +1,7 @@
+# Research decisions
+- **Decision**: Preserve existing FE and BE locations. **Rationale**: React features/routes/services and Spring domain modules already have clear boundaries. **Alternative**: Root-level relocation would invalidate established launch/editor paths without improving modularity.
+- **Decision**: Deduplicate CineLove ZIP by SHA-256 (530d710ca551473610ac8e65457819b8d119564cd8638c42cdea5b11fafddb66). **Rationale**: Both original copies are byte-identical. Keep canonical original with split parts and ChungDoi source archive.
+- **Decision**: Remove derived cinelove_combined.zip. **Rationale**: Existing feature003 research records broken header offsets; original complete split parts remain. No maintained runtime/generation script consumes combined ZIP.
+- **Decision**: Keep scratch history under tools/investigation. **Rationale**: Some restoration scripts/evidence are unique; lack of runtime reference alone does not prove they have no historical value. Mark these as historical and update former workspace paths.
+- **Decision**: Preserve database, uploads, public/legacy and agent skills. **Rationale**: Persistent data and dynamically requested source assets are outside safe dead-file inference.
+- **Decision**: Use static import graph plus repository reference search to identify dead scaffolding. **Rationale**: Compile success alone is insufficient for public asset usage. Read-only research agent checks remaining source candidates.

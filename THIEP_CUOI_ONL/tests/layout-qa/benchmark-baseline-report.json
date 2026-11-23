@@ -1,0 +1,334 @@
+{
+  "meta": {
+    "timestamp": "2026-11-11T08:07:51.035Z",
+    "durationSeconds": 112.75,
+    "totalTemplates": 277,
+    "totalEvaluations": 13296,
+    "viewportsTested": 8,
+    "datasetsTested": 6
+  },
+  "overallMetrics": {
+    "totalViolations": 96694,
+    "avgViolationsPerTemplate": 349.1,
+    "cleanTemplatesCount": 7,
+    "cleanTemplatesRate": "2.5%",
+    "defectiveTemplatesCount": 270,
+    "defectiveTemplatesRate": "97.5%"
+  },
+  "breakdownByCriterion": {
+    "horizontalOverflow": 7533,
+    "textOverlap": 70220,
+    "ampersandSeparation": 688,
+    "familyAlignment": 1859,
+    "wordBreak": 16394
+  },
+  "breakdownBySource": {
+    "CINELOVE": {
+      "templateCount": 188,
+      "totalViolations": 95181
+    },
+    "CHUNGDOI": {
+      "templateCount": 89,
+      "totalViolations": 1513
+    }
+  },
+  "breakdownByViewport": {
+    "320px": {
+      "name": "Mobile S",
+      "category": "mobile",
+      "totalViolations": 11596,
+      "overflowViolations": 952,
+      "overlapViolations": 8747,
+      "ampersandViolations": 86
+    },
+    "360px": {
+      "name": "Mobile Standard",
+      "category": "mobile",
+      "totalViolations": 11797,
+      "overflowViolations": 899,
+      "overlapViolations": 8758,
+      "ampersandViolations": 86
+    },
+    "375px": {
+      "name": "iPhone Mini/X",
+      "category": "mobile",
+      "totalViolations": 12009,
+      "overflowViolations": 899,
+      "overlapViolations": 8774,
+      "ampersandViolations": 86
+    },
+    "390px": {
+      "name": "iPhone Pro",
+      "category": "mobile",
+      "totalViolations": 12330,
+      "overflowViolations": 929,
+      "overlapViolations": 8768,
+      "ampersandViolations": 86
+    },
+    "414px": {
+      "name": "iPhone Max",
+      "category": "mobile",
+      "totalViolations": 12182,
+      "overflowViolations": 941,
+      "overlapViolations": 8770,
+      "ampersandViolations": 86
+    },
+    "768px": {
+      "name": "Tablet Portrait",
+      "category": "tablet",
+      "totalViolations": 12260,
+      "overflowViolations": 971,
+      "overlapViolations": 8801,
+      "ampersandViolations": 86
+    },
+    "1024px": {
+      "name": "Desktop Small",
+      "category": "desktop",
+      "totalViolations": 12260,
+      "overflowViolations": 971,
+      "overlapViolations": 8801,
+      "ampersandViolations": 86
+    },
+    "1440px": {
+      "name": "Desktop Full HD",
+      "category": "desktop",
+      "totalViolations": 12260,
+      "overflowViolations": 971,
+      "overlapViolations": 8801,
+      "ampersandViolations": 86
+    }
+  },
+  "breakdownByDataset": {
+    "SHORT": {
+      "label": "Dữ liệu siêu ngắn (1-2 từ)",
+      "totalViolations": 12814,
+      "overflowViolations": 1234,
+      "overlapViolations": 9069,
+      "wordBreakViolations": 2230
+    },
+    "STANDARD": {
+      "label": "Dữ liệu chuẩn tiếng Việt có dấu (3 từ)",
+      "totalViolations": 16059,
+      "overflowViolations": 1242,
+      "overlapViolations": 11346,
+      "wordBreakViolations": 3020
+    },
+    "LONG": {
+      "label": "Dữ liệu tên dài (4-5 từ, 30-50 ký tự)",
+      "totalViolations": 18710,
+      "overflowViolations": 1339,
+      "overlapViolations": 14242,
+      "wordBreakViolations": 2752
+    },
+    "LONG_ADDRESS": {
+      "label": "Dữ liệu địa chỉ & sảnh tiệc 3-4 dòng dài",
+      "totalViolations": 16788,
+      "overflowViolations": 1242,
+      "overlapViolations": 12075,
+      "wordBreakViolations": 3020
+    },
+    "LONG_INVITATION": {
+      "label": "Dữ liệu lời mời dài 2-3 đoạn văn",
+      "totalViolations": 21469,
+      "overflowViolations": 1242,
+      "overlapViolations": 16217,
+      "wordBreakViolations": 3279
+    },
+    "EMPTY_MISSING": {
+      "label": "Dữ liệu rỗng / thiếu trường (Empty Edge Cases)",
+      "totalViolations": 10854,
+      "overflowViolations": 1234,
+      "overlapViolations": 7271,
+      "wordBreakViolations": 2093
+    }
+  },
+  "topDefectiveTemplates": [
+    {
+      "id": "cl-thiep-cuoi-42",
+      "code": "C42",
+      "name": "Thiệp cưới hồng pastel Marry me",
+      "source": "CINELOVE",
+      "totalViolations": 3259,
+      "avgViolationsPerRun": 67.9,
+      "hasBlockers": false,
+      "hasCritical": true
+    },
+    {
+      "id": "cl-thiep-tot-nghiep-4",
+      "code": "TNG4",
+      "name": "Thiệp tốt nghiệp xanh navy khối màu",
+      "source": "CINELOVE",
+      "totalViolations": 2336,
+      "avgViolationsPerRun": 48.7,
+      "hasBlockers": false,
+      "hasCritical": true
+    },
+    {
+      "id": "cl-thiep-cuoi-53",
+      "code": "C53",
+      "name": "Thiệp cưới phong bì xanh dương timeline",
+      "source": "CINELOVE",
+      "totalViolations": 2084,
+      "avgViolationsPerRun": 43.4,
+      "hasBlockers": false,
+      "hasCritical": true
+    },
+    {
+      "id": "cl-thiep-cuoi-59",
+      "code": "C59",
+      "name": "Thiệp cưới vòng hoa hồng màu nước",
+      "source": "CINELOVE",
+      "totalViolations": 1736,
+      "avgViolationsPerRun": 36.2,
+      "hasBlockers": false,
+      "hasCritical": true
+    },
+    {
+      "id": "cl-thiep-cuoi-57",
+      "code": "C57",
+      "name": "Thiệp cưới hồng đào hoàng hôn",
+      "source": "CINELOVE",
+      "totalViolations": 1647,
+      "avgViolationsPerRun": 34.3,
+      "hasBlockers": false,
+      "hasCritical": true
+    },
+    {
+      "id": "cl-thiep-cuoi-50",
+      "code": "C50",
+      "name": "Thiệp cưới champagne phong bì đỏ",
+      "source": "CINELOVE",
+      "totalViolations": 1535,
+      "avgViolationsPerRun": 32,
+      "hasBlockers": false,
+      "hasCritical": true
+    },
+    {
+      "id": "cl-phong-bi-do",
+      "code": "CL-2",
+      "name": "phong bi do",
+      "source": "CINELOVE",
+      "totalViolations": 1495,
+      "avgViolationsPerRun": 31.1,
+      "hasBlockers": false,
+      "hasCritical": true
+    },
+    {
+      "id": "cl-thiep-cuoi-48",
+      "code": "C48",
+      "name": "Thiệp cưới phong bì xanh rêu đồi cỏ",
+      "source": "CINELOVE",
+      "totalViolations": 1464,
+      "avgViolationsPerRun": 30.5,
+      "hasBlockers": false,
+      "hasCritical": true
+    },
+    {
+      "id": "cl-thiep-cuoi-39",
+      "code": "C39",
+      "name": "Thiệp cưới hoa hồng đỏ Our Love Story",
+      "source": "CINELOVE",
+      "totalViolations": 1435,
+      "avgViolationsPerRun": 29.9,
+      "hasBlockers": false,
+      "hasCritical": true
+    },
+    {
+      "id": "cl-thiep-cuoi-127",
+      "code": "C127",
+      "name": "Thiệp cưới đỏ đô váy voan dài",
+      "source": "CINELOVE",
+      "totalViolations": 1384,
+      "avgViolationsPerRun": 28.8,
+      "hasBlockers": false,
+      "hasCritical": true
+    },
+    {
+      "id": "cl-thiep-cuoi-148",
+      "code": "C148",
+      "name": "Thiệp cưới phong bì xanh rêu ảnh polaroid",
+      "source": "CINELOVE",
+      "totalViolations": 1335,
+      "avgViolationsPerRun": 27.8,
+      "hasBlockers": false,
+      "hasCritical": true
+    },
+    {
+      "id": "cl-thiep-cuoi-43",
+      "code": "C43",
+      "name": "Thiệp cưới đỏ rực khung vòm vàng",
+      "source": "CINELOVE",
+      "totalViolations": 1296,
+      "avgViolationsPerRun": 27,
+      "hasBlockers": false,
+      "hasCritical": true
+    },
+    {
+      "id": "cl-thiep-cuoi-61",
+      "code": "C61",
+      "name": "Thiệp cưới tạp chí Our Love Begins",
+      "source": "CINELOVE",
+      "totalViolations": 1241,
+      "avgViolationsPerRun": 25.9,
+      "hasBlockers": false,
+      "hasCritical": true
+    },
+    {
+      "id": "cl-thiep-cuoi-159",
+      "code": "C159",
+      "name": "Thiệp cưới đỏ đô minh hoạ chữ Hỷ",
+      "source": "CINELOVE",
+      "totalViolations": 1229,
+      "avgViolationsPerRun": 25.6,
+      "hasBlockers": false,
+      "hasCritical": true
+    },
+    {
+      "id": "cl-thiep-cuoi-73",
+      "code": "C73",
+      "name": "Thiệp báo hỷ hoa sen màu nước",
+      "source": "CINELOVE",
+      "totalViolations": 1213,
+      "avgViolationsPerRun": 25.3,
+      "hasBlockers": false,
+      "hasCritical": true
+    }
+  ],
+  "cleanTemplates": [
+    {
+      "id": "cl-thiep-cuoi-107",
+      "name": "Thiệp cưới tạp chí thời trang vintage",
+      "source": "CINELOVE"
+    },
+    {
+      "id": "cl-thiep-cuoi-77",
+      "name": "Thiệp cưới xám ghi sang trọng",
+      "source": "CINELOVE"
+    },
+    {
+      "id": "cl-thiep-cuoi-65",
+      "name": "Thiệp cưới hoa hồng chuông kính",
+      "source": "CINELOVE"
+    },
+    {
+      "id": "cl-thiep-cuoi-128",
+      "name": "Thiệp cưới vòm cam đất thiệp mời",
+      "source": "CINELOVE"
+    },
+    {
+      "id": "cl-thiep-cuoi-126",
+      "name": "Thiệp cưới minh hoạ vòm lá xanh",
+      "source": "CINELOVE"
+    },
+    {
+      "id": "cl-thiep-sinh-nhat-06",
+      "name": "Thiệp sinh nhật nơ hồng thiếu nữ",
+      "source": "CINELOVE"
+    },
+    {
+      "id": "cl-thiep-tot-nghiep-2",
+      "name": "Thiệp họp lớp picnic Ngày tụ họp",
+      "source": "CINELOVE"
+    }
+  ]
+}

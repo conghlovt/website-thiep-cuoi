@@ -1,0 +1,1702 @@
+{
+  "total": 277,
+  "settings": {
+    "seeds": [
+      "QMinh Quân & Thu TrangChúc mừng hai bạn! Chúc tình yêu của hai bạn luôn nồng nàn và ngọt ngào như ngày đầu. Hẹn gặp lại trong ngày vui nhé! 💐🥂Vừa xong",
+      "BNhóm bạn thân ĐHThiệp cưới thiết kế tinh tế và xịn sò quá! Chúc cô dâu chú rể trăm năm hạnh phúc, bách niên giai lão, sớm đón thiên thần nhỏ nha! 🎉❤️15 phút trước",
+      "NBác Năm & Gia đìnhMừng hạnh phúc hai cháu! Chúc hai cháu thuận buồm xuôi gió, chung sức xây đắp mái ấm gia đình hạnh phúc viên mãn.1 giờ trước",
+      "LHoàng LongChúc mừng ngày trọng đại của người anh em! Chúc hai vợ chồng luôn đồng hành, yêu thương và thấu hiểu nhau suốt cuộc đời.3 giờ trước",
+      "LLan AnhChúc hai bạn một đời bình yên bên nhau, cùng đi qua thật nhiều mùa yêu thương. 💕5 phút trước",
+      "GGia đình chú HảiChúc hai cháu trăm năm hạnh phúc, gia đình luôn đầy ắp tiếng cười.12 phút trước",
+      "HHội bạn cấp baTừ bạn cùng bàn đến khách dự đám cưới, vui quá! Chúc hai bạn mãi yêu như ngày đầu. 🥰20 phút trước",
+      "NNgọc MaiMột đám cưới thật đẹp và một hành trình mới thật nhiều niềm vui. Mừng hạnh phúc hai bạn! 🌷28 phút trước",
+      "AAnh Tuấn & chị HươngChúc hai em luôn lắng nghe, sẻ chia và nắm tay nhau thật chặt trên mọi chặng đường.35 phút trước",
+      "MMinh ĐứcMừng ngày vui của đôi bạn! Hẹn gặp tại lễ cưới để nâng ly chúc mừng nhé. 🥂42 phút trước",
+      "CCô ThuChúc các con luôn thương nhau, nhường nhịn nhau và xây dựng một tổ ấm thật hạnh phúc.50 phút trước",
+      "NNhóm đồng nghiệpCả phòng gửi lời chúc mừng đến cô dâu chú rể. Chúc tổ ấm mới luôn rộn ràng tiếng cười! 🎉1 giờ trước",
+      "PPhương LinhHai bạn đẹp đôi quá! Chúc tình yêu hôm nay sẽ lớn thêm qua từng năm tháng. ❤️1 giờ trước",
+      "QQuốc BảoChúc hai bạn đi đâu cũng có nhau, về nhà luôn có người đợi và mỗi ngày đều có điều để vui.2 giờ trước",
+      "BBác Hùng & bác HoaMừng hạnh phúc hai cháu. Chúc gia đình mới thuận hòa, mạnh khỏe và mọi điều tốt đẹp.2 giờ trước",
+      "TThảo VyMong những ngày bình thường của hai bạn cũng ngọt ngào như ngày cưới hôm nay. 💐3 giờ trước",
+      "HHội chị emCô dâu hôm nay thật xinh! Chúc hai bạn một đời được yêu thương và trân trọng. ✨3 giờ trước",
+      "ĐĐình NamChúc mừng người anh em đã tìm được người đồng hành. Cùng nhau tạo thật nhiều kỷ niệm đẹp nhé!4 giờ trước",
+      "GGia đình dì HạnhChúc hai con chung một mái nhà, chung một niềm vui và luôn vững lòng bên nhau.4 giờ trước",
+      "KKhánh LyChúc hai bạn có một lễ cưới trọn vẹn và tuần trăng mật thật đáng nhớ. 🌸5 giờ trước",
+      "TTuấn KiệtTừ hôm nay có thêm một người cùng chia sẻ mọi chuyện. Chúc hai bạn mãi là chỗ dựa của nhau!5 giờ trước",
+      "KKim Ngân & Hoàng PhúcGửi đến hai bạn một cái ôm và lời chúc hạnh phúc thật dài lâu. Hẹn gặp trong ngày vui! 🤍6 giờ trước",
+      "GGia đình anh SơnChúc mừng lễ thành hôn. Mong tổ ấm của hai em luôn đong đầy yêu thương và tiếng cười trẻ thơ.Hôm qua",
+      "BBạn bè phương xaDù ở xa vẫn gửi đến hai bạn những lời chúc ấm áp nhất. Mừng ngày hai bạn về chung một nhà! 💌Hôm qua"
+    ],
+    "senderLimit": 80,
+    "messageLimit": 500,
+    "region": "33.333333333333336%",
+    "duration": "450ms",
+    "textColor": "#563747",
+    "panelBlur": "blur(20px) saturate(1.65)",
+    "panelHeight": "75%"
+  },
+  "templates": [
+    {
+      "id": "cl-thiep-cuoi-42",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-44",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-39",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-47",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-2",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-46",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-38",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-157",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-163",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-36",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-48",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-61",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-53",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-40",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-1",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-19",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-16",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-56",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-52",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-5",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-23",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-49",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-8",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-tone-xanh",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-60",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-28",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-17",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-57",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-7",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-11",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-30",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-12",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-4",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-55",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-41",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-21",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-14",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-bw-1",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-6",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-43",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-10",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-31",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-3",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-18",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-15",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-20",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-34",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-50",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-9",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-24",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-37",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-54",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-114",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-32",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-22",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-33",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-35",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-29",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-13",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-26",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-81",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-27",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-101",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-69",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-25",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-79",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-70",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-75",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-66",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-106",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-74",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-73",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-102",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-92",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-71",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-63",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-88",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-91",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-85",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-100",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-72",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-68",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-103",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-95",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-58",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-62",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-76",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-87",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-67",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-80",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-104",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-107",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-98",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-84",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-83",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-64",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-82",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-108",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-93",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-77",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-105",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-94",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-78",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-99",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-89",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-65",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-96",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-59",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-97",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-90",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-86",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-117",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-148",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-165",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-phong-bi-do",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-147",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-160",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-123",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-128",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-136",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-139",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-122",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-127",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-140",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-144",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-149",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-151",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-158",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-164",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-mau-den-trang",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-116",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-119",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-120",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-125",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-126",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-132",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-133",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-137",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-143",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-146",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-150",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-159",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-115",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-118",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-124",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-129",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-130",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-131",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-134",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-135",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-138",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-141",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-142",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-145",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-152",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-153",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-161",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-cuoi-162",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-sinh-nhat-10",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-tat-nien-6",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-tot-nghiep-8",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-trung-thu-1",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-trung-thu-2",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-sinh-nhat-01",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-sinh-nhat-05",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-valentine-1",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-sinh-nhat-06",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-tot-nghiep-1",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-sinh-nhat-02",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-ky-yeu-2",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-tot-nghiep-3",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-sinh-nhat-04",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-ky-yeu-1",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-sinh-nhat-03",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-tot-nghiep-2",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-tat-nien-4",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-tat-nien-1",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-tan-gia-1",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-sinh-nhat-08",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-tan-gia-2",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-sinh-nhat-07",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-tat-nien-3",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-tot-nghiep-7",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-sinh-nhat-09",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-tot-nghiep-6",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-tot-nghiep-4",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-tat-nien-5",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cl-thiep-tat-nien-2",
+      "source": "CINELOVE",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-song-hy-do",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-hoa-thuy-tinh-do",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-minimalism-tim",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-hoa-rum-trang",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-minimalism-nau",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-vuonkinh-xanh",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-hoa-moc-xanh",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-minimalism-nau-dam",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-vuonkinh-xanh-nhat",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-hoa-moc-nau",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-minimalism-lam-dam",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-vuonkinh-lam",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-hoa-moc-hong",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-minimalism-do",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-vuonkinh-hong",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-hoa-mau-lam",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-minimalism-do-dam",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-vuon-xuan-xanh",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-hoa-lua-nau",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-mandap-do-dam",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-vuon-xuan-lam",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-hoa-kho-v2-xanh",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-mai-lan-trang",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-vuon-xuan-do",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-hoa-kho-v2-lam",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-mahal-vang",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-to-duyen-xanh",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-hoa-kho-cam",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-long-phung-xanh",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-to-duyen-hong",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-hoa-huong-duong",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-long-phung-v4-do",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-to-duyen-do-dam",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-hoa-dai-hong",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-long-phung-v3-do",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-thanhcung-xanh",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-gam-hoa-do",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-long-phung-v2-do",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-thanhcung-vang",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-florence-nau",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-long-phung-lam",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-thanhcung-lam",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-floral-fiesta-vang",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-long-phung-huyen",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-thanh-diep-xanh",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-du-muc-nau",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-long-phung-do",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-song-phung-xanh",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-co-ba-do",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-lien-hoa-v2-xanh",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-song-phung-do",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-chibi-red",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-lien-hoa-hong",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-song-long-xanh",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-cam-thach-vang",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-lau-dai-xanh",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-song-long-lam",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-baroque-v2-xanh-dam",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-lau-dai-lam",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-song-long-do",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-baroque-v2-lam-dam",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-kim-dien-vang",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-song-hy-xanh",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-baroque-v2-do-dam",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-hoang-kim-xanh",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-song-hy-v2-do",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-baroque-lam",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-hoang-kim-lam",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-bach-su-v2-xanh",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-hoang-kim-ii-xanh",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-song-hac-do",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-bach-su-v2-hong",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-hoang-kim-ii-tim",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-santorini-lam",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-bach-su-v2-do",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-hoang-kim-do",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-san-miguel-vang",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-bach-su-nau",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-hoang-gia-vang",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-riviera-lam",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-bach-su-lam",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-hoa-tinh-do",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-ren-theu-trang",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-bach-su-do",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-hoa-thuy-tinh-xanh",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-nhat-binh-do",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-anh-dao-hong",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-hoa-thuy-tinh-lam",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    },
+    {
+      "id": "cd-minimalism-xanh",
+      "source": "CHUNGDOI",
+      "seeds": 24,
+      "sharedSettings": true
+    }
+  ]
+}

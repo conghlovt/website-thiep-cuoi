@@ -1,0 +1,1 @@
+Source field and separate existing asset roots provide exact provenance. No unresolved technical research or dependency changes are needed. Preserve existing IDs/order for saved invitation compatibility.

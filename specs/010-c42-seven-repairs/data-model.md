@@ -1,0 +1,1 @@
+No domain schema change. Add optional originalSourceKeys string[] to image publication policy. Source node/layout records remain byte-equivalent to imported archives. Repair attributes track per-document event installation; source defaults are applied before saved overrides.

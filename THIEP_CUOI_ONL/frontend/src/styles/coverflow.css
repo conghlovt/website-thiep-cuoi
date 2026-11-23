@@ -1,0 +1,26 @@
+/* Mẫu thiệp ở giữa Coverflow: tự cuộn nhẹ từ trên xuống (~38% chiều dài),
+   vừa đủ hiển thị phần thông tin lễ cưới trang trọng, không cuộn quá sâu */
+@keyframes coverflowScroll {
+  0% {
+    object-position: center 0%;
+  }
+  15% {
+    object-position: center 0%;
+  }
+  85% {
+    object-position: center 38%;
+  }
+  100% {
+    object-position: center 38%;
+  }
+}
+
+.animate-coverflow-scroll {
+  animation: coverflowScroll 5.5s cubic-bezier(0.25, 0.1, 0.25, 1) forwards !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-coverflow-scroll {
+    animation: none !important;
+  }
+}

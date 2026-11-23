@@ -1,0 +1,35 @@
+{
+  "results": [
+    {
+      "mode": "video-demo",
+      "width": 390,
+      "toolbarHidden": true,
+      "mapOk": true,
+      "rsvpOk": true
+    },
+    {
+      "mode": "video-demo",
+      "width": 1280,
+      "toolbarHidden": true,
+      "mapOk": true,
+      "rsvpOk": true
+    },
+    {
+      "mode": "detail-modal",
+      "width": 390,
+      "legacyVisible": false,
+      "eyeButtons": 0,
+      "qrOk": true,
+      "scrollTop": 23
+    },
+    {
+      "mode": "detail-modal",
+      "width": 1280,
+      "legacyVisible": false,
+      "eyeButtons": 0,
+      "qrOk": true,
+      "scrollTop": 25
+    }
+  ],
+  "writes": []
+}

@@ -1,0 +1,2 @@
+﻿# Catalog hover scroll
+Match the supplied 12-second recording: hovering a catalog card scrolls its invitation content downward inside the card, retaining fixed badges/actions. Keep full-screen demo and click-to-open unchanged. CineLove must display actual full content and reveal effects rather than pan a single cover photo. ChungDoi can use its existing tall listing image. Load live previews only during intentional mouse/keyboard focus, mute them, stop/unload on leave, unmount, viewport exit or hidden tab, respect reduced motion. No fleet of active iframes.

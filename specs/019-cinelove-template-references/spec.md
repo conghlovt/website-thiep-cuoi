@@ -1,0 +1,2 @@
+﻿# Đánh số mẫu CineLove
+188 mẫu CineLove có mã tham chiếu ổn định CL-001 đến CL-188. Các mã C số hiện có giữ cùng phần số, đặc biệt C42 là CL-042. Mẫu dùng mã tên hoặc loại sự kiện được gán những số còn trống và lưu bằng bảng ánh xạ cố định theo ID. Hiển thị mã trên mọi ô mẫu kể cả VIP/miễn phí, cửa sổ chi tiết, Video demo và bộ chọn đổi mẫu trong editor. Có tìm theo mã và tùy chọn sắp xếp mã tăng dần.

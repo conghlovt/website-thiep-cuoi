@@ -1,0 +1,2 @@
+# Validation
+From workspace root: run node THIEP_CUOI_ONL/tests/layout-qa/verify-clean-images.mjs, verify-source-configs.mjs and python scripts/verify-workspace.py. Run npm run lint and npm run build inside frontend. Use backend/mvn.cmd test for DB-free backend unit tests. Start an owned FE test server for production/browser checks and existing footer/typography/opening regressions; stop it and the test Chrome afterward. Save bundle byte comparisons and the actual checks in report.md. Do not start a database or rewrite image assets.

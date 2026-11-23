@@ -1,0 +1,41 @@
+[
+  {
+    "sourceKey": "templates/assets/7e275458-268a-4dad-b147-1af6ad9abb46/5d65d861-da0a-460d-906f-01d503d821eb",
+    "sourceSha256": "ecfe2ea7aabf27f60538cb3fddbf3b6bfa6ce8bb39f9b83f503a46b5898f23d6",
+    "url": "/legacy/cinelove/repaired/ecfe2ea7aabf27f60538cb3f-v2.webp",
+    "size": [
+      1091,
+      1840
+    ],
+    "outputSha256": "96271890a22c714e2c4f75e1841cfaf724c92f66f8637d1872ba9042553ef82b",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c02 Jacobi Laplace harmonic interpolation (5d65 sky trace)"
+  },
+  {
+    "sourceKey": "templates/assets/7e275458-268a-4dad-b147-1af6ad9abb46/bce43835-1a2e-4d3c-a1b4-5d2830c9a25c",
+    "sourceSha256": "6f285b198e1d634239961d6e4fc1e228b589fbb7c69b328dd81a556131552a4c",
+    "url": "/legacy/cinelove/repaired/6f285b198e1d634239961d6e-v2.webp",
+    "size": [
+      814,
+      1081
+    ],
+    "outputSha256": "5cca6f64df952f012e0d348d335d7cadad9bbc0a8b01a43e824c28fd19e34cb4",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c02 Jacobi Laplace harmonic interpolation (bce4 dress scar)"
+  },
+  {
+    "sourceKey": "templates/assets/7e275458-268a-4dad-b147-1af6ad9abb46/3e9b5d30-32ba-4034-9952-6ec02489ad24",
+    "sourceSha256": "c8d32820c941fe36a0543b7a1c634f2dcd3ca866fa5620b8f821dc7bb5b0606b",
+    "url": "/legacy/cinelove/repaired/c8d32820c941fe36a0543b7a-v2.webp",
+    "size": [
+      781,
+      1100
+    ],
+    "outputSha256": "4aa0c131c7be70ca0108ba2d83cac85a3d4c15798f1985902008ac132d70a25b",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c02 Jacobi Laplace harmonic interpolation (3e9b dress smudge)"
+  }
+]

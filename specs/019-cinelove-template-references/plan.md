@@ -1,0 +1,2 @@
+﻿# Plan
+Add a checked-in immutable ID-to-reference mapping, expose optional referenceCode on WeddingTemplate, and reuse the catalog service search/sort. Keep the existing code as an alias for historical references. Update shared catalog cards, detail heading, video heading and editor picker. Verify all 188 references are unique/contiguous and preserve existing C numbers, inspect all rendered card labels, search CL-042, sort and detail code, then build/lint.

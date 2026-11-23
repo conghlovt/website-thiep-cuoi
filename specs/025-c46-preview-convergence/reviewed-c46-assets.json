@@ -1,0 +1,41 @@
+[
+  {
+    "sourceKey": "templates/assets/efd815e3-41ff-4eb3-b31b-c25b202bc08c/be6435a9-ec6c-4a04-837f-b37fefbfe30e",
+    "sourceSha256": "9d479095c31c3222fc1ed7f320fd14e8f1919baa20949ac92346ea58d44e98f8",
+    "url": "/legacy/cinelove/repaired/9d479095c31c3222fc1ed7f3-v2.webp",
+    "size": [
+      1059,
+      704
+    ],
+    "outputSha256": "13d0c3898598963a6f5cada189e0025b9a9854b25c00c3cf626e65f6d7ef51eb",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c46 duplicate-frame + border-matched repair (be64 mouth & wrist)"
+  },
+  {
+    "sourceKey": "templates/assets/efd815e3-41ff-4eb3-b31b-c25b202bc08c/e13442cb-f4d8-4e42-becc-a67a7f99c1ee",
+    "sourceSha256": "8285c8ea2200e5ce61446fbfc69e9f866b4ae1f6f1ed7226e07982ce35e457b6",
+    "url": "/legacy/cinelove/repaired/8285c8ea2200e5ce61446fbf-v2.webp",
+    "size": [
+      570,
+      762
+    ],
+    "outputSha256": "c5346d909ca916d8fd3000fe43ba56ed160429bdcfaa8c8e822113a8b0e05677",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c46 image-generator repair (e134 groom eye)"
+  },
+  {
+    "sourceKey": "templates/assets/efd815e3-41ff-4eb3-b31b-c25b202bc08c/6c3873c4-4e61-41d7-b6c1-441bcc3f4e06",
+    "sourceSha256": "ea2cccb16715b86e8fd2702eff304956916dd987e53968c2f8da2441ca71a630",
+    "url": "/legacy/cinelove/repaired/ea2cccb16715b86e8fd2702e-v2.webp",
+    "size": [
+      568,
+      762
+    ],
+    "outputSha256": "e0f37d8fc6d137e1d28dc52aa1a4dcb6b23dc6c3e50e1ea2fd6fb5d08ecc607f",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c46 image-generator repair (6c38 groom collar & eye)"
+  }
+]

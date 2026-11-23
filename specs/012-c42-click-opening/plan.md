@@ -1,0 +1,2 @@
+﻿# Plan
+Prepare C42 cover transition layers before first paint in archived presentation repair; identify only its eight cover nodes and exempt them from entrance reveals while preserving positioned transforms. Pause decorative envelope float/shadow before opening and suppress initial close transition. Keep the flap/letter open styles intact. Restrict C42 delegated opening targets to actual envelope/hint, and avoid duplicate reopening. Verify cold entry, idle, background/audio click, touch and keyboard, replay and production browser flow; retain existing C42 repair checks.

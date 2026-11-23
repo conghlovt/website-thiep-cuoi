@@ -1,0 +1,49 @@
+{
+  "results": [
+    {
+      "width": 1280,
+      "scroll": 81,
+      "pause": true,
+      "resume": true,
+      "resumeInPlace": true,
+      "manualScrollPauses": true,
+      "muted": true,
+      "bounds": {
+        "left": 203.5,
+        "right": 498.5,
+        "width": 295,
+        "height": 538
+      },
+      "labels": [
+        "Chỉnh sửa mẫu này",
+        "Video demo"
+      ]
+    },
+    {
+      "width": 390,
+      "scroll": 73,
+      "pause": true,
+      "resume": true,
+      "resumeInPlace": true,
+      "manualScrollPauses": true,
+      "muted": true,
+      "bounds": {
+        "left": 53.5,
+        "right": 321.5,
+        "width": 268,
+        "height": 338
+      },
+      "labels": [
+        "Chỉnh sửa mẫu này",
+        "Video demo"
+      ]
+    }
+  ],
+  "reducedMotionPaused": true,
+  "chungDoi": {
+    "height": 3883,
+    "client": 338,
+    "scroll": 73,
+    "muted": true
+  }
+}

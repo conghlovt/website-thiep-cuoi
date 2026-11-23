@@ -1,0 +1,54 @@
+[
+  {
+    "sourceKey": "templates/assets/f7f5d1dc-1da6-4004-a0a5-9676073df472/fb9385a4-f4fd-4a4b-902f-02ab15ffff16",
+    "sourceSha256": "f247a858478c84afe76458967c6b63529b79db03883ab4da540e45a90e2e9848",
+    "url": "/legacy/cinelove/repaired/f247a858478c84afe7645896-v2.webp",
+    "size": [
+      960,
+      501
+    ],
+    "outputSha256": "2758b2baa8ef96a7d75e5ca300f9d5d36282d51a059db8f59bc8f3dcc39a3480",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c44 image-generator repair"
+  },
+  {
+    "sourceKey": "templates/assets/f7f5d1dc-1da6-4004-a0a5-9676073df472/68d4a69e-7f7d-4a41-8726-b112d5381c40",
+    "sourceSha256": "c9993dccc08798b3499db885a7ec2428cbfeb44cdd1efad02660e9c8d4ab1eb7",
+    "url": "/legacy/cinelove/repaired/c9993dccc08798b3499db885-v2.webp",
+    "size": [
+      960,
+      501
+    ],
+    "outputSha256": "c3e9ede8faa84cc6a485ba6600925f34761c74264ba277e7df08360059d93479",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c44 image-generator repair"
+  },
+  {
+    "sourceKey": "templates/assets/f7f5d1dc-1da6-4004-a0a5-9676073df472/f766abf4-5760-45c8-bc93-1d8514c601e1",
+    "sourceSha256": "619f36a107f0155d571d8b8d3dd6f59a7f787e9f5cef903b7602d179c7390658",
+    "url": "/legacy/cinelove/repaired/619f36a107f0155d571d8b8d-v2.webp",
+    "size": [
+      281,
+      404
+    ],
+    "outputSha256": "dfdb333bb6aa4e8da0b3ce9ab1998f5bddd550d6f779d5e08a073679348e3089",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c44 image-generator repair"
+  },
+  {
+    "sourceKey": "templates/assets/f7f5d1dc-1da6-4004-a0a5-9676073df472/8c3a5119-758c-4f04-8695-e99f49e594c2",
+    "sourceSha256": "35ba5944e1fff724e3b0ca206baa6503cf7d02234e462b31a99a6573dbf8cb23",
+    "url": "/legacy/cinelove/repaired/35ba5944e1fff724e3b0ca20-v2.webp",
+    "size": [
+      1080,
+      520
+    ],
+    "outputSha256": "0bc9240daef996f2c39c0fa17a80c11199174fe66fd59e701fb23d38dbcdf151",
+    "outsideRegionExact": true,
+    "review": "accepted",
+    "method": "localized c44 image-generator repair"
+  }
+]

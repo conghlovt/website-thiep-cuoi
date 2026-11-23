@@ -1,0 +1,430 @@
+[
+  {
+    "code": "CL-082",
+    "catalogId": "cl-thiep-cuoi-82",
+    "slug": "thiep-cuoi-82",
+    "openingType": "none",
+    "components": {
+      "AppContainer": 1,
+      "PhotoBox": 12,
+      "PluginCalendar": 1,
+      "PluginForm": 1,
+      "TextBox": 12,
+      "UnifiedMap": 1
+    },
+    "assetCount": 21
+  },
+  {
+    "code": "CL-108",
+    "catalogId": "cl-thiep-cuoi-108",
+    "slug": "thiep-cuoi-108",
+    "openingType": "none",
+    "components": {
+      "AppContainer": 1,
+      "DynamicText": 1,
+      "MaterialBox": 20,
+      "PhotoBox": 28,
+      "PluginCalendar": 1,
+      "PluginCountDown": 1,
+      "PluginForm": 1,
+      "TextBox": 36,
+      "UnifiedMap": 1
+    },
+    "assetCount": 33
+  },
+  {
+    "code": "CL-093",
+    "catalogId": "cl-thiep-cuoi-93",
+    "slug": "thiep-cuoi-93",
+    "openingType": "none",
+    "components": {
+      "AppContainer": 1,
+      "PhotoBox": 27,
+      "PluginCalendar": 1,
+      "PluginCountDown": 1,
+      "PluginForm": 1,
+      "TextBox": 19,
+      "UnifiedMap": 1
+    },
+    "assetCount": 33
+  },
+  {
+    "code": "CL-077",
+    "catalogId": "cl-thiep-cuoi-77",
+    "slug": "thiep-cuoi-77",
+    "openingType": "none",
+    "components": {
+      "AppContainer": 1,
+      "PhotoBox": 9,
+      "PluginCalendar": 1,
+      "PluginCountDown": 1,
+      "PluginForm": 1,
+      "PluginQrBox": 1,
+      "TextBox": 17,
+      "UnifiedMap": 1
+    },
+    "assetCount": 20
+  },
+  {
+    "code": "CL-105",
+    "catalogId": "cl-thiep-cuoi-105",
+    "slug": "thiep-cuoi-105",
+    "openingType": "none",
+    "components": {
+      "AppContainer": 1,
+      "MaterialBox": 9,
+      "PhotoBox": 52,
+      "PluginCalendar": 1,
+      "PluginCountDown": 1,
+      "PluginPhoneButton": 2,
+      "TextBox": 27,
+      "UnifiedMap": 1
+    },
+    "assetCount": 54
+  },
+  {
+    "code": "CL-094",
+    "catalogId": "cl-thiep-cuoi-94",
+    "slug": "thiep-cuoi-94",
+    "openingType": "none",
+    "components": {
+      "AppContainer": 1,
+      "LineBox": 4,
+      "MaterialBox": 2,
+      "PhotoBox": 31,
+      "PluginCalendar": 1,
+      "PluginForm": 1,
+      "TextBox": 33,
+      "UnifiedMap": 2
+    },
+    "assetCount": 42
+  },
+  {
+    "code": "CL-078",
+    "catalogId": "cl-thiep-cuoi-78",
+    "slug": "thiep-cuoi-78",
+    "openingType": "none",
+    "components": {
+      "AppContainer": 1,
+      "GeometricBox": 4,
+      "GroupBox": 2,
+      "MaterialBox": 1,
+      "PhotoBox": 39,
+      "PluginCalendar": 1,
+      "PluginCountDown": 1,
+      "PluginForm": 1,
+      "TextBox": 28,
+      "UnifiedMap": 1
+    },
+    "assetCount": 59
+  },
+  {
+    "code": "CL-099",
+    "catalogId": "cl-thiep-cuoi-99",
+    "slug": "thiep-cuoi-99",
+    "openingType": "photobooth",
+    "components": {
+      "AppContainer": 1,
+      "GeometricBox": 1,
+      "LineBox": 3,
+      "MaterialBox": 10,
+      "PhotoBox": 31,
+      "PluginCalendar": 1,
+      "PluginCountDown": 1,
+      "PluginCustomForm": 1,
+      "PluginForm": 1,
+      "TextBox": 27,
+      "UnifiedMap": 1
+    },
+    "assetCount": 36
+  },
+  {
+    "code": "CL-089",
+    "catalogId": "cl-thiep-cuoi-89",
+    "slug": "thiep-cuoi-89",
+    "openingType": "none",
+    "components": {
+      "AppContainer": 1,
+      "MaterialBox": 10,
+      "PhotoBox": 22,
+      "PluginCalendar": 1,
+      "PluginCountDown": 1,
+      "PluginForm": 1,
+      "TextBox": 37,
+      "UnifiedMap": 1
+    },
+    "assetCount": 38
+  },
+  {
+    "code": "CL-065",
+    "catalogId": "cl-thiep-cuoi-65",
+    "slug": "thiep-cuoi-65",
+    "openingType": "none",
+    "components": {
+      "AppContainer": 1,
+      "GeometricBox": 6,
+      "MaterialBox": 1,
+      "PhotoBox": 87,
+      "PluginCalendar": 1,
+      "PluginForm": 1,
+      "TextBox": 17,
+      "UnifiedMap": 1
+    },
+    "assetCount": 67
+  },
+  {
+    "code": "CL-096",
+    "catalogId": "cl-thiep-cuoi-96",
+    "slug": "thiep-cuoi-96",
+    "openingType": "none",
+    "components": {
+      "AppContainer": 1,
+      "LineBox": 2,
+      "MaterialBox": 6,
+      "PhotoBox": 14,
+      "PluginCalendar": 1,
+      "PluginCountDown": 1,
+      "PluginCustomForm": 1,
+      "PluginForm": 1,
+      "TextBox": 17,
+      "UnifiedMap": 1
+    },
+    "assetCount": 31
+  },
+  {
+    "code": "CL-059",
+    "catalogId": "cl-thiep-cuoi-59",
+    "slug": "thiep-cuoi-59",
+    "openingType": "none",
+    "components": {
+      "AppContainer": 1,
+      "GeometricBox": 6,
+      "LineBox": 3,
+      "MaterialBox": 8,
+      "PhotoBox": 13,
+      "PluginCalendar": 1,
+      "PluginCountDown": 1,
+      "PluginForm": 1,
+      "PluginParticleEffect": 1,
+      "PluginQrBox": 1,
+      "PluginVideoBackground": 1,
+      "TextBox": 64,
+      "UnifiedMap": 2
+    },
+    "assetCount": 36
+  },
+  {
+    "code": "CL-097",
+    "catalogId": "cl-thiep-cuoi-97",
+    "slug": "thiep-cuoi-97",
+    "openingType": "invitation-card",
+    "components": {
+      "AppContainer": 1,
+      "MaterialBox": 3,
+      "PhotoBox": 12,
+      "PluginPhotoGallery": 1,
+      "PluginQrBox": 1,
+      "TextBox": 24,
+      "UnifiedMap": 1
+    },
+    "assetCount": 20
+  },
+  {
+    "code": "CL-090",
+    "catalogId": "cl-thiep-cuoi-90",
+    "slug": "thiep-cuoi-90",
+    "openingType": "none",
+    "components": {
+      "AppContainer": 1,
+      "MaterialBox": 13,
+      "PhotoBox": 17,
+      "PluginCalendar": 1,
+      "PluginCountDown": 1,
+      "PluginForm": 1,
+      "PluginPhoneButton": 2,
+      "TextBox": 43
+    },
+    "assetCount": 31
+  },
+  {
+    "code": "CL-086",
+    "catalogId": "cl-thiep-cuoi-86",
+    "slug": "thiep-cuoi-86",
+    "openingType": "none",
+    "components": {
+      "AppContainer": 1,
+      "MaterialBox": 2,
+      "PhotoBox": 33,
+      "PluginCalendar": 1,
+      "PluginCountDown": 1,
+      "PluginForm": 1,
+      "TextBox": 26,
+      "UnifiedMap": 1
+    },
+    "assetCount": 46
+  },
+  {
+    "code": "CL-117",
+    "catalogId": "cl-thiep-cuoi-117",
+    "slug": "thiep-cuoi-117",
+    "openingType": "opening-envelope",
+    "components": {
+      "AppContainer": 1,
+      "CarouselBox": 1,
+      "GeometricBox": 6,
+      "LineBox": 1,
+      "PhotoBox": 12,
+      "PluginCalendar": 1,
+      "PluginCountDown": 1,
+      "PluginForm": 1,
+      "PluginQrBox": 1,
+      "PluginReminder": 1,
+      "TextBox": 38,
+      "UnifiedMap": 1
+    },
+    "assetCount": 22
+  },
+  {
+    "code": "CL-148",
+    "catalogId": "cl-thiep-cuoi-148",
+    "slug": "thiep-cuoi-148",
+    "openingType": "none",
+    "components": {
+      "AppContainer": 1,
+      "DynamicText": 1,
+      "MaterialBox": 12,
+      "PhotoBox": 18,
+      "PluginCalendar": 1,
+      "PluginForm": 1,
+      "PluginQrBox": 1,
+      "TextBox": 49
+    },
+    "assetCount": 41
+  },
+  {
+    "code": "CL-165",
+    "catalogId": "cl-thiep-cuoi-165",
+    "slug": "thiep-cuoi-165",
+    "openingType": "none",
+    "components": {
+      "AppContainer": 1,
+      "MaterialBox": 1,
+      "PhotoBox": 15,
+      "PluginCalendar": 1,
+      "PluginCountDown": 1,
+      "PluginForm": 1,
+      "PluginPhoneButton": 2,
+      "TextBox": 20,
+      "UnifiedMap": 1
+    },
+    "assetCount": 28
+  },
+  {
+    "code": "CL-051",
+    "catalogId": "cl-phong-bi-do",
+    "slug": "phong-bi-do",
+    "openingType": "none",
+    "components": {
+      "AppContainer": 1,
+      "CarouselBox": 1,
+      "GeometricBox": 1,
+      "GroupBox": 1,
+      "MaterialBox": 9,
+      "PhotoBox": 14,
+      "PluginCalendar": 1,
+      "PluginCountDown": 1,
+      "PluginForm": 1,
+      "PluginQrBox": 1,
+      "TextBox": 52
+    },
+    "assetCount": 35
+  },
+  {
+    "code": "CL-147",
+    "catalogId": "cl-thiep-cuoi-147",
+    "slug": "thiep-cuoi-147",
+    "openingType": "none",
+    "components": {
+      "AppContainer": 1,
+      "DynamicText": 1,
+      "GeometricBox": 2,
+      "LineBox": 1,
+      "PhotoBox": 18,
+      "PluginCalendar": 1,
+      "PluginForm": 1,
+      "TextBox": 45
+    },
+    "assetCount": 21
+  },
+  {
+    "code": "CL-160",
+    "catalogId": "cl-thiep-cuoi-160",
+    "slug": "thiep-cuoi-160",
+    "openingType": "none",
+    "components": {
+      "AppContainer": 1,
+      "CarouselBox": 1,
+      "PhotoBox": 21,
+      "PluginCalendar": 1,
+      "PluginCountDown": 1,
+      "PluginForm": 1,
+      "TextBox": 27,
+      "UnifiedMap": 1
+    },
+    "assetCount": 34
+  },
+  {
+    "code": "CL-123",
+    "catalogId": "cl-thiep-cuoi-123",
+    "slug": "thiep-cuoi-123",
+    "openingType": "invitation-card",
+    "components": {
+      "AppContainer": 1,
+      "GeometricBox": 6,
+      "LineBox": 2,
+      "MaterialBox": 1,
+      "PhotoBox": 26,
+      "PluginCountDown": 1,
+      "PluginForm": 1,
+      "PluginQrBox": 1,
+      "TextBox": 32,
+      "UnifiedMap": 1
+    },
+    "assetCount": 32
+  },
+  {
+    "code": "CL-128",
+    "catalogId": "cl-thiep-cuoi-128",
+    "slug": "thiep-cuoi-128",
+    "openingType": "none",
+    "components": {
+      "AppContainer": 1,
+      "MaterialBox": 45,
+      "PhotoBox": 13,
+      "PluginCountDown": 1,
+      "PluginForm": 1,
+      "PluginPhoneButton": 2,
+      "TextBox": 27,
+      "UnifiedMap": 1
+    },
+    "assetCount": 38
+  },
+  {
+    "code": "CL-136",
+    "catalogId": "cl-thiep-cuoi-136",
+    "slug": "thiep-cuoi-136",
+    "openingType": "none",
+    "components": {
+      "AppContainer": 1,
+      "GeometricBox": 3,
+      "MaterialBox": 2,
+      "PhotoBox": 25,
+      "PluginCalendar": 1,
+      "PluginCountDown": 1,
+      "PluginForm": 1,
+      "PluginQrBox": 1,
+      "TextBox": 37
+    },
+    "assetCount": 26
+  }
+]

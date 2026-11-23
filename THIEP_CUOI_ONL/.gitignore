@@ -1,0 +1,15 @@
+frontend/node_modules/
+frontend/dist/
+frontend/public/legacy/
+backend/target/
+backend/uploads/
+data_pg5433/
+tests/artifacts/
+*.log
+*.tsbuildinfo
+__pycache__/
+.env
+.env.*
+!.env.example
+Thumbs.db
+.DS_Store

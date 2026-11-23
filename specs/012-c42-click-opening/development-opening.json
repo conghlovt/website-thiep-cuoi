@@ -1,0 +1,6046 @@
+[
+  {
+    "width": 390,
+    "idle": {
+      "open": "false",
+      "expanded": "false",
+      "float": "paused",
+      "flapTransition": "0s",
+      "frames": [
+        {
+          "time": 306.20000000298023,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 376.29999999701977,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 385.09999999403954,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 422.29999999701977,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 433.70000000298023,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 451.29999999701977,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 466.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 482.90000000596046,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 499.90000000596046,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 516.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 532.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 551.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 566.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 583.0999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 600.5999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 616.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 633.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 649.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 666.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 684.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 700,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 716.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 733.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 749.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 803.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 814.5999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 816.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 833.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 849,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 865.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 882.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 899.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 915.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 932.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 949.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 966.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 983.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 999.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1016.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1032.5999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1050.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1067.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1084,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1100.0999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1116.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1133.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1149.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1165.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1183.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1200.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1216.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1233.5999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1249.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1266.0999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1283.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1299.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1316.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1333.5999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1349.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1365.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1383,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1399.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1415.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1432.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1450.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1466.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1482.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1500.5999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1516.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1532.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1549.0999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1567.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1582.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1599.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1616.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1632.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1651,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1665.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1683.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1699.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1716.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1732.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1749.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1767.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1783.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1805,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1816,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1833.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1849.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1865.5999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1882.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1899.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1916.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1933.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1950.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1966.0999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1983.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1999.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2016.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2033.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2049.0999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2066.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2082.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2099.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2116.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2132.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2149.5999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2166.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2182.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2199.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2217.5999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2232.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2249.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2265.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2283.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2299.5999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2316.5999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2332.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2349,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2366.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2382.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2399.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2417.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2432.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2449.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2465.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2482.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2499.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2516.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2532.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2549.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2566.0999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2582.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2599.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2615.5999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2633,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2649.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2665.5999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2682.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2700,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2716.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2733,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2749.5999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2766.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2782.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2799,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2816.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2832.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2849.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2867.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2882.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2899.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2915.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2933.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2949.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2965.5999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2982.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2998.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3016.5999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3033.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3049.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3066.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3082.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3099.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3115.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3132.5999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3149.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3165.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3182.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3199.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3215.5999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3233.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3249,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3266.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3282.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3299.5999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3318.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3332.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3349.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3366,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3383.0999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3399.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3415.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3433.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3449,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3467.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3483.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3499.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3515.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3532.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3550,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3566.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3582.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3599.5999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3616.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3633.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3649.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3665.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3682.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3699.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3716.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3732.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3749.5999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3765.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3782.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3799.0999999940395,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3815.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3833,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3851.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3865.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3884.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3899.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3915.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        }
+      ],
+      "coverCount": 8
+    },
+    "opening": {
+      "expanded": "true",
+      "flapTransition": "1.2s, 1.2s",
+      "letterTransition": "1s, 0.5s",
+      "hint": "hidden",
+      "scroll": 0
+    }
+  },
+  {
+    "width": 1280,
+    "idle": {
+      "open": "false",
+      "expanded": "false",
+      "float": "paused",
+      "flapTransition": "0s",
+      "frames": [
+        {
+          "time": 180.29999999701977,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 210,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 242.90000000596046,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 246.29999999701977,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 256.29999999701977,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 272.79999999701977,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 290,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 306.79999999701977,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 323,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 340.1000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 357.1000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 373.1000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 391.90000000596046,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 407.29999999701977,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 424,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 440.6000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 456.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 474,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 489.79999999701977,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 506.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 523.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 540.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 556.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 573.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 590.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 606.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 623.1000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 641.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 656.1000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 673.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 690.1000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 731.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 737.6000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 739.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 756.1000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 772.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 788.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 805.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 822,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 838.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 856.6000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 872,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 889.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 905.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 922.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 940.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 955.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 972.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 989.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1007,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1023,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1039.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1055.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1072.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1090.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1106.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1123.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1140.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1156.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1172.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1188.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1206.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1222.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1239.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1255.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1272.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1289.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1305.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1322,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1340.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1356,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1372,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1389.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1405.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1423.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1439.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1455.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1473.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1488.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1505.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1522.6000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1539.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1555.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1572.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1588.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1605.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1622.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1639.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1655.6000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1672.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1688.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1706.6000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1722.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1739.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1756.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1771.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1788.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1805.6000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1822.6000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1838.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1856.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1872.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1888.6000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1905.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1922.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1939.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1955.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1972.1000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 1989.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2005.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2022.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2039.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2055.6000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2072.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2088.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2105.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2123.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2139.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2156.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2171.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2189.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2205.6000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2223.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2238.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2255.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2273.1000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2288.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2305.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2323,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2338.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2355.6000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2371.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2388.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2405.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2422.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2438.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2455.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2472.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2488.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2506.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2522.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2539.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2555.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2573.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2589.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2605.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2623.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2638.6000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2655.6000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2672.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2688.6000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2705.6000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2722.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2739,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2755.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2771.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2789,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2805.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2823.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2839.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2855.6000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2872.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2889,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2905.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2922.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2938.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2955.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2971.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 2988.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3005.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3022,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3038.6000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3055.6000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3072,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3089,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3105.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3122.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3138.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3155.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3171.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3188.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3206.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3223,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3238.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3257.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3272.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3288.6000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3305.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3323,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3339.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3355.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3372.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3389.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3405.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3421.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3438.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3455.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3472.4000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3488.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3505.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3522.6000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3539.1000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3555.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3572,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3588.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3605.9000000059605,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3622.2999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3638.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3655.7000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3672.1000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3689.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3705.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3722.5,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3738.7999999970198,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3755.6000000089407,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        },
+        {
+          "time": 3772.2000000029802,
+          "minOpacity": 1,
+          "transitions": [
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s",
+            "0s"
+          ]
+        }
+      ],
+      "coverCount": 8
+    },
+    "opening": {
+      "expanded": "true",
+      "flapTransition": "1.2s, 1.2s",
+      "letterTransition": "1s, 0.5s",
+      "hint": "hidden",
+      "scroll": 0
+    }
+  }
+]

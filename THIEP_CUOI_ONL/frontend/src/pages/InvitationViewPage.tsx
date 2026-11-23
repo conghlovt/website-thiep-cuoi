@@ -1,0 +1,339 @@
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { Link, useParams, useSearchParams } from 'react-router-dom';
+import { getCineLovePageBySlug } from '../features/cinelove-editor/cineLoveAutosave';
+import {
+  applyDesignStateToCanvas,
+  injectCineLoveEditorStyles,
+  setupCineLoveCinematicReveals,
+} from '../features/cinelove-editor/cineLoveCanvasBridge';
+import { ChineseLuxuryInvitation } from '../features/invitation/ChineseLuxuryInvitation';
+import { INITIAL_EDITOR_DATA, extractShortName, type ChungDoiEditorData } from '../features/editor/editorConstants';
+import {
+  bindOpeningAndAutoScroll,
+  cleanTemplateWatermarks,
+  getTemplateScrollRoot,
+  startMotionDemo,
+  triggerOpenEnvelope,
+} from '../features/invitation/templateDomSync';
+import { WEDDING_TEMPLATES } from '../services/catalogData';
+import { invitationService, type WeddingInvitationDto } from '../services/invitationService';
+
+function safeParse(json?: string | null): Partial<ChungDoiEditorData> | null {
+  if (!json) return null;
+  try {
+    const parsed = JSON.parse(json);
+    return parsed && typeof parsed === 'object' ? parsed : null;
+  } catch {
+    return null;
+  }
+}
+
+/** Hợp nhất dữ liệu thiệp từ backend vào cấu trúc editor (không làm mất trường nào) */
+function mergeFromDto(dto: WeddingInvitationDto): ChungDoiEditorData {
+  const fromEditor = safeParse(dto.editorData) ?? {};
+  const wedding = dto.weddingDate ? new Date(dto.weddingDate) : null;
+  const pad = (n: number) => String(n).padStart(2, '0');
+  const dtoDate =
+    wedding && !Number.isNaN(wedding.getTime())
+      ? `${wedding.getFullYear()}-${pad(wedding.getMonth() + 1)}-${pad(wedding.getDate())}`
+      : undefined;
+  const dtoTime =
+    wedding && !Number.isNaN(wedding.getTime()) && (wedding.getHours() || wedding.getMinutes())
+      ? `${pad(wedding.getHours())}:${pad(wedding.getMinutes())}`
+      : undefined;
+
+  const base: ChungDoiEditorData = {
+    ...INITIAL_EDITOR_DATA,
+    groomFullName: dto.groomName || INITIAL_EDITOR_DATA.groomFullName,
+    brideFullName: dto.brideName || INITIAL_EDITOR_DATA.brideFullName,
+    groomShortName: dto.groomShortName || '',
+    brideShortName: dto.brideShortName || '',
+    groomBirthOrder: dto.groomBirthOrder || INITIAL_EDITOR_DATA.groomBirthOrder,
+    brideBirthOrder: dto.brideBirthOrder || INITIAL_EDITOR_DATA.brideBirthOrder,
+    brideFirst: dto.brideFirst ?? false,
+    date: dtoDate || INITIAL_EDITOR_DATA.date,
+    time: dtoTime || INITIAL_EDITOR_DATA.time,
+    partyVenueTitle: dto.venueName || INITIAL_EDITOR_DATA.partyVenueTitle,
+    address: dto.venueAddress || INITIAL_EDITOR_DATA.address,
+    mapAddress: dto.mapUrl || dto.venueAddress || INITIAL_EDITOR_DATA.mapAddress,
+    customAnnouncementText: dto.invitationMessage || INITIAL_EDITOR_DATA.customAnnouncementText,
+    musicTrackId: dto.musicTrackId || INITIAL_EDITOR_DATA.musicTrackId,
+    envelopeGreeting: dto.envelopeGreeting || INITIAL_EDITOR_DATA.envelopeGreeting,
+    thankYouNote: dto.thankYouNote || INITIAL_EDITOR_DATA.thankYouNote,
+    slug: dto.slug,
+  };
+  return { ...base, ...fromEditor } as ChungDoiEditorData;
+}
+
+export function InvitationViewPage() {
+  const { slug } = useParams<{ slug: string }>();
+  const [params] = useSearchParams();
+  const [dto, setDto] = useState<WeddingInvitationDto | null>(null);
+  const [loading, setLoading] = useState(Boolean(slug));
+  const [isIframeReady, setIsIframeReady] = useState(false);
+  const iframeRef = useRef<HTMLIFrameElement | null>(null);
+
+  const skipCover = params.get('open') === 'true';
+
+  // Kiểm tra xem slug có thuộc Page CineLove đã tạo trong hệ thống hay không
+  const cineLovePage = useMemo(() => {
+    if (!slug) return null;
+    return getCineLovePageBySlug(slug);
+  }, [slug]);
+
+  const templateId =
+    params.get('templateId') ||
+    cineLovePage?.sourceTemplateId ||
+    dto?.templateId ||
+    slug;
+  const template = useMemo(() => {
+    if (templateId) {
+      const raw = templateId.trim();
+      const lower = raw.toLowerCase();
+      const normalized = lower.replace(/^c(\d+)$/i, 'thiep-cuoi-$1');
+      const found = WEDDING_TEMPLATES.find(
+        (t) =>
+          t.id === raw ||
+          t.id.toLowerCase() === lower ||
+          t.id === `cl-${raw}` ||
+          t.id.toLowerCase() === `cl-${lower}` ||
+          t.id.toLowerCase() === `cl-${normalized}` ||
+          t.code?.toLowerCase() === lower ||
+          t.slug === raw ||
+          t.slug.toLowerCase() === lower ||
+          t.slug.toLowerCase() === `cl-${lower}` ||
+          t.slug.toLowerCase() === `cl-${normalized}` ||
+          t.originalSlug.toLowerCase() === lower ||
+          t.originalSlug.toLowerCase() === normalized
+      );
+      if (found) return found;
+    }
+    return WEDDING_TEMPLATES[0];
+  }, [templateId]);
+
+  const previewData = useMemo(() => {
+    if (params.get('draft') === '1' && template) {
+      try {
+        return safeParse(localStorage.getItem(`thiepcuoi_draft_${template.id}`));
+      } catch {
+        return null;
+      }
+    }
+    return safeParse(params.get('editorData'));
+  }, [params, template]);
+
+  const guestName = params.get('khach') || params.get('guest') || undefined;
+
+  useEffect(() => {
+    if (!slug || cineLovePage) {
+      setLoading(false);
+      return;
+    }
+    let alive = true;
+    setLoading(true);
+    invitationService
+      .getPublicInvitation(slug)
+      .then((res) => alive && setDto(res && res.id ? res : null))
+      .catch(() => alive && setDto(null))
+      .finally(() => alive && setLoading(false));
+    return () => {
+      alive = false;
+    };
+  }, [slug, cineLovePage]);
+
+  const data = useMemo<ChungDoiEditorData>(() => {
+    const merged = dto ? mergeFromDto(dto) : { ...INITIAL_EDITOR_DATA };
+    const final = previewData ? ({ ...merged, ...previewData } as ChungDoiEditorData) : merged;
+    return {
+      ...final,
+      groomShortName: final.groomShortName || extractShortName(final.groomFullName),
+      brideShortName: final.brideShortName || extractShortName(final.brideFullName),
+    };
+  }, [dto, previewData]);
+
+  useEffect(() => {
+    if (cineLovePage) {
+      document.title = cineLovePage.publishedSettings?.pageName || cineLovePage.settings.pageName;
+    } else {
+      document.title = `Thiệp cưới ${data.groomShortName} & ${data.brideShortName}`;
+    }
+  }, [cineLovePage, data.groomShortName, data.brideShortName]);
+
+  const handleIframeLoad = () => {
+    try {
+      const doc = iframeRef.current?.contentDocument;
+      if (!doc) return;
+      cleanTemplateWatermarks(doc);
+
+      if (cineLovePage) {
+        // Ưu tiên hiển thị bản Published (publishedDesignState) để tách biệt với các chỉnh sửa nháp chưa xuất bản
+        const activeState = cineLovePage.publishedDesignState || cineLovePage.designState;
+        const activeSettings = cineLovePage.publishedSettings || cineLovePage.settings;
+
+        const applyPublished = () => {
+          injectCineLoveEditorStyles(
+            doc,
+            false,
+            {
+              isAnimationPaused: false,
+              animationPreset: activeSettings.animationPreset,
+              reduceMotionOnLowEnd: activeSettings.reduceMotionOnLowEnd,
+            },
+            activeState
+          );
+          applyDesignStateToCanvas(doc, activeState, activeSettings, false);
+        };
+        applyPublished();
+
+        // Bắt sự kiện lăn chuột trên iframe để luôn cuộn trơn tru container thiệp
+        doc.addEventListener(
+          'wheel',
+          (ev) => {
+            const root = getTemplateScrollRoot(doc);
+            if (root && root !== doc.documentElement && root !== doc.body) {
+              root.scrollTop += ev.deltaY;
+            }
+          },
+          { passive: true }
+        );
+
+        // Gắn sự kiện mở thiệp: mở cánh cổng & phong bì mượt mà, kích hoạt ảnh nở nhẹ
+        bindOpeningAndAutoScroll(doc, () => {
+          triggerOpenEnvelope(doc);
+          if (activeSettings.autoScroll || params.get('demo') === '1' || params.get('autoscroll') === '1' || params.get('play') === 'true') {
+            startMotionDemo(doc, { speed: 34, delayAfterOpenMs: 1400 });
+          }
+        });
+
+        // Đợi DOM & ảnh tiệc cưới gán xong ổn định trước khi mở màn hình, chống hiện tượng nhảy ảnh cũ
+        window.setTimeout(() => {
+          applyPublished();
+          setIsIframeReady(true);
+          setupCineLoveCinematicReveals(doc, false, template?.slug || template?.id);
+          if (skipCover || activeSettings.openingEffect === 'direct') {
+            triggerOpenEnvelope(doc);
+            if (activeSettings.autoScroll || params.get('demo') === '1' || params.get('autoscroll') === '1' || params.get('play') === 'true') {
+              startMotionDemo(doc, { speed: 34, delayAfterOpenMs: 1400 });
+            }
+          }
+        }, 120);
+
+        window.setTimeout(applyPublished, 650);
+        window.setTimeout(applyPublished, 1200);
+      } else {
+        // Bắt sự kiện lăn chuột trên iframe để luôn cuộn trơn tru container thiệp
+        doc.addEventListener(
+          'wheel',
+          (ev) => {
+            const root = getTemplateScrollRoot(doc);
+            if (root && root !== doc.documentElement && root !== doc.body) {
+              root.scrollTop += ev.deltaY;
+            }
+          },
+          { passive: true }
+        );
+
+        bindOpeningAndAutoScroll(doc, () => {
+          triggerOpenEnvelope(doc);
+          if (params.get('demo') === '1' || params.get('autoscroll') === '1' || params.get('play') === 'true') {
+            startMotionDemo(doc, { speed: 34, delayAfterOpenMs: 1200 });
+          }
+        });
+        setupCineLoveCinematicReveals(doc, false, template?.slug || template?.id);
+        setIsIframeReady(true);
+        if (skipCover) {
+          triggerOpenEnvelope(doc);
+          if (params.get('demo') === '1' || params.get('autoscroll') === '1' || params.get('play') === 'true') {
+            startMotionDemo(doc, { speed: 34, delayAfterOpenMs: 1200 });
+          }
+        }
+      }
+    } catch {
+      setIsIframeReady(true);
+    }
+  };
+
+  if (loading) {
+    return (
+      <div className="flex min-h-screen items-center justify-center bg-[#65000F]">
+        <span
+          className="animate-pulse text-6xl text-[#D6AD60]"
+          style={{ fontFamily: "'Noto Serif TC', serif" }}
+        >
+          囍
+        </span>
+      </div>
+    );
+  }
+
+  // Nếu trang thiệp ở trạng thái tạm khóa (expired)
+  if (cineLovePage && cineLovePage.settings.status === 'expired') {
+    return (
+      <div className="flex min-h-screen flex-col items-center justify-center bg-gray-950 p-6 text-center text-white">
+        <h1 className="text-2xl font-bold">Trang thiệp cưới này hiện đã tạm khóa</h1>
+        <p className="mt-2 max-w-md text-xs text-gray-400">
+          Chủ nhân của tấm thiệp đã chuyển trạng thái thiệp sang tạm khóa hoặc hết hạn hiển thị.
+        </p>
+        <Link
+          to="/pages"
+          className="mt-5 rounded-full bg-[#e11d48] px-5 py-2 text-xs font-semibold text-white"
+        >
+          Quản lý thiệp của tôi
+        </Link>
+      </div>
+    );
+  }
+
+  const mode = params.get('mode');
+  const activeDemoUrl = cineLovePage?.demoUrl || template?.demoUrl;
+
+  if (activeDemoUrl && mode !== 'react') {
+    const iframeParams = new URLSearchParams();
+    if (skipCover) iframeParams.set('open', 'true');
+    if (guestName) iframeParams.set('khach', guestName);
+    const iframeQuery = iframeParams.toString();
+    const iframeSrc = iframeQuery ? `${activeDemoUrl}?${iframeQuery}` : activeDemoUrl;
+
+    return (
+      <div className="fixed inset-0 h-screen w-screen overflow-hidden bg-[#1f0b0e]">
+        {!isIframeReady && (
+          <div className="absolute inset-0 z-20 flex flex-col items-center justify-center bg-[#1f0b0e] text-white">
+            <div className="relative mb-4 flex items-center justify-center">
+              <div className="h-14 w-14 animate-spin rounded-full border-2 border-rose-400/20 border-t-[#e11d48]" />
+              <span className="absolute text-2xl font-serif text-amber-200">囍</span>
+            </div>
+            <p className="font-serif text-base font-semibold tracking-wider text-rose-100">
+              {cineLovePage?.settings.pageName || 'Đang mở thiệp cưới...'}
+            </p>
+            <p className="mt-1 text-xs text-rose-200/60">Gửi trọn yêu thương & hạnh phúc trăm năm</p>
+          </div>
+        )}
+
+        <iframe
+          ref={iframeRef}
+          key={`${cineLovePage?.pageId || template?.id}-${skipCover ? 'open' : 'cover'}`}
+          src={iframeSrc}
+          title={`Thiệp cưới - ${cineLovePage?.settings.pageName || template?.name}`}
+          style={{
+            opacity: isIframeReady ? 1 : 0,
+            transition: 'opacity 0.35s ease',
+          }}
+          className="h-full w-full border-0 bg-white"
+          allow="autoplay; fullscreen"
+          onLoad={handleIframeLoad}
+        />
+      </div>
+    );
+  }
+
+  return (
+    <ChineseLuxuryInvitation
+      data={data}
+      template={template}
+      invitationId={dto?.id}
+      lunarDateLabel={dto?.lunarDateLabel}
+      musicUrl={dto?.musicUrl}
+      guestName={guestName}
+    />
+  );
+}

@@ -1,0 +1,2 @@
+﻿# Seed và cấu hình lời chúc dùng chung
+Toàn bộ cửa sổ chi tiết của 188 mẫu CineLove và 89 mẫu Chung Đôi dùng chung nguồn 24 lời chúc mẫu và một file cấu hình. Chỉnh nhịp xuất hiện, thời gian chuyển động, số tin, reduced motion, vùng hiển thị, font, màu liquid glass, độ blur, giới hạn nhập và thông báo demo trong cấu hình chung. Phiên lưu cũ được đọc theo template và bổ sung seed thiếu. Xác nhận vẫn hiển thị thông báo demo. Cần chứng minh các cửa sổ nhận cùng seed/thông số và hiệu ứng hoạt động trên desktop/mobile.

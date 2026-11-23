@@ -1,0 +1,42 @@
+[
+  {
+    "width": 1280,
+    "loading": {
+      "images": 0,
+      "status": "Đang tải bìa thiệp…",
+      "background": "rgb(249, 241, 239)",
+      "frameOpacity": "0",
+      "blocked": true
+    },
+    "cover": {
+      "closed": "false",
+      "envelope": true,
+      "scroll": 0,
+      "loading": false,
+      "audioPaused": true
+    },
+    "clickOpened": true,
+    "musicStarted": true,
+    "scrollStarted": true
+  },
+  {
+    "width": 390,
+    "loading": {
+      "images": 0,
+      "status": "Đang tải bìa thiệp…",
+      "background": "rgb(249, 241, 239)",
+      "frameOpacity": "0",
+      "blocked": true
+    },
+    "cover": {
+      "closed": "false",
+      "envelope": true,
+      "scroll": 0,
+      "loading": false,
+      "audioPaused": true
+    },
+    "clickOpened": true,
+    "musicStarted": true,
+    "scrollStarted": true
+  }
+]

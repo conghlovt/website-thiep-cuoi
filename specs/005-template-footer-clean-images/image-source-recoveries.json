@@ -1,0 +1,36 @@
+[
+  {
+    "sourceKey": "templates/assets/9afa4639-e512-4490-8a28-def233513413/df9e78e2-ab8c-4aea-9927-a2c768714623",
+    "url": "/legacy/cinelove/recovered/c8-paper.png",
+    "size": [
+      561,
+      677
+    ],
+    "kind": "repaired truncated original PNG",
+    "rawOriginal": "reference-assets\\before-retouch\\recovery-probes\\df9e78e2-original.bin",
+    "rawOriginalSha256": "7ab0510718e78242ca37fe626c6c8e1f787340803fafc0845c6868db6df02c41"
+  },
+  {
+    "sourceKey": "templates/assets/7927269f-331e-4379-990d-4892553c357b/010e0be4-7b58-4ca4-a29c-7bcf874e03c8",
+    "url": "/legacy/cinelove/recovered/housewarming-cover-background.svg",
+    "size": [
+      1654,
+      1654
+    ],
+    "kind": "background reconstructed from this same template cover; cover text excluded to avoid duplicate native text",
+    "reference": "THIEP_CUOI_ONL\\frontend\\public\\legacy\\cinelove\\_external\\assets.cinelove.me\\templates\\assets\\7927269f-331e-4379-990d-4892553c357b\\2854a48d-0d57-4461-952f-e5fc5b092c32.png",
+    "sourceSha256": "42e12cd94e6e9d3a019621a460369b622fb84ab38fd6fce10cd44a0e3204cd75"
+  },
+  {
+    "sourceKey": "templates/assets/8b8e5edb-b83d-4ef5-b7e7-00053db0f4fd/2b517682-acf8-4dbc-b2a5-f0f90647bee1",
+    "replacementKey": "templates/assets/8b8e5edb-b83d-4ef5-b7e7-00053db0f4fd/e32ec92a-ed2b-45ee-9b4f-67a48f742571",
+    "url": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/8b8e5edb-b83d-4ef5-b7e7-00053db0f4fd/e32ec92a-ed2b-45ee-9b4f-67a48f742571.jpg",
+    "size": [
+      1200,
+      800
+    ],
+    "kind": "same-template existing album photo fallback; deleted Photo5 original was not recoverable",
+    "reference": "THIEP_CUOI_ONL\\frontend\\public\\legacy\\cinelove\\_external\\assets.cinelove.me\\templates\\assets\\8b8e5edb-b83d-4ef5-b7e7-00053db0f4fd\\e32ec92a-ed2b-45ee-9b4f-67a48f742571.jpg",
+    "sourceSha256": "317a9ddccb6f637f0d362b730e7fe08b7e07d37bf491a43038f27fbbd9385f2b"
+  }
+]

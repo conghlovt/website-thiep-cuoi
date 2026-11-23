@@ -1,0 +1,12 @@
+{
+  "elapsed": "7.58",
+  "totalRuns": 13296,
+  "totalViolations": 52523,
+  "violationBreakdown": {
+    "NO_HORIZONTAL_OVERFLOW": 8417,
+    "NO_INDEPENDENT_TEXT_OVERLAP": 41388,
+    "GROOM_BRIDE_AMPERSAND_SEPARATION": 0,
+    "FAMILY_COLUMNS_ALIGNMENT": 0,
+    "NO_UNNATURAL_WORD_BREAK": 0
+  }
+}

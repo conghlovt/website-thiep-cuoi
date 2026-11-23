@@ -1,0 +1,37 @@
+{
+  "results": [
+    {
+      "width": 1280,
+      "seeds": 4,
+      "added": 1,
+      "emptyDisabled": true,
+      "inputAsText": true,
+      "retainedOnReopen": true,
+      "isolatedTemplate": true,
+      "escape": true,
+      "bounds": {
+        "left": 211.5,
+        "right": 490.5,
+        "top": 248.25,
+        "bottom": 618
+      }
+    },
+    {
+      "width": 390,
+      "seeds": 4,
+      "added": 1,
+      "emptyDisabled": true,
+      "inputAsText": true,
+      "retainedOnReopen": true,
+      "isolatedTemplate": true,
+      "escape": true,
+      "bounds": {
+        "left": 61.5,
+        "right": 313.5,
+        "top": 71.25,
+        "bottom": 291
+      }
+    }
+  ],
+  "videoDemoShared": true
+}

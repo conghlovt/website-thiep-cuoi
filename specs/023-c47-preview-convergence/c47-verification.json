@@ -1,0 +1,157 @@
+{
+  "results": [
+    {
+      "mode": "video-demo",
+      "width": 390,
+      "toolbarHidden": true,
+      "v2Count": 3,
+      "layoutAudit": {
+        "van": {
+          "id": "OqH_eITLxf",
+          "text": "Vân",
+          "left": 247,
+          "right": 328,
+          "rootWidth": 318,
+          "overflowRight": 10,
+          "overflowLeft": -247
+        },
+        "invitation": {
+          "id": "_hJy-aBPLo",
+          "text": "INVITATION",
+          "left": 39,
+          "right": 289,
+          "rootWidth": 318,
+          "overflowRight": -29,
+          "overflowLeft": -39
+        },
+        "couple": {
+          "id": "FjkY1Loh-Z",
+          "text": "Vinh Quang - Thúy Vân",
+          "left": 7,
+          "right": 312,
+          "rootWidth": 318,
+          "overflowRight": -6,
+          "overflowLeft": -7
+        },
+        "calendarPresent": true,
+        "materialShapesOk": true,
+        "maps": [
+          {
+            "id": "4WfRT_ygLS",
+            "present": true,
+            "href": "https://maps.app.goo.gl/H1n5MSVkp4jw93Vm8",
+            "text": "Xem chỉ đường",
+            "visible": true
+          },
+          {
+            "id": "ffhTLj2vsA",
+            "present": true,
+            "href": "https://maps.app.goo.gl/x2RYUUMUsnQXDqKE8",
+            "text": "Xem chỉ đường",
+            "visible": true
+          },
+          {
+            "id": "8A6z2O4ZXB",
+            "present": true,
+            "href": "https://maps.app.goo.gl/H1n5MSVkp4jw93Vm8",
+            "text": "Chỉ  đường",
+            "visible": true
+          },
+          {
+            "id": "oubOrReWeS",
+            "present": true,
+            "href": "https://maps.app.goo.gl/6HQefBKP83vFZc8HA",
+            "text": "Chỉ  đường",
+            "visible": true
+          }
+        ]
+      },
+      "rsvpOk": true
+    },
+    {
+      "mode": "video-demo",
+      "width": 1280,
+      "toolbarHidden": true,
+      "v2Count": 3,
+      "layoutAudit": {
+        "van": {
+          "id": "OqH_eITLxf",
+          "text": "Vân",
+          "left": 324,
+          "right": 429,
+          "rootWidth": 417,
+          "overflowRight": 12,
+          "overflowLeft": -324
+        },
+        "invitation": {
+          "id": "_hJy-aBPLo",
+          "text": "INVITATION",
+          "left": 51,
+          "right": 379,
+          "rootWidth": 417,
+          "overflowRight": -38,
+          "overflowLeft": -51
+        },
+        "couple": {
+          "id": "FjkY1Loh-Z",
+          "text": "Vinh Quang - Thúy Vân",
+          "left": 9,
+          "right": 410,
+          "rootWidth": 417,
+          "overflowRight": -7,
+          "overflowLeft": -9
+        },
+        "calendarPresent": true,
+        "materialShapesOk": true,
+        "maps": [
+          {
+            "id": "4WfRT_ygLS",
+            "present": true,
+            "href": "https://maps.app.goo.gl/H1n5MSVkp4jw93Vm8",
+            "text": "Xem chỉ đường",
+            "visible": true
+          },
+          {
+            "id": "ffhTLj2vsA",
+            "present": true,
+            "href": "https://maps.app.goo.gl/x2RYUUMUsnQXDqKE8",
+            "text": "Xem chỉ đường",
+            "visible": true
+          },
+          {
+            "id": "8A6z2O4ZXB",
+            "present": true,
+            "href": "https://maps.app.goo.gl/H1n5MSVkp4jw93Vm8",
+            "text": "Chỉ  đường",
+            "visible": true
+          },
+          {
+            "id": "oubOrReWeS",
+            "present": true,
+            "href": "https://maps.app.goo.gl/6HQefBKP83vFZc8HA",
+            "text": "Chỉ  đường",
+            "visible": true
+          }
+        ]
+      },
+      "rsvpOk": true
+    },
+    {
+      "mode": "detail-modal",
+      "width": 390,
+      "legacyVisible": false,
+      "eyeButtons": 0,
+      "qrOk": true,
+      "scrollTop": 24
+    },
+    {
+      "mode": "detail-modal",
+      "width": 1280,
+      "legacyVisible": false,
+      "eyeButtons": 0,
+      "qrOk": true,
+      "scrollTop": 25
+    }
+  ],
+  "writes": []
+}

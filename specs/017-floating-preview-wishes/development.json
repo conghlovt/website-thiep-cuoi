@@ -1,0 +1,63 @@
+{
+  "results": [
+    {
+      "width": 1280,
+      "initialTop": 651,
+      "shiftedTop": 626,
+      "stack": {
+        "count": 3,
+        "left": 211.5,
+        "right": 446.5,
+        "top": 539.671875,
+        "bottom": 673,
+        "color": "rgb(86, 55, 71)",
+        "background": "rgba(0, 0, 0, 0)",
+        "previewHeight": 538,
+        "previewBottom": 719,
+        "pointerEvents": "none",
+        "animation": "preview-wish-arrive"
+      },
+      "glass": {
+        "backdrop": "blur(20px) saturate(1.65)",
+        "background": "linear-gradient(140deg, rgba(255, 255, 255, 0.83), rgba(255, 229, 238, 0.66) 55%, rgba(240, 232, 255, 0.72))",
+        "border": "rgba(255, 255, 255, 0.75)"
+      },
+      "seedCount": 24,
+      "legacyAdditionPreserved": true,
+      "hideShow": true,
+      "composerDemoBlocked": true,
+      "reducedMotionStatic": true,
+      "closeStopped": true
+    },
+    {
+      "width": 390,
+      "initialTop": 324,
+      "shiftedTop": 299,
+      "stack": {
+        "count": 3,
+        "left": 61.5,
+        "right": 269.5,
+        "top": 279.34375,
+        "bottom": 346,
+        "color": "rgb(86, 55, 71)",
+        "background": "rgba(0, 0, 0, 0)",
+        "previewHeight": 338,
+        "previewBottom": 392,
+        "pointerEvents": "none",
+        "animation": "preview-wish-arrive"
+      },
+      "glass": {
+        "backdrop": "blur(20px) saturate(1.65)",
+        "background": "linear-gradient(140deg, rgba(255, 255, 255, 0.83), rgba(255, 229, 238, 0.66) 55%, rgba(240, 232, 255, 0.72))",
+        "border": "rgba(255, 255, 255, 0.75)"
+      },
+      "seedCount": 24,
+      "legacyAdditionPreserved": true,
+      "hideShow": true,
+      "composerDemoBlocked": true,
+      "reducedMotionStatic": true,
+      "closeStopped": true
+    }
+  ],
+  "writes": []
+}

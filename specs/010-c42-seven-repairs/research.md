@@ -1,0 +1,1 @@
+Evidence and decisions are summarized in plan.md. Preserve RSVP submission contracts: fix selection controls only, never falsely report successful delivery from a template preview. External map service availability cannot be controlled; address and a normal Google Maps link remain available.

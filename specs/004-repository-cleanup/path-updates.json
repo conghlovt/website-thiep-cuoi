@@ -1,0 +1,23 @@
+[
+  "tools\\investigation\\analyze_frames.py",
+  "tools\\investigation\\check_end_frame.py",
+  "tools\\investigation\\check_frame_colors.py",
+  "tools\\investigation\\check_missing_assets.py",
+  "tools\\investigation\\check_strips.py",
+  "tools\\investigation\\check_zip_structure.py",
+  "tools\\investigation\\crop_frame.py",
+  "tools\\investigation\\debug_user_view.js",
+  "tools\\investigation\\extract_video_frames.py",
+  "tools\\investigation\\make_collage.py",
+  "tools\\investigation\\restore_zip.py",
+  "tools\\investigation\\slice_frame.py",
+  "tools\\investigation\\test_browser_anim.js",
+  "tools\\investigation\\test_c42.js",
+  "tools\\investigation\\test_click_template.js",
+  "tools\\investigation\\test_editor_page.js",
+  "tools\\investigation\\test_home.js",
+  "tools\\investigation\\test_screenshot.js",
+  "tools\\investigation\\test_scroll_positions.js",
+  "tools\\investigation\\verify_all_fixed.js",
+  "tools\\investigation\\wipe_and_reextract_templates.py"
+]

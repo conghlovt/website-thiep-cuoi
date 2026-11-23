@@ -1,0 +1,78 @@
+[
+  {
+    "code": "CL-091",
+    "width": 390,
+    "height": 844,
+    "initial": {
+      "coverOpen": "false",
+      "scroll": 0,
+      "muted": true,
+      "labels": [
+        "Chỉnh sửa mẫu này",
+        "Video demo"
+      ]
+    },
+    "opened": {
+      "scroll": 59,
+      "audio": [
+        {
+          "muted": false,
+          "paused": false,
+          "src": "http://127.0.0.1:5217/legacy/cinelove/_external/assets.cinelove.me/mp3/5ec93b83-af0e-467b-8e2f-0209295fe912.mp3"
+        }
+      ],
+      "messageBubbles": 0
+    },
+    "pauseResume": true,
+    "wishForm": {
+      "draft": "Chúc hai bạn hạnh phúc",
+      "name": "Khách QA",
+      "notice": "Đây là bản demo nên không thể gửi thông tin. Vui lòng tạo thiệp để sử dụng tính năng này.",
+      "count": 24
+    },
+    "cleanup": {
+      "iframeCount": 0,
+      "mediaPaused": true,
+      "oldScroll": 0
+    },
+    "pass": true
+  },
+  {
+    "code": "CL-091",
+    "width": 1280,
+    "height": 800,
+    "initial": {
+      "coverOpen": "false",
+      "scroll": 0,
+      "muted": true,
+      "labels": [
+        "Chỉnh sửa mẫu này",
+        "Video demo"
+      ]
+    },
+    "opened": {
+      "scroll": 65,
+      "audio": [
+        {
+          "muted": false,
+          "paused": false,
+          "src": "http://127.0.0.1:5217/legacy/cinelove/_external/assets.cinelove.me/mp3/5ec93b83-af0e-467b-8e2f-0209295fe912.mp3"
+        }
+      ],
+      "messageBubbles": 0
+    },
+    "pauseResume": true,
+    "wishForm": {
+      "draft": "Chúc hai bạn hạnh phúc",
+      "name": "Khách QA",
+      "notice": "Đây là bản demo nên không thể gửi thông tin. Vui lòng tạo thiệp để sử dụng tính năng này.",
+      "count": 24
+    },
+    "cleanup": {
+      "iframeCount": 0,
+      "mediaPaused": true,
+      "oldScroll": 0
+    },
+    "pass": true
+  }
+]

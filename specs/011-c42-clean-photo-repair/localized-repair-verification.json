@@ -1,0 +1,110 @@
+[
+  {
+    "id": "55189485e5f7e2697890ca02",
+    "url": "/legacy/cinelove/repaired/55189485e5f7e2697890ca02-v2.webp",
+    "size": [
+      1280,
+      748
+    ],
+    "rectangle": [
+      528,
+      366,
+      645,
+      450
+    ],
+    "outsideRegionExact": true,
+    "editedFraction": 0.015904913101604277,
+    "sha256": "1873b0a3a02a1d3eb02cbfb80e64f9acbbf9c31a1aecb763b8dd09f394397d23",
+    "method": "localized built-in image_gen repair",
+    "generated": "reference-assets\\retouch-c42-reviewed\\generated\\55189485e5f7e2697890ca02.png"
+  },
+  {
+    "id": "ad0f143931a00abacb7a03b2",
+    "url": "/legacy/cinelove/repaired/ad0f143931a00abacb7a03b2-v2.webp",
+    "size": [
+      1280,
+      1689
+    ],
+    "rectangle": [
+      920,
+      1040,
+      1045,
+      1130
+    ],
+    "outsideRegionExact": true,
+    "editedFraction": 0.007856904973357016,
+    "sha256": "83f9c4db4689351c7ec2ddc07fd4e070815ea545729462d0ab331eb8ccee7de7",
+    "method": "localized built-in image_gen repair",
+    "generated": "reference-assets\\retouch-c42-reviewed\\generated\\ad0f143931a00abacb7a03b2.png"
+  },
+  {
+    "id": "e713bf2fe96b4c412e36b898",
+    "url": "/legacy/cinelove/repaired/e713bf2fe96b4c412e36b898-v2.webp",
+    "size": [
+      1000,
+      1000
+    ],
+    "rectangle": [
+      210,
+      78,
+      270,
+      145
+    ],
+    "outsideRegionExact": true,
+    "editedFraction": 0.007644,
+    "sha256": "289752b95ebedf1048b5505c3f29dab0ff80aebd1651d28d923599268ba9079e",
+    "method": "localized built-in image_gen repair",
+    "generated": "reference-assets\\retouch-c42-reviewed\\generated\\e713bf2fe96b4c412e36b898.png"
+  },
+  {
+    "id": "ec727ae6766cb8962c99adec",
+    "url": "/legacy/cinelove/repaired/ec727ae6766cb8962c99adec-v2.webp",
+    "size": [
+      1024,
+      1024
+    ],
+    "rectangle": [
+      190,
+      75,
+      385,
+      185
+    ],
+    "outsideRegionExact": true,
+    "editedFraction": 0.027986526489257812,
+    "sha256": "f729c537a3e5f474dce5c905ade0f781f6f95f77f1090e49f2f8d2c70aa2e050",
+    "method": "localized built-in image_gen repair",
+    "generated": "reference-assets\\retouch-c42-reviewed\\generated\\ec727ae6766cb8962c99adec.png"
+  },
+  {
+    "id": "a54218b161ebbea382506e13",
+    "url": "/legacy/cinelove/repaired/a54218b161ebbea382506e13-v2.webp",
+    "size": [
+      1280,
+      692
+    ],
+    "rectangle": [
+      632,
+      300,
+      710,
+      377
+    ],
+    "outsideRegionExact": true,
+    "editedFraction": 0.011630690028901734,
+    "sha256": "a614b1ca958e0479b2edd37b7003d99c23e0245b8b5abb01b9a673786cfc2355",
+    "method": "registered clean pixels from same photograph",
+    "donor": "THIEP_CUOI_ONL\\frontend\\public\\legacy\\cinelove\\inpainted\\cf9a57e86329b9226fa19daa.webp",
+    "inliers": 820,
+    "matrix": [
+      [
+        0.9999855135891702,
+        2.5486189269761806e-05,
+        0.0023322847965898024
+      ],
+      [
+        -2.5486189269761806e-05,
+        0.9999855135891702,
+        -115.96162511040954
+      ]
+    ]
+  }
+]

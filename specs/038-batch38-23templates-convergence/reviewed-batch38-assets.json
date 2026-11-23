@@ -1,0 +1,47 @@
+[
+  {
+    "sourceKey": "templates/assets/eb329222-234b-4c96-88c6-d92b5cbb1ded/feae69a1-5502-4bf9-a707-d78ae8d74261",
+    "sourceSha256": "052cda6f26fd3439e9973b16ba6d8267f3200d22aba951666f0c7ce63e061cae",
+    "sourcePath": "/legacy/cinelove/restored/eb329222-234b-4c96-88c6-d92b5cbb1ded/feae69a1-5502-4bf9-a707-d78ae8d74261.jpg",
+    "url": "/legacy/cinelove/repaired/cl139-feae69a1-b38.webp",
+    "outputSha256": "da8d4b3792cfeafbd94eb6283dfc46f1bdc0a5c682649add7417175e0ed0b4bd",
+    "review": "accepted",
+    "method": "Clean-donor ECC affine composite from long_thumbnail/eb329222-234b-4c96-88c6-d92b5cbb1ded_1793354511.webp across 3 watermark ribbons with ring-median brightness/color offset and soft feathering; original faces, studio badge, and all pixels outside ribbons unchanged."
+  },
+  {
+    "sourceKey": "templates/assets/4951a289-498d-4144-a1d9-5f2bdbdbcaac/930b2966-2194-444b-b340-c307e367d995",
+    "sourceSha256": "052cda6f26fd3439e9973b16ba6d8267f3200d22aba951666f0c7ce63e061cae",
+    "sourcePath": "/legacy/cinelove/restored/4951a289-498d-4144-a1d9-5f2bdbdbcaac/930b2966-2194-444b-b340-c307e367d995.jpg",
+    "url": "/legacy/cinelove/repaired/cl149-930b2966-b38.webp",
+    "outputSha256": "da8d4b3792cfeafbd94eb6283dfc46f1bdc0a5c682649add7417175e0ed0b4bd",
+    "review": "accepted",
+    "method": "Byte-identical source photograph to CL-139 feae69a1; repaired identically with ECC affine donor composite and soft-feathered ribbons."
+  },
+  {
+    "sourceKey": "templates/assets/6d72ecbd-42f7-4801-adf8-747987d0eb51/220dd505-6695-4bbb-bf7b-247e8e6da700",
+    "sourceSha256": "351e91be452334b2940a39ae0e827bce07e95425cde0cdd7c0a6a1beda199ca3",
+    "sourcePath": "/legacy/cinelove/restored/6d72ecbd-42f7-4801-adf8-747987d0eb51/220dd505-6695-4bbb-bf7b-247e8e6da700.jpg",
+    "url": "/legacy/cinelove/repaired/cl140-220dd505-b38.webp",
+    "outputSha256": "489d764737595bd48a24dba476589988e2d2da03b64e35b74bd7eba420bf14cc",
+    "review": "accepted",
+    "method": "Clean-donor ECC affine composite from long_thumbnail/6d72ecbd-42f7-4801-adf8-747987d0eb51_1793354512.webp with segmented brightness matching on veil vs grass and bride face preserved completely untouched."
+  },
+  {
+    "sourceKey": "templates/assets/8cd20e13-7a07-486f-95e6-8e95d6a4a8f0/17bb9b50-da6a-4f28-91b8-8b421005e0fe",
+    "sourceSha256": "9d6f8460ed1f0fcaa66a1157715a50839160ededed168b6a0629beaab1e4f094",
+    "sourcePath": "/legacy/cinelove/restored/8cd20e13-7a07-486f-95e6-8e95d6a4a8f0/17bb9b50-da6a-4f28-91b8-8b421005e0fe.jpg",
+    "url": "/legacy/cinelove/repaired/cl151-17bb9b50-b38.webp",
+    "outputSha256": "5ea69573080b4a83aeb0ca86b572ded11497494df3dfc1220646c7a0fb7f494e",
+    "review": "accepted",
+    "method": "Hybrid clean-donor ECC composite on bodice/collarbone mark plus Telea inpainting on plain grey backdrop (stem-guarded) and blurry tulle skirt fold; couple faces, bouquet, and lace details preserved."
+  },
+  {
+    "sourceKey": "templates/assets/8bc8a819-0aa8-4113-b847-f807fb78f832/b6f16105-4f12-4b60-8874-1e112fa48e66",
+    "sourceSha256": "bbdcd35cf1802a4f44316e539a1af28b3171fbe5d1ddd49b9fea1faeb3ddc7e0",
+    "sourcePath": "/legacy/cinelove/restored/8bc8a819-0aa8-4113-b847-f807fb78f832/b6f16105-4f12-4b60-8874-1e112fa48e66.jpg",
+    "url": "/legacy/cinelove/repaired/cl137-b6f16105-b38.webp",
+    "outputSha256": "d21ea9284c4c27e945ad65a05e2cb3c26b3daae73c6a4bdc8af3cf791c5852f0",
+    "review": "accepted",
+    "method": "Clean-donor ECC composite from long_thumbnail/8bc8a819-0aa8-4113-b847-f807fb78f832_1793354513.webp across upper sky/trees, suit jacket, and skirt; replaces incomplete earlier inpaint."
+  }
+]

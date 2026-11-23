@@ -1,0 +1,73 @@
+[
+  {
+    "sourceKey": "templates/assets/b96f1d53-397c-4ab5-b015-729bd34150d9/c81c2c8e-5358-4e0d-87b0-6a588f3502f7",
+    "sourceSha256": "a4b2d9c6a525fd4b0e9a26042615738403bd11dcb635e2505b29b42b2d41037b",
+    "url": "/legacy/cinelove/repaired/cl94-dark-portrait-b36.png",
+    "outputSha256": "d69fe5bd6b12971b58669437ae9a7e1771f31f33b8b3c493c5c8967a9e2479d3",
+    "review": "accepted",
+    "method": "Built-in imagegen local watermark reconstruction, composited only within [500,660,695,729] using System.Drawing; original decoded pixels unchanged outside patch.",
+    "prompt": "Remove only diagonal cinelove.me remnant at bottom edge; reconstruct dark suit/background, preserve photograph, faces, crop and all other content.",
+    "generatedSource": "C:/Users/ChienCong/.codex/generated_images/01a1f7ec-efa5-7312-b2dc-f9f4a4fcd5c0/exec-9a80b3f3-4e1b-49fe-8fc3-a1d204386319.png"
+  },
+  {
+    "sourceKey": "templates/assets/b96f1d53-397c-4ab5-b015-729bd34150d9/d55a2c5c-6a37-41c2-9ac4-a98463df02fc",
+    "sourceSha256": "63cb302772719427d7a2e5ff1b0a18380809eec47dd7f27f17a1fda89dd4a3f3",
+    "url": "/legacy/cinelove/repaired/cl94-window-portrait-b36.png",
+    "outputSha256": "9c1ba116c0951ac9c21adc2615d8e075e84507cf60cc5d3b0c300da8457499c1",
+    "review": "accepted",
+    "method": "Built-in imagegen local reconstruction; System.Drawing composite with 25px smoothstep feather inside [200,35,535,255]. Faces and all pixels outside patch preserved.",
+    "prompt": "Remove only diagonal cinelove.me text on upper-left wall/window; reconstruct grayscale wall grain and grille, preserve photograph and faces.",
+    "generatedSource": "C:/Users/ChienCong/.codex/generated_images/01a1f7ec-efa5-7312-b2dc-f9f4a4fcd5c0/exec-53b69dc8-f4ac-4999-988d-cd2352807989.png"
+  },
+  {
+    "sourceKey": "templates/assets/b8c73ecd-5728-4ba2-8e44-45fd8ce2c05a/83568ee9-3fcf-46d2-9b8f-6b63d221b421",
+    "sourceSha256": "c97c83068d73e41e0e74f5ae25c6a427b97af9c2aa5a62c6a5a17bcadde0cf82",
+    "url": "/legacy/cinelove/repaired/cl86-cutout-b36.png",
+    "outputSha256": "14352093627eeccbb7ba9ce195f8ccbd26edcd92a0c8790df8f7528c1d34bab8",
+    "review": "accepted",
+    "method": "Imagegen fabric reconstruction composited with feathered local masks using publish-cl86-retouch.ps1. Original alpha and decoded pixels outside two patch rectangles verified identical.",
+    "prompt": "Remove only two diagonal cinelove.me remnants on coat and skirt; preserve faces, crop, white sticker outline and original photographer mark.",
+    "generatedSource": "C:/Users/ChienCong/.codex/generated_images/01a1f7ec-efa5-7312-b2dc-f9f4a4fcd5c0/exec-4bbca98d-571c-43eb-9e0a-d81d819e0113.png"
+  },
+  {
+    "sourceKey": "templates/assets/7203ce7c-fd20-45eb-8186-438003e48854/4f0acf47-924d-4d9f-ab6d-2889e46588f3",
+    "sourceSha256": "b1c3ca8d34a2e628fb50069fbdf0e6f8524cc67f8cddf2afd7ad99f968bc23ef",
+    "url": "/legacy/cinelove/repaired/cl123-tea-portrait-b36.png",
+    "outputSha256": "b9f32073eb3080bb9420e46f4432c42da457d488357d9dd54de4e7eb8c422072",
+    "review": "accepted",
+    "method": "Imagegen local reconstruction with three diagonal feather masks, publish-cl123-retouch.ps1. Decoded pixels outside three bounded rectangles verified identical; faces untouched.",
+    "prompt": "Remove only three cinelove.me strings; reconstruct brown wall and silk locally; preserve faces, crop, photographer logo and outside pixels.",
+    "generatedSource": "C:/Users/ChienCong/.codex/generated_images/01a1f7ec-efa5-7312-b2dc-f9f4a4fcd5c0/exec-fb54c930-38d7-4810-9df7-1ecf7810cef7.png"
+  },
+  {
+    "sourceKey": "templates/assets/a2e87f72-a7c0-4605-bd28-bf5c17da9841/e999abf8-d841-485b-8c41-87decf6e29fc",
+    "sourceSha256": "09ff8c054cdbeebbafa6cc0925262c00b4ab87e88718dc70f36a9fa9c4f4c8c3",
+    "url": "/legacy/cinelove/repaired/cl65-hair-b36.png",
+    "outputSha256": "c16e3f6495fbb95304b3aa32f4ade964662b1615965f96decd449b448f471472",
+    "review": "accepted",
+    "method": "Imagegen repair of residual cin on hair. 10px feather mask [240,190,350,275] composited onto existing reviewed inpainted image; all outside decoded pixels verified unchanged.",
+    "baseUrl": "/legacy/cinelove/inpainted/09ff8c054cdbeebbafa6cc09.webp",
+    "baseSha256": "e64f075b43e87fc472fb496a2cb851345e1a6e822e3e7648f119d8c17a0736a3",
+    "prompt": "Remove only cin remnant on dark curly hair; preserve faces and all other photo content.",
+    "generatedSource": "C:/Users/ChienCong/.codex/generated_images/01a1f7ec-efa5-7312-b2dc-f9f4a4fcd5c0/exec-5e0d2307-1057-4a35-a897-040a2889cf3b.png"
+  },
+  {
+    "sourceKey": "templates/assets/3243fbe2-758c-4d22-95bd-a9ce5fd16285/afa9dd49-7308-4fb2-8a67-43c9fa6673db",
+    "sourceSha256": "05e6cf8084d89bc466ff2b0b103b45b46b381a6dfdb37f830a5e4a9de87d9bb3",
+    "url": "/legacy/cinelove/repaired/cl77-backdrop-followup.png",
+    "outputSha256": "b1b57c6f4678ae4cbe7a7cc0c255a786b8acc798499ffaf7524f1f94463b9030",
+    "review": "accepted",
+    "method": "Built-in imagegen local background reconstruction composited only within [225,185,295,270] with 15px feather. Decoded pixels outside patch verified identical to current published photo.",
+    "prompt": "Remove only the remnant letter c on beige background, preserve faces and all other image regions.",
+    "generatedSource": "C:/Users/ChienCong/.codex/generated_images/01a1f7ec-efa5-7312-b2dc-f9f4a4fcd5c0/exec-6156c584-51eb-47eb-8002-12acd805e3b1.png"
+  },
+  {
+    "sourceKey": "templates/assets/3243fbe2-758c-4d22-95bd-a9ce5fd16285/801d8705-7056-409a-a982-8f80b6c44b3b",
+    "sourceSha256": "e84323589faf9db4b7152fc2a1e729b04974a481fd091d074aa453f6533ceaaa",
+    "url": "/legacy/cinelove/repaired/cl77-skirt-followup.png",
+    "outputSha256": "88cf7f4bc9f1b2ec53917f7955c6cc70a47e2b952af3f0e167bfdf87d36fe320",
+    "review": "accepted",
+    "method": "Publish existing local skirt repair on its matching source photo. PIL diff verified exact original dimensions 1280x1920 and identical decoded pixels outside [467,1662,518,1718]; faces and crop unchanged.",
+    "prompt": "Remove CineLove watermark remnants on the bridal skirt while preserving faces and composition."
+  }
+]

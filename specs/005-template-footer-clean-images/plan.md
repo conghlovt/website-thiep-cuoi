@@ -1,0 +1,6 @@
+# Plan
+Stack unchanged: React/TypeScript/Vite and existing Chrome CDP harness. Fix playback end boundary, add focused footer regression. Audit source image URLs and archived/local candidates. Detect actual CineLove watermark text before retouching; use image_gen for edits, preserving original assets. Store cleaned images in public/legacy/cinelove/cleaned with source metadata. Use one shared URL resolver for HTML preparation, DOM runtime and catalog, preserve crop geometry using code-native SVG views when required. Validate build, typography/animation regression, footer visibility and replacement URL behavior.
+
+Constitution is a placeholder; no invented governance gates. Scope is the existing template renderer and assets, no API/schema changes. Missing originals are a blocking input for those individual images, not permission to synthesize unrelated photos.
+
+Authorized local method: LaMa TorchScript on CUDA. RapidOCR detects full/slanted partial domains; recognition validates missing regular stamp positions. Original RGBA pixels outside the union mask are copied unchanged and independently verified after lossless encoding. Residual OCR gates publication; only verified replacements supersede earlier image_gen variants. Runtime maps cover all same-hash variants and preserve native crop coordinates.

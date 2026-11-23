@@ -1,0 +1,2 @@
+﻿# Plan
+Extract the existing four named demo wishes into a shared typed fixture and session-scoped hook. Use the hook in the full-screen feed and a new compact preview overlay with message icon/count, expandable list, composer and close control. Isolate drafts per template and unmount the overlay with the preview. Verify seeded messages, send/empty/text safety, per-template isolation/session retention, responsive panel, two actions and preview regression; build/lint and stop owned servers.

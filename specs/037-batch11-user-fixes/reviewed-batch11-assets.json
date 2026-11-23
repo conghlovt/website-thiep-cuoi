@@ -1,0 +1,65 @@
+[
+  {
+    "sourceKey": "templates/assets/e896f657-92f2-49d5-be54-f96c93dd55aa/479243ae-6e3a-423b-a9e1-1db9016e9065",
+    "sourceSha256": "e70aa9966200e47b51789be53d6e465373b783fbdf05eb890591d5079149d58e",
+    "sourcePath": "/legacy/cinelove/restored/e896f657-92f2-49d5-be54-f96c93dd55aa/479243ae-6e3a-423b-a9e1-1db9016e9065.jpg",
+    "url": "/legacy/cinelove/repaired/cl62-479243ae-b37.webp",
+    "outputSha256": "24418840bfe999882309ccf90727da2059ab6aa2f0eaf3c4f58e64f64e4207de",
+    "review": "accepted",
+    "method": "Image-generator local watermark removal (Mimosa & photographer mark preserved outside watermark)."
+  },
+  {
+    "sourceKey": "templates/assets/e896f657-92f2-49d5-be54-f96c93dd55aa/fc057538-eb59-46a4-aeba-5d89261f3687",
+    "sourceSha256": "04d40be1120aea1d647aaa439a74e9bba5b9f1fa5c7842c3a9346a7f8acd3cc9",
+    "sourcePath": "/legacy/cinelove/restored/e896f657-92f2-49d5-be54-f96c93dd55aa/fc057538-eb59-46a4-aeba-5d89261f3687.jpg",
+    "url": "/legacy/cinelove/repaired/cl62-fc057538-b37.webp",
+    "outputSha256": "70c450adb54c00c5500beb12cc288110d5b43c9556291f59d9eaea7ca51c7690",
+    "review": "accepted",
+    "method": "Image-generator local watermark removal across dark suit & veil."
+  },
+  {
+    "sourceKey": "templates/assets/e896f657-92f2-49d5-be54-f96c93dd55aa/e370cc22-04f3-40c3-8492-85da48a58aec",
+    "sourceSha256": "5f6a662d16da096764f22d001aa02b452532a88b4f05e5d9f61be36c953e46a0",
+    "sourcePath": "/legacy/cinelove/restored/e896f657-92f2-49d5-be54-f96c93dd55aa/e370cc22-04f3-40c3-8492-85da48a58aec.jpg",
+    "url": "/legacy/cinelove/repaired/cl62-e370cc22-b37.webp",
+    "outputSha256": "c1d83d3e764d86c6bae977276d1ad4c24252d2b27166c18b1e17d5d49131ef01",
+    "review": "accepted",
+    "method": "Image-generator local watermark removal preserving couple faces & crops."
+  },
+  {
+    "sourceKey": "templates/assets/e896f657-92f2-49d5-be54-f96c93dd55aa/3cbc3aac-e035-4793-bde3-0a30e4473b24",
+    "sourceSha256": "46858c637e0d972d055138a2fb30005edd3d631114813809fe1c7943561fbcc0",
+    "sourcePath": "/legacy/cinelove/restored/e896f657-92f2-49d5-be54-f96c93dd55aa/3cbc3aac-e035-4793-bde3-0a30e4473b24.jpg",
+    "url": "/legacy/cinelove/repaired/cl62-3cbc3aac-b37.webp",
+    "outputSha256": "fecace37c4605ce43421e97d3df701b623e4c9abb72151bafdbe8d912df81b05",
+    "review": "accepted",
+    "method": "Image-generator cleanup of residual e mark over previous inpainted output."
+  },
+  {
+    "sourceKey": "templates/assets/e896f657-92f2-49d5-be54-f96c93dd55aa/df14d1ce-3d7f-40dc-bf5f-265e1af5d104",
+    "sourceSha256": "504524acb4d1031ed6b7fa3a045cc5d3268a57167de044afd429879629c54d78",
+    "sourcePath": "/legacy/cinelove/restored/e896f657-92f2-49d5-be54-f96c93dd55aa/df14d1ce-3d7f-40dc-bf5f-265e1af5d104.jpg",
+    "url": "/legacy/cinelove/repaired/cl62-df14d1ce-b37.webp",
+    "outputSha256": "a72ab5127f25865f4497d3f2f4cad50d51c1a0324ae25e99f5a5d95a17490cba",
+    "review": "accepted",
+    "method": "Subpixel ECC-aligned local watermark mask splicing from clean unwatermarked long_thumbnail segment (0 diff outside 6 stamp masks)."
+  },
+  {
+    "sourceKey": "templates/assets/02a62f45-0247-4141-aa01-ee2632f45da3/50599d6d-cdd7-4c96-b916-7f3667270749",
+    "sourceSha256": "ad80e53ebbdfe2ef86826013bc6d46001655c0923c9299d4adfeaeaf28094b90",
+    "sourcePath": "/legacy/cinelove/restored/02a62f45-0247-4141-aa01-ee2632f45da3/50599d6d-cdd7-4c96-b916-7f3667270749.jpg",
+    "url": "/legacy/cinelove/repaired/cl70-50599d6d-b37.jpg",
+    "outputSha256": "1c14075f4c57596bee17cff5314cfc009b81e33e91a6f7442052c68e3ae80de4",
+    "review": "accepted",
+    "method": "Moved existing visually verified clean retouch out of immutable restored/ into repaired/ and restored immutable original bytes from reference-assets/."
+  },
+  {
+    "sourceKey": "templates/assets/9457be2d-7b5a-47d5-a9cb-0614576116c1/53db5208-cb8a-45a0-87e9-78eb0092ec37",
+    "sourceSha256": "de45e8b23cd51848688468d34c100718f0ebea79dd5580be231aa9d71cc4e1c9",
+    "sourcePath": "/legacy/cinelove/restored/9457be2d-7b5a-47d5-a9cb-0614576116c1/53db5208-cb8a-45a0-87e9-78eb0092ec37.jpeg",
+    "url": "/legacy/cinelove/repaired/cl25-53db5208-b37.jpeg",
+    "outputSha256": "3ff79d29f28e41fea333d19a2185dcd14f40a18695526a700581e0321fb320da",
+    "review": "accepted",
+    "method": "Moved existing visually verified clean retouch out of immutable restored/ into repaired/ and restored immutable original bytes from reference-assets/."
+  }
+]

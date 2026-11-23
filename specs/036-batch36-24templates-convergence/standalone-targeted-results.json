@@ -1,0 +1,92 @@
+[
+  {
+    "code": "CL-105",
+    "width": 390,
+    "height": 844,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": "2026-11-28",
+          "heading": "112026",
+          "heart": "28",
+          "aria": "Lịch tháng 11 năm 2026, ngày cưới 28"
+        }
+      ],
+      "map": [
+        {
+          "text": "Trung Tâm Tiệc Cưới Grand Palace 48 Lê Văn Lương, Hà Nội ↗",
+          "href": "https://www.google.com/maps/search/?api=1&query=Trung%20T%C3%A2m%20Ti%E1%BB%87c%20C%C6%B0%E1%BB%9Bi%20Grand%20Palace%2048%20L%C3%AA%20V%C4%83n%20L%C6%B0%C6%A1ng%2C%20H%C3%A0%20N%E1%BB%99i"
+        }
+      ],
+      "welcome": null,
+      "portraitCountdownGap": null
+    },
+    "poemGeometry": {
+      "overlappingPhotos": [],
+      "nextGap": 17.09375
+    },
+    "timelineMapGap": 118.203125,
+    "countdowns": [
+      {
+        "id": "X_v_okRY6B",
+        "values": [
+          7,
+          21,
+          40,
+          11
+        ],
+        "actual": 682811,
+        "expected": 682811
+      }
+    ],
+    "dirtyPreserved": true,
+    "pass": true
+  },
+  {
+    "code": "CL-105",
+    "width": 1280,
+    "height": 800,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": "2026-11-28",
+          "heading": "112026",
+          "heart": "28",
+          "aria": "Lịch tháng 11 năm 2026, ngày cưới 28"
+        }
+      ],
+      "map": [
+        {
+          "text": "Trung Tâm Tiệc Cưới Grand Palace 48 Lê Văn Lương, Hà Nội ↗",
+          "href": "https://www.google.com/maps/search/?api=1&query=Trung%20T%C3%A2m%20Ti%E1%BB%87c%20C%C6%B0%E1%BB%9Bi%20Grand%20Palace%2048%20L%C3%AA%20V%C4%83n%20L%C6%B0%C6%A1ng%2C%20H%C3%A0%20N%E1%BB%99i"
+        }
+      ],
+      "welcome": null,
+      "portraitCountdownGap": null
+    },
+    "poemGeometry": {
+      "overlappingPhotos": [],
+      "nextGap": 22.03125
+    },
+    "timelineMapGap": 152.09375,
+    "countdowns": [
+      {
+        "id": "X_v_okRY6B",
+        "values": [
+          7,
+          21,
+          40,
+          10
+        ],
+        "actual": 682810,
+        "expected": 682810
+      }
+    ],
+    "dirtyPreserved": true,
+    "pass": true
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-17",
+  "confirmedDuplicateTemplates": [],
+  "removedTemplateIds": [],
+  "retainedCollections": {"CINELOVE": 188, "CHUNGDOI": 89},
+  "sharedCoverReview": {
+    "templates": ["cl-thiep-cuoi-52", "cl-thiep-cuoi-53"],
+    "decision": "retain both",
+    "reason": "Identical preview pixels, but different node counts (82/93), layout, text, photo counts, canvas and envelope/gallery components."
+  },
+  "crossSourceReview": {
+    "pairsCompared": 16732,
+    "nearPreviewCandidates": 9,
+    "closestPairsVisuallyReviewed": 12,
+    "decision": "No confirmed duplicate template; do not delete on cover similarity alone."
+  }
+}

@@ -1,0 +1,1 @@
+Start FE on owned port5174. Run the focused C42 seven-repair browser test, existing typography/footer/general/C63 checks, verify-clean-images.mjs and verify-source-configs.mjs. Build/lint in frontend. Use scoped originals policy when regenerating manifests; do not rerun AI inpainting.

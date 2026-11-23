@@ -1,0 +1,253 @@
+{
+  "cl028Desktop": {
+    "src": "/legacy/cinelove/inpainted/b208f443625cae6c533eb6b8.webp",
+    "complete": true,
+    "nw": 1070,
+    "nh": 713
+  },
+  "cl028Mobile": {
+    "src": "/legacy/cinelove/inpainted/b208f443625cae6c533eb6b8.webp",
+    "complete": true,
+    "nw": 1070,
+    "nh": 713
+  },
+  "CL-110": {
+    "before": {
+      "bgImgLocal": true,
+      "emblemText": "Thiệp Mời CướiSave The DateChạm để mở thiệp",
+      "heroBefore": [
+        {
+          "nid": "Xb7WjJTVlB",
+          "op": "0",
+          "animType": "fade-in"
+        },
+        {
+          "nid": "CSgt3WFzXM",
+          "op": "0",
+          "animType": "fade-in"
+        },
+        {
+          "nid": "zGFJ9hO5ek",
+          "op": "0",
+          "animType": "slide-right"
+        },
+        {
+          "nid": "ixOWKJxMuL",
+          "op": "0",
+          "animType": "slide-left"
+        }
+      ]
+    },
+    "during": {
+      "hasClassO": true,
+      "clCoverOpen": "true",
+      "heroDuring": [
+        {
+          "nid": "Xb7WjJTVlB",
+          "rev": true,
+          "tr": "1.5s, 1.5s",
+          "op": "0"
+        },
+        {
+          "nid": "CSgt3WFzXM",
+          "rev": true,
+          "tr": "1.5s, 1.5s",
+          "op": "0"
+        },
+        {
+          "nid": "zGFJ9hO5ek",
+          "rev": true,
+          "tr": "1.5s, 1.5s",
+          "op": "0"
+        },
+        {
+          "nid": "ixOWKJxMuL",
+          "rev": true,
+          "tr": "1.5s, 1.5s",
+          "op": "0"
+        }
+      ]
+    },
+    "after": {
+      "heroAfter": [
+        {
+          "nid": "Xb7WjJTVlB",
+          "op": "1"
+        },
+        {
+          "nid": "CSgt3WFzXM",
+          "op": "1"
+        },
+        {
+          "nid": "zGFJ9hO5ek",
+          "op": "1"
+        },
+        {
+          "nid": "ixOWKJxMuL",
+          "op": "1"
+        }
+      ]
+    }
+  },
+  "CL-060": {
+    "before": {
+      "bgImgLocal": true,
+      "emblemText": "Thiệp Mời CướiTuấn Minh & Mai LanChạm để mở thiệp",
+      "heroBefore": [
+        {
+          "nid": "FLdlfnNg0M",
+          "op": "0",
+          "animType": "slide-down"
+        },
+        {
+          "nid": "yVBwEU9zaz",
+          "op": "0",
+          "animType": "fade-in"
+        },
+        {
+          "nid": "zmjuWD2yMc",
+          "op": "0",
+          "animType": "fade-in"
+        },
+        {
+          "nid": "rI9u7gpFyx",
+          "op": "0",
+          "animType": "slide-up"
+        }
+      ]
+    },
+    "during": {
+      "hasClassO": true,
+      "clCoverOpen": "true",
+      "heroDuring": [
+        {
+          "nid": "FLdlfnNg0M",
+          "rev": true,
+          "tr": "0.85s, 0.85s",
+          "op": "0.138134"
+        },
+        {
+          "nid": "yVBwEU9zaz",
+          "rev": true,
+          "tr": "1.6s, 1.6s",
+          "op": "0.16699"
+        },
+        {
+          "nid": "zmjuWD2yMc",
+          "rev": true,
+          "tr": "1.6s, 1.6s",
+          "op": "0.16699"
+        },
+        {
+          "nid": "rI9u7gpFyx",
+          "rev": true,
+          "tr": "1.4s, 1.4s",
+          "op": "0"
+        }
+      ]
+    },
+    "after": {
+      "heroAfter": [
+        {
+          "nid": "FLdlfnNg0M",
+          "op": "1"
+        },
+        {
+          "nid": "yVBwEU9zaz",
+          "op": "1"
+        },
+        {
+          "nid": "zmjuWD2yMc",
+          "op": "1"
+        },
+        {
+          "nid": "rI9u7gpFyx",
+          "op": "0.999735"
+        }
+      ]
+    }
+  },
+  "cl008": {
+    "hiddenStubsOk": true,
+    "whiteShadows": 0,
+    "overlaps": [
+      {
+        "pair": "fM12om4JsW<->wPi7E0uqdl",
+        "xOv": 121,
+        "yOv": 0
+      },
+      {
+        "pair": "fM12om4JsW<->7jGKn-_p1O",
+        "xOv": 160,
+        "yOv": 0
+      },
+      {
+        "pair": "JdY-4pCT-H<->ZVgg6_h-XS",
+        "xOv": 162,
+        "yOv": 0
+      },
+      {
+        "pair": "JdY-4pCT-H<->lbimBsoD8x",
+        "xOv": 49,
+        "yOv": 3
+      },
+      {
+        "pair": "JdY-4pCT-H<->BnVd7H-G6S",
+        "xOv": 204,
+        "yOv": 0
+      },
+      {
+        "pair": "Dfcaigpj4c<->qrmj6sZdYG",
+        "xOv": 273,
+        "yOv": 0
+      }
+    ],
+    "tasteRightMargin": 18,
+    "bottomPolaroidH": "184px"
+  },
+  "cl023": {
+    "totalBound": 57,
+    "animatedCount": 57,
+    "unrevealedBelowStart": 39,
+    "midRevealed": 33
+  },
+  "cl011": {
+    "hasOldDirtyE28b": false,
+    "hasCleanV2E28b": true,
+    "hasCleanV35ae1": true,
+    "hasCleanV3932d": true,
+    "hasCleanV2E707": true,
+    "hasCleanV2132f": true,
+    "brokenImgs": 0
+  },
+  "failedRequests": [
+    {
+      "requestId": "C43AFE58901EBC9EA6A401BF461B9EF8",
+      "timestamp": 227222.872791,
+      "type": "Document",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    },
+    {
+      "requestId": "197765AADB62DBFD7A2A1F8561B68627",
+      "timestamp": 227236.427219,
+      "type": "Document",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    },
+    {
+      "requestId": "913D6BEF642CF92483D28A772183E6D7",
+      "timestamp": 227239.136679,
+      "type": "Document",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    },
+    {
+      "requestId": "A6507026C3FC345F00DD97180B56E93C",
+      "timestamp": 227242.335531,
+      "type": "Document",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true
+    }
+  ]
+}

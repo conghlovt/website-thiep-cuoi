@@ -1,0 +1,70 @@
+"""Verify cleanup invariants without changing application data or generated catalogs."""
+from pathlib import Path
+import hashlib
+import json
+import sys
+from urllib.parse import unquote, urlsplit
+
+ROOT = Path(__file__).resolve().parents[1]
+APP = ROOT / 'THIEP_CUOI_ONL'
+
+
+def main():
+    failures = []
+    archive_root = ROOT / 'reference-assets/archives'
+    manifest = json.loads((archive_root / 'manifest.json').read_text(encoding='utf-8'))
+    operations = json.loads((ROOT / 'specs/004-repository-cleanup/operations.json').read_text(encoding='utf-8-sig'))
+    archive_operations = {Path(op['destination']).name: op for op in operations
+                          if op['action'] == 'move' and op['destination'].startswith('reference-assets/archives/')}
+    for entry in manifest['files']:
+        source = archive_root / entry['name']
+        if not source.is_file():
+            failures.append(f'Missing original archive: {entry["name"]}')
+            continue
+        digest = hashlib.sha256()
+        with source.open('rb') as handle:
+            for chunk in iter(lambda: handle.read(1024 * 1024), b''):
+                digest.update(chunk)
+        actual = digest.hexdigest()
+        before = archive_operations.get(entry['name'], {})
+        if source.stat().st_size != entry['bytes'] or actual != entry['sha256'] or actual != before.get('sha256'):
+            failures.append(f'Archive checksum/size differs from pre-move record: {entry["name"]}')
+    expected_archives = {'1cinelove.me.zip', 'chungdoi.com.zip'} | {
+        'cinelove.me-1794389573457.' + suffix for suffix in ('zip', 'z01', 'z02', 'z03')}
+    if {entry['name'] for entry in manifest['files']} != expected_archives:
+        failures.append('Original archive manifest must contain all six canonical source files')
+    catalog = json.loads((APP / 'frontend/src/services/fullTemplateCatalog.json').read_text(encoding='utf-8'))
+    for template in catalog:
+        url = urlsplit(template['demoUrl'])
+        if url.scheme or url.netloc:
+            failures.append(f'Unexpected external demo URL: {template["id"]}')
+            continue
+        target = (APP / 'frontend/public' / unquote(url.path).lstrip('/')).resolve()
+        if not target.is_relative_to((APP / 'frontend/public').resolve()) or not target.is_file():
+            failures.append(f'Missing/invalid catalog demo: {template["id"]}')
+    if len(catalog) != 277:
+        failures.append(f'Expected277 templates, got{len(catalog)}')
+    backend_catalog = json.loads((APP / 'backend/src/main/resources/data/fullTemplateCatalog.json').read_text(encoding='utf-8'))
+    if backend_catalog != catalog:
+        failures.append('Frontend and backend catalogs differ')
+    for base in (APP / 'frontend/src', APP / 'backend/src'):
+        for source in base.rglob('*'):
+            if source.is_file() and source.suffix in ('.bak', '.old', '.tmp'):
+                failures.append(f'Source backup remains: {source.relative_to(ROOT)}')
+    for folder in ('frontend/src/app/router', 'frontend/src/features', 'backend/src/main/java/vn/thiepcuoi',
+                   'backend/src/main/resources/db/migration', 'tests/layout-qa', 'docs'):
+        if not (APP / folder).is_dir():
+            failures.append(f'Missing documented application directory: {folder}')
+    for op in operations:
+        if (ROOT / op['source']).exists():
+            failures.append(f'Old cleanup path remains: {op["source"]}')
+        if op['action'] == 'move' and not (ROOT / op['destination']).exists():
+            failures.append(f'Moved path missing: {op["destination"]}')
+    result = {'archives': len(manifest['files']), 'catalogDemos': len(catalog),
+              'catalogsEqual': backend_catalog == catalog, 'failures': failures}
+    print(json.dumps(result, indent=2))
+    return bool(failures)
+
+
+if __name__ == '__main__':
+    sys.exit(main())

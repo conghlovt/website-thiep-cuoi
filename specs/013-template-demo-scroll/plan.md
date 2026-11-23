@@ -1,0 +1,2 @@
+﻿# Plan
+Use existing listing images for ChungDoi. For CineLove lazily mount a pointer-inert iframe after a short hover intent delay; dynamically import shared source/image/reveal setup, retain closed cover, and scroll the inner root with an isolated cancellable animation loop. No global demo player or audio. Bound work by hover/focus, viewport and document visibility; retain static thumbnail fallback. Verify C42 hover movement/real content/cleanup, other cards and catalog buttons in a browser, plus production build/lint.

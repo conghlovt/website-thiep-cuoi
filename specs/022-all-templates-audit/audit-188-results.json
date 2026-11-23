@@ -1,0 +1,336 @@
+{
+  "totalCineLove": 188,
+  "passedCount": 186,
+  "issuesCount": 2,
+  "issues": [
+    {
+      "slug": "thiep-cuoi-33",
+      "errs": [
+        "inv_clip:[{\"text\":\"INVITATION\",\"textOutLeft\":true,\"textOutRight\":false,\"clipped\":false}]"
+      ],
+      "audit": {
+        "nodes": 165,
+        "hasEnv": false,
+        "coverOpen": "true",
+        "letterWords": 0,
+        "letterImgOk": true,
+        "brokenImgs": [],
+        "residualRaw": [
+          "../../../_external/assets.cinelove.me/assets/audio-6.png",
+          "../../../_external/assets.cinelove.me/assets/plugins/calen_heart_1.png",
+          "background-image:url(/legacy/cinelove/_external/assets.cinelove.me/resources/happiness/7kchz8iq0r729zjgw2xlh5.png);borde",
+          "../../../_external/assets.cinelove.me/gifts/thumb/biubiu.png"
+        ],
+        "residualRawCount": 4,
+        "mapCount": 1,
+        "missingMapLinks": 0,
+        "emptyMapQuery": 0,
+        "invBoxes": [
+          {
+            "text": "INVITATION",
+            "textOutLeft": true,
+            "textOutRight": false,
+            "clipped": false
+          }
+        ],
+        "rsvpForms": 1
+      }
+    },
+    {
+      "slug": "thiep-cuoi-84",
+      "errs": [
+        "inv_clip:[{\"text\":\"INVITATION\",\"textOutLeft\":false,\"textOutRight\":true,\"clipped\":false}]"
+      ],
+      "audit": {
+        "nodes": 111,
+        "hasEnv": false,
+        "coverOpen": "true",
+        "letterWords": 0,
+        "letterImgOk": true,
+        "brokenImgs": [],
+        "residualRaw": [
+          "../../../_external/assets.cinelove.me/assets/audio-6.png",
+          "-webkit-mask-box-image-source:url(/legacy/cinelove/_external/assets.cinelove.me/resources/cropShapes/029_grhum0ffpk.png)",
+          "../../../_external/assets.cinelove.me/assets/plugins/calen_heart_1.png",
+          "../../../_external/assets.cinelove.me/gifts/thumb/biubiu.png",
+          "../../../_external/img.cinelove.me/templates/assets/0f4c6e4f-0df5-4170-9e77-788477d2fabf/1bb30f52-9443-4922-b08f-80313c0"
+        ],
+        "residualRawCount": 5,
+        "mapCount": 1,
+        "missingMapLinks": 0,
+        "emptyMapQuery": 0,
+        "invBoxes": [
+          {
+            "text": "INVITATION",
+            "textOutLeft": false,
+            "textOutRight": true,
+            "clipped": false
+          }
+        ],
+        "rsvpForms": 1
+      }
+    }
+  ],
+  "modalResults": [
+    {
+      "id": "cl-thiep-cuoi-39",
+      "label": "c39",
+      "isChungDoi": false,
+      "qrLoaded": true,
+      "legacyToolbarVisible": false,
+      "clCoverOpen": "true",
+      "scrollTop": 22,
+      "fixedEnvModal": false,
+      "wishes": 1,
+      "hasEdit": true,
+      "hasVideo": true,
+      "letterWords": 0,
+      "hasLetterImg": true
+    },
+    {
+      "id": "cl-thiep-cuoi-41",
+      "label": "env-41",
+      "isChungDoi": false,
+      "qrLoaded": true,
+      "legacyToolbarVisible": false,
+      "clCoverOpen": "true",
+      "scrollTop": 27,
+      "fixedEnvModal": false,
+      "wishes": 1,
+      "hasEdit": true,
+      "hasVideo": true,
+      "letterWords": 0,
+      "hasLetterImg": true
+    },
+    {
+      "id": "cl-thiep-cuoi-48",
+      "label": "env-48",
+      "isChungDoi": false,
+      "qrLoaded": true,
+      "legacyToolbarVisible": false,
+      "clCoverOpen": "true",
+      "scrollTop": 20,
+      "fixedEnvModal": false,
+      "wishes": 1,
+      "hasEdit": true,
+      "hasVideo": true,
+      "letterWords": 0,
+      "hasLetterImg": true
+    },
+    {
+      "id": "cl-thiep-cuoi-53",
+      "label": "env-53",
+      "isChungDoi": false,
+      "qrLoaded": true,
+      "legacyToolbarVisible": false,
+      "clCoverOpen": "true",
+      "scrollTop": 22,
+      "fixedEnvModal": false,
+      "wishes": 1,
+      "hasEdit": true,
+      "hasVideo": true,
+      "letterWords": 0,
+      "hasLetterImg": true
+    },
+    {
+      "id": "cl-thiep-cuoi-63",
+      "label": "inv-card-63",
+      "isChungDoi": false,
+      "qrLoaded": true,
+      "legacyToolbarVisible": false,
+      "clCoverOpen": "true",
+      "scrollTop": 22,
+      "fixedEnvModal": false,
+      "wishes": 1,
+      "hasEdit": true,
+      "hasVideo": true,
+      "letterWords": 0,
+      "hasLetterImg": true
+    },
+    {
+      "id": "cl-thiep-cuoi-100",
+      "label": "inv-card-100-emptymap",
+      "isChungDoi": false,
+      "qrLoaded": true,
+      "legacyToolbarVisible": false,
+      "clCoverOpen": "true",
+      "scrollTop": 23,
+      "fixedEnvModal": false,
+      "wishes": 1,
+      "hasEdit": true,
+      "hasVideo": true,
+      "letterWords": 0,
+      "hasLetterImg": true
+    },
+    {
+      "id": "cl-thiep-cuoi-43",
+      "label": "curtain-43",
+      "isChungDoi": false,
+      "qrLoaded": true,
+      "legacyToolbarVisible": false,
+      "clCoverOpen": "true",
+      "scrollTop": 22,
+      "fixedEnvModal": false,
+      "wishes": 1,
+      "hasEdit": true,
+      "hasVideo": true,
+      "letterWords": 0,
+      "hasLetterImg": true
+    },
+    {
+      "id": "cl-thiep-cuoi-104",
+      "label": "anim-img-104",
+      "isChungDoi": false,
+      "qrLoaded": true,
+      "legacyToolbarVisible": false,
+      "clCoverOpen": "true",
+      "scrollTop": 22,
+      "fixedEnvModal": false,
+      "wishes": 1,
+      "hasEdit": true,
+      "hasVideo": true,
+      "letterWords": 0,
+      "hasLetterImg": true
+    },
+    {
+      "id": "cl-thiep-cuoi-114",
+      "label": "sliding-door-114",
+      "isChungDoi": false,
+      "qrLoaded": true,
+      "legacyToolbarVisible": false,
+      "clCoverOpen": "true",
+      "scrollTop": 21,
+      "fixedEnvModal": false,
+      "wishes": 1,
+      "hasEdit": true,
+      "hasVideo": true,
+      "letterWords": 0,
+      "hasLetterImg": true
+    },
+    {
+      "id": "cl-thiep-cuoi-116",
+      "label": "open-env-116",
+      "isChungDoi": false,
+      "qrLoaded": true,
+      "legacyToolbarVisible": false,
+      "clCoverOpen": "true",
+      "scrollTop": 21,
+      "fixedEnvModal": false,
+      "wishes": 1,
+      "hasEdit": true,
+      "hasVideo": true,
+      "letterWords": 0,
+      "hasLetterImg": true
+    },
+    {
+      "id": "cl-thiep-cuoi-61",
+      "label": "intro-61",
+      "isChungDoi": false,
+      "qrLoaded": true,
+      "legacyToolbarVisible": false,
+      "clCoverOpen": "true",
+      "scrollTop": 21,
+      "fixedEnvModal": false,
+      "wishes": 1,
+      "hasEdit": true,
+      "hasVideo": true,
+      "letterWords": 0,
+      "hasLetterImg": true
+    },
+    {
+      "id": "cl-thiep-cuoi-99",
+      "label": "photobooth-99",
+      "isChungDoi": false,
+      "qrLoaded": true,
+      "legacyToolbarVisible": false,
+      "clCoverOpen": "true",
+      "scrollTop": 22,
+      "fixedEnvModal": false,
+      "wishes": 1,
+      "hasEdit": true,
+      "hasVideo": true,
+      "letterWords": 0,
+      "hasLetterImg": true
+    },
+    {
+      "id": "cl-thiep-cuoi-101",
+      "label": "btn-map-101",
+      "isChungDoi": false,
+      "qrLoaded": true,
+      "legacyToolbarVisible": false,
+      "clCoverOpen": "true",
+      "scrollTop": 24,
+      "fixedEnvModal": false,
+      "wishes": 1,
+      "hasEdit": true,
+      "hasVideo": true,
+      "letterWords": 0,
+      "hasLetterImg": true
+    },
+    {
+      "id": "cl-thiep-cuoi-68",
+      "label": "inv-68",
+      "isChungDoi": false,
+      "qrLoaded": true,
+      "legacyToolbarVisible": false,
+      "clCoverOpen": "true",
+      "scrollTop": 21,
+      "fixedEnvModal": false,
+      "wishes": 1,
+      "hasEdit": true,
+      "hasVideo": true,
+      "letterWords": 0,
+      "hasLetterImg": true
+    },
+    {
+      "id": "cl-thiep-cuoi-152",
+      "label": "inv-152",
+      "isChungDoi": false,
+      "qrLoaded": true,
+      "legacyToolbarVisible": false,
+      "clCoverOpen": "true",
+      "scrollTop": 22,
+      "fixedEnvModal": false,
+      "wishes": 1,
+      "hasEdit": true,
+      "hasVideo": true,
+      "letterWords": 0,
+      "hasLetterImg": true
+    },
+    {
+      "id": "cd-hoa-thuy-tinh-do",
+      "label": "chungdoi-1",
+      "isChungDoi": false,
+      "qrLoaded": true,
+      "legacyToolbarVisible": false,
+      "scrollTop": 22,
+      "fixedEnvModal": false,
+      "wishes": 1,
+      "hasEdit": true,
+      "hasVideo": true,
+      "letterWords": 0,
+      "hasLetterImg": true
+    },
+    {
+      "id": "cd-minimalism-tim",
+      "label": "chungdoi-2",
+      "isChungDoi": false,
+      "qrLoaded": true,
+      "legacyToolbarVisible": false,
+      "scrollTop": 21,
+      "fixedEnvModal": false,
+      "wishes": 1,
+      "hasEdit": true,
+      "hasVideo": true,
+      "letterWords": 0,
+      "hasLetterImg": true
+    }
+  ],
+  "sampleResidualCheck": [
+    "thiep-cuoi-42",
+    "thiep-cuoi-44",
+    "thiep-cuoi-39",
+    "thiep-cuoi-47",
+    "thiep-cuoi-2"
+  ]
+}

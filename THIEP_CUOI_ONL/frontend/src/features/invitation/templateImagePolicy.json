@@ -1,0 +1,24 @@
+{
+  "mode": "cleaned",
+  "reason": "C42 and C44 use reviewed watermark-free photo repairs; originals are references only.",
+  "originalSourceKeys": [],
+  "reviewedPhotoRepairsFile": "specs/011-c42-clean-photo-repair/reviewed-assets.json",
+  "additionalReviewedPhotoRepairsFiles": [
+    "specs/021-c44-preview-convergence/reviewed-c44-assets.json",
+    "specs/022-all-templates-audit/reviewed-c39-assets.json",
+    "specs/023-c47-preview-convergence/reviewed-c47-assets.json",
+    "specs/024-c02-preview-convergence/reviewed-c02-assets.json",
+    "specs/025-c46-preview-convergence/reviewed-c46-assets.json",
+    "specs/026-batch-38-1657-163-36-convergence/reviewed-batch-assets.json",
+    "specs/027-batch-48-61-53-40-01-19-16-56-convergence/reviewed-batch27-assets.json",
+    "specs/028-batch-52-05-23-49-08-110-60-28-17-57-07-11-convergence/reviewed-batch28-assets.json",
+    "specs/029-batch-30-12-04-55-41-21-14-109-06-43-10-31-03-18-15-20-34-50-convergence/reviewed-batch29-assets.json",
+    "specs/030-batch28-followups-convergence/reviewed-batch30-assets.json",
+    "specs/031-batch28-29-20templates-convergence/reviewed-batch31-assets.json",
+    "specs/036-batch36-24templates-convergence/reviewed-batch36-assets.json",
+    "specs/037-batch11-user-fixes/reviewed-batch11-assets.json",
+    "specs/038-batch38-23templates-convergence/reviewed-batch38-assets.json",
+    "specs/039-batch39-24templates-convergence/reviewed-batch39-assets.json",
+    "specs/040-batch40-19templates-convergence/reviewed-batch40-assets.json"
+  ]
+}

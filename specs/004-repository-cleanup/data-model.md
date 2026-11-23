@@ -1,0 +1,2 @@
+# Cleanup manifest
+Each operation has action (move/delete), source relative path, optional destination relative path, reason, source bytes and SHA-256 for files. Recursive moves/deletes require resolved source and destination under the workspace and no root/junction target. A JSON report records actual operations; source archive manifest records canonical file name, bytes and SHA-256. No application domain schema changes.

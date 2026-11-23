@@ -1,0 +1,2 @@
+﻿# Plan
+Remove the independent thumbnail fallback from the left pane of InvitationDemoModal. Let TemplateCardLivePreview own its neutral loading/error layer until source preparation completes and its iframe becomes visible. Verify the normal catalog-to-detail route with uncached, intentionally delayed iframe navigation, then actual click opening and audio. Run production build/lint and the same browser checks against production output.

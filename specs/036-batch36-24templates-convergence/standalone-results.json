@@ -1,0 +1,1086 @@
+[
+  {
+    "code": "CL-082",
+    "width": 390,
+    "height": 844,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": null,
+          "heart": "29",
+          "aria": null
+        }
+      ],
+      "map": [
+        {
+          "text": "48 Lê Văn Lương - Hà Nội ↗",
+          "href": "https://www.google.com/maps/search/?api=1&query=48%20L%C3%AA%20V%C4%83n%20L%C6%B0%C6%A1ng%20-%20H%C3%A0%20N%E1%BB%99i"
+        }
+      ],
+      "welcome": null,
+      "portraitCountdownGap": null
+    },
+    "countdowns": [],
+    "dirtyPreserved": true,
+    "pass": true
+  },
+  {
+    "code": "CL-082",
+    "width": 1280,
+    "height": 800,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": null,
+          "heart": "29",
+          "aria": null
+        }
+      ],
+      "map": [
+        {
+          "text": "48 Lê Văn Lương - Hà Nội ↗",
+          "href": "https://www.google.com/maps/search/?api=1&query=48%20L%C3%AA%20V%C4%83n%20L%C6%B0%C6%A1ng%20-%20H%C3%A0%20N%E1%BB%99i"
+        }
+      ],
+      "welcome": null,
+      "portraitCountdownGap": null
+    },
+    "countdowns": [],
+    "dirtyPreserved": true,
+    "pass": true
+  },
+  {
+    "code": "CL-108",
+    "width": 390,
+    "height": 844,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": null,
+          "heading": "11.2026",
+          "heart": "28",
+          "aria": null
+        }
+      ],
+      "map": [
+        {
+          "text": "Trung Tâm Tiệc Cưới Grand Palace 48 Lê Văn lương _ Hà Nội ↗",
+          "href": "https://www.google.com/maps/search/?api=1&query=Trung%20T%C3%A2m%20Ti%E1%BB%87c%20C%C6%B0%E1%BB%9Bi%20Grand%20Palace%2048%20L%C3%AA%20V%C4%83n%20l%C6%B0%C6%A1ng%20_%20H%C3%A0%20N%E1%BB%99i"
+        }
+      ],
+      "welcome": {
+        "html": "Welcome To Our<br>Wedding",
+        "top": "1485px"
+      },
+      "portraitCountdownGap": null
+    },
+    "countdowns": [
+      {
+        "id": "ZLKzXD1tIc",
+        "values": [
+          6,
+          17,
+          34,
+          35
+        ],
+        "actual": 581675,
+        "expected": 581674
+      }
+    ],
+    "dirtyPreserved": true,
+    "pass": true
+  },
+  {
+    "code": "CL-108",
+    "width": 1280,
+    "height": 800,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": null,
+          "heading": "11.2026",
+          "heart": "28",
+          "aria": null
+        }
+      ],
+      "map": [
+        {
+          "text": "Trung Tâm Tiệc Cưới Grand Palace 48 Lê Văn lương _ Hà Nội ↗",
+          "href": "https://www.google.com/maps/search/?api=1&query=Trung%20T%C3%A2m%20Ti%E1%BB%87c%20C%C6%B0%E1%BB%9Bi%20Grand%20Palace%2048%20L%C3%AA%20V%C4%83n%20l%C6%B0%C6%A1ng%20_%20H%C3%A0%20N%E1%BB%99i"
+        }
+      ],
+      "welcome": {
+        "html": "Welcome To Our<br>Wedding",
+        "top": "1485px"
+      },
+      "portraitCountdownGap": null
+    },
+    "countdowns": [
+      {
+        "id": "ZLKzXD1tIc",
+        "values": [
+          6,
+          17,
+          34,
+          34
+        ],
+        "actual": 581674,
+        "expected": 581674
+      }
+    ],
+    "dirtyPreserved": true,
+    "pass": true
+  },
+  {
+    "code": "CL-093",
+    "width": 390,
+    "height": 844,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": null,
+          "heading": "11.2026",
+          "heart": "28",
+          "aria": null
+        }
+      ],
+      "map": [
+        {
+          "text": "48 Lê Văn Lương, Hà Nội ↗",
+          "href": "https://www.google.com/maps/search/?api=1&query=48%20L%C3%AA%20V%C4%83n%20L%C6%B0%C6%A1ng%2C%20H%C3%A0%20N%E1%BB%99i"
+        }
+      ],
+      "welcome": null,
+      "portraitCountdownGap": 18.84375
+    },
+    "countdowns": [
+      {
+        "id": "0gLRHx5YbR",
+        "values": [
+          6,
+          20,
+          11,
+          33
+        ],
+        "actual": 591093,
+        "expected": 591093
+      }
+    ],
+    "dirtyPreserved": true,
+    "pass": true
+  },
+  {
+    "code": "CL-093",
+    "width": 1280,
+    "height": 800,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": null,
+          "heading": "11.2026",
+          "heart": "28",
+          "aria": null
+        }
+      ],
+      "map": [
+        {
+          "text": "48 Lê Văn Lương, Hà Nội ↗",
+          "href": "https://www.google.com/maps/search/?api=1&query=48%20L%C3%AA%20V%C4%83n%20L%C6%B0%C6%A1ng%2C%20H%C3%A0%20N%E1%BB%99i"
+        }
+      ],
+      "welcome": null,
+      "portraitCountdownGap": 24.234375
+    },
+    "countdowns": [
+      {
+        "id": "0gLRHx5YbR",
+        "values": [
+          6,
+          20,
+          11,
+          33
+        ],
+        "actual": 591093,
+        "expected": 591093
+      }
+    ],
+    "dirtyPreserved": true,
+    "pass": true
+  },
+  {
+    "code": "CL-077",
+    "width": 390,
+    "height": 844,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": null,
+          "heading": "112026",
+          "heart": "29",
+          "aria": null
+        }
+      ],
+      "map": [
+        {
+          "text": "Nhà Hàng Grand Palace, 48 Lê Văn Lương, Hà Nội ↗",
+          "href": "https://www.google.com/maps/search/?api=1&query=Nh%C3%A0%20H%C3%A0ng%20Grand%20Palace%2C%2048%20L%C3%AA%20V%C4%83n%20L%C6%B0%C6%A1ng%2C%20H%C3%A0%20N%E1%BB%99i"
+        }
+      ],
+      "welcome": null,
+      "portraitCountdownGap": null
+    },
+    "countdowns": [
+      {
+        "id": "Ry7SO5qUNi",
+        "values": [
+          7,
+          17,
+          34,
+          32
+        ],
+        "actual": 668072,
+        "expected": 668072
+      }
+    ],
+    "pass": true
+  },
+  {
+    "code": "CL-077",
+    "width": 1280,
+    "height": 800,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": null,
+          "heading": "112026",
+          "heart": "29",
+          "aria": null
+        }
+      ],
+      "map": [
+        {
+          "text": "Nhà Hàng Grand Palace, 48 Lê Văn Lương, Hà Nội ↗",
+          "href": "https://www.google.com/maps/search/?api=1&query=Nh%C3%A0%20H%C3%A0ng%20Grand%20Palace%2C%2048%20L%C3%AA%20V%C4%83n%20L%C6%B0%C6%A1ng%2C%20H%C3%A0%20N%E1%BB%99i"
+        }
+      ],
+      "welcome": null,
+      "portraitCountdownGap": null
+    },
+    "countdowns": [
+      {
+        "id": "Ry7SO5qUNi",
+        "values": [
+          7,
+          17,
+          34,
+          32
+        ],
+        "actual": 668072,
+        "expected": 668071
+      }
+    ],
+    "pass": true
+  },
+  {
+    "code": "CL-105",
+    "width": 390,
+    "height": 844,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": "2026-11-28",
+          "heading": "112026",
+          "heart": "28",
+          "aria": "Lịch tháng 11 năm 2026, ngày cưới 28"
+        }
+      ],
+      "map": [
+        {
+          "text": "Trung Tâm Tiệc Cưới Grand Palace 48 Lê Văn Lương, Hà Nội ↗",
+          "href": "https://www.google.com/maps/search/?api=1&query=Trung%20T%C3%A2m%20Ti%E1%BB%87c%20C%C6%B0%E1%BB%9Bi%20Grand%20Palace%2048%20L%C3%AA%20V%C4%83n%20L%C6%B0%C6%A1ng%2C%20H%C3%A0%20N%E1%BB%99i"
+        }
+      ],
+      "welcome": null,
+      "portraitCountdownGap": null
+    },
+    "poemGeometry": {
+      "overlappingPhotos": [],
+      "nextGap": 17.09375
+    },
+    "timelineMapGap": 118.203125,
+    "countdowns": [
+      {
+        "id": "X_v_okRY6B",
+        "values": [
+          6,
+          17,
+          34,
+          31
+        ],
+        "actual": 581671,
+        "expected": 581671
+      }
+    ],
+    "dirtyPreserved": true,
+    "pass": true
+  },
+  {
+    "code": "CL-105",
+    "width": 1280,
+    "height": 800,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": "2026-11-28",
+          "heading": "112026",
+          "heart": "28",
+          "aria": "Lịch tháng 11 năm 2026, ngày cưới 28"
+        }
+      ],
+      "map": [
+        {
+          "text": "Trung Tâm Tiệc Cưới Grand Palace 48 Lê Văn Lương, Hà Nội ↗",
+          "href": "https://www.google.com/maps/search/?api=1&query=Trung%20T%C3%A2m%20Ti%E1%BB%87c%20C%C6%B0%E1%BB%9Bi%20Grand%20Palace%2048%20L%C3%AA%20V%C4%83n%20L%C6%B0%C6%A1ng%2C%20H%C3%A0%20N%E1%BB%99i"
+        }
+      ],
+      "welcome": null,
+      "portraitCountdownGap": null
+    },
+    "poemGeometry": {
+      "overlappingPhotos": [],
+      "nextGap": 22.03125
+    },
+    "timelineMapGap": 152.09375,
+    "countdowns": [
+      {
+        "id": "X_v_okRY6B",
+        "values": [
+          6,
+          17,
+          34,
+          31
+        ],
+        "actual": 581671,
+        "expected": 581670
+      }
+    ],
+    "dirtyPreserved": true,
+    "pass": true
+  },
+  {
+    "code": "CL-089",
+    "width": 390,
+    "height": 844,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": null,
+          "heading": "11.2026",
+          "heart": "30",
+          "aria": null
+        }
+      ],
+      "map": [
+        {
+          "text": "48 Lê Văn Lương, Hà Nội, tư gia nhà trai ↗",
+          "href": "https://www.google.com/maps/search/?api=1&query=48%20L%C3%AA%20V%C4%83n%20L%C6%B0%C6%A1ng%2C%20H%C3%A0%20N%E1%BB%99i%2C%20t%C6%B0%20gia%20nh%C3%A0%20trai"
+        }
+      ],
+      "welcome": null,
+      "portraitCountdownGap": null
+    },
+    "countdowns": [
+      {
+        "id": "YZErOywXwA",
+        "values": [
+          8,
+          14,
+          3,
+          30
+        ],
+        "actual": 741810,
+        "expected": 741810
+      }
+    ],
+    "dirtyPreserved": true,
+    "pass": true
+  },
+  {
+    "code": "CL-089",
+    "width": 1280,
+    "height": 800,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": null,
+          "heading": "11.2026",
+          "heart": "30",
+          "aria": null
+        }
+      ],
+      "map": [
+        {
+          "text": "48 Lê Văn Lương, Hà Nội, tư gia nhà trai ↗",
+          "href": "https://www.google.com/maps/search/?api=1&query=48%20L%C3%AA%20V%C4%83n%20L%C6%B0%C6%A1ng%2C%20H%C3%A0%20N%E1%BB%99i%2C%20t%C6%B0%20gia%20nh%C3%A0%20trai"
+        }
+      ],
+      "welcome": null,
+      "portraitCountdownGap": null
+    },
+    "countdowns": [
+      {
+        "id": "YZErOywXwA",
+        "values": [
+          8,
+          14,
+          3,
+          30
+        ],
+        "actual": 741810,
+        "expected": 741809
+      }
+    ],
+    "dirtyPreserved": true,
+    "pass": true
+  },
+  {
+    "code": "CL-065",
+    "width": 390,
+    "height": 844,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": null,
+          "heading": "11.2026",
+          "heart": "28",
+          "aria": null
+        }
+      ],
+      "map": [
+        {
+          "text": "Khách sạn Grand Palace, Tòa nhà Hạnh Phúc, 48 Lê Văn Lương, Hà Nội ↗",
+          "href": "https://www.google.com/maps/search/?api=1&query=Kh%C3%A1ch%20s%E1%BA%A1n%20Grand%20Palace%2C%20T%C3%B2a%20nh%C3%A0%20H%E1%BA%A1nh%20Ph%C3%BAc%2C%2048%20L%C3%AA%20V%C4%83n%20L%C6%B0%C6%A1ng%2C%20H%C3%A0%20N%E1%BB%99i"
+        }
+      ],
+      "welcome": null,
+      "portraitCountdownGap": null
+    },
+    "countdowns": [],
+    "pass": true
+  },
+  {
+    "code": "CL-065",
+    "width": 1280,
+    "height": 800,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": null,
+          "heading": "11.2026",
+          "heart": "28",
+          "aria": null
+        }
+      ],
+      "map": [
+        {
+          "text": "Khách sạn Grand Palace, Tòa nhà Hạnh Phúc, 48 Lê Văn Lương, Hà Nội ↗",
+          "href": "https://www.google.com/maps/search/?api=1&query=Kh%C3%A1ch%20s%E1%BA%A1n%20Grand%20Palace%2C%20T%C3%B2a%20nh%C3%A0%20H%E1%BA%A1nh%20Ph%C3%BAc%2C%2048%20L%C3%AA%20V%C4%83n%20L%C6%B0%C6%A1ng%2C%20H%C3%A0%20N%E1%BB%99i"
+        }
+      ],
+      "welcome": null,
+      "portraitCountdownGap": null
+    },
+    "countdowns": [],
+    "pass": true
+  },
+  {
+    "code": "CL-096",
+    "width": 390,
+    "height": 844,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": null,
+          "heading": "11.2026",
+          "heart": "28",
+          "aria": null
+        }
+      ],
+      "map": [
+        {
+          "text": "48 lê văn lương ↗",
+          "href": "https://www.google.com/maps/search/?api=1&query=48%20l%C3%AA%20v%C4%83n%20l%C6%B0%C6%A1ng"
+        }
+      ],
+      "welcome": null,
+      "portraitCountdownGap": null
+    },
+    "countdowns": [
+      {
+        "id": "fKbmyCQuWy",
+        "values": [
+          6,
+          8,
+          55,
+          28
+        ],
+        "actual": 550528,
+        "expected": 550527
+      }
+    ],
+    "pass": true
+  },
+  {
+    "code": "CL-096",
+    "width": 1280,
+    "height": 800,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": null,
+          "heading": "11.2026",
+          "heart": "28",
+          "aria": null
+        }
+      ],
+      "map": [
+        {
+          "text": "48 lê văn lương ↗",
+          "href": "https://www.google.com/maps/search/?api=1&query=48%20l%C3%AA%20v%C4%83n%20l%C6%B0%C6%A1ng"
+        }
+      ],
+      "welcome": null,
+      "portraitCountdownGap": null
+    },
+    "countdowns": [
+      {
+        "id": "fKbmyCQuWy",
+        "values": [
+          6,
+          8,
+          55,
+          27
+        ],
+        "actual": 550527,
+        "expected": 550527
+      }
+    ],
+    "pass": true
+  },
+  {
+    "code": "CL-091",
+    "width": 390,
+    "height": 844,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": null,
+          "heart": "23",
+          "aria": null
+        }
+      ],
+      "map": [
+        {
+          "text": "48 Lê Văn Lương, Hà Nội, tư gia nhà trai ↗",
+          "href": "https://www.google.com/maps/search/?api=1&query=48%20L%C3%AA%20V%C4%83n%20L%C6%B0%C6%A1ng%2C%20H%C3%A0%20N%E1%BB%99i%2C%20t%C6%B0%20gia%20nh%C3%A0%20trai"
+        }
+      ],
+      "welcome": null,
+      "portraitCountdownGap": null
+    },
+    "countdowns": [
+      {
+        "id": "SfUkGRAyze",
+        "values": [
+          6,
+          19,
+          21,
+          27
+        ],
+        "actual": 588087,
+        "expected": 588086
+      }
+    ],
+    "pass": true
+  },
+  {
+    "code": "CL-091",
+    "width": 1280,
+    "height": 800,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": null,
+          "heart": "23",
+          "aria": null
+        }
+      ],
+      "map": [
+        {
+          "text": "48 Lê Văn Lương, Hà Nội, tư gia nhà trai ↗",
+          "href": "https://www.google.com/maps/search/?api=1&query=48%20L%C3%AA%20V%C4%83n%20L%C6%B0%C6%A1ng%2C%20H%C3%A0%20N%E1%BB%99i%2C%20t%C6%B0%20gia%20nh%C3%A0%20trai"
+        }
+      ],
+      "welcome": null,
+      "portraitCountdownGap": null
+    },
+    "countdowns": [
+      {
+        "id": "SfUkGRAyze",
+        "values": [
+          6,
+          19,
+          21,
+          26
+        ],
+        "actual": 588086,
+        "expected": 588086
+      }
+    ],
+    "pass": true
+  },
+  {
+    "code": "CL-090",
+    "width": 390,
+    "height": 844,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": null,
+          "heart": "28",
+          "aria": null
+        }
+      ],
+      "map": [],
+      "welcome": null,
+      "portraitCountdownGap": null
+    },
+    "countdowns": [
+      {
+        "id": "QHdPwIA8Ca",
+        "values": [
+          6,
+          15,
+          25,
+          25
+        ],
+        "actual": 573925,
+        "expected": 573925
+      }
+    ],
+    "pass": true
+  },
+  {
+    "code": "CL-090",
+    "width": 1280,
+    "height": 800,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": null,
+          "heart": "28",
+          "aria": null
+        }
+      ],
+      "map": [],
+      "welcome": null,
+      "portraitCountdownGap": null
+    },
+    "countdowns": [
+      {
+        "id": "QHdPwIA8Ca",
+        "values": [
+          6,
+          15,
+          25,
+          25
+        ],
+        "actual": 573925,
+        "expected": 573925
+      }
+    ],
+    "pass": true
+  },
+  {
+    "code": "CL-086",
+    "width": 390,
+    "height": 844,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": null,
+          "heading": "11.2026",
+          "heart": "29",
+          "aria": null
+        }
+      ],
+      "map": [
+        {
+          "text": "48 Lê Văn Lương, Hà Nội ↗",
+          "href": "https://www.google.com/maps/search/?api=1&query=48%20L%C3%AA%20V%C4%83n%20L%C6%B0%C6%A1ng%2C%20H%C3%A0%20N%E1%BB%99i"
+        }
+      ],
+      "welcome": null,
+      "portraitCountdownGap": null
+    },
+    "countdowns": [
+      {
+        "id": "--0C_ElydO",
+        "values": [
+          7,
+          8,
+          8,
+          24
+        ],
+        "actual": 634104,
+        "expected": 634104
+      }
+    ],
+    "pass": true
+  },
+  {
+    "code": "CL-086",
+    "width": 1280,
+    "height": 800,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": null,
+          "heading": "11.2026",
+          "heart": "29",
+          "aria": null
+        }
+      ],
+      "map": [
+        {
+          "text": "48 Lê Văn Lương, Hà Nội ↗",
+          "href": "https://www.google.com/maps/search/?api=1&query=48%20L%C3%AA%20V%C4%83n%20L%C6%B0%C6%A1ng%2C%20H%C3%A0%20N%E1%BB%99i"
+        }
+      ],
+      "welcome": null,
+      "portraitCountdownGap": null
+    },
+    "countdowns": [
+      {
+        "id": "--0C_ElydO",
+        "values": [
+          7,
+          8,
+          8,
+          24
+        ],
+        "actual": 634104,
+        "expected": 634103
+      }
+    ],
+    "pass": true
+  },
+  {
+    "code": "CL-165",
+    "width": 390,
+    "height": 844,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": null,
+          "heading": "5.2028",
+          "heart": "31",
+          "aria": null
+        }
+      ],
+      "map": [
+        {
+          "text": "Khách sạn Grand Palace, Tòa nhà A, Tầng 9, Sảnh tiệc Happiness, 48 Lê Văn Lương, Hà Nội ↗",
+          "href": "https://www.google.com/maps/search/?api=1&query=Kh%C3%A1ch%20s%E1%BA%A1n%20Grand%20Palace%2C%20T%C3%B2a%20nh%C3%A0%20A%2C%20T%E1%BA%A7ng%209%2C%20S%E1%BA%A3nh%20ti%E1%BB%87c%20Happiness%2C%2048%20L%C3%AA%20V%C4%83n%20L%C6%B0%C6%A1ng%2C%20H%C3%A0%20N%E1%BB%99i"
+        }
+      ],
+      "welcome": null,
+      "portraitCountdownGap": null
+    },
+    "countdowns": [
+      {
+        "id": "TAXMDj6kYi",
+        "values": [
+          556,
+          17,
+          34,
+          23
+        ],
+        "actual": 48101663,
+        "expected": 48101663
+      }
+    ],
+    "pass": true
+  },
+  {
+    "code": "CL-165",
+    "width": 1280,
+    "height": 800,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": null,
+          "heading": "5.2028",
+          "heart": "31",
+          "aria": null
+        }
+      ],
+      "map": [
+        {
+          "text": "Khách sạn Grand Palace, Tòa nhà A, Tầng 9, Sảnh tiệc Happiness, 48 Lê Văn Lương, Hà Nội ↗",
+          "href": "https://www.google.com/maps/search/?api=1&query=Kh%C3%A1ch%20s%E1%BA%A1n%20Grand%20Palace%2C%20T%C3%B2a%20nh%C3%A0%20A%2C%20T%E1%BA%A7ng%209%2C%20S%E1%BA%A3nh%20ti%E1%BB%87c%20Happiness%2C%2048%20L%C3%AA%20V%C4%83n%20L%C6%B0%C6%A1ng%2C%20H%C3%A0%20N%E1%BB%99i"
+        }
+      ],
+      "welcome": null,
+      "portraitCountdownGap": null
+    },
+    "countdowns": [
+      {
+        "id": "TAXMDj6kYi",
+        "values": [
+          556,
+          17,
+          34,
+          23
+        ],
+        "actual": 48101663,
+        "expected": 48101662
+      }
+    ],
+    "pass": true
+  },
+  {
+    "code": "CL-051",
+    "width": 390,
+    "height": 844,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": null,
+          "heart": "20",
+          "aria": null
+        }
+      ],
+      "map": [],
+      "welcome": null,
+      "portraitCountdownGap": null
+    },
+    "countdowns": [
+      {
+        "id": "cpymhjgfLe",
+        "values": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual": 0,
+        "expected": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "code": "CL-051",
+    "width": 1280,
+    "height": 800,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": null,
+          "heart": "20",
+          "aria": null
+        }
+      ],
+      "map": [],
+      "welcome": null,
+      "portraitCountdownGap": null
+    },
+    "countdowns": [
+      {
+        "id": "cpymhjgfLe",
+        "values": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual": 0,
+        "expected": 0
+      }
+    ],
+    "pass": true
+  },
+  {
+    "code": "CL-147",
+    "width": 390,
+    "height": 844,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": null,
+          "heart": "29",
+          "aria": null
+        }
+      ],
+      "map": [],
+      "welcome": null,
+      "portraitCountdownGap": null
+    },
+    "countdowns": [],
+    "pass": true
+  },
+  {
+    "code": "CL-147",
+    "width": 1280,
+    "height": 800,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": null,
+          "heart": "29",
+          "aria": null
+        }
+      ],
+      "map": [],
+      "welcome": null,
+      "portraitCountdownGap": null
+    },
+    "countdowns": [],
+    "pass": true
+  },
+  {
+    "code": "CL-160",
+    "width": 390,
+    "height": 844,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": null,
+          "heading": "4.2027",
+          "heart": "30",
+          "aria": null
+        }
+      ],
+      "map": [
+        {
+          "text": "Khách sạn Grand Palace, Tòa nhà A, Tầng 9, Sảnh tiệc Happiness, 48 Lê Văn Lương, Hà Nội ↗",
+          "href": "https://www.google.com/maps/search/?api=1&query=Kh%C3%A1ch%20s%E1%BA%A1n%20Grand%20Palace%2C%20T%C3%B2a%20nh%C3%A0%20A%2C%20T%E1%BA%A7ng%209%2C%20S%E1%BA%A3nh%20ti%E1%BB%87c%20Happiness%2C%2048%20L%C3%AA%20V%C4%83n%20L%C6%B0%C6%A1ng%2C%20H%C3%A0%20N%E1%BB%99i"
+        }
+      ],
+      "welcome": null,
+      "portraitCountdownGap": null
+    },
+    "countdowns": [
+      {
+        "id": "i-o3EqIpAn",
+        "values": [
+          159,
+          17,
+          34,
+          20
+        ],
+        "actual": 13800860,
+        "expected": 13800860
+      }
+    ],
+    "pass": true
+  },
+  {
+    "code": "CL-160",
+    "width": 1280,
+    "height": 800,
+    "demoGuardAbsent": true,
+    "serialized": true,
+    "repairs": {
+      "calendar": [
+        {
+          "date": null,
+          "heading": "4.2027",
+          "heart": "30",
+          "aria": null
+        }
+      ],
+      "map": [
+        {
+          "text": "Khách sạn Grand Palace, Tòa nhà A, Tầng 9, Sảnh tiệc Happiness, 48 Lê Văn Lương, Hà Nội ↗",
+          "href": "https://www.google.com/maps/search/?api=1&query=Kh%C3%A1ch%20s%E1%BA%A1n%20Grand%20Palace%2C%20T%C3%B2a%20nh%C3%A0%20A%2C%20T%E1%BA%A7ng%209%2C%20S%E1%BA%A3nh%20ti%E1%BB%87c%20Happiness%2C%2048%20L%C3%AA%20V%C4%83n%20L%C6%B0%C6%A1ng%2C%20H%C3%A0%20N%E1%BB%99i"
+        }
+      ],
+      "welcome": null,
+      "portraitCountdownGap": null
+    },
+    "countdowns": [
+      {
+        "id": "i-o3EqIpAn",
+        "values": [
+          159,
+          17,
+          34,
+          19
+        ],
+        "actual": 13800859,
+        "expected": 13800859
+      }
+    ],
+    "pass": true
+  }
+]

@@ -1,0 +1,290 @@
+{
+  "templates": 277,
+  "counts": {
+    "CINELOVE": 188,
+    "CHUNGDOI": 89
+  },
+  "crossSourcePairsCompared": 16732,
+  "duplicateIds": [],
+  "sharedDemoUrls": [],
+  "identicalDocuments": [],
+  "identicalBodySnapshots": [],
+  "identicalSourceGraphs": [],
+  "sharedPreviewPixels": [
+    [
+      "cl-thiep-cuoi-52",
+      "cl-thiep-cuoi-53"
+    ]
+  ],
+  "crossSourceExactPreviewPixels": [],
+  "nearPreviewCandidates": [
+    {
+      "cinelove": "cl-thiep-cuoi-125",
+      "chungdoi": "cd-minimalism-xanh",
+      "distance": 10,
+      "firstImage": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/ccce344e-7ddf-401d-868e-245afe325d8e/0c15e13d-c613-4d0a-9ae2-edfe3af009fc.webp",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-showcase/vi/minimalism_green.390758ad.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-2",
+      "chungdoi": "cd-minimalism-tim",
+      "distance": 12,
+      "firstImage": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/7e275458-268a-4dad-b147-1af6ad9abb46/3704682f-7302-4bc3-a129-e54716e3dc29.webp",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-showcase/vi/minimalism_purple.aaa28578.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-5",
+      "chungdoi": "cd-minimalism-nau-dam",
+      "distance": 12,
+      "firstImage": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/5426d523-514e-4e5a-afbf-d67c3e8412ee/73525d86-559d-4298-938c-e270753a4e7e.webp",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/portrait/minimalism_darkbrown.7d0dfc08.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-10",
+      "chungdoi": "cd-mandap-do-dam",
+      "distance": 12,
+      "firstImage": "/legacy/cinelove/inpainted/bfebca219f64820462018df7.webp",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-showcase/vi/mandap_darkred.fefb8687.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-25",
+      "chungdoi": "cd-mahal-vang",
+      "distance": 12,
+      "firstImage": "/legacy/cinelove/inpainted/fce9394b04a5bfe14ad1ec32.png",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-showcase/vi/mahal_gold.847bd683.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-89",
+      "chungdoi": "cd-hoa-kho-v2-xanh",
+      "distance": 12,
+      "firstImage": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/94983533-987b-4291-b464-78b32502c1c4/891743c7-c0ca-47a5-b491-3ac4104e19b5.png",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-showcase/vi/dried_flower_v2_green.be245424.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-89",
+      "chungdoi": "cd-thanhcung-xanh",
+      "distance": 12,
+      "firstImage": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/94983533-987b-4291-b464-78b32502c1c4/891743c7-c0ca-47a5-b491-3ac4104e19b5.png",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-showcase/vi/qasr_green.4b14e0ce.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-89",
+      "chungdoi": "cd-kim-dien-vang",
+      "distance": 12,
+      "firstImage": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/94983533-987b-4291-b464-78b32502c1c4/891743c7-c0ca-47a5-b491-3ac4104e19b5.png",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-showcase/vi/saraya_gold.8f950e7d.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-117",
+      "chungdoi": "cd-mai-lan-trang",
+      "distance": 12,
+      "firstImage": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/2dd49a02-ba6c-4f25-82ab-be2e1decc113/5eb00ba0-b1f7-4392-adc1-77ee2177913d.webp",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/portrait/jasmine_white.6b60938a.webp",
+      "exactPixels": false
+    }
+  ],
+  "closestCrossSourcePairs": [
+    {
+      "cinelove": "cl-thiep-cuoi-125",
+      "chungdoi": "cd-minimalism-xanh",
+      "distance": 10,
+      "firstImage": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/ccce344e-7ddf-401d-868e-245afe325d8e/0c15e13d-c613-4d0a-9ae2-edfe3af009fc.webp",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-showcase/vi/minimalism_green.390758ad.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-2",
+      "chungdoi": "cd-minimalism-tim",
+      "distance": 12,
+      "firstImage": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/7e275458-268a-4dad-b147-1af6ad9abb46/3704682f-7302-4bc3-a129-e54716e3dc29.webp",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-showcase/vi/minimalism_purple.aaa28578.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-5",
+      "chungdoi": "cd-minimalism-nau-dam",
+      "distance": 12,
+      "firstImage": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/5426d523-514e-4e5a-afbf-d67c3e8412ee/73525d86-559d-4298-938c-e270753a4e7e.webp",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/portrait/minimalism_darkbrown.7d0dfc08.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-10",
+      "chungdoi": "cd-mandap-do-dam",
+      "distance": 12,
+      "firstImage": "/legacy/cinelove/inpainted/bfebca219f64820462018df7.webp",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-showcase/vi/mandap_darkred.fefb8687.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-25",
+      "chungdoi": "cd-mahal-vang",
+      "distance": 12,
+      "firstImage": "/legacy/cinelove/inpainted/fce9394b04a5bfe14ad1ec32.png",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-showcase/vi/mahal_gold.847bd683.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-89",
+      "chungdoi": "cd-hoa-kho-v2-xanh",
+      "distance": 12,
+      "firstImage": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/94983533-987b-4291-b464-78b32502c1c4/891743c7-c0ca-47a5-b491-3ac4104e19b5.png",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-showcase/vi/dried_flower_v2_green.be245424.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-89",
+      "chungdoi": "cd-thanhcung-xanh",
+      "distance": 12,
+      "firstImage": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/94983533-987b-4291-b464-78b32502c1c4/891743c7-c0ca-47a5-b491-3ac4104e19b5.png",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-showcase/vi/qasr_green.4b14e0ce.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-89",
+      "chungdoi": "cd-kim-dien-vang",
+      "distance": 12,
+      "firstImage": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/94983533-987b-4291-b464-78b32502c1c4/891743c7-c0ca-47a5-b491-3ac4104e19b5.png",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-showcase/vi/saraya_gold.8f950e7d.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-117",
+      "chungdoi": "cd-mai-lan-trang",
+      "distance": 12,
+      "firstImage": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/2dd49a02-ba6c-4f25-82ab-be2e1decc113/5eb00ba0-b1f7-4392-adc1-77ee2177913d.webp",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/portrait/jasmine_white.6b60938a.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-89",
+      "chungdoi": "cd-mahal-vang",
+      "distance": 14,
+      "firstImage": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/94983533-987b-4291-b464-78b32502c1c4/891743c7-c0ca-47a5-b491-3ac4104e19b5.png",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-showcase/vi/mahal_gold.847bd683.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-89",
+      "chungdoi": "cd-hoang-kim-xanh",
+      "distance": 14,
+      "firstImage": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/94983533-987b-4291-b464-78b32502c1c4/891743c7-c0ca-47a5-b491-3ac4104e19b5.png",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-showcase/vi/royal_green.7369767e.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-86",
+      "chungdoi": "cd-minimalism-nau",
+      "distance": 14,
+      "firstImage": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/b8c73ecd-5728-4ba2-8e44-45fd8ce2c05a/c65331a1-5244-48da-9893-b045e5449f7f.png",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/portrait/minimalism_brown.caf1a44c.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-158",
+      "chungdoi": "cd-gam-hoa-do",
+      "distance": 14,
+      "firstImage": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/4d7f34e7-4127-4dc4-b1ba-067ceaaee47a/1a570a24-8c35-40a2-966e-b8f3b844af44.webp",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-showcase/vi/brocade_flower_red.3a534eaa.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-135",
+      "chungdoi": "cd-long-phung-v3-do",
+      "distance": 14,
+      "firstImage": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/bd36ba03-848a-43b8-b50c-0c0385c6c6c2/f1558120-5cf0-4216-b5f7-2de7e49084cd.webp",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-showcase/vi/dragon_phoenix_v3_red.2f0a683f.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-141",
+      "chungdoi": "cd-chibi-red",
+      "distance": 14,
+      "firstImage": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/d76a805f-3365-43a2-881a-b80af3a87674/90c7d11c-7cb6-4bb9-be63-5844a902be0f.webp",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/portrait/chibi_red.30012bcf.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-2",
+      "chungdoi": "cd-baroque-lam",
+      "distance": 16,
+      "firstImage": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/7e275458-268a-4dad-b147-1af6ad9abb46/3704682f-7302-4bc3-a129-e54716e3dc29.webp",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-showcase/vi/baroque_blue.c60eb4d3.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-1",
+      "chungdoi": "cd-thanhcung-vang",
+      "distance": 16,
+      "firstImage": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/f7f5d1dc-1da6-4004-a0a5-9676073df472/d8597cf6-9879-44ae-80c2-f7c3070fb37c.webp",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/portrait/qasr_gold.e2462fec.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-56",
+      "chungdoi": "cd-baroque-v2-do-dam",
+      "distance": 16,
+      "firstImage": "/legacy/cinelove/restored/428a253a-0bb7-412b-8861-ec12c5f06582/e5164f40-b0a1-4939-a0a1-c7d4c59d22e4.jpeg",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/portrait/baroque_v2_darkred.764c8905.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-17",
+      "chungdoi": "cd-thanh-diep-xanh",
+      "distance": 16,
+      "firstImage": "/legacy/cinelove/_external/assets.cinelove.me/uploads/0f767b27-a71b-47a7-9e12-f4992f0c79f7/83adce21-0a81-4ef5-bcf6-e9431d187b53.jpeg",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-showcase/vi/elegant_leaf_green.440f2d66.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-10",
+      "chungdoi": "cd-minimalism-do-dam",
+      "distance": 16,
+      "firstImage": "/legacy/cinelove/inpainted/bfebca219f64820462018df7.webp",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-showcase/vi/minimalism_darkred.7cbed48a.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-20",
+      "chungdoi": "cd-lien-hoa-hong",
+      "distance": 16,
+      "firstImage": "/legacy/cinelove/inpainted/0708dcea671eae4c737aaa1a.webp",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-showcase/vi/lien_hoa_pink.e43c699c.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-114",
+      "chungdoi": "cd-thanhcung-vang",
+      "distance": 16,
+      "firstImage": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/4db9f946-ddc7-476f-b6a1-09919537696a/60f9db8b-bfca-4c3d-84b5-f082976feff0.png",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/portrait/qasr_gold.e2462fec.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-29",
+      "chungdoi": "cd-song-hac-do",
+      "distance": 16,
+      "firstImage": "/legacy/cinelove/inpainted/4b7e9a8974ef0a3a934b597b.webp",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-showcase/vi/song_hac_red.8b1875fe.webp",
+      "exactPixels": false
+    },
+    {
+      "cinelove": "cl-thiep-cuoi-26",
+      "chungdoi": "cd-du-muc-nau",
+      "distance": 16,
+      "firstImage": "/legacy/cinelove/inpainted/31f62d70e4dd5da013c2b23a.webp",
+      "secondImage": "/legacy/chungdoi/_external/assets.chungdoi.com/template-showcase/vi/nomad_brown.feea1cae.webp",
+      "exactPixels": false
+    }
+  ],
+  "issues": [],
+  "deletionRule": "Never delete based only on names, codes, shared photos or image similarity. Confirm full layout/content equivalence first."
+}

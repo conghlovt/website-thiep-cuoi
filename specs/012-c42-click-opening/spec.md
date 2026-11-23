@@ -1,0 +1,2 @@
+﻿# C42: stable cover and deliberate opening
+The supplied four-second recording shows the cover fading into view in separate stages on entry. The initial cover must be complete, readable and closed without closing/entrance animation. Only touching/clicking the envelope or its invitation hint (including keyboard activation) opens it. Preserve the real flap/letter/heart opening sequence, clean photos, below-cover scroll reveals, replay and explicitly requested motion demo. Background/audio controls must not open the envelope. Reduced motion must remain supported.

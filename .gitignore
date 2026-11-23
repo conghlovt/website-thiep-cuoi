@@ -1,0 +1,28 @@
+**/node_modules/
+**/dist/
+**/target/
+**/__pycache__/
+*.pyc
+*.log
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+THIEP_CUOI_ONL/data_pg5433/
+THIEP_CUOI_ONL/backend/uploads/
+THIEP_CUOI_ONL/tests/artifacts/
+THIEP_CUOI_ONL/frontend/public/legacy/
+reference-assets/archives/*
+!reference-assets/archives/manifest.json
+reference-assets/before-retouch/
+Thumbs.db
+.DS_Store
+
+# Temporary QA browser profiles and scratch tooling
+.tmp-*/
+**/.tmp-*/
+**/template_bak_*/
+
+# Independent nested Git checkouts (preserved locally per README.md)
+agency-agents-app/
+spec-kit/

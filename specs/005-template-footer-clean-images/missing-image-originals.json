@@ -1,0 +1,26 @@
+[
+  {
+    "sourcePath": "templates/assets/7927269f-331e-4379-990d-4892553c357b/010e0be4-7b58-4ca4-a29c-7bcf874e03c8.png",
+    "templates": [
+      "thiep-tan-gia-2"
+    ],
+    "error": "HTTP Error 404: Not Found",
+    "status": "source unavailable after origin/CDN/transform retries"
+  },
+  {
+    "sourcePath": "templates/assets/9afa4639-e512-4490-8a28-def233513413/df9e78e2-ab8c-4aea-9927-a2c768714623.png",
+    "templates": [
+      "thiep-cuoi-8"
+    ],
+    "error": "Truncated File Read",
+    "status": "source unavailable after origin/CDN/transform retries"
+  },
+  {
+    "sourcePath": "templates/assets/8b8e5edb-b83d-4ef5-b7e7-00053db0f4fd/2b517682-acf8-4dbc-b2a5-f0f90647bee1.jpg",
+    "templates": [
+      "thiep-cuoi-63"
+    ],
+    "error": "HTTP Error 404: Not Found",
+    "status": "source unavailable after origin/CDN/transform retries"
+  }
+]

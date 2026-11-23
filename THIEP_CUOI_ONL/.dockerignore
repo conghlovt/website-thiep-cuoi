@@ -1,0 +1,11 @@
+**/node_modules
+**/dist
+**/target
+**/.git
+data_pg5433
+backend/uploads
+tests/artifacts
+*.zip
+*.log
+.env
+.env.*

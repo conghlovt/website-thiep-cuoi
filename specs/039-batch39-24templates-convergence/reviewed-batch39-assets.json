@@ -1,0 +1,29 @@
+[
+  {
+    "sourceKey": "templates/assets/0434994e-a195-4116-9bb2-96f1ad8716c6/136e48e0-394f-41a8-8f6d-9c1617aad972",
+    "sourceSha256": "7131e1f33949bab44c8fe6a4a30fca1e09eb12b03444105778b68e04923dd9f1",
+    "sourcePath": "/legacy/cinelove/restored/0434994e-a195-4116-9bb2-96f1ad8716c6/136e48e0-394f-41a8-8f6d-9c1617aad972.jpg",
+    "url": "/legacy/cinelove/repaired/cl131-136e48e0-b39.webp",
+    "outputSha256": "e1df827fdf8d55a6cc705293a0d7776f21f69affbbac13c70c9e7654b24d2296",
+    "review": "accepted",
+    "method": "Exact same-resolution clean donor composite (inpainted/1591f6a6ba04541c1922c8aa.webp) across 3 watermark ribbons plus localized Telea cleanup on smooth cream wall; faces, couple, and white gown preserved."
+  },
+  {
+    "sourceKey": "uploads/0f767b27-a71b-47a7-9e12-f4992f0c79f7/97068ebf-434e-47a0-8402-aed693290396",
+    "sourceSha256": "9bdef62513f03a7a6c73dbba3d7ad7b28f21744dae6234333d3b68aa3b9488c5",
+    "sourcePath": "/legacy/cinelove/_external/assets.cinelove.me/uploads/0f767b27-a71b-47a7-9e12-f4992f0c79f7/97068ebf-434e-47a0-8402-aed693290396.png",
+    "url": "/legacy/cinelove/repaired/cl156-97068ebf-b39.png",
+    "outputSha256": "da7753bde142ef3bb6865ba874da36dbbf4ec4485a4e50f09779486df4f1b855",
+    "review": "accepted",
+    "method": "Clean-donor ECC affine composite from long_thumbnail/cc8a0656-b177-440c-b815-021a57cd9d57.webp across top orange balloon, middle numeral 1/hat/yellow balloon, and bottom bear paws while preserving exact original RGBA transparency."
+  },
+  {
+    "sourceKey": "templates/assets/bc399831-1ec9-4685-84f3-342e80e15581/09bc99ee-784d-49cb-9d92-8f0def90e3b5",
+    "sourceSha256": "ab2852f9dd8c33065d910dfd85180921d949bd41aba4bfb7f480a0e9b042b4c9",
+    "sourcePath": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/bc399831-1ec9-4685-84f3-342e80e15581/09bc99ee-784d-49cb-9d92-8f0def90e3b5.webp",
+    "url": "/legacy/cinelove/repaired/cl124-09bc99ee-b39.webp",
+    "outputSha256": "bb05bb779cff5f46d58428eb10e12440c94fdff03bb2c72565e531e874f2a55f",
+    "review": "accepted",
+    "method": "Localized Telea cleanup of the 'Khach san CineLove' placeholder line on flat olive thumbnail backdrop for CL-124 catalog card."
+  }
+]

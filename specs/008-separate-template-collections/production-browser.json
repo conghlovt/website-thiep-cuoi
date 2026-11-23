@@ -1,0 +1,26 @@
+{
+  "results": [
+    {
+      "source": "CINELOVE",
+      "count": 188,
+      "correctIds": true,
+      "resetScoped": true,
+      "reload": true,
+      "editorId": "cl-thiep-cuoi-42",
+      "editorCollectionCount": 188
+    },
+    {
+      "source": "CHUNGDOI",
+      "count": 89,
+      "correctIds": true,
+      "resetScoped": true,
+      "reload": true,
+      "editorId": "cd-song-hy-do",
+      "editorCollectionCount": 89
+    }
+  ],
+  "history": true,
+  "chooser": true,
+  "legacyStyleQuery": true,
+  "unknownRedirect": true
+}

@@ -1,0 +1,11 @@
+# Tasks: Batch 31 — 20 CineLove Templates Convergence
+
+- [x] T001 Create Spec Kit artifacts (`spec.md`, `plan.md`, `tasks.md`) under `specs/031-batch28-29-20templates-convergence/`.
+- [x] T002 Fix `whiteSpace: pre-wrap` HTML-tag height-doubling globally in `sourceTemplateRuntime.ts` (`applySourceText`) and mirror safely in `archivedTemplateRepairs.ts` (`applyC42Presentation`), then capture visual scans of text/photo bands to verify exact remaining per-template adjustments.
+- [x] T003 Fix catalog hover live preview ("video" on `/mau-thiep/cinelove`) in `TemplateCardLivePreview.tsx`, `templateDomSync.ts`, `animationEngine.ts`, and `archivedTemplateRepairs.ts` (`data-cl-gallery-backdrop` empty img fix) for `CL-057`, `CL-018`, `CL-034`, `CL-055`.
+- [x] T004 Refine `#cl-sharp-typography` in `archivedTemplateRepairs.ts` to eliminate blurry faux-bold/stroke smearing on `CL-004`, `CL-012`, `CL-008`, `CL-015`, `CL-020` while preserving `CL-002` clarity.
+- [x] T005 Fix `.calendar .template-two` red bar/text alignment (`CL-031`, `CL-020`) and `CL-015` `.template-one` calendar opacity/readability in `archivedTemplateRepairs.ts`.
+- [x] T006 Implement `CL-031` click-triggered/staggered motion (`animationEngine.ts` + `archivedTemplateRepairs.ts`) and `CL-050` strict layer-depth animation ordering (background -> frame -> foreground photo -> overlay/text in `animationEngine.ts`).
+- [x] T007 Apply exact per-template layout, spacing, font-size, and z-index fixes in `archivedTemplateRepairs.ts` for `CL-023`, `CL-008`, `CL-030`, `CL-012`, `CL-004`, `CL-041`, `CL-021`, `CL-014`, `CL-006`, `CL-010`, `CL-031`, `CL-003`, `CL-015`, `CL-020`, `CL-050`, `CL-011`.
+- [x] T008 Inspect and repair all residual `CL-011` `cinelove.me` watermark patches/speckles (`76e0a2db`, `132fe766-v2`, `5ae1ecce-v3`, `932d788a-v3`, `91a1e7c1`), visually verify every image, register `reviewed-batch31-assets.json` + `templateImagePolicy.json`, and run `build-clean-image-manifest.py` + `import-cinelove-source.py --slug thiep-cuoi-11`.
+- [x] T009 Run `npx oxlint`, `npx tsc -b`, `npx vite build`, run production Chrome QA (`verify-batch31.cjs`) across `390×844` and `1280×800`, visually inspect screenshots via `read_file`, fix any remaining defects, clean up scratch files and confirm `Remaining QA processes: 0`.

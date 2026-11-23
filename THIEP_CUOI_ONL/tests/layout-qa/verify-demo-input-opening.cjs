@@ -1,0 +1,101 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const { ensureChrome, stopChrome, CDP_PORT } = require('./chrome-harness');
+const base = process.env.BASE_URL || 'http://127.0.0.1:5174';
+const out = path.resolve(__dirname, '../../../specs/016-demo-input-opening');
+const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
+async function main() {
+  await ensureChrome();
+  const target = await (await fetch(`http://127.0.0.1:${CDP_PORT}/json/new?about:blank`, { method: 'PUT' })).json();
+  const ws = new WebSocket(target.webSocketDebuggerUrl), pending = new Map(); let seq = 0;
+  const writes=[];
+  ws.onmessage = ({data}) => {const m=JSON.parse(data), p=pending.get(m.id);if(m.method==='Network.requestWillBeSent'&&!['GET','HEAD','OPTIONS'].includes(m.params.request.method))writes.push({method:m.params.request.method,url:m.params.request.url});if(p){pending.delete(m.id);m.error?p.reject(new Error(JSON.stringify(m.error))):p.resolve(m.result)}};
+  await new Promise(resolve => {ws.onopen=resolve});
+  const send = (method, params={}) => new Promise((resolve,reject)=>{pending.set(++seq,{resolve,reject});ws.send(JSON.stringify({id:seq,method,params}))});
+  const evaluate = async expression => {const r=await send('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(JSON.stringify(r.exceptionDetails));return r.result.value};
+  const wait = async expression => {for(let i=0;i<200;i++){if(await evaluate(expression))return;await pause(100)}throw Error('Timeout '+expression)};
+  const hover = async selector => {
+    await evaluate(`document.querySelector(${JSON.stringify(selector)}).scrollIntoView({block:'center'})`);await pause(150);
+    const p=await evaluate(`(()=>{const r=document.querySelector(${JSON.stringify(selector)}).getBoundingClientRect();return{x:r.left+r.width/2,y:r.top+50}})()`);
+    await send('Input.dispatchMouseEvent',{type:'mouseMoved',...p});
+  };
+  const screenshot = async name => {const r=await send('Page.captureScreenshot',{format:'png'});fs.writeFileSync(path.join(out,name+'.png'),Buffer.from(r.data,'base64'))};
+  const frameClick=async selector=>{
+    await evaluate(`fd.querySelector(${JSON.stringify(selector)}).scrollIntoView({block:'center'})`);await pause(100);
+    const p=await evaluate(`(()=>{const f=document.querySelector('[data-detail-preview] iframe').getBoundingClientRect(),r=fd.querySelector(${JSON.stringify(selector)}).getBoundingClientRect();return{x:f.left+r.left+r.width/2,y:f.top+r.top+r.height/2}})()`);
+    await send('Input.dispatchMouseEvent',{type:'mousePressed',button:'left',clickCount:1,...p});
+    await send('Input.dispatchMouseEvent',{type:'mouseReleased',button:'left',clickCount:1,...p});
+  };
+  const results=[];
+  try {
+    await send('Page.enable');await send('Page.bringToFront');await send('Network.enable');
+    await send('Network.setBlockedURLs',{urls:['https://*']});
+    for(const width of [1280,390]) {
+      await send('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:false});
+      await send('Page.navigate',{url:base+'/mau-thiep/cinelove'});await pause(600);
+      await wait(`!!document.querySelector('[data-template-id="cl-thiep-cuoi-42"]')`);
+      await evaluate(`sessionStorage.removeItem('template-demo-wishes:v1:cl-thiep-cuoi-42');document.querySelector('[data-template-id="cl-thiep-cuoi-42"]').click()`);
+      await wait(`document.querySelector('[aria-label="Chạm để mở thiệp xem trước"]')?.disabled===false`);
+      await evaluate(`window.fd=document.querySelector('[data-detail-preview] iframe').contentDocument;window.root=fd.querySelector('[data-autoscroll-root]');true`);
+      await pause(2200);
+      assert.equal(await evaluate(`root.scrollTop`),0);assert.equal(await evaluate(`fd.documentElement.dataset.clCoverOpen`),'false');
+      assert.equal(await evaluate(`!!document.querySelector('[aria-label="Chạm để mở thiệp xem trước"]')`),true);
+      await screenshot('closed-'+width);
+      if(width===1280) await frameClick('.envelope-container');
+      else await evaluate(`document.querySelector('[aria-label="Chạm để mở thiệp xem trước"]').click()`);
+      await wait(`fd.documentElement.dataset.clCoverOpen==='true'`);await pause(2700);
+      const scroll=await evaluate(`root.scrollTop`);assert.ok(scroll>30,JSON.stringify({width,scroll}));
+      assert.equal(await evaluate(`[...fd.querySelectorAll('audio')].every(m=>!m.muted)`),true);
+      assert.equal(await evaluate(`!!document.querySelector('[aria-label="Phát lại xem trước"]')`),false);
+      await frameClick('input[name="rsvp-name"]');
+      await send('Input.insertText',{text:'Khách xem thử'});
+      assert.equal(await evaluate(`fd.querySelector('input[name="rsvp-name"]').value`),'Khách xem thử');
+      await frameClick('input[name="rsvp-attendance"][value="no"]');
+      assert.equal(await evaluate(`fd.querySelector('input[name="rsvp-attendance"][value="no"]').checked`),true);
+      await frameClick('form button[type="submit"]');
+      await wait(`fd.querySelector('[data-demo-submit-notice]')?.textContent.includes('bản demo')`);
+      const noticeBounds=await evaluate(`(()=>{const n=fd.querySelector('[data-demo-submit-notice]'),r=n.getBoundingClientRect();return{top:r.top,bottom:r.bottom,height:fd.defaultView.innerHeight,position:fd.defaultView.getComputedStyle(n).position}})()`);
+      assert.ok(noticeBounds.top>=0&&noticeBounds.bottom<=noticeBounds.height+1&&noticeBounds.position==='fixed',JSON.stringify(noticeBounds));
+      assert.equal(await evaluate(`fd.querySelector('input[name="rsvp-name"]').value`),'Khách xem thử');
+      // Enter submits through the same guard and does not duplicate the notice.
+      await frameClick('input[name="rsvp-name"]');
+      await send('Input.dispatchKeyEvent',{type:'keyDown',key:'Enter',code:'Enter',windowsVirtualKeyCode:13});
+      await send('Input.dispatchKeyEvent',{type:'keyUp',key:'Enter',code:'Enter',windowsVirtualKeyCode:13});
+      assert.equal(await evaluate(`fd.querySelectorAll('[data-demo-submit-notice]').length`),1);
+      await screenshot('rsvp-demo-'+width);
+      await evaluate(`document.querySelector('[data-preview-messages] button[aria-expanded]').click()`);
+      await evaluate(`document.querySelector('[aria-label="Tên người gửi lời chúc mẫu"]').focus()`);
+      await send('Input.insertText',{text:'Bạn của cô dâu'});
+      await evaluate(`document.querySelector('[aria-label="Nội dung lời chúc mẫu"]').focus()`);
+      await send('Input.insertText',{text:'Chúc hai bạn hạnh phúc!'});
+      await evaluate(`document.querySelector('[aria-label="Gửi lời chúc mẫu"]').click()`);
+      await wait(`document.querySelector('[data-preview-messages] [role="alert"]')?.textContent.includes('bản demo')`);
+      assert.equal(await evaluate(`document.querySelector('[aria-label="Tên người gửi lời chúc mẫu"]').value`),'Bạn của cô dâu');
+      assert.equal(await evaluate(`document.querySelector('[aria-label="Nội dung lời chúc mẫu"]').value`),'Chúc hai bạn hạnh phúc!');
+      assert.equal(await evaluate(`document.querySelectorAll('[aria-label="Danh sách lời chúc mẫu"] li').length`),24);
+      assert.equal(await evaluate(`sessionStorage.getItem('template-demo-wishes:v1:cl-thiep-cuoi-42')`),null);
+      await screenshot('message-demo-'+width);
+      const actions=await evaluate(`[...document.querySelectorAll('[role="dialog"] button')].filter(b=>!b.closest('[data-detail-preview]')).map(b=>b.textContent.trim()).filter(Boolean)`);
+      assert.deepEqual(actions,['Chỉnh sửa mẫu này','Video demo']);
+      await evaluate(`document.querySelector('[aria-label="Đóng"]').click()`);await wait(`document.querySelectorAll('iframe').length===0`);
+      results.push({width,idleClosed:true,openedScroll:scroll,playOnly:true,rsvpTyped:true,rsvpBlocked:true,enterBlocked:true,wishTyped:true,wishBlocked:true,draftsRetained:true,seedCount:24});
+    }
+    await send('Emulation.setDeviceMetricsOverride',{width:1440,height:1000,deviceScaleFactor:1,mobile:false});
+    await send('Page.navigate',{url:base+'/preview/thiep-cuoi-42'});await pause(600);
+    await wait(`!!document.querySelector('.feedLayout_composerInput__z_xii')`);
+    await evaluate(`document.querySelector('.feedLayout_composerInput__z_xii').focus()`);
+    await send('Input.insertText',{text:'Lời chúc trong video demo'});
+    await evaluate(`document.querySelector('[aria-label="Gửi lời chúc"]').click()`);
+    await wait(`document.body.textContent.includes('Đây là bản demo nên không thể gửi thông tin')`);
+    assert.equal(await evaluate(`document.querySelector('.feedLayout_composerInput__z_xii').value`),'Lời chúc trong video demo');
+    assert.ok(await evaluate(`document.querySelector('.feedLayout_count__r6jnL').textContent.startsWith('24 ')`));
+    await wait(`document.querySelector('iframe')?.contentDocument?.documentElement.dataset.demoFormsReady==='true'`);
+    await evaluate(`document.querySelector('iframe').contentDocument.querySelector('form').requestSubmit();true`);
+    await wait(`document.querySelector('iframe').contentDocument.querySelector('[data-demo-submit-notice]')?.textContent.includes('bản demo')`);
+    assert.deepEqual(writes,[],'Demo confirmation must not make network writes');
+    fs.writeFileSync(path.join(out,process.env.REPAIR_PRODUCTION?'production.json':'development.json'),JSON.stringify({results,writes,fullScreenDemoBlocked:true},null,2));
+    console.log('Demo typing, blocked confirmation and click-only detail opening passed',results);
+  } finally {await send('Page.close');ws.close();stopChrome()}
+}
+main().catch(error=>{console.error(error);process.exitCode=1});

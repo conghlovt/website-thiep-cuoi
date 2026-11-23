@@ -1,0 +1,2 @@
+﻿# Bìa xuất hiện trước nội dung trong preview chi tiết
+Khi mở chi tiết mẫu thiệp, ảnh nội dung không được xuất hiện trước bìa trong lúc iframe đang tải. Hiển thị trạng thái tải trung tính cho tới khi bìa được chuẩn bị xong. Với C42, khung đầu tiên sau tải phải là phong bì đóng và scrollTop bằng 0. Chạm trực tiếp vào preview mở thiệp, phát nhạc và bắt đầu cuộn. Kiểm tra cả desktop và mobile với tải iframe bị trì hoãn có chủ ý.

@@ -1,0 +1,37 @@
+{
+  "results": [
+    {
+      "mode": "video-demo",
+      "width": 390,
+      "toolbarHidden": true,
+      "v2Count": 3,
+      "venueText": "Trung Tâm Tiệc Cưới Grand Palace",
+      "rsvpOk": true
+    },
+    {
+      "mode": "video-demo",
+      "width": 1280,
+      "toolbarHidden": true,
+      "v2Count": 3,
+      "venueText": "Trung Tâm Tiệc Cưới Grand Palace",
+      "rsvpOk": true
+    },
+    {
+      "mode": "detail-modal",
+      "width": 390,
+      "legacyVisible": false,
+      "eyeButtons": 0,
+      "qrOk": true,
+      "scrollTop": 23
+    },
+    {
+      "mode": "detail-modal",
+      "width": 1280,
+      "legacyVisible": false,
+      "eyeButtons": 0,
+      "qrOk": true,
+      "scrollTop": 26
+    }
+  ],
+  "writes": []
+}

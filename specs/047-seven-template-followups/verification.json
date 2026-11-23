@@ -1,0 +1,1694 @@
+[
+  {
+    "code": "CL-090",
+    "slug": "thiep-cuoi-90",
+    "standalone": false,
+    "width": 390,
+    "shots": [
+      "CL-090-app-390-section.png",
+      "CL-090-app-390-footer.png"
+    ],
+    "initial": {
+      "nodes": 156,
+      "heroReplaying": true,
+      "audio": [
+        {
+          "ready": 4,
+          "paused": true,
+          "time": 0
+        }
+      ]
+    },
+    "widgets": {
+      "weekdays": [
+        "T2 T3 T4 T5 T6 T7 CN"
+      ],
+      "countdown": false
+    },
+    "depth": {
+      "count": 78,
+      "violations": []
+    },
+    "content": {
+      "overflow": false,
+      "broken": [],
+      "hiddenText": 0
+    },
+    "geometry": [
+      {
+        "id": "9zus71OXK_",
+        "text": "I love you for you",
+        "rect": {
+          "x": 7.9375,
+          "y": -2476.890625,
+          "width": 302.09375,
+          "height": 60.09375,
+          "bottom": -2416.796875
+        }
+      },
+      {
+        "id": "Xyb4v3ZhUu",
+        "text": "",
+        "rect": {
+          "x": 29.28125,
+          "y": -2885.125,
+          "width": 259.421875,
+          "height": 390.609375,
+          "bottom": -2494.515625
+        }
+      },
+      {
+        "id": "nt-SuG3_wT",
+        "text": "/“Hết lần này đến lần khác mang lãng mạn riêng tư công khai cho cả thế giới Là hết lần này đến lần khác cảm thấy, có được em là điều rất đáng để khoe khoang”",
+        "rect": {
+          "x": 8.265625,
+          "y": -2424.46875,
+          "width": 302.09375,
+          "height": 73.25,
+          "bottom": -2351.21875
+        }
+      }
+    ]
+  },
+  {
+    "code": "CL-090",
+    "slug": "thiep-cuoi-90",
+    "standalone": false,
+    "width": 1280,
+    "shots": [
+      "CL-090-app-1280-section.png",
+      "CL-090-app-1280-footer.png"
+    ],
+    "initial": {
+      "nodes": 156,
+      "heroReplaying": true,
+      "audio": [
+        {
+          "ready": 4,
+          "paused": true,
+          "time": 0
+        }
+      ]
+    },
+    "widgets": {
+      "weekdays": [
+        "T2 T3 T4 T5 T6 T7 CN"
+      ],
+      "countdown": false
+    },
+    "depth": {
+      "count": 78,
+      "violations": []
+    },
+    "content": {
+      "overflow": false,
+      "broken": [],
+      "hiddenText": 0
+    },
+    "geometry": [
+      {
+        "id": "9zus71OXK_",
+        "text": "I love you for you",
+        "rect": {
+          "x": 9.21875,
+          "y": -3054.046875,
+          "width": 350.546875,
+          "height": 69.75,
+          "bottom": -2984.296875
+        }
+      },
+      {
+        "id": "Xyb4v3ZhUu",
+        "text": "",
+        "rect": {
+          "x": 33.984375,
+          "y": -3527.75,
+          "width": 301.015625,
+          "height": 453.265625,
+          "bottom": -3074.484375
+        }
+      },
+      {
+        "id": "nt-SuG3_wT",
+        "text": "/“Hết lần này đến lần khác mang lãng mạn riêng tư công khai cho cả thế giới Là hết lần này đến lần khác cảm thấy, có được em là điều rất đáng để khoe khoang”",
+        "rect": {
+          "x": 9.59375,
+          "y": -2993.234375,
+          "width": 350.546875,
+          "height": 85,
+          "bottom": -2908.234375
+        }
+      }
+    ]
+  },
+  {
+    "code": "CL-090",
+    "slug": "thiep-cuoi-90",
+    "standalone": true,
+    "width": 390,
+    "shots": [
+      "CL-090-html-390-section.png",
+      "CL-090-html-390-footer.png"
+    ],
+    "initial": {
+      "nodes": 156,
+      "heroReplaying": true,
+      "audio": [
+        {
+          "ready": 4,
+          "paused": true,
+          "time": 0
+        }
+      ]
+    },
+    "widgets": {
+      "weekdays": [
+        "T2 T3 T4 T5 T6 T7 CN"
+      ],
+      "countdown": false
+    },
+    "depth": {
+      "count": 78,
+      "violations": []
+    },
+    "content": {
+      "overflow": false,
+      "broken": [],
+      "hiddenText": 0
+    },
+    "geometry": [
+      {
+        "id": "9zus71OXK_",
+        "text": "I love you for you",
+        "rect": {
+          "x": 9.59375,
+          "y": -3031.453125,
+          "width": 364.796875,
+          "height": 72.578125,
+          "bottom": -2958.875
+        }
+      },
+      {
+        "id": "Xyb4v3ZhUu",
+        "text": "",
+        "rect": {
+          "x": 35.359375,
+          "y": -3524.40625,
+          "width": 313.265625,
+          "height": 471.6875,
+          "bottom": -3052.71875
+        }
+      },
+      {
+        "id": "nt-SuG3_wT",
+        "text": "/“Hết lần này đến lần khác mang lãng mạn riêng tư công khai cho cả thế giới Là hết lần này đến lần khác cảm thấy, có được em là điều rất đáng để khoe khoang”",
+        "rect": {
+          "x": 9.96875,
+          "y": -2968.15625,
+          "width": 364.796875,
+          "height": 88.5,
+          "bottom": -2879.65625
+        }
+      }
+    ]
+  },
+  {
+    "code": "CL-090",
+    "slug": "thiep-cuoi-90",
+    "standalone": true,
+    "width": 1280,
+    "shots": [
+      "CL-090-html-1280-section.png",
+      "CL-090-html-1280-footer.png"
+    ],
+    "initial": {
+      "nodes": 156,
+      "heroReplaying": true,
+      "audio": [
+        {
+          "ready": 4,
+          "paused": true,
+          "time": 0
+        }
+      ]
+    },
+    "widgets": {
+      "weekdays": [
+        "T2 T3 T4 T5 T6 T7 CN"
+      ],
+      "countdown": false
+    },
+    "depth": {
+      "count": 78,
+      "violations": []
+    },
+    "content": {
+      "overflow": false,
+      "broken": [],
+      "hiddenText": 0
+    },
+    "geometry": [
+      {
+        "id": "9zus71OXK_",
+        "text": "I love you for you",
+        "rect": {
+          "x": 402.34375,
+          "y": -4185.046875,
+          "width": 469.296875,
+          "height": 93.375,
+          "bottom": -4091.671875
+        }
+      },
+      {
+        "id": "Xyb4v3ZhUu",
+        "text": "",
+        "rect": {
+          "x": 435.5,
+          "y": -4819.21875,
+          "width": 403,
+          "height": 606.8125,
+          "bottom": -4212.40625
+        }
+      },
+      {
+        "id": "nt-SuG3_wT",
+        "text": "/“Hết lần này đến lần khác mang lãng mạn riêng tư công khai cho cả thế giới Là hết lần này đến lần khác cảm thấy, có được em là điều rất đáng để khoe khoang”",
+        "rect": {
+          "x": 402.84375,
+          "y": -4103.625,
+          "width": 469.296875,
+          "height": 113.75,
+          "bottom": -3989.875
+        }
+      }
+    ]
+  },
+  {
+    "code": "CL-147",
+    "slug": "thiep-cuoi-147",
+    "standalone": false,
+    "width": 390,
+    "shots": [
+      "CL-147-app-390-section.png",
+      "CL-147-app-390-footer.png"
+    ],
+    "initial": {
+      "nodes": 138,
+      "heroReplaying": true,
+      "audio": [
+        {
+          "ready": 4,
+          "paused": true,
+          "time": 0
+        }
+      ]
+    },
+    "widgets": {
+      "weekdays": [
+        "T2 T3 T4 T5 T6 T7 CN"
+      ],
+      "countdown": false
+    },
+    "depth": {
+      "count": 69,
+      "violations": []
+    },
+    "content": {
+      "overflow": false,
+      "broken": [],
+      "hiddenText": 0
+    },
+    "rsvp": {
+      "modal": true,
+      "values": [],
+      "forms": 1
+    },
+    "geometry": []
+  },
+  {
+    "code": "CL-147",
+    "slug": "thiep-cuoi-147",
+    "standalone": false,
+    "width": 1280,
+    "shots": [
+      "CL-147-app-1280-section.png",
+      "CL-147-app-1280-footer.png"
+    ],
+    "initial": {
+      "nodes": 138,
+      "heroReplaying": true,
+      "audio": [
+        {
+          "ready": 4,
+          "paused": true,
+          "time": 0
+        }
+      ]
+    },
+    "widgets": {
+      "weekdays": [
+        "T2 T3 T4 T5 T6 T7 CN"
+      ],
+      "countdown": false
+    },
+    "depth": {
+      "count": 69,
+      "violations": []
+    },
+    "content": {
+      "overflow": false,
+      "broken": [],
+      "hiddenText": 0
+    },
+    "rsvp": {
+      "modal": true,
+      "values": [],
+      "forms": 1
+    },
+    "geometry": []
+  },
+  {
+    "code": "CL-147",
+    "slug": "thiep-cuoi-147",
+    "standalone": true,
+    "width": 390,
+    "shots": [
+      "CL-147-html-390-section.png",
+      "CL-147-html-390-footer.png"
+    ],
+    "initial": {
+      "nodes": 138,
+      "heroReplaying": true,
+      "audio": [
+        {
+          "ready": 4,
+          "paused": true,
+          "time": 0
+        }
+      ]
+    },
+    "widgets": {
+      "weekdays": [
+        "T2 T3 T4 T5 T6 T7 CN"
+      ],
+      "countdown": false
+    },
+    "depth": {
+      "count": 69,
+      "violations": []
+    },
+    "content": {
+      "overflow": false,
+      "broken": [],
+      "hiddenText": 0
+    },
+    "rsvp": {
+      "modal": true,
+      "values": [],
+      "forms": 1
+    },
+    "geometry": []
+  },
+  {
+    "code": "CL-147",
+    "slug": "thiep-cuoi-147",
+    "standalone": true,
+    "width": 1280,
+    "shots": [
+      "CL-147-html-1280-section.png",
+      "CL-147-html-1280-footer.png"
+    ],
+    "initial": {
+      "nodes": 138,
+      "heroReplaying": true,
+      "audio": [
+        {
+          "ready": 4,
+          "paused": true,
+          "time": 0
+        }
+      ]
+    },
+    "widgets": {
+      "weekdays": [
+        "T2 T3 T4 T5 T6 T7 CN"
+      ],
+      "countdown": false
+    },
+    "depth": {
+      "count": 69,
+      "violations": []
+    },
+    "content": {
+      "overflow": false,
+      "broken": [],
+      "hiddenText": 0
+    },
+    "rsvp": {
+      "modal": true,
+      "values": [],
+      "forms": 1
+    },
+    "geometry": []
+  },
+  {
+    "code": "CL-153",
+    "slug": "thiep-cuoi-153",
+    "standalone": false,
+    "width": 390,
+    "shots": [
+      "CL-153-app-390-section.png",
+      "CL-153-app-390-portraits.png",
+      "CL-153-app-390-footer.png"
+    ],
+    "initial": {
+      "nodes": 134,
+      "heroReplaying": false,
+      "audio": [
+        {
+          "ready": 4,
+          "paused": true,
+          "time": 0
+        }
+      ]
+    },
+    "widgets": {
+      "weekdays": [],
+      "countdown": false
+    },
+    "depth": {
+      "count": 67,
+      "violations": []
+    },
+    "content": {
+      "overflow": false,
+      "broken": [],
+      "hiddenText": 0
+    },
+    "geometry": [
+      {
+        "id": "FpKyda3zOy",
+        "text": "Trang Tuấn",
+        "rect": {
+          "x": 7.625,
+          "y": -1604.03125,
+          "width": 148.8125,
+          "height": 44.765625,
+          "bottom": -1559.265625
+        }
+      },
+      {
+        "id": "JrpoOrfxvz",
+        "text": "Hải Ly",
+        "rect": {
+          "x": 161.53125,
+          "y": -1604.03125,
+          "width": 148.8125,
+          "height": 44.765625,
+          "bottom": -1559.265625
+        }
+      },
+      {
+        "id": "MgdsGE1sRj",
+        "text": "",
+        "rect": {
+          "x": 15.4375,
+          "y": -1793.5625,
+          "width": 122.640625,
+          "height": 171.671875,
+          "bottom": -1621.890625
+        }
+      },
+      {
+        "id": "_IXUq_ymID",
+        "text": "",
+        "rect": {
+          "x": 179.296875,
+          "y": -1793.515625,
+          "width": 122.640625,
+          "height": 171.671875,
+          "bottom": -1621.84375
+        }
+      }
+    ]
+  },
+  {
+    "code": "CL-153",
+    "slug": "thiep-cuoi-153",
+    "standalone": false,
+    "width": 1280,
+    "shots": [
+      "CL-153-app-1280-section.png",
+      "CL-153-app-1280-portraits.png",
+      "CL-153-app-1280-footer.png"
+    ],
+    "initial": {
+      "nodes": 134,
+      "heroReplaying": false,
+      "audio": [
+        {
+          "ready": 4,
+          "paused": true,
+          "time": 0
+        }
+      ]
+    },
+    "widgets": {
+      "weekdays": [],
+      "countdown": false
+    },
+    "depth": {
+      "count": 67,
+      "violations": []
+    },
+    "content": {
+      "overflow": false,
+      "broken": [],
+      "hiddenText": 0
+    },
+    "geometry": [
+      {
+        "id": "FpKyda3zOy",
+        "text": "Trang Tuấn",
+        "rect": {
+          "x": 8.84375,
+          "y": -2041.921875,
+          "width": 172.6875,
+          "height": 51.953125,
+          "bottom": -1989.96875
+        }
+      },
+      {
+        "id": "JrpoOrfxvz",
+        "text": "Hải Ly",
+        "rect": {
+          "x": 187.4375,
+          "y": -2041.921875,
+          "width": 172.6875,
+          "height": 51.953125,
+          "bottom": -1989.96875
+        }
+      },
+      {
+        "id": "MgdsGE1sRj",
+        "text": "",
+        "rect": {
+          "x": 17.90625,
+          "y": -2261.84375,
+          "width": 142.3125,
+          "height": 199.203125,
+          "bottom": -2062.640625
+        }
+      },
+      {
+        "id": "_IXUq_ymID",
+        "text": "",
+        "rect": {
+          "x": 208.0625,
+          "y": -2261.796875,
+          "width": 142.3125,
+          "height": 199.203125,
+          "bottom": -2062.59375
+        }
+      }
+    ]
+  },
+  {
+    "code": "CL-153",
+    "slug": "thiep-cuoi-153",
+    "standalone": true,
+    "width": 390,
+    "shots": [
+      "CL-153-html-390-section.png",
+      "CL-153-html-390-portraits.png",
+      "CL-153-html-390-footer.png"
+    ],
+    "initial": {
+      "nodes": 134,
+      "heroReplaying": false,
+      "audio": [
+        {
+          "ready": 4,
+          "paused": true,
+          "time": 0
+        }
+      ]
+    },
+    "widgets": {
+      "weekdays": [],
+      "countdown": false
+    },
+    "depth": {
+      "count": 67,
+      "violations": []
+    },
+    "content": {
+      "overflow": false,
+      "broken": [],
+      "hiddenText": 0
+    },
+    "geometry": [
+      {
+        "id": "FpKyda3zOy",
+        "text": "Trang Tuấn",
+        "rect": {
+          "x": 9.203125,
+          "y": -1975.765625,
+          "width": 179.703125,
+          "height": 54.0625,
+          "bottom": -1921.703125
+        }
+      },
+      {
+        "id": "JrpoOrfxvz",
+        "text": "Hải Ly",
+        "rect": {
+          "x": 195.0625,
+          "y": -1975.765625,
+          "width": 179.703125,
+          "height": 54.0625,
+          "bottom": -1921.703125
+        }
+      },
+      {
+        "id": "MgdsGE1sRj",
+        "text": "",
+        "rect": {
+          "x": 18.640625,
+          "y": -2204.625,
+          "width": 148.09375,
+          "height": 207.296875,
+          "bottom": -1997.328125
+        }
+      },
+      {
+        "id": "_IXUq_ymID",
+        "text": "",
+        "rect": {
+          "x": 216.515625,
+          "y": -2204.578125,
+          "width": 148.09375,
+          "height": 207.296875,
+          "bottom": -1997.28125
+        }
+      }
+    ]
+  },
+  {
+    "code": "CL-153",
+    "slug": "thiep-cuoi-153",
+    "standalone": true,
+    "width": 1280,
+    "shots": [
+      "CL-153-html-1280-section.png",
+      "CL-153-html-1280-portraits.png",
+      "CL-153-html-1280-footer.png"
+    ],
+    "initial": {
+      "nodes": 134,
+      "heroReplaying": false,
+      "audio": [
+        {
+          "ready": 4,
+          "paused": true,
+          "time": 0
+        }
+      ]
+    },
+    "widgets": {
+      "weekdays": [],
+      "countdown": false
+    },
+    "depth": {
+      "count": 67,
+      "violations": []
+    },
+    "content": {
+      "overflow": false,
+      "broken": [],
+      "hiddenText": 0
+    },
+    "geometry": [
+      {
+        "id": "FpKyda3zOy",
+        "text": "Trang Tuấn",
+        "rect": {
+          "x": 401.84375,
+          "y": -2826.671875,
+          "width": 231.1875,
+          "height": 69.546875,
+          "bottom": -2757.125
+        }
+      },
+      {
+        "id": "JrpoOrfxvz",
+        "text": "Hải Ly",
+        "rect": {
+          "x": 640.9375,
+          "y": -2826.671875,
+          "width": 231.1875,
+          "height": 69.546875,
+          "bottom": -2757.125
+        }
+      },
+      {
+        "id": "MgdsGE1sRj",
+        "text": "",
+        "rect": {
+          "x": 413.96875,
+          "y": -3121.09375,
+          "width": 190.515625,
+          "height": 266.6875,
+          "bottom": -2854.40625
+        }
+      },
+      {
+        "id": "_IXUq_ymID",
+        "text": "",
+        "rect": {
+          "x": 668.546875,
+          "y": -3121.03125,
+          "width": 190.515625,
+          "height": 266.6875,
+          "bottom": -2854.34375
+        }
+      }
+    ]
+  },
+  {
+    "code": "CL-162",
+    "slug": "thiep-cuoi-162",
+    "standalone": false,
+    "width": 390,
+    "shots": [
+      "CL-162-app-390-section.png",
+      "CL-162-app-390-footer.png"
+    ],
+    "initial": {
+      "nodes": 141,
+      "heroReplaying": false,
+      "audio": [
+        {
+          "ready": 4,
+          "paused": true,
+          "time": 0
+        }
+      ]
+    },
+    "widgets": {
+      "weekdays": [],
+      "countdown": false
+    },
+    "depth": {
+      "count": 71,
+      "violations": []
+    },
+    "content": {
+      "overflow": false,
+      "broken": [],
+      "hiddenText": 0
+    },
+    "geometry": [
+      {
+        "id": "W_JOAfjWYk",
+        "text": "Cảm ơn!",
+        "rect": {
+          "x": 9.09375,
+          "y": 541.234375,
+          "width": 302.09375,
+          "height": 23.15625,
+          "bottom": 564.390625
+        }
+      },
+      {
+        "id": "08uAM0t1Li",
+        "text": "",
+        "rect": {
+          "x": 120.46875,
+          "y": 656.03125,
+          "width": 70.375,
+          "height": 47.484375,
+          "bottom": 703.515625
+        }
+      }
+    ]
+  },
+  {
+    "code": "CL-162",
+    "slug": "thiep-cuoi-162",
+    "standalone": false,
+    "width": 1280,
+    "shots": [
+      "CL-162-app-1280-section.png",
+      "CL-162-app-1280-footer.png"
+    ],
+    "initial": {
+      "nodes": 141,
+      "heroReplaying": false,
+      "audio": [
+        {
+          "ready": 4,
+          "paused": true,
+          "time": 0
+        }
+      ]
+    },
+    "widgets": {
+      "weekdays": [],
+      "countdown": false
+    },
+    "depth": {
+      "count": 71,
+      "violations": []
+    },
+    "content": {
+      "overflow": false,
+      "broken": [],
+      "hiddenText": 0
+    },
+    "geometry": [
+      {
+        "id": "W_JOAfjWYk",
+        "text": "Cảm ơn!",
+        "rect": {
+          "x": 10.546875,
+          "y": 448.40625,
+          "width": 350.546875,
+          "height": 26.84375,
+          "bottom": 475.25
+        }
+      },
+      {
+        "id": "08uAM0t1Li",
+        "text": "",
+        "rect": {
+          "x": 139.796875,
+          "y": 581.625,
+          "width": 81.671875,
+          "height": 55.09375,
+          "bottom": 636.71875
+        }
+      }
+    ]
+  },
+  {
+    "code": "CL-162",
+    "slug": "thiep-cuoi-162",
+    "standalone": true,
+    "width": 390,
+    "shots": [
+      "CL-162-html-390-section.png",
+      "CL-162-html-390-footer.png"
+    ],
+    "initial": {
+      "nodes": 141,
+      "heroReplaying": false,
+      "audio": [
+        {
+          "ready": 4,
+          "paused": true,
+          "time": 0
+        }
+      ]
+    },
+    "widgets": {
+      "weekdays": [],
+      "countdown": false
+    },
+    "depth": {
+      "count": 71,
+      "violations": []
+    },
+    "content": {
+      "overflow": false,
+      "broken": [],
+      "hiddenText": 0
+    },
+    "geometry": [
+      {
+        "id": "W_JOAfjWYk",
+        "text": "Cảm ơn!",
+        "rect": {
+          "x": 10.96875,
+          "y": 548.9072265625,
+          "width": 364.796875,
+          "height": 27.9375,
+          "bottom": 576.8447265625
+        }
+      },
+      {
+        "id": "08uAM0t1Li",
+        "text": "",
+        "rect": {
+          "x": 145.484375,
+          "y": 684.75,
+          "width": 84.984375,
+          "height": 57.34375,
+          "bottom": 742.09375
+        }
+      }
+    ]
+  },
+  {
+    "code": "CL-162",
+    "slug": "thiep-cuoi-162",
+    "standalone": true,
+    "width": 1280,
+    "shots": [
+      "CL-162-html-1280-section.png",
+      "CL-162-html-1280-footer.png"
+    ],
+    "initial": {
+      "nodes": 141,
+      "heroReplaying": false,
+      "audio": [
+        {
+          "ready": 4,
+          "paused": true,
+          "time": 0
+        }
+      ]
+    },
+    "widgets": {
+      "weekdays": [],
+      "countdown": false
+    },
+    "depth": {
+      "count": 71,
+      "violations": []
+    },
+    "content": {
+      "overflow": false,
+      "broken": [],
+      "hiddenText": 0
+    },
+    "geometry": [
+      {
+        "id": "W_JOAfjWYk",
+        "text": "Cảm ơn!",
+        "rect": {
+          "x": 404.125,
+          "y": 420.3125,
+          "width": 469.296875,
+          "height": 35.953125,
+          "bottom": 456.265625
+        }
+      },
+      {
+        "id": "08uAM0t1Li",
+        "text": "",
+        "rect": {
+          "x": 577.15625,
+          "y": 595.25,
+          "width": 109.328125,
+          "height": 73.765625,
+          "bottom": 669.015625
+        }
+      }
+    ]
+  },
+  {
+    "code": "CL-188",
+    "slug": "thiep-valentine-1",
+    "standalone": false,
+    "width": 390,
+    "shots": [
+      "CL-188-app-390-section.png",
+      "CL-188-app-390-footer.png"
+    ],
+    "initial": {
+      "nodes": 120,
+      "heroReplaying": false,
+      "audio": [
+        {
+          "ready": 4,
+          "paused": true,
+          "time": 0
+        }
+      ]
+    },
+    "widgets": {
+      "weekdays": [],
+      "countdown": false
+    },
+    "depth": {
+      "count": 60,
+      "violations": []
+    },
+    "content": {
+      "overflow": false,
+      "broken": [],
+      "hiddenText": 0
+    },
+    "geometry": [
+      {
+        "id": "AlzQDw1G-B",
+        "text": "Thanh Loan - Đức Anh",
+        "rect": {
+          "x": 51.85145950317383,
+          "y": 81.9951171875,
+          "width": 113.78146362304688,
+          "height": 21.400390625,
+          "bottom": 103.3955078125
+        }
+      },
+      {
+        "id": "jGqRQoI0Pg",
+        "text": "Thanh Loan - Đức Anh",
+        "rect": {
+          "x": 161.59274291992188,
+          "y": 177.15899658203125,
+          "width": 111.79888916015625,
+          "height": 34.1976318359375,
+          "bottom": 211.35662841796875
+        }
+      },
+      {
+        "id": "8grHT1Sx58",
+        "text": "Thanh Loan - Đức Anh",
+        "rect": {
+          "x": 111.8868637084961,
+          "y": 286.46270751953125,
+          "width": 100.55440521240234,
+          "height": 58.57452392578125,
+          "bottom": 345.0372314453125
+        }
+      }
+    ]
+  },
+  {
+    "code": "CL-188",
+    "slug": "thiep-valentine-1",
+    "standalone": false,
+    "width": 1280,
+    "shots": [
+      "CL-188-app-1280-section.png",
+      "CL-188-app-1280-footer.png"
+    ],
+    "initial": {
+      "nodes": 120,
+      "heroReplaying": false,
+      "audio": [
+        {
+          "ready": 4,
+          "paused": true,
+          "time": 0
+        }
+      ]
+    },
+    "widgets": {
+      "weekdays": [],
+      "countdown": false
+    },
+    "depth": {
+      "count": 60,
+      "violations": []
+    },
+    "content": {
+      "overflow": false,
+      "broken": [],
+      "hiddenText": 0
+    },
+    "geometry": [
+      {
+        "id": "AlzQDw1G-B",
+        "text": "Thanh Loan - Đức Anh",
+        "rect": {
+          "x": 60.180660247802734,
+          "y": -84.1051025390625,
+          "width": 132.029296875,
+          "height": 24.819580078125,
+          "bottom": -59.2855224609375
+        }
+      },
+      {
+        "id": "jGqRQoI0Pg",
+        "text": "Thanh Loan - Đức Anh",
+        "rect": {
+          "x": 187.50999450683594,
+          "y": 26.3121337890625,
+          "width": 129.7300262451172,
+          "height": 39.672607421875,
+          "bottom": 65.9847412109375
+        }
+      },
+      {
+        "id": "8grHT1Sx58",
+        "text": "Thanh Loan - Đức Anh",
+        "rect": {
+          "x": 129.84033203125,
+          "y": 153.1385498046875,
+          "width": 116.6787109375,
+          "height": 67.957275390625,
+          "bottom": 221.0958251953125
+        }
+      }
+    ]
+  },
+  {
+    "code": "CL-188",
+    "slug": "thiep-valentine-1",
+    "standalone": true,
+    "width": 390,
+    "shots": [
+      "CL-188-html-390-section.png",
+      "CL-188-html-390-footer.png"
+    ],
+    "initial": {
+      "nodes": 120,
+      "heroReplaying": false,
+      "audio": [
+        {
+          "ready": 4,
+          "paused": true,
+          "time": 0
+        }
+      ]
+    },
+    "widgets": {
+      "weekdays": [],
+      "countdown": false
+    },
+    "depth": {
+      "count": 60,
+      "violations": []
+    },
+    "content": {
+      "overflow": false,
+      "broken": [],
+      "hiddenText": 0
+    },
+    "geometry": [
+      {
+        "id": "AlzQDw1G-B",
+        "text": "Thanh Loan - Đức Anh",
+        "rect": {
+          "x": 62.620121002197266,
+          "y": 55.9130859375,
+          "width": 137.400390625,
+          "height": 25.830078125,
+          "bottom": 81.7431640625
+        }
+      },
+      {
+        "id": "jGqRQoI0Pg",
+        "text": "Thanh Loan - Đức Anh",
+        "rect": {
+          "x": 195.13746643066406,
+          "y": 170.8314208984375,
+          "width": 135.00633239746094,
+          "height": 41.290283203125,
+          "bottom": 212.1217041015625
+        }
+      },
+      {
+        "id": "8grHT1Sx58",
+        "text": "Thanh Loan - Đức Anh",
+        "rect": {
+          "x": 135.11195373535156,
+          "y": 302.8209228515625,
+          "width": 121.41673278808594,
+          "height": 70.717529296875,
+          "bottom": 373.5384521484375
+        }
+      }
+    ]
+  },
+  {
+    "code": "CL-188",
+    "slug": "thiep-valentine-1",
+    "standalone": true,
+    "width": 1280,
+    "shots": [
+      "CL-188-html-1280-section.png",
+      "CL-188-html-1280-footer.png"
+    ],
+    "initial": {
+      "nodes": 120,
+      "heroReplaying": false,
+      "audio": [
+        {
+          "ready": 4,
+          "paused": true,
+          "time": 0
+        }
+      ]
+    },
+    "widgets": {
+      "weekdays": [],
+      "countdown": false
+    },
+    "depth": {
+      "count": 60,
+      "violations": []
+    },
+    "content": {
+      "overflow": false,
+      "broken": [],
+      "hiddenText": 0
+    },
+    "geometry": [
+      {
+        "id": "AlzQDw1G-B",
+        "text": "Thanh Loan - Đức Anh",
+        "rect": {
+          "x": 470.56719970703125,
+          "y": -213.53564453125,
+          "width": 176.75628662109375,
+          "height": 33.2275390625,
+          "bottom": -180.30810546875
+        }
+      },
+      {
+        "id": "jGqRQoI0Pg",
+        "text": "Thanh Loan - Đức Anh",
+        "rect": {
+          "x": 641.0343017578125,
+          "y": -65.7139892578125,
+          "width": 173.681396484375,
+          "height": 53.115478515625,
+          "bottom": -12.5985107421875
+        }
+      },
+      {
+        "id": "8grHT1Sx58",
+        "text": "Thanh Loan - Đức Anh",
+        "rect": {
+          "x": 563.825439453125,
+          "y": 104.078369140625,
+          "width": 156.20849609375,
+          "height": 90.98388671875,
+          "bottom": 195.062255859375
+        }
+      }
+    ]
+  },
+  {
+    "code": "CL-137",
+    "slug": "thiep-cuoi-137",
+    "standalone": false,
+    "width": 390,
+    "shots": [
+      "CL-137-app-390-section.png",
+      "CL-137-app-390-footer.png"
+    ],
+    "initial": {
+      "nodes": 93,
+      "heroReplaying": false,
+      "audio": [
+        {
+          "ready": 4,
+          "paused": true,
+          "time": 0
+        }
+      ]
+    },
+    "widgets": {
+      "weekdays": [],
+      "countdown": false
+    },
+    "depth": {
+      "count": 47,
+      "violations": []
+    },
+    "lazy": {
+      "native": 4,
+      "pending": 16,
+      "loaded": 0,
+      "afterSweep": {
+        "pending": 0,
+        "loaded": 16
+      }
+    },
+    "motion": {
+      "before": "0",
+      "id": "hOJSOnvW2w",
+      "during": "0.755066",
+      "after": "1"
+    },
+    "content": {
+      "overflow": false,
+      "broken": [],
+      "hiddenText": 0
+    },
+    "geometry": []
+  },
+  {
+    "code": "CL-137",
+    "slug": "thiep-cuoi-137",
+    "standalone": false,
+    "width": 1280,
+    "shots": [
+      "CL-137-app-1280-section.png",
+      "CL-137-app-1280-footer.png"
+    ],
+    "initial": {
+      "nodes": 93,
+      "heroReplaying": false,
+      "audio": [
+        {
+          "ready": 4,
+          "paused": false,
+          "time": 0.563831
+        }
+      ]
+    },
+    "widgets": {
+      "weekdays": [],
+      "countdown": false
+    },
+    "depth": {
+      "count": 47,
+      "violations": []
+    },
+    "lazy": {
+      "native": 4,
+      "pending": 16,
+      "loaded": 0,
+      "afterSweep": {
+        "pending": 0,
+        "loaded": 16
+      }
+    },
+    "motion": {
+      "before": "0",
+      "id": "hOJSOnvW2w",
+      "during": "0.771198",
+      "after": "1"
+    },
+    "content": {
+      "overflow": false,
+      "broken": [],
+      "hiddenText": 0
+    },
+    "geometry": []
+  },
+  {
+    "code": "CL-137",
+    "slug": "thiep-cuoi-137",
+    "standalone": true,
+    "width": 390,
+    "shots": [
+      "CL-137-html-390-section.png",
+      "CL-137-html-390-footer.png"
+    ],
+    "initial": {
+      "nodes": 93,
+      "heroReplaying": false,
+      "audio": [
+        {
+          "ready": 4,
+          "paused": true,
+          "time": 0
+        }
+      ]
+    },
+    "widgets": {
+      "weekdays": [],
+      "countdown": false
+    },
+    "depth": {
+      "count": 47,
+      "violations": []
+    },
+    "lazy": {
+      "native": 4,
+      "pending": 16,
+      "loaded": 0,
+      "afterSweep": {
+        "pending": 0,
+        "loaded": 16
+      }
+    },
+    "motion": {
+      "before": "0",
+      "id": "hOJSOnvW2w",
+      "during": "0.75465",
+      "after": "1"
+    },
+    "content": {
+      "overflow": false,
+      "broken": [],
+      "hiddenText": 0
+    },
+    "geometry": []
+  },
+  {
+    "code": "CL-137",
+    "slug": "thiep-cuoi-137",
+    "standalone": true,
+    "width": 1280,
+    "shots": [
+      "CL-137-html-1280-section.png",
+      "CL-137-html-1280-footer.png"
+    ],
+    "initial": {
+      "nodes": 93,
+      "heroReplaying": false,
+      "audio": [
+        {
+          "ready": 4,
+          "paused": true,
+          "time": 0
+        }
+      ]
+    },
+    "widgets": {
+      "weekdays": [],
+      "countdown": false
+    },
+    "depth": {
+      "count": 47,
+      "violations": []
+    },
+    "lazy": {
+      "native": 4,
+      "pending": 16,
+      "loaded": 0,
+      "afterSweep": {
+        "pending": 0,
+        "loaded": 16
+      }
+    },
+    "motion": {
+      "before": "0",
+      "id": "hOJSOnvW2w",
+      "during": "0.736364",
+      "after": "1"
+    },
+    "content": {
+      "overflow": false,
+      "broken": [],
+      "hiddenText": 0
+    },
+    "geometry": []
+  },
+  {
+    "code": "CL-152",
+    "slug": "thiep-cuoi-152",
+    "standalone": false,
+    "width": 390,
+    "shots": [
+      "CL-152-app-390-section.png",
+      "CL-152-app-390-footer.png"
+    ],
+    "initial": {
+      "nodes": 148,
+      "heroReplaying": false,
+      "audio": [
+        {
+          "ready": 4,
+          "paused": false,
+          "time": 0.378445
+        }
+      ]
+    },
+    "widgets": {
+      "weekdays": [
+        "T2 T3 T4 T5 T6 T7 CN"
+      ],
+      "countdown": false
+    },
+    "depth": {
+      "count": 75,
+      "violations": []
+    },
+    "lazy": {
+      "native": 5,
+      "pending": 15,
+      "loaded": 0,
+      "afterSweep": {
+        "pending": 0,
+        "loaded": 15
+      }
+    },
+    "motion": {
+      "before": "0",
+      "id": "1L2ratW-ER",
+      "during": "0.961427",
+      "after": "1"
+    },
+    "content": {
+      "overflow": false,
+      "broken": [],
+      "hiddenText": 0
+    },
+    "geometry": []
+  },
+  {
+    "code": "CL-152",
+    "slug": "thiep-cuoi-152",
+    "standalone": false,
+    "width": 1280,
+    "shots": [
+      "CL-152-app-1280-section.png",
+      "CL-152-app-1280-footer.png"
+    ],
+    "initial": {
+      "nodes": 148,
+      "heroReplaying": false,
+      "audio": [
+        {
+          "ready": 4,
+          "paused": false,
+          "time": 0.298875
+        }
+      ]
+    },
+    "widgets": {
+      "weekdays": [
+        "T2 T3 T4 T5 T6 T7 CN"
+      ],
+      "countdown": false
+    },
+    "depth": {
+      "count": 75,
+      "violations": []
+    },
+    "lazy": {
+      "native": 5,
+      "pending": 15,
+      "loaded": 0,
+      "afterSweep": {
+        "pending": 0,
+        "loaded": 15
+      }
+    },
+    "motion": {
+      "before": "0",
+      "id": "1L2ratW-ER",
+      "during": "0.961471",
+      "after": "1"
+    },
+    "content": {
+      "overflow": false,
+      "broken": [],
+      "hiddenText": 0
+    },
+    "geometry": []
+  },
+  {
+    "code": "CL-152",
+    "slug": "thiep-cuoi-152",
+    "standalone": true,
+    "width": 390,
+    "shots": [
+      "CL-152-html-390-section.png",
+      "CL-152-html-390-footer.png"
+    ],
+    "initial": {
+      "nodes": 148,
+      "heroReplaying": false,
+      "audio": [
+        {
+          "ready": 4,
+          "paused": true,
+          "time": 0
+        }
+      ]
+    },
+    "widgets": {
+      "weekdays": [
+        "T2 T3 T4 T5 T6 T7 CN"
+      ],
+      "countdown": false
+    },
+    "depth": {
+      "count": 75,
+      "violations": []
+    },
+    "lazy": {
+      "native": 5,
+      "pending": 15,
+      "loaded": 0,
+      "afterSweep": {
+        "pending": 0,
+        "loaded": 15
+      }
+    },
+    "motion": {
+      "before": "0",
+      "id": "1L2ratW-ER",
+      "during": "0.957469",
+      "after": "1"
+    },
+    "content": {
+      "overflow": false,
+      "broken": [],
+      "hiddenText": 0
+    },
+    "geometry": []
+  },
+  {
+    "code": "CL-152",
+    "slug": "thiep-cuoi-152",
+    "standalone": true,
+    "width": 1280,
+    "shots": [
+      "CL-152-html-1280-section.png",
+      "CL-152-html-1280-footer.png"
+    ],
+    "initial": {
+      "nodes": 148,
+      "heroReplaying": false,
+      "audio": [
+        {
+          "ready": 4,
+          "paused": true,
+          "time": 0
+        }
+      ]
+    },
+    "widgets": {
+      "weekdays": [
+        "T2 T3 T4 T5 T6 T7 CN"
+      ],
+      "countdown": false
+    },
+    "depth": {
+      "count": 75,
+      "violations": []
+    },
+    "lazy": {
+      "native": 5,
+      "pending": 15,
+      "loaded": 0,
+      "afterSweep": {
+        "pending": 0,
+        "loaded": 15
+      }
+    },
+    "motion": {
+      "before": "0",
+      "id": "1L2ratW-ER",
+      "during": "0.953392",
+      "after": "1"
+    },
+    "content": {
+      "overflow": false,
+      "broken": [],
+      "hiddenText": 0
+    },
+    "geometry": []
+  }
+]

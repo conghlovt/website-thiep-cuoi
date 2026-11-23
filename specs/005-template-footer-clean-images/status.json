@@ -1,0 +1,23 @@
+{
+  "reviewedAiImages": 55,
+  "cleanedRegistryEntries": 1284,
+  "cleanedCropViews": 371,
+  "restoredExactOriginals": 2486,
+  "restoredRegistryEntries": 2489,
+  "unavailableOriginals": 3,
+  "ocrSourcesExamined": 2427,
+  "ocrSourcesMarked": 808,
+  "bulkMethodChoice": "User explicitly authorized local AI inpainting through Python for the full library.",
+  "localModel": "LaMa TorchScript, NVIDIA CUDA, lossless PNG/WebP, original pixels outside masks preserved exactly",
+  "gapRecovery": "All3 failed URLs have rendered recoveries/fallbacks; one gallery fallback reuses a same-template album photo.",
+  "localAiAuthorized": true,
+  "modelSha256": "7ba7aa7ac37a4d41fdbbeba3a2af7ead18058552997e3a3cd1a3b2210c9e6b4c",
+  "reviewedLocalAiImages": 1152,
+  "enhancedSmallImageAudits": 961,
+  "remainingWatermarkFlags": 0,
+  "finalValidation": "passed",
+  "verifiedLocalOutputs": 1152,
+  "outsideMaskChangedPixels": 0,
+  "alphaChangedPixels": 0,
+  "backgroundImageTasksRunning": false
+}

@@ -1,0 +1,4 @@
+﻿# Plan
+Extend the existing disposable TemplateCardLivePreview with a detail mode: interactive iframe, slower automatic scroll, opening sequence, pause/resume and replay. Reuse source/image/animation setup and isolated animation loop; manual input pauses it, reduced motion starts paused. Embed in the existing left preview frame for both collections. Test actual detail modal scroll, controls, close/unmount, two primary buttons, responsive layout and catalog hover regression; build and lint.
+
+ChungDoi archived live documents may hydrate to an empty cover at this small embedded size. For that collection use the existing full-height listing artwork in an isolated srcDoc, with the same scroll controls. CineLove retains live content and reveal animations. This avoids changing the original archive runtime.

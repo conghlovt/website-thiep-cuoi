@@ -1,0 +1,242 @@
+﻿[
+    {
+        "action":  "delete",
+        "source":  "THIEP_CUOI_ONL/1cinelove.me.zip",
+        "destination":  "",
+        "reason":  "SHA-256 identical to canonical original archive",
+        "bytes":  140293004,
+        "sha256":  "530d710ca551473610ac8e65457819b8d119564cd8638c42cdea5b11fafddb66"
+    },
+    {
+        "action":  "move",
+        "source":  "1cinelove.me.zip",
+        "destination":  "reference-assets/archives/1cinelove.me.zip",
+        "reason":  "Canonical original template source archive",
+        "bytes":  140293004,
+        "sha256":  "530d710ca551473610ac8e65457819b8d119564cd8638c42cdea5b11fafddb66"
+    },
+    {
+        "action":  "move",
+        "source":  "cinelove.me-1794389573457.z01",
+        "destination":  "reference-assets/archives/cinelove.me-1794389573457.z01",
+        "reason":  "Canonical original template source archive",
+        "bytes":  26214404,
+        "sha256":  "fa998427666a2ca6fd9b403dc81b5132c36fac4eceed8e2ea940aa4c1ca3c526"
+    },
+    {
+        "action":  "move",
+        "source":  "cinelove.me-1794389573457.z02",
+        "destination":  "reference-assets/archives/cinelove.me-1794389573457.z02",
+        "reason":  "Canonical original template source archive",
+        "bytes":  26214400,
+        "sha256":  "959cce6ab171bc80c2cbcd4860795e3cb7887046e412f35903a20c18be31db8f"
+    },
+    {
+        "action":  "move",
+        "source":  "cinelove.me-1794389573457.z03",
+        "destination":  "reference-assets/archives/cinelove.me-1794389573457.z03",
+        "reason":  "Canonical original template source archive",
+        "bytes":  26214400,
+        "sha256":  "fd45431e30fc9d9fa99c7e037b54720a612f02c7f1d9daca86f6e45b9203e63d"
+    },
+    {
+        "action":  "move",
+        "source":  "cinelove.me-1794389573457.zip",
+        "destination":  "reference-assets/archives/cinelove.me-1794389573457.zip",
+        "reason":  "Canonical original template source archive",
+        "bytes":  25468255,
+        "sha256":  "4e8b07038332ddef85e0ea3642d2c7761e878bb3c9b4195f312a72e3e88cadca"
+    },
+    {
+        "action":  "move",
+        "source":  "THIEP_CUOI_ONL/chungdoi.com.zip",
+        "destination":  "reference-assets/archives/chungdoi.com.zip",
+        "reason":  "Canonical original ChungDoi source archive",
+        "bytes":  1759689232,
+        "sha256":  "c96a56d511a8e4576f3677208a7b9950c8fa453ef63386de7a051ba58cd3bde4"
+    },
+    {
+        "action":  "delete",
+        "source":  "cinelove_combined.zip",
+        "destination":  "",
+        "reason":  "Derived archive with broken header offsets; all original split parts retained (feature003 research)",
+        "bytes":  104111459,
+        "sha256":  "b7a896ba0449b1253f77eaed2debed95e5f717ce07e69cb5945f56abe83c2818"
+    },
+    {
+        "action":  "delete",
+        "source":  "BOOT-INF",
+        "destination":  "",
+        "reason":  "Stray extracted runtime configuration; authoritative configuration is backend/src/main/resources/application.yml",
+        "bytes":  773,
+        "sha256":  null
+    },
+    {
+        "action":  "move",
+        "source":  "scratch",
+        "destination":  "tools/investigation",
+        "reason":  "Historical one-off analysis, restoration tools and screenshots",
+        "bytes":  12298706,
+        "sha256":  null
+    },
+    {
+        "action":  "move",
+        "source":  "mehappy_rules.css",
+        "destination":  "tools/investigation/reference/mehappy_rules.css",
+        "reason":  "Unreferenced historical stylesheet retained for provenance",
+        "bytes":  970,
+        "sha256":  "5163fc47e2e747f1aa8bc0b23c9a9f8ffae9124830f99a196e879bde63775186"
+    },
+    {
+        "action":  "move",
+        "source":  "THIEP_CUOI_ONL/backup_regression_20261111",
+        "destination":  "tools/investigation/baselines/20261111",
+        "reason":  "Keep unique pre-fix baseline outside app source",
+        "bytes":  303242,
+        "sha256":  null
+    },
+    {
+        "action":  "move",
+        "source":  "THIEP_CUOI_ONL/Bao_cao_phan_tich_luong_chinh_sua_thiep_CineLove.docx",
+        "destination":  "THIEP_CUOI_ONL/docs/reports/Bao_cao_phan_tich_luong_chinh_sua_thiep_CineLove.docx",
+        "reason":  "Project analysis report",
+        "bytes":  118160,
+        "sha256":  "a5113729c7b0c460397d7d436c685a4b8cd8134b8b77e863e373b02ab96094e0"
+    },
+    {
+        "action":  "move",
+        "source":  "THIEP_CUOI_ONL/HUONG_DAN_GOI_PHONG_BAN_AGENCY.md",
+        "destination":  "THIEP_CUOI_ONL/docs/agency-guide.md",
+        "reason":  "Agent usage documentation",
+        "bytes":  33799,
+        "sha256":  "cffcafb7917907cfc5d2e91433f242e6e88cb99ee9ca37ec94bbd0ac1c407b1e"
+    },
+    {
+        "action":  "move",
+        "source":  "THIEP_CUOI_ONL/project-tasks/cinelove-editor-tasklist.md",
+        "destination":  "THIEP_CUOI_ONL/docs/history/cinelove-editor-tasklist.md",
+        "reason":  "Historical task list; current work is tracked in workspace specs",
+        "bytes":  8956,
+        "sha256":  "22dd32f2a81d36324df6f817356ddd55973314f414240dabab9f2fa567365fdf"
+    },
+    {
+        "action":  "delete",
+        "source":  "THIEP_CUOI_ONL/frontend/src/App.css",
+        "destination":  "",
+        "reason":  "No consumers in static import graph or maintained routes/scripts; obsolete scaffold and its generator",
+        "bytes":  2891,
+        "sha256":  "6e25a776d3e8102da5bacb3cb99f4a5fc662a2e01e6143140671a556d28c3d5c"
+    },
+    {
+        "action":  "delete",
+        "source":  "THIEP_CUOI_ONL/frontend/src/index.css",
+        "destination":  "",
+        "reason":  "No consumers in static import graph or maintained routes/scripts; obsolete scaffold and its generator",
+        "bytes":  2169,
+        "sha256":  "535c25dd1f338486ab3678832fc698011c8b8d1fe4ffd3d0ef5e33181457cc9f"
+    },
+    {
+        "action":  "delete",
+        "source":  "THIEP_CUOI_ONL/frontend/src/assets/hero.png",
+        "destination":  "",
+        "reason":  "No consumers in static import graph or maintained routes/scripts; obsolete scaffold and its generator",
+        "bytes":  13057,
+        "sha256":  "881ffbcaafc212e49addad08846a5b82761355fa20624253af3477ba33262c5c"
+    },
+    {
+        "action":  "delete",
+        "source":  "THIEP_CUOI_ONL/frontend/src/assets/react.svg",
+        "destination":  "",
+        "reason":  "No consumers in static import graph or maintained routes/scripts; obsolete scaffold and its generator",
+        "bytes":  4126,
+        "sha256":  "35ef61ed53b323ae94a16a8ec659b3d0af3880698791133f23b084085ab1c2e5"
+    },
+    {
+        "action":  "delete",
+        "source":  "THIEP_CUOI_ONL/frontend/src/assets/vite.svg",
+        "destination":  "",
+        "reason":  "No consumers in static import graph or maintained routes/scripts; obsolete scaffold and its generator",
+        "bytes":  8709,
+        "sha256":  "5be21acd42eb7b896e517f4e0f0f11eb5c5d9e54fbbcebe9453f033008fcca6f"
+    },
+    {
+        "action":  "delete",
+        "source":  "THIEP_CUOI_ONL/frontend/src/pages/CreateInvitationPage.tsx",
+        "destination":  "",
+        "reason":  "No consumers in static import graph or maintained routes/scripts; obsolete scaffold and its generator",
+        "bytes":  174,
+        "sha256":  "bf6ffb05ae366ab34610fe609dd50b9621718908a6699c2173d2e8a72d84ce35"
+    },
+    {
+        "action":  "delete",
+        "source":  "THIEP_CUOI_ONL/frontend/src/features/invitation/SlidingDoorsOpeningOverlay.tsx",
+        "destination":  "",
+        "reason":  "No consumers in static import graph or maintained routes/scripts; obsolete scaffold and its generator",
+        "bytes":  4997,
+        "sha256":  "91c956a70aa20e37b1b9fc2f8f02dd1507fa0b8225a3b6ad60b0e0dcaa14fd57"
+    },
+    {
+        "action":  "delete",
+        "source":  "THIEP_CUOI_ONL/frontend/src/features/templates/templateRegistry.ts",
+        "destination":  "",
+        "reason":  "No consumers in static import graph or maintained routes/scripts; obsolete scaffold and its generator",
+        "bytes":  11625,
+        "sha256":  "8a227e53596a647a7f0240e112166ecbef87f63f8e8c43f1608c5ec24c95e2cc"
+    },
+    {
+        "action":  "delete",
+        "source":  "THIEP_CUOI_ONL/frontend/src/features/templates/templateDataMap.json",
+        "destination":  "",
+        "reason":  "No consumers in static import graph or maintained routes/scripts; obsolete scaffold and its generator",
+        "bytes":  595201,
+        "sha256":  "b68eac60862527abd3625c1105eba9b51aee1f6751c82ed8271f538fe4c07188"
+    },
+    {
+        "action":  "delete",
+        "source":  "THIEP_CUOI_ONL/scripts/build-template-data-map.js",
+        "destination":  "",
+        "reason":  "No consumers in static import graph or maintained routes/scripts; obsolete scaffold and its generator",
+        "bytes":  5317,
+        "sha256":  "19e29eb1d5810397e163722cff33725b45d1dc704fc6df354d4f9cf5f3d2c54c"
+    },
+    {
+        "action":  "delete",
+        "source":  "THIEP_CUOI_ONL/frontend/src/features/invitation/templateDomSync.ts.bak",
+        "destination":  "",
+        "reason":  "Obsolete source backup; historical baseline retained separately",
+        "bytes":  45217,
+        "sha256":  "ffe011209d9deb91fea779c082af23f35342f1d9d31abb2f87e6adf5753f7019"
+    },
+    {
+        "action":  "delete",
+        "source":  "THIEP_CUOI_ONL/frontend/src/features/invitation/cineLoveFeedLayout.css.bak",
+        "destination":  "",
+        "reason":  "Obsolete source backup; historical baseline retained separately",
+        "bytes":  10562,
+        "sha256":  "1b42b010b0edaf5b5123d20c6381a1c7c0ef00c8fb4dac40b493c8425a2a0d25"
+    },
+    {
+        "action":  "delete",
+        "source":  "THIEP_CUOI_ONL/frontend/src/assets",
+        "destination":  "",
+        "reason":  "Empty directory after consolidation",
+        "bytes":  null,
+        "sha256":  null
+    },
+    {
+        "action":  "delete",
+        "source":  "THIEP_CUOI_ONL/frontend/src/features/templates",
+        "destination":  "",
+        "reason":  "Empty directory after consolidation",
+        "bytes":  null,
+        "sha256":  null
+    },
+    {
+        "action":  "delete",
+        "source":  "THIEP_CUOI_ONL/project-tasks",
+        "destination":  "",
+        "reason":  "Empty directory after consolidation",
+        "bytes":  null,
+        "sha256":  null
+    }
+]
