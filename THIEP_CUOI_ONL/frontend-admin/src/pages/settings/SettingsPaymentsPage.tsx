@@ -1,0 +1,155 @@
+import { useEffect, useState, type FormEvent } from 'react';
+import { Save } from 'lucide-react';
+import { useAdminStore } from '../../store/AdminStoreContext';
+import { SubNavTabs } from '../../components/layout/SubNavTabs';
+import { StatusBadge } from '../../components/ui/StatusBadge';
+
+const SETTINGS_TABS = [
+  { to: '/admin/settings/general', label: 'Thương hiệu & Chung' },
+  { to: '/admin/settings/payments', label: 'Kênh thanh toán' },
+  { to: '/admin/settings/security', label: 'Bảo mật chủ sở hữu' },
+];
+
+export function SettingsPaymentsPage() {
+  const { state, updatePaymentSettings } = useAdminStore();
+  const [form, setForm] = useState(state.settings.payments);
+
+  useEffect(() => {
+    setForm(state.settings.payments);
+  }, [state.settings.payments]);
+
+  const handleSubmit = (e: FormEvent) => {
+    e.preventDefault();
+    updatePaymentSettings(form);
+  };
+
+  return (
+    <div className="space-y-6">
+      <div className="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <h1 className="text-[1.75rem] font-bold leading-tight">Cài đặt kênh thanh toán</h1>
+          <p className="mt-1 text-sm" style={{ color: 'var(--lg-ink-secondary)' }}>
+            Cấu hình tài khoản nhận VietQR, tự động đối soát SePay, phí cổng thanh toán và chính sách hoàn tiền.
+          </p>
+        </div>
+
+        <SubNavTabs items={SETTINGS_TABS} />
+      </div>
+
+      <form onSubmit={handleSubmit} className="glass-panel p-5 sm:p-6 space-y-6 max-w-4xl">
+        <div>
+          <div className="flex items-center justify-between gap-3 mb-4">
+            <h2 className="text-lg font-semibold">Tài khoản nhận chuyển khoản VietQR</h2>
+            <StatusBadge
+              label={form.sepayEnabled ? 'Đối soát tự động đang bật' : 'Đối soát thủ công'}
+              tone={form.sepayEnabled ? 'success' : 'warning'}
+            />
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label className="block text-xs font-semibold mb-1.5">Ngân hàng thụ hưởng</label>
+              <input
+                type="text"
+                value={form.bankName}
+                onChange={(e) => setForm((f) => ({ ...f, bankName: e.target.value }))}
+                className="glass-input w-full px-3.5 py-2 text-sm"
+              />
+            </div>
+
+            <div>
+              <label className="block text-xs font-semibold mb-1.5">Số tài khoản</label>
+              <input
+                type="text"
+                value={form.accountNumber}
+                onChange={(e) => setForm((f) => ({ ...f, accountNumber: e.target.value }))}
+                className="glass-input w-full px-3.5 py-2 text-sm font-code tabular-nums"
+              />
+            </div>
+
+            <div>
+              <label className="block text-xs font-semibold mb-1.5">Tên chủ tài khoản</label>
+              <input
+                type="text"
+                value={form.accountHolder}
+                onChange={(e) => setForm((f) => ({ ...f, accountHolder: e.target.value }))}
+                className="glass-input w-full px-3.5 py-2 text-sm uppercase"
+              />
+            </div>
+
+            <div>
+              <label className="block text-xs font-semibold mb-1.5">Tiền tố nội dung chuyển khoản</label>
+              <input
+                type="text"
+                value={form.transferPrefix}
+                onChange={(e) => setForm((f) => ({ ...f, transferPrefix: e.target.value }))}
+                className="glass-input w-full px-3.5 py-2 text-sm font-code"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div className="pt-5 border-t space-y-4" style={{ borderColor: 'var(--lg-hairline)' }}>
+          <h2 className="text-lg font-semibold">Webhook tự động & Phí giao dịch</h2>
+          <label className="inline-flex items-center gap-2.5 text-sm cursor-pointer">
+            <input
+              type="checkbox"
+              checked={form.sepayEnabled}
+              onChange={(e) => setForm((f) => ({ ...f, sepayEnabled: e.target.checked }))}
+              className="h-4 w-4 glass-check"
+            />
+            <span>Kích hoạt nhận thông báo biến động số dư tự động (SePay Webhook)</span>
+          </label>
+
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div className="sm:col-span-2">
+              <label className="block text-xs font-semibold mb-1.5">Đường dẫn Webhook nhận giao dịch</label>
+              <input
+                type="url"
+                value={form.webhookUrl}
+                onChange={(e) => setForm((f) => ({ ...f, webhookUrl: e.target.value }))}
+                className="glass-input w-full px-3.5 py-2 text-sm font-code"
+              />
+            </div>
+
+            <div>
+              <label className="block text-xs font-semibold mb-1.5">Phí cổng thanh toán (%)</label>
+              <input
+                type="number"
+                step="0.1"
+                min={0}
+                max={10}
+                value={form.gatewayFeePercent}
+                onChange={(e) =>
+                  setForm((f) => ({ ...f, gatewayFeePercent: Number(e.target.value) || 0 }))
+                }
+                className="glass-input w-full px-3.5 py-2 text-sm tabular-nums"
+              />
+            </div>
+          </div>
+
+          <div className="max-w-xs">
+            <label className="block text-xs font-semibold mb-1.5">Thời hạn hỗ trợ hoàn tiền (ngày)</label>
+            <input
+              type="number"
+              min={1}
+              max={60}
+              value={form.refundWindowDays}
+              onChange={(e) =>
+                setForm((f) => ({ ...f, refundWindowDays: Number(e.target.value) || 7 }))
+              }
+              className="glass-input w-full px-3.5 py-2 text-sm tabular-nums"
+            />
+          </div>
+        </div>
+
+        <div className="pt-4 border-t flex justify-end" style={{ borderColor: 'var(--lg-hairline)' }}>
+          <button type="submit" className="glass-btn-primary inline-flex items-center gap-1.5 px-5 py-2.5 text-sm cursor-pointer">
+            <Save className="h-4 w-4" />
+            Lưu cấu hình thanh toán
+          </button>
+        </div>
+      </form>
+    </div>
+  );
+}

@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T16:20:00+07:00",
+  "title": "Design System: Chung Đôi × CineLove Admin (Liquid Glass)",
+  "extensions": {
+    "colorMeta": {
+      "slate-primary": {
+        "role": "primary",
+        "displayName": "Slate Primary",
+        "canonical": "oklch(22% 0.02 255)",
+        "tonalRamp": ["#0a0e16", "#141b26", "#243042", "#374151", "#6b7280", "#9ca3af", "#d1d5db", "#f3f4f6"]
+      },
+      "pearl-studio": {
+        "role": "neutral",
+        "displayName": "Pearl Studio",
+        "canonical": "oklch(95.5% 0.006 250)",
+        "tonalRamp": ["#111827", "#374151", "#4b5563", "#6b7280", "#9ca3af", "#d1d5db", "#e8edf5", "#f5f7fb"]
+      },
+      "deep-teal": {
+        "role": "secondary",
+        "displayName": "Deep Teal",
+        "canonical": "oklch(45% 0.08 180)",
+        "tonalRamp": ["#052926", "#08403b", "#0d685e", "#0f766e", "#14998f", "#2dd4bf", "#99f6e4", "#e6fffa"]
+      },
+      "amber-ochre": {
+        "role": "secondary",
+        "displayName": "Amber Ochre",
+        "canonical": "oklch(45% 0.12 52)",
+        "tonalRamp": ["#2b1203", "#562506", "#8c3d09", "#b45309", "#d97706", "#f59e0b", "#fcd34d", "#fef3c7"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display / Page H1", "purpose": "Page titles (wraps cleanly on narrow mobile screens)." },
+      "headline": { "displayName": "Section Headline", "purpose": "Glass sheet headings." },
+      "title": { "displayName": "Subsection Title", "purpose": "Secondary blocks." },
+      "body": { "displayName": "Body & Table Copy", "purpose": "Tables, forms, and descriptions." },
+      "label": { "displayName": "UI Label & Status", "purpose": "Dot status indicators, column headers, and timestamps." }
+    },
+    "shadows": [
+      {
+        "name": "specular-inset",
+        "value": "inset 0 1.5px 0 0 rgba(255, 255, 255, 0.96)",
+        "purpose": "Top-edge optical glass rim highlight on resting glass panels."
+      },
+      {
+        "name": "glass-float",
+        "value": "0 20px 44px -14px rgba(15, 23, 42, 0.18)",
+        "purpose": "Floating command palette, toast notifications, mobile drawer, and phone preview bezel."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-exponential",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Smooth deceleration for state transitions, dialog entry, and preview animations."
+      }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" },
+      { "name": "xl", "value": "1280px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Slate Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Optical deep-slate gradient capsule for creating templates and saving forms.",
+      "html": "<button class=\"ds-btn-primary\">Tạo mẫu mới</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 6px; background: linear-gradient(180deg, #243042 0%, #141b26 100%); color: #ffffff; border: none; border-radius: 11px; padding: 8px 14px; font-family: \"Be Vietnam Pro\", sans-serif; font-size: 13px; font-weight: 600; box-shadow: inset 0 1px 0 rgba(255,255,255,0.22); cursor: pointer; } .ds-btn-primary:hover { background: #243042; } .ds-btn-primary:focus-visible { outline: 2px solid #111827; outline-offset: 2px; }"
+    },
+    {
+      "name": "Secondary Glass Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Clean hairline-bordered frosted button for inline actions.",
+      "html": "<button class=\"ds-btn-secondary\">Chi tiết</button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.92); color: #111827; border: 1px solid rgba(15,23,42,0.11); border-radius: 11px; padding: 6px 12px; font-family: \"Be Vietnam Pro\", sans-serif; font-size: 12px; font-weight: 500; box-shadow: inset 0 1px 0 rgba(255,255,255,0.96); cursor: pointer; } .ds-btn-secondary:hover { background: rgba(15,23,42,0.075); }"
+    },
+    {
+      "name": "Refractive Glass Sheet",
+      "kind": "card",
+      "refersTo": "glass-panel",
+      "description": "Primary translucent optical glass surface with top specular highlight.",
+      "html": "<div class=\"ds-glass-panel\"><div class=\"ds-panel-title\">Việc cần xử lý (5)</div></div>",
+      "css": ".ds-glass-panel { background: linear-gradient(145deg, rgba(255,255,255,0.78) 0%, rgba(255,255,255,0.56) 52%, rgba(255,255,255,0.70) 100%); backdrop-filter: blur(28px) saturate(180%); border: 1px solid rgba(15,23,42,0.11); box-shadow: inset 0 1.5px 0 rgba(255,255,255,0.96); border-radius: 16px; padding: 20px; font-family: \"Be Vietnam Pro\", sans-serif; color: #111827; } .ds-panel-title { font-size: 18px; font-weight: 600; }"
+    },
+    {
+      "name": "Glass Segmented Capsule Track",
+      "kind": "nav",
+      "description": "Recessed frosted pill track with elevated specular active capsule and single-row mobile scroll.",
+      "html": "<div class=\"ds-pill-track\"><button class=\"ds-pill\" data-active=\"true\">Tất cả</button><button class=\"ds-pill\">Chờ tiền</button></div>",
+      "css": ".ds-pill-track { display: inline-flex; gap: 4px; padding: 4px; border-radius: 999px; background: rgba(15,23,42,0.045); border: 1px solid rgba(15,23,42,0.075); } .ds-pill { border-radius: 999px; padding: 6px 12px; font-size: 12px; border: 1px solid transparent; background: transparent; color: #4b5563; } .ds-pill[data-active=\"true\"] { background: rgba(255,255,255,0.92); border-color: rgba(15,23,42,0.11); color: #111827; font-weight: 600; }"
+    },
+    {
+      "name": "Dot Status Indicator",
+      "kind": "chip",
+      "description": "Information-first 6px semantic dot + crisp text without heavy pill fills.",
+      "html": "<span class=\"ds-status\"><span class=\"ds-status-dot\"></span>Chờ thanh toán</span>",
+      "css": ".ds-status { display: inline-flex; align-items: center; gap: 6px; color: #8c3d09; font-family: \"Be Vietnam Pro\", sans-serif; font-size: 12px; font-weight: 500; } .ds-status-dot { width: 6px; height: 6px; border-radius: 999px; background: #8c3d09; }"
+    },
+    {
+      "name": "Active Specular Nav Item",
+      "kind": "nav",
+      "refersTo": "nav-item-active",
+      "description": "Luminous specular glass capsule for the active sidebar route.",
+      "html": "<a href=\"#\" class=\"ds-nav-item\"><span>Tổng quan</span><span class=\"ds-nav-count\">5</span></a>",
+      "css": ".ds-nav-item { display: flex; align-items: center; justify-content: space-between; border-radius: 11px; padding: 8px 12px; background: rgba(255,255,255,0.92); border: 1px solid rgba(15,23,42,0.11); box-shadow: inset 0 1px 0 rgba(255,255,255,0.96); color: #111827; text-decoration: none; font-family: \"Be Vietnam Pro\", sans-serif; font-size: 14px; font-weight: 600; } .ds-nav-count { background: rgba(15,23,42,0.045); color: #374151; border-radius: 999px; padding: 2px 8px; font-size: 12px; font-variant-numeric: tabular-nums; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Quiet Optical Ledger",
+    "overview": "Chung Đôi × CineLove Admin uses a restrained, information-first optical Liquid Glass system designed for calm daily operations. An atmospheric soft light field lets directional refractive glass panels frame crisp tables, tabular currency figures, and single-click triage actions.",
+    "keyCharacteristics": [
+      "Studio light-field background with directional optical glass fills, top-and-left specular rims, and deep slate primary actions.",
+      "Unified GlassSegmented capsule pill tracks with single-row horizontal scroll on mobile.",
+      "Dot-and-text semantic status indicators without distracting colored background pills.",
+      "Unified single-sheet tables per page with soft hairlines and tabular-nums alignment."
+    ],
+    "rules": [
+      {
+        "name": "The Information-First Restraint Rule",
+        "body": "Status colors appear strictly in 6px semantic dots and error text—never as heavy colored pill fills or rainbow metric numbers.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Ledger Rule",
+        "body": "Every currency amount, count, date, and order reference carries font-variant-numeric: tabular-nums and whitespace-nowrap.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do keep one unified data sheet per list page with concise 1-line headers, calm neutral typography, and GlassSegmented capsule filters.",
+      "Do use .glass-divide hairlines and tabular-nums whitespace-nowrap on every currency column."
+    ],
+    "donts": [
+      "Don't place colored pill backgrounds on every status cell, or overwhelm the ground with loud gradients.",
+      "Don't nest .glass-panel containers inside another .glass-panel."
+    ]
+  }
+}
