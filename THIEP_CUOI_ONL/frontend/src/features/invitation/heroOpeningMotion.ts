@@ -2,6 +2,10 @@
 export function replayOpeningHero(doc: Document): void {
   const win = doc.defaultView;
   if (!win || win.matchMedia('(prefers-reduced-motion: reduce)').matches || doc.documentElement.dataset.clHeroReplaying) return;
+  // These replacement covers already reveal the hero. Replaying its fade here
+  // makes visible content jump back to 15% opacity after the cover disappears.
+  if (['CL96', 'CL77'].includes(doc.documentElement.dataset.v5SingleEntry || '') ||
+    doc.querySelector('[data-v5-design="album-leaf"], [data-v5-design="signature"]')) return;
   let source: { slug?: string; nodes?: Record<string, { type?: { resolvedName?: string }; props?: Record<string, unknown> }> } = {};
   try { source = JSON.parse(doc.getElementById('cinelove-source-template')?.textContent || '{}'); } catch { return; }
   const batch = ['82', '108', '93', '77', '105', '94', '78', '99', '89', '65', '96', '59', '97', '90', '91', '86', '117', '148', '165', '147', '160', '123', '128', '136'];

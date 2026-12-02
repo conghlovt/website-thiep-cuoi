@@ -1,0 +1,3 @@
+const fs=require('fs');const from='specs/080-nine-wedding-covers',to='specs/081-experimental-eleven-covers';fs.mkdirSync(to,{recursive:true});
+let inventory=fs.readFileSync(from+'/inventory.cjs','utf8').replaceAll('080-nine-wedding-covers','081-experimental-eleven-covers').replace('[7,109,6,66,72,95,64,94,45]','[157,40,8,22,29,70,107,78,148,133,162]');fs.writeFileSync(to+'/inventory.cjs',inventory);
+for(const f of ['source-photos.py','render.cjs','interactions.cjs','demo-flow.cjs']){const s=fs.readFileSync(from+'/'+f,'utf8').replaceAll('080-nine-wedding-covers','081-experimental-eleven-covers');fs.writeFileSync(to+'/'+f,s)}

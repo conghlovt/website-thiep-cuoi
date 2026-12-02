@@ -14,7 +14,7 @@ export function usePageMetadata({
   noIndex = false,
 }: PageMetadataOptions): void {
   useEffect(() => {
-    document.title = `${title} | Chung Đôi`;
+    document.title = `${title} | CineLove`;
 
     let metaDesc = document.querySelector<HTMLMetaElement>('meta[name="description"]');
     if (!metaDesc) {
@@ -30,7 +30,7 @@ export function usePageMetadata({
       canonicalLink.rel = 'canonical';
       document.head.appendChild(canonicalLink);
     }
-    canonicalLink.href = `https://chungdoi.com${canonicalPath}`;
+    canonicalLink.href = `https://cinelove.me${canonicalPath}`;
 
     let robotsMeta = document.querySelector<HTMLMetaElement>('meta[name="robots"]');
     if (noIndex) {

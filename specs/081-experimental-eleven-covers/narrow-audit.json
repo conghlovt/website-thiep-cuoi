@@ -1,0 +1,2037 @@
+[
+  {
+    "code": "CL157",
+    "normal": {
+      "hidden": false,
+      "fonts": true,
+      "images": true,
+      "paper": {
+        "x": 14,
+        "y": 227.328125,
+        "width": 292,
+        "height": 389.328125
+      },
+      "copies": [
+        {
+          "key": "bride",
+          "text": "Mỹ Tiểu Mỹ",
+          "font": 22.8067,
+          "overflow": false,
+          "rect": {
+            "x": 31.03125,
+            "y": 490.109375,
+            "width": 257.921875,
+            "height": 26.765625,
+            "bottom": 516.875
+          }
+        },
+        {
+          "key": "groom",
+          "text": "Mãn Tiểu Nhãn",
+          "font": 22.8067,
+          "overflow": false,
+          "rect": {
+            "x": 31.03125,
+            "y": 519.3125,
+            "width": 257.921875,
+            "height": 26.765625,
+            "bottom": 546.078125
+          }
+        },
+        {
+          "key": "date",
+          "text": "29/05/2026",
+          "font": 14.6,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 548.515625,
+            "width": 253.0625,
+            "height": 19.453125,
+            "bottom": 567.96875
+          }
+        },
+        {
+          "key": "invitation",
+          "text": "Trân trọng kính mời",
+          "font": 12,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 238.265625,
+            "width": 253.0625,
+            "height": 15.8125,
+            "bottom": 254.078125
+          }
+        },
+        {
+          "key": "guest",
+          "text": "Quý khách",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 257.734375,
+            "width": 253.0625,
+            "height": 38.921875,
+            "bottom": 296.65625
+          }
+        },
+        {
+          "key": "button",
+          "text": "Mở thiệp",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 96.71875,
+            "y": 570.3104248046875,
+            "width": 126.53125,
+            "height": 44,
+            "bottom": 614.3104248046875
+          }
+        }
+      ]
+    },
+    "long": {
+      "hidden": false,
+      "fonts": true,
+      "images": true,
+      "paper": {
+        "x": 14,
+        "y": 227.328125,
+        "width": 292,
+        "height": 389.328125
+      },
+      "copies": [
+        {
+          "key": "bride",
+          "text": "Mỹ Tiểu Mỹ",
+          "font": 22.8067,
+          "overflow": false,
+          "rect": {
+            "x": 31.03125,
+            "y": 490.109375,
+            "width": 257.921875,
+            "height": 26.765625,
+            "bottom": 516.875
+          }
+        },
+        {
+          "key": "groom",
+          "text": "Mãn Tiểu Nhãn",
+          "font": 22.8067,
+          "overflow": false,
+          "rect": {
+            "x": 31.03125,
+            "y": 519.3125,
+            "width": 257.921875,
+            "height": 26.765625,
+            "bottom": 546.078125
+          }
+        },
+        {
+          "key": "date",
+          "text": "29/05/2026",
+          "font": 14.6,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 548.515625,
+            "width": 253.0625,
+            "height": 19.453125,
+            "bottom": 567.96875
+          }
+        },
+        {
+          "key": "invitation",
+          "text": "Trân trọng kính mời",
+          "font": 12,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 238.265625,
+            "width": 253.0625,
+            "height": 15.8125,
+            "bottom": 254.078125
+          }
+        },
+        {
+          "key": "guest",
+          "text": "Gia đình Anh Nguyễn Hoàng Minh và Chị Trần Thùy Dương",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 257.734375,
+            "width": 253.0625,
+            "height": 38.921875,
+            "bottom": 296.65625
+          }
+        },
+        {
+          "key": "button",
+          "text": "Mở thiệp",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 96.71875,
+            "y": 570.3104248046875,
+            "width": 126.53125,
+            "height": 44,
+            "bottom": 614.3104248046875
+          }
+        }
+      ]
+    }
+  },
+  {
+    "code": "CL40",
+    "normal": {
+      "hidden": false,
+      "fonts": true,
+      "images": true,
+      "paper": {
+        "x": 14,
+        "y": 227.328125,
+        "width": 292,
+        "height": 389.328125
+      },
+      "copies": [
+        {
+          "key": "bride",
+          "text": "Đặng Phương Nga",
+          "font": 18.7667,
+          "overflow": false,
+          "rect": {
+            "x": 128.359375,
+            "y": 251.65625,
+            "width": 158.15625,
+            "height": 43.796875,
+            "bottom": 295.453125
+          }
+        },
+        {
+          "key": "groom",
+          "text": "Hoàng Long",
+          "font": 26.7667,
+          "overflow": false,
+          "rect": {
+            "x": 128.359375,
+            "y": 300.3125,
+            "width": 158.15625,
+            "height": 34.0625,
+            "bottom": 334.375
+          }
+        },
+        {
+          "key": "date",
+          "text": "12\n12\n2026",
+          "font": 33.288,
+          "overflow": false,
+          "rect": {
+            "x": 24.9375,
+            "y": 244.359375,
+            "width": 90.03125,
+            "height": 253.0625,
+            "bottom": 497.421875
+          }
+        },
+        {
+          "key": "invitation",
+          "text": "Trân trọng kính mời",
+          "font": 12,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 510.796875,
+            "width": 253.0625,
+            "height": 15.8125,
+            "bottom": 526.609375
+          }
+        },
+        {
+          "key": "guest",
+          "text": "Quý khách",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 529.046875,
+            "width": 253.0625,
+            "height": 37.703125,
+            "bottom": 566.75
+          }
+        },
+        {
+          "key": "button",
+          "text": "Mở thiệp",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 96.71875,
+            "y": 570.3104248046875,
+            "width": 126.53125,
+            "height": 44,
+            "bottom": 614.3104248046875
+          }
+        }
+      ]
+    },
+    "long": {
+      "hidden": false,
+      "fonts": true,
+      "images": true,
+      "paper": {
+        "x": 14,
+        "y": 227.328125,
+        "width": 292,
+        "height": 389.328125
+      },
+      "copies": [
+        {
+          "key": "bride",
+          "text": "Đặng Phương Nga",
+          "font": 18.7667,
+          "overflow": false,
+          "rect": {
+            "x": 128.359375,
+            "y": 251.65625,
+            "width": 158.15625,
+            "height": 43.796875,
+            "bottom": 295.453125
+          }
+        },
+        {
+          "key": "groom",
+          "text": "Hoàng Long",
+          "font": 26.7667,
+          "overflow": false,
+          "rect": {
+            "x": 128.359375,
+            "y": 300.3125,
+            "width": 158.15625,
+            "height": 34.0625,
+            "bottom": 334.375
+          }
+        },
+        {
+          "key": "date",
+          "text": "12\n12\n2026",
+          "font": 33.288,
+          "overflow": false,
+          "rect": {
+            "x": 24.9375,
+            "y": 244.359375,
+            "width": 90.03125,
+            "height": 253.0625,
+            "bottom": 497.421875
+          }
+        },
+        {
+          "key": "invitation",
+          "text": "Trân trọng kính mời",
+          "font": 12,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 510.796875,
+            "width": 253.0625,
+            "height": 15.8125,
+            "bottom": 526.609375
+          }
+        },
+        {
+          "key": "guest",
+          "text": "Gia đình Anh Nguyễn Hoàng Minh và Chị Trần Thùy Dương",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 529.046875,
+            "width": 253.0625,
+            "height": 37.703125,
+            "bottom": 566.75
+          }
+        },
+        {
+          "key": "button",
+          "text": "Mở thiệp",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 96.71875,
+            "y": 570.3104248046875,
+            "width": 126.53125,
+            "height": 44,
+            "bottom": 614.3104248046875
+          }
+        }
+      ]
+    }
+  },
+  {
+    "code": "CL08",
+    "normal": {
+      "hidden": false,
+      "fonts": true,
+      "images": true,
+      "paper": {
+        "x": 14,
+        "y": 227.328125,
+        "width": 292,
+        "height": 389.328125
+      },
+      "copies": [
+        {
+          "key": "bride",
+          "text": "Minh Thư",
+          "font": 23.82,
+          "overflow": false,
+          "rect": {
+            "x": 194.0625,
+            "y": 268.6875,
+            "width": 102.1875,
+            "height": 55.953125,
+            "bottom": 324.640625
+          }
+        },
+        {
+          "key": "groom",
+          "text": "Hoàng Nam",
+          "font": 23.82,
+          "overflow": false,
+          "rect": {
+            "x": 194.0625,
+            "y": 348.984375,
+            "width": 102.1875,
+            "height": 55.953125,
+            "bottom": 404.9375
+          }
+        },
+        {
+          "key": "date",
+          "text": "20/05/2025",
+          "font": 14.6,
+          "overflow": false,
+          "rect": {
+            "x": 186.765625,
+            "y": 453.625,
+            "width": 109.5,
+            "height": 26.765625,
+            "bottom": 480.390625
+          }
+        },
+        {
+          "key": "invitation",
+          "text": "Trân trọng kính mời",
+          "font": 12,
+          "overflow": false,
+          "rect": {
+            "x": 35.890625,
+            "y": 512.015625,
+            "width": 248.1875,
+            "height": 14.59375,
+            "bottom": 526.609375
+          }
+        },
+        {
+          "key": "guest",
+          "text": "Quý khách",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 35.890625,
+            "y": 529.046875,
+            "width": 248.1875,
+            "height": 37.703125,
+            "bottom": 566.75
+          }
+        },
+        {
+          "key": "button",
+          "text": "Mở thiệp",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 96.71875,
+            "y": 570.3104248046875,
+            "width": 126.53125,
+            "height": 44,
+            "bottom": 614.3104248046875
+          }
+        }
+      ]
+    },
+    "long": {
+      "hidden": false,
+      "fonts": true,
+      "images": true,
+      "paper": {
+        "x": 14,
+        "y": 227.328125,
+        "width": 292,
+        "height": 389.328125
+      },
+      "copies": [
+        {
+          "key": "bride",
+          "text": "Minh Thư",
+          "font": 23.82,
+          "overflow": false,
+          "rect": {
+            "x": 194.0625,
+            "y": 268.6875,
+            "width": 102.1875,
+            "height": 55.953125,
+            "bottom": 324.640625
+          }
+        },
+        {
+          "key": "groom",
+          "text": "Hoàng Nam",
+          "font": 23.82,
+          "overflow": false,
+          "rect": {
+            "x": 194.0625,
+            "y": 348.984375,
+            "width": 102.1875,
+            "height": 55.953125,
+            "bottom": 404.9375
+          }
+        },
+        {
+          "key": "date",
+          "text": "20/05/2025",
+          "font": 14.6,
+          "overflow": false,
+          "rect": {
+            "x": 186.765625,
+            "y": 453.625,
+            "width": 109.5,
+            "height": 26.765625,
+            "bottom": 480.390625
+          }
+        },
+        {
+          "key": "invitation",
+          "text": "Trân trọng kính mời",
+          "font": 12,
+          "overflow": false,
+          "rect": {
+            "x": 35.890625,
+            "y": 512.015625,
+            "width": 248.1875,
+            "height": 14.59375,
+            "bottom": 526.609375
+          }
+        },
+        {
+          "key": "guest",
+          "text": "Gia đình Anh Nguyễn Hoàng Minh và Chị Trần Thùy Dương",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 35.890625,
+            "y": 529.046875,
+            "width": 248.1875,
+            "height": 37.703125,
+            "bottom": 566.75
+          }
+        },
+        {
+          "key": "button",
+          "text": "Mở thiệp",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 96.71875,
+            "y": 570.3104248046875,
+            "width": 126.53125,
+            "height": 44,
+            "bottom": 614.3104248046875
+          }
+        }
+      ]
+    }
+  },
+  {
+    "code": "CL22",
+    "normal": {
+      "hidden": false,
+      "fonts": true,
+      "images": true,
+      "paper": {
+        "x": 14,
+        "y": 227.328125,
+        "width": 292,
+        "height": 389.328125
+      },
+      "copies": [
+        {
+          "key": "bride",
+          "text": "Yến Trang",
+          "font": 21.7667,
+          "overflow": false,
+          "rect": {
+            "x": 185.546875,
+            "y": 251.65625,
+            "width": 104.625,
+            "height": 43.796875,
+            "bottom": 295.453125
+          }
+        },
+        {
+          "key": "groom",
+          "text": "Mạnh Hải",
+          "font": 21.7667,
+          "overflow": false,
+          "rect": {
+            "x": 185.546875,
+            "y": 302.75,
+            "width": 104.625,
+            "height": 43.796875,
+            "bottom": 346.546875
+          }
+        },
+        {
+          "key": "date",
+          "text": "20/08/2025",
+          "font": 14.6,
+          "overflow": false,
+          "rect": {
+            "x": 35.890625,
+            "y": 536.34375,
+            "width": 248.1875,
+            "height": 23.109375,
+            "bottom": 559.453125
+          }
+        },
+        {
+          "key": "invitation",
+          "text": "Trân trọng kính mời",
+          "font": 12,
+          "overflow": false,
+          "rect": {
+            "x": 184.328125,
+            "y": 363.578125,
+            "width": 104.625,
+            "height": 31.625,
+            "bottom": 395.203125
+          }
+        },
+        {
+          "key": "guest",
+          "text": "Quý khách",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 184.328125,
+            "y": 401.296875,
+            "width": 104.625,
+            "height": 109.484375,
+            "bottom": 510.78125
+          }
+        },
+        {
+          "key": "button",
+          "text": "Mở thiệp",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 570.3104248046875,
+            "width": 253.0625,
+            "height": 44,
+            "bottom": 614.3104248046875
+          }
+        }
+      ]
+    },
+    "long": {
+      "hidden": false,
+      "fonts": true,
+      "images": true,
+      "paper": {
+        "x": 14,
+        "y": 227.328125,
+        "width": 292,
+        "height": 389.328125
+      },
+      "copies": [
+        {
+          "key": "bride",
+          "text": "Yến Trang",
+          "font": 21.7667,
+          "overflow": false,
+          "rect": {
+            "x": 185.546875,
+            "y": 251.65625,
+            "width": 104.625,
+            "height": 43.796875,
+            "bottom": 295.453125
+          }
+        },
+        {
+          "key": "groom",
+          "text": "Mạnh Hải",
+          "font": 21.7667,
+          "overflow": false,
+          "rect": {
+            "x": 185.546875,
+            "y": 302.75,
+            "width": 104.625,
+            "height": 43.796875,
+            "bottom": 346.546875
+          }
+        },
+        {
+          "key": "date",
+          "text": "20/08/2025",
+          "font": 14.6,
+          "overflow": false,
+          "rect": {
+            "x": 35.890625,
+            "y": 536.34375,
+            "width": 248.1875,
+            "height": 23.109375,
+            "bottom": 559.453125
+          }
+        },
+        {
+          "key": "invitation",
+          "text": "Trân trọng kính mời",
+          "font": 12,
+          "overflow": false,
+          "rect": {
+            "x": 184.328125,
+            "y": 363.578125,
+            "width": 104.625,
+            "height": 31.625,
+            "bottom": 395.203125
+          }
+        },
+        {
+          "key": "guest",
+          "text": "Gia đình Anh Nguyễn Hoàng Minh và Chị Trần Thùy Dương",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 184.328125,
+            "y": 401.296875,
+            "width": 104.625,
+            "height": 109.484375,
+            "bottom": 510.78125
+          }
+        },
+        {
+          "key": "button",
+          "text": "Mở thiệp",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 570.3104248046875,
+            "width": 253.0625,
+            "height": 44,
+            "bottom": 614.3104248046875
+          }
+        }
+      ]
+    }
+  },
+  {
+    "code": "CL29",
+    "normal": {
+      "hidden": false,
+      "fonts": true,
+      "images": true,
+      "paper": {
+        "x": 14,
+        "y": 227.328125,
+        "width": 292,
+        "height": 389.328125
+      },
+      "copies": [
+        {
+          "key": "bride",
+          "text": "Minh Châu",
+          "font": 36.3933,
+          "overflow": false,
+          "rect": {
+            "x": 29.32375717163086,
+            "y": 243.39996337890625,
+            "width": 261.33685302734375,
+            "height": 74.9031982421875,
+            "bottom": 318.30316162109375
+          }
+        },
+        {
+          "key": "groom",
+          "text": "Huyền Anh",
+          "font": 36.3933,
+          "overflow": false,
+          "rect": {
+            "x": 36.62063217163086,
+            "y": 313.96246337890625,
+            "width": 261.33685302734375,
+            "height": 74.9031982421875,
+            "bottom": 388.86566162109375
+          }
+        },
+        {
+          "key": "date",
+          "text": "20/09/2025",
+          "font": 14.6,
+          "overflow": false,
+          "rect": {
+            "x": 35.890625,
+            "y": 402.515625,
+            "width": 248.1875,
+            "height": 26.765625,
+            "bottom": 429.28125
+          }
+        },
+        {
+          "key": "invitation",
+          "text": "Trân trọng kính mời",
+          "font": 12,
+          "overflow": false,
+          "rect": {
+            "x": 38.328125,
+            "y": 467,
+            "width": 243.328125,
+            "height": 15.8125,
+            "bottom": 482.8125
+          }
+        },
+        {
+          "key": "guest",
+          "text": "Quý khách",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 38.328125,
+            "y": 487.6875,
+            "width": 243.328125,
+            "height": 47.4375,
+            "bottom": 535.125
+          }
+        },
+        {
+          "key": "button",
+          "text": "Mở thiệp",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 91.859375,
+            "y": 569.105224609375,
+            "width": 136.265625,
+            "height": 44,
+            "bottom": 613.105224609375
+          }
+        }
+      ]
+    },
+    "long": {
+      "hidden": false,
+      "fonts": true,
+      "images": true,
+      "paper": {
+        "x": 14,
+        "y": 227.328125,
+        "width": 292,
+        "height": 389.328125
+      },
+      "copies": [
+        {
+          "key": "bride",
+          "text": "Minh Châu",
+          "font": 36.3933,
+          "overflow": false,
+          "rect": {
+            "x": 29.32375717163086,
+            "y": 243.39996337890625,
+            "width": 261.33685302734375,
+            "height": 74.9031982421875,
+            "bottom": 318.30316162109375
+          }
+        },
+        {
+          "key": "groom",
+          "text": "Huyền Anh",
+          "font": 36.3933,
+          "overflow": false,
+          "rect": {
+            "x": 36.62063217163086,
+            "y": 313.96246337890625,
+            "width": 261.33685302734375,
+            "height": 74.9031982421875,
+            "bottom": 388.86566162109375
+          }
+        },
+        {
+          "key": "date",
+          "text": "20/09/2025",
+          "font": 14.6,
+          "overflow": false,
+          "rect": {
+            "x": 35.890625,
+            "y": 402.515625,
+            "width": 248.1875,
+            "height": 26.765625,
+            "bottom": 429.28125
+          }
+        },
+        {
+          "key": "invitation",
+          "text": "Trân trọng kính mời",
+          "font": 12,
+          "overflow": false,
+          "rect": {
+            "x": 38.328125,
+            "y": 467,
+            "width": 243.328125,
+            "height": 15.8125,
+            "bottom": 482.8125
+          }
+        },
+        {
+          "key": "guest",
+          "text": "Gia đình Anh Nguyễn Hoàng Minh và Chị Trần Thùy Dương",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 38.328125,
+            "y": 487.6875,
+            "width": 243.328125,
+            "height": 47.4375,
+            "bottom": 535.125
+          }
+        },
+        {
+          "key": "button",
+          "text": "Mở thiệp",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 91.859375,
+            "y": 569.105224609375,
+            "width": 136.265625,
+            "height": 44,
+            "bottom": 613.105224609375
+          }
+        }
+      ]
+    }
+  },
+  {
+    "code": "CL70",
+    "normal": {
+      "hidden": false,
+      "fonts": true,
+      "images": true,
+      "paper": {
+        "x": 14,
+        "y": 227.328125,
+        "width": 292,
+        "height": 389.328125
+      },
+      "copies": [
+        {
+          "key": "bride",
+          "text": "Lan Hương",
+          "font": 23.6467,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 246.78125,
+            "width": 253.0625,
+            "height": 27.96875,
+            "bottom": 274.75
+          }
+        },
+        {
+          "key": "groom",
+          "text": "Quang Thịnh",
+          "font": 23.6467,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 278.421875,
+            "width": 253.0625,
+            "height": 27.96875,
+            "bottom": 306.390625
+          }
+        },
+        {
+          "key": "date",
+          "text": "29/11/2026",
+          "font": 14.6,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 227.328125,
+            "width": 253.0625,
+            "height": 19.453125,
+            "bottom": 246.78125
+          }
+        },
+        {
+          "key": "invitation",
+          "text": "Trân trọng kính mời",
+          "font": 12,
+          "overflow": false,
+          "rect": {
+            "x": 48.0625,
+            "y": 470.65625,
+            "width": 223.859375,
+            "height": 15.8125,
+            "bottom": 486.46875
+          }
+        },
+        {
+          "key": "guest",
+          "text": "Quý khách",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 48.0625,
+            "y": 490.109375,
+            "width": 223.859375,
+            "height": 60.828125,
+            "bottom": 550.9375
+          }
+        },
+        {
+          "key": "button",
+          "text": "Mở thiệp",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 96.71875,
+            "y": 570.3104248046875,
+            "width": 126.53125,
+            "height": 44,
+            "bottom": 614.3104248046875
+          }
+        }
+      ]
+    },
+    "long": {
+      "hidden": false,
+      "fonts": true,
+      "images": true,
+      "paper": {
+        "x": 14,
+        "y": 227.328125,
+        "width": 292,
+        "height": 389.328125
+      },
+      "copies": [
+        {
+          "key": "bride",
+          "text": "Lan Hương",
+          "font": 23.6467,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 246.78125,
+            "width": 253.0625,
+            "height": 27.96875,
+            "bottom": 274.75
+          }
+        },
+        {
+          "key": "groom",
+          "text": "Quang Thịnh",
+          "font": 23.6467,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 278.421875,
+            "width": 253.0625,
+            "height": 27.96875,
+            "bottom": 306.390625
+          }
+        },
+        {
+          "key": "date",
+          "text": "29/11/2026",
+          "font": 14.6,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 227.328125,
+            "width": 253.0625,
+            "height": 19.453125,
+            "bottom": 246.78125
+          }
+        },
+        {
+          "key": "invitation",
+          "text": "Trân trọng kính mời",
+          "font": 12,
+          "overflow": false,
+          "rect": {
+            "x": 48.0625,
+            "y": 470.65625,
+            "width": 223.859375,
+            "height": 15.8125,
+            "bottom": 486.46875
+          }
+        },
+        {
+          "key": "guest",
+          "text": "Gia đình Anh Nguyễn Hoàng Minh và Chị Trần Thùy Dương",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 48.0625,
+            "y": 490.109375,
+            "width": 223.859375,
+            "height": 60.828125,
+            "bottom": 550.9375
+          }
+        },
+        {
+          "key": "button",
+          "text": "Mở thiệp",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 96.71875,
+            "y": 570.3104248046875,
+            "width": 126.53125,
+            "height": 44,
+            "bottom": 614.3104248046875
+          }
+        }
+      ]
+    }
+  },
+  {
+    "code": "CL107",
+    "normal": {
+      "hidden": false,
+      "fonts": true,
+      "images": true,
+      "paper": {
+        "x": 14,
+        "y": 227.328125,
+        "width": 292,
+        "height": 389.328125
+      },
+      "copies": [
+        {
+          "key": "bride",
+          "text": "Minh Tuệ",
+          "font": 30.2167,
+          "overflow": false,
+          "rect": {
+            "x": 31.03125,
+            "y": 249.21875,
+            "width": 253.0625,
+            "height": 36.484375,
+            "bottom": 285.703125
+          }
+        },
+        {
+          "key": "groom",
+          "text": "Hải Anh",
+          "font": 30.2167,
+          "overflow": false,
+          "rect": {
+            "x": 77.265625,
+            "y": 293.015625,
+            "width": 211.6875,
+            "height": 36.484375,
+            "bottom": 329.5
+          }
+        },
+        {
+          "key": "date",
+          "text": "28/11/2026",
+          "font": 14.6,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 533.921875,
+            "width": 253.0625,
+            "height": 21.890625,
+            "bottom": 555.8125
+          }
+        },
+        {
+          "key": "invitation",
+          "text": "Trân trọng kính mời",
+          "font": 12,
+          "overflow": false,
+          "rect": {
+            "x": 35.890625,
+            "y": 373.3125,
+            "width": 102.1875,
+            "height": 29.1875,
+            "bottom": 402.5
+          }
+        },
+        {
+          "key": "guest",
+          "text": "Quý khách",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 35.890625,
+            "y": 407.390625,
+            "width": 102.1875,
+            "height": 104.625,
+            "bottom": 512.015625
+          }
+        },
+        {
+          "key": "button",
+          "text": "Mở thiệp",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 96.71875,
+            "y": 570.3104248046875,
+            "width": 126.53125,
+            "height": 44,
+            "bottom": 614.3104248046875
+          }
+        }
+      ]
+    },
+    "long": {
+      "hidden": false,
+      "fonts": true,
+      "images": true,
+      "paper": {
+        "x": 14,
+        "y": 227.328125,
+        "width": 292,
+        "height": 389.328125
+      },
+      "copies": [
+        {
+          "key": "bride",
+          "text": "Minh Tuệ",
+          "font": 30.2167,
+          "overflow": false,
+          "rect": {
+            "x": 31.03125,
+            "y": 249.21875,
+            "width": 253.0625,
+            "height": 36.484375,
+            "bottom": 285.703125
+          }
+        },
+        {
+          "key": "groom",
+          "text": "Hải Anh",
+          "font": 30.2167,
+          "overflow": false,
+          "rect": {
+            "x": 77.265625,
+            "y": 293.015625,
+            "width": 211.6875,
+            "height": 36.484375,
+            "bottom": 329.5
+          }
+        },
+        {
+          "key": "date",
+          "text": "28/11/2026",
+          "font": 14.6,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 533.921875,
+            "width": 253.0625,
+            "height": 21.890625,
+            "bottom": 555.8125
+          }
+        },
+        {
+          "key": "invitation",
+          "text": "Trân trọng kính mời",
+          "font": 12,
+          "overflow": false,
+          "rect": {
+            "x": 35.890625,
+            "y": 373.3125,
+            "width": 102.1875,
+            "height": 29.1875,
+            "bottom": 402.5
+          }
+        },
+        {
+          "key": "guest",
+          "text": "Gia đình Anh Nguyễn Hoàng Minh và Chị Trần Thùy Dương",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 35.890625,
+            "y": 407.390625,
+            "width": 102.1875,
+            "height": 104.625,
+            "bottom": 512.015625
+          }
+        },
+        {
+          "key": "button",
+          "text": "Mở thiệp",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 96.71875,
+            "y": 570.3104248046875,
+            "width": 126.53125,
+            "height": 44,
+            "bottom": 614.3104248046875
+          }
+        }
+      ]
+    }
+  },
+  {
+    "code": "CL78",
+    "normal": {
+      "hidden": false,
+      "fonts": true,
+      "images": true,
+      "paper": {
+        "x": 14,
+        "y": 227.328125,
+        "width": 292,
+        "height": 389.328125
+      },
+      "copies": [
+        {
+          "key": "bride",
+          "text": "Mai Quỳnh Anh",
+          "font": 20.74,
+          "overflow": false,
+          "rect": {
+            "x": 31.03125,
+            "y": 251.65625,
+            "width": 110.703125,
+            "height": 53.53125,
+            "bottom": 305.1875
+          }
+        },
+        {
+          "key": "groom",
+          "text": "Hà Anh Tuấn",
+          "font": 22.74,
+          "overflow": false,
+          "rect": {
+            "x": 31.03125,
+            "y": 312.484375,
+            "width": 110.703125,
+            "height": 53.53125,
+            "bottom": 366.015625
+          }
+        },
+        {
+          "key": "date",
+          "text": "29/11/2026",
+          "font": 14.6,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 512.015625,
+            "width": 253.0625,
+            "height": 23.109375,
+            "bottom": 535.125
+          }
+        },
+        {
+          "key": "invitation",
+          "text": "Trân trọng kính mời",
+          "font": 12,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 378.1875,
+            "width": 104.625,
+            "height": 29.1875,
+            "bottom": 407.375
+          }
+        },
+        {
+          "key": "guest",
+          "text": "Quý khách",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 411.03125,
+            "width": 104.625,
+            "height": 92.453125,
+            "bottom": 503.484375
+          }
+        },
+        {
+          "key": "button",
+          "text": "Mở thiệp",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 67.53125,
+            "y": 565.546875,
+            "width": 184.921875,
+            "height": 46.21875,
+            "bottom": 611.765625
+          }
+        }
+      ]
+    },
+    "long": {
+      "hidden": false,
+      "fonts": true,
+      "images": true,
+      "paper": {
+        "x": 14,
+        "y": 227.328125,
+        "width": 292,
+        "height": 389.328125
+      },
+      "copies": [
+        {
+          "key": "bride",
+          "text": "Mai Quỳnh Anh",
+          "font": 20.74,
+          "overflow": false,
+          "rect": {
+            "x": 31.03125,
+            "y": 251.65625,
+            "width": 110.703125,
+            "height": 53.53125,
+            "bottom": 305.1875
+          }
+        },
+        {
+          "key": "groom",
+          "text": "Hà Anh Tuấn",
+          "font": 22.74,
+          "overflow": false,
+          "rect": {
+            "x": 31.03125,
+            "y": 312.484375,
+            "width": 110.703125,
+            "height": 53.53125,
+            "bottom": 366.015625
+          }
+        },
+        {
+          "key": "date",
+          "text": "29/11/2026",
+          "font": 14.6,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 512.015625,
+            "width": 253.0625,
+            "height": 23.109375,
+            "bottom": 535.125
+          }
+        },
+        {
+          "key": "invitation",
+          "text": "Trân trọng kính mời",
+          "font": 12,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 378.1875,
+            "width": 104.625,
+            "height": 29.1875,
+            "bottom": 407.375
+          }
+        },
+        {
+          "key": "guest",
+          "text": "Gia đình Anh Nguyễn Hoàng Minh và Chị Trần Thùy Dương",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 411.03125,
+            "width": 104.625,
+            "height": 92.453125,
+            "bottom": 503.484375
+          }
+        },
+        {
+          "key": "button",
+          "text": "Mở thiệp",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 67.53125,
+            "y": 565.546875,
+            "width": 184.921875,
+            "height": 46.21875,
+            "bottom": 611.765625
+          }
+        }
+      ]
+    }
+  },
+  {
+    "code": "CL148",
+    "normal": {
+      "hidden": false,
+      "fonts": true,
+      "images": true,
+      "paper": {
+        "x": 14,
+        "y": 227.328125,
+        "width": 292,
+        "height": 389.328125
+      },
+      "copies": [
+        {
+          "key": "bride",
+          "text": "Ngọc Anh",
+          "font": 26.58,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 250.4375,
+            "width": 253.0625,
+            "height": 31.625,
+            "bottom": 282.0625
+          }
+        },
+        {
+          "key": "groom",
+          "text": "Văn Đức",
+          "font": 26.58,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 289.375,
+            "width": 253.0625,
+            "height": 31.625,
+            "bottom": 321
+          }
+        },
+        {
+          "key": "date",
+          "text": "29/12/2026",
+          "font": 14.6,
+          "overflow": false,
+          "rect": {
+            "x": 38.328125,
+            "y": 319.78125,
+            "width": 243.328125,
+            "height": 21.890625,
+            "bottom": 341.671875
+          }
+        },
+        {
+          "key": "invitation",
+          "text": "Trân trọng kính mời",
+          "font": 12,
+          "overflow": false,
+          "rect": {
+            "x": 45.625,
+            "y": 351.421875,
+            "width": 228.71875,
+            "height": 19.453125,
+            "bottom": 370.875
+          }
+        },
+        {
+          "key": "guest",
+          "text": "Quý khách",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 45.625,
+            "y": 378.1875,
+            "width": 228.71875,
+            "height": 63.265625,
+            "bottom": 441.453125
+          }
+        },
+        {
+          "key": "button",
+          "text": "Mở thiệp",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 96.71875,
+            "y": 570.3104248046875,
+            "width": 126.53125,
+            "height": 44,
+            "bottom": 614.3104248046875
+          }
+        }
+      ]
+    },
+    "long": {
+      "hidden": false,
+      "fonts": true,
+      "images": true,
+      "paper": {
+        "x": 14,
+        "y": 227.328125,
+        "width": 292,
+        "height": 389.328125
+      },
+      "copies": [
+        {
+          "key": "bride",
+          "text": "Ngọc Anh",
+          "font": 26.58,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 250.4375,
+            "width": 253.0625,
+            "height": 31.625,
+            "bottom": 282.0625
+          }
+        },
+        {
+          "key": "groom",
+          "text": "Văn Đức",
+          "font": 26.58,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 289.375,
+            "width": 253.0625,
+            "height": 31.625,
+            "bottom": 321
+          }
+        },
+        {
+          "key": "date",
+          "text": "29/12/2026",
+          "font": 14.6,
+          "overflow": false,
+          "rect": {
+            "x": 38.328125,
+            "y": 319.78125,
+            "width": 243.328125,
+            "height": 21.890625,
+            "bottom": 341.671875
+          }
+        },
+        {
+          "key": "invitation",
+          "text": "Trân trọng kính mời",
+          "font": 12,
+          "overflow": false,
+          "rect": {
+            "x": 45.625,
+            "y": 351.421875,
+            "width": 228.71875,
+            "height": 19.453125,
+            "bottom": 370.875
+          }
+        },
+        {
+          "key": "guest",
+          "text": "Gia đình Anh Nguyễn Hoàng Minh và Chị Trần Thùy Dương",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 45.625,
+            "y": 378.1875,
+            "width": 228.71875,
+            "height": 63.265625,
+            "bottom": 441.453125
+          }
+        },
+        {
+          "key": "button",
+          "text": "Mở thiệp",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 96.71875,
+            "y": 570.3104248046875,
+            "width": 126.53125,
+            "height": 44,
+            "bottom": 614.3104248046875
+          }
+        }
+      ]
+    }
+  },
+  {
+    "code": "CL133",
+    "normal": {
+      "hidden": false,
+      "fonts": true,
+      "images": true,
+      "paper": {
+        "x": 14,
+        "y": 227.328125,
+        "width": 292,
+        "height": 389.328125
+      },
+      "copies": [
+        {
+          "key": "bride",
+          "text": "Mai Tiểu Hà",
+          "font": 42.6933,
+          "overflow": false,
+          "rect": {
+            "x": 33.28787612915039,
+            "y": 240.9750213623047,
+            "width": 253.39300537109375,
+            "height": 91.92494201660156,
+            "bottom": 332.89996337890625
+          }
+        },
+        {
+          "key": "groom",
+          "text": "Trần Văn Đức",
+          "font": 37.6933,
+          "overflow": false,
+          "rect": {
+            "x": 33.64734649658203,
+            "y": 320.94818115234375,
+            "width": 252.674072265625,
+            "height": 90.1192626953125,
+            "bottom": 411.06744384765625
+          }
+        },
+        {
+          "key": "date",
+          "text": "20/05/2050",
+          "font": 14.6,
+          "overflow": false,
+          "rect": {
+            "x": 35.890625,
+            "y": 419.546875,
+            "width": 248.1875,
+            "height": 27.96875,
+            "bottom": 447.515625
+          }
+        },
+        {
+          "key": "invitation",
+          "text": "Trân trọng kính mời",
+          "font": 12,
+          "overflow": false,
+          "rect": {
+            "x": 40.765625,
+            "y": 473.078125,
+            "width": 238.453125,
+            "height": 17.03125,
+            "bottom": 490.109375
+          }
+        },
+        {
+          "key": "guest",
+          "text": "Quý khách",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 40.765625,
+            "y": 497.421875,
+            "width": 238.453125,
+            "height": 46.21875,
+            "bottom": 543.640625
+          }
+        },
+        {
+          "key": "button",
+          "text": "Mở thiệp",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 79.6875,
+            "y": 570.3104248046875,
+            "width": 160.59375,
+            "height": 44,
+            "bottom": 614.3104248046875
+          }
+        }
+      ]
+    },
+    "long": {
+      "hidden": false,
+      "fonts": true,
+      "images": true,
+      "paper": {
+        "x": 14,
+        "y": 227.328125,
+        "width": 292,
+        "height": 389.328125
+      },
+      "copies": [
+        {
+          "key": "bride",
+          "text": "Mai Tiểu Hà",
+          "font": 42.6933,
+          "overflow": false,
+          "rect": {
+            "x": 33.28787612915039,
+            "y": 240.9750213623047,
+            "width": 253.39300537109375,
+            "height": 91.92494201660156,
+            "bottom": 332.89996337890625
+          }
+        },
+        {
+          "key": "groom",
+          "text": "Trần Văn Đức",
+          "font": 37.6933,
+          "overflow": false,
+          "rect": {
+            "x": 33.64734649658203,
+            "y": 320.94818115234375,
+            "width": 252.674072265625,
+            "height": 90.1192626953125,
+            "bottom": 411.06744384765625
+          }
+        },
+        {
+          "key": "date",
+          "text": "20/05/2050",
+          "font": 14.6,
+          "overflow": false,
+          "rect": {
+            "x": 35.890625,
+            "y": 419.546875,
+            "width": 248.1875,
+            "height": 27.96875,
+            "bottom": 447.515625
+          }
+        },
+        {
+          "key": "invitation",
+          "text": "Trân trọng kính mời",
+          "font": 12,
+          "overflow": false,
+          "rect": {
+            "x": 40.765625,
+            "y": 473.078125,
+            "width": 238.453125,
+            "height": 17.03125,
+            "bottom": 490.109375
+          }
+        },
+        {
+          "key": "guest",
+          "text": "Gia đình Anh Nguyễn Hoàng Minh và Chị Trần Thùy Dương",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 40.765625,
+            "y": 497.421875,
+            "width": 238.453125,
+            "height": 46.21875,
+            "bottom": 543.640625
+          }
+        },
+        {
+          "key": "button",
+          "text": "Mở thiệp",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 79.6875,
+            "y": 570.3104248046875,
+            "width": 160.59375,
+            "height": 44,
+            "bottom": 614.3104248046875
+          }
+        }
+      ]
+    }
+  },
+  {
+    "code": "CL162",
+    "normal": {
+      "hidden": false,
+      "fonts": true,
+      "images": true,
+      "paper": {
+        "x": 14,
+        "y": 227.328125,
+        "width": 292,
+        "height": 389.328125
+      },
+      "copies": [
+        {
+          "key": "bride",
+          "text": "Mei Tiểu Mai",
+          "font": 22.55,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 493.765625,
+            "width": 253.0625,
+            "height": 26.765625,
+            "bottom": 520.53125
+          }
+        },
+        {
+          "key": "groom",
+          "text": "Mạn Tiểu Mạn",
+          "font": 22.55,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 521.75,
+            "width": 253.0625,
+            "height": 26.765625,
+            "bottom": 548.515625
+          }
+        },
+        {
+          "key": "date",
+          "text": "20/05/2050",
+          "font": 14.6,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 550.953125,
+            "width": 253.0625,
+            "height": 21.890625,
+            "bottom": 572.84375
+          }
+        },
+        {
+          "key": "invitation",
+          "text": "Trân trọng kính mời",
+          "font": 12,
+          "overflow": false,
+          "rect": {
+            "x": 38.328125,
+            "y": 244.359375,
+            "width": 243.328125,
+            "height": 15.8125,
+            "bottom": 260.171875
+          }
+        },
+        {
+          "key": "guest",
+          "text": "Quý khách",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 38.328125,
+            "y": 262.609375,
+            "width": 243.328125,
+            "height": 38.921875,
+            "bottom": 301.53125
+          }
+        },
+        {
+          "key": "button",
+          "text": "Mở thiệp",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 96.71875,
+            "y": 571.5291748046875,
+            "width": 126.53125,
+            "height": 44,
+            "bottom": 615.5291748046875
+          }
+        }
+      ]
+    },
+    "long": {
+      "hidden": false,
+      "fonts": true,
+      "images": true,
+      "paper": {
+        "x": 14,
+        "y": 227.328125,
+        "width": 292,
+        "height": 389.328125
+      },
+      "copies": [
+        {
+          "key": "bride",
+          "text": "Mei Tiểu Mai",
+          "font": 22.55,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 493.765625,
+            "width": 253.0625,
+            "height": 26.765625,
+            "bottom": 520.53125
+          }
+        },
+        {
+          "key": "groom",
+          "text": "Mạn Tiểu Mạn",
+          "font": 22.55,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 521.75,
+            "width": 253.0625,
+            "height": 26.765625,
+            "bottom": 548.515625
+          }
+        },
+        {
+          "key": "date",
+          "text": "20/05/2050",
+          "font": 14.6,
+          "overflow": false,
+          "rect": {
+            "x": 33.453125,
+            "y": 550.953125,
+            "width": 253.0625,
+            "height": 21.890625,
+            "bottom": 572.84375
+          }
+        },
+        {
+          "key": "invitation",
+          "text": "Trân trọng kính mời",
+          "font": 12,
+          "overflow": false,
+          "rect": {
+            "x": 38.328125,
+            "y": 244.359375,
+            "width": 243.328125,
+            "height": 15.8125,
+            "bottom": 260.171875
+          }
+        },
+        {
+          "key": "guest",
+          "text": "Gia đình Anh Nguyễn Hoàng Minh và Chị Trần Thùy Dương",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 38.328125,
+            "y": 262.609375,
+            "width": 243.328125,
+            "height": 38.921875,
+            "bottom": 301.53125
+          }
+        },
+        {
+          "key": "button",
+          "text": "Mở thiệp",
+          "font": 16,
+          "overflow": false,
+          "rect": {
+            "x": 96.71875,
+            "y": 571.5291748046875,
+            "width": 126.53125,
+            "height": 44,
+            "bottom": 615.5291748046875
+          }
+        }
+      ]
+    }
+  }
+]

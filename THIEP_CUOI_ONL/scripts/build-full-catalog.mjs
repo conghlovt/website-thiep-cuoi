@@ -6,8 +6,67 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const rootDir = path.resolve(__dirname, '..')
 const publicDir = path.join(rootDir, 'frontend', 'public')
 
-const chungdoiTemplatesDir = path.join(publicDir, 'legacy', 'chungdoi', 'chungdoi.com', 'vi', 'mau-thiep')
+const retiredSlugs = new Set(JSON.parse(fs.readFileSync(path.join(rootDir, 'frontend/src/services/retiredTemplateSlugs.json'), 'utf8')))
+
 const cineloveTemplatesDir = path.join(publicDir, 'legacy', 'cinelove', 'cinelove.me', 'template')
+
+// Replacement covers are the authority for catalog thumbnails and opening filters.
+function applyCoverCatalogUpdates(items) {
+  items = items.filter(item => !retiredSlugs.has(item.originalSlug))
+  const invitationDir = path.join(rootDir, 'frontend', 'src', 'features', 'invitation')
+  const profiles = Object.assign({}, ...['weddingCoverV5Profiles.json', 'portraitEntryProfiles.json', 'editorialEntryProfiles.json', 'folioEntryProfiles.json', 'experimentalEntryProfiles.json']
+    .map(file => JSON.parse(fs.readFileSync(path.join(invitationDir, file), 'utf8'))))
+  const effects = {
+    autumn: ['BOOK', 'Lật bìa mùa thu & Dolly-In'],
+    doors: ['SLIDING_DOOR', 'Mở song môn hỷ sự'],
+    fold: ['ENVELOPE', 'Mở bìa gập'],
+    vellum: ['CURTAIN', 'Vén giấy can mờ'],
+    ribbon: ['CURTAIN', 'Kéo ruy băng đỏ mở thiệp'],
+    tag: ['MOTION_INTRO', 'Kéo thẻ Hỷ đỏ mở bìa'],
+    diptych: ['SLIDING_DOOR', 'Mở dấu ấn Hỷ & Diptych đỏ đô'],
+    album: ['BOOK', 'Lật bìa album'],
+    'blush-envelope': ['ENVELOPE', 'Mở phong bì hồng'],
+    'rose-seal': ['BOOK', 'Mở từ nếp bìa hoa hồng'],
+    'silver-vellum': ['PHOTO_FRAME', 'Mở bìa ảnh Silver Light'],
+  }
+  const designEffects = {
+    envelope: ['ENVELOPE', 'Mở nắp phong thư và rút thiệp'],
+    'garden-doors': ['SLIDING_DOOR', 'Mở hai cánh giấy xanh'],
+    'sea-frame': ['PHOTO_FRAME', 'Mở bìa ảnh biển'],
+    'arch-vellum': ['CURTAIN', 'Vén giấy can khung vòm'],
+    'blush-fold': ['ENVELOPE', 'Kéo đai hồng và mở cánh thiệp'],
+    'print-reveal': ['CURTAIN', 'Mở bìa in theo nếp giấy'],
+    'paper-window': ['PHOTO_FRAME', 'Mở rộng cửa sổ ảnh'],
+    'album-leaf': ['PHOTO_FRAME', 'Lật bìa album'],
+  }
+  for (const item of items) {
+    const profile = profiles[item.originalSlug]
+    if (!profile || item.source !== 'CINELOVE') continue
+    const effect = profile.catalogOpeningType
+      ? [profile.catalogOpeningType, profile.catalogOpeningLabel]
+      : profile.coverDesign ? designEffects[profile.coverDesign] : effects[profile.effect]
+    if (!effect) throw new Error(`Unknown cover effect: ${profile.effect}`)
+    const thumbnail = `/images/covers/v5/${profile.code}/preview.jpg`
+    if (!fs.existsSync(path.join(publicDir, thumbnail))) throw new Error(`Missing cover preview: ${thumbnail}`)
+    item.thumbnailUrl = thumbnail
+    item.hasEnvelope = true
+    if (profile.coverComposition?.startsWith('avant-')) item.demoUrl = item.demoUrl.split('?')[0] + '?cover=avant-1'
+    ;[item.openingEffectType, item.openingEffectLabel] = effect
+    if (profile.catalogOpeningLabel) item.openingEffectLabel = profile.catalogOpeningLabel
+  }
+  return items
+}
+
+// Update only the existing cover entries, preserving all other curated catalog data.
+if (process.argv.includes('--sync-covers')) {
+  for (const relative of ['frontend/src/services/fullTemplateCatalog.json', 'backend/src/main/resources/data/fullTemplateCatalog.json']) {
+    const destination = path.join(rootDir, relative)
+    const items = JSON.parse(fs.readFileSync(destination, 'utf8'))
+    fs.writeFileSync(destination, JSON.stringify(applyCoverCatalogUpdates(items), null, 2), 'utf8')
+  }
+  console.log('Synchronized replacement covers in frontend and backend catalogs')
+  process.exit(0)
+}
 
 function inferColorInfo(text) {
   const lower = text.toLowerCase()
@@ -86,103 +145,9 @@ function decodeHtmlEntities(str) {
 
 const catalog = []
 
-// 1. Quét tất cả mẫu Chung Đôi (95 mẫu)
-if (fs.existsSync(chungdoiTemplatesDir)) {
-  const files = fs.readdirSync(chungdoiTemplatesDir).filter((f) => f.endsWith('.html') && f !== 'index.html')
-  let cdIndex = 1
-  for (const file of files) {
-    const slug = file.replace(/\.html$/, '')
-    const demoPath = path.join(chungdoiTemplatesDir, slug, 'demo.html')
-    if (!fs.existsSync(demoPath)) continue
-
-    const html = fs.readFileSync(path.join(chungdoiTemplatesDir, file), 'utf8')
-
-    // Tìm JSON-LD CreativeWork
-    let name = slug
-    let description = ''
-    let rawCategory = ''
-    const ldMatches = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g) || []
-    for (const ldBlock of ldMatches) {
-      try {
-        const jsonText = ldBlock.replace(/^<script[^>]*>/i, '').replace(/<\/script>$/i, '')
-        const parsed = JSON.parse(jsonText)
-        if (parsed['@type'] === 'CreativeWork') {
-          if (parsed.name) name = parsed.name
-          if (parsed.description) description = parsed.description
-          if (parsed.category) rawCategory = parsed.category
-        }
-      } catch {
-        // Bỏ qua block lỗi
-      }
-    }
-
-    // Tìm ảnh portrait local
-    let thumbnailUrl = ''
-    const portraitMatch = html.match(/src="\.\.\/\.\.\/\.\.\/_external\/(assets\.chungdoi\.com\/template-previews\/vi\/portrait\/[^"]+)"/)
-    if (portraitMatch) {
-      thumbnailUrl = `/legacy/chungdoi/_external/${portraitMatch[1]}`
-    } else {
-      const landscapeMatch = html.match(/https:\/\/(assets\.chungdoi\.com\/template-previews\/vi\/landscape\/[^"]+)/)
-      if (landscapeMatch) {
-        thumbnailUrl = `/legacy/chungdoi/_external/${landscapeMatch[1]}`
-      }
-    }
-
-    // Tìm ảnh showcase
-    let showcaseUrl = ''
-    const showcaseMatch = html.match(/src="\.\.\/\.\.\/\.\.\/_external\/(assets\.chungdoi\.com\/template-showcase\/vi\/[^"]+)"/)
-    if (showcaseMatch) {
-      showcaseUrl = `/legacy/chungdoi/_external/${showcaseMatch[1]}`
-    }
-
-    // Tìm các badge
-    const badgeMatches = [...html.matchAll(/<span class="badge badge-sm[^"]*">([^<]+)<\/span>/g)]
-    const tags = badgeMatches.map((m) => decodeHtmlEntities(m[1])).filter(Boolean)
-    if (tags.length === 0) {
-      tags.push('Mở phong bì 3D', 'Bản đồ & RSVP', 'Mừng cưới QR')
-    }
-
-    const code = `CD-${String(cdIndex).padStart(2, '0')}`
-    const style = inferStyle(`${name} ${description} ${tags.join(' ')}`, rawCategory)
-    const { colorTag, primaryColor, accentColor } = inferColorInfo(`${name} ${description} ${tags.join(' ')}`)
-
-    catalog.push({
-      id: `cd-${slug}`,
-      code,
-      slug: `cd-${slug}`,
-      originalSlug: slug,
-      name,
-      source: 'CHUNGDOI',
-      eventType: 'WEDDING',
-      genreLabel: 'Thiệp cưới',
-      style,
-      tier: 'FREE',
-      tierLabel: 'Tạo miễn phí',
-      primaryColor,
-      accentColor,
-      colorTag,
-      thumbnailUrl,
-      showcaseUrl: showcaseUrl || thumbnailUrl,
-      demoUrl: `/legacy/chungdoi/chungdoi.com/vi/mau-thiep/${slug}/demo.html`,
-      detailUrl: `/legacy/chungdoi/chungdoi.com/vi/mau-thiep/${slug}.html`,
-      description: description || `Mẫu thiệp cưới ${name} từ bộ sưu tập Chung Đôi với hiệu ứng mở thiệp, lịch cưới, bản đồ và xác nhận tham dự.`,
-      tags: tags.slice(0, 5),
-      viewsCount: 18500 + ((cdIndex * 1379) % 42000),
-      likesCount: 620 + ((cdIndex * 83) % 1900),
-      usesCount: 3400 + ((cdIndex * 419) % 15000),
-      hasMusic: true,
-      hasEnvelope: true,
-      hasRsvp: true,
-      hasQrGift: true,
-      isFeatured: cdIndex <= 12,
-    })
-    cdIndex++
-  }
-}
-
-// 2. Quét tất cả mẫu CineLove (188 mẫu)
+// Quét tất cả mẫu CineLove (188 mẫu)
 if (fs.existsSync(cineloveTemplatesDir)) {
-  const files = fs.readdirSync(cineloveTemplatesDir).filter((f) => f.endsWith('.html'))
+  const files = fs.readdirSync(cineloveTemplatesDir).filter((f) => f.endsWith('.html') && !retiredSlugs.has(f.replace(/\.html$/, '')))
   // Sắp xếp tự nhiên để thiep-cuoi-165..1 hoặc theo thứ tự hợp lý
   files.sort((a, b) => a.localeCompare(b, 'vi', { numeric: true }))
 
@@ -307,10 +272,9 @@ catalog.sort((a, b) => {
 })
 
 const outPath = path.join(rootDir, 'frontend', 'src', 'services', 'fullTemplateCatalog.json')
-fs.writeFileSync(outPath, JSON.stringify(catalog, null, 2), 'utf8')
+fs.writeFileSync(outPath, JSON.stringify(applyCoverCatalogUpdates(catalog), null, 2), 'utf8')
 
-const cdCount = catalog.filter((t) => t.source === 'CHUNGDOI').length
 const clCount = catalog.filter((t) => t.source === 'CINELOVE').length
 const weddingCount = catalog.filter((t) => t.eventType === 'WEDDING').length
-console.log(`Đã tạo danh mục đầy đủ: tổng ${catalog.length} mẫu (Chung Đôi: ${cdCount}, CineLove: ${clCount}, Thiệp cưới: ${weddingCount}) -> ${outPath}`)
+console.log(`Đã tạo danh mục đầy đủ: tổng ${catalog.length} mẫu (CineLove: ${clCount}, Thiệp cưới: ${weddingCount}) -> ${outPath}`)
 

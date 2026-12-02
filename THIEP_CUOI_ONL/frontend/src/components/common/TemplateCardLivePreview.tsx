@@ -36,23 +36,19 @@ export function TemplateCardLivePreview({ template, mode = 'card' }: {
     const runtime = await import('../../features/invitation/templateDomSync');
     if (disposed.current || !frame.isConnected || frame.contentDocument !== doc) return;
     cleanup.current?.();
-    const liveSource = template.source === 'CINELOVE';
-    if (liveSource) {
-      runtime.cleanTemplateWatermarks(doc);
-      if (mode === 'card' && runtime.hasFullscreenOpeningOverlay(doc)) {
-        runtime.dismissFullscreenOpeningImmediately(doc);
-      } else {
-        runtime.restoreEnvelope(doc);
-      }
+    runtime.cleanTemplateWatermarks(doc);
+    if (mode === 'card' && runtime.hasFullscreenOpeningOverlay(doc)) {
+      runtime.dismissFullscreenOpeningImmediately(doc);
+    } else {
+      runtime.restoreEnvelope(doc);
     }
-    const revealCleanup = liveSource
-      ? runtime.setupCineLoveCinematicReveals(doc, false, template.originalSlug, mode === 'card') : () => {};
+    const revealCleanup = runtime.setupCineLoveCinematicReveals(doc, false, template.originalSlug, mode === 'card');
     const root = runtime.getTemplateScrollRoot(doc);
     if (!root) { revealCleanup(); throw new Error('Missing preview scroll root'); }
     doc.querySelectorAll('audio,video').forEach(media => {
       const player = media as HTMLMediaElement;
       if (player instanceof doc.defaultView!.HTMLAudioElement && player.getAttribute('src')) {
-        const source = new URL(player.src, frame.src);
+        const source = new URL(player.src, frame.src || window.location.href);
         if (source.hostname === 'assets.cinelove.me' && source.pathname.startsWith('/mp3/')) {
           player.src = `/legacy/cinelove/_external/assets.cinelove.me${source.pathname}`;
         }
@@ -79,14 +75,15 @@ export function TemplateCardLivePreview({ template, mode = 'card' }: {
         return;
       }
       opened = true;
-      if (liveSource) runtime.triggerOpenEnvelope(doc);
+      if (mode === 'detail') doc.documentElement.dataset.clWantAudio = 'true';
+      runtime.triggerOpenEnvelope(doc);
       if (mode === 'detail') runtime.setTemplateAudioMuted(doc, false);
       started = performance.now();
       setCoverOpened(true);
       setPlaying(!window.matchMedia('(prefers-reduced-motion: reduce)').matches);
     };
     openPreview.current = open;
-    const openingCleanup = mode === 'detail' && liveSource
+    const openingCleanup = mode === 'detail'
       ? runtime.bindOpeningAndAutoScroll(doc, open) : () => {};
     const formCleanup = mode === 'detail' ? installDemoFormGuard(doc) : () => {};
     const pauseForInput = () => { if (mode === 'detail') setPlaying(false); };
@@ -115,7 +112,8 @@ export function TemplateCardLivePreview({ template, mode = 'card' }: {
           setPlaying(false);
         } else {
           // Keep roughly the same invitation-space speed at each card width.
-          position += Math.min(now - last, 64) / 1000 * (mode === 'detail' ? 90 : 340) * Math.min(1, bounds.width / 500);
+          const widthScale = Math.min(1, bounds.width / 500);
+          position += Math.min(now - last, 64) / 1000 * (mode === 'detail' ? 90 : 340) * widthScale;
           root.scrollTop = position;
           lastWrittenTop = root.scrollTop;
         }
@@ -124,7 +122,9 @@ export function TemplateCardLivePreview({ template, mode = 'card' }: {
         lastWrittenTop = position;
       }
       last = now;
-      if (playingRef.current && root.scrollTop + root.clientHeight >= root.scrollHeight - 1) setPlaying(false);
+      if (playingRef.current && root.scrollTop + root.clientHeight >= root.scrollHeight - 1) {
+        setPlaying(false);
+      }
       animation = requestAnimationFrame(step);
     };
     animation = requestAnimationFrame(step);
@@ -150,11 +150,8 @@ export function TemplateCardLivePreview({ template, mode = 'card' }: {
     {loadFailed ? 'Không tải được bìa thiệp. Hãy đóng và mở lại.' : 'Đang tải bìa thiệp…'}
   </div>;
   if (!armed) return mode === 'detail' ? loadingCover : null;
-  const listing = (template.listingUrl || template.showcaseUrl || template.thumbnailUrl)
-    .replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
   const preview = <iframe
-    src={template.source === 'CINELOVE' ? template.demoUrl : undefined}
-    srcDoc={template.source === 'CHUNGDOI' ? `<!doctype html><html lang="vi"><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>html,body{margin:0;padding:0;background:#fff;scrollbar-width:none}img{display:block;width:100%;height:auto}::-webkit-scrollbar{display:none}</style></head><body><img src="${listing}" alt="Nội dung mẫu thiệp"></body></html>` : undefined}
+    src={template.demoUrl}
     title={`Cuộn xem mẫu ${template.name}`}
     allow={mode === 'detail' ? 'autoplay' : undefined}
     aria-hidden={mode === 'card' ? true : undefined}

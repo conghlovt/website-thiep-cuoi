@@ -1,0 +1,6 @@
+- [x] Đối chiếu nguồn và ngày lễ
+- [x] Xác lập chín bố cục
+- [x] Triển khai bìa và chuyển động
+- [x] Đồng bộ thumbnail
+- [x] Kiểm tra desktop/mobile/reduced motion và build
+- [x] Báo cáo và cập nhật graph

@@ -1,0 +1,7 @@
+- [x] Xem thiệp gốc và đối chiếu dữ liệu
+- [x] Xác lập 12 bố cục
+- [x] Triển khai bìa và chuyển động
+- [x] Xem render và sửa vùng cắt
+- [x] Chụp và đồng bộ ảnh kho mẫu
+- [x] Kiểm thử, build, phạm vi thay đổi
+- [x] Báo cáo và Graphify

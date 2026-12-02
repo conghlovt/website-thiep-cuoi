@@ -1,0 +1,182 @@
+[
+  {
+    "suite": "manual-open-verification",
+    "code": "CL122",
+    "passed": true,
+    "visibility": {
+      "coverHidden": true,
+      "pending": false,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "filter": "none",
+      "focusTransferred": true,
+      "temporaryPanels": 0
+    }
+  },
+  {
+    "suite": "manual-open-verification",
+    "code": "CL129",
+    "passed": true,
+    "visibility": {
+      "coverHidden": true,
+      "pending": false,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "filter": "none",
+      "focusTransferred": true,
+      "temporaryPanels": 0
+    }
+  },
+  {
+    "suite": "manual-open-verification",
+    "code": "CL135",
+    "passed": true,
+    "visibility": {
+      "coverHidden": true,
+      "pending": false,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "filter": "none",
+      "focusTransferred": true,
+      "temporaryPanels": 0
+    }
+  },
+  {
+    "suite": "manual-open-verification",
+    "code": "CL153",
+    "passed": true,
+    "visibility": {
+      "coverHidden": true,
+      "pending": false,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "filter": "none",
+      "focusTransferred": true,
+      "temporaryPanels": 0
+    }
+  },
+  {
+    "suite": "desktop-normal",
+    "code": "CL122",
+    "passed": true,
+    "visibility": {
+      "coverHidden": true,
+      "pending": false,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "filter": "none",
+      "focusTransferred": true,
+      "temporaryPanels": 0
+    }
+  },
+  {
+    "suite": "desktop-normal",
+    "code": "CL129",
+    "passed": true,
+    "visibility": {
+      "coverHidden": true,
+      "pending": false,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "filter": "none",
+      "focusTransferred": true,
+      "temporaryPanels": 0
+    }
+  },
+  {
+    "suite": "desktop-normal",
+    "code": "CL135",
+    "passed": true,
+    "visibility": {
+      "coverHidden": true,
+      "pending": false,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "filter": "none",
+      "focusTransferred": true,
+      "temporaryPanels": 0
+    }
+  },
+  {
+    "suite": "desktop-normal",
+    "code": "CL153",
+    "passed": true,
+    "visibility": {
+      "coverHidden": true,
+      "pending": false,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "filter": "none",
+      "focusTransferred": true,
+      "temporaryPanels": 0
+    }
+  },
+  {
+    "suite": "desktop-reduced",
+    "code": "CL122",
+    "passed": true,
+    "visibility": {
+      "coverHidden": true,
+      "pending": false,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "filter": "none",
+      "focusTransferred": true,
+      "temporaryPanels": 0
+    }
+  },
+  {
+    "suite": "desktop-reduced",
+    "code": "CL129",
+    "passed": true,
+    "visibility": {
+      "coverHidden": true,
+      "pending": false,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "filter": "none",
+      "focusTransferred": true,
+      "temporaryPanels": 0
+    }
+  },
+  {
+    "suite": "desktop-reduced",
+    "code": "CL135",
+    "passed": true,
+    "visibility": {
+      "coverHidden": true,
+      "pending": false,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "filter": "none",
+      "focusTransferred": true,
+      "temporaryPanels": 0
+    }
+  },
+  {
+    "suite": "desktop-reduced",
+    "code": "CL153",
+    "passed": true,
+    "visibility": {
+      "coverHidden": true,
+      "pending": false,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "filter": "none",
+      "focusTransferred": true,
+      "temporaryPanels": 0
+    }
+  }
+]

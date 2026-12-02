@@ -15,7 +15,7 @@ public class WeddingTemplateMapper {
                 entity.getOriginalSlug() != null ? entity.getOriginalSlug() : entity.getSlug(),
                 entity.getName(),
                 entity.getDescription(),
-                entity.getSource() != null ? entity.getSource() : "CHUNGDOI",
+                entity.getSource() != null ? entity.getSource() : "CINELOVE",
                 entity.getEventType() != null ? entity.getEventType() : "WEDDING",
                 entity.getStyleCategory(),
                 entity.getColorCode(),

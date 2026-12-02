@@ -6,7 +6,6 @@ import {
   PRICING_PLANS,
   WEDDING_TEMPLATES,
   CINELOVE_TEMPLATES,
-  CHUNGDOI_TEMPLATES,
 } from './catalogData';
 import type {
   CustomerReview,
@@ -30,7 +29,6 @@ export type TemplateSortOption = 'DEFAULT' | 'POPULAR' | 'VIEWS' | 'NEWEST' | 'N
 
 export const TEMPLATE_COLLECTIONS = [
   { source: 'CINELOVE', slug: 'cinelove', name: 'CineLove', templates: CINELOVE_TEMPLATES },
-  { source: 'CHUNGDOI', slug: 'chungdoi', name: 'Chung Đôi', templates: CHUNGDOI_TEMPLATES },
 ] as const;
 export type TemplateCollection = (typeof TEMPLATE_COLLECTIONS)[number];
 
@@ -55,6 +53,9 @@ const searchFields = new Map(WEDDING_TEMPLATES.map(template => [template.id,
     template.referenceCode || '',
     template.referenceCode?.replace('-', '') || '',
     template.referenceCode?.replace(/-0*/g, '') || '',
+    template.referenceCode?.replace(/-0*/g, '-') || '',
+    template.referenceCode?.replace(/^([a-z]+)-0*(\d+)$/i, (_, p, n) => `${p}-${String(n).padStart(3, '0')}`) || '',
+    template.referenceCode?.replace(/^([a-z]+)-0*(\d+)$/i, (_, p, n) => `${p}${String(n).padStart(3, '0')}`) || '',
     template.originalSlug, template.description,
     template.eventSubTypeLabel, template.genreLabel,
     template.styleLabel, template.subStyleLabel,
@@ -141,29 +142,19 @@ export function getAllTemplates(): WeddingTemplate[] {
 }
 
 export function getFeaturedTemplates(): WeddingTemplate[] {
-  // Chọn lọc cân đối các mẫu tiêu biểu từ cả Chung Đôi và CineLove
-  const cdFeatured = WEDDING_TEMPLATES.filter((t) => t.source === 'CHUNGDOI').slice(0, 6);
-  const clFeatured = WEDDING_TEMPLATES.filter(
+  return WEDDING_TEMPLATES.filter(
     (t) => t.source === 'CINELOVE' && t.eventType === 'WEDDING'
-  ).slice(0, 6);
-  const combined: WeddingTemplate[] = [];
-  const maxLen = Math.max(cdFeatured.length, clFeatured.length);
-  for (let i = 0; i < maxLen; i++) {
-    if (cdFeatured[i]) combined.push(cdFeatured[i]);
-    if (clFeatured[i]) combined.push(clFeatured[i]);
-  }
-  return combined;
+  ).slice(0, 12);
 }
 
 export function getTemplateCounts() {
   const total = WEDDING_TEMPLATES.length;
-  const chungdoi = WEDDING_TEMPLATES.filter((t) => t.source === 'CHUNGDOI').length;
   const cinelove = WEDDING_TEMPLATES.filter((t) => t.source === 'CINELOVE').length;
   const wedding = WEDDING_TEMPLATES.filter((t) => t.eventType === 'WEDDING').length;
   const birthday = WEDDING_TEMPLATES.filter((t) => t.eventType === 'BIRTHDAY').length;
   const graduation = WEDDING_TEMPLATES.filter((t) => t.eventType === 'GRADUATION').length;
   const event = WEDDING_TEMPLATES.filter((t) => t.eventType === 'EVENT').length;
-  return { total, chungdoi, cinelove, wedding, birthday, graduation, event };
+  return { total, cinelove, wedding, birthday, graduation, event };
 }
 
 export function getPricingPlans(): PricingPlan[] {

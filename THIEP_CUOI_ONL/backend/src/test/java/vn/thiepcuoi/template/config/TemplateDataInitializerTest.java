@@ -1,6 +1,6 @@
 package vn.thiepcuoi.template.config;
 
-import com.fasterxml.jackson.databind.ObjectMapper;
+import tools.jackson.databind.ObjectMapper;
 import org.junit.jupiter.api.Test;
 import vn.thiepcuoi.template.repository.WeddingTemplateRepository;
 import vn.thiepcuoi.user.repository.UserRepository;

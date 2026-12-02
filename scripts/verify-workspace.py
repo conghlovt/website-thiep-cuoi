@@ -29,10 +29,10 @@ def main():
         before = archive_operations.get(entry['name'], {})
         if source.stat().st_size != entry['bytes'] or actual != entry['sha256'] or actual != before.get('sha256'):
             failures.append(f'Archive checksum/size differs from pre-move record: {entry["name"]}')
-    expected_archives = {'1cinelove.me.zip', 'chungdoi.com.zip'} | {
+    expected_archives = {'1cinelove.me.zip'} | {
         'cinelove.me-1794389573457.' + suffix for suffix in ('zip', 'z01', 'z02', 'z03')}
     if {entry['name'] for entry in manifest['files']} != expected_archives:
-        failures.append('Original archive manifest must contain all six canonical source files')
+        failures.append('Original archive manifest must contain all five canonical CineLove archive files')
     catalog = json.loads((APP / 'frontend/src/services/fullTemplateCatalog.json').read_text(encoding='utf-8'))
     for template in catalog:
         url = urlsplit(template['demoUrl'])
@@ -42,8 +42,13 @@ def main():
         target = (APP / 'frontend/public' / unquote(url.path).lstrip('/')).resolve()
         if not target.is_relative_to((APP / 'frontend/public').resolve()) or not target.is_file():
             failures.append(f'Missing/invalid catalog demo: {template["id"]}')
-    if len(catalog) != 277:
-        failures.append(f'Expected277 templates, got{len(catalog)}')
+    retired_path = APP / 'frontend/src/services/retiredTemplateSlugs.json'
+    retired = set(json.loads(retired_path.read_text(encoding='utf-8'))) if retired_path.exists() else set()
+    expected_active = 188 - len(retired)
+    if len(catalog) != expected_active:
+        failures.append(f'Expected {expected_active} active templates, got {len(catalog)}')
+    if any(template['originalSlug'] in retired for template in catalog):
+        failures.append('Retired template remains in active catalog')
     backend_catalog = json.loads((APP / 'backend/src/main/resources/data/fullTemplateCatalog.json').read_text(encoding='utf-8'))
     if backend_catalog != catalog:
         failures.append('Frontend and backend catalogs differ')

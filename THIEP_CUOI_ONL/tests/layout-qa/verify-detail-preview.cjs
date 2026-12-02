@@ -64,18 +64,8 @@ async function main() {
     await pause(2000);assert.equal(await evaluate(`root.scrollTop`),0);
     await evaluate(`document.querySelector('[aria-label="Đóng"]').click()`);
     await send('Emulation.setEmulatedMedia',{features:[]});
-    await send('Page.navigate',{url:base+'/mau-thiep/chungdoi'});await pause(600);
-    await wait(`!!document.querySelector('[data-template-source="CHUNGDOI"]')`);
-    await evaluate(`document.querySelector('[data-template-source="CHUNGDOI"]').click()`);
-    await wait(`document.querySelector('[aria-label="Chạm để mở thiệp xem trước"]')?.disabled===false`);
-    await evaluate(`document.querySelector('[aria-label="Chạm để mở thiệp xem trước"]').click()`);
-    await evaluate(`window.fd=document.querySelector('[data-detail-preview] iframe').contentDocument;true`);
-    await pause(3000);
-    const cd=await evaluate(`(()=>{const r=fd.querySelector('[data-autoscroll-root], [data-cd-scroll-container], [class*="customScroll"]')||fd.scrollingElement;return{height:r.scrollHeight,client:r.clientHeight,scroll:r.scrollTop,muted:[...fd.querySelectorAll('audio,video')].every(m=>m.muted&&m.paused)}})()`);
-    await screenshot('detail-chungdoi');
-    assert.ok(cd.height>cd.client+500,JSON.stringify(cd));assert.ok(cd.scroll>20,JSON.stringify(cd));assert.equal(cd.muted,true);
-    fs.writeFileSync(path.join(out,process.env.REPAIR_PRODUCTION?'production.json':'development.json'),JSON.stringify({results,reducedMotionPaused:true,chungDoi:cd},null,2));
-    console.log('Detail preview passed',results.map(r=>({width:r.width,scroll:r.scroll})),cd);
+    fs.writeFileSync(path.join(out,process.env.REPAIR_PRODUCTION?'production.json':'development.json'),JSON.stringify({results,reducedMotionPaused:true},null,2));
+    console.log('Detail preview passed',results.map(r=>({width:r.width,scroll:r.scroll})));
   } finally {await send('Page.close');ws.close();stopChrome()}
 }
 main().catch(error=>{console.error(error);process.exitCode=1});

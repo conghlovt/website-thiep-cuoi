@@ -6,7 +6,7 @@ export const CINELOVE_OPENING_TRIGGERS = [
   '.photobooth-opening', '.photobooth-opening__cta', '.photobooth-opening button',
   '.canvas-sliding-door', '.canvas-sliding-door__door', '.canvas-sliding-door__seal',
   '.opening-envelope-splash', '.opening-envelope-page', '.slr-ui-open-button',
-  '.ip-opening-container', '.ip-skip-btn', '.animated-image-overlay',
+  '.ip-opening-container', '.animated-image-overlay',
   '.animated-background', '.animated-image-container', '[data-cl-entry-cover]',
 ].join(', ');
 
@@ -77,6 +77,11 @@ export function hasFullscreenOpeningOverlay(doc: Document): boolean {
 export function dismissFullscreenOpeningImmediately(doc: Document): void {
   const win = doc?.defaultView;
   if (!win) return;
+  const cover = doc.querySelector('[data-v5-cover]');
+  if (cover) {
+    cover.dispatchEvent(new win.CustomEvent('v5:open',{detail:{immediate:true}}));
+    return;
+  }
   const previous = timers.get(doc);
   if (previous !== undefined) win.clearTimeout(previous);
   timers.delete(doc);
@@ -105,6 +110,11 @@ export function dismissFullscreenOpeningImmediately(doc: Document): void {
 export function setSourceOpening(doc: Document, open: boolean): void {
   const win = doc.defaultView;
   if (!win) return;
+  const cover = doc.querySelector('[data-v5-cover]');
+  if (cover) {
+    cover.dispatchEvent(new win.CustomEvent(open ? 'v5:open' : 'v5:close'));
+    return;
+  }
   const previous = timers.get(doc);
   if (previous !== undefined) win.clearTimeout(previous);
   timers.delete(doc);
@@ -134,10 +144,16 @@ export function setSourceOpening(doc: Document, open: boolean): void {
     overlay.classList.remove('cinelove-opening-dismissed');
     overlay.style.removeProperty('display');
     if (overlay.hasAttribute('data-cl-entry-cover')) {
+      const isBook = overlay.getAttribute('data-cl-entry-cover') === 'book';
+      const reducedMotion = win.matchMedia('(prefers-reduced-motion: reduce)').matches;
       overlay.classList.toggle('is-open', open);
       if (open) {
         overlay.style.pointerEvents = 'none';
-        overlay.style.transition = 'opacity 0.36s ease 0.78s';
+        overlay.style.transition = reducedMotion
+          ? 'opacity 0.18s ease'
+          : isBook
+            ? 'opacity 0.46s ease 0.96s'
+            : 'opacity 0.36s ease 0.78s';
         overlay.style.opacity = '0';
       } else {
         overlay.style.transition = '';
@@ -174,11 +190,15 @@ export function setSourceOpening(doc: Document, open: boolean): void {
   });
   if (open) {
     const hasBespokeEntry = overlays.some(el => el.hasAttribute('data-cl-entry-cover'));
-    const backdropDelay = hasBespokeEntry
-      ? 1180
-      : modalBackdrops.length > 0
-        ? Math.max(fadeDuration * 1000, 1250)
-        : fadeDuration * 1000;
+    const hasBookEntry = overlays.some(el => el.getAttribute('data-cl-entry-cover') === 'book');
+    const reducedMotion = win.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const backdropDelay = hasBookEntry
+      ? (reducedMotion ? 220 : 1460)
+      : hasBespokeEntry
+        ? (reducedMotion ? 220 : 1180)
+        : modalBackdrops.length > 0
+          ? Math.max(fadeDuration * 1000, 1250)
+          : fadeDuration * 1000;
     const timer = win.setTimeout(() => {
       overlays.forEach(overlay => {
         if (overlay.dataset.clCoverOpen === 'true') overlay.style.display = 'none';

@@ -3,6 +3,7 @@
  */
 export function applyTemplateLayoutCorrections(doc: Document, slug: string): void {
   const targets = [
+    '3', '15', '49', '87',
     '93', '65', '77', '160',
     '82', '86', '90', '96', '105', '108', '147', '165', '9', '37', '32', '22', '27', '25', '79', '70', '75', '66', '74', '89', '59', '117', '136',
     '102', '92', '63', '91', '97', '100', '72', '62', '76', '107', '98', '84',
@@ -42,6 +43,27 @@ export function applyTemplateLayoutCorrections(doc: Document, slug: string): voi
     'thiep-tot-nghiep-2', 'thiep-tot-nghiep-3', 'thiep-tot-nghiep-4', 'thiep-tot-nghiep-6', 'thiep-tot-nghiep-7',
   ];
   if (!extraSlugs.includes(slug) && !targets.some(number => slug === `thiep-cuoi-${number}`)) return;
+  const reviewedTemplates = ['164', '49', '3', '15', '75', '87', '96'];
+  if (reviewedTemplates.some(number => slug === `thiep-cuoi-${number}`)) {
+    const reviewStyleId = 'invitation-seven-template-readability';
+    if (!doc.getElementById(reviewStyleId)) {
+      const reviewStyle = doc.createElement('style');
+      reviewStyle.id = reviewStyleId;
+      reviewStyle.textContent = `
+        #root-page-container form { font-size: 17px; line-height: 1.45; }
+        #root-page-container form input:not([type="radio"]):not([type="checkbox"]),
+        #root-page-container form select,
+        #root-page-container form textarea { font-size: 18px; min-height: 44px; padding: 9px 12px; box-sizing: border-box; }
+        #root-page-container form button[type="submit"] { min-height: 48px; font-size: 18px; }
+        #root-page-container form input:focus-visible,
+        #root-page-container form select:focus-visible,
+        #root-page-container form textarea:focus-visible,
+        #root-page-container form button:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+        #root-page-container .calendar .one-head { font-family: Georgia, 'Times New Roman', serif !important; font-size: 26px !important; letter-spacing: .04em; font-variant-numeric: lining-nums tabular-nums; }
+      `;
+      doc.head.appendChild(reviewStyle);
+    }
+  }
   if (extraSlugs.includes(slug)) {
     for (const el of doc.querySelectorAll<HTMLElement>('[data-node-id]:not([data-cl-dirty]) [contenteditable]')) {
       const walker = doc.createTreeWalker(el, 4);
@@ -547,7 +569,7 @@ export function applyTemplateLayoutCorrections(doc: Document, slug: string): voi
     if (frameHost && !frameHost.querySelector('[data-cl-countdown-caption]')) {
       const caption = doc.createElement('div');
       caption.dataset.clCountdownCaption = 'true';
-      caption.textContent = 'ĐẾM NGƯỢC ĐẾN NGÀY CHUNG ĐÔI';
+      caption.textContent = 'ĐẾM NGƯỢC ĐẾN NGÀY TRỌNG ĐẠI';
       frameHost.prepend(caption);
     }
     style(`cl-countdown-frame-${id}`, `
@@ -1282,6 +1304,29 @@ export function applyTemplateLayoutCorrections(doc: Document, slug: string): voi
     text('GxHRtjqxge', { top: '1762px', left: '46px', width: '380px', height: '32px', 'z-index': '35' }, { 'font-size': '22px', 'line-height': '1.0' });
   }
   if (slug === 'thiep-cuoi-90') {
+    const calendar = clean('ak0AanByZv')?.querySelector<HTMLElement>('.calendar');
+    const weeks = calendar?.querySelector<HTMLElement>('[data-cl-calendar-weekdays]');
+    const grid = calendar?.querySelector<HTMLElement>('.template-three');
+    if (calendar && weeks && grid) {
+      let selectedDate = '';
+      try {
+        selectedDate = JSON.parse(doc.getElementById('cinelove-source-template')?.textContent || '{}').nodes?.ak0AanByZv?.props?.selectedDate || '';
+      } catch { /* Keep the archived calendar if its date cannot be read. */ }
+      const date = /^(\d{4})-(\d{2})-\d{2}$/.exec(selectedDate);
+      if (date) {
+        const sunday = [...weeks.children].find(cell => cell.textContent === 'CN');
+        if (sunday) weeks.prepend(sunday);
+        grid.querySelectorAll(':scope > .empty').forEach(cell => cell.remove());
+        const offset = new Date(Number(date[1]), Number(date[2]) - 1, 1).getDay();
+        for (let index = 0; index < offset; index++) {
+          const cell = doc.createElement('div');
+          cell.className = 'empty';
+          cell.append(doc.createElement('div'));
+          grid.prepend(cell);
+        }
+        calendar.dataset.clWeekStartsOn = 'sunday';
+      }
+    }
     text('jKVohwdjkn', { left: '2px', width: '196px', height: 'auto' }, { 'font-size': '14px', 'letter-spacing': 'normal', 'text-align': 'center', 'white-space': 'nowrap' });
     text('1dUIif__15', { left: '302px', width: '196px', height: 'auto' }, { 'font-size': '14px', 'letter-spacing': 'normal', 'text-align': 'center', 'white-space': 'nowrap' });
     style('cl90-calendar-polish', `
@@ -1785,7 +1830,70 @@ export function applyTemplateLayoutCorrections(doc: Document, slug: string): voi
       }
     }
   } else if (slug === 'thiep-cuoi-164') {
-    text('5O4pmyFsZG', { left: '10px', width: '480px', height: 'auto' });
+    text('5O4pmyFsZG', { left: '10px', width: '480px', height: 'auto' }, {
+      color: '#4a2f1f',
+      'font-weight': '500',
+      'text-shadow': 'none',
+    });
+    place('V4In8qeqEk', { left: '35px', top: '190px', width: '430px', height: '64px', 'z-index': '24' });
+    const openingSubtitle164 = clean('V4In8qeqEk')?.querySelector<HTMLElement>('.photo-bg-wrap');
+    if (openingSubtitle164) {
+      openingSubtitle164.textContent = "IF SOMEONE ASKS ME WHY I LOVE YOU, I THINK I CAN ONLY ANSWER LIKE THIS: BECAUSE IT'S YOU, BECAUSE IT'S ME.";
+      openingSubtitle164.style.setProperty('background-image', 'none', 'important');
+      openingSubtitle164.style.setProperty('display', 'flex', 'important');
+      openingSubtitle164.style.setProperty('align-items', 'center', 'important');
+      openingSubtitle164.style.setProperty('justify-content', 'center', 'important');
+      openingSubtitle164.style.setProperty('padding', '0 12px', 'important');
+      openingSubtitle164.style.setProperty('box-sizing', 'border-box', 'important');
+      openingSubtitle164.style.setProperty('font-family', 'Georgia, "Times New Roman", serif', 'important');
+      openingSubtitle164.style.setProperty('font-size', '15px', 'important');
+      openingSubtitle164.style.setProperty('font-weight', '600', 'important');
+      openingSubtitle164.style.setProperty('line-height', '1.35', 'important');
+      openingSubtitle164.style.setProperty('letter-spacing', '0.35px', 'important');
+      openingSubtitle164.style.setProperty('text-align', 'center', 'important');
+      openingSubtitle164.style.setProperty('color', '#4a2f1f', 'important');
+      openingSubtitle164.style.setProperty('opacity', '0.94', 'important');
+    }
+    const liveImageText164 = (
+      id: string,
+      value: string,
+      fontSize: string,
+      fontWeight = '600'
+    ) => {
+      const imageText = clean(id)?.querySelector<HTMLElement>('.photo-bg-wrap');
+      if (!imageText) return;
+      imageText.textContent = value;
+      imageText.style.setProperty('background-image', 'none', 'important');
+      imageText.style.setProperty('display', 'flex', 'important');
+      imageText.style.setProperty('align-items', 'center', 'important');
+      imageText.style.setProperty('justify-content', 'center', 'important');
+      imageText.style.setProperty('box-sizing', 'border-box', 'important');
+      imageText.style.setProperty('padding', '0 6px', 'important');
+      imageText.style.setProperty('font-family', 'Georgia, "Times New Roman", serif', 'important');
+      imageText.style.setProperty('font-size', fontSize, 'important');
+      imageText.style.setProperty('font-weight', fontWeight, 'important');
+      imageText.style.setProperty('line-height', '1.35', 'important');
+      imageText.style.setProperty('letter-spacing', '0.45px', 'important');
+      imageText.style.setProperty('text-align', 'center', 'important');
+      imageText.style.setProperty('color', '#4a2f1f', 'important');
+      imageText.style.setProperty('opacity', '1', 'important');
+    };
+    for (const id of ['AnXTFCLV8E', 'YRGhTSbGvf']) {
+      liveImageText164(id, 'WEDDING INVITATION', '15px', '500');
+    }
+    for (const id of ['mWsbE7kuj0', 'tBGQKkjBqM']) {
+      liveImageText164(id, 'FOREVER LOVE', '14px', '500');
+    }
+    place('AnXTFCLV8E', { left: '20px', top: '14px', width: '220px', height: '18px' });
+    place('mWsbE7kuj0', { left: '360px', top: '14px', width: '120px', height: '18px' });
+    place('YRGhTSbGvf', { left: '20px', top: '8534px', width: '220px', height: '18px' });
+    place('tBGQKkjBqM', { left: '360px', top: '8534px', width: '120px', height: '18px' });
+    place('pqvNqcQflF', { left: '20px', width: '460px', height: '48px' });
+    place('teRPyR0rq7', { left: '30px', width: '440px', height: '54px' });
+    for (const id of ['pqvNqcQflF', 'teRPyR0rq7']) {
+      liveImageText164(id, "I WANT TO HAVE ONE'S HEART UNTIL MY HAIR WHITE NOT LEAVE", '15px');
+    }
+    liveImageText164('oEMpqpRZFh', "WE'RE MARRIED", '28px', '500');
     text('k_JtnKgFq-', { left: '10px', width: '480px', height: 'auto' }, { color: '#4a3525' });
     text('soNW2UFxQE', { left: '10px', width: '480px', height: 'auto' }, { color: '#4a3525' });
     text('mSX2QlJqIX', { left: '10px', width: '480px', height: 'auto' }, { color: '#4a3525' });

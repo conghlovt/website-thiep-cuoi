@@ -40,7 +40,7 @@ export interface MusicTrackItem {
   isPopular?: boolean;
 }
 
-export interface ChungDoiEditorData {
+export interface InvitationEditorData {
   // 1. Thông tin cơ bản
   customEventHeadingEnabled: boolean;
   eventHeading: string;
@@ -144,13 +144,13 @@ export interface ChungDoiEditorData {
   isPublished: boolean;
 }
 
-export const CHUNGDOI_MUSIC_TRACKS: MusicTrackItem[] = [
+export const WEDDING_MUSIC_TRACKS: MusicTrackItem[] = [
   {
     id: 'romantic-011',
     title: 'Em Đồng Ý (I Do)',
     artist: 'Đức Phúc x 911',
     duration: 215,
-    url: '/legacy/chungdoi/music/em-dong-y-i-do.mp3',
+    url: '/audio/em-dong-y-i-do.mp3',
     category: 'vietnamese',
     isPopular: true,
   },
@@ -159,7 +159,7 @@ export const CHUNGDOI_MUSIC_TRACKS: MusicTrackItem[] = [
     title: 'Beautiful In White',
     artist: 'Shane Filan',
     duration: 234,
-    url: '/legacy/chungdoi/music/beautiful-in-white.mp3',
+    url: '/audio/beautiful-in-white.mp3',
     category: 'english',
     isPopular: true,
   },
@@ -168,7 +168,7 @@ export const CHUNGDOI_MUSIC_TRACKS: MusicTrackItem[] = [
     title: 'Một Đời',
     artist: '14 Casper & Bon Nghiêm',
     duration: 328,
-    url: '/legacy/chungdoi/music/mot-doi.mp3',
+    url: '/audio/mot-doi.mp3',
     category: 'vietnamese',
     isPopular: true,
   },
@@ -177,7 +177,7 @@ export const CHUNGDOI_MUSIC_TRACKS: MusicTrackItem[] = [
     title: 'Hơn Cả Yêu',
     artist: 'Đức Phúc',
     duration: 248,
-    url: '/legacy/chungdoi/music/hon-ca-yeu-duc-phuc.mp3',
+    url: '/audio/hon-ca-yeu-duc-phuc.mp3',
     category: 'vietnamese',
     isPopular: true,
   },
@@ -186,7 +186,7 @@ export const CHUNGDOI_MUSIC_TRACKS: MusicTrackItem[] = [
     title: 'Lễ Đường',
     artist: 'Kai Đinh',
     duration: 249,
-    url: '/legacy/chungdoi/music/le-duong.mp3',
+    url: '/audio/le-duong.mp3',
     category: 'vietnamese',
     isPopular: true,
   },
@@ -195,7 +195,7 @@ export const CHUNGDOI_MUSIC_TRACKS: MusicTrackItem[] = [
     title: 'Là Anh',
     artist: 'Phạm Lịch',
     duration: 200,
-    url: '/legacy/chungdoi/music/la-anh.mp3',
+    url: '/audio/la-anh.mp3',
     category: 'vietnamese',
     isPopular: true,
   },
@@ -204,7 +204,7 @@ export const CHUNGDOI_MUSIC_TRACKS: MusicTrackItem[] = [
     title: 'Perfect',
     artist: 'Ed Sheeran',
     duration: 263,
-    url: '/legacy/chungdoi/music/perfect-ed-sheeran.mp3',
+    url: '/audio/perfect-ed-sheeran.mp3',
     category: 'english',
     isPopular: true,
   },
@@ -213,7 +213,7 @@ export const CHUNGDOI_MUSIC_TRACKS: MusicTrackItem[] = [
     title: 'Cầu Hôn',
     artist: 'Văn Mai Hương',
     duration: 240,
-    url: '/legacy/chungdoi/music/cau-hon-van-mai-huong.mp3',
+    url: '/audio/cau-hon-van-mai-huong.mp3',
     category: 'vietnamese',
   },
   {
@@ -221,7 +221,7 @@ export const CHUNGDOI_MUSIC_TRACKS: MusicTrackItem[] = [
     title: 'Ngày Mình Chung Đôi',
     artist: 'Hùng Min',
     duration: 294,
-    url: '/legacy/chungdoi/music/ngay-minh-chung-doi.mp3',
+    url: '/audio/ngay-minh-chung-doi.mp3',
     category: 'vietnamese',
   },
   {
@@ -229,7 +229,7 @@ export const CHUNGDOI_MUSIC_TRACKS: MusicTrackItem[] = [
     title: '50 Năm Về Sau',
     artist: 'F47 & meChill & Đặng Thanh Tuyền',
     duration: 299,
-    url: '/legacy/chungdoi/music/50-nam-ve-sau.mp3',
+    url: '/audio/50-nam-ve-sau.mp3',
     category: 'vietnamese',
   },
   {
@@ -237,7 +237,7 @@ export const CHUNGDOI_MUSIC_TRACKS: MusicTrackItem[] = [
     title: 'Một Nhà',
     artist: 'Da LAB',
     duration: 186,
-    url: '/legacy/chungdoi/music/mot-nha-da-lab.mp3',
+    url: '/audio/mot-nha-da-lab.mp3',
     category: 'upbeat',
   },
   {
@@ -245,7 +245,7 @@ export const CHUNGDOI_MUSIC_TRACKS: MusicTrackItem[] = [
     title: 'Cưới Thôi',
     artist: 'Masew x Masiu x B Ray',
     duration: 180,
-    url: '/legacy/chungdoi/music/cuoi-thoi-masew.mp3',
+    url: '/audio/cuoi-thoi-masew.mp3',
     category: 'upbeat',
   },
   {
@@ -253,7 +253,7 @@ export const CHUNGDOI_MUSIC_TRACKS: MusicTrackItem[] = [
     title: 'Xứng Đôi Cưới Thôi',
     artist: 'Lê Thiện Hiếu',
     duration: 202,
-    url: '/legacy/chungdoi/music/xung-doi-cuoi-thoi.mp3',
+    url: '/audio/xung-doi-cuoi-thoi.mp3',
     category: 'upbeat',
   },
   {
@@ -261,7 +261,7 @@ export const CHUNGDOI_MUSIC_TRACKS: MusicTrackItem[] = [
     title: 'Ngày Xuân Vui Cưới (Giao Hưởng)',
     artist: 'IOF VIET NAM',
     duration: 217,
-    url: '/legacy/chungdoi/music/ngay-xuan-vui-cuoi.mp3',
+    url: '/audio/ngay-xuan-vui-cuoi.mp3',
     category: 'upbeat',
   },
   {
@@ -269,7 +269,7 @@ export const CHUNGDOI_MUSIC_TRACKS: MusicTrackItem[] = [
     title: 'My Love',
     artist: 'Westlife',
     duration: 232,
-    url: '/legacy/chungdoi/music/my-love-westlife.mp3',
+    url: '/audio/my-love-westlife.mp3',
     category: 'english',
   },
   {
@@ -277,7 +277,7 @@ export const CHUNGDOI_MUSIC_TRACKS: MusicTrackItem[] = [
     title: 'I Wanna Grow Old With You',
     artist: 'Westlife',
     duration: 240,
-    url: '/legacy/chungdoi/music/grow-old-with-you.mp3',
+    url: '/audio/grow-old-with-you.mp3',
     category: 'english',
   },
   {
@@ -285,7 +285,7 @@ export const CHUNGDOI_MUSIC_TRACKS: MusicTrackItem[] = [
     title: "Nothing's Going to Change My Love for You",
     artist: 'Westlife',
     duration: 229,
-    url: '/legacy/chungdoi/music/nothings-going-to-change-my-love-for-you.mp3',
+    url: '/audio/nothings-going-to-change-my-love-for-you.mp3',
     category: 'english',
   },
   {
@@ -293,7 +293,7 @@ export const CHUNGDOI_MUSIC_TRACKS: MusicTrackItem[] = [
     title: 'I Do',
     artist: '911',
     duration: 203,
-    url: '/legacy/chungdoi/music/i-do-911.mp3',
+    url: '/audio/i-do-911.mp3',
     category: 'english',
   },
   {
@@ -301,7 +301,7 @@ export const CHUNGDOI_MUSIC_TRACKS: MusicTrackItem[] = [
     title: 'Thinking Out Loud',
     artist: 'Ed Sheeran',
     duration: 281,
-    url: '/legacy/chungdoi/music/thinking-out-loud.mp3',
+    url: '/audio/thinking-out-loud.mp3',
     category: 'english',
   },
   {
@@ -309,7 +309,7 @@ export const CHUNGDOI_MUSIC_TRACKS: MusicTrackItem[] = [
     title: 'Photograph',
     artist: 'Ed Sheeran',
     duration: 274,
-    url: '/legacy/chungdoi/music/photograph.mp3',
+    url: '/audio/photograph.mp3',
     category: 'english',
   },
   {
@@ -317,7 +317,7 @@ export const CHUNGDOI_MUSIC_TRACKS: MusicTrackItem[] = [
     title: 'You Are The Reason',
     artist: 'Calum Scott',
     duration: 195,
-    url: '/legacy/chungdoi/music/you-are-the-reason.mp3',
+    url: '/audio/you-are-the-reason.mp3',
     category: 'english',
   },
   {
@@ -325,7 +325,7 @@ export const CHUNGDOI_MUSIC_TRACKS: MusicTrackItem[] = [
     title: "Can't Help Falling In Love",
     artist: 'Kina Grannis',
     duration: 202,
-    url: '/legacy/chungdoi/music/cant-help-falling-in-love-kina-grannis.mp3',
+    url: '/audio/cant-help-falling-in-love-kina-grannis.mp3',
     category: 'english',
   },
   {
@@ -333,7 +333,7 @@ export const CHUNGDOI_MUSIC_TRACKS: MusicTrackItem[] = [
     title: "Can't Help Falling In Love (Classic)",
     artist: 'Elvis Presley',
     duration: 180,
-    url: '/legacy/chungdoi/music/cant-help-falling-in-love.mp3',
+    url: '/audio/cant-help-falling-in-love.mp3',
     category: 'english',
   },
   {
@@ -341,7 +341,7 @@ export const CHUNGDOI_MUSIC_TRACKS: MusicTrackItem[] = [
     title: 'Ordinary (Wedding Version)',
     artist: 'Alex Warren',
     duration: 187,
-    url: '/legacy/chungdoi/music/ordinary-alex-warren.mp3',
+    url: '/audio/ordinary-alex-warren.mp3',
     category: 'english',
   },
   {
@@ -349,7 +349,7 @@ export const CHUNGDOI_MUSIC_TRACKS: MusicTrackItem[] = [
     title: 'I Think They Call This Love (Cover)',
     artist: 'Matthew Ifield',
     duration: 196,
-    url: '/legacy/chungdoi/music/i-think-they-call-this-love-cover.mp3',
+    url: '/audio/i-think-they-call-this-love-cover.mp3',
     category: 'english',
   },
 ];
@@ -468,11 +468,11 @@ export const DEFAULT_TIMELINE_SUGGESTIONS: Array<{ time: string; label: string }
 ];
 
 export const DEFAULT_GALLERY_PHOTOS: string[] = [
-  'https://assets.chungdoi.com/photo-library/design/ca9403892afa410dfd6fe38d7d2a3fd391fb151dae527f3a07c7288e8d09d44d.webp',
-  'https://assets.chungdoi.com/photo-library/design/6fe0dc2a01057e3d9fded1c0271c22311a0c89cad26345df5081f676b5d54404.webp',
-  'https://assets.chungdoi.com/photo-library/design/4c64536b5d554f25c05f609100e666deecb4eb37de96bc6469b6be2adc6ab2d3.webp',
-  'https://assets.chungdoi.com/photo-library/design/597a3b1cc78a0ccf22f802007de334e3f429e7fa122967f9f8fac8d217804957.webp',
-  'https://assets.chungdoi.com/photo-library/design/cdfa52665366792a09b0b8792f2ef6a5af8a9a869dc250ad3f2609bb11530655.webp',
+  '/legacy/cinelove/_external/assets.cinelove.me/templates/assets/5731de59-c0f3-4fa7-9860-e5e47b829ce3/0660702c-af3c-42e6-8978-b23bf1e51c39.jpg',
+  '/legacy/cinelove/_external/assets.cinelove.me/templates/assets/0189eb35-5cf1-4525-a8d0-867f70e0bf67/b51f0c79-7294-4c57-a8f2-227681a33969.jpg',
+  '/legacy/cinelove/_external/assets.cinelove.me/templates/assets/a2f11727-8717-46db-ada4-ff29271ce53b/0b6a64d0-658b-4bb9-916b-9fa6a26c68bc.jpeg',
+  '/legacy/cinelove/_external/assets.cinelove.me/templates/assets/7e275458-268a-4dad-b147-1af6ad9abb46/3704682f-7302-4bc3-a129-e54716e3dc29.webp',
+  '/legacy/cinelove/_external/assets.cinelove.me/templates/assets/efd815e3-41ff-4eb3-b31b-c25b202bc08c/be6435a9-ec6c-4a04-837f-b37fefbfe30e.jpg',
 ];
 
 export function extractShortName(fullName: string): string {
@@ -493,7 +493,7 @@ export function buildVietQrUrl(bankBin: string, accountNumber: string, accountNa
   return `https://img.vietqr.io/image/${bankBin}-${encodeURIComponent(accountNumber.trim())}-compact2.png?accountName=${encodeURIComponent(accountName.trim().toUpperCase())}`;
 }
 
-export const INITIAL_EDITOR_DATA: ChungDoiEditorData = {
+export const INITIAL_EDITOR_DATA: InvitationEditorData = {
   customEventHeadingEnabled: false,
   eventHeading: 'TRÂN TRỌNG BÁO TIN\nLỄ THÀNH HÔN CỦA CON CHÚNG TÔI',
   groomFullName: 'Nguyễn Thế Bảo',
@@ -619,7 +619,7 @@ export const INITIAL_EDITOR_DATA: ChungDoiEditorData = {
 };
 
 /** Khởi tạo hoặc nạp bản chỉnh sửa độc lập theo từng mẫu thiệp */
-export function getTemplateEditorData(template: WeddingTemplate): ChungDoiEditorData {
+export function getTemplateEditorData(template: WeddingTemplate): InvitationEditorData {
   if (typeof window !== 'undefined') {
     try {
       const saved = localStorage.getItem(`thiepcuoi_draft_${template.id}`);
@@ -644,7 +644,7 @@ export function getTemplateEditorData(template: WeddingTemplate): ChungDoiEditor
   const sampleVenue = template.sampleCouple?.venueName || 'The Reverie Saigon Ballroom';
   const sampleAddress = template.sampleCouple?.venueAddress || '22-36 Nguyễn Huệ, Bến Nghé, Quận 1, TP. Hồ Chí Minh';
   const sampleQuote = template.sampleCouple?.quote || template.description || 'Trăm năm tình viên mãn, bạc đầu nghĩa phu thê.';
-  const sampleHero = template.showcaseUrl || template.thumbnailUrl || template.listingUrl || DEFAULT_GALLERY_PHOTOS[0];
+  const sampleHero = template.showcaseUrl || template.thumbnailUrl || DEFAULT_GALLERY_PHOTOS[0];
 
   return {
     ...INITIAL_EDITOR_DATA,

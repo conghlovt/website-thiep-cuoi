@@ -5,7 +5,6 @@ import {
   cleanTemplateWatermarks,
   getTemplateScrollRoot,
   restoreEnvelope,
-  setMotionDemoSpeed as setMotionDemoSpeedGlobal,
   setTemplateAudioMuted,
   startMotionDemo,
   stopMotionDemo,
@@ -41,24 +40,15 @@ export function CineLoveFeedPreview({
   const [hasLiked, setHasLiked] = useState<boolean>(false);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
 
-  const [iframeKey, setIframeKey] = useState<number>(1);
-  const currentScope = `${template.id}-${iframeKey}`;
+  const currentScope = `${template.id}`;
   const [readyScope, setReadyScope] = useState<string>('');
   const isIframeReady = readyScope === currentScope;
 
-  // Motion Demo HUD states: tự động mở thiệp và giữ vị trí ở đầu trang; chỉ cuộn khi người dùng bấm phát
-  const [isPlayingMotionDemo, setIsPlayingMotionDemo] = useState<boolean>(Boolean(initialPlayMotionDemo));
-  const [motionDemoProgress, setMotionDemoProgress] = useState<number>(0);
-  const [motionDemoSpeed, setMotionDemoSpeed] = useState<number>(1);
-  const [isMotionDemoMuted, setIsMotionDemoMuted] = useState<boolean>(false);
-  const motionDemoSpeedRef = useRef<number>(1);
+  // Trình diễn tự động mở thiệp từ đầu và tiếp tục cuộn sau hiệu ứng bấm.
   const iframeRef = useRef<HTMLIFrameElement>(null);
   const iframeCleanupRef = useRef<(() => void) | null>(null);
   const toastTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-  useEffect(() => {
-    motionDemoSpeedRef.current = motionDemoSpeed;
-  }, [motionDemoSpeed]);
 
   useEffect(() => () => {
     if (toastTimerRef.current !== null) clearTimeout(toastTimerRef.current);
@@ -67,7 +57,7 @@ export function CineLoveFeedPreview({
   useEffect(() => () => {
     iframeCleanupRef.current?.();
     iframeCleanupRef.current = null;
-  }, [template.id, iframeKey]);
+  }, [template.id]);
 
   const showToast = (msg: string) => {
     if (toastTimerRef.current !== null) clearTimeout(toastTimerRef.current);
@@ -78,7 +68,6 @@ export function CineLoveFeedPreview({
   };
 
   useEffect(() => {
-    setIsPlayingMotionDemo(Boolean(initialPlayMotionDemo));
     return () => {
       stopMotionDemo();
     };
@@ -99,62 +88,6 @@ export function CineLoveFeedPreview({
       win.scrollTo({ top: 0, behavior: 'instant' });
     }
   }, []);
-
-  const handleToggleMotionDemo = useCallback(() => {
-    const iframe = iframeRef.current;
-    if (!iframe) return;
-
-    if (isPlayingMotionDemo) {
-      stopMotionDemo(iframe.contentDocument || undefined);
-      setTemplateAudioMuted(iframe.contentDocument || undefined, true);
-      setIsPlayingMotionDemo(false);
-    } else {
-      setIsPlayingMotionDemo(true);
-      if (iframe.contentDocument) {
-        triggerOpenEnvelope(iframe.contentDocument);
-        startMotionDemo(iframe.contentDocument, {
-          speed: motionDemoSpeed * 56,
-          delayAfterOpenMs: 120,
-          onProgress: (pct) => setMotionDemoProgress(pct),
-          onStop: () => setIsPlayingMotionDemo(false),
-        });
-      }
-    }
-  }, [isPlayingMotionDemo, motionDemoSpeed]);
-
-  const handleReplayMotionDemo = useCallback(() => {
-    const iframe = iframeRef.current;
-    if (!iframe || !iframe.contentDocument) return;
-    const doc = iframe.contentDocument;
-
-    stopMotionDemo(doc);
-    restoreEnvelope(doc);
-    setIframeKey((k) => k + 1);
-
-    const scrollRoot = getTemplateScrollRoot(doc);
-    if (scrollRoot && 'scrollTop' in scrollRoot) {
-      scrollRoot.scrollTop = 0;
-    }
-    const targetWin = doc.defaultView || window;
-    targetWin.scrollTo({ top: 0, behavior: 'instant' });
-    setMotionDemoProgress(0);
-    setIsPlayingMotionDemo(false);
-    showToast('Đã đặt lại thiệp để bạn trải nghiệm mở lại từ đầu ✨');
-  }, []);
-
-  const handleChangeDemoSpeed = useCallback((newSpeed: number) => {
-    setMotionDemoSpeed(newSpeed);
-    setMotionDemoSpeedGlobal(newSpeed * 56);
-  }, []);
-
-  const handleToggleMute = useCallback(() => {
-    const iframe = iframeRef.current;
-    const nextMuted = !isMotionDemoMuted;
-    setIsMotionDemoMuted(nextMuted);
-    if (iframe?.contentDocument) {
-      setTemplateAudioMuted(iframe.contentDocument, nextMuted);
-    }
-  }, [isMotionDemoMuted]);
 
   const handleIframeLoad = useCallback(
     (e: React.SyntheticEvent<HTMLIFrameElement>) => {
@@ -194,24 +127,31 @@ export function CineLoveFeedPreview({
           if (doc.documentElement) doc.documentElement.scrollTop = 0;
           if (doc.body) doc.body.scrollTop = 0;
 
-          // Chỉ tự động cuộn demo nếu người dùng yêu cầu rõ ràng (initialPlayMotionDemo === true)
-          if (initialPlayMotionDemo) {
-            setIsPlayingMotionDemo(true);
-            startMotionDemo(doc, {
-              speed: motionDemoSpeedRef.current * 56,
-              delayAfterOpenMs: 120,
-              onProgress: (pct) => setMotionDemoProgress(pct),
-              onStop: () => setIsPlayingMotionDemo(false),
-            });
-          } else {
-            setIsPlayingMotionDemo(false);
-            setMotionDemoProgress(0);
-          }
-
           // Gắn bộ bắt mở thiệp dự phòng nếu người dùng bấm phong bì/nắp (chỉ mở thiệp, không tự cuộn)
+          let cleanupDemo: (() => void) | undefined;
+          const stopScroll = () => {
+            cleanupDemo?.();
+            cleanupDemo = undefined;
+          };
+          const cover = doc.querySelector('[data-v5-cover]');
+          const startScroll = () => {
+            stopScroll();
+            cleanupDemo = startMotionDemo(doc, {
+              speed: 56, delayAfterOpenMs: 120, autoOpenEnvelope: false,
+            });
+          };
           const cleanupOpening = bindOpeningAndAutoScroll(doc, () => {
             handleOpenInvitation();
+            if (initialPlayMotionDemo && cover) startScroll();
           });
+          const startLegacyScroll = (event: Event) => {
+            if (!event.isTrusted) return;
+            doc.removeEventListener('click', startLegacyScroll);
+            handleOpenInvitation();
+            startScroll();
+          };
+          if (initialPlayMotionDemo && !cover) doc.addEventListener('click', startLegacyScroll);
+          doc.addEventListener('cl:cover-close', stopScroll);
 
           const textScrubTimer = window.setTimeout(() => stripCineLoveTextNodes(doc), 600);
           setReadyScope(currentScope);
@@ -220,6 +160,9 @@ export function CineLoveFeedPreview({
             cleanupAnimations();
             cleanupDemoForms();
             cleanupOpening();
+            stopScroll();
+            doc.removeEventListener('cl:cover-close', stopScroll);
+            doc.removeEventListener('click', startLegacyScroll);
             doc.removeEventListener('wheel', handleWheel);
             window.clearTimeout(textScrubTimer);
             stopMotionDemo(doc);
@@ -284,7 +227,7 @@ export function CineLoveFeedPreview({
   const qrCodeImageUrl = useMemo(() => generateQrSvgDataUrl(fullDemoUrl), [fullDemoUrl]);
 
   const cardPreviewImage =
-    template.thumbnailUrl || template.listingUrl || template.showcaseUrl;
+    template.thumbnailUrl || template.showcaseUrl;
 
   return (
     <div
@@ -380,7 +323,7 @@ export function CineLoveFeedPreview({
           )}
         </div>
 
-        <p className="feedLayout_sideFoot__AckKV">© 2026 CineLove · Chung Đôi</p>
+        <p className="feedLayout_sideFoot__AckKV">© 2026 CineLove</p>
       </aside>
 
       {/* CỘT 2: KHÔNG GIAN TRÌNH DIỄN THIỆP Ở GIỮA (feedLayout_stage__zQjhY) */}
@@ -399,142 +342,13 @@ export function CineLoveFeedPreview({
               )}
               <iframe
                 ref={iframeRef}
-                key={`${template.id}-${iframeKey}`}
+                key={template.id}
                 src={template.demoUrl}
                 title={`Xem trước mẫu ${template.name}`}
                 className={`h-full w-full border-0 bg-white transition-opacity duration-150 ${isIframeReady ? 'opacity-100' : 'opacity-0'}`}
                 allow="autoplay; fullscreen"
                 onLoad={handleIframeLoad}
               />
-            </div>
-
-            {/* THANH ĐIỀU KHIỂN VIDEO DEMO & TIẾN TRÌNH THỰC TẾ (HUD) CĂN ĐÁY THIỆP CHUẨN MẪU WEB */}
-            <div className="relative z-40 flex shrink-0 justify-center bg-white px-2 py-2">
-              <div className="flex max-w-full flex-wrap items-center justify-center gap-1.5 sm:gap-2 rounded-full border border-gray-200/90 bg-white px-2.5 py-1.5 text-gray-800 text-xs">
-                {/* Nút Play/Pause Demo */}
-                <button
-                  type="button"
-                  onClick={handleToggleMotionDemo}
-                  className={`inline-flex items-center gap-1 rounded-full px-3 py-1.5 text-xs font-semibold shadow-xs transition cursor-pointer ${
-                    isPlayingMotionDemo
-                      ? 'bg-[#e8436a] text-white'
-                      : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
-                  }`}
-                >
-                  {isPlayingMotionDemo ? (
-                    <>
-                      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
-                        <rect x="6" y="4" width="4" height="16" rx="1" />
-                        <rect x="14" y="4" width="4" height="16" rx="1" />
-                      </svg>
-                      <span>Tạm dừng</span>
-                    </>
-                  ) : (
-                    <>
-                      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
-                        <polygon points="5 3 19 12 5 21 5 3" />
-                      </svg>
-                      <span>Tiếp tục</span>
-                    </>
-                  )}
-                </button>
-
-                {/* Nút Phát lại từ đầu */}
-                <button
-                  type="button"
-                  onClick={handleReplayMotionDemo}
-                  className="inline-flex items-center gap-1 rounded-full px-2 py-1 text-xs font-medium text-gray-600 hover:bg-gray-100 hover:text-gray-900 transition cursor-pointer"
-                  title="Đóng lại thiệp và xem lại từ đầu"
-                >
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                    <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
-                    <path d="M3 3v5h5" />
-                  </svg>
-                  <span className="hidden sm:inline">Phát lại</span>
-                </button>
-
-                {/* Chọn tốc độ */}
-                <div className="flex items-center gap-0.5 rounded-full bg-gray-100 p-0.5 text-[10px]">
-                  {([0.75, 1, 1.5] as const).map((spd) => (
-                    <button
-                      key={spd}
-                      type="button"
-                      onClick={() => handleChangeDemoSpeed(spd)}
-                      className={`rounded-full px-1.5 py-0.5 font-bold transition cursor-pointer ${
-                        motionDemoSpeed === spd
-                          ? 'bg-white text-gray-900 shadow-2xs'
-                          : 'text-gray-500 hover:text-gray-900'
-                      }`}
-                    >
-                      {spd}x
-                    </button>
-                  ))}
-                </div>
-
-                {/* Nút Bật/Tắt Âm Thanh */}
-                <button
-                  type="button"
-                  onClick={handleToggleMute}
-                  className="rounded-full p-1 text-gray-600 hover:bg-gray-100 hover:text-gray-900 transition cursor-pointer"
-                  title={isMotionDemoMuted ? 'Bật âm nhạc' : 'Tắt âm nhạc'}
-                >
-                  {isMotionDemoMuted ? (
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                      <path d="m11 5-6 4H2v6h3l6 4V5zM22 9l-6 6M16 9l6 6" />
-                    </svg>
-                  ) : (
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#e8436a" strokeWidth="2">
-                      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
-                      <path d="M15.54 8.46a5 5 0 0 1 0 7.07M19.07 4.93a10 10 0 0 1 0 14.14" />
-                    </svg>
-                  )}
-                </button>
-
-                {/* % tiến trình cuộn nếu đang chạy */}
-                {isPlayingMotionDemo && (
-                  <span className="font-mono text-[11px] font-semibold text-rose-600">
-                    {motionDemoProgress}%
-                  </span>
-                )}
-
-                {/* Nút Chỉnh sửa mẫu màu hồng nổi bật */}
-                {onSelectTemplate ? (
-                  <button
-                    type="button"
-                    onClick={() => onSelectTemplate(template)}
-                    className="inline-flex items-center gap-1 rounded-full bg-[#e8436a] px-3 py-1.5 text-xs font-semibold text-white shadow-xs hover:bg-[#d6345b] transition cursor-pointer"
-                  >
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                      <path d="M12 20h9M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
-                    </svg>
-                    <span>Chỉnh sửa mẫu</span>
-                  </button>
-                ) : (
-                  <a
-                    href={`/editor-template/${template.id}`}
-                    className="inline-flex items-center gap-1 rounded-full bg-[#e8436a] px-3 py-1.5 text-xs font-semibold text-white shadow-xs hover:bg-[#d6345b] transition"
-                  >
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                      <path d="M12 20h9M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
-                    </svg>
-                    <span>Chỉnh sửa mẫu</span>
-                  </a>
-                )}
-
-                {/* Nút Đóng */}
-                {onClose && (
-                  <button
-                    type="button"
-                    onClick={onClose}
-                    aria-label="Đóng"
-                    className="flex h-6 w-6 items-center justify-center rounded-full text-gray-400 hover:bg-gray-100 hover:text-gray-800 transition cursor-pointer"
-                  >
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                      <path d="M18 6 6 18M6 6l12 12" />
-                    </svg>
-                  </button>
-                )}
-              </div>
             </div>
           </div>
 
@@ -605,17 +419,17 @@ export function CineLoveFeedPreview({
               onClick={() => {
                 const doc = iframeRef.current?.contentDocument;
                 if (!doc) return;
-                setIsPlayingMotionDemo(false);
+                stopMotionDemo(doc);
                 const gift = doc.querySelector<HTMLElement>('[data-cl-gift-card], .qr-box-component');
                 if (gift) {
                   gift.click();
-                } else {
-                  // Reuse the invitation's existing gift dialog rather than
-                  // directing visitors to the unrelated phone-preview tab.
-                  void import('../cinelove-editor/cineLoveCanvasBridge').then(({ openCineLoveGiftQrModal }) => {
-                    if (iframeRef.current?.contentDocument === doc) openCineLoveGiftQrModal(doc);
-                  });
+                  return;
                 }
+                // Reuse the invitation's existing gift dialog rather than
+                // directing visitors to the unrelated phone-preview tab.
+                void import('../cinelove-editor/cineLoveCanvasBridge').then(({ openCineLoveGiftQrModal }) => {
+                  if (iframeRef.current?.contentDocument === doc) openCineLoveGiftQrModal(doc);
+                });
               }}
               className="feedLayout_railAction__ChcBD"
               aria-label="Quà mừng"

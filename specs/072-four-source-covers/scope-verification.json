@@ -1,0 +1,86 @@
+{
+  "protectedFiles": 196,
+  "changedProtectedFiles": [],
+  "catalogs": {
+    "services": [
+      {
+        "slug": "thiep-cuoi-122",
+        "fields": [
+          "thumbnailUrl",
+          "showcaseUrl",
+          "hasEnvelope",
+          "openingEffectLabel",
+          "openingEffectType"
+        ]
+      },
+      {
+        "slug": "thiep-cuoi-129",
+        "fields": [
+          "thumbnailUrl",
+          "showcaseUrl",
+          "hasEnvelope",
+          "openingEffectLabel",
+          "openingEffectType"
+        ]
+      },
+      {
+        "slug": "thiep-cuoi-135",
+        "fields": [
+          "thumbnailUrl",
+          "showcaseUrl",
+          "hasEnvelope",
+          "openingEffectLabel",
+          "openingEffectType"
+        ]
+      },
+      {
+        "slug": "thiep-cuoi-153",
+        "fields": [
+          "thumbnailUrl",
+          "showcaseUrl",
+          "hasEnvelope",
+          "openingEffectLabel",
+          "openingEffectType"
+        ]
+      }
+    ],
+    "backend": [
+      {
+        "slug": "thiep-cuoi-122",
+        "fields": [
+          "thumbnailUrl",
+          "showcaseUrl",
+          "openingEffectType",
+          "openingEffectLabel"
+        ]
+      },
+      {
+        "slug": "thiep-cuoi-129",
+        "fields": [
+          "thumbnailUrl",
+          "showcaseUrl",
+          "openingEffectType",
+          "openingEffectLabel"
+        ]
+      },
+      {
+        "slug": "thiep-cuoi-135",
+        "fields": [
+          "thumbnailUrl",
+          "showcaseUrl",
+          "openingEffectType",
+          "openingEffectLabel"
+        ]
+      },
+      {
+        "slug": "thiep-cuoi-153",
+        "fields": [
+          "thumbnailUrl",
+          "showcaseUrl",
+          "openingEffectType",
+          "openingEffectLabel"
+        ]
+      }
+    ]
+  }
+}

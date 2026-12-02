@@ -48,7 +48,7 @@ export function resolveCineLoveTemplate(templateIdOrCode?: string): WeddingTempl
         t.originalSlug.toLowerCase() === lower ||
         t.originalSlug.toLowerCase() === normalized
     );
-    // Keep the requested source and identity, including Chung Đôi templates.
+    // Keep the requested source and identity for CineLove templates.
     if (exact) return exact;
   }
   return cineLoveTemplates[0] || WEDDING_TEMPLATES[0];
@@ -360,19 +360,25 @@ export async function syncPageToServer(
       };
     }
 
+    // The public API serves editorData from this same record. Once published,
+    // keep sending the frozen snapshot until the owner republishes.
+    const published = snapshotPage.settings.status === 'published' &&
+      snapshotPage.publishedSettings && snapshotPage.publishedDesignState;
+    const serverSettings = published ? snapshotPage.publishedSettings! : snapshotPage.settings;
+    const serverDesign = published ? snapshotPage.publishedDesignState! : snapshotPage.designState;
     const payload = {
       templateId: snapshotPage.sourceTemplateId,
-      slug: snapshotPage.settings.customSlug,
-      groomName: snapshotPage.settings.sharedData?.groomName || 'Chú Rể',
-      brideName: snapshotPage.settings.sharedData?.brideName || 'Cô Dâu',
-      invitationMessage: snapshotPage.settings.pageName,
+      slug: serverSettings.customSlug,
+      groomName: serverSettings.sharedData?.groomName || 'Chú Rể',
+      brideName: serverSettings.sharedData?.brideName || 'Cô Dâu',
+      invitationMessage: serverSettings.pageName,
       isPublished: snapshotPage.settings.status === 'published',
       editorData: JSON.stringify({
         engine: 'CINELOVE_CANVAS_V1',
         pageId: snapshotPage.pageId,
-        revision: snapshotRevision,
-        designState: snapshotPage.designState,
-        settings: snapshotPage.settings,
+        revision: published ? snapshotPage.publishedRevision ?? snapshotRevision : snapshotRevision,
+        designState: serverDesign,
+        settings: serverSettings,
       }),
     };
     const dto = await invitationService.saveDraft(backendId, payload);

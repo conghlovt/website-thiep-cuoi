@@ -152,55 +152,27 @@ def main():
                 issues.append({'id': item['id'], 'field': field, **cache[url]})
         records.append(record)
 
-    left = [item for item in records if item['source'] == 'CINELOVE']
-    right = [item for item in records if item['source'] == 'CHUNGDOI']
-    candidates = []
-    for first in left:
-        for second in right:
-            pairs = [(a, b) for a in first['images'] for b in second['images'] if 'pHash' in a and 'pHash' in b]
-            if not pairs:
-                continue
-            a, b = min(pairs, key=lambda pair: (int(pair[0]['pHash'], 16) ^ int(pair[1]['pHash'], 16)).bit_count())
-            distance = (int(a['pHash'], 16) ^ int(b['pHash'], 16)).bit_count()
-            candidates.append({'cinelove': first['id'], 'chungdoi': second['id'],
-                               'distance': distance, 'firstImage': a['url'], 'secondImage': b['url'],
-                               'exactPixels': a['pixelsSha256'] == b['pixelsSha256']})
-    candidates.sort(key=lambda item: item['distance'])
+    cinelove_records = [item for item in records if item['source'] == 'CINELOVE']
     image_owners = defaultdict(set)
     for item in records:
         for img in item['images']:
             if img.get('pixelsSha256'):
                 image_owners[img['pixelsSha256']].add(item['id'])
     shared_images = [sorted(ids) for ids in image_owners.values() if len(ids) > 1]
-    result = {'templates': len(records), 'counts': {'CINELOVE': len(left), 'CHUNGDOI': len(right)},
-              'crossSourcePairsCompared': len(left) * len(right),
+    result = {'templates': len(records), 'counts': {'CINELOVE': len(cinelove_records)},
               'duplicateIds': groups(records, lambda item: item['id']),
               'sharedDemoUrls': groups(records, lambda item: item['demoUrl']),
               'identicalDocuments': groups(records, lambda item: item.get('documentSha256')),
               'identicalBodySnapshots': groups(records, lambda item: item.get('bodySha256')),
               'identicalSourceGraphs': groups(records, lambda item: (item.get('sourceGraph') or {}).get('sourceGraphSha256')),
               'sharedPreviewPixels': shared_images,
-              'crossSourceExactPreviewPixels': [item for item in candidates if item['exactPixels']],
-              'nearPreviewCandidates': [item for item in candidates if item['distance'] <= 12],
-              'closestCrossSourcePairs': candidates[:24], 'issues': issues,
+              'issues': issues,
               'deletionRule': 'Never delete based only on names, codes, shared photos or image similarity. Confirm full layout/content equivalence first.',
               'records': records}
     (output / 'audit.json').write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-
-    # The closest cover pairs are a visual review aid, not duplicate decisions.
-    pairs = candidates[:12]
-    sheet = Image.new('RGB', (720, len(pairs) * 230), '#eeeeee')
-    draw = ImageDraw.Draw(sheet)
-    for index, pair in enumerate(pairs):
-        for column, field in enumerate(('firstImage', 'secondImage')):
-            with Image.open(PUBLIC / pair[field].lstrip('/')) as image:
-                tile = ImageOps.contain(image.convert('RGB'), (340, 195))
-                sheet.paste(tile, (column * 360 + (340 - tile.width) // 2, index * 230 + 26))
-        draw.text((8, index * 230 + 6), f'{pair["cinelove"]} | {pair["chungdoi"]}  distance={pair["distance"]}', fill='black')
-    sheet.save(output / 'closest-preview-pairs.jpg', quality=88)
     summary = {key: value for key, value in result.items() if key != 'records'}
     (output / 'summary.json').write_text(json.dumps(summary, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    print(json.dumps({key: value for key, value in summary.items() if key not in ('closestCrossSourcePairs', 'nearPreviewCandidates', 'sharedPreviewPixels')}, ensure_ascii=True))
+    print(json.dumps({key: value for key, value in summary.items() if key != 'sharedPreviewPixels'}, ensure_ascii=True))
 
 
 if __name__ == '__main__':

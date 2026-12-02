@@ -1,0 +1,43 @@
+{
+  "templates": 75,
+  "watermark_templates": [
+    "CL09",
+    "CL14",
+    "CL20",
+    "CL32",
+    "CL37",
+    "CL65",
+    "CL68",
+    "CL71",
+    "CL75",
+    "CL90",
+    "CL91",
+    "CL92",
+    "CL96",
+    "CL106",
+    "CL139",
+    "CL140",
+    "CL149",
+    "CL151"
+  ],
+  "residue_only_templates": [
+    "CL01",
+    "CL03",
+    "CL04",
+    "CL015",
+    "CL17",
+    "CL52",
+    "CL84",
+    "CL128",
+    "CL131",
+    "CL136",
+    "CL142",
+    "CL146"
+  ],
+  "not_detected_count": 45,
+  "reviewed_raster_assets": 1251,
+  "rendered_body_placements": 2669,
+  "representative_screenshots": 14,
+  "product_modified": false,
+  "published": false
+}

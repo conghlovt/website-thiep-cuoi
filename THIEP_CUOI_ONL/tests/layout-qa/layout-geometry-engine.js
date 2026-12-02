@@ -292,65 +292,8 @@ function parseCineLoveDOM(htmlContent) {
   };
 }
 
-/**
- * Parse ChungDoi template HTML and extract Next.js RSC components
- */
-function parseChungDoiDOM(htmlContent) {
-  let groomName = '';
-  let brideName = '';
-  let groomFather = '';
-  let groomMother = '';
-  let brideFather = '';
-  let brideMother = '';
-  let partyVenue = '';
-  let address = '';
-
-  const regex = /self\.__next_f\.push\(\[1,"([\s\S]*?)"\]\)/g;
-  let match;
-  let stream = '';
-  while ((match = regex.exec(htmlContent)) !== null) {
-    try {
-      stream += JSON.parse(`"${match[1]}"`);
-    } catch (e) {
-      stream += match[1];
-    }
-  }
-
-  function getField(key) {
-    const m = stream.match(new RegExp(`"${key}"\\s*:\\s*"([^"\\\\]*)"`, 'i'));
-    return m ? m[1] : '';
-  }
-
-  groomName = getField('groomFullName') || getField('groomShortName') || 'Lê Hoàng Nam';
-  brideName = getField('brideFullName') || getField('brideShortName') || 'Thuỳ Dương';
-  groomFather = getField('groomFather');
-  groomMother = getField('groomMother');
-  brideFather = getField('brideFather');
-  brideMother = getField('brideMother');
-  partyVenue = getField('partyVenue') || getField('ceremonyVenue') || 'Tư gia';
-  address = getField('address') || getField('partyAddress') || '';
-
-  // ChungDoi has responsive sections with Tailwind containers
-  // Standard mobile container width: min(viewportWidth - 32, 640)
-  return {
-    source: 'CHUNGDOI',
-    canvasWidth: 640,
-    extracted: {
-      groomName,
-      brideName,
-      groomFather,
-      groomMother,
-      brideFather,
-      brideMother,
-      partyVenue,
-      address
-    }
-  };
-}
-
 module.exports = {
   estimateTextWidth,
   simulateTextWrap,
-  parseCineLoveDOM,
-  parseChungDoiDOM
+  parseCineLoveDOM
 };

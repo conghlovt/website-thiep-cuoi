@@ -30,7 +30,14 @@ assert.ok(row.initial.nodes>20);
 if(['CL-093','CL-065','CL-086','CL-160'].includes(item.code))assert.equal(row.initial.heroReplaying,false);
 if(item.code==='CL-051')assert.ok(row.initial.audio.some(a=>!a.paused&&a.time>0),'Music must play after gesture');
 row.widgets=await c.eval(`(()=>{${context}return {weekdays:[...d.querySelectorAll('[data-cl-calendar-weekdays]')].map(e=>e.innerText.replace(/\\s+/g,' ')),countdown:!!d.querySelector('[data-cl-countdown-framed]'),border:d.querySelector('[data-cl-countdown-caption]')?.parentElement.style.border}})()`);
-if(['CL-082','CL-090','CL-147'].includes(item.code))assert.ok(row.widgets.weekdays.some(t=>t==='T2 T3 T4 T5 T6 T7 CN'));
+if(['CL-082','CL-090','CL-147'].includes(item.code))assert.ok(row.widgets.weekdays.some(t=>t===(item.code==='CL-090'?'CN T2 T3 T4 T5 T6 T7':'T2 T3 T4 T5 T6 T7 CN')));
+if(item.code==='CL-090'){
+ row.calendar=await c.eval(`(()=>{${context}const box=[...d.querySelectorAll('[data-node-id]')].find(n=>n.dataset.nodeId==='ak0AanByZv');const grid=box.querySelector('.template-three');const cells=[...grid.children].filter(n=>!n.classList.contains('empty'));const first=cells.slice(0,7);const heart=grid.querySelector('.heart-date')?.parentElement;return {weekdays:[...box.querySelectorAll('[data-cl-calendar-weekdays] span')].map(n=>n.textContent),first:first.map(n=>n.textContent.trim()),tops:first.map(n=>n.getBoundingClientRect().top),blanks:grid.querySelectorAll('.empty').length,heart:heart?.textContent.trim(),heartColumn:cells.indexOf(heart)%7}})()`);
+ assert.deepEqual(row.calendar.weekdays,['CN','T2','T3','T4','T5','T6','T7']);
+ assert.deepEqual(row.calendar.first,['1','2','3','4','5','6','7']);
+ assert.equal(row.calendar.blanks,0);assert.equal(row.calendar.heart,'28');assert.equal(row.calendar.heartColumn,6);
+ assert.ok(Math.max(...row.calendar.tops)-Math.min(...row.calendar.tops)<1);
+}
 if(item.code==='CL-096'){assert.ok(row.widgets.countdown);assert.match(row.widgets.border,/solid/);}
 row.depth=await c.eval(`(()=>{${context}const nodes=[...d.querySelectorAll('[data-cl-depth-delay]')];return {count:nodes.length,violations:nodes.flatMap(n=>(n.dataset.clDepthDependencies||'').split(',').filter(Boolean).filter(id=>{const under=nodes.find(e=>e.dataset.nodeId===id);return !under||Number(n.dataset.clDepthDelay)<Number(under.dataset.clDepthDelay)+.119}).map(id=>[n.dataset.nodeId,id]))}})()`);
 assert.ok(row.depth.count>0);if(!['CL-137','CL-152'].includes(item.code))assert.deepEqual(row.depth.violations,[]);
@@ -86,7 +93,7 @@ if(['CL-090','CL-153'].includes(item.code)){
  else {assert.ok(rect('FpKyda3zOy').y>rect('MgdsGE1sRj').bottom+3);assert.ok(rect('JrpoOrfxvz').y>rect('_IXUq_ymID').bottom+3);}
 }
 // Inspect the reported section and the footer at each viewport and output mode.
-const target={90:3150,147:5700,137:2200,152:2400,153:3000,162:9300,188:1150};
+const target={90:3760,147:5700,137:2200,152:2400,153:3000,162:9300,188:1150};
 const n=Number(item.code.slice(3));
 for(const [label,y]of [['section',target[n]||0],...(n===153?[['portraits',1450]]:[]),['footer',99999]]){
 await c.eval(`(()=>{${context}const ratio=root.getBoundingClientRect().width/root.offsetWidth;scroll.scrollTop=${y}*ratio;scroll.dispatchEvent(new Event('scroll'));w.dispatchEvent(new Event('scroll'));})()`);await pause(200);

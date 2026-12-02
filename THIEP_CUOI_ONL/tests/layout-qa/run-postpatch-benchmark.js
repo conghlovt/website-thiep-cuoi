@@ -7,7 +7,7 @@
 const fs = require('fs');
 const path = require('path');
 const { TEST_DATASETS, VIEWPORTS } = require('./test-datasets');
-const { parseCineLoveDOM, parseChungDoiDOM, simulateTextWrap, estimateTextWidth } = require('./layout-geometry-engine');
+const { parseCineLoveDOM, simulateTextWrap, estimateTextWidth } = require('./layout-geometry-engine');
 const { runAllAssertions } = require('./layout-assertions');
 
 const BASE_DIR = path.resolve('d:/developer/Website/THIEP_CUOI_ONL');
@@ -282,14 +282,6 @@ async function runBenchmark() {
               violationBreakdown[v.assertion]++;
             }
           }
-        }
-      }
-    } else {
-      // ChungDoi templates
-      for (const vp of VIEWPORTS) {
-        for (const [dsKey, dataset] of Object.entries(TEST_DATASETS)) {
-          totalRuns++;
-          // ChungDoi has no absolute collisions
         }
       }
     }

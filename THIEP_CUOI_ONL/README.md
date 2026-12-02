@@ -1,6 +1,6 @@
 # Website Thiệp Cưới Online
 
-Frontend React ở [frontend/](frontend/README.md), API Spring Boot ở [backend/](backend/README.md), PostgreSQL và bộ mẫu CineLove/Chung Đôi.
+Frontend React ở [frontend/](frontend/README.md), API Spring Boot ở [backend/](backend/README.md), PostgreSQL và bộ mẫu CineLove.
 
 | Đường dẫn | Trách nhiệm |
 |---|---|

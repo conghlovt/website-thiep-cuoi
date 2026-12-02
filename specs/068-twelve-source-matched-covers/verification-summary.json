@@ -1,0 +1,25 @@
+{
+  "build": "passed",
+  "openingRuns": 36,
+  "modes": {
+    "manual-open-verification.json": {
+      "checks": 12,
+      "passed": true,
+      "entrySamples": 48
+    },
+    "desktop-normal.json": {
+      "checks": 12,
+      "passed": true,
+      "entrySamples": 48
+    },
+    "desktop-reduced.json": {
+      "checks": 12,
+      "passed": true,
+      "entrySamples": 48
+    }
+  },
+  "entrySamples": 144,
+  "catalogChecks": 24,
+  "motionFramesReviewed": 48,
+  "sourceConfigsUnchanged": true
+}

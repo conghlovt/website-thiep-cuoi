@@ -1,0 +1,1436 @@
+[
+  {
+    "code": "CL03",
+    "width": 390,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0016.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0016.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0016.png",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL015",
+    "width": 390,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0212-2316fd3e33d744e41870f0c5.svg",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0212-2316fd3e33d744e41870f0c5.svg"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/5d325238f3bcd39829c8224a.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL75",
+    "width": 390,
+    "expected": 2,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0222-65ec54470acbc71b9d4de408-crop-0_0_1080_1440.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0223-814aea30-afc3-44d0-8fd4-462bd9fc4c57-crop-0_86_1080_720.svg",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0222-65ec54470acbc71b9d4de408-crop-0_0_1080_1440.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0223-814aea30-afc3-44d0-8fd4-462bd9fc4c57-crop-0_86_1080_720.svg"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/images/covers/v5/CL75/photo-clean.jpg",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL96",
+    "width": 390,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0237.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0237.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/restored/14b3c2e4-d286-4ffb-b3a1-de25937bfdef/abdaf636-0de3-4461-9b4b-f7c21c463b64.jpg",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL17",
+    "width": 390,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0265.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0265.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/479938edd84346b8fe7cdc85.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL52",
+    "width": 390,
+    "expected": 2,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0311-9469d8ccd7ec0021bceca409-crop-0_7_912_1281.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0311-9469d8ccd7ec0021bceca409-crop-0_0_912_1493.svg",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0311-9469d8ccd7ec0021bceca409-crop-0_7_912_1281.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0311-9469d8ccd7ec0021bceca409-crop-0_0_912_1493.svg"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/images/covers/v5/CL52/blank.svg",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL01",
+    "width": 390,
+    "expected": 3,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0053-cdbd668f1873be3c9d606b98-crop-0_0_806_1280.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0376.png",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0053.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0053-cdbd668f1873be3c9d606b98-crop-0_0_806_1280.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0376.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0053.png",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL04",
+    "width": 390,
+    "expected": 3,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0991.png",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0998.png",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0999.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0991.png",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0998.png",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0999.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/repaired/b91e88c5b3eb4847bf4656f9-v2.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL09",
+    "width": 390,
+    "expected": 2,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0521.png",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0526.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0521.png",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0526.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/7ddf9cf60239c7e3f3b455f1.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL106",
+    "width": 390,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-1127-609221c3-7f3d-4236-8326-22888fe64bbb-crop-95_63_893_595.svg",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-1127-609221c3-7f3d-4236-8326-22888fe64bbb-crop-95_63_893_595.svg"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/27b2edbfe790d5ee7c09613b.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL128",
+    "width": 390,
+    "expected": 2,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0833.png",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-1239-5864499b34bb88548aef2705-crop-0_167_1080_720.svg",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0833.png",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-1239-5864499b34bb88548aef2705-crop-0_167_1080_720.svg"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/63039c47daa74a4b88e2537e.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL131",
+    "width": 390,
+    "expected": 3,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0832.png",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0833.png",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0834.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0832.png",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0833.png",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0834.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/repaired/cl131-136e48e0-b39.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL136",
+    "width": 390,
+    "expected": 4,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-1243.png",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-1245-f05add5dbd3c7b802bf80364-crop-0_3_1080_1303.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0151.png",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-1245.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-1243.png",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-1245-f05add5dbd3c7b802bf80364-crop-0_3_1080_1303.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0151.png",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-1245.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0151.png",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL139",
+    "width": 390,
+    "expected": 3,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0768-43788562d4fd4ba4dcfbec15-crop-106_165_264_393.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0768-43788562d4fd4ba4dcfbec15-crop-0_171_683_456.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0773.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0768-43788562d4fd4ba4dcfbec15-crop-106_165_264_393.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0768-43788562d4fd4ba4dcfbec15-crop-0_171_683_456.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0773.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/c39a7f51a81238b37f94a77f.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL14",
+    "width": 390,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-1012.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-1012.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/e34ba5c79e1d1057b1b41cce.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL140",
+    "width": 390,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0781.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0781.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/b12928ad4d8b66d3cc24e620.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL142",
+    "width": 390,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0892.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0892.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/a3246ec0d37b80b3e73e5ccc.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL146",
+    "width": 390,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0857-8cc78f709009234248291766-crop-95_185_865_1846.svg",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0857-8cc78f709009234248291766-crop-95_185_865_1846.svg"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/9195a14cfac52bf56d67fe86.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL149",
+    "width": 390,
+    "expected": 7,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0797.png",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0797-103f052b65d21a4522f44f67-crop-0_89_683_535.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0102-3730817ce07b2b6f427d8c8e-crop-15_55_688_1008.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0804-a55b6ac50947682690a0dc9e-crop-332_97_364_533.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0804-a55b6ac50947682690a0dc9e-crop-13_121_356_535.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0804.png",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0102.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0797.png",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0797-103f052b65d21a4522f44f67-crop-0_89_683_535.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0102-3730817ce07b2b6f427d8c8e-crop-15_55_688_1008.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0804-a55b6ac50947682690a0dc9e-crop-332_97_364_533.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0804-a55b6ac50947682690a0dc9e-crop-13_121_356_535.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0804.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0102.png",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL151",
+    "width": 390,
+    "expected": 2,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0103-b761e07e7b670d5fe21b47b3-crop-829_295_534_890.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0103.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0103-b761e07e7b670d5fe21b47b3-crop-829_295_534_890.svg"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0103.png",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL20",
+    "width": 390,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0471.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0471.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/a5719e22ad4c0858a3abb0a7.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL32",
+    "width": 390,
+    "expected": 2,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-1044.png",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-1045-d8b2ef6e-e5b6-4ce2-8628-31591d49ef28-crop-0_0_325_440.svg",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-1044.png",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-1045-d8b2ef6e-e5b6-4ce2-8628-31591d49ef28-crop-0_0_325_440.svg"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/392770ff93e2743ed2ee3071.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL37",
+    "width": 390,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-1029.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-1029.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/restored/fde6b6bf-7a58-4854-a605-8b894541235d/876e56ff-be82-4512-8f0c-9018d6c008ac.jpeg",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL65",
+    "width": 390,
+    "expected": 7,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0731-58f9bde760e2ab3974233306-crop-179_271_685_457.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0731-58f9bde760e2ab3974233306-crop-365_1242_349_503.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0731-58f9bde760e2ab3974233306-crop-176_278_674_449.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0731-58f9bde760e2ab3974233306-crop-339_1237_395_508.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0731-58f9bde760e2ab3974233306-crop-358_1241_388_501.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0731-58f9bde760e2ab3974233306-crop-358_1241_388_424.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0731-58f9bde760e2ab3974233306-crop-138_727_753_502.svg",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0731-58f9bde760e2ab3974233306-crop-179_271_685_457.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0731-58f9bde760e2ab3974233306-crop-365_1242_349_503.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0731-58f9bde760e2ab3974233306-crop-176_278_674_449.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0731-58f9bde760e2ab3974233306-crop-339_1237_395_508.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0731-58f9bde760e2ab3974233306-crop-358_1241_388_501.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0731-58f9bde760e2ab3974233306-crop-358_1241_388_424.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0731-58f9bde760e2ab3974233306-crop-138_727_753_502.svg"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/63471c3795fca5306e80442f.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL68",
+    "width": 390,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0533-b870de7a-370c-495e-a889-0e7cb0ba05dc-crop-48_547_800_533.svg",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0533-b870de7a-370c-495e-a889-0e7cb0ba05dc-crop-48_547_800_533.svg"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/f851581435456ff69cd005f7.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL71",
+    "width": 390,
+    "expected": 2,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0049.png",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-1151-5ed652d6-0507-4290-8333-857cc50d648e-crop-0_134_726_966.svg",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0049.png",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-1151-5ed652d6-0507-4290-8333-857cc50d648e-crop-0_134_726_966.svg"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0049.png",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL84",
+    "width": 390,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0049.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0049.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0049.png",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL90",
+    "width": 390,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-1180-2cac0a65-0088-4af4-8006-d108847f649c-crop-483_0_666_666.svg",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-1180-2cac0a65-0088-4af4-8006-d108847f649c-crop-483_0_666_666.svg"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/restored/15f5806d-5ad5-4b89-955f-063ba2aaa14f/c2b1b7c4-e251-4184-a25a-74cf4545e9ed.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL91",
+    "width": 390,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0707-a12d482e-e3f7-4c24-af9b-9911a1ee40a7-crop-0_398_1080_720.svg",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0707-a12d482e-e3f7-4c24-af9b-9911a1ee40a7-crop-0_398_1080_720.svg"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/abf905b69773691cea813cd6.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL92",
+    "width": 390,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0687-068fcf68f24e88b08ddca74f-crop-266_0_482_482.svg",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0687-068fcf68f24e88b08ddca74f-crop-266_0_482_482.svg"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/b3a265b1de44d589da3ab377.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL01",
+    "width": 1440,
+    "expected": 3,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0053-cdbd668f1873be3c9d606b98-crop-0_0_806_1280.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0376.png",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0053.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0053-cdbd668f1873be3c9d606b98-crop-0_0_806_1280.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0376.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0053.png",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL015",
+    "width": 1440,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0212-2316fd3e33d744e41870f0c5.svg",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0212-2316fd3e33d744e41870f0c5.svg"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/5d325238f3bcd39829c8224a.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL03",
+    "width": 1440,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0016.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0016.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0016.png",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL04",
+    "width": 1440,
+    "expected": 3,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0991.png",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0998.png",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0999.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0991.png",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0998.png",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0999.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/repaired/b91e88c5b3eb4847bf4656f9-v2.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL09",
+    "width": 1440,
+    "expected": 2,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0521.png",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0526.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0521.png",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0526.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/7ddf9cf60239c7e3f3b455f1.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL106",
+    "width": 1440,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-1127-609221c3-7f3d-4236-8326-22888fe64bbb-crop-95_63_893_595.svg",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-1127-609221c3-7f3d-4236-8326-22888fe64bbb-crop-95_63_893_595.svg"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/27b2edbfe790d5ee7c09613b.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL128",
+    "width": 1440,
+    "expected": 2,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0833.png",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-1239-5864499b34bb88548aef2705-crop-0_167_1080_720.svg",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0833.png",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-1239-5864499b34bb88548aef2705-crop-0_167_1080_720.svg"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/63039c47daa74a4b88e2537e.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL131",
+    "width": 1440,
+    "expected": 3,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0832.png",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0833.png",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0834.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0832.png",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0833.png",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0834.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/repaired/cl131-136e48e0-b39.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL136",
+    "width": 1440,
+    "expected": 4,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-1243.png",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-1245-f05add5dbd3c7b802bf80364-crop-0_3_1080_1303.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0151.png",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-1245.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-1243.png",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-1245-f05add5dbd3c7b802bf80364-crop-0_3_1080_1303.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0151.png",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-1245.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0151.png",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL139",
+    "width": 1440,
+    "expected": 3,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0768-43788562d4fd4ba4dcfbec15-crop-106_165_264_393.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0768-43788562d4fd4ba4dcfbec15-crop-0_171_683_456.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0773.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0768-43788562d4fd4ba4dcfbec15-crop-106_165_264_393.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0768-43788562d4fd4ba4dcfbec15-crop-0_171_683_456.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0773.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/c39a7f51a81238b37f94a77f.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL14",
+    "width": 1440,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-1012.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-1012.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/e34ba5c79e1d1057b1b41cce.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL140",
+    "width": 1440,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0781.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0781.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/b12928ad4d8b66d3cc24e620.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL142",
+    "width": 1440,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0892.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0892.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/a3246ec0d37b80b3e73e5ccc.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL146",
+    "width": 1440,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0857-8cc78f709009234248291766-crop-95_185_865_1846.svg",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0857-8cc78f709009234248291766-crop-95_185_865_1846.svg"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/9195a14cfac52bf56d67fe86.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL149",
+    "width": 1440,
+    "expected": 7,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0797.png",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0797-103f052b65d21a4522f44f67-crop-0_89_683_535.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0102-3730817ce07b2b6f427d8c8e-crop-15_55_688_1008.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0804-a55b6ac50947682690a0dc9e-crop-332_97_364_533.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0804-a55b6ac50947682690a0dc9e-crop-13_121_356_535.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0804.png",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0102.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0797.png",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0797-103f052b65d21a4522f44f67-crop-0_89_683_535.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0102-3730817ce07b2b6f427d8c8e-crop-15_55_688_1008.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0804-a55b6ac50947682690a0dc9e-crop-332_97_364_533.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0804-a55b6ac50947682690a0dc9e-crop-13_121_356_535.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0804.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0102.png",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL151",
+    "width": 1440,
+    "expected": 2,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0103-b761e07e7b670d5fe21b47b3-crop-829_295_534_890.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0103.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0103-b761e07e7b670d5fe21b47b3-crop-829_295_534_890.svg"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0103.png",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL17",
+    "width": 1440,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0265.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0265.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/479938edd84346b8fe7cdc85.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL20",
+    "width": 1440,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0471.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0471.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/a5719e22ad4c0858a3abb0a7.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL32",
+    "width": 1440,
+    "expected": 2,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-1044.png",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-1045-d8b2ef6e-e5b6-4ce2-8628-31591d49ef28-crop-0_0_325_440.svg",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-1044.png",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-1045-d8b2ef6e-e5b6-4ce2-8628-31591d49ef28-crop-0_0_325_440.svg"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/392770ff93e2743ed2ee3071.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL37",
+    "width": 1440,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-1029.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-1029.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/restored/fde6b6bf-7a58-4854-a605-8b894541235d/876e56ff-be82-4512-8f0c-9018d6c008ac.jpeg",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL52",
+    "width": 1440,
+    "expected": 2,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0311-9469d8ccd7ec0021bceca409-crop-0_7_912_1281.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0311-9469d8ccd7ec0021bceca409-crop-0_0_912_1493.svg",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0311-9469d8ccd7ec0021bceca409-crop-0_7_912_1281.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0311-9469d8ccd7ec0021bceca409-crop-0_0_912_1493.svg"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/images/covers/v5/CL52/blank.svg",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL65",
+    "width": 1440,
+    "expected": 7,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0731-58f9bde760e2ab3974233306-crop-179_271_685_457.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0731-58f9bde760e2ab3974233306-crop-365_1242_349_503.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0731-58f9bde760e2ab3974233306-crop-176_278_674_449.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0731-58f9bde760e2ab3974233306-crop-339_1237_395_508.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0731-58f9bde760e2ab3974233306-crop-358_1241_388_501.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0731-58f9bde760e2ab3974233306-crop-358_1241_388_424.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0731-58f9bde760e2ab3974233306-crop-138_727_753_502.svg",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0731-58f9bde760e2ab3974233306-crop-179_271_685_457.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0731-58f9bde760e2ab3974233306-crop-365_1242_349_503.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0731-58f9bde760e2ab3974233306-crop-176_278_674_449.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0731-58f9bde760e2ab3974233306-crop-339_1237_395_508.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0731-58f9bde760e2ab3974233306-crop-358_1241_388_501.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0731-58f9bde760e2ab3974233306-crop-358_1241_388_424.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0731-58f9bde760e2ab3974233306-crop-138_727_753_502.svg"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/63471c3795fca5306e80442f.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL68",
+    "width": 1440,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0533-b870de7a-370c-495e-a889-0e7cb0ba05dc-crop-48_547_800_533.svg",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0533-b870de7a-370c-495e-a889-0e7cb0ba05dc-crop-48_547_800_533.svg"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/f851581435456ff69cd005f7.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL71",
+    "width": 1440,
+    "expected": 2,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0049.png",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-1151-5ed652d6-0507-4290-8333-857cc50d648e-crop-0_134_726_966.svg",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0049.png",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-1151-5ed652d6-0507-4290-8333-857cc50d648e-crop-0_134_726_966.svg"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0049.png",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL75",
+    "width": 1440,
+    "expected": 2,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0222-65ec54470acbc71b9d4de408-crop-0_0_1080_1440.svg",
+        "loaded": true
+      },
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0223-814aea30-afc3-44d0-8fd4-462bd9fc4c57-crop-0_86_1080_720.svg",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0222-65ec54470acbc71b9d4de408-crop-0_0_1080_1440.svg",
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0223-814aea30-afc3-44d0-8fd4-462bd9fc4c57-crop-0_86_1080_720.svg"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/images/covers/v5/CL75/photo-clean.jpg",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL84",
+    "width": 1440,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0049.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0049.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0049.png",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL90",
+    "width": 1440,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-1180-2cac0a65-0088-4af4-8006-d108847f649c-crop-483_0_666_666.svg",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-1180-2cac0a65-0088-4af4-8006-d108847f649c-crop-483_0_666_666.svg"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/restored/15f5806d-5ad5-4b89-955f-063ba2aaa14f/c2b1b7c4-e251-4184-a25a-74cf4545e9ed.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL91",
+    "width": 1440,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0707-a12d482e-e3f7-4c24-af9b-9911a1ee40a7-crop-0_398_1080_720.svg",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0707-a12d482e-e3f7-4c24-af9b-9911a1ee40a7-crop-0_398_1080_720.svg"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/abf905b69773691cea813cd6.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL92",
+    "width": 1440,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0687-068fcf68f24e88b08ddca74f-crop-266_0_482_482.svg",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0687-068fcf68f24e88b08ddca74f-crop-266_0_482_482.svg"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/inpainted/b3a265b1de44d589da3ab377.webp",
+      "cover": false
+    }
+  },
+  {
+    "code": "CL96",
+    "width": 1440,
+    "expected": 1,
+    "oldReferences": [],
+    "loaded": [
+      {
+        "url": "/images/covers/cleaned/batch071/asset-0237.png",
+        "loaded": true
+      }
+    ],
+    "bodyNewUrls": [
+      "http://127.0.0.1:5173/images/covers/cleaned/batch071/asset-0237.png"
+    ],
+    "cover": {
+      "photo": "http://127.0.0.1:5173/legacy/cinelove/restored/14b3c2e4-d286-4ffb-b3a1-de25937bfdef/abdaf636-0de3-4461-9b4b-f7c21c463b64.jpg",
+      "cover": false
+    }
+  }
+]

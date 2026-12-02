@@ -6,11 +6,11 @@ export function Footer() {
     <footer className="border-t border-[#ddd6d6] bg-[#f7f5f5] pt-12 pb-24 text-[#161616] lg:pb-8">
       <div className="container mx-auto px-4">
         <div className="mb-10 grid grid-cols-2 gap-8 md:grid-cols-6">
-          {/* Cột 1-2: Thương hiệu Chung Doi.com + Mạng xã hội + Bộ Công Thương */}
+          {/* Cột 1-2: Thương hiệu CineLove + Mạng xã hội */}
           <div className="col-span-2">
             <h2 className="mb-3 text-3xl font-bold">
-              <span className="font-pattaya font-normal text-[#e11d48]">Chung Doi</span>
-              <span className="text-[#161616]">.com</span>
+              <span className="font-pattaya font-normal text-[#e11d48]">Cine</span>
+              <span className="text-[#161616]">Love</span>
             </h2>
             <p className="mb-5 max-w-xs text-sm leading-relaxed text-[#161616]/70">
               Làm thiệp cưới online sang trọng, không cần kỹ năng thiết kế. Đổi mẫu vẫn giữ thông tin, ghi tên riêng từng khách mời và theo dõi phản hồi dễ dàng.
@@ -19,7 +19,7 @@ export function Footer() {
             {/* Social Icons */}
             <div className="flex flex-wrap items-center gap-4 text-[#161616]/60">
               <a
-                href="https://www.facebook.com/chungdoithiepcuoi/"
+                href="https://www.facebook.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Facebook"
@@ -30,7 +30,7 @@ export function Footer() {
                 </svg>
               </a>
               <a
-                href="https://www.youtube.com/@chungdoithiepcuoi"
+                href="https://www.youtube.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="YouTube"
@@ -41,7 +41,7 @@ export function Footer() {
                 </svg>
               </a>
               <a
-                href="https://www.tiktok.com/@chungdoithiepcuoi"
+                href="https://www.tiktok.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="TikTok"
@@ -52,7 +52,7 @@ export function Footer() {
                 </svg>
               </a>
               <a
-                href="https://www.instagram.com/thiepcuoichungdoi"
+                href="https://www.instagram.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram"
@@ -63,32 +63,13 @@ export function Footer() {
                 </svg>
               </a>
               <a
-                href="mailto:hello@chungdoi.com"
+                href="mailto:hello@cinelove.me"
                 aria-label="Email"
                 className="transition-colors hover:text-[#e11d48]"
               >
                 <Mail className="h-5 w-5" />
               </a>
             </div>
-
-            {/* Đã xác nhận Bộ Công Thương */}
-            <a
-              href="https://online.gov.vn/nen-tang/b594e6d2-6f0e-4491-8979-85f17d481b54"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Đã xác nhận với Bộ Công Thương"
-              title="Đã xác nhận với Bộ Công Thương"
-              className="mt-5 inline-block"
-            >
-              <img
-                alt="Đã xác nhận với Bộ Công Thương"
-                loading="lazy"
-                width={230}
-                height={86}
-                className="h-10 w-auto sm:h-11 lg:h-12"
-                src="/legacy/chungdoi/chungdoi.com/_next/image.url_2Fimages_2Fda-xac-nhan-bo-cong-thuong.webp_w_640_q_75.webp"
-              />
-            </a>
           </div>
 
           {/* Cột 3: Sản phẩm */}
@@ -241,7 +222,7 @@ export function Footer() {
         {/* Dòng bản quyền dưới cùng */}
         <div className="flex flex-col gap-3 border-t border-[#ddd6d6] pt-6 text-sm text-[#161616]/60 md:flex-row md:items-center md:justify-between">
           <div className="flex items-center gap-3">
-            <span>© 2026 Chung Đôi - Thiệp Cưới Online</span>
+            <span>© 2026 CineLove - Thiệp Cưới Online</span>
           </div>
           <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
             <Link
@@ -255,10 +236,10 @@ export function Footer() {
               <span>Tiếng Việt</span>
             </span>
             <a
-              href="mailto:hello@chungdoi.com"
+              href="mailto:hello@cinelove.me"
               className="py-1 whitespace-nowrap transition-colors hover:text-[#e11d48]"
             >
-              hello@chungdoi.com
+              hello@cinelove.me
             </a>
           </div>
         </div>

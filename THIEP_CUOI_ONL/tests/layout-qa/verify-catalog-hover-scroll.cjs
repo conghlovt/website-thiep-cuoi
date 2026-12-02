@@ -57,11 +57,7 @@ async function main() {
     const actions=await evaluate(`[...document.querySelector('[role="dialog"]').querySelectorAll('button')].filter(b=>!b.closest('[data-detail-preview]')).map(b=>b.textContent.trim()).filter(Boolean)`);
     assert.deepEqual(actions,['Chỉnh sửa mẫu này','Video demo']);
     await evaluate(`document.querySelector('[aria-label="Đóng"]').click()`);
-    await send('Page.navigate',{url:base+'/mau-thiep/chungdoi'});await pause(600);
-    await wait(`!!document.querySelector('[data-template-source="CHUNGDOI"] img')`);
-    const listing=await evaluate(`(()=>{const i=document.querySelector('[data-template-source="CHUNGDOI"] img');return{src:i.getAttribute('src'),iframes:document.querySelectorAll('iframe').length}})()`);
-    assert.match(listing.src,/listing\//);assert.equal(listing.iframes,0);
-    const evidence={initial,moving,listing,actions,leaveUnloaded:true,viewportUnloaded:true,reducedMotionStatic:true,keyboardFocus:true};
+    const evidence={initial,moving,actions,leaveUnloaded:true,viewportUnloaded:true,reducedMotionStatic:true,keyboardFocus:true};
     fs.writeFileSync(path.join(out,process.env.REPAIR_PRODUCTION?'production.json':'development.json'),JSON.stringify(evidence,null,2));
     console.log('Catalog hover scrolling passed',evidence);
   } finally {await send('Page.close');ws.close();stopChrome()}

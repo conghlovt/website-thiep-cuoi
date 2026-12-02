@@ -1,3 +1,4 @@
+import {getWeddingCoverV5,installWeddingCoverV5} from './weddingCoverV5.js'
 import { TEMPLATE_FONT_FACES } from './fonts/templateFontRegistry.js'
 import { TEMPLATE_ENVELOPE_DEFAULTS } from './templateEnvelopeDefaults.js'
 import { resolveCleanTemplateImageUrl, rewriteCleanTemplateImageUrls } from './templateCleanImages.js'
@@ -298,6 +299,7 @@ export function prepareCineLovePreviewHtml(html: string, templateSlug: string, s
       el.style.transform = 'none';
     }
     function checkScrollReveal() {
+      if (document.documentElement.hasAttribute('data-v5-pending')) return;
       var scrollTop = scrollRoot ? scrollRoot.scrollTop : window.scrollY;
       var viewH = (scrollRoot ? scrollRoot.clientHeight : window.innerHeight) || 850;
       var scroller = scrollRoot || document.scrollingElement;
@@ -315,8 +317,9 @@ export function prepareCineLovePreviewHtml(html: string, templateSlug: string, s
         }
       });
     }
+    document.addEventListener('cl:cover-open', checkScrollReveal);
     var hasFullscreenCover = Boolean(document.querySelector(
-      '.slr-root, .ip-opening-container, .photobooth-opening, .opening-envelope-splash, .card-opening-overlay, .card-opening-container, .canvas-sliding-door, .canvas-sliding-door--overlay, .animated-image-overlay, .animated-background, .animated-image-container'
+      '.slr-root, .ip-opening-container, .photobooth-opening, .opening-envelope-splash, .card-opening-overlay, .card-opening-container, .canvas-sliding-door, .canvas-sliding-door--overlay, .animated-image-overlay, .animated-background, .animated-image-container, [data-cl-entry-cover]'
     ));
     if (!hasFullscreenCover || document.documentElement.dataset.clCoverOpen === 'true') {
       checkScrollReveal();
@@ -429,20 +432,36 @@ export function prepareCineLovePreviewHtml(html: string, templateSlug: string, s
     var inlineEnvelopes = Array.prototype.slice.call(document.querySelectorAll('.animated-envelope-component, .envelope-container'));
 
     function unlockScrollAndOpen() {
+      var cover = document.querySelector('[data-v5-cover]');
+      if (cover) {cover.dispatchEvent(new CustomEvent('v5:open'));return;}
       if (document.documentElement.hasAttribute('data-cl-shared-opening')) return;
       document.documentElement.dataset.clCoverOpen = 'true';
       if (scrollRoot) {
         scrollRoot.style.overflowY = 'auto';
         scrollRoot.style.touchAction = 'pan-y';
       }
+      var hasBookCover = false;
       openingEls.forEach(function(el) {
         if (el.hasAttribute && el.hasAttribute('data-cl-entry-cover')) {
-          el.classList.add('is-open');
+          var isBook = el.getAttribute('data-cl-entry-cover') === 'book';
+          if (isBook) hasBookCover = true;
+          var immediate = window.location.search.indexOf('open=true') !== -1;
           el.style.pointerEvents = 'none';
-          setTimeout(function() {
-            el.style.transition = 'opacity 0.36s ease';
+          if (immediate) {
+            el.classList.add('is-open');
             el.style.opacity = '0';
-          }, 760);
+            el.style.display = 'none';
+            return;
+          }
+          el.classList.add('is-open');
+          setTimeout(function() {
+            el.style.transition = isBook ? 'opacity 0.46s ease' : 'opacity 0.36s ease';
+            el.style.opacity = '0';
+          }, isBook ? 960 : 760);
+          setTimeout(function() {
+            el.style.display = 'none';
+          }, isBook ? 1460 : 1180);
+          return;
         }
         if (el.classList && el.classList.contains('card-opening-container')) {
           el.classList.add('o');
@@ -470,7 +489,7 @@ export function prepareCineLovePreviewHtml(html: string, templateSlug: string, s
       if (window.location.search.indexOf('autoscroll=1') === -1) {
         playAudioSafe();
       }
-      setTimeout(startAutoScroll, 1100);
+      setTimeout(startAutoScroll, hasBookCover ? 1520 : 1100);
     }
 
     if (openingEls.length > 0 || inlineEnvelopes.length > 0) {
@@ -520,7 +539,7 @@ export function prepareCineLovePreviewHtml(html: string, templateSlug: string, s
       }
     }
 
-    // Lắng nghe lệnh từ Editor cha (ChungDoiEditor)
+    // Lắng nghe lệnh từ Editor cha (CineLoveEditor)
     window.addEventListener('message', function(e) {
       if (!e || !e.data) return;
       if (e.data.type === 'START_MOTION_DEMO') {
@@ -542,6 +561,8 @@ export function prepareCineLovePreviewHtml(html: string, templateSlug: string, s
 })();
 </script>`
 
-  const repairs = `<script>(${installArchivedInteractions.toString()})(document);(${applyC42Presentation.toString()})(document,${JSON.stringify(templateSlug)});(${applyTemplateLayoutCorrections.toString()})(document,${JSON.stringify(templateSlug)});(${installBespokeEntryCover.toString()})(document,${JSON.stringify(templateSlug)});(function(){var replay=${replayOpeningHero.toString()};function run(){if(!document.querySelector('[data-cl-animation-bound]'))replay(document);}document.addEventListener('cl:cover-open',run);if(!document.querySelector('.slr-root,.photobooth-opening,.opening-envelope-splash,.envelope-container,.animated-envelope-component,.card-opening-container,.canvas-sliding-door,.ip-opening-container,.animated-image-overlay,[data-cl-entry-cover]')){document.addEventListener('pointerdown',run,{once:true});function key(event){if(event.key==='Enter'||event.key===' '){run();document.removeEventListener('keydown',key);}}document.addEventListener('keydown',key);}})();</script>`
-  return html.replace('</body>', `${fontStyles}${sourceImageData}${enhancer}${repairs}</body>`)
+  const v5 = getWeddingCoverV5(templateSlug)
+  const coverScript = v5 ? `<script>(${installWeddingCoverV5.toString()})(document,${JSON.stringify(v5)});</script>` : ''
+  const repairs = `<script>(${installArchivedInteractions.toString()})(document);(${applyC42Presentation.toString()})(document,${JSON.stringify(templateSlug)});(${applyTemplateLayoutCorrections.toString()})(document,${JSON.stringify(templateSlug)});${v5 ? '' : `(${installBespokeEntryCover.toString()})(document,${JSON.stringify(templateSlug)});`}(function(){var replay=${replayOpeningHero.toString()};function run(){if(!document.querySelector('[data-cl-animation-bound]'))replay(document);}document.addEventListener('cl:cover-open',run);if(!document.querySelector('.slr-root,.photobooth-opening,.opening-envelope-splash,.envelope-container,.animated-envelope-component,.card-opening-container,.canvas-sliding-door,.ip-opening-container,.animated-image-overlay,[data-cl-entry-cover]')){document.addEventListener('pointerdown',run,{once:true});function key(event){if(event.key==='Enter'||event.key===' '){run();document.removeEventListener('keydown',key);}}document.addEventListener('keydown',key);}})();</script>`
+  return html.replace('</body>', `${fontStyles}${sourceImageData}${coverScript}${enhancer}${repairs}</body>`)
 }

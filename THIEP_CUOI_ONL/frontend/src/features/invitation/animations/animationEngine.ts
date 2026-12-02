@@ -19,6 +19,7 @@ const FULLSCREEN_COVER_SELECTOR =
   '.slr-root, .ip-opening-container, .photobooth-opening, .opening-envelope-splash, .card-opening-overlay, .card-opening-container, .canvas-sliding-door, .canvas-sliding-door--overlay, .animated-image-overlay, .animated-background, .animated-image-container';
 
 function hasClosedFullscreenCover(doc: Document): boolean {
+  if (doc.documentElement.hasAttribute('data-v5-pending')) return true;
   if (doc.documentElement.dataset.clCoverOpen === 'true') return false;
   const win = doc.defaultView;
   const overlays = doc.querySelectorAll<HTMLElement>(FULLSCREEN_COVER_SELECTOR);
@@ -562,6 +563,8 @@ export function applyPerTemplateAnimations(
   };
   const replayHeroMotion = () => {
     if (disposed || isEditorMode || media.matches) return;
+    if (['CL96', 'CL77'].includes(doc.documentElement.dataset.v5SingleEntry || '') ||
+      doc.querySelector('[data-v5-design="album-leaf"], [data-v5-design="signature"]')) return;
     replayOpeningHero(doc);
     // Their shared hero replay is deliberately subtle and fully opaque.
     // Do not also run the generic fade/slide on the same content surfaces.

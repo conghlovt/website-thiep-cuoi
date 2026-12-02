@@ -1,13 +1,13 @@
 /**
  * Automated Baseline Benchmark Runner
  * Agent Khối 3 - QA Automation & Test Engineer
- * Chạy quét toàn bộ 277 templates x 8 viewports x 6 stress datasets
+ * Chạy quét toàn bộ 188 templates x 8 viewports x 6 stress datasets
  */
 
 const fs = require('fs');
 const path = require('path');
 const { TEST_DATASETS, VIEWPORTS } = require('./test-datasets');
-const { parseCineLoveDOM, parseChungDoiDOM, simulateTextWrap, estimateTextWidth } = require('./layout-geometry-engine');
+const { parseCineLoveDOM, simulateTextWrap } = require('./layout-geometry-engine');
 const { runAllAssertions } = require('./layout-assertions');
 
 const BASE_DIR = path.resolve('d:/developer/Website/THIEP_CUOI_ONL');
@@ -114,83 +114,6 @@ function evaluateCineLoveTemplate(template, htmlContent, datasets, viewports) {
 }
 
 /**
- * Đánh giá một template ChungDoi
- */
-function evaluateChungDoiTemplate(template, htmlContent, datasets, viewports) {
-  const parsed = parseChungDoiDOM(htmlContent);
-  const results = [];
-
-  for (const [dsKey, dataset] of Object.entries(datasets)) {
-    for (const vp of viewports) {
-      const isMobile = vp.category === 'mobile';
-      const containerWidth = isMobile ? Math.min(vp.width - 32, 600) : Math.min(vp.width - 64, 768);
-      const colWidth = (containerWidth - 24) / 2; // Khổ cho 2 cột bố mẹ / chú rể - cô dâu
-
-      const violations = [];
-
-      // 1. Kiểm tra tràn ngang cho tên và địa chỉ
-      const groomW = estimateTextWidth(dataset.groomFullName || 'Nam', 28, 'sans-serif');
-      const brideW = estimateTextWidth(dataset.brideFullName || 'Nữ', 28, 'sans-serif');
-      const addressW = estimateTextWidth(dataset.address || '', 15, 'sans-serif');
-
-      if (groomW > containerWidth) {
-        violations.push({
-          assertion: 'NO_HORIZONTAL_OVERFLOW',
-          message: `Tên chú rể dài vượt khổ container trên mobile (${Math.round(groomW)}px > ${containerWidth}px)`,
-          severity: 'MAJOR'
-        });
-      }
-
-      // 2. Kiểm tra đè cột / bẻ từ cột bố mẹ (Family 2 columns)
-      const fatherGroomW = estimateTextWidth(`Thân phụ: ${dataset.groomFather || ''}`, 15, 'sans-serif');
-      if (fatherGroomW > colWidth) {
-        const wrap = simulateTextWrap(`Thân phụ: ${dataset.groomFather || ''}`, colWidth, 15, 'sans-serif');
-        if (wrap.orphanWord) {
-          violations.push({
-            assertion: 'NAME_ORPHAN_WORD_BREAK',
-            message: `Tên phụ mẫu nhà trai bị rớt từ cụt trong cột hẹp: "${wrap.lines[wrap.lines.length - 1]}"`,
-            severity: 'WARNING'
-          });
-        }
-      }
-
-      // 3. Lệch hàng giữa 2 cột Nhà trai và Nhà gái
-      const gfWrap = simulateTextWrap(`Thân phụ: ${dataset.groomFather || ''}\nThân mẫu: ${dataset.groomMother || ''}`, colWidth, 15, 'sans-serif');
-      const bfWrap = simulateTextWrap(`Thân phụ: ${dataset.brideFather || ''}\nThân mẫu: ${dataset.brideMother || ''}`, colWidth, 15, 'sans-serif');
-      if (Math.abs(gfWrap.height - bfWrap.height) > 20) {
-        violations.push({
-          assertion: 'FAMILY_ROW_MISALIGNMENT',
-          message: `Lệch hàng chiều cao 2 cột Nhà trai & Nhà gái (${Math.abs(gfWrap.height - bfWrap.height)}px)`,
-          severity: 'WARNING'
-        });
-      }
-
-      results.push({
-        templateId: template.id,
-        templateName: template.name,
-        source: 'CHUNGDOI',
-        dataset: dsKey,
-        viewport: vp.width,
-        viewportName: vp.name,
-        viewportCategory: vp.category,
-        totalBoxes: 12,
-        violationsCount: violations.length,
-        breakdown: {
-          horizontalOverflowCount: violations.filter(v => v.assertion === 'NO_HORIZONTAL_OVERFLOW').length,
-          textOverlapCount: 0,
-          ampersandSeparationCount: 0,
-          familyAlignmentCount: violations.filter(v => v.assertion === 'FAMILY_ROW_MISALIGNMENT').length,
-          wordBreakCount: violations.filter(v => v.assertion === 'NAME_ORPHAN_WORD_BREAK').length
-        },
-        sampleViolations: violations
-      });
-    }
-  }
-
-  return results;
-}
-
-/**
  * Hàm thực thi Benchmark Baseline toàn bộ hệ thống
  */
 async function runBaselineBenchmark() {
@@ -199,7 +122,7 @@ async function runBaselineBenchmark() {
   console.log('================================================================');
 
   const catalog = JSON.parse(fs.readFileSync(CATALOG_PATH, 'utf8'));
-  console.log(`Đã nạp Catalog: ${catalog.length} templates (CineLove: ${catalog.filter(t => t.source === 'CINELOVE').length}, ChungDoi: ${catalog.filter(t => t.source === 'CHUNGDOI').length})`);
+  console.log(`Đã nạp Catalog: ${catalog.length} templates (CineLove: ${catalog.filter(t => t.source === 'CINELOVE').length})`);
   console.log(`Cấu hình kiểm thử: ${VIEWPORTS.length} viewports x ${Object.keys(TEST_DATASETS).length} datasets = ${VIEWPORTS.length * Object.keys(TEST_DATASETS).length} kịch bản mỗi template`);
   console.log(`Tổng số lượt test dự kiến: ${catalog.length * VIEWPORTS.length * Object.keys(TEST_DATASETS).length} test combinations\n`);
 
@@ -226,7 +149,7 @@ async function runBaselineBenchmark() {
     if (tpl.source === 'CINELOVE') {
       templateResults = evaluateCineLoveTemplate(tpl, html, TEST_DATASETS, VIEWPORTS);
     } else {
-      templateResults = evaluateChungDoiTemplate(tpl, html, TEST_DATASETS, VIEWPORTS);
+      continue;
     }
 
     allResults.push(...templateResults);
@@ -295,15 +218,11 @@ async function runBaselineBenchmark() {
     };
   }
 
-  // Phân tích theo Nguồn (CineLove vs ChungDoi)
+  // Phân tích theo Nguồn
   const bySource = {
     CINELOVE: {
       templateCount: catalog.filter(t => t.source === 'CINELOVE').length,
       totalViolations: allResults.filter(r => r.source === 'CINELOVE').reduce((sum, r) => sum + r.violationsCount, 0)
-    },
-    CHUNGDOI: {
-      templateCount: catalog.filter(t => t.source === 'CHUNGDOI').length,
-      totalViolations: allResults.filter(r => r.source === 'CHUNGDOI').reduce((sum, r) => sum + r.violationsCount, 0)
     }
   };
 
@@ -359,7 +278,7 @@ async function runBaselineBenchmark() {
  */
 function generateMarkdownSummary(report) {
   return `# BÁO CÁO BENCHMARK BASELINE KIỂM THỬ TỰ ĐỘNG BỐ CỤC & RESPONSIVE
-**Hệ Thống Thiệp Cưới Online (CineLove & Chung Đôi)**
+**Hệ Thống Thiệp Cưới Online (CineLove)**
 **Đơn vị thực hiện**: Agent Khối 3 - QA Automation & Test Engineer  
 **Thời gian hoàn thành**: ${report.meta.timestamp}  
 **Thời gian xử lý**: ${report.meta.durationSeconds} giây  
@@ -370,7 +289,7 @@ function generateMarkdownSummary(report) {
 
 | Chỉ số | Số lượng đo được | Tỷ lệ (%) | Nhận định kỹ thuật |
 | :--- | :--- | :--- | :--- |
-| **Tổng số Template quét** | **${report.meta.totalTemplates}** (188 CineLove, 89 Chung Đôi) | 100% | Toàn diện 100% catalog hiện có |
+| **Tổng số Template quét** | **${report.meta.totalTemplates}** (188 CineLove) | 100% | Toàn diện 100% catalog hiện có |
 | **Số Viewport thử nghiệm** | **8 Viewports** (320px -> 1440px) | 100% | Phủ từ Mobile cũ đến Desktop Full HD |
 | **Số bộ dữ liệu Stress Test** | **6 Scenarios** (Ngắn, Chuẩn, Dài, Địa chỉ, Lời mời, Rỗng) | 100% | Bao quát các góc cạnh dữ liệu thực tế |
 | **Tổng số lượt kiểm tra** | **${report.meta.totalEvaluations.toLocaleString()}** combinations | - | Đảm bảo tính xác thực thống kê cao |
@@ -416,12 +335,11 @@ ${Object.entries(report.breakdownByDataset).map(([key, d]) => `| **${key}** | ${
 
 ---
 
-## 5. SO SÁNH GIỮA 2 NỀN TẢNG (CINELOVE vs CHUNG ĐÔI)
+## 5. THỐNG KÊ THEO NỀN TẢNG CINELOVE
 
 | Nền tảng | Số Template | Tổng số lỗi | TB lỗi / Template | Bản chất kiến trúc Layout |
 | :--- | :--- | :--- | :--- | :--- |
 | **CineLove** | **${report.breakdownBySource.CINELOVE.templateCount}** | **${report.breakdownBySource.CINELOVE.totalViolations.toLocaleString()}** | **${Math.round(report.breakdownBySource.CINELOVE.totalViolations / report.breakdownBySource.CINELOVE.templateCount)}** | **Canvas Absolute Coordinates (500px)**: Dễ va chạm khi text dài thay đổi chiều cao |
-| **Chung Đôi** | **${report.breakdownBySource.CHUNGDOI.templateCount}** | **${report.breakdownBySource.CHUNGDOI.totalViolations.toLocaleString()}** | **${Math.round(report.breakdownBySource.CHUNGDOI.totalViolations / report.breakdownBySource.CHUNGDOI.templateCount)}** | **Responsive Flex/Grid (Tailwind)**: Kháng va chạm tốt, chủ yếu lỗi rớt từ trên 320px |
 
 ---
 

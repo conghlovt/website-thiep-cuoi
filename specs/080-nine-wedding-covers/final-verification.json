@@ -1,0 +1,41 @@
+{
+  "renders": {
+    "mobile": {
+      "count": 9,
+      "failures": []
+    },
+    "narrow": {
+      "count": 9,
+      "failures": []
+    },
+    "desktop": {
+      "count": 9,
+      "failures": []
+    }
+  },
+  "sourceUnchanged": true,
+  "interactions": 18,
+  "demo": 9,
+  "links": [
+    {
+      "path": "/reports/folio-nine/index.html",
+      "status": 200,
+      "type": "text/html;charset=utf-8"
+    },
+    {
+      "path": "/reports/folio-nine/covers-overview.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "/reports/folio-nine/long-names-overview.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "path": "/reports/folio-nine/opening-frames.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    }
+  ]
+}

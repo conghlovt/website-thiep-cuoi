@@ -1,5 +1,5 @@
-import { Suspense, lazy, useEffect, useState } from 'react';
-import { BrowserRouter, Navigate, Route, Routes, useLocation, useNavigate } from 'react-router-dom';
+import { Suspense, lazy, useEffect, useState, type ReactNode } from 'react';
+import { BrowserRouter, Navigate, Route, Routes, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { Footer } from '../../components/layout/Footer';
 import { Header } from '../../components/layout/Header';
 import { HomePage } from '../../pages/HomePage';
@@ -55,6 +55,19 @@ function RouteLoadingFallback() {
   );
 }
 
+function CatalogTemplateRoute({ children }: { children: ReactNode }) {
+  const { slug, templateId } = useParams<{ slug?: string; templateId?: string }>();
+  const location = useLocation();
+  const raw = (slug || templateId || new URLSearchParams(location.search).get('template') || '').trim().toLowerCase();
+  if (!raw) return children;
+  const normalized = raw.replace(/^(?:c|cl-?)0*(\d+)$/, (_, number: string) => `thiep-cuoi-${Number(number)}`);
+  const exists = WEDDING_TEMPLATES.some(template =>
+    [template.id, template.slug, template.originalSlug, template.code, template.rawCode, template.referenceCode]
+      .some(value => value?.toLowerCase() === raw || value?.toLowerCase() === normalized),
+  );
+  return exists ? children : <Navigate to="/mau-thiep/cinelove" replace />;
+}
+
 function AppContent() {
   const navigate = useNavigate();
   const [previewTemplate, setPreviewTemplate] = useState<WeddingTemplate | null>(null);
@@ -106,9 +119,11 @@ function AppContent() {
         <Route
           path="/editor-template/:templateId"
           element={
-            <Suspense fallback={<RouteLoadingFallback />}>
-              <CineLoveEditorPage />
-            </Suspense>
+            <CatalogTemplateRoute>
+              <Suspense fallback={<RouteLoadingFallback />}>
+                <CineLoveEditorPage />
+              </Suspense>
+            </CatalogTemplateRoute>
           }
         />
         <Route
@@ -128,25 +143,31 @@ function AppContent() {
         <Route
           path="/template/:slug/preview"
           element={
-            <Suspense fallback={<RouteLoadingFallback />}>
-              <TemplateFeedPreviewPage />
-            </Suspense>
+            <CatalogTemplateRoute>
+              <Suspense fallback={<RouteLoadingFallback />}>
+                <TemplateFeedPreviewPage />
+              </Suspense>
+            </CatalogTemplateRoute>
           }
         />
         <Route
           path="/preview/:slug"
           element={
-            <Suspense fallback={<RouteLoadingFallback />}>
-              <TemplateFeedPreviewPage />
-            </Suspense>
+            <CatalogTemplateRoute>
+              <Suspense fallback={<RouteLoadingFallback />}>
+                <TemplateFeedPreviewPage />
+              </Suspense>
+            </CatalogTemplateRoute>
           }
         />
         <Route
           path="/preview"
           element={
-            <Suspense fallback={<RouteLoadingFallback />}>
-              <TemplateFeedPreviewPage />
-            </Suspense>
+            <CatalogTemplateRoute>
+              <Suspense fallback={<RouteLoadingFallback />}>
+                <TemplateFeedPreviewPage />
+              </Suspense>
+            </CatalogTemplateRoute>
           }
         />
 

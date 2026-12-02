@@ -39,10 +39,6 @@ export function TemplateCard({
   const startPreview = () => {
     if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) setPreviewActive(true);
   };
-  const isLuxuryModel =
-    template.id === 'cd-song-hy-do' ||
-    template.originalSlug === 'song-hy-do' ||
-    template.code === 'M001';
 
   const likes =
     template.likesCount ||
@@ -69,7 +65,7 @@ export function TemplateCard({
       <div className="relative w-full [aspect-ratio:1000/1470] overflow-hidden rounded-[14px] bg-gray-100 shadow-[0_4px_16px_rgba(0,0,0,0.07)] transition-all duration-300 ease-out hover:-translate-y-2 hover:shadow-[0_16px_36px_rgba(0,0,0,0.14)]">
         {/* Ảnh thiệp dài tự cuộn mượt mà khi hover */}
         <img
-          src={template.source === 'CHUNGDOI' ? template.listingUrl || template.thumbnailUrl : template.thumbnailUrl}
+          src={template.thumbnailUrl}
           alt={`Mẫu thiệp cưới online ${template.name}`}
           loading="lazy"
           decoding="async"
@@ -82,7 +78,7 @@ export function TemplateCard({
           }}
           className="absolute inset-0 h-full w-full object-cover object-top transition-[object-position] duration-[10s] ease-linear motion-safe:group-hover:object-bottom motion-safe:group-focus-within:object-bottom"
         />
-        {previewActive && template.source === 'CINELOVE' && <TemplateCardLivePreview key={template.id} template={template} />}
+        {previewActive && <TemplateCardLivePreview key={template.id} template={template} />}
 
         {/* Badges góc trên: Trái (VIP / Free / Mã số), Phải (Lượt thích & xem) */}
         <div className="pointer-events-none absolute inset-x-2.5 top-2.5 z-10 flex items-start justify-between gap-1">
@@ -92,12 +88,7 @@ export function TemplateCard({
               className="rounded-full bg-slate-900/90 px-2 py-1 text-[11px] font-bold tracking-wide text-white shadow-sm">
               {template.referenceCode}
             </span>}
-            {isLuxuryModel ? (
-              <span className="inline-flex items-center gap-1 rounded-full bg-gradient-to-r from-amber-500 via-rose-500 to-red-600 px-2 py-0.5 text-[10px] font-bold text-white shadow-xs backdrop-blur-xs">
-                <Sparkles className="h-2.5 w-2.5 fill-current" />
-                VIP Hot
-              </span>
-            ) : template.tier === 'FREE' ? (
+            {template.tier === 'FREE' ? (
               <span className="rounded-full bg-emerald-600/90 px-2 py-0.5 text-[10px] font-semibold text-white shadow-xs backdrop-blur-xs">
                 Miễn phí
               </span>
@@ -111,7 +102,7 @@ export function TemplateCard({
               </span>
             ) : null}
 
-            {template.isNew && !isLuxuryModel && (
+            {template.isNew && (
               <span className="rounded-full bg-[#e54153] px-2 py-0.5 text-[10px] font-semibold text-white shadow-xs">
                 Mới
               </span>

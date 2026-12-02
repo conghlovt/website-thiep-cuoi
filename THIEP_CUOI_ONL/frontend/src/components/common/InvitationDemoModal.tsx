@@ -46,7 +46,6 @@ function getCleanShortDesc(desc: string, name: string): string {
   clean = clean.replace(new RegExp('^' + name.replace(/[-]/g, '[- ]*') + '\\s*[:-]?\\s*', 'i'), '');
   clean = clean.replace(/[.\s]*Tạo miễn phí.*$/i, '').trim();
   clean = clean.replace(/[.\s]*dùng thử.*$/i, '').trim();
-  clean = clean.replace(/[.\s]*trên Chung Đôi.*$/i, '').trim();
   if (clean.length > 0) {
     clean = clean.charAt(0).toUpperCase() + clean.slice(1);
   }
@@ -59,7 +58,7 @@ export function InvitationDemoModal({
   onClose,
   onSelectTemplate,
 }: InvitationDemoModalProps) {
-  // 'INFO' = Popup chi tiết thiệp chuẩn Chung Đôi
+  // 'INFO' = Popup chi tiết mẫu thiệp
   // 'DEMO' = Trải nghiệm xem trước chuẩn CineLove Feed Layout (?layout=feed)
   const [viewStep, setViewStep] = useState<'INFO' | 'DEMO'>(initialPlayMotionDemo ? 'DEMO' : 'INFO');
   const [motionDemoTrigger, setMotionDemoTrigger] = useState(Boolean(initialPlayMotionDemo));
@@ -113,7 +112,7 @@ export function InvitationDemoModal({
     .filter((tag) => !classificationSet.has(tag.toLowerCase()))
     .slice(0, 3);
 
-  // VIEW 1: POPUP CHI TIẾT MẪU THIỆP CHUẨN 100% CHUNG ĐÔI
+  // VIEW 1: POPUP CHI TIẾT MẪU THIỆP
   return (
     <div
       className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-3 sm:p-5 backdrop-blur-[2px]"

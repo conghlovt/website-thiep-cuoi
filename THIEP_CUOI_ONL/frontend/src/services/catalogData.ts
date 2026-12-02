@@ -134,6 +134,7 @@ export const OPENING_EFFECT_TYPE_OPTIONS: readonly {
   value: Exclude<TemplateOpeningEffectType, 'ALL' | 'NONE'>;
   label: string;
 }[] = [
+  { value: 'BOOK', label: 'Mở cuốn sách' },
   { value: 'ENVELOPE', label: 'Phong bì mở thiệp' },
   { value: 'PHOTO_FRAME', label: 'Thiệp mở khung ảnh' },
   { value: 'SLIDING_DOOR', label: 'Cửa trượt mở thiệp' },
@@ -206,192 +207,60 @@ function mapColorLabel(colorTag: string): string {
   return COLOR_LABEL_MAP.get(colorTag as Exclude<TemplateColorCategory, 'ALL'>) || 'Trắng & Bạc Tinh Khiết';
 }
 
-const LISTING_FILE_MAP: Record<string, string> = {
-  applique_lace_white: 'applique_lace_white.4c8cc4dc.webp',
-  baroque_blue: 'baroque_blue.cb7be43a.webp',
-  baroque_gold: 'baroque_gold.b694b292.webp',
-  baroque_v2_darkblue: 'baroque_v2_darkblue.71a96c98.webp',
-  baroque_v2_darkgreen: 'baroque_v2_darkgreen.d32942f1.webp',
-  baroque_v2_darkred: 'baroque_v2_darkred.fb78df9c.webp',
-  boho_floral_brown: 'boho_floral_brown.68efdf4d.webp',
-  boho_floral_green: 'boho_floral_green.ad64d9e9.webp',
-  boho_floral_pink: 'boho_floral_pink.964362f5.webp',
-  brocade_flower_red: 'brocade_flower_red.a19becd2.webp',
-  calla_lily_white: 'calla_lily_white.c3051d1d.webp',
-  chateau_blue: 'chateau_blue.cc9f22c8.webp',
-  chateau_green: 'chateau_green.5073169e.webp',
-  cherry_blossom_pink: 'cherry_blossom_pink.23b01e1b.webp',
-  chibi_red: 'chibi_red.9b0b4a62.webp',
-  co_ba_red: 'co_ba_red.98b8cfdb.webp',
-  crystal_floral_blue: 'crystal_floral_blue.b8d1c0ae.webp',
-  crystal_floral_green: 'crystal_floral_green.064b60f2.webp',
-  crystal_floral_red: 'crystal_floral_red.11abb2b8.webp',
-  double_dragon_blue: 'double_dragon_blue.e006cece.webp',
-  double_dragon_green: 'double_dragon_green.4f7b14c5.webp',
-  double_dragon_red: 'double_dragon_red.e3dd75ad.webp',
-  double_phoenix_green: 'double_phoenix_green.815225f7.webp',
-  double_phoenix_red: 'double_phoenix_red.3bfb98ec.webp',
-  dragon_phoenix_black: 'dragon_phoenix_black.a90341bb.webp',
-  dragon_phoenix_blue: 'dragon_phoenix_blue.bfd4ff1e.webp',
-  dragon_phoenix_green: 'dragon_phoenix_green.93d16f47.webp',
-  dragon_phoenix_red: 'dragon_phoenix_red.ed0480da.webp',
-  dragon_phoenix_v2_red: 'dragon_phoenix_v2_red.d2e68638.webp',
-  dragon_phoenix_v3_red: 'dragon_phoenix_v3_red.e041b5dd.webp',
-  dragon_phoenix_v4_red: 'dragon_phoenix_v4_red.8ddb5b57.webp',
-  dried_flower_v2_green: 'dried_flower_v2_green.039f496a.webp',
-  elegant_leaf_green: 'elegant_leaf_green.14803fcc.webp',
-  floral_fiesta_yellow: 'floral_fiesta_yellow.e3233b00.webp',
-  florence_brown: 'florence_brown.7cd12fe1.webp',
-  folk_floral_blue: 'folk_floral_blue.81a68336.webp',
-  glass_garden_blue: 'glass_garden_blue.9057696b.webp',
-  glass_garden_green: 'glass_garden_green.aacdf716.webp',
-  glass_garden_light_green: 'glass_garden_light_green.2327a824.webp',
-  glass_garden_pink: 'glass_garden_pink.e2c3377f.webp',
-  hoa_dai_pink: 'hoa_dai_pink.f01c83b5.webp',
-  hoa_kho_orange: 'hoa_kho_orange.11f1f15d.webp',
-  hoa_kho_v2_blue: 'hoa_kho_v2_blue.31ceefdf.webp',
-  hoa_tinh_red: 'hoa_tinh_red.bff9dbe6.webp',
-  jasmine_white: 'jasmine_white.16e1ed7f.webp',
-  lien_hoa_pink: 'lien_hoa_pink.da895261.webp',
-  lien_hoa_v2_green: 'lien_hoa_v2_green.19afaa39.webp',
-  mahal_gold: 'mahal_gold.408faa19.webp',
-  mandap_darkred: 'mandap_darkred.8a8e81b1.webp',
-  marble_yellow: 'marble_yellow.e8c15e5a.webp',
-  minimalism_brown: 'minimalism_brown.4ee237c0.webp',
-  minimalism_darkblue: 'minimalism_darkblue.4cb70355.webp',
-  minimalism_darkbrown: 'minimalism_darkbrown.06e3bfff.webp',
-  minimalism_darkred: 'minimalism_darkred.d60d4ed8.webp',
-  minimalism_green: 'minimalism_green.18f0f6fd.webp',
-  minimalism_purple: 'minimalism_purple.a9c64410.webp',
-  minimalism_red: 'minimalism_red.d31b2e39.webp',
-  nhat_binh_red: 'nhat_binh_red.793a8042.webp',
-  nomad_brown: 'nomad_brown.0f6ddd16.webp',
-  porcelain_blue: 'porcelain_blue.789dab94.webp',
-  porcelain_brown: 'porcelain_brown.955ff19b.webp',
-  porcelain_red: 'porcelain_red.9647d2d8.webp',
-  porcelain_v2_green: 'porcelain_v2_green.8cf460ee.webp',
-  porcelain_v2_pink: 'porcelain_v2_pink.914f3930.webp',
-  porcelain_v2_red: 'porcelain_v2_red.2b54d65a.webp',
-  qasr_blue: 'qasr_blue.4f227638.webp',
-  qasr_gold: 'qasr_gold.75608644.webp',
-  qasr_green: 'qasr_green.fe139df0.webp',
-  riviera_blue: 'riviera_blue.8a5c2b0c.webp',
-  royal_blue: 'royal_blue.6c67d365.webp',
-  royal_green: 'royal_green.c9f27e5a.webp',
-  royal_red: 'royal_red.fa9bcdab.webp',
-  royal_v2_green: 'royal_v2_green.9e2ded33.webp',
-  royal_v2_purple: 'royal_v2_purple.17611c9c.webp',
-  santorini_blue: 'santorini_blue.1122236a.webp',
-  san_miguel_yellow: 'san_miguel_yellow.22977001.webp',
-  saraya_gold: 'saraya_gold.bf6d3091.webp',
-  silk_flora_brown: 'silk_flora_brown.9f083309.webp',
-  silk_ribbon_darkred: 'silk_ribbon_darkred.5ee948b0.webp',
-  silk_ribbon_green: 'silk_ribbon_green.0e99b42a.webp',
-  silk_ribbon_pink: 'silk_ribbon_pink.db790df6.webp',
-  song_hac_red: 'song_hac_red.6bba531a.webp',
-  song_hy_green: 'song_hy_green.7f0d10fa.webp',
-  song_hy_red: 'song_hy_red.197afce7.webp',
-  song_hy_v2_red: 'song_hy_v2_red.b7d86a91.webp',
-  spring_garden_blue: 'spring_garden_blue.b33d50b9.webp',
-  spring_garden_green: 'spring_garden_green.3734bfda.webp',
-  spring_garden_red: 'spring_garden_red.5d0604e5.webp',
-  sunflower: 'sunflower.6a3cb26b.webp',
-};
-
 const rawItems = rawCatalogJson as RawCatalogItem[];
 const catalogImages: Record<string, string> = catalogImageUrls;
 
-const mappedTemplates: WeddingTemplate[] = rawItems.map((item, idx) => {
-  const { styleCategory, styleLabel } = mapStyleCategory(item.style);
-  const colorLabel = mapColorLabel(item.colorTag);
-  const sampleCouple = SAMPLE_COUPLES[idx % SAMPLE_COUPLES.length];
+export const WEDDING_TEMPLATES: WeddingTemplate[] = rawItems
+  .filter((item) => item.source === 'CINELOVE')
+  .map((item, idx) => {
+    const { styleCategory, styleLabel } = mapStyleCategory(item.style);
+    const colorLabel = mapColorLabel(item.colorTag);
+    const sampleCouple = SAMPLE_COUPLES[idx % SAMPLE_COUPLES.length];
+    const normalizedCode = item.code.replace(/^CL-/i, 'M') || `M${String(idx + 1).padStart(3, '0')}`;
 
-  // Tìm ảnh dọc dài (listing) nếu có để cuộn mượt trong Popup Modal
-  const baseAssetKey = item.thumbnailUrl.split('/').pop()?.split('.')[0] ?? '';
-  const listingFilename = LISTING_FILE_MAP[baseAssetKey];
-  const listingUrl = listingFilename
-    ? `/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/listing/${listingFilename}`
-    : item.thumbnailUrl;
+    return {
+      id: item.id,
+      code: normalizedCode,
+      rawCode: item.code,
+      referenceCode: (cineLoveReferences as Record<string, string>)[item.id],
+      slug: item.slug,
+      originalSlug: item.originalSlug,
+      name: item.name,
+      description: item.description,
+      source: item.source,
+      eventType: item.eventType,
+      eventSubType: item.eventSubType,
+      eventSubTypeLabel: item.eventSubTypeLabel,
+      genreLabel: item.genreLabel,
+      styleCategory,
+      styleLabel,
+      subStyle: item.subStyle,
+      subStyleLabel: item.subStyleLabel,
+      colorTag: item.colorTag,
+      colorCode: item.primaryColor,
+      colorLabel,
+      accentColor: item.accentColor,
+      tier: item.tier,
+      tierLabel: item.tierLabel,
+      thumbnailUrl: catalogImages[item.thumbnailUrl] || item.thumbnailUrl,
+      showcaseUrl: catalogImages[item.showcaseUrl] || item.showcaseUrl,
+      demoUrl: item.demoUrl,
+      detailUrl: item.detailUrl,
+      tags: item.tags,
+      isNew: idx < 36,
+      isFeatured: item.isFeatured || idx < 12,
+      isBilingual: idx % 2 === 0,
+      usageCount: item.usesCount,
+      viewsCount: item.viewsCount,
+      likesCount: item.likesCount,
+      hasEnvelopeEffect: item.hasEnvelope,
+      openingEffectType: item.openingEffectType,
+      openingEffectLabel: item.openingEffectLabel || undefined,
+      sampleCouple,
+    };
+  });
 
-  return {
-    id: item.id,
-    code: item.code.replace(/^CD-/i, 'M').replace(/^CL-/i, 'M'),
-    rawCode: item.code,
-    referenceCode: (cineLoveReferences as Record<string, string>)[item.id],
-    slug: item.slug,
-    originalSlug: item.originalSlug,
-    name: item.name,
-    description: item.description,
-    source: item.source,
-    eventType: item.eventType,
-    eventSubType: item.eventSubType,
-    eventSubTypeLabel: item.eventSubTypeLabel,
-    genreLabel: item.genreLabel,
-    styleCategory,
-    styleLabel,
-    subStyle: item.subStyle,
-    subStyleLabel: item.subStyleLabel,
-    colorTag: item.colorTag,
-    colorCode: item.primaryColor,
-    colorLabel,
-    accentColor: item.accentColor,
-    tier: item.tier,
-    tierLabel: item.tierLabel,
-    thumbnailUrl: catalogImages[item.thumbnailUrl] || item.thumbnailUrl,
-    listingUrl,
-    showcaseUrl: catalogImages[item.showcaseUrl] || item.showcaseUrl,
-    demoUrl: item.demoUrl,
-    detailUrl: item.detailUrl,
-    tags: item.tags,
-    isNew: idx < 36,
-    isFeatured: item.isFeatured || idx < 12,
-    isBilingual: item.source === 'CHUNGDOI' || idx % 2 === 0,
-    usageCount: item.usesCount,
-    viewsCount: item.viewsCount,
-    likesCount: item.likesCount,
-    hasEnvelopeEffect: item.hasEnvelope,
-    openingEffectType: item.openingEffectType,
-    openingEffectLabel: item.openingEffectLabel || undefined,
-    sampleCouple,
-  };
-});
-
-// Gộp chung 89 mẫu Chung Đôi và 188 mẫu CineLove thành 1 kho thống nhất 277 mẫu (đan xen hài hòa)
-const groupA = mappedTemplates.filter((t) => t.source === 'CHUNGDOI');
-const groupB = mappedTemplates.filter((t) => t.source === 'CINELOVE');
-
-// Đưa mẫu thiệp thật theo mẫu thiết kế (Song Hỷ - Đỏ) lên vị trí đầu tiên của kho mẫu (#M001)
-const songHyDoIdx = groupA.findIndex(
-  (t) => t.id === 'cd-song-hy-do' || t.originalSlug === 'song-hy-do'
-);
-if (songHyDoIdx > 0) {
-  const [songHyDo] = groupA.splice(songHyDoIdx, 1);
-  songHyDo.isFeatured = true;
-  groupA.unshift(songHyDo);
-}
-const mergedUnifiedTemplates: WeddingTemplate[] = [];
-let idxA = 0;
-let idxB = 0;
-while (idxA < groupA.length || idxB < groupB.length) {
-  if (idxA < groupA.length) {
-    mergedUnifiedTemplates.push(groupA[idxA++]);
-  }
-  if (idxB < groupB.length) {
-    mergedUnifiedTemplates.push(groupB[idxB++]);
-  }
-  if (idxB < groupB.length) {
-    mergedUnifiedTemplates.push(groupB[idxB++]);
-  }
-}
-
-export const WEDDING_TEMPLATES: WeddingTemplate[] = mergedUnifiedTemplates.map((tpl, index) => ({
-  ...tpl,
-  code: tpl.code || `M${String(index + 1).padStart(3, '0')}`,
-}));
-
-// Source collections share the same stable records used by saved invitation lookup.
-export const CINELOVE_TEMPLATES = WEDDING_TEMPLATES.filter(template => template.source === 'CINELOVE');
-export const CHUNGDOI_TEMPLATES = WEDDING_TEMPLATES.filter(template => template.source === 'CHUNGDOI');
+export const CINELOVE_TEMPLATES = WEDDING_TEMPLATES;
 
 export const PRICING_PLANS: PricingPlan[] = [
   {
@@ -404,7 +273,7 @@ export const PRICING_PLANS: PricingPlan[] = [
     maxPhotos: 10,
     maxInvitations: 1,
     maxViews: 300,
-    templateAccess: 'Tất cả mẫu Miễn phí trong kho 277 mẫu',
+    templateAccess: 'Tất cả mẫu Miễn phí trong kho 188 mẫu',
     isPopular: false,
     features: [
       'Trình thiết kế thiệp trực quan, dễ dùng trên điện thoại',
@@ -439,13 +308,13 @@ export const PRICING_PLANS: PricingPlan[] = [
     code: 'PREMIUM',
     name: 'Premium',
     badge: 'Cao cấp & Toàn diện',
-    subtitle: 'Giải pháp đặc biệt với toàn bộ 277+ mẫu độc quyền và cá nhân hóa tên từng vị khách mời.',
+    subtitle: 'Giải pháp đặc biệt với toàn bộ 188+ mẫu độc quyền và cá nhân hóa tên từng vị khách mời.',
     priceVnd: 299000,
     storageDuration: '5 năm',
     maxPhotos: 100,
     maxInvitations: 5,
     maxViews: 50000,
-    templateAccess: 'Mở khóa TẤT CẢ 277+ mẫu thiết kế độc quyền',
+    templateAccess: 'Mở khóa TẤT CẢ 188+ mẫu thiết kế độc quyền',
     isPopular: false,
     features: [
       'Bao gồm toàn bộ tính năng gói Basic',
@@ -488,11 +357,11 @@ export const PRICING_COMPARISON_ROWS: PricingFeatureComparisonRow[] = [
     premiumValue: '50.000 lượt',
   },
   {
-    featureName: 'Kho mẫu thiệp được sử dụng (277+ mẫu Chung Đôi & CineLove)',
+    featureName: 'Kho mẫu thiệp được sử dụng (188+ mẫu CineLove)',
     category: 'DESIGN',
     freeValue: 'Mẫu Miễn phí',
     basicValue: 'Miễn phí + Basic',
-    premiumValue: 'Toàn bộ 277+ mẫu',
+    premiumValue: 'Toàn bộ 188+ mẫu',
   },
   {
     featureName: 'Đổi mẫu thiệp không mất thông tin đã nhập',
@@ -549,42 +418,42 @@ export const CUSTOMER_REVIEWS: CustomerReview[] = [
   {
     id: 'rev-1',
     customerName: 'Hương Phạm',
-    coupleNames: 'Hương Phạm (Trích đánh giá từ kho mẫu Chung Đôi)',
+    coupleNames: 'Hương Phạm (Khách hàng CineLove)',
     source: 'Google',
     dateLabel: 'Đã xác thực',
     content:
       'Thực sự rất vui vì trải nghiệm làm thiệp tại đây. Không chỉ có kho mẫu đẹp, thanh lịch mà dịch vụ chăm sóc khách hàng là điểm cộng lớn nhất. Đổi mẫu thử thoải mái mà không phải gõ lại thông tin.',
-    templateUsed: 'Minimalism - Đỏ Đậm',
+    templateUsed: 'Thiệp cưới hồng pastel Marry me',
   },
   {
     id: 'rev-2',
     customerName: 'Lê Đức Trung',
-    coupleNames: 'Lê Đức Trung (Trích đánh giá từ kho mẫu Chung Đôi)',
+    coupleNames: 'Lê Đức Trung (Khách hàng CineLove)',
     source: 'Google',
     dateLabel: 'Đã xác thực',
     content:
       'Tính năng mỗi khách một link riêng hiện sẵn tên trên phong bì cực kỳ lịch sự. Các bác lớn tuổi mở từ Zalo ai cũng khen thiệp chạy mượt, chữ rõ và có sẵn chỉ đường Google Maps.',
-    templateUsed: 'Song Hỷ V2 - Đỏ',
+    templateUsed: 'Thiệp cưới phong bì kem hoa cúc',
   },
   {
     id: 'rev-3',
     customerName: 'Vũ Duyên',
-    coupleNames: 'Vũ Duyên (Trích đánh giá từ kho mẫu Chung Đôi)',
+    coupleNames: 'Vũ Duyên (Khách hàng CineLove)',
     source: 'Facebook',
     dateLabel: 'Đã xác thực',
     content:
       'Nhờ bảng thống kê RSVP báo rõ ai đi, đi mấy người, có cần xe đưa đón hay ăn chay không mà hai vợ chồng mình chốt số bàn tiệc nhẹ tênh, không bị dư cỗ như đám cưới truyền thống.',
-    templateUsed: 'Tơ Duyên - Hồng',
+    templateUsed: 'Thiệp cưới hoa hồng đỏ Our Love Story',
   },
   {
     id: 'rev-4',
     customerName: 'Lý Hoàng Gia Thư',
-    coupleNames: 'Lý Hoàng Gia Thư (Trích đánh giá từ kho mẫu Chung Đôi)',
+    coupleNames: 'Lý Hoàng Gia Thư (Khách hàng CineLove)',
     source: 'Facebook',
     dateLabel: 'Đã xác thực',
     content:
       'Gia đình chồng mình ở nước ngoài nên tính năng thiệp cưới song ngữ hiển thị song song cứu nguy cho tụi mình rất nhiều. Giao diện cực kỳ sang trọng và tinh tế!',
-    templateUsed: 'Baroque V2 - Vàng',
+    templateUsed: 'Thiệp cưới vòm trắng đỏ đô',
   },
 ];
 
@@ -595,7 +464,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     title: 'Hướng dẫn tạo thiệp cưới online đầu tiên chỉ trong 5 phút',
     category: 'Bắt đầu nhanh',
     readTimeMinutes: 3,
-    summary: 'Quy trình 4 bước từ lúc chọn mẫu thiệp trong kho 277 mẫu đến khi xuất bản đường dẫn riêng.',
+    summary: 'Quy trình 4 bước từ lúc chọn mẫu thiệp trong kho 188 mẫu đến khi xuất bản đường dẫn riêng.',
     steps: [
       'Truy cập Thư viện Mẫu thiệp và bấm "Xem demo" để trải nghiệm hiệu ứng mở phong bì, cửa trượt hoặc photobooth ngay trên điện thoại.',
       'Bấm "Tạo thiệp", nhập tên Cô dâu - Chú rể, thông tin phụ huynh hai bên và giờ tổ chức lễ cưới / tiệc cưới.',
@@ -607,13 +476,13 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
   {
     id: 'guide-2',
     slug: 'doi-mau-thiep-khong-mat-du-lieu',
-    title: 'Cách đổi mẫu thiết kế tự do giữa 277 mẫu mà không cần nhập lại thông tin',
+    title: 'Cách đổi mẫu thiết kế tự do giữa 188 mẫu mà không cần nhập lại thông tin',
     category: 'Chỉnh sửa & Đa phương tiện',
     readTimeMinutes: 2,
     summary: 'Toàn bộ thông tin cô dâu chú rể, ngày giờ, địa điểm và album ảnh được bảo toàn 100% khi bạn thử giao diện mới.',
     steps: [
       'Trong Trình chỉnh sửa thiệp, chọn mục "Đổi mẫu thiết kế" trên thanh công cụ.',
-      'Chọn bất kỳ mẫu nào trong thư viện 277 mẫu thiệp bạn muốn thử.',
+      'Chọn bất kỳ mẫu nào trong thư viện 188 mẫu thiệp bạn muốn thử.',
       'Hệ thống tự động ánh xạ tên, ngày cưới, lịch trình và album ảnh sang bố cục mới ngay lập tức.',
       'Đường dẫn (link) bạn đã gửi cho khách mời trước đó vẫn giữ nguyên và tự động cập nhật giao diện mới nhất.',
     ],
@@ -679,7 +548,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     category: 'GENERAL',
     question: 'Tôi có thể chỉnh sửa thông tin hoặc đổi mẫu sau khi đã xuất bản và gửi link cho khách không?',
     answer:
-      'Hoàn toàn được. Bạn có thể sửa giờ đón khách, thay ảnh cưới hoặc thậm chí đổi sang bất kỳ mẫu nào trong 277+ mẫu thiết kế bất cứ lúc nào. Đường dẫn (URL) đã gửi cho khách mời không thay đổi và khách sẽ luôn thấy phiên bản mới nhất.',
+      'Hoàn toàn được. Bạn có thể sửa giờ đón khách, thay ảnh cưới hoặc thậm chí đổi sang bất kỳ mẫu nào trong 188+ mẫu thiết kế bất cứ lúc nào. Đường dẫn (URL) đã gửi cho khách mời không thay đổi và khách sẽ luôn thấy phiên bản mới nhất.',
   },
   {
     id: 'faq-3',

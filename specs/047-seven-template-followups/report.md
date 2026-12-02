@@ -1,4 +1,4 @@
-﻿# Verification report — 2026-11-23
+# Verification report — 2026-11-23
 
 Implementation verified for CL090, CL147, CL137, CL152, CL153, CL162 and CL188 (`thiep-valentine-1`). Cleanup is pending an automatic policy restriction.
 
@@ -30,3 +30,7 @@ Automatic approval review rejected the native PowerShell Remove-Item cleanup com
 - D:\developer\Website\.tmp-b47-qa
 - D:\developer\Website\.tmp-batch36\b47-baseline
 - D:\developer\Website\.tmp-batch36\b47-final
+
+## CL090 compact calendar follow-up
+
+The weekday order is now CN, T2, T3, T4, T5, T6, T7. November 2026 has no leading empty cells: dates 1?7 share the first row and the heart on November 28 remains in the Saturday column. Reapplying presentation is idempotent; the editor calendar updater respects Sunday-first offsets when switching months. The latest four embedded/standalone cases at 390x844 and 1280x800 passed weekday, date-row, heart-column and bounding-rectangle assertions. Calendar screenshots inspected directly. Targeted oxlint and tsc -b passed; production build passed. Prior temporary-directory cleanup restriction still applies.

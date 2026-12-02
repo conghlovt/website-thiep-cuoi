@@ -96,7 +96,7 @@ def main():
     local_faces = [
         {'family': 'Lora', 'url': '/legacy/cinelove/_external/assets.cinelove.me/assets/video-templates/fonts/lora/1d37d1e34c77be80f011.ttf', 'weight': '400', 'style': 'normal'},
         {'family': 'Lora', 'url': '/legacy/cinelove/_external/assets.cinelove.me/assets/video-templates/fonts/lora/26243fda8cd938cc2734.ttf', 'weight': '400', 'style': 'italic'},
-        {'family': 'Playfair Display', 'url': '/legacy/chungdoi/chungdoi.com/fonts/PlayfairDisplay-Variable.ttf', 'weight': '400 900', 'style': 'normal'},
+        {'family': 'Playfair Display', 'url': '/legacy/cinelove/fonts/PlayfairDisplay-Variable.ttf', 'weight': '400 900', 'style': 'normal'},
     ]
     faces.extend(face for face in local_faces if (PUBLIC / face['url'].lstrip('/')).is_file())
     for alias, source_family in [('Scarlet Bradley.regular', 'scarlet-bradley.regular'),

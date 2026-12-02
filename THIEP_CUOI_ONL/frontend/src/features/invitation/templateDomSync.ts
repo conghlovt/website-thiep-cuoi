@@ -1,5 +1,5 @@
 /**
- * Template Helper Functions (Chung Đôi & CineLove)
+ * Template Helper Functions (CineLove)
  * Hỗ trợ làm sạch watermark, mở phong bì mượt mà và chạy video chuyển động tự động.
  * Đã loại bỏ hoàn toàn cơ chế can thiệp DOM / inline edit để đảm bảo 100% không bị lỗi trắng màn hình.
  */
@@ -71,7 +71,7 @@ export function stripCineLoveTextNodes(doc: Document): void {
 }
 
 /**
- * Ẩn toàn bộ watermark, thanh header/footer ngoài lề của trang gốc chungdoi.com / cinelove
+ * Ẩn toàn bộ watermark, thanh header/footer ngoài lề của trang gốc CineLove
  */
 export function cleanTemplateWatermarks(doc: Document) {
   if (!doc || !doc.body) return;
@@ -94,10 +94,12 @@ export function cleanTemplateWatermarks(doc: Document) {
       [data-video-hide="true"],
       a[href*="m.me/"],
       [aria-label*="Messenger"],
+      .fixed.bottom-40.right-4,
+      .fixed.bottom-24.right-6,
       .fixed.bottom-20.right-4,
       .fixed.bottom-6.right-6,
       .fixed.bottom-4.right-4,
-      a[href*="chungdoi.com"],
+      [data-rht-toaster],
       a[href*="cinelove"],
       div[class*="homeFooter"],
       div[class*="siteNav"],
@@ -175,7 +177,7 @@ export function cleanTemplateWatermarks(doc: Document) {
         height: 100% !important;
         overflow: hidden !important;
       }
-      /* Với các template cuộn theo trang (Chung Đôi, Luxury, v.v.), luôn cho phép cuộn trơn tru */
+      /* Với các template cuộn theo trang (Luxury, v.v.), luôn cho phép cuộn trơn tru */
       html:not(:has([data-autoscroll-root])),
       body:not(:has([data-autoscroll-root])) {
         min-height: 100% !important;
@@ -326,7 +328,7 @@ export function cleanTemplateWatermarks(doc: Document) {
         filter: none !important;
       }
 
-      /* 4. Chung Đôi & Các mẫu cuộn theo trang (Chỉ áp dụng translateY cho các thẻ không phải data-node-id) */
+      /* 4. Các mẫu cuộn theo trang (Chỉ áp dụng translateY cho các thẻ không phải data-node-id) */
       .cl-scroll-reveal-item:not([data-node-id]) {
         opacity: 0;
         transform: translateY(24px);
@@ -552,36 +554,15 @@ export function applyCineLoveResponsiveScaling(doc: Document): void {
 }
 
 /**
- * Mở phong bì và kích hoạt lớp thiệp chính bên trong cho cả 2 hệ thống mẫu (Chung Đôi & CineLove)
+ * Mở phong bì và kích hoạt lớp thiệp chính bên trong cho hệ thống mẫu CineLove
  */
 export function triggerOpenEnvelope(doc: Document, callbacks?: any) {
   if (!doc) return;
   callbacks?.onEnvelopeToggle?.(true);
   const alreadyOpen = doc.documentElement.dataset.clCoverOpen === 'true';
 
-  // 1. Đối với mẫu Chung Đôi
-  const cdEnv = doc.querySelector<HTMLElement>('[data-landing-screenshot-id="invite-envelope"]');
-  if (cdEnv && !alreadyOpen) {
-    cdEnv.setAttribute('data-cd-envelope-open', 'true');
-    cdEnv.style.transition = 'transform 0.65s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.5s ease';
-    cdEnv.style.transform = 'translateY(-100%)';
-    cdEnv.style.opacity = '0';
-    cdEnv.style.pointerEvents = 'none';
-    setTimeout(() => {
-      if (cdEnv.getAttribute('data-cd-envelope-open') === 'true') {
-        cdEnv.style.display = 'none';
-      }
-    }, 600);
-  }
-
-  // 2. Đối với mẫu CineLove (hỗ trợ cả 5 kiểu mở thiệp)
-  // 2A. Classic Envelope (.envelope-container)
   if (!alreadyOpen) {
     setSourceOpening(doc, true);
-  }
-
-  // 3. Kích hoạt lớp thiệp chính bên trong (loại bỏ display: none mặc định)
-  if (!alreadyOpen) {
     const mainCards = doc.querySelectorAll<HTMLElement>(
       '[data-video-preload="true"], .demo-page > div, main, [data-testid="song-hy-red-template"], #root-page-container'
     );
@@ -615,18 +596,6 @@ export function triggerOpenEnvelope(doc: Document, callbacks?: any) {
  */
 export function restoreEnvelope(doc: Document) {
   if (!doc) return;
-
-  // 1. Mẫu Chung Đôi
-  const cdEnv = doc.querySelector<HTMLElement>('[data-landing-screenshot-id="invite-envelope"]');
-  if (cdEnv) {
-    cdEnv.removeAttribute('data-cd-envelope-open');
-    cdEnv.style.display = '';
-    cdEnv.style.transform = '';
-    cdEnv.style.opacity = '';
-    cdEnv.style.pointerEvents = '';
-  }
-
-  // 2. Mẫu CineLove
   setSourceOpening(doc, false);
 }
 
@@ -695,12 +664,12 @@ export function bindOpeningAndAutoScroll(
   onOpenAndScroll: () => void
 ): () => void {
   if (!doc) return () => {};
-
+  if (doc.querySelector('[data-v5-cover]')) {
+    doc.addEventListener('cl:cover-open', onOpenAndScroll);
+    return () => doc.removeEventListener('cl:cover-open', onOpenAndScroll);
+  }
   const triggerSelectors = [
     CINELOVE_OPENING_TRIGGERS,
-    // Chung Đôi triggers
-    '[data-landing-screenshot-id="invite-envelope"]',
-    '[data-cd-envelope="true"]',
     '.envelope-cover-container',
     '.envelope-wrapper',
     '.envelope',
@@ -759,7 +728,7 @@ export function bindOpeningAndAutoScroll(
     }
 
     // 3. Nếu phong bì đang đóng (.envelope-container.close tồn tại), bất kỳ click nào ở khu vực nửa trên (hero) đều kích hoạt mở thiệp & tự động cuộn
-    const closedEnv = doc.querySelector<HTMLElement>('.envelope-container.close, [data-landing-screenshot-id="invite-envelope"]:not([data-cd-envelope-open="true"])');
+    const closedEnv = doc.querySelector<HTMLElement>('.envelope-container.close');
     if (closedEnv) {
       const rect = target.getBoundingClientRect();
       if (rect.top < 850) {
@@ -771,7 +740,7 @@ export function bindOpeningAndAutoScroll(
   doc.addEventListener('click', captureHandler, true);
   doc.addEventListener('pointerup', captureHandler, true);
 
-  // MutationObserver giám sát khi các class mở thiệp được thêm vào bởi script nội bộ của template
+  // MutationObserver giám sát khi các class mở thiệp được thêm vào
   const mutationObs = new (doc.defaultView?.MutationObserver || MutationObserver)((mutations) => {
     for (const m of mutations) {
       if (m.type === 'attributes' && m.attributeName === 'class') {
@@ -790,7 +759,7 @@ export function bindOpeningAndAutoScroll(
 
   if (doc.body) {
     try {
-      mutationObs.observe(doc.body, { attributes: true, subtree: true, attributeFilter: ['class'] });
+      mutationObs.observe(doc.body, { attributes: true, childList: true, subtree: true, attributeFilter: ['class'] });
     } catch {}
   }
 

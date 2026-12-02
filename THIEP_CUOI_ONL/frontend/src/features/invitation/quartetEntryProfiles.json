@@ -1,0 +1,393 @@
+{
+  "thiep-cuoi-122": {
+    "code": "CL122",
+    "title": "Thiệp mời cưới",
+    "size": [
+      1200,
+      1600
+    ],
+    "photo_file": "photo.webp",
+    "photo_box_px": [
+      140,
+      80,
+      920,
+      960
+    ],
+    "paper_background": "paper.svg",
+    "frame_layer": "blank.svg",
+    "decoration": "overlay.svg",
+    "button_layer": "blank.svg",
+    "text_layers": [
+      {
+        "key": "bride",
+        "text": "Hà Nhi",
+        "box": [
+          160,
+          960,
+          880,
+          105
+        ],
+        "size": 108,
+        "color": "#FFF4E4",
+        "font": "serif"
+      },
+      {
+        "key": "ampersand",
+        "text": "&",
+        "box": [
+          540,
+          1075,
+          120,
+          65
+        ],
+        "size": 62,
+        "color": "#E6BA95",
+        "font": "italic"
+      },
+      {
+        "key": "groom",
+        "text": "Mạnh Đạt",
+        "box": [
+          120,
+          1145,
+          960,
+          105
+        ],
+        "size": 108,
+        "color": "#FFF4E4",
+        "font": "serif"
+      },
+      {
+        "key": "date",
+        "text": "28/12/2026",
+        "box": [
+          180,
+          1290,
+          840,
+          80
+        ],
+        "size": 62,
+        "color": "#FFF4E4",
+        "font": "serif"
+      },
+      {
+        "key": "button",
+        "text": "Mở thiệp",
+        "box": [
+          350,
+          1460,
+          500,
+          100
+        ],
+        "size": 62,
+        "color": "#81202B",
+        "font": "sans"
+      }
+    ],
+    "photoNodes": [
+      "Oy_R2zGDMv"
+    ],
+    "photo_clean_url": "/legacy/cinelove/inpainted/3c528ae8fb03906fe6900dec.webp",
+    "effect": "fold",
+    "nameNodes": [
+      "93EhaxtEoT",
+      "HWmLmBLBvi"
+    ],
+    "dateNode": "EQgwgU6iyE",
+    "backdrop": "#D9D0C5",
+    "accent": "#AB1828",
+    "gestureHint": "",
+    "brideFirst": true,
+    "photoPosition": "center top",
+    "buttonBackground": "#FFF5E8",
+    "buttonBorder": "0 solid transparent",
+    "buttonShadow": "none",
+    "editorialCover": true,
+    "separateAmpersand": true,
+    "datePrefix": "",
+    "coverDesign": "signature",
+    "catalogOpeningLabel": "Mở nếp phong thư",
+    "signatureOpening": "print-composition",
+    "coverComposition": "quartet-122",
+    "printOpening": {
+      "kind": "panels",
+      "split": "diagonal",
+      "count": 2,
+      "distance": 130,
+      "angle": 8
+    },
+    "recipientPanel": true
+  },
+  "thiep-cuoi-129": {
+    "code": "CL129",
+    "title": "Thiệp mời cưới",
+    "size": [
+      1200,
+      1600
+    ],
+    "photo_file": "photo.webp",
+    "photo_box_px": [
+      95,
+      620,
+      700,
+      650
+    ],
+    "paper_background": "paper.svg",
+    "frame_layer": "blank.svg",
+    "decoration": "overlay.svg",
+    "button_layer": "blank.svg",
+    "text_layers": [
+      {
+        "key": "groom",
+        "text": "Hồng Đăng",
+        "box": [
+          90,
+          75,
+          720,
+          150
+        ],
+        "size": 122,
+        "color": "#67542F",
+        "font": "serif"
+      },
+      {
+        "key": "ampersand",
+        "text": "&",
+        "box": [
+          90,
+          260,
+          120,
+          80
+        ],
+        "size": 80,
+        "color": "#67542F",
+        "font": "italic"
+      },
+      {
+        "key": "bride",
+        "text": "Thu Nhi",
+        "box": [
+          90,
+          365,
+          720,
+          145
+        ],
+        "size": 143,
+        "color": "#67542F",
+        "font": "serif"
+      },
+      {
+        "key": "title",
+        "text": "Thiệp\nmời\ncưới",
+        "box": [
+          940,
+          180,
+          210,
+          650
+        ],
+        "size": 68,
+        "color": "#67542F",
+        "font": "serif"
+      },
+      {
+        "key": "date",
+        "text": "20/05/2050",
+        "box": [
+          90,
+          1360,
+          720,
+          95
+        ],
+        "size": 65,
+        "color": "#67542F",
+        "font": "serif"
+      },
+      {
+        "key": "button",
+        "text": "Mở thiệp",
+        "box": [
+          950,
+          1200,
+          200,
+          270
+        ],
+        "size": 62,
+        "color": "#FFFAEE",
+        "font": "sans"
+      }
+    ],
+    "photoNodes": [
+      "TdHcO04nPH"
+    ],
+    "photo_clean_url": "/legacy/cinelove/inpainted/a377ea61e46dbe025a80e52c.webp",
+    "effect": "fold",
+    "nameNodes": [
+      "Avop19BUse"
+    ],
+    "dateNode": "L_F5R-Ky_y",
+    "backdrop": "#DDD5BF",
+    "accent": "#67542F",
+    "gestureHint": "",
+    "brideFirst": false,
+    "photoPosition": "center top",
+    "buttonBackground": "#685634",
+    "buttonBorder": "0 solid transparent",
+    "buttonShadow": "none",
+    "editorialCover": true,
+    "separateAmpersand": true,
+    "datePrefix": "",
+    "coverDesign": "signature",
+    "catalogOpeningLabel": "Tách cuống vé cưới",
+    "signatureOpening": "print-composition",
+    "coverComposition": "quartet-129",
+    "printOpening": {
+      "kind": "panels",
+      "split": "x",
+      "count": 2,
+      "distance": 135,
+      "angle": 5,
+      "splitAt": 75
+    },
+    "recipientPanel": true
+  },
+  "thiep-cuoi-153": {
+    "code": "CL153",
+    "title": "Thiệp mời cưới",
+    "size": [
+      1200,
+      1600
+    ],
+    "photo_file": "photo.webp",
+    "photo_box_px": [
+      455,
+      90,
+      665,
+      990
+    ],
+    "paper_background": "paper.svg",
+    "frame_layer": "blank.svg",
+    "decoration": "overlay.svg",
+    "button_layer": "blank.svg",
+    "text_layers": [
+      {
+        "key": "groom",
+        "text": "Trang Tuấn",
+        "box": [
+          110,
+          155,
+          405,
+          270
+        ],
+        "size": 130,
+        "color": "#B0172B",
+        "font": "serif"
+      },
+      {
+        "key": "ampersand",
+        "text": "&",
+        "box": [
+          260,
+          430,
+          110,
+          80
+        ],
+        "size": 75,
+        "color": "#9C7154",
+        "font": "italic"
+      },
+      {
+        "key": "bride",
+        "text": "Hải Ly",
+        "box": [
+          110,
+          540,
+          405,
+          120
+        ],
+        "size": 112,
+        "color": "#B0172B",
+        "font": "serif"
+      },
+      {
+        "key": "title",
+        "text": "Thiệp mời\ncưới",
+        "box": [
+          740,
+          1150,
+          380,
+          130
+        ],
+        "size": 57,
+        "color": "#B0172B",
+        "font": "italic"
+      },
+      {
+        "key": "date",
+        "text": "29/12/2025",
+        "box": [
+          725,
+          1280,
+          410,
+          85
+        ],
+        "size": 65,
+        "color": "#B0172B",
+        "font": "serif"
+      },
+      {
+        "key": "button",
+        "text": "Mở thiệp",
+        "box": [
+          740,
+          1460,
+          380,
+          100
+        ],
+        "size": 62,
+        "color": "#FFF9EE",
+        "font": "sans"
+      }
+    ],
+    "photoNodes": [
+      "MgdsGE1sRj"
+    ],
+    "photo_clean_url": "/legacy/cinelove/inpainted/31913845331dacefe2f89ef6.webp",
+    "effect": "fold",
+    "nameNodes": [
+      "-_r306EMNc",
+      "Ho15mLhjJH"
+    ],
+    "dateNode": "WasT3iVjkw",
+    "backdrop": "#D9CEC4",
+    "accent": "#B0172B",
+    "gestureHint": "",
+    "brideFirst": false,
+    "photoPosition": "center top",
+    "buttonBackground": "#AA2634",
+    "buttonBorder": "0 solid transparent",
+    "buttonShadow": "none",
+    "editorialCover": true,
+    "separateAmpersand": true,
+    "datePrefix": "",
+    "coverDesign": "signature",
+    "catalogOpeningLabel": "Hạ bộ ảnh cưới",
+    "signatureOpening": "print-composition",
+    "coverComposition": "quartet-153",
+    "printOpening": {
+      "kind": "sheet",
+      "origin": "50% 100%",
+      "transform": "translateY(135%) rotate(7deg)"
+    },
+    "secondaryPhoto": {
+      "url": "/legacy/cinelove/inpainted/f58857baa8318aea7d553d66.webp",
+      "box": [
+        85,
+        800,
+        550,
+        680
+      ],
+      "position": "center 25%"
+    },
+    "recipientPanel": true
+  }
+}

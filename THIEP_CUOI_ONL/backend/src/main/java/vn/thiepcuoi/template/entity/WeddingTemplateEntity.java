@@ -81,7 +81,7 @@ public class WeddingTemplateEntity {
             this.id = UUID.randomUUID();
         }
         if (this.source == null) {
-            this.source = "CHUNGDOI";
+            this.source = "CINELOVE";
         }
         if (this.eventType == null) {
             this.eventType = "WEDDING";

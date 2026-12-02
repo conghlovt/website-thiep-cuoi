@@ -68,7 +68,7 @@ async function main() {
           if ((overrides[item[field]] || item[field]) !== images.resolveCleanTemplateImageUrl(item[field])) throw Error('Catalog image changed: '+item.id);
           imageChecks++;
         }
-        for (const source of ['ALL','CINELOVE','CHUNGDOI'])
+        for (const source of ['ALL','CINELOVE'])
         for (const tier of ['ALL','FREE','PREMIUM'])
         for (const keyword of ['', 'c42', 'CineLove', '  đỏ  ', 'song', 'missing-template'])
         for (const sortBy of ['DEFAULT','POPULAR','VIEWS','NEWEST','NAME']) {
@@ -84,7 +84,7 @@ async function main() {
           if (ids(await service.fetchTemplates({source,tier,keyword,sortBy})) !== ids(expected)) throw Error('Async mismatch');
           filterChecks++;
         }
-        if (ids(all) !== initialOrder || all.length !==277) throw Error('Global catalog mutated');
+        if (ids(all) !== initialOrder || all.length !== 188) throw Error('Global catalog mutated');
         return {imageChecks,filterChecks,catalogCount:all.length};
       })()`);
       assert.equal(await evaluate(`document.querySelectorAll('[role="article"]').length`), 24);

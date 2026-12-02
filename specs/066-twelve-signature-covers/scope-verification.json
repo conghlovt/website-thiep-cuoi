@@ -1,0 +1,41 @@
+{
+  "originalConfigsUnchanged": true,
+  "catalogs": [
+    {
+      "file": "THIEP_CUOI_ONL/frontend/src/services/fullTemplateCatalog.json",
+      "changedRows": [
+        "thiep-cuoi-46",
+        "thiep-cuoi-38",
+        "thiep-cuoi-36",
+        "thiep-cuoi-57",
+        "thiep-cuoi-11",
+        "thiep-cuoi-4",
+        "thiep-cuoi-14",
+        "thiep-cuoi-31",
+        "thiep-cuoi-18",
+        "thiep-cuoi-37",
+        "thiep-cuoi-32",
+        "thiep-cuoi-33"
+      ],
+      "otherRowsUnchanged": true
+    },
+    {
+      "file": "THIEP_CUOI_ONL/backend/src/main/resources/data/fullTemplateCatalog.json",
+      "changedRows": [
+        "thiep-cuoi-46",
+        "thiep-cuoi-38",
+        "thiep-cuoi-36",
+        "thiep-cuoi-57",
+        "thiep-cuoi-11",
+        "thiep-cuoi-4",
+        "thiep-cuoi-14",
+        "thiep-cuoi-31",
+        "thiep-cuoi-18",
+        "thiep-cuoi-37",
+        "thiep-cuoi-32",
+        "thiep-cuoi-33"
+      ],
+      "otherRowsUnchanged": true
+    }
+  ]
+}

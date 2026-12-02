@@ -1,0 +1,42 @@
+{
+  "thiep-cuoi-17": {
+    "code":"CL17","title":"Ngày chung đôi","size":[1800,2400],
+    "photo_file":"blank.svg","photo_box_px":[100,330,1600,1100],
+    "paper_background":"blank.svg","frame_layer":"style-matched.svg","decoration":"blank.svg","button_layer":"blank.svg",
+    "text_layers":[
+      {"key":"title","text":"LỄ THÀNH HÔN","box":[180,175,1440,110],"size":84,"font":"serif","color":"#F4E3BD"},
+      {"key":"motif","text":"囍","box":[550,400,700,430],"size":390,"font":"cjk","color":"#E9CC8D"},
+      {"key":"bride","text":"Tên cô dâu","box":[130,990,1540,160],"size":135,"font":"serif","color":"#FFF0C9"},
+      {"key":"groom","text":"& Tên chú rể","box":[130,1170,1540,160],"size":135,"font":"serif","color":"#FFF0C9"},
+      {"key":"date","text":"Ngày cưới: dd/mm/yyyy","box":[180,1440,1440,100],"size":76,"font":"serif","color":"#FFF0C9"},
+      {"key":"invitation","text":"Trân trọng kính mời","box":[180,1720,1440,90],"size":74,"font":"italic","color":"#FFF0C9"},
+      {"key":"guest","text":"Quý khách","box":[130,1830,1540,125],"size":88,"font":"italic","color":"#FFF0C9"},
+      {"key":"button","text":"Mở thiệp  ›","box":[460,2120,880,150],"size":74,"font":"serif","color":"#FFF0C9"}
+    ],
+    "photoNodes":["Ya0ENNkvvS"],"photo_clean_url":"/legacy/cinelove/inpainted/479938edd84346b8fe7cdc85.webp",
+    "effect":"doors","nameNodes":["VTayffheaa","UgjgRfDNxM"],"dateNode":"ijOmVIimrq",
+    "backdrop":"#2E1017","accent":"#D2B78A","gestureHint":"Chạm để mở thiệp · hoặc vuốt sang",
+    "brideFirst":true,"photoPosition":"center 44%","hidePhoto":true,
+    "buttonBackground":"#E9D4A5","buttonBorder":"0 solid transparent","buttonShadow":"none"
+  },
+  "thiep-cuoi-84": {
+    "code":"CL84","title":"With you","size":[1800,2400],
+    "photo_file":"blank.svg","photo_box_px":[110,340,1580,1120],
+    "paper_background":"blank.svg","frame_layer":"style-matched.svg","decoration":"blank.svg","button_layer":"blank.svg",
+    "text_layers":[
+      {"key":"title","text":"THIỆP MỜI CƯỚI","box":[180,175,1440,110],"size":84,"font":"serif","color":"#92262D"},
+      {"key":"motif","text":"囍","box":[550,400,700,430],"size":390,"font":"cjk","color":"#A42028"},
+      {"key":"bride","text":"Tên cô dâu","box":[130,990,1540,160],"size":150,"font":"italic","color":"#76232D"},
+      {"key":"groom","text":"& Tên chú rể","box":[130,1170,1540,160],"size":150,"font":"italic","color":"#76232D"},
+      {"key":"date","text":"Ngày cưới: dd/mm/yyyy","box":[180,1440,1440,100],"size":76,"font":"serif","color":"#76232D"},
+      {"key":"invitation","text":"Trân trọng kính mời","box":[180,1720,1440,90],"size":74,"font":"italic","color":"#76232D"},
+      {"key":"guest","text":"Quý khách","box":[130,1830,1540,125],"size":88,"font":"italic","color":"#76232D"},
+      {"key":"button","text":"Mở thiệp  ›","box":[460,2120,880,150],"size":74,"font":"serif","color":"#76232D"}
+    ],
+    "photoNodes":["l2frhp133x"],"photo_clean_url":"/legacy/cinelove/inpainted/9c4e2726f7d7e558d874388b.webp",
+    "effect":"fold","nameNodes":["KEzmAdPUk6"],"dateNode":"TLZZpBD1NL",
+    "backdrop":"#E9E4DD","accent":"#862C36","gestureHint":"Chạm để mở thiệp · hoặc vuốt sang",
+    "brideFirst":true,"photoPosition":"center 25%","hidePhoto":true,
+    "buttonBackground":"#A42028","buttonBorder":"0 solid transparent","buttonShadow":"none"
+  }
+}

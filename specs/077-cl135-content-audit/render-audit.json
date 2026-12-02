@@ -1,0 +1,904 @@
+[
+  {
+    "width": 390,
+    "metrics": {
+      "scrollHeight": 2108,
+      "clientHeight": 844,
+      "tag": "DIV",
+      "className": "relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+      "rootCanvasHeight": 2107.53125
+    },
+    "frames": [
+      {
+        "file": "specs/077-cl135-content-audit/screenshots/content-390-0.png",
+        "scrollTop": 0,
+        "seen": [
+          "0Kk2vTG8tW",
+          "B21puDhKMD",
+          "FHpxSfksIH",
+          "I0aAZiDKJ9",
+          "ITHgvjKzvi",
+          "S2FemjGd5F",
+          "SZcIib0HyG",
+          "WDx9BtG-1k",
+          "s2AqnnEEuL"
+        ]
+      },
+      {
+        "file": "specs/077-cl135-content-audit/screenshots/content-390-1.png",
+        "scrollTop": 633,
+        "seen": [
+          "0Kk2vTG8tW",
+          "B21puDhKMD",
+          "FHpxSfksIH",
+          "I0aAZiDKJ9",
+          "ITHgvjKzvi",
+          "S2FemjGd5F",
+          "SZcIib0HyG",
+          "WDx9BtG-1k",
+          "s2AqnnEEuL",
+          "1yD59BgPSk",
+          "5Up3XfF1Wt",
+          "5xilWzU9pB",
+          "8AR4_t73ba",
+          "FFdf9RC4oO",
+          "I8N6eeDYpO",
+          "Q4IxNmbL8z",
+          "UfNK5_0w06",
+          "aZPBP5Ogch",
+          "c0Qq7POM1x",
+          "idQZXZP0iR",
+          "lHqxIpGM3A",
+          "pdUcohQvu3",
+          "pvNsqkf4ju",
+          "tmAuiLuHJN"
+        ]
+      },
+      {
+        "file": "specs/077-cl135-content-audit/screenshots/content-390-2.png",
+        "scrollTop": 1264,
+        "seen": [
+          "0Kk2vTG8tW",
+          "B21puDhKMD",
+          "FHpxSfksIH",
+          "I0aAZiDKJ9",
+          "ITHgvjKzvi",
+          "S2FemjGd5F",
+          "SZcIib0HyG",
+          "WDx9BtG-1k",
+          "s2AqnnEEuL",
+          "1yD59BgPSk",
+          "5Up3XfF1Wt",
+          "5xilWzU9pB",
+          "8AR4_t73ba",
+          "FFdf9RC4oO",
+          "I8N6eeDYpO",
+          "Q4IxNmbL8z",
+          "UfNK5_0w06",
+          "aZPBP5Ogch",
+          "c0Qq7POM1x",
+          "idQZXZP0iR",
+          "lHqxIpGM3A",
+          "pdUcohQvu3",
+          "pvNsqkf4ju",
+          "tmAuiLuHJN",
+          "6q1p4Qb1fQ",
+          "BNtV2ygFCc",
+          "M17Q_GM8uV",
+          "dTN72_e4-A",
+          "r-_ZA15ehL",
+          "sidCNXs6uY"
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "id": "0Kk2vTG8tW",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "1yD59BgPSk",
+        "type": "TextBox",
+        "sourceText": "11:30",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": "11:30"
+      },
+      {
+        "id": "5Up3XfF1Wt",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "5xilWzU9pB",
+        "type": "TextBox",
+        "sourceText": "Check-In",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": "Check-In"
+      },
+      {
+        "id": "6q1p4Qb1fQ",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "8AR4_t73ba",
+        "type": "TextBox",
+        "sourceText": "10:30",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": "10:30"
+      },
+      {
+        "id": "B21puDhKMD",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "BNtV2ygFCc",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "FFdf9RC4oO",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "FHpxSfksIH",
+        "type": "TextBox",
+        "sourceText": "2050.05.20",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": "2050.05.20"
+      },
+      {
+        "id": "I0aAZiDKJ9",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "I8N6eeDYpO",
+        "type": "TextBox",
+        "sourceText": "12:30",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": "12:30"
+      },
+      {
+        "id": "ITHgvjKzvi",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "M17Q_GM8uV",
+        "type": "PluginForm",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": "R.S.V.P.\nXác nhận tham dự\n\nVui lòng xác nhận tham dự để chúng mình chuẩn bị lễ cưới được thuận lợi và trọn vẹn nhất.\n\nGửi xác nhận"
+      },
+      {
+        "id": "Q4IxNmbL8z",
+        "type": "TextBox",
+        "sourceText": "Tiệc cưới",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": "Tiệc cưới"
+      },
+      {
+        "id": "ROOT",
+        "type": "AppContainer",
+        "sourceText": "",
+        "exists": false,
+        "seen": false,
+        "text": ""
+      },
+      {
+        "id": "S2FemjGd5F",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "SZcIib0HyG",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "UfNK5_0w06",
+        "type": "TextBox",
+        "sourceText": "2050.05.20",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": "2050.05.20"
+      },
+      {
+        "id": "WDx9BtG-1k",
+        "type": "TextBox",
+        "sourceText": "Tuấn Trần &amp; Nhật Hạ",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": "Tuấn Trần & Nhật Hạ"
+      },
+      {
+        "id": "aZPBP5Ogch",
+        "type": "TextBox",
+        "sourceText": "Khách sạn CineLove,<div>Tòa nhà A, Tầng 9, Sảnh tiệc Happiness</div>",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": "Khách sạn Grand Palace,\nTòa nhà A, Tầng 9, Sảnh tiệc Happiness"
+      },
+      {
+        "id": "c0Qq7POM1x",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "dTN72_e4-A",
+        "type": "UnifiedMap",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": "Khách sạn Grand Palace, Tòa nhà A, Tầng 9, Sảnh tiệc Happiness, 48 Lê Văn Lương, Hà Nội ↗"
+      },
+      {
+        "id": "idQZXZP0iR",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "lHqxIpGM3A",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "pdUcohQvu3",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "pvNsqkf4ju",
+        "type": "TextBox",
+        "sourceText": "Lễ cưới",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": "Lễ cưới"
+      },
+      {
+        "id": "r-_ZA15ehL",
+        "type": "TextBox",
+        "sourceText": "Những ai nhận được lời mời này là phần quan trọng nhất trong cuộc sống của chúng tôi.&nbsp;<div>Chúng tôi hy vọng sẽ được đón tiếp các bạn</div><div><span style=\"letter-spacing: 0px; background-color: transparent;\">trong ngày trọng đại này và</span></div><div><span style=\"letter-spacing: 0px; background-color: transparent;\">rất mong chờ sự hiện diện của các bạn.</span></div>",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": "Những ai nhận được lời mời này là phần quan trọng nhất trong cuộc sống của chúng tôi. \nChúng tôi hy vọng sẽ được đón tiếp các bạn\ntrong ngày trọng đại này và\nrất mong chờ sự hiện diện của các bạn."
+      },
+      {
+        "id": "s2AqnnEEuL",
+        "type": "TextBox",
+        "sourceText": "Chúng tôi hy vọng sẽ có vinh dự được mời bạn<div>chứng kiến ​​quyết định quan trọng nhất</div><div>trong cuộc đời chúng tôi.</div>",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": "Chúng tôi hy vọng sẽ có vinh dự được mời bạn\nchứng kiến ​​quyết định quan trọng nhất\ntrong cuộc đời chúng tôi."
+      },
+      {
+        "id": "sidCNXs6uY",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "tmAuiLuHJN",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      }
+    ],
+    "text": "Tuấn Trần & Nhật Hạ\n2050.05.20\nChúng tôi hy vọng sẽ có vinh dự được mời bạn\nchứng kiến ​​quyết định quan trọng nhất\ntrong cuộc đời chúng tôi.\n2050.05.20\nKhách sạn Grand Palace,\nTòa nhà A, Tầng 9, Sảnh tiệc Happiness\n10:30\nCheck-In\n11:30\nLễ cưới\n12:30\nTiệc cưới\nNhững ai nhận được lời mời này là phần quan trọng nhất trong cuộc sống của chúng tôi. \nChúng tôi hy vọng sẽ được đón tiếp các bạn\ntrong ngày trọng đại này và\nrất mong chờ sự hiện diện của các bạn.\nKhách sạn Grand Palace, Tòa nhà A, Tầng 9, Sảnh tiệc Happiness, 48 Lê Văn Lương, Hà Nội ↗\nR.S.V.P.\nXác nhận tham dự\n\nVui lòng xác nhận tham dự để chúng mình chuẩn bị lễ cưới được thuận lợi và trọn vẹn nhất.\n\nGửi xác nhận\nChỉnh sửa mẫu này\n↺ Xem lại bìa",
+    "links": [
+      {
+        "text": "Khách sạn Grand Palace, Tòa nhà A, Tầng 9, Sảnh tiệc Happiness, 48 Lê Văn Lương, Hà Nội ↗",
+        "href": "https://www.google.com/maps/search/?api=1&query=Kh%C3%A1ch%20s%E1%BA%A1n%20Grand%20Palace%2C%20T%C3%B2a%20nh%C3%A0%20A%2C%20T%E1%BA%A7ng%209%2C%20S%E1%BA%A3nh%20ti%E1%BB%87c%20Happiness%2C%2048%20L%C3%AA%20V%C4%83n%20L%C6%B0%C6%A1ng%2C%20H%C3%A0%20N%E1%BB%99i"
+      },
+      {
+        "text": "CineLove",
+        "href": "http://127.0.0.1:5173/legacy/cinelove/cinelove.me/index.html"
+      }
+    ],
+    "buttons": [
+      {
+        "text": "Gửi xác nhận",
+        "hidden": false
+      },
+      {
+        "text": "Chỉnh sửa mẫu này",
+        "hidden": false
+      },
+      {
+        "text": "",
+        "hidden": false
+      },
+      {
+        "text": "↺ Xem lại bìa",
+        "hidden": false
+      },
+      {
+        "text": "Mở thiệp",
+        "hidden": true
+      }
+    ],
+    "coverHidden": true,
+    "missingText": []
+  },
+  {
+    "width": 1440,
+    "metrics": {
+      "scrollHeight": 2711,
+      "clientHeight": 900,
+      "tag": "DIV",
+      "className": "relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+      "rootCanvasHeight": 2711.25
+    },
+    "frames": [
+      {
+        "file": "specs/077-cl135-content-audit/screenshots/content-1440-0.png",
+        "scrollTop": 0,
+        "seen": [
+          "0Kk2vTG8tW",
+          "B21puDhKMD",
+          "FHpxSfksIH",
+          "I0aAZiDKJ9",
+          "ITHgvjKzvi",
+          "S2FemjGd5F",
+          "WDx9BtG-1k",
+          "s2AqnnEEuL"
+        ]
+      },
+      {
+        "file": "specs/077-cl135-content-audit/screenshots/content-1440-1.png",
+        "scrollTop": 675,
+        "seen": [
+          "0Kk2vTG8tW",
+          "B21puDhKMD",
+          "FHpxSfksIH",
+          "I0aAZiDKJ9",
+          "ITHgvjKzvi",
+          "S2FemjGd5F",
+          "WDx9BtG-1k",
+          "s2AqnnEEuL",
+          "1yD59BgPSk",
+          "5Up3XfF1Wt",
+          "FFdf9RC4oO",
+          "SZcIib0HyG",
+          "UfNK5_0w06",
+          "aZPBP5Ogch",
+          "idQZXZP0iR",
+          "lHqxIpGM3A",
+          "pdUcohQvu3",
+          "pvNsqkf4ju",
+          "tmAuiLuHJN"
+        ]
+      },
+      {
+        "file": "specs/077-cl135-content-audit/screenshots/content-1440-2.png",
+        "scrollTop": 1350,
+        "seen": [
+          "0Kk2vTG8tW",
+          "B21puDhKMD",
+          "FHpxSfksIH",
+          "I0aAZiDKJ9",
+          "ITHgvjKzvi",
+          "S2FemjGd5F",
+          "WDx9BtG-1k",
+          "s2AqnnEEuL",
+          "1yD59BgPSk",
+          "5Up3XfF1Wt",
+          "FFdf9RC4oO",
+          "SZcIib0HyG",
+          "UfNK5_0w06",
+          "aZPBP5Ogch",
+          "idQZXZP0iR",
+          "lHqxIpGM3A",
+          "pdUcohQvu3",
+          "pvNsqkf4ju",
+          "tmAuiLuHJN",
+          "5xilWzU9pB",
+          "8AR4_t73ba",
+          "I8N6eeDYpO",
+          "M17Q_GM8uV",
+          "Q4IxNmbL8z",
+          "c0Qq7POM1x",
+          "dTN72_e4-A"
+        ]
+      },
+      {
+        "file": "specs/077-cl135-content-audit/screenshots/content-1440-3.png",
+        "scrollTop": 1811,
+        "seen": [
+          "0Kk2vTG8tW",
+          "B21puDhKMD",
+          "FHpxSfksIH",
+          "I0aAZiDKJ9",
+          "ITHgvjKzvi",
+          "S2FemjGd5F",
+          "WDx9BtG-1k",
+          "s2AqnnEEuL",
+          "1yD59BgPSk",
+          "5Up3XfF1Wt",
+          "FFdf9RC4oO",
+          "SZcIib0HyG",
+          "UfNK5_0w06",
+          "aZPBP5Ogch",
+          "idQZXZP0iR",
+          "lHqxIpGM3A",
+          "pdUcohQvu3",
+          "pvNsqkf4ju",
+          "tmAuiLuHJN",
+          "5xilWzU9pB",
+          "8AR4_t73ba",
+          "I8N6eeDYpO",
+          "M17Q_GM8uV",
+          "Q4IxNmbL8z",
+          "c0Qq7POM1x",
+          "dTN72_e4-A",
+          "6q1p4Qb1fQ",
+          "BNtV2ygFCc",
+          "r-_ZA15ehL",
+          "sidCNXs6uY"
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "id": "0Kk2vTG8tW",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "1yD59BgPSk",
+        "type": "TextBox",
+        "sourceText": "11:30",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": "11:30"
+      },
+      {
+        "id": "5Up3XfF1Wt",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "5xilWzU9pB",
+        "type": "TextBox",
+        "sourceText": "Check-In",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": "Check-In"
+      },
+      {
+        "id": "6q1p4Qb1fQ",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "8AR4_t73ba",
+        "type": "TextBox",
+        "sourceText": "10:30",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": "10:30"
+      },
+      {
+        "id": "B21puDhKMD",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "BNtV2ygFCc",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "FFdf9RC4oO",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "FHpxSfksIH",
+        "type": "TextBox",
+        "sourceText": "2050.05.20",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": "2050.05.20"
+      },
+      {
+        "id": "I0aAZiDKJ9",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "I8N6eeDYpO",
+        "type": "TextBox",
+        "sourceText": "12:30",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": "12:30"
+      },
+      {
+        "id": "ITHgvjKzvi",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "M17Q_GM8uV",
+        "type": "PluginForm",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": "R.S.V.P.\nXác nhận tham dự\n\nVui lòng xác nhận tham dự để chúng mình chuẩn bị lễ cưới được thuận lợi và trọn vẹn nhất.\n\nGửi xác nhận"
+      },
+      {
+        "id": "Q4IxNmbL8z",
+        "type": "TextBox",
+        "sourceText": "Tiệc cưới",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": "Tiệc cưới"
+      },
+      {
+        "id": "ROOT",
+        "type": "AppContainer",
+        "sourceText": "",
+        "exists": false,
+        "seen": false,
+        "text": ""
+      },
+      {
+        "id": "S2FemjGd5F",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "SZcIib0HyG",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "UfNK5_0w06",
+        "type": "TextBox",
+        "sourceText": "2050.05.20",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": "2050.05.20"
+      },
+      {
+        "id": "WDx9BtG-1k",
+        "type": "TextBox",
+        "sourceText": "Tuấn Trần &amp; Nhật Hạ",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": "Tuấn Trần & Nhật Hạ"
+      },
+      {
+        "id": "aZPBP5Ogch",
+        "type": "TextBox",
+        "sourceText": "Khách sạn CineLove,<div>Tòa nhà A, Tầng 9, Sảnh tiệc Happiness</div>",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": "Khách sạn Grand Palace,\nTòa nhà A, Tầng 9, Sảnh tiệc Happiness"
+      },
+      {
+        "id": "c0Qq7POM1x",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "dTN72_e4-A",
+        "type": "UnifiedMap",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": "Khách sạn Grand Palace, Tòa nhà A, Tầng 9, Sảnh tiệc Happiness, 48 Lê Văn Lương, Hà Nội ↗"
+      },
+      {
+        "id": "idQZXZP0iR",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "lHqxIpGM3A",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "pdUcohQvu3",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "pvNsqkf4ju",
+        "type": "TextBox",
+        "sourceText": "Lễ cưới",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": "Lễ cưới"
+      },
+      {
+        "id": "r-_ZA15ehL",
+        "type": "TextBox",
+        "sourceText": "Những ai nhận được lời mời này là phần quan trọng nhất trong cuộc sống của chúng tôi.&nbsp;<div>Chúng tôi hy vọng sẽ được đón tiếp các bạn</div><div><span style=\"letter-spacing: 0px; background-color: transparent;\">trong ngày trọng đại này và</span></div><div><span style=\"letter-spacing: 0px; background-color: transparent;\">rất mong chờ sự hiện diện của các bạn.</span></div>",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": "Những ai nhận được lời mời này là phần quan trọng nhất trong cuộc sống của chúng tôi. \nChúng tôi hy vọng sẽ được đón tiếp các bạn\ntrong ngày trọng đại này và\nrất mong chờ sự hiện diện của các bạn."
+      },
+      {
+        "id": "s2AqnnEEuL",
+        "type": "TextBox",
+        "sourceText": "Chúng tôi hy vọng sẽ có vinh dự được mời bạn<div>chứng kiến ​​quyết định quan trọng nhất</div><div>trong cuộc đời chúng tôi.</div>",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": "Chúng tôi hy vọng sẽ có vinh dự được mời bạn\nchứng kiến ​​quyết định quan trọng nhất\ntrong cuộc đời chúng tôi."
+      },
+      {
+        "id": "sidCNXs6uY",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      },
+      {
+        "id": "tmAuiLuHJN",
+        "type": "PhotoBox",
+        "sourceText": "",
+        "exists": true,
+        "seen": true,
+        "display": "block",
+        "opacity": "1",
+        "text": ""
+      }
+    ],
+    "text": "Tuấn Trần & Nhật Hạ\n2050.05.20\nChúng tôi hy vọng sẽ có vinh dự được mời bạn\nchứng kiến ​​quyết định quan trọng nhất\ntrong cuộc đời chúng tôi.\n2050.05.20\nKhách sạn Grand Palace,\nTòa nhà A, Tầng 9, Sảnh tiệc Happiness\n10:30\nCheck-In\n11:30\nLễ cưới\n12:30\nTiệc cưới\nNhững ai nhận được lời mời này là phần quan trọng nhất trong cuộc sống của chúng tôi. \nChúng tôi hy vọng sẽ được đón tiếp các bạn\ntrong ngày trọng đại này và\nrất mong chờ sự hiện diện của các bạn.\nKhách sạn Grand Palace, Tòa nhà A, Tầng 9, Sảnh tiệc Happiness, 48 Lê Văn Lương, Hà Nội ↗\nR.S.V.P.\nXác nhận tham dự\n\nVui lòng xác nhận tham dự để chúng mình chuẩn bị lễ cưới được thuận lợi và trọn vẹn nhất.\n\nGửi xác nhận\nChỉnh sửa mẫu này\n↺ Xem lại bìa",
+    "links": [
+      {
+        "text": "Khách sạn Grand Palace, Tòa nhà A, Tầng 9, Sảnh tiệc Happiness, 48 Lê Văn Lương, Hà Nội ↗",
+        "href": "https://www.google.com/maps/search/?api=1&query=Kh%C3%A1ch%20s%E1%BA%A1n%20Grand%20Palace%2C%20T%C3%B2a%20nh%C3%A0%20A%2C%20T%E1%BA%A7ng%209%2C%20S%E1%BA%A3nh%20ti%E1%BB%87c%20Happiness%2C%2048%20L%C3%AA%20V%C4%83n%20L%C6%B0%C6%A1ng%2C%20H%C3%A0%20N%E1%BB%99i"
+      },
+      {
+        "text": "CineLove",
+        "href": "http://127.0.0.1:5173/legacy/cinelove/cinelove.me/index.html"
+      }
+    ],
+    "buttons": [
+      {
+        "text": "Gửi xác nhận",
+        "hidden": false
+      },
+      {
+        "text": "Chỉnh sửa mẫu này",
+        "hidden": false
+      },
+      {
+        "text": "",
+        "hidden": false
+      },
+      {
+        "text": "↺ Xem lại bìa",
+        "hidden": false
+      },
+      {
+        "text": "Mở thiệp",
+        "hidden": true
+      }
+    ],
+    "coverHidden": true,
+    "missingText": []
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "scope": "five-wedding-covers",
+  "targets": [
+    "THIEP_CUOI_ONL/frontend/src/features/invitation/editorialEntryProfiles.json",
+    "THIEP_CUOI_ONL/frontend/src/features/invitation/weddingCoverV5.ts"
+  ],
+  "colors": {
+    "burgundy": "#77242D",
+    "garden": "#183E32",
+    "sea": "#194459",
+    "taupeInk": "#534739",
+    "roseInk": "#71394B"
+  },
+  "typography": {
+    "display": {
+      "family": "Cover Serif",
+      "sourceFamily": "Noto Serif Display",
+      "weight": 400,
+      "lineHeight": 1.18
+    },
+    "body": {
+      "family": "Segoe UI",
+      "letterSpacing": "0.035em"
+    }
+  },
+  "layout": {
+    "desktopAspectRatio": "3/4",
+    "maxWidth": "560px",
+    "portraitMobileHeight": "calc(100svh - 28px)",
+    "viewportPadding": "14px",
+    "buttonMinHeight": "44px"
+  },
+  "motion": {
+    "hoverTilt": false,
+    "reducedMotion": "opacity 160ms; incidental filter transition up to 200ms",
+    "CL39": "envelope flap, rising photo and descending pocket",
+    "CL02": "two sliding printed wings",
+    "CL01": "photo translation and uniform scale, text exit",
+    "CL16": "translucent sheet lift",
+    "CL23": "band release then delayed wing rotations",
+    "wingBackdropReveal": "background-color to transparent 260ms; actual content visible behind wings, inert until finish"
+  },
+  "shadows": {
+    "paper": "0 18px 48px rgba(35,38,30,.18)",
+    "polaroid": "0 12px 28px rgba(87,55,62,.18)"
+  }
+}

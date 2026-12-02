@@ -1,0 +1,4 @@
+﻿import pathlib
+p=pathlib.Path('specs/071-watermark-cleanup/verify.cjs');s=p.read_text();s=s.replace("for(const width of [390,1440])", "for(const width of (process.env.QA_WIDTH?[Number(process.env.QA_WIDTH)]:[390,1440]))");s=s.replace("for(const row of inventory){", "for(const row of inventory){if(process.env.QA_CODE&&row.code!==process.env.QA_CODE)continue;");s=s.replace("const result=[];", "const result=process.env.QA_CODE&&fs.existsSync('specs/071-watermark-cleanup/render-verification.json')?JSON.parse(fs.readFileSync('specs/071-watermark-cleanup/render-verification.json','utf8')).filter(r=>!(r.code===process.env.QA_CODE&&r.width===Number(process.env.QA_WIDTH))):[];");s=s.replace("w.close();await fetch", "w.close();await fetch")
+s=s.replace("const send=(method", "w.onclose=()=>{if(p.size){console.error('Browser disconnected');process.exit(2)}};const send=(method")
+p.write_text(s)

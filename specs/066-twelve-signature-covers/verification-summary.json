@@ -1,0 +1,30 @@
+{
+  "build": "passed",
+  "originalConfigsUnchanged": true,
+  "catalogSourceScope": "exactly 12 rows per source",
+  "runs": {
+    "manual-open-verification.json": {
+      "count": 12,
+      "passed": true,
+      "entrySamples": 48,
+      "focusTransfer": "keyboard run only"
+    },
+    "desktop-normal.json": {
+      "count": 12,
+      "passed": true,
+      "entrySamples": 48,
+      "focusTransfer": "keyboard run only"
+    },
+    "desktop-reduced.json": {
+      "count": 12,
+      "passed": true,
+      "entrySamples": 48,
+      "focusTransfer": true
+    }
+  },
+  "catalog": {
+    "checks": 24,
+    "passed": true
+  },
+  "entrySamplesTotal": 144
+}

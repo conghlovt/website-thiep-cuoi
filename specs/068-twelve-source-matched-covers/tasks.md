@@ -1,0 +1,8 @@
+- [x] Xem nguồn, màu, ảnh, tên và ngày
+- [x] Xác định CL51 và các dữ liệu mâu thuẫn
+- [x] Chốt 12 bố cục
+- [x] Triển khai renderer và profile
+- [x] Kiểm tra render, mặt, chữ, khung giữa chuyển động
+- [x] Thumbnail và danh mục
+- [x] Mobile/desktop/reduced, build và phạm vi
+- [x] Graphify và báo cáo

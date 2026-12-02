@@ -1,0 +1,1358 @@
+{
+  "thiep-cuoi-149": {
+    "code": "CL149",
+    "title": "Thiệp mời cưới",
+    "size": [
+      1200,
+      1600
+    ],
+    "photo_file": "blank.svg",
+    "photo_box_px": [
+      90,
+      80,
+      910,
+      960
+    ],
+    "paper_background": "paper.svg",
+    "frame_layer": "blank.svg",
+    "decoration": "blank.svg",
+    "button_layer": "blank.svg",
+    "text_layers": [
+      {
+        "key": "title",
+        "text": "Thiệp mời cưới",
+        "box": [
+          80,
+          1090,
+          1040,
+          80
+        ],
+        "size": 52,
+        "font": "italic",
+        "color": "#771D30"
+      },
+      {
+        "key": "bride",
+        "text": "Tên cô dâu",
+        "box": [
+          60,
+          1200,
+          490,
+          100
+        ],
+        "size": 88,
+        "font": "serif",
+        "color": "#771D30"
+      },
+      {
+        "key": "ampersand",
+        "text": "&",
+        "box": [
+          550,
+          1200,
+          100,
+          100
+        ],
+        "size": 52,
+        "font": "italic",
+        "color": "#771D30"
+      },
+      {
+        "key": "groom",
+        "text": "Tên chú rể",
+        "box": [
+          650,
+          1200,
+          490,
+          100
+        ],
+        "size": 88,
+        "font": "serif",
+        "color": "#771D30"
+      },
+      {
+        "key": "date",
+        "text": "Ngày cưới",
+        "box": [
+          80,
+          1330,
+          1040,
+          70
+        ],
+        "size": 59,
+        "font": "sans",
+        "color": "#771D30"
+      },
+      {
+        "key": "invitation",
+        "text": "Trân trọng kính mời",
+        "box": [
+          75,
+          1430,
+          430,
+          75
+        ],
+        "size": 52,
+        "font": "serif",
+        "color": "#771D30"
+      },
+      {
+        "key": "guest",
+        "text": "Quý khách",
+        "box": [
+          75,
+          1505,
+          430,
+          65
+        ],
+        "size": 52,
+        "font": "serif",
+        "color": "#771D30"
+      },
+      {
+        "key": "button",
+        "text": "Mở thiệp",
+        "box": [
+          650,
+          1440,
+          450,
+          115
+        ],
+        "size": 59,
+        "font": "sans",
+        "color": "#F5EDE8"
+      }
+    ],
+    "photoNodes": [
+      "nJHKtbQxpY"
+    ],
+    "photo_clean_url": "/legacy/cinelove/inpainted/3730817ce07b2b6f427d8c8e.webp",
+    "effect": "fold",
+    "nameNodes": [
+      "bPDbFJEkLL",
+      "q-P8WTU1iR"
+    ],
+    "dateNode": "",
+    "backdrop": "#D9C7C4",
+    "accent": "#771D30",
+    "gestureHint": "",
+    "brideFirst": true,
+    "photoPosition": "center 40%",
+    "buttonBackground": "#771D30",
+    "buttonBorder": "0 solid transparent",
+    "buttonShadow": "none",
+    "editorialCover": true,
+    "separateAmpersand": true,
+    "datePrefix": "",
+    "coverDesign": "atelier",
+    "catalogOpeningLabel": "Mở bìa theo bố cục",
+    "atelierOpening": "side-slip",
+    "dateNodes": [
+      "yXqjkQUYu_",
+      "vMzub-nJ68",
+      "FSsZCR4I_u"
+    ]
+  },
+  "thiep-cuoi-151": {
+    "code": "CL151",
+    "title": "Thiệp mời cưới",
+    "size": [
+      1200,
+      1600
+    ],
+    "photo_file": "blank.svg",
+    "photo_box_px": [
+      270,
+      365,
+      660,
+      800
+    ],
+    "paper_background": "paper.svg",
+    "frame_layer": "blank.svg",
+    "decoration": "blank.svg",
+    "button_layer": "blank.svg",
+    "text_layers": [
+      {
+        "key": "title",
+        "text": "Thiệp mời cưới",
+        "box": [
+          70,
+          55,
+          1060,
+          85
+        ],
+        "size": 52,
+        "font": "italic",
+        "color": "#39452A"
+      },
+      {
+        "key": "bride",
+        "text": "Tên cô dâu",
+        "box": [
+          70,
+          160,
+          1060,
+          100
+        ],
+        "size": 88,
+        "font": "serif",
+        "color": "#39452A"
+      },
+      {
+        "key": "ampersand",
+        "text": "&",
+        "box": [
+          540,
+          265,
+          120,
+          70
+        ],
+        "size": 52,
+        "font": "italic",
+        "color": "#39452A"
+      },
+      {
+        "key": "groom",
+        "text": "Tên chú rể",
+        "box": [
+          70,
+          1200,
+          1060,
+          105
+        ],
+        "size": 88,
+        "font": "serif",
+        "color": "#39452A"
+      },
+      {
+        "key": "date",
+        "text": "Ngày cưới",
+        "box": [
+          70,
+          1315,
+          1060,
+          70
+        ],
+        "size": 59,
+        "font": "sans",
+        "color": "#39452A"
+      },
+      {
+        "key": "invitation",
+        "text": "Trân trọng kính mời",
+        "box": [
+          70,
+          1400,
+          480,
+          65
+        ],
+        "size": 52,
+        "font": "serif",
+        "color": "#39452A"
+      },
+      {
+        "key": "guest",
+        "text": "Quý khách",
+        "box": [
+          70,
+          1465,
+          480,
+          70
+        ],
+        "size": 52,
+        "font": "serif",
+        "color": "#39452A"
+      },
+      {
+        "key": "button",
+        "text": "Mở thiệp",
+        "box": [
+          650,
+          1430,
+          460,
+          115
+        ],
+        "size": 59,
+        "font": "sans",
+        "color": "#EDEEDC"
+      }
+    ],
+    "photoNodes": [
+      "71RRq2ab1m"
+    ],
+    "photo_clean_url": "/legacy/cinelove/inpainted/b761e07e7b670d5fe21b47b3.webp",
+    "effect": "fold",
+    "nameNodes": [
+      "53b9mYmx4Y",
+      "YF3WotFzpb"
+    ],
+    "dateNode": "mUKpeCIdFY",
+    "backdrop": "#BFC7AB",
+    "accent": "#39452A",
+    "gestureHint": "",
+    "brideFirst": true,
+    "photoPosition": "center 42%",
+    "buttonBackground": "#39452A",
+    "buttonBorder": "0 solid transparent",
+    "buttonShadow": "none",
+    "editorialCover": true,
+    "separateAmpersand": true,
+    "datePrefix": "",
+    "coverDesign": "atelier",
+    "catalogOpeningLabel": "Mở bìa theo bố cục",
+    "atelierOpening": "shutter"
+  },
+  "thiep-cuoi-131": {
+    "code": "CL131",
+    "title": "Thiệp mời cưới",
+    "size": [
+      1200,
+      1600
+    ],
+    "photo_file": "blank.svg",
+    "photo_box_px": [
+      690,
+      150,
+      450,
+      1040
+    ],
+    "paper_background": "paper.svg",
+    "frame_layer": "blank.svg",
+    "decoration": "blank.svg",
+    "button_layer": "blank.svg",
+    "text_layers": [
+      {
+        "key": "title",
+        "text": "Thiệp mời cưới",
+        "box": [
+          80,
+          60,
+          1040,
+          75
+        ],
+        "size": 52,
+        "font": "italic",
+        "color": "#FFF2D4"
+      },
+      {
+        "key": "bride",
+        "text": "Tên cô dâu",
+        "box": [
+          55,
+          260,
+          600,
+          180
+        ],
+        "size": 88,
+        "font": "serif",
+        "color": "#FFF2D4"
+      },
+      {
+        "key": "ampersand",
+        "text": "&",
+        "box": [
+          250,
+          510,
+          160,
+          110
+        ],
+        "size": 52,
+        "font": "italic",
+        "color": "#FFF2D4"
+      },
+      {
+        "key": "groom",
+        "text": "Tên chú rể",
+        "box": [
+          55,
+          700,
+          600,
+          170
+        ],
+        "size": 88,
+        "font": "serif",
+        "color": "#FFF2D4"
+      },
+      {
+        "key": "date",
+        "text": "Ngày cưới",
+        "box": [
+          70,
+          1010,
+          560,
+          90
+        ],
+        "size": 59,
+        "font": "sans",
+        "color": "#FFF2D4"
+      },
+      {
+        "key": "invitation",
+        "text": "Trân trọng kính mời",
+        "box": [
+          70,
+          1220,
+          1060,
+          70
+        ],
+        "size": 52,
+        "font": "serif",
+        "color": "#FFF2D4"
+      },
+      {
+        "key": "guest",
+        "text": "Quý khách",
+        "box": [
+          70,
+          1310,
+          1060,
+          70
+        ],
+        "size": 52,
+        "font": "serif",
+        "color": "#FFF2D4"
+      },
+      {
+        "key": "button",
+        "text": "Mở thiệp",
+        "box": [
+          310,
+          1430,
+          580,
+          115
+        ],
+        "size": 59,
+        "font": "sans",
+        "color": "#8B1220"
+      }
+    ],
+    "photoNodes": [
+      "p8qqnvJ_w-"
+    ],
+    "photo_clean_url": "/legacy/cinelove/repaired/cl131-136e48e0-b39.webp",
+    "effect": "fold",
+    "nameNodes": [
+      "k1I2Nuvafy",
+      "UM3RdMCubk"
+    ],
+    "dateNode": "XzYl73-Hnb",
+    "backdrop": "#56111C",
+    "accent": "#FFF2D4",
+    "gestureHint": "",
+    "brideFirst": true,
+    "photoPosition": "center 38%",
+    "buttonBackground": "#FFF2D4",
+    "buttonBorder": "0 solid transparent",
+    "buttonShadow": "none",
+    "editorialCover": true,
+    "separateAmpersand": true,
+    "datePrefix": "",
+    "coverDesign": "atelier",
+    "catalogOpeningLabel": "Mở bìa theo bố cục",
+    "atelierOpening": "type-part"
+  },
+  "thiep-cuoi-132": {
+    "code": "CL132",
+    "title": "Thiệp mời cưới",
+    "size": [
+      1200,
+      1600
+    ],
+    "photo_file": "blank.svg",
+    "photo_box_px": [
+      0,
+      0,
+      1200,
+      1010
+    ],
+    "paper_background": "paper.svg",
+    "frame_layer": "blank.svg",
+    "decoration": "blank.svg",
+    "button_layer": "blank.svg",
+    "text_layers": [
+      {
+        "key": "title",
+        "text": "Thiệp mời cưới",
+        "box": [
+          55,
+          1040,
+          1090,
+          65
+        ],
+        "size": 52,
+        "font": "italic",
+        "color": "#2C3D22"
+      },
+      {
+        "key": "bride",
+        "text": "Tên cô dâu",
+        "box": [
+          40,
+          1130,
+          500,
+          120
+        ],
+        "size": 88,
+        "font": "serif",
+        "color": "#2C3D22"
+      },
+      {
+        "key": "ampersand",
+        "text": "&",
+        "box": [
+          550,
+          1135,
+          100,
+          100
+        ],
+        "size": 52,
+        "font": "italic",
+        "color": "#2C3D22"
+      },
+      {
+        "key": "groom",
+        "text": "Tên chú rể",
+        "box": [
+          660,
+          1130,
+          500,
+          120
+        ],
+        "size": 88,
+        "font": "serif",
+        "color": "#2C3D22"
+      },
+      {
+        "key": "date",
+        "text": "Ngày cưới",
+        "box": [
+          60,
+          1270,
+          1080,
+          80
+        ],
+        "size": 59,
+        "font": "sans",
+        "color": "#2C3D22"
+      },
+      {
+        "key": "invitation",
+        "text": "Trân trọng kính mời",
+        "box": [
+          60,
+          1385,
+          470,
+          70
+        ],
+        "size": 52,
+        "font": "serif",
+        "color": "#2C3D22"
+      },
+      {
+        "key": "guest",
+        "text": "Quý khách",
+        "box": [
+          60,
+          1460,
+          470,
+          70
+        ],
+        "size": 52,
+        "font": "serif",
+        "color": "#2C3D22"
+      },
+      {
+        "key": "button",
+        "text": "Mở thiệp",
+        "box": [
+          650,
+          1400,
+          480,
+          120
+        ],
+        "size": 59,
+        "font": "sans",
+        "color": "#F7F8EE"
+      }
+    ],
+    "photoNodes": [
+      "Aiza4T7irn"
+    ],
+    "photo_clean_url": "/legacy/cinelove/inpainted/a4d9f5b22cee00993bcb08ae.webp",
+    "effect": "fold",
+    "nameNodes": [
+      "JHxI-gATPf",
+      "wxI_UAKDNW"
+    ],
+    "dateNode": "665szvr6ha",
+    "backdrop": "#D8DDBF",
+    "accent": "#2C3D22",
+    "gestureHint": "",
+    "brideFirst": true,
+    "photoPosition": "center 42%",
+    "buttonBackground": "#2C3D22",
+    "buttonBorder": "0 solid transparent",
+    "buttonShadow": "none",
+    "editorialCover": true,
+    "separateAmpersand": true,
+    "datePrefix": "",
+    "coverDesign": "atelier",
+    "catalogOpeningLabel": "Mở bìa theo bố cục",
+    "atelierOpening": "photo-bloom"
+  },
+  "thiep-cuoi-137": {
+    "code": "CL137",
+    "title": "Thiệp mời cưới",
+    "size": [
+      1200,
+      1600
+    ],
+    "photo_file": "blank.svg",
+    "photo_box_px": [
+      530,
+      0,
+      670,
+      1190
+    ],
+    "paper_background": "paper.svg",
+    "frame_layer": "blank.svg",
+    "decoration": "blank.svg",
+    "button_layer": "blank.svg",
+    "text_layers": [
+      {
+        "key": "title",
+        "text": "Thiệp mời cưới",
+        "box": [
+          40,
+          65,
+          450,
+          160
+        ],
+        "size": 52,
+        "font": "italic",
+        "color": "#7D2633"
+      },
+      {
+        "key": "bride",
+        "text": "Tên cô dâu",
+        "box": [
+          40,
+          300,
+          450,
+          220
+        ],
+        "size": 88,
+        "font": "serif",
+        "color": "#7D2633"
+      },
+      {
+        "key": "ampersand",
+        "text": "&",
+        "box": [
+          165,
+          570,
+          180,
+          110
+        ],
+        "size": 52,
+        "font": "italic",
+        "color": "#7D2633"
+      },
+      {
+        "key": "groom",
+        "text": "Tên chú rể",
+        "box": [
+          40,
+          730,
+          450,
+          220
+        ],
+        "size": 88,
+        "font": "serif",
+        "color": "#7D2633"
+      },
+      {
+        "key": "date",
+        "text": "Ngày cưới",
+        "box": [
+          50,
+          1080,
+          440,
+          90
+        ],
+        "size": 59,
+        "font": "sans",
+        "color": "#7D2633"
+      },
+      {
+        "key": "invitation",
+        "text": "Trân trọng kính mời",
+        "box": [
+          90,
+          1260,
+          1020,
+          65
+        ],
+        "size": 52,
+        "font": "serif",
+        "color": "#7D2633"
+      },
+      {
+        "key": "guest",
+        "text": "Quý khách",
+        "box": [
+          90,
+          1340,
+          1020,
+          70
+        ],
+        "size": 52,
+        "font": "serif",
+        "color": "#7D2633"
+      },
+      {
+        "key": "button",
+        "text": "Mở thiệp",
+        "box": [
+          315,
+          1450,
+          570,
+          115
+        ],
+        "size": 59,
+        "font": "sans",
+        "color": "#F3F0E8"
+      }
+    ],
+    "photoNodes": [
+      "UY6sKnhb6z"
+    ],
+    "photo_clean_url": "/legacy/cinelove/repaired/cl137-b6f16105-b38.webp",
+    "effect": "fold",
+    "nameNodes": [
+      "nXzUURPir9",
+      "V4MnizVXrr"
+    ],
+    "dateNode": "l-6by5eTuV",
+    "backdrop": "#D7D3C9",
+    "accent": "#7D2633",
+    "gestureHint": "",
+    "brideFirst": true,
+    "photoPosition": "center 36%",
+    "buttonBackground": "#7D2633",
+    "buttonBorder": "0 solid transparent",
+    "buttonShadow": "none",
+    "editorialCover": true,
+    "separateAmpersand": true,
+    "datePrefix": "",
+    "coverDesign": "atelier",
+    "catalogOpeningLabel": "Mở bìa theo bố cục",
+    "atelierOpening": "duet"
+  },
+  "thiep-cuoi-146": {
+    "code": "CL146",
+    "title": "Thiệp mời cưới",
+    "size": [
+      1200,
+      1600
+    ],
+    "photo_file": "blank.svg",
+    "photo_box_px": [
+      65,
+      490,
+      1070,
+      780
+    ],
+    "paper_background": "paper.svg",
+    "frame_layer": "blank.svg",
+    "decoration": "blank.svg",
+    "button_layer": "blank.svg",
+    "text_layers": [
+      {
+        "key": "title",
+        "text": "Thiệp mời cưới",
+        "box": [
+          75,
+          45,
+          1050,
+          70
+        ],
+        "size": 52,
+        "font": "italic",
+        "color": "#44563C"
+      },
+      {
+        "key": "bride",
+        "text": "Tên cô dâu",
+        "box": [
+          65,
+          150,
+          1070,
+          110
+        ],
+        "size": 88,
+        "font": "serif",
+        "color": "#44563C"
+      },
+      {
+        "key": "ampersand",
+        "text": "&",
+        "box": [
+          550,
+          265,
+          100,
+          70
+        ],
+        "size": 52,
+        "font": "italic",
+        "color": "#44563C"
+      },
+      {
+        "key": "groom",
+        "text": "Tên chú rể",
+        "box": [
+          65,
+          350,
+          1070,
+          110
+        ],
+        "size": 88,
+        "font": "serif",
+        "color": "#44563C"
+      },
+      {
+        "key": "date",
+        "text": "Ngày cưới",
+        "box": [
+          65,
+          1300,
+          1070,
+          85
+        ],
+        "size": 59,
+        "font": "sans",
+        "color": "#44563C"
+      },
+      {
+        "key": "invitation",
+        "text": "Trân trọng kính mời",
+        "box": [
+          65,
+          1410,
+          490,
+          65
+        ],
+        "size": 52,
+        "font": "serif",
+        "color": "#44563C"
+      },
+      {
+        "key": "guest",
+        "text": "Quý khách",
+        "box": [
+          65,
+          1480,
+          490,
+          65
+        ],
+        "size": 52,
+        "font": "serif",
+        "color": "#44563C"
+      },
+      {
+        "key": "button",
+        "text": "Mở thiệp",
+        "box": [
+          650,
+          1420,
+          480,
+          115
+        ],
+        "size": 59,
+        "font": "sans",
+        "color": "#F1F0E3"
+      }
+    ],
+    "photoNodes": [
+      "0mGKJd3CgM"
+    ],
+    "photo_clean_url": "/legacy/cinelove/inpainted/9195a14cfac52bf56d67fe86.webp",
+    "effect": "fold",
+    "nameNodes": [
+      "0uoxm_8D-Q",
+      "MhkVOEYZV_"
+    ],
+    "dateNode": "",
+    "backdrop": "#CED3BF",
+    "accent": "#44563C",
+    "gestureHint": "",
+    "brideFirst": true,
+    "photoPosition": "center 40%",
+    "buttonBackground": "#44563C",
+    "buttonBorder": "0 solid transparent",
+    "buttonShadow": "none",
+    "editorialCover": true,
+    "separateAmpersand": true,
+    "datePrefix": "",
+    "coverDesign": "atelier",
+    "catalogOpeningLabel": "Mở bìa theo bố cục",
+    "atelierOpening": "lift",
+    "dateNodes": [
+      "wf0P4XkFK1",
+      "TRiQ8ANbWI",
+      "QbkNsCUCNy"
+    ]
+  },
+  "thiep-cuoi-130": {
+    "code": "CL130",
+    "title": "Thiệp mời cưới",
+    "size": [
+      1200,
+      1600
+    ],
+    "photo_file": "blank.svg",
+    "photo_box_px": [
+      100,
+      405,
+      1000,
+      800
+    ],
+    "paper_background": "paper.svg",
+    "frame_layer": "blank.svg",
+    "decoration": "blank.svg",
+    "button_layer": "blank.svg",
+    "text_layers": [
+      {
+        "key": "title",
+        "text": "Thiệp mời cưới",
+        "box": [
+          65,
+          50,
+          1070,
+          80
+        ],
+        "size": 52,
+        "font": "italic",
+        "color": "#8A1E36"
+      },
+      {
+        "key": "bride",
+        "text": "Tên cô dâu",
+        "box": [
+          50,
+          155,
+          455,
+          180
+        ],
+        "size": 82,
+        "font": "serif",
+        "color": "#8A1E36"
+      },
+      {
+        "key": "ampersand",
+        "text": "&",
+        "box": [
+          550,
+          195,
+          100,
+          90
+        ],
+        "size": 52,
+        "font": "italic",
+        "color": "#8A1E36"
+      },
+      {
+        "key": "groom",
+        "text": "Tên chú rể",
+        "box": [
+          695,
+          155,
+          455,
+          180
+        ],
+        "size": 82,
+        "font": "serif",
+        "color": "#8A1E36"
+      },
+      {
+        "key": "date",
+        "text": "Ngày cưới",
+        "box": [
+          70,
+          1255,
+          1060,
+          85
+        ],
+        "size": 59,
+        "font": "sans",
+        "color": "#8A1E36"
+      },
+      {
+        "key": "invitation",
+        "text": "Trân trọng kính mời",
+        "box": [
+          70,
+          1380,
+          470,
+          65
+        ],
+        "size": 52,
+        "font": "serif",
+        "color": "#8A1E36"
+      },
+      {
+        "key": "guest",
+        "text": "Quý khách",
+        "box": [
+          70,
+          1455,
+          470,
+          70
+        ],
+        "size": 52,
+        "font": "serif",
+        "color": "#8A1E36"
+      },
+      {
+        "key": "button",
+        "text": "Mở thiệp",
+        "box": [
+          650,
+          1410,
+          480,
+          115
+        ],
+        "size": 59,
+        "font": "sans",
+        "color": "#F9F3F0"
+      }
+    ],
+    "photoNodes": [
+      "5TNe_B3Ng4"
+    ],
+    "photo_clean_url": "/legacy/cinelove/inpainted/cb07a556f4d7ff555badc36b.webp",
+    "effect": "fold",
+    "nameNodes": [
+      "eFNA7bpVvy",
+      "wKUKxeFz7o"
+    ],
+    "dateNode": "V1ipb1gjZ6",
+    "backdrop": "#DFC9CE",
+    "accent": "#8A1E36",
+    "gestureHint": "",
+    "brideFirst": true,
+    "photoPosition": "center 10%",
+    "buttonBackground": "#8A1E36",
+    "buttonBorder": "0 solid transparent",
+    "buttonShadow": "none",
+    "editorialCover": true,
+    "separateAmpersand": true,
+    "datePrefix": "",
+    "coverDesign": "atelier",
+    "catalogOpeningLabel": "Mở bìa theo bố cục",
+    "atelierOpening": "ribbon-cut"
+  },
+  "thiep-cuoi-142": {
+    "code": "CL142",
+    "title": "Thiệp mời cưới",
+    "size": [
+      1200,
+      1600
+    ],
+    "photo_file": "blank.svg",
+    "photo_box_px": [
+      0,
+      0,
+      1200,
+      980
+    ],
+    "paper_background": "paper.svg",
+    "frame_layer": "blank.svg",
+    "decoration": "blank.svg",
+    "button_layer": "blank.svg",
+    "text_layers": [
+      {
+        "key": "title",
+        "text": "Thiệp mời cưới",
+        "box": [
+          65,
+          1010,
+          1070,
+          75
+        ],
+        "size": 52,
+        "font": "italic",
+        "color": "#FFF0D9"
+      },
+      {
+        "key": "bride",
+        "text": "Tên cô dâu",
+        "box": [
+          60,
+          1120,
+          500,
+          120
+        ],
+        "size": 88,
+        "font": "serif",
+        "color": "#FFF0D9"
+      },
+      {
+        "key": "ampersand",
+        "text": "&",
+        "box": [
+          550,
+          1130,
+          100,
+          90
+        ],
+        "size": 52,
+        "font": "italic",
+        "color": "#FFF0D9"
+      },
+      {
+        "key": "groom",
+        "text": "Tên chú rể",
+        "box": [
+          660,
+          1120,
+          480,
+          120
+        ],
+        "size": 88,
+        "font": "serif",
+        "color": "#FFF0D9"
+      },
+      {
+        "key": "date",
+        "text": "Ngày cưới",
+        "box": [
+          65,
+          1270,
+          1070,
+          90
+        ],
+        "size": 59,
+        "font": "sans",
+        "color": "#FFF0D9"
+      },
+      {
+        "key": "invitation",
+        "text": "Trân trọng kính mời",
+        "box": [
+          65,
+          1410,
+          470,
+          65
+        ],
+        "size": 52,
+        "font": "serif",
+        "color": "#FFF0D9"
+      },
+      {
+        "key": "guest",
+        "text": "Quý khách",
+        "box": [
+          65,
+          1480,
+          470,
+          65
+        ],
+        "size": 52,
+        "font": "serif",
+        "color": "#FFF0D9"
+      },
+      {
+        "key": "button",
+        "text": "Mở thiệp",
+        "box": [
+          650,
+          1420,
+          480,
+          115
+        ],
+        "size": 59,
+        "font": "sans",
+        "color": "#563B2F"
+      }
+    ],
+    "photoNodes": [
+      "0ouarLp3hV"
+    ],
+    "photo_clean_url": "/legacy/cinelove/inpainted/a3246ec0d37b80b3e73e5ccc.webp",
+    "effect": "fold",
+    "nameNodes": [
+      "nwqmbtd-Ev",
+      "oe9U4xDQAn"
+    ],
+    "dateNode": "",
+    "backdrop": "#CABBAB",
+    "accent": "#FFF0D9",
+    "gestureHint": "",
+    "brideFirst": true,
+    "photoPosition": "center 35%",
+    "buttonBackground": "#FFF0D9",
+    "buttonBorder": "0 solid transparent",
+    "buttonShadow": "none",
+    "editorialCover": true,
+    "separateAmpersand": true,
+    "datePrefix": "",
+    "coverDesign": "atelier",
+    "catalogOpeningLabel": "Mở bìa theo bố cục",
+    "atelierOpening": "curtain-up",
+    "dateNodes": [
+      "uj9igtdw_d",
+      "-sEN2duz1r",
+      "TGUd1vddY3"
+    ]
+  },
+  "thiep-cuoi-152": {
+    "code": "CL152",
+    "title": "Thiệp mời cưới",
+    "size": [
+      1200,
+      1600
+    ],
+    "photo_file": "blank.svg",
+    "photo_box_px": [
+      80,
+      465,
+      1040,
+      780
+    ],
+    "paper_background": "paper.svg",
+    "frame_layer": "blank.svg",
+    "decoration": "blank.svg",
+    "button_layer": "blank.svg",
+    "text_layers": [
+      {
+        "key": "title",
+        "text": "Thiệp mời cưới",
+        "box": [
+          70,
+          50,
+          1060,
+          90
+        ],
+        "size": 52,
+        "font": "italic",
+        "color": "#F3EBCF"
+      },
+      {
+        "key": "bride",
+        "text": "Tên cô dâu",
+        "box": [
+          80,
+          170,
+          1040,
+          105
+        ],
+        "size": 88,
+        "font": "serif",
+        "color": "#F3EBCF"
+      },
+      {
+        "key": "ampersand",
+        "text": "&",
+        "box": [
+          550,
+          280,
+          100,
+          65
+        ],
+        "size": 52,
+        "font": "italic",
+        "color": "#F3EBCF"
+      },
+      {
+        "key": "groom",
+        "text": "Tên chú rể",
+        "box": [
+          80,
+          345,
+          1040,
+          105
+        ],
+        "size": 88,
+        "font": "serif",
+        "color": "#F3EBCF"
+      },
+      {
+        "key": "date",
+        "text": "Ngày cưới",
+        "box": [
+          80,
+          1280,
+          1040,
+          80
+        ],
+        "size": 59,
+        "font": "sans",
+        "color": "#F3EBCF"
+      },
+      {
+        "key": "invitation",
+        "text": "Trân trọng kính mời",
+        "box": [
+          80,
+          1400,
+          480,
+          65
+        ],
+        "size": 52,
+        "font": "serif",
+        "color": "#F3EBCF"
+      },
+      {
+        "key": "guest",
+        "text": "Quý khách",
+        "box": [
+          80,
+          1470,
+          480,
+          70
+        ],
+        "size": 52,
+        "font": "serif",
+        "color": "#F3EBCF"
+      },
+      {
+        "key": "button",
+        "text": "Mở thiệp",
+        "box": [
+          650,
+          1410,
+          470,
+          120
+        ],
+        "size": 59,
+        "font": "sans",
+        "color": "#173F34"
+      }
+    ],
+    "photoNodes": [
+      "5styqPhblx"
+    ],
+    "photo_clean_url": "/legacy/cinelove/inpainted/2150c66433c015ca14d2c09b.webp",
+    "effect": "fold",
+    "nameNodes": [
+      "2ocefhakUu",
+      "OtaftSWMlZ"
+    ],
+    "dateNode": "Cy-fiQShVM",
+    "backdrop": "#BBCAC1",
+    "accent": "#F3EBCF",
+    "gestureHint": "",
+    "brideFirst": true,
+    "photoPosition": "center 48%",
+    "buttonBackground": "#F3EBCF",
+    "buttonBorder": "0 solid transparent",
+    "buttonShadow": "none",
+    "editorialCover": true,
+    "separateAmpersand": true,
+    "datePrefix": "",
+    "coverDesign": "atelier",
+    "catalogOpeningLabel": "Mở bìa theo bố cục",
+    "atelierOpening": "gate"
+  }
+}

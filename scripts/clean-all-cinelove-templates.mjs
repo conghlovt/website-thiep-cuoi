@@ -83,7 +83,7 @@ function processHtml(html) {
 
   // 4. Clean <title>, <meta>, <link rel="canonical|icon|apple-touch-icon">
   html = html.replace(/<title[^>]*>([\s\S]*?)<\/title>/gi, (m, inner) => {
-    const cleanedTitle = inner.replace(/\s*[-|–]\s*Thiệp online CineLove/gi, '').replace(/CineLove/gi, 'ChungĐôi.com').trim();
+    const cleanedTitle = inner.replace(/\s*[-|–]\s*Thiệp online CineLove/gi, '').trim();
     return `<title>${cleanedTitle}</title>`;
   });
   html = html.replace(/<meta[^>]*name=["']twitter:(?:site|creator)["'][^>]*>/gi, '');
@@ -92,9 +92,7 @@ function processHtml(html) {
   html = html.replace(/(<meta[^>]*content=["'])([^"']*cinelove[^"']*)(["'][^>]*>)/gi, (m, p1, content, p3) => {
     const cleanedMeta = content
       .replace(/https?:\/\/cinelove\.me\/images\/logos\/logo-cinelove-full\.png/gi, '')
-      .replace(/https?:\/\/cinelove\.me/gi, 'https://chungdoi.com')
-      .replace(/trên\s+CineLove/gi, 'tại ChungĐôi.com')
-      .replace(/CineLove/gi, 'ChungĐôi.com');
+      .trim();
     return `${p1}${cleanedMeta}${p3}`;
   });
 

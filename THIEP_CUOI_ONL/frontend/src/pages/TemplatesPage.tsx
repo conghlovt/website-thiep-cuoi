@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { Link, Navigate, useLocation, useParams, useSearchParams } from 'react-router-dom';
+import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom';
 import {
   ArrowUp,
   ChevronDown,
@@ -142,10 +142,10 @@ function TemplateCollectionPage({
   const sourceFilter = collection.source;
 
   usePageMetadata({
-    title: `Thiệp ${collection.name} - Bộ sưu tập ${collection.templates.length} mẫu`,
+    title: `Kho mẫu thiệp ${collection.name} - ${collection.templates.length} mẫu thiết kế`,
     description:
       `Khám phá ${collection.templates.length} mẫu thiệp của ${collection.name} phân loại theo dịp, phong cách chi tiết, tông màu và hiệu ứng mở thiệp.`,
-    canonicalPath: `/mau-thiep/${collection.slug}`,
+    canonicalPath: '/mau-thiep',
   });
 
   const [searchParams, setSearchParams] = useSearchParams();
@@ -551,27 +551,6 @@ function TemplateCollectionPage({
             {collectionFacets.styleGroups.length} nhóm · {collectionFacets.subStyles.length} phong cách chi tiết · {collectionFacets.colors.length} tông màu.
           </p>
         </div>
-
-        {/* Chuyển giữa 2 bộ thiệp */}
-        <nav aria-label="Bộ thiệp" className="mb-4 flex flex-wrap items-center justify-center gap-2.5">
-          <Link to="/mau-thiep" className="rounded-full border border-gray-200 bg-white px-4 py-1.5 text-xs sm:text-sm text-gray-700 hover:border-rose-300">
-            Chọn bộ thiệp
-          </Link>
-          {TEMPLATE_COLLECTIONS.map((item) => (
-            <Link
-              key={item.source}
-              to={`/mau-thiep/${item.slug}`}
-              aria-current={collection.source === item.source ? 'page' : undefined}
-              className={`rounded-full border px-4 py-1.5 text-xs sm:text-sm font-medium transition ${
-                collection.source === item.source
-                  ? 'border-rose-600 bg-rose-600 text-white shadow-xs'
-                  : 'border-gray-200 bg-white text-gray-700 hover:border-rose-300'
-              }`}
-            >
-              {item.name} ({item.templates.length})
-            </Link>
-          ))}
-        </nav>
 
         {/* Phân chia nhanh: đã có hiệu ứng mở thiệp / chưa có hiệu ứng mở thiệp */}
         <div
@@ -1085,72 +1064,10 @@ function TemplateCollectionPage({
 }
 
 
-function TemplateCollectionChooser() {
-  const { search } = useLocation();
-  usePageMetadata({
-    title: 'Bộ thiệp CineLove và Chung Đôi',
-    description: 'Chọn bộ thiệp CineLove hoặc Chung Đôi để khám phá các mẫu thiệp phân loại chi tiết theo phong cách, dịp và màu sắc.',
-    canonicalPath: '/mau-thiep',
-  });
-  return (
-    <section className="mx-auto max-w-5xl px-4 py-12 sm:py-16">
-      <h1 className="text-center text-3xl font-bold sm:text-4xl">Chọn bộ thiệp</h1>
-      <p className="mt-3 text-center text-gray-600">
-        Hai bộ sưu tập riêng với bộ lọc chi tiết theo dịp, phong cách, tông màu và hiệu ứng mở thiệp.
-      </p>
-      <div className="mt-10 grid gap-6 sm:grid-cols-2">
-        {TEMPLATE_COLLECTIONS.map((collection) => {
-          const withCount = collection.templates.filter((t) => t.hasEnvelopeEffect).length;
-          const withoutCount = collection.templates.length - withCount;
-          const eventCount = new Set(collection.templates.map((t) => t.eventSubType)).size;
-          const groupCount = new Set(collection.templates.map((t) => t.styleCategory)).size;
-          const subStyleCount = new Set(collection.templates.map((t) => t.subStyle)).size;
-          const colorCount = new Set(collection.templates.map((t) => t.colorTag)).size;
-          return (
-            <Link
-              key={collection.source}
-              to={`/mau-thiep/${collection.slug}${search}`}
-              data-template-collection={collection.source}
-              className="group overflow-hidden rounded-3xl border border-gray-200 bg-white shadow-sm transition hover:border-rose-400 hover:shadow-lg"
-            >
-              <div className="h-64 overflow-hidden bg-rose-50 sm:h-80">
-                <img
-                  src={collection.templates[0].thumbnailUrl}
-                  alt={`Mẫu thiệp ${collection.name}`}
-                  loading="lazy"
-                  className="h-full w-full object-cover object-top transition duration-500 group-hover:scale-105"
-                />
-              </div>
-              <div className="p-6">
-                <h2 className="text-2xl font-bold">{collection.name}</h2>
-                <p className="mt-1.5 text-gray-600">{collection.templates.length} mẫu thiệp</p>
-                <p className="mt-1 text-xs font-medium text-amber-800">
-                  {eventCount} loại dịp · {groupCount} nhóm phong cách · {subStyleCount} phong cách chi tiết · {colorCount} tông màu
-                </p>
-                <div className="mt-3 flex flex-wrap gap-2 text-xs font-medium">
-                  <span className="rounded-full border border-rose-200 bg-rose-50 px-3 py-1 text-rose-700">
-                    Đã có hiệu ứng mở: {withCount}
-                  </span>
-                  <span className="rounded-full border border-gray-200 bg-gray-100 px-3 py-1 text-gray-700">
-                    Chưa có hiệu ứng mở: {withoutCount}
-                  </span>
-                </div>
-                <span className="mt-5 inline-flex items-center gap-2 font-medium text-rose-600">
-                  Xem bộ thiệp <ChevronRight className="h-4 w-4" />
-                </span>
-              </div>
-            </Link>
-          );
-        })}
-      </div>
-    </section>
-  );
-}
-
 export function TemplatesPage(props: TemplatesPageProps) {
   const { collection: slug } = useParams();
-  if (!slug) return <TemplateCollectionChooser />;
-  const collection = TEMPLATE_COLLECTIONS.find((item) => item.slug === slug);
-  if (!collection) return <Navigate to="/mau-thiep" replace />;
-  return <TemplateCollectionPage key={collection.source} {...props} collection={collection} />;
+  if (slug && slug !== 'cinelove') {
+    return <Navigate to="/mau-thiep" replace />;
+  }
+  return <TemplateCollectionPage key="CINELOVE" {...props} collection={TEMPLATE_COLLECTIONS[0]} />;
 }

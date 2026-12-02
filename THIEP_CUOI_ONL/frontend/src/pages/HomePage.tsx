@@ -31,194 +31,16 @@ interface HomePageProps {
   onVideoDemo?: (template: WeddingTemplate) => void;
 }
 
-interface CoverflowItem {
-  slug: string;
-  name: string;
-  imageUrl: string;
-  desc: string;
-  tags: string[];
-  isNew?: boolean;
-}
-
-const COVERFLOW_TEMPLATES: CoverflowItem[] = [
-  {
-    slug: 'minimalism_darkred',
-    name: 'Minimalism - Đỏ Đậm',
-    imageUrl:
-      '/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/listing/minimalism_darkred.d60d4ed8.webp',
-    desc: 'Tối giản sang trọng với nền kem, tông đỏ đô, hoa mẫu đơn và dấu sáp trái tim',
-    tags: ['Tối giản', 'Đỏ Đậm'],
-  },
-  {
-    slug: 'minimalism_brown',
-    name: 'Minimalism - Nâu',
-    imageUrl:
-      '/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/listing/minimalism_brown.4ee237c0.webp',
-    desc: 'Phong cách Hàn Quốc ấm áp với tông nâu kem và khung ảnh kỷ niệm tinh tế',
-    tags: ['Tối giản', 'Nâu'],
-  },
-  {
-    slug: 'song_hy_green',
-    name: 'Song Hỷ - Xanh',
-    imageUrl:
-      '/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/listing/song_hy_green.7f0d10fa.webp',
-    desc: 'Sự kết hợp hài hòa giữa chữ Song Hỷ truyền thống và sắc xanh rêu hiện đại',
-    tags: ['Truyền thống', 'Xanh'],
-  },
-  {
-    slug: 'minimalism_darkblue',
-    name: 'Minimalism - Lam Đậm',
-    imageUrl:
-      '/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/listing/minimalism_darkblue.4cb70355.webp',
-    desc: 'Vẻ đẹp thanh lịch, trang nhã với sắc xanh lam đậm hiện đại',
-    tags: ['Tối giản', 'Lam Đậm'],
-  },
-  {
-    slug: 'boho_floral_green',
-    name: 'Hoa Mộc - Xanh',
-    imageUrl:
-      '/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/listing/boho_floral_green.ad64d9e9.webp',
-    desc: 'Họa tiết hoa lá tự nhiên nhẹ nhàng cho tiệc cưới ngoài trời hoặc sân vườn',
-    tags: ['Hoa lá', 'Xanh'],
-  },
-  {
-    slug: 'song_hy_red',
-    name: 'Song Hỷ - Đỏ',
-    imageUrl:
-      '/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/listing/song_hy_red.197afce7.webp',
-    desc: 'Sắc đỏ truyền thống rực rỡ, chuẩn phong tục lễ cưới Việt Nam',
-    tags: ['Truyền thống', 'Đỏ'],
-  },
-  {
-    slug: 'song_hy_v2_red',
-    name: 'Song Hỷ V2 - Đỏ',
-    imageUrl:
-      '/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/listing/song_hy_v2_red.b7d86a91.webp',
-    desc: 'Thiết kế Song Hỷ thế hệ mới với bố cục trang trọng và điểm nhấn ánh kim',
-    tags: ['Truyền thống', 'Đỏ'],
-    isNew: true,
-  },
-  {
-    slug: 'minimalism_darkbrown',
-    name: 'Minimalism - Nâu Đậm',
-    imageUrl:
-      '/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/listing/minimalism_darkbrown.06e3bfff.webp',
-    desc: 'Tông nâu trầm cổ điển kết hợp nghệ thuật sắp đặt chữ tinh tế',
-    tags: ['Tối giản', 'Nâu Đậm'],
-    isNew: true,
-  },
-  {
-    slug: 'jasmine_white',
-    name: 'Mai Lan - Trắng',
-    imageUrl:
-      '/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/listing/jasmine_white.16e1ed7f.webp',
-    desc: 'Sắc trắng tinh khôi điểm xuyết hoa nhài thanh khiết',
-    tags: ['Hoa lá', 'Trắng'],
-  },
-  {
-    slug: 'silk_ribbon_green',
-    name: 'Tơ Duyên - Xanh',
-    imageUrl:
-      '/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/listing/silk_ribbon_green.0e99b42a.webp',
-    desc: 'Dải lụa mềm mại tượng trưng cho sợi tơ hồng gắn kết đôi lứa',
-    tags: ['Hiện đại', 'Xanh'],
-  },
-  {
-    slug: 'minimalism_green',
-    name: 'Minimalism - Xanh',
-    imageUrl:
-      '/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/listing/minimalism_green.18f0f6fd.webp',
-    desc: 'Phong cách tối giản tươi mát với tông xanh lá dịu mắt',
-    tags: ['Tối giản', 'Xanh'],
-  },
-  {
-    slug: 'glass_garden_green',
-    name: 'Vườn Kính - Xanh',
-    imageUrl:
-      '/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/listing/glass_garden_green.aacdf716.webp',
-    desc: 'Không gian khu vườn ngập tràn ánh sáng và hoa cỏ lãng mạn',
-    tags: ['Hoa lá', 'Xanh'],
-  },
-  {
-    slug: 'applique_lace_white',
-    name: 'Ren Thêu - Trắng',
-    imageUrl:
-      '/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/listing/applique_lace_white.4c8cc4dc.webp',
-    desc: 'Lấy cảm hứng từ họa tiết ren váy cưới thêu tay tỉ mỉ, kiêu sa',
-    tags: ['Sang trọng', 'Trắng'],
-    isNew: true,
-  },
-  {
-    slug: 'dragon_phoenix_v3_red',
-    name: 'Long Phụng V3 - Đỏ',
-    imageUrl:
-      '/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/listing/dragon_phoenix_v3_red.e041b5dd.webp',
-    desc: 'Họa tiết Rồng Phượng sum vầy mang đậm bản sắc văn hóa Á Đông',
-    tags: ['Truyền thống', 'Đỏ'],
-  },
-  {
-    slug: 'silk_ribbon_darkred',
-    name: 'Tơ Duyên - Đỏ Đậm',
-    imageUrl:
-      '/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/listing/silk_ribbon_darkred.5ee948b0.webp',
-    desc: 'Sắc đỏ rượu vang quyến rũ hòa quyện cùng nét chữ bay bổng',
-    tags: ['Sang trọng', 'Đỏ Đậm'],
-  },
-  {
-    slug: 'baroque_v2_darkgreen',
-    name: 'Baroque V2 - Xanh Đậm',
-    imageUrl:
-      '/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/listing/baroque_v2_darkgreen.d32942f1.webp',
-    desc: 'Hoa văn hoàng gia cổ điển Châu Âu trên nền xanh lục bảo quyền quý',
-    tags: ['Sang trọng', 'Xanh Đậm'],
-  },
-  {
-    slug: 'baroque_gold',
-    name: 'Baroque - Vàng',
-    imageUrl:
-      '/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/listing/baroque_gold.b694b292.webp',
-    desc: 'Vẻ đẹp lộng lẫy, vương giả với họa tiết Baroque mạ vàng',
-    tags: ['Sang trọng', 'Vàng'],
-  },
-  {
-    slug: 'marble_yellow',
-    name: 'Cẩm Thạch - Vàng',
-    imageUrl:
-      '/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/listing/marble_yellow.e8c15e5a.webp',
-    desc: 'Vân đá cẩm thạch sang trọng điểm xuyết sắc vàng ấm áp',
-    tags: ['Hiện đại', 'Vàng'],
-    isNew: true,
-  },
-  {
-    slug: 'baroque_v2_darkred',
-    name: 'Baroque V2 - Đỏ Đậm',
-    imageUrl:
-      '/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/listing/baroque_v2_darkred.fb78df9c.webp',
-    desc: 'Phong cách quý tộc cổ điển với sắc đỏ nhung trầm ấm',
-    tags: ['Sang trọng', 'Đỏ Đậm'],
-  },
-  {
-    slug: 'dried_flower_v2_green',
-    name: 'Hoa Khô V2 - Xanh',
-    imageUrl:
-      '/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/listing/dried_flower_v2_green.039f496a.webp',
-    desc: 'Nét đẹp mộc mạc, thơ mộng của hoa khô vintage và màu xanh olive',
-    tags: ['Hoa lá', 'Xanh'],
-    isNew: true,
-  },
-];
-
-interface ChungDoiReview {
+interface CustomerReviewItem {
   id: string;
   platform: 'Google' | 'Facebook';
   date: string;
   author: string;
-  avatarUrl?: string;
   content: string;
   link: string;
 }
 
-const CHUNGDOI_REVIEWS: ChungDoiReview[] = [
+const CUSTOMER_HOME_REVIEWS: CustomerReviewItem[] = [
   {
     id: 'rev-1',
     platform: 'Google',
@@ -232,8 +54,6 @@ const CHUNGDOI_REVIEWS: ChungDoiReview[] = [
     platform: 'Facebook',
     date: 'Tháng 8/2026',
     author: 'Hoàng Tân',
-    avatarUrl:
-      '/legacy/chungdoi/chungdoi.com/_next/image.url_2Fimages_2Freviewer-avatars_2Ffacebook-hoang-tan-2026-08-18.webp_w_96_q_75.webp',
     content: 'Mẫu mã nhiều tha hồ tự lựa chọn\ngiá cả phải chăng\n😘😘',
     link: 'https://www.facebook.com',
   },
@@ -242,8 +62,6 @@ const CHUNGDOI_REVIEWS: ChungDoiReview[] = [
     platform: 'Google',
     date: 'Tháng 9/2026',
     author: 'Leductrung Le',
-    avatarUrl:
-      '/legacy/chungdoi/chungdoi.com/_next/image.url_2Fimages_2Freviewer-avatars_2Fgoogle-le-duc-trung-2026-09.webp_w_96_q_75.webp',
     content:
       'Mẫu mã thiệp của shop rất đẹp và đa dạng. Shop hỗ trợ siêu nhiệt tình và chu đáo. Mình cảm thấy rất hài lòng. Sau này ai cưới mình sẽ gthieu để sử dụng tiếp sản phẩm bên shop',
     link: 'https://www.google.com/maps',
@@ -253,8 +71,6 @@ const CHUNGDOI_REVIEWS: ChungDoiReview[] = [
     platform: 'Facebook',
     date: 'Tháng 7/2026',
     author: 'Đinh Thị Thu Thương',
-    avatarUrl:
-      '/legacy/chungdoi/chungdoi.com/_next/image.url_2Fimages_2Freviewer-avatars_2Ffacebook-dinh-thi-thu-thuong-2026-07-24.webp_w_96_q_75.webp',
     content: 'Nhanh , đẹp , tiện lợi . 10điểm',
     link: 'https://www.facebook.com',
   },
@@ -263,8 +79,6 @@ const CHUNGDOI_REVIEWS: ChungDoiReview[] = [
     platform: 'Google',
     date: 'Tháng 9/2026',
     author: 'vũ duyên',
-    avatarUrl:
-      '/legacy/chungdoi/chungdoi.com/_next/image.url_2Fimages_2Freviewer-avatars_2Fgoogle-vu-duyen-2026-09.webp_w_96_q_75.webp',
     content:
       'Quá uy tín,nhiệt tình và đa dạng thỏa thích làm thiệp.1 nghìn điểm nha shop ơi.ai sắp muốn làm thiệp online mà bỏ qua App này thì phí lắm ạ.rẻ-đẹp-chất lượng và đúng theo mẫu dâu rể yêu thích và thỏa sức tạo thiệp❤️❤️❤️',
     link: 'https://www.google.com/maps',
@@ -274,8 +88,6 @@ const CHUNGDOI_REVIEWS: ChungDoiReview[] = [
     platform: 'Facebook',
     date: 'Tháng 7/2026',
     author: 'Hương Vũ',
-    avatarUrl:
-      '/legacy/chungdoi/chungdoi.com/_next/image.url_2Fimages_2Freviewer-avatars_2Ffacebook-huong-vu-2026-07-06.webp_w_96_q_75.webp',
     content: 'Thiệp rất đầy đủ thông tin, đẹp và dễ làm ạ, tư vấn cũng rất nhiệt tình ạ ❤',
     link: 'https://www.facebook.com',
   },
@@ -284,8 +96,6 @@ const CHUNGDOI_REVIEWS: ChungDoiReview[] = [
     platform: 'Google',
     date: 'Tháng 9/2026',
     author: 'Vinh Le',
-    avatarUrl:
-      '/legacy/chungdoi/chungdoi.com/_next/image.url_2Fimages_2Freviewer-avatars_2Fgoogle-vinh-le-2026-09.webp_w_96_q_75.webp',
     content: 'Mẫu đẹp, sang trọng và rất tiện lợi lun',
     link: 'https://www.google.com/maps',
   },
@@ -294,8 +104,6 @@ const CHUNGDOI_REVIEWS: ChungDoiReview[] = [
     platform: 'Facebook',
     date: 'Tháng 5/2026',
     author: 'Thoại Võ',
-    avatarUrl:
-      '/legacy/chungdoi/chungdoi.com/_next/image.url_2Fimages_2Freviewer-avatars_2Ffacebook-thoai-vo-2026-05-27.webp_w_96_q_75.webp',
     content: 'Nhanh tiện đẹp thiệp giữ được lâu về sau này. Cảm ơn shop ạ',
     link: 'https://www.facebook.com',
   },
@@ -304,8 +112,6 @@ const CHUNGDOI_REVIEWS: ChungDoiReview[] = [
     platform: 'Google',
     date: 'Tháng 9/2026',
     author: 'Cheese',
-    avatarUrl:
-      '/legacy/chungdoi/chungdoi.com/_next/image.url_2Fimages_2Freviewer-avatars_2Fgoogle-cheese-2026-09.webp_w_96_q_75.webp',
     content:
       'Mẫu thiệp đa dạng, dễ sử dụng, có thể tạo song ngữ. Đội ngũ hỗ trợ rất nhiệt tình. Mình đã sử dụng dịch vụ và rất hài lòng.',
     link: 'https://www.google.com/maps',
@@ -315,8 +121,6 @@ const CHUNGDOI_REVIEWS: ChungDoiReview[] = [
     platform: 'Facebook',
     date: 'Tháng 5/2026',
     author: 'Lý Hoàng Gia Thư',
-    avatarUrl:
-      '/legacy/chungdoi/chungdoi.com/_next/image.url_2Fimages_2Freviewer-avatars_2Ffacebook-ly-hoang-gia-thu-2026-05-08.webp_w_96_q_75.webp',
     content: 'Rất tốt và rất nhiệt tình đáng yêu',
     link: 'https://www.facebook.com',
   },
@@ -325,8 +129,6 @@ const CHUNGDOI_REVIEWS: ChungDoiReview[] = [
     platform: 'Google',
     date: 'Tháng 9/2026',
     author: 'Em37 Hoang',
-    avatarUrl:
-      '/legacy/chungdoi/chungdoi.com/_next/image.url_2Fimages_2Freviewer-avatars_2Fgoogle-em37-hoang-2026-09.webp_w_96_q_75.webp',
     content: 'Shop có nhiều mẫu thiệp onl đẹp lắm, m.n vào xem thử',
     link: 'https://www.google.com/maps',
   },
@@ -335,8 +137,6 @@ const CHUNGDOI_REVIEWS: ChungDoiReview[] = [
     platform: 'Facebook',
     date: 'Tháng 5/2026',
     author: 'Ánh Dươngg',
-    avatarUrl:
-      '/legacy/chungdoi/chungdoi.com/_next/image.url_2Fimages_2Freviewer-avatars_2Ffacebook-anh-duongg-2026-05-06.webp_w_96_q_75.webp',
     content: 'thiệp đẹp tư vẫn nhiệt tình lắm !!',
     link: 'https://www.facebook.com',
   },
@@ -345,8 +145,6 @@ const CHUNGDOI_REVIEWS: ChungDoiReview[] = [
     platform: 'Google',
     date: 'Tháng 8/2026',
     author: 'Huong Pham',
-    avatarUrl:
-      '/legacy/chungdoi/chungdoi.com/_next/image.url_2Fimages_2Freviewer-avatars_2Fgoogle-huong-pham-2026-08.webp_w_96_q_75.webp',
     content:
       'Thực sự rất vui vì trải nghiệm làm thiệp tại đây. Không chỉ có kho mẫu đẹp, đa dạng mà dịch vụ chăm sóc khách hàng mới là điểm cộng lớn nhất. Các bạn hỗ trợ cực kỳ nhiệt huyết, giải đáp mọi thắc mắc chi tiết. Cảm ơn các bạn đã tạo ra sản phẩm tuyệt vời! Chúc các bạn ngày càng phát triển nhé❤️',
     link: 'https://www.google.com/maps',
@@ -356,8 +154,6 @@ const CHUNGDOI_REVIEWS: ChungDoiReview[] = [
     platform: 'Facebook',
     date: 'Tháng 5/2026',
     author: 'Mai Ánh',
-    avatarUrl:
-      '/legacy/chungdoi/chungdoi.com/_next/image.url_2Fimages_2Freviewer-avatars_2Ffacebook-mai-anh-2026-05-01.webp_w_96_q_75.webp',
     content: '10 điểm không có nhưngg',
     link: 'https://www.facebook.com',
   },
@@ -366,43 +162,8 @@ const CHUNGDOI_REVIEWS: ChungDoiReview[] = [
     platform: 'Google',
     date: 'Tháng 8/2026',
     author: 'Huỳnh Trần Anh Thư',
-    avatarUrl:
-      '/legacy/chungdoi/chungdoi.com/_next/image.url_2Fimages_2Freviewer-avatars_2Fgoogle-huynh-tran-anh-thu-2026-08.webp_w_96_q_75.webp',
     content: 'Shop tư vấn nhiệt tình, chu đáo, tận tâm, mẫu thiệp đa dạng, đẹp, sang trọng',
     link: 'https://www.google.com/maps',
-  },
-];
-
-const TEMPLATE_SWITCH_PREVIEWS = [
-  {
-    slug: 'minimalism_darkred',
-    name: 'Minimalism - Đỏ Đậm',
-    imageUrl:
-      '/legacy/chungdoi/chungdoi.com/_next/image.url_2Fimages_2Fhomepage_2Ftemplate-switch_2Fv2_2Fvi_2Fminimalism_darkred.webp_w_3840_q_75.jpg',
-  },
-  {
-    slug: 'song_hy_green',
-    name: 'Song Hỷ - Xanh',
-    imageUrl:
-      '/legacy/chungdoi/chungdoi.com/_next/image.url_2Fimages_2Fhomepage_2Ftemplate-switch_2Fv2_2Fvi_2Fsong_hy_green.webp_w_3840_q_75.jpg',
-  },
-  {
-    slug: 'minimalism_brown',
-    name: 'Minimalism - Nâu',
-    imageUrl:
-      '/legacy/chungdoi/chungdoi.com/_next/image.url_2Fimages_2Fhomepage_2Ftemplate-switch_2Fv2_2Fvi_2Fminimalism_brown.webp_w_3840_q_75.jpg',
-  },
-  {
-    slug: 'dragon_phoenix_v3_red',
-    name: 'Long Phụng V3 - Đỏ',
-    imageUrl:
-      '/legacy/chungdoi/chungdoi.com/_next/image.url_2Fimages_2Fhomepage_2Ftemplate-switch_2Fv2_2Fvi_2Fdragon_phoenix_v3_red.webp_w_3840_q_75.jpg',
-  },
-  {
-    slug: 'baroque_v2_darkred',
-    name: 'Baroque V2 - Đỏ Đậm',
-    imageUrl:
-      '/legacy/chungdoi/chungdoi.com/_next/image.url_2Fimages_2Fhomepage_2Ftemplate-switch_2Fv2_2Fvi_2Fbaroque_v2_darkred.webp_w_3840_q_75.webp',
   },
 ];
 
@@ -638,7 +399,7 @@ const HANDBOOK_POSTS = [
       'Hướng dẫn lập bảng dự toán chi phí đám cưới đầy đủ nhất cho cả nhà trai và nhà gái. Khám phá các khoản mục cần chi và bí quyết tối ưu ngân sách hiệu quả.',
     readTime: '12 phút đọc',
     imageUrl:
-      '/legacy/chungdoi/chungdoi.com/_next/image.url_2Fimages_2Fog_2Fdu-toan-chi-phi-dam-cuoi.webp_w_3840_q_75.jpg',
+      '/legacy/cinelove/cinelove.me/images/cam-nang/nghi-le/trap-dam-ngo.webp',
   },
   {
     id: 'post-2',
@@ -647,25 +408,25 @@ const HANDBOOK_POSTS = [
       'Bí quyết lên danh sách khách mời đám cưới chi tiết từ A-Z. Hướng dẫn cách phân nhóm, lọc khách mời và quản lý số lượng bàn tiệc hiệu quả nhất cho cô dâu chú rể.',
     readTime: '10 phút đọc',
     imageUrl:
-      '/legacy/chungdoi/chungdoi.com/_next/image.url_2Fimages_2Fog_2Fwedding-guest-list.webp_w_3840_q_75.jpg',
+      '/legacy/cinelove/_external/assets.cinelove.me/templates/assets/5731de59-c0f3-4fa7-9860-e5e47b829ce3/0660702c-af3c-42e6-8978-b23bf1e51c39.jpg',
   },
   {
     id: 'post-3',
     title: 'Top 10 Mẫu Thiệp Cưới Online Đẹp Nhất 2026: Sang Trọng, Hiện Đại & Đậm Chất Riêng',
     summary:
-      'Khám phá bảng xếp hạng 10 mẫu thiệp cưới online (thiệp điện tử) dẫn đầu xu hướng năm 2026 trên Chung Đôi, từ phong cách truyền thống Á Đông đến tối giản hiện đại và sang trọng cổ điển.',
+      'Khám phá bảng xếp hạng 10 mẫu thiệp cưới online (thiệp điện tử) dẫn đầu xu hướng năm 2026 trên CineLove, từ phong cách truyền thống Á Đông đến tối giản hiện đại và sang trọng cổ điển.',
     readTime: '10 phút đọc',
     imageUrl:
-      '/legacy/chungdoi/chungdoi.com/_next/image.url_2Fimages_2Fog_2Ftop-10-best-online-wedding-card-designs-2026-vi.webp_w_3840_q_75.webp',
+      '/legacy/cinelove/_external/assets.cinelove.me/templates/assets/0189eb35-5cf1-4525-a8d0-867f70e0bf67/b51f0c79-7294-4c57-a8f2-227681a33969.jpg',
   },
   {
     id: 'post-4',
     title: 'Cách Đổi Mẫu Thiệp Cưới Online Mà Không Cần Nhập Lại Thông Tin',
     summary:
-      'Tìm hiểu cách đổi sang mẫu thiệp cưới online mới trên Chung Đôi mà vẫn giữ nguyên thông tin đám cưới, ảnh và cài đặt hiện có.',
+      'Tìm hiểu cách đổi sang mẫu thiệp cưới online mới trên CineLove mà vẫn giữ nguyên thông tin đám cưới, ảnh và cài đặt hiện có.',
     readTime: '5 phút đọc',
     imageUrl:
-      '/legacy/chungdoi/chungdoi.com/_next/image.url_2Fimages_2Fog_2Fchange-wedding-invitation-template-vi-v1.webp_w_3840_q_75.jpg',
+      '/legacy/cinelove/_external/assets.cinelove.me/templates/assets/a2f11727-8717-46db-ada4-ff29271ce53b/0b6a64d0-658b-4bb9-916b-9fa6a26c68bc.jpeg',
   },
   {
     id: 'post-5',
@@ -674,29 +435,29 @@ const HANDBOOK_POSTS = [
       'Hướng dẫn chi tiết cách ghi thông tin trên thiệp cưới cho từng nghi lễ Vu Quy, Tân Hôn, Thành Hôn, Báo Hỷ và cách ghi tên khách mời lịch sự, trang trọng.',
     readTime: '5 phút đọc',
     imageUrl:
-      '/legacy/chungdoi/chungdoi.com/_next/image.url_2Fimages_2Fog_2Fwedding-invitation-content-vi-v3.webp_w_3840_q_75.jpg',
+      '/legacy/cinelove/_external/assets.cinelove.me/templates/assets/aaff9931-20bd-4982-9db6-6c39ac52fdc9/18019917-8748-4b66-b2c1-29a80b47ea46.jpg',
   },
   {
     id: 'post-6',
     title: 'Hướng Dẫn Tạo và Tải Thiệp Cưới Dạng Ảnh Đẹp Mắt (Miễn Phí)',
     summary:
-      'Khám phá cách tạo và tải thiệp cưới dạng ảnh chất lượng cao hoàn toàn miễn phí trên ChungĐôi. Dễ dàng chia sẻ qua Zalo, Facebook hoặc in ấn.',
+      'Khám phá cách tạo và tải thiệp cưới dạng ảnh chất lượng cao hoàn toàn miễn phí trên CineLove. Dễ dàng chia sẻ qua Zalo, Facebook hoặc in ấn.',
     readTime: '4 phút đọc',
     imageUrl:
-      '/legacy/chungdoi/chungdoi.com/_next/image.url_2Fimages_2Fog_2Fcach-tao-va-tai-thiep-cuoi-dang-anh-v1.webp_w_3840_q_75.jpg',
+      '/legacy/cinelove/_external/assets.cinelove.me/uploads/0f767b27-a71b-47a7-9e12-f4992f0c79f7/7d8cfbd9-0801-49f9-9181-0dac4c6ec710.jfif',
   },
 ];
 
-const CHUNGDOI_FAQS = [
+const HOME_FAQS = [
   {
-    id: 'cd-faq-1',
+    id: 'cl-faq-1',
     question: 'Thiệp cưới online là gì?',
     answer: (
       <div className="space-y-3">
         <p>
           Thiệp cưới online là một trang web riêng biệt và hiện đại, giúp các cặp đôi tự tạo thiệp cưới online một cách độc đáo. Đây không chỉ là một lời mời cưới đơn thuần thay thế thiệp giấy, mà còn là một không gian kỷ niệm kỹ thuật số của riêng bạn.
         </p>
-        <p>Với thiệp cưới online từ ChungĐôi.com, bạn có thể:</p>
+        <p>Với thiệp cưới online từ CineLove, bạn có thể:</p>
         <ul className="ml-2 list-inside list-disc space-y-2">
           <li>
             Làm thiệp cưới online với vô số tính năng hữu ích như gửi lời chúc mừng, nhận tiền mừng qua QR code, và quản lý khách mời thông minh.
@@ -712,17 +473,17 @@ const CHUNGDOI_FAQS = [
     ),
   },
   {
-    id: 'cd-faq-2',
+    id: 'cl-faq-2',
     question: 'Làm thế nào để tạo thiệp cưới online?',
     answer: (
       <div className="space-y-3">
         <p>Bạn có thể tự tạo thiệp cưới online chỉ trong 3 bước đơn giản:</p>
         <ol className="ml-2 list-inside list-decimal space-y-3">
           <li>
-            <strong>Đăng ký tài khoản:</strong> Truy cập chungdoi.com và tạo một tài khoản miễn phí.
+            <strong>Đăng ký tài khoản:</strong> Truy cập cinelove.me và tạo một tài khoản miễn phí.
           </li>
           <li>
-            <strong>Thiết kế thiệp:</strong> Chọn mẫu thiệp bạn yêu thích từ thư viện 277 mẫu, sau đó tùy chỉnh thông tin, hình ảnh và video.
+            <strong>Thiết kế thiệp:</strong> Chọn mẫu thiệp bạn yêu thích từ thư viện 188 mẫu, sau đó tùy chỉnh thông tin, hình ảnh và video.
           </li>
           <li>
             <strong>Chia sẻ:</strong> Sau khi hoàn thành, bạn chỉ cần xuất bản thiệp và chia sẻ đường link độc đáo của mình đến bạn bè và người thân.
@@ -732,7 +493,7 @@ const CHUNGDOI_FAQS = [
     ),
   },
   {
-    id: 'cd-faq-3',
+    id: 'cl-faq-3',
     question: 'Chi phí tạo thiệp cưới online là bao nhiêu?',
     answer: (
       <div className="space-y-3">
@@ -747,7 +508,7 @@ const CHUNGDOI_FAQS = [
     ),
   },
   {
-    id: 'cd-faq-4',
+    id: 'cl-faq-4',
     question: 'Thiệp cưới online được sử dụng như thế nào?',
     answer: (
       <div className="space-y-3">
@@ -766,18 +527,18 @@ const CHUNGDOI_FAQS = [
     ),
   },
   {
-    id: 'cd-faq-5',
+    id: 'cl-faq-5',
     question: 'Tôi có cần kiến thức lập trình hay thiết kế để tạo thiệp cưới online không?',
     answer: (
       <div className="space-y-3">
         <p>
-          Bạn không cần bất kỳ kiến thức lập trình hay thiết kế nào để tạo thiệp cưới online trên chungdoi.com. Nền tảng được thiết kế với giao diện trực quan, thân thiện, giúp bạn có thể tự tạo thiệp cưới online một cách dễ dàng chỉ bằng vài thao tác kéo thả và điền thông tin.
+          Bạn không cần bất kỳ kiến thức lập trình hay thiết kế nào để tạo thiệp cưới online trên cinelove.me. Nền tảng được thiết kế với giao diện trực quan, thân thiện, giúp bạn có thể tự tạo thiệp cưới online một cách dễ dàng chỉ bằng vài thao tác kéo thả và điền thông tin.
         </p>
       </div>
     ),
   },
   {
-    id: 'cd-faq-6',
+    id: 'cl-faq-6',
     question: 'Tôi cần chuẩn bị những thông tin gì để tạo thiệp cưới online?',
     answer: (
       <div className="space-y-3">
@@ -803,7 +564,7 @@ const CHUNGDOI_FAQS = [
     ),
   },
   {
-    id: 'cd-faq-7',
+    id: 'cl-faq-7',
     question: 'Tôi có thể chỉnh sửa thông tin sau khi đã xuất bản thiệp không?',
     answer: (
       <div className="space-y-3">
@@ -814,12 +575,12 @@ const CHUNGDOI_FAQS = [
     ),
   },
   {
-    id: 'cd-faq-8',
+    id: 'cl-faq-8',
     question: 'Tôi có thể gửi thiệp cho tối đa bao nhiêu người?',
     answer: (
       <div className="space-y-3">
         <p>
-          Khi làm thiệp cưới tại chungdoi.com, bạn có thể gửi thiệp mời đến một số lượng khách mời không giới hạn. Chỉ cần chia sẻ đường link thiệp, bạn có thể dễ dàng lan tỏa niềm vui đến tất cả bạn bè và người thân của mình một cách nhanh chóng.
+          Khi làm thiệp cưới tại cinelove.me, bạn có thể gửi thiệp mời đến một số lượng khách mời không giới hạn. Chỉ cần chia sẻ đường link thiệp, bạn có thể dễ dàng lan tỏa niềm vui đến tất cả bạn bè và người thân của mình một cách nhanh chóng.
         </p>
       </div>
     ),
@@ -832,7 +593,7 @@ export function HomePage({
   onVideoDemo,
 }: HomePageProps) {
   usePageMetadata({
-    title: 'Làm thiệp cưới online miễn phí | ChungĐôi.com',
+    title: 'Làm thiệp cưới online miễn phí | CineLove',
     description:
       'Làm thiệp cưới online miễn phí trong vài phút. Cuộc sống hối hả, nhưng tình người vẫn vẹn nguyên. Đổi mẫu không mất thông tin, tạo link riêng từng khách và quản lý RSVP dễ dàng.',
     canonicalPath: '/',
@@ -842,7 +603,32 @@ export function HomePage({
   const featuredTemplates = getFeaturedTemplates();
   const pricingPlans = getPricingPlans();
 
-  // State cho 3D Coverflow Carousel (20 mẫu Chung Đôi)
+  const coverflowTemplates = allTemplates
+    .filter((t) => t.eventType === 'WEDDING')
+    .slice(0, 20)
+    .map((t) => ({
+      slug: t.originalSlug,
+      name: t.name,
+      imageUrl: t.thumbnailUrl,
+      desc: t.description,
+      tags: [t.styleLabel, t.colorLabel],
+      isNew: t.isNew,
+      template: t,
+    }));
+
+  const templateSwitchPreviews = allTemplates
+    .filter((t) => t.eventType === 'WEDDING')
+    .slice(0, 5)
+    .map((t) => ({
+      slug: t.originalSlug,
+      name: t.name,
+      imageUrl: t.thumbnailUrl,
+    }));
+
+  const coverflowLength = coverflowTemplates.length || 1;
+  const switchLength = templateSwitchPreviews.length || 1;
+
+  // State cho 3D Coverflow Carousel (20 mẫu CineLove)
   const [activeCoverflowIndex, setActiveCoverflowIndex] = useState(5);
   const dragStartXRef = useRef<number | null>(null);
   // State cho phần Đổi mẫu tự do (5 mẫu tự động chuyển)
@@ -850,7 +636,7 @@ export function HomePage({
   // State cho phần Đa ngôn ngữ (21 ngôn ngữ)
   const [activeLangIndex, setActiveLangIndex] = useState(1); // Mặc định English song ngữ
   // State cho FAQ Accordion
-  const [openFaqId, setOpenFaqId] = useState<string>('cd-faq-1');
+  const [openFaqId, setOpenFaqId] = useState<string>('cl-faq-1');
   // State cho chấm tròn phần Đánh giá khách hàng
   const [activeReviewDot, setActiveReviewDot] = useState(0);
   const reviewScrollRef = useRef<HTMLDivElement | null>(null);
@@ -859,18 +645,18 @@ export function HomePage({
   // Khi chuyển sang mẫu mới, ảnh thiệp ở giữa sẽ tự cuộn nhẹ từ trên xuống (~40%).
   useEffect(() => {
     const timer = window.setTimeout(() => {
-      setActiveCoverflowIndex((prev) => (prev + 1) % COVERFLOW_TEMPLATES.length);
+      setActiveCoverflowIndex((prev) => (prev + 1) % coverflowLength);
     }, 5500);
     return () => window.clearTimeout(timer);
-  }, [activeCoverflowIndex]);
+  }, [activeCoverflowIndex, coverflowLength]);
 
   // Tự động xoay mẫu ở phần "Đổi mẫu không cần nhập lại thông tin"
   useEffect(() => {
     const timer = window.setInterval(() => {
-      setActiveSwitchIndex((prev) => (prev + 1) % TEMPLATE_SWITCH_PREVIEWS.length);
+      setActiveSwitchIndex((prev) => (prev + 1) % switchLength);
     }, 3200);
     return () => window.clearInterval(timer);
-  }, []);
+  }, [switchLength]);
 
   const handleOpenTemplateBySlug = (slug: string, name?: string) => {
     const normalizedName = name?.trim().toLowerCase();
@@ -883,23 +669,6 @@ export function HomePage({
           (normalizedName && tpl.name.trim().toLowerCase() === normalizedName)
       ) ?? featuredTemplates[0];
     onPreviewTemplate(found);
-  };
-
-  const handleOpenVideoDemoBySlug = (slug: string, name?: string) => {
-    const normalizedName = name?.trim().toLowerCase();
-    const found =
-      allTemplates.find(
-        (tpl) =>
-          tpl.thumbnailUrl.includes(`/${slug}.`) ||
-          tpl.originalSlug === slug ||
-          tpl.id.includes(slug) ||
-          (normalizedName && tpl.name.trim().toLowerCase() === normalizedName)
-      ) ?? featuredTemplates[0];
-    if (onVideoDemo) {
-      onVideoDemo(found);
-    } else {
-      onPreviewTemplate(found);
-    }
   };
 
   const scrollToReviewCard = (index: number) => {
@@ -918,10 +687,10 @@ export function HomePage({
   return (
     <div className="bg-[#f7f5f5] text-[#161616]">
       {/* =====================================================================
-          1. HERO SECTION CHUẨN CHUNG ĐÔI (sec_0)
+          1. HERO SECTION CHUẨN CINELOVE
          ===================================================================== */}
       <section className="relative overflow-hidden py-10 md:py-20">
-        {/* Ảnh nền Hero được làm mờ dần xuống dưới giống hệt chungdoi.com */}
+        {/* Ảnh nền Hero được làm mờ dần xuống dưới */}
         <div
           className="pointer-events-none absolute inset-x-0 top-0 z-0 h-[55%] lg:h-full"
           style={{
@@ -932,22 +701,22 @@ export function HomePage({
           }}
         >
           <img
-            alt="Cặp đôi cô dâu chú rể hạnh phúc bên nhau - Thiệp cưới online Chung Đôi"
+            alt="Cặp đôi cô dâu chú rể hạnh phúc bên nhau - Thiệp cưới online CineLove"
             fetchPriority="high"
             width={1920}
             height={1080}
             className="h-full w-full object-cover object-top opacity-25 lg:object-center"
-            src="/legacy/chungdoi/chungdoi.com/_next/image.url_2Fimages_2Fbanner_hero.webp_w_3840_q_75.webp"
+            src="/legacy/cinelove/_external/assets.cinelove.me/templates/assets/7e275458-268a-4dad-b147-1af6ad9abb46/3704682f-7302-4bc3-a129-e54716e3dc29.webp"
           />
         </div>
 
         <div className="relative z-10 container mx-auto px-4">
           <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-8 lg:grid-cols-2 lg:gap-12">
-            {/* Cột trái: Tiêu đề ChungĐôi.com + H1 + Quote + CTA */}
+            {/* Cột trái: Tiêu đề CineLove + H1 + Quote + CTA */}
             <div className="text-center lg:text-left">
               <div className="mb-3 text-4xl font-bold md:mb-6 md:text-6xl">
-                <span className="font-pattaya font-normal text-[#e11d48]">ChungĐôi</span>
-                <span className="text-2xl font-bold text-[#161616] md:text-4xl">.com</span>
+                <span className="font-pattaya font-normal text-[#e11d48]">Cine</span>
+                <span className="text-3xl font-bold text-[#161616] md:text-5xl">Love</span>
               </div>
 
               <h1 className="mb-4 text-xl font-bold text-[#161616] md:mb-8 md:text-3xl">
@@ -979,7 +748,7 @@ export function HomePage({
                   to="/mau-thiep"
                   className="inline-flex min-h-[52px] items-center gap-2 rounded-full border border-[#ddd6d6] bg-white/90 px-6 py-4 text-sm font-semibold text-[#161616] shadow-2xs transition hover:border-[#e11d48] hover:text-[#e11d48]"
                 >
-                  <span>Xem 277 mẫu thiệp</span>
+                  <span>Xem {allTemplates.length} mẫu thiệp</span>
                 </Link>
               </div>
             </div>
@@ -1006,7 +775,7 @@ export function HomePage({
 
                 {/* Khung Mockup: CHỈ 2 chiếc điện thoại hiển thị thiệp cưới, nền trong suốt 100% */}
                 <div
-                  onClick={() => handleOpenTemplateBySlug('song-hy-do', 'Song Hỷ - Đỏ')}
+                  onClick={() => handleOpenTemplateBySlug('thiep-cuoi-42', 'Thiệp cưới hồng pastel Marry me')}
                   className="animate-hero-mockup-float relative cursor-pointer transition-transform duration-500 hover:scale-[1.02]"
                   title="Chạm để mở xem thiệp mẫu"
                 >
@@ -1026,7 +795,7 @@ export function HomePage({
       </section>
 
       {/* =====================================================================
-          2. 3D COVERFLOW CAROUSEL "MẪU THIỆP CƯỚI ONLINE ĐẸP NHẤT" (sec_1 & sec_3)
+          2. 3D COVERFLOW CAROUSEL "MẪU THIỆP CƯỚI ONLINE ĐẸP NHẤT"
          ===================================================================== */}
       <section className="overflow-hidden bg-[#f7f5f5] py-16">
         <div className="container mx-auto px-4">
@@ -1040,7 +809,7 @@ export function HomePage({
             </p>
           </div>
 
-          {/* Sân khấu 3D Coverflow chuẩn công thức chungdoi.com/vi */}
+          {/* Sân khấu 3D Coverflow */}
           <div
             className="relative h-[400px] touch-pan-y select-none md:h-[500px]"
             style={{ perspective: '1000px' }}
@@ -1056,10 +825,10 @@ export function HomePage({
               dragStartXRef.current = null;
               if (Math.abs(deltaX) > 40) {
                 if (deltaX < 0) {
-                  setActiveCoverflowIndex((prev) => (prev + 1) % COVERFLOW_TEMPLATES.length);
+                  setActiveCoverflowIndex((prev) => (prev + 1) % coverflowLength);
                 } else {
                   setActiveCoverflowIndex(
-                    (prev) => (prev - 1 + COVERFLOW_TEMPLATES.length) % COVERFLOW_TEMPLATES.length
+                    (prev) => (prev - 1 + coverflowLength) % coverflowLength
                   );
                 }
               }
@@ -1070,7 +839,7 @@ export function HomePage({
               type="button"
               onClick={() =>
                 setActiveCoverflowIndex(
-                  (prev) => (prev - 1 + COVERFLOW_TEMPLATES.length) % COVERFLOW_TEMPLATES.length
+                  (prev) => (prev - 1 + coverflowLength) % coverflowLength
                 )
               }
               className=" hidden md:flex absolute top-1/2 left-8 z-[200] -translate-y-1/2 items-center justify-center rounded-full bg-white/90 p-3 text-[#161616] shadow-lg transition-all duration-300 hover:scale-110 hover:bg-white"
@@ -1083,7 +852,7 @@ export function HomePage({
             <button
               type="button"
               onClick={() =>
-                setActiveCoverflowIndex((prev) => (prev + 1) % COVERFLOW_TEMPLATES.length)
+                setActiveCoverflowIndex((prev) => (prev + 1) % coverflowLength)
               }
               className="hidden md:flex absolute top-1/2 right-8 z-[200] -translate-y-1/2 items-center justify-center rounded-full bg-white/90 p-3 text-[#161616] shadow-lg transition-all duration-300 hover:scale-110 hover:bg-white"
               aria-label="Next"
@@ -1091,13 +860,13 @@ export function HomePage({
               <ChevronRight className="h-6 w-6" />
             </button>
 
-            {/* 20 thẻ <article> 3D xoắn lượn sóng trải dài sang 2 bên giống hệt chungdoi.com/vi */}
+            {/* 20 thẻ <article> 3D xoắn lượn sóng trải dài sang 2 bên */}
             <div
               className="relative flex h-full w-full items-center justify-center"
               style={{ transformStyle: 'preserve-3d' }}
             >
-              {COVERFLOW_TEMPLATES.map((item, idx) => {
-                const total = COVERFLOW_TEMPLATES.length;
+              {coverflowTemplates.map((item, idx) => {
+                const total = coverflowLength;
                 let offset = idx - activeCoverflowIndex;
                 if (offset > total / 2) offset -= total;
                 if (offset < -total / 2) offset += total;
@@ -1116,7 +885,7 @@ export function HomePage({
                     key={item.slug}
                     onClick={() => {
                       if (offset === 0) {
-                        handleOpenTemplateBySlug(item.slug, item.name);
+                        onPreviewTemplate(item.template);
                       } else {
                         setActiveCoverflowIndex(idx);
                       }
@@ -1195,7 +964,7 @@ export function HomePage({
 
           {/* Chấm tròn chuyển mẫu */}
           <div className="mt-6 flex justify-center gap-2">
-            {COVERFLOW_TEMPLATES.map((item, idx) => (
+            {coverflowTemplates.map((item, idx) => (
               <button
                 key={item.slug}
                 type="button"
@@ -1236,7 +1005,7 @@ export function HomePage({
               Khi bạn cần, tụi mình luôn có mặt
             </p>
             <h2 className="mb-6 text-3xl font-bold text-[#161616] md:text-5xl">
-              Chung Đôi luôn sẵn sàng{' '}
+              CineLove luôn sẵn sàng{' '}
               <span className="font-pattaya font-normal text-[#e11d48]">hỗ trợ 24/7</span>
             </h2>
             <p className="mx-auto mb-10 max-w-xl text-base leading-relaxed text-[#161616]/70 md:text-lg">
@@ -1291,7 +1060,7 @@ export function HomePage({
               </span>
             </p>
             <p className="text-base leading-relaxed text-[#161616]/70 md:text-lg">
-              Không chỉ gửi thiệp nhanh chóng qua Zalo hay Messenger, thiệp cưới online Chung Đôi còn giúp bạn ghi tên riêng từng khách và nắm bắt số lượng tham dự dễ dàng.
+              Không chỉ gửi thiệp nhanh chóng qua Zalo hay Messenger, thiệp cưới online CineLove còn giúp bạn ghi tên riêng từng khách và nắm bắt số lượng tham dự dễ dàng.
             </p>
           </div>
 
@@ -1372,7 +1141,7 @@ export function HomePage({
                     <iframe
                       className="absolute inset-0 h-full w-full"
                       src="https://www.youtube.com/embed/svtC0rXU5Do?rel=0"
-                      title="Hướng dẫn tạo thiệp cưới online miễn phí trên Chung Đôi"
+                      title="Hướng dẫn tạo thiệp cưới online miễn phí trên CineLove"
                       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                       referrerPolicy="strict-origin-when-cross-origin"
                       allowFullScreen
@@ -1399,7 +1168,7 @@ export function HomePage({
             <span className="font-pattaya font-normal text-[#e11d48]">khách hàng</span>
           </h2>
           <p className="mx-auto mb-10 max-w-3xl text-center text-base leading-relaxed text-[#161616]/65 md:text-lg">
-            Những lời nhắn thật lòng từ các cặp đôi đã tin tưởng Chung Đôi cho ngày trọng đại.
+            Những lời nhắn thật lòng từ các cặp đôi đã tin tưởng CineLove cho ngày trọng đại.
           </p>
         </div>
 
@@ -1409,7 +1178,7 @@ export function HomePage({
           className="flex snap-x snap-mandatory items-stretch gap-4 overflow-x-auto scroll-smooth px-6 pb-5 md:gap-5 lg:px-12"
           style={{ scrollbarWidth: 'none' }}
         >
-          {CHUNGDOI_REVIEWS.map((rev) => {
+          {CUSTOMER_HOME_REVIEWS.map((rev) => {
             const isGoogle = rev.platform === 'Google';
             const accentColor = isGoogle ? '#4285F4' : '#1877F2';
             return (
@@ -1444,20 +1213,9 @@ export function HomePage({
                   </div>
 
                   <div className="flex items-center gap-3">
-                    {rev.avatarUrl ? (
-                      <img
-                        alt={rev.author}
-                        loading="lazy"
-                        width={48}
-                        height={48}
-                        className="h-12 w-12 shrink-0 rounded-full object-cover ring-1 ring-[#ddd6d6]"
-                        src={rev.avatarUrl}
-                      />
-                    ) : (
-                      <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#e11d48]/10 text-base font-bold text-[#e11d48] ring-1 ring-[#ddd6d6]">
-                        {rev.author.charAt(0)}
-                      </div>
-                    )}
+                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#e11d48]/10 text-base font-bold text-[#e11d48] ring-1 ring-[#ddd6d6]">
+                      {rev.author.charAt(0)}
+                    </div>
                     <div className="min-w-0 flex-1">
                       <p className="truncate text-base leading-tight font-bold text-[#161616] md:text-lg">
                         {rev.author}
@@ -1510,7 +1268,7 @@ export function HomePage({
 
         {/* 15 chấm điều hướng */}
         <div className="mt-6 flex justify-center gap-2 px-4">
-          {CHUNGDOI_REVIEWS.map((rev, idx) => (
+          {CUSTOMER_HOME_REVIEWS.map((rev, idx) => (
             <button
               key={rev.id}
               type="button"
@@ -1520,7 +1278,7 @@ export function HomePage({
                   ? 'w-8 bg-[#161616]/80'
                   : 'w-2 bg-[#161616]/20 hover:bg-[#161616]/40'
               }`}
-              aria-label={`${idx + 1}/${CHUNGDOI_REVIEWS.length}`}
+              aria-label={`${idx + 1}/${CUSTOMER_HOME_REVIEWS.length}`}
             />
           ))}
         </div>
@@ -1606,7 +1364,7 @@ export function HomePage({
 
                     <div className="rounded-2xl border border-[#ddd6d6]/80 bg-[#f7f5f5] p-3.5">
                       <p className="truncate font-mono text-xs text-[#161616]/70">
-                        chungdoi.com/minh-anh?guest=co-lan-va-gia-dinh
+                        cinelove.me/minh-anh?guest=co-lan-va-gia-dinh
                       </p>
                     </div>
                   </div>
@@ -1698,7 +1456,7 @@ export function HomePage({
               <div className="mx-auto max-w-xs">
                 <div className="rounded-[2.5rem] border-[6px] border-gray-800 bg-gray-900 p-2 shadow-2xl">
                   <div className="relative aspect-[9/17] overflow-hidden rounded-[2rem] bg-[#f7f5f5]">
-                    {TEMPLATE_SWITCH_PREVIEWS.map((item, idx) => (
+                    {templateSwitchPreviews.map((item, idx) => (
                       <div
                         key={item.slug}
                         className={`absolute inset-0 transition-opacity duration-700 ease-in-out ${
@@ -1723,7 +1481,7 @@ export function HomePage({
                           Mẫu thiệp
                         </p>
                         <p className="truncate text-sm font-bold">
-                          {TEMPLATE_SWITCH_PREVIEWS[activeSwitchIndex]?.name}
+                          {templateSwitchPreviews[activeSwitchIndex]?.name}
                         </p>
                       </div>
                       <span className="shrink-0 rounded-full bg-[#e11d48] px-2.5 py-1 text-[11px] font-semibold text-white">
@@ -1735,7 +1493,7 @@ export function HomePage({
 
                 {/* Chấm chuyển 5 mẫu */}
                 <div className="mt-4 flex justify-center gap-1.5">
-                  {TEMPLATE_SWITCH_PREVIEWS.map((item, idx) => (
+                  {templateSwitchPreviews.map((item, idx) => (
                     <button
                       key={item.slug}
                       type="button"
@@ -1870,7 +1628,7 @@ export function HomePage({
                     <div className="pt-1">
                       <button
                         type="button"
-                        onClick={() => handleOpenTemplateBySlug('minimalism_darkred')}
+                        onClick={() => handleOpenTemplateBySlug('thiep-cuoi-42')}
                         className="inline-block rounded-full bg-[#e11d48]/10 px-4 py-1.5 text-xs font-medium text-[#e11d48] transition hover:bg-[#e11d48] hover:text-white"
                       >
                         Bấm để mở thiệp / {currentLang.buttonText}
@@ -1983,7 +1741,7 @@ export function HomePage({
                 <div className="rounded-[2.5rem] border-[6px] border-gray-800 bg-gray-900 p-2 shadow-2xl">
                   <div className="relative aspect-[9/16] w-full overflow-hidden rounded-[2rem] bg-black">
                     <img
-                      src="/legacy/chungdoi/_external/assets.chungdoi.com/template-previews/vi/listing/song_hy_red.197afce7.webp"
+                      src={featuredTemplates[0]?.thumbnailUrl || coverflowTemplates[0]?.imageUrl}
                       alt="Video thiệp cưới Story & Reels"
                       loading="lazy"
                       width={280}
@@ -1997,7 +1755,12 @@ export function HomePage({
                     <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-black/20" />
                     <button
                       type="button"
-                      onClick={() => handleOpenVideoDemoBySlug('song_hy_red')}
+                      onClick={() => {
+                        const demoTpl = featuredTemplates[0];
+                        if (!demoTpl) return;
+                        if (onVideoDemo) onVideoDemo(demoTpl);
+                        else onPreviewTemplate(demoTpl);
+                      }}
                       className="absolute inset-0 flex flex-col items-center justify-center gap-2 text-white"
                     >
                       <span className="flex h-14 w-14 items-center justify-center rounded-full bg-[#e11d48] text-white shadow-xl transition hover:scale-110">
@@ -2099,7 +1862,7 @@ export function HomePage({
       </section>
 
       {/* =====================================================================
-          11. CẨM NANG THIỆP CƯỚI ONLINE (6 BÀI VIẾT GỐC CHUNG ĐÔI - sec_10)
+          11. CẨM NANG THIỆP CƯỚI ONLINE
          ===================================================================== */}
       <section className="bg-[#ece8e8] py-16 md:py-24">
         <div className="container mx-auto px-4">
@@ -2175,7 +1938,7 @@ export function HomePage({
 
           <div className="mx-auto max-w-lg md:max-w-3xl">
             <div className="w-full divide-y divide-[#ddd6d6] overflow-hidden rounded-2xl border border-[#ddd6d6] bg-white">
-              {CHUNGDOI_FAQS.map((faq) => {
+              {HOME_FAQS.map((faq) => {
                 const isOpen = openFaqId === faq.id;
                 return (
                   <div key={faq.id} className="transition-colors">

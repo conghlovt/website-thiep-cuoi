@@ -1,5 +1,7 @@
 # Tasks
 
+- [x] T006 CL090: compact Sunday-first calendar; assert first row 1–7, November 28 Saturday, and inspect production screenshots at both sizes in embedded/standalone modes.
+
 - [x] T001 Read current specs and map affected source nodes and animation/lazy-loading ownership.
 - [x] T002 Fix CL090 calendar/caption and simplify CL147 to one RSVP form.
 - [x] T003 Restore CL137/CL152 motion and lazy loading in both runtimes.

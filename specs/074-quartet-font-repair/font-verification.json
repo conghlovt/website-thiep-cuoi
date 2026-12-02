@@ -1,0 +1,564 @@
+[
+  {
+    "code": "CL122",
+    "width": 390,
+    "geometry": [
+      {
+        "key": "bride",
+        "text": "Hà Nhi",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 26.58,
+        "overflow": false
+      },
+      {
+        "key": "ampersand",
+        "text": "&",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 17.2033,
+        "overflow": false
+      },
+      {
+        "key": "groom",
+        "text": "Mạnh Đạt",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 26.58,
+        "overflow": false
+      },
+      {
+        "key": "date",
+        "text": "28/12/2026",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 18.643,
+        "overflow": false
+      },
+      {
+        "key": "button",
+        "text": "Mở thiệp",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 18.643,
+        "overflow": false
+      }
+    ],
+    "fonts": [
+      {
+        "key": "bride",
+        "fonts": [
+          {
+            "familyName": "Noto Serif",
+            "postScriptName": "NotoSerif-Regular",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ]
+      },
+      {
+        "key": "groom",
+        "fonts": [
+          {
+            "familyName": "Noto Serif",
+            "postScriptName": "NotoSerif-Regular",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "CL129",
+    "width": 390,
+    "geometry": [
+      {
+        "key": "groom",
+        "text": "Hồng Đăng",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 36.3033,
+        "overflow": false
+      },
+      {
+        "key": "ampersand",
+        "text": "&",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 19.6333,
+        "overflow": false
+      },
+      {
+        "key": "bride",
+        "text": "Thu Nhi",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 35.6383,
+        "overflow": false
+      },
+      {
+        "key": "title",
+        "text": "Thiệp\nmời\ncưới",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 20.5133,
+        "overflow": false
+      },
+      {
+        "key": "date",
+        "text": "20/05/2050",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 18.643,
+        "overflow": false
+      },
+      {
+        "key": "button",
+        "text": "Mở thiệp",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 18.643,
+        "overflow": false
+      }
+    ],
+    "fonts": [
+      {
+        "key": "bride",
+        "fonts": [
+          {
+            "familyName": "Noto Serif",
+            "postScriptName": "NotoSerif-Regular",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      {
+        "key": "groom",
+        "fonts": [
+          {
+            "familyName": "Noto Serif",
+            "postScriptName": "NotoSerif-Regular",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "CL135",
+    "width": 390,
+    "geometry": [
+      {
+        "key": "groom",
+        "text": "Tuấn Trần",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 59.1267,
+        "overflow": false
+      },
+      {
+        "key": "ampersand",
+        "text": "&",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 32.105,
+        "overflow": false
+      },
+      {
+        "key": "title",
+        "text": "Thiệp mời cưới",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 19.005,
+        "overflow": false
+      },
+      {
+        "key": "bride",
+        "text": "Nhật Hạ",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 48.3,
+        "overflow": false
+      },
+      {
+        "key": "date",
+        "text": "20/05/2050",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 18.643,
+        "overflow": false
+      },
+      {
+        "key": "button",
+        "text": "Mở thiệp",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 18.643,
+        "overflow": false
+      }
+    ],
+    "fonts": [
+      {
+        "key": "bride",
+        "fonts": [
+          {
+            "familyName": "Noto Serif",
+            "postScriptName": "NotoSerif-Regular",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ]
+      },
+      {
+        "key": "groom",
+        "fonts": [
+          {
+            "familyName": "Noto Serif",
+            "postScriptName": "NotoSerif-Regular",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "CL153",
+    "width": 390,
+    "geometry": [
+      {
+        "key": "groom",
+        "text": "Trang Tuấn",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 33.2167,
+        "overflow": false
+      },
+      {
+        "key": "ampersand",
+        "text": "&",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 19.625,
+        "overflow": false
+      },
+      {
+        "key": "bride",
+        "text": "Hải Ly",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 29.2867,
+        "overflow": false
+      },
+      {
+        "key": "title",
+        "text": "Thiệp mời\ncưới",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 16.195,
+        "overflow": false
+      },
+      {
+        "key": "date",
+        "text": "29/12/2025",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 18.643,
+        "overflow": false
+      },
+      {
+        "key": "button",
+        "text": "Mở thiệp",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 18.643,
+        "overflow": false
+      }
+    ],
+    "fonts": [
+      {
+        "key": "bride",
+        "fonts": [
+          {
+            "familyName": "Noto Serif",
+            "postScriptName": "NotoSerif-Regular",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ]
+      },
+      {
+        "key": "groom",
+        "fonts": [
+          {
+            "familyName": "Noto Serif",
+            "postScriptName": "NotoSerif-Regular",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "CL122",
+    "width": 1440,
+    "geometry": [
+      {
+        "key": "bride",
+        "text": "Hà Nhi",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 39.4,
+        "overflow": false
+      },
+      {
+        "key": "ampersand",
+        "text": "&",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 24.9333,
+        "overflow": false
+      },
+      {
+        "key": "groom",
+        "text": "Mạnh Đạt",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 39.4,
+        "overflow": false
+      },
+      {
+        "key": "date",
+        "text": "28/12/2026",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 28.84,
+        "overflow": false
+      },
+      {
+        "key": "button",
+        "text": "Mở thiệp",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 28.84,
+        "overflow": false
+      }
+    ],
+    "fonts": [
+      {
+        "key": "bride",
+        "fonts": [
+          {
+            "familyName": "Noto Serif",
+            "postScriptName": "NotoSerif-Regular",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ]
+      },
+      {
+        "key": "groom",
+        "fonts": [
+          {
+            "familyName": "Noto Serif",
+            "postScriptName": "NotoSerif-Regular",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "CL129",
+    "width": 1440,
+    "geometry": [
+      {
+        "key": "groom",
+        "text": "Hồng Đăng",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 55.9333,
+        "overflow": false
+      },
+      {
+        "key": "ampersand",
+        "text": "&",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 30.3333,
+        "overflow": false
+      },
+      {
+        "key": "bride",
+        "text": "Thu Nhi",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 54.2333,
+        "overflow": false
+      },
+      {
+        "key": "title",
+        "text": "Thiệp\nmời\ncưới",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 31.7333,
+        "overflow": false
+      },
+      {
+        "key": "date",
+        "text": "20/05/2050",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 28.84,
+        "overflow": false
+      },
+      {
+        "key": "button",
+        "text": "Mở thiệp",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 28.84,
+        "overflow": false
+      }
+    ],
+    "fonts": [
+      {
+        "key": "bride",
+        "fonts": [
+          {
+            "familyName": "Noto Serif",
+            "postScriptName": "NotoSerif-Regular",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      {
+        "key": "groom",
+        "fonts": [
+          {
+            "familyName": "Noto Serif",
+            "postScriptName": "NotoSerif-Regular",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "CL135",
+    "width": 1440,
+    "geometry": [
+      {
+        "key": "groom",
+        "text": "Tuấn Trần",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 91.4667,
+        "overflow": false
+      },
+      {
+        "key": "ampersand",
+        "text": "&",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 48.9,
+        "overflow": false
+      },
+      {
+        "key": "title",
+        "text": "Thiệp mời cưới",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 29.4,
+        "overflow": false
+      },
+      {
+        "key": "bride",
+        "text": "Nhật Hạ",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 74,
+        "overflow": false
+      },
+      {
+        "key": "date",
+        "text": "20/05/2050",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 28.84,
+        "overflow": false
+      },
+      {
+        "key": "button",
+        "text": "Mở thiệp",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 28.84,
+        "overflow": false
+      }
+    ],
+    "fonts": [
+      {
+        "key": "bride",
+        "fonts": [
+          {
+            "familyName": "Noto Serif",
+            "postScriptName": "NotoSerif-Regular",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ]
+      },
+      {
+        "key": "groom",
+        "fonts": [
+          {
+            "familyName": "Noto Serif",
+            "postScriptName": "NotoSerif-Regular",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "CL153",
+    "width": 1440,
+    "geometry": [
+      {
+        "key": "groom",
+        "text": "Trang Tuấn",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 51.1667,
+        "overflow": false
+      },
+      {
+        "key": "ampersand",
+        "text": "&",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 30,
+        "overflow": false
+      },
+      {
+        "key": "bride",
+        "text": "Hải Ly",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 45.2667,
+        "overflow": false
+      },
+      {
+        "key": "title",
+        "text": "Thiệp mời\ncưới",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 25.1,
+        "overflow": false
+      },
+      {
+        "key": "date",
+        "text": "29/12/2025",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 28.84,
+        "overflow": false
+      },
+      {
+        "key": "button",
+        "text": "Mở thiệp",
+        "font": "\"Quartet Serif\", Georgia, serif",
+        "size": 28.84,
+        "overflow": false
+      }
+    ],
+    "fonts": [
+      {
+        "key": "bride",
+        "fonts": [
+          {
+            "familyName": "Noto Serif",
+            "postScriptName": "NotoSerif-Regular",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ]
+      },
+      {
+        "key": "groom",
+        "fonts": [
+          {
+            "familyName": "Noto Serif",
+            "postScriptName": "NotoSerif-Regular",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ]
+      }
+    ]
+  }
+]

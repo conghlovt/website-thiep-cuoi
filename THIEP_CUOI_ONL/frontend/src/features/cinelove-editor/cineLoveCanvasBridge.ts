@@ -1,3 +1,4 @@
+import {getWeddingCoverV5} from '../invitation/weddingCoverV5';
 import { CINELOVE_OPENING_TRIGGERS, setSourceOpening } from '../invitation/sourceOpening';
 import { applySourceTemplate, getSourceTemplate } from '../invitation/sourceTemplateRuntime';
 import { syncBespokeEntryCoverNames } from '../invitation/bespokeEntryCovers';
@@ -247,9 +248,9 @@ export function downloadWeddingIcsFile(sharedData?: CineLoveSharedData): void {
   const icsLines = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//ChungDoi x CineLove//Wedding Invitation//VI',
+    'PRODID:-//CineLove//Wedding Invitation//VI',
     'BEGIN:VEVENT',
-    `UID:wedding-${ymd}-${Date.now()}@chungdoi.vn`,
+    `UID:wedding-${ymd}-${Date.now()}@cinelove.me`,
     `DTSTAMP:${ymd}T000000Z`,
     `DTSTART:${dtStart}`,
     `DTEND:${dtEnd}`,
@@ -743,7 +744,8 @@ export function updateCalendarElementDOM(
   const activeDays = selectedDays && selectedDays.length > 0 ? selectedDays : [25];
   const totalDays = new Date(safeYear, safeMonth, 0).getDate();
   const firstDayDow = new Date(safeYear, safeMonth - 1, 1).getDay();
-  const emptyCount = (firstDayDow + 6) % 7;
+  const sundayFirst = (calendarBoxEl.matches('.calendar') ? calendarBoxEl : calendarBoxEl.querySelector<HTMLElement>('.calendar'))?.dataset.clWeekStartsOn === 'sunday';
+  const emptyCount = sundayFirst ? firstDayDow : (firstDayDow + 6) % 7;
 
   const createDayCellsHtml = (includeEmptyCells: boolean) => {
     let html = '';
@@ -799,7 +801,7 @@ export function updateCalendarElementDOM(
   const tplThree = calendarBoxEl.querySelector<HTMLElement>('.template-three');
   if (tplThree) {
     const hadEmpty = tplThree.querySelector('.empty') !== null;
-    tplThree.innerHTML = createDayCellsHtml(hadEmpty);
+    tplThree.innerHTML = createDayCellsHtml(sundayFirst || hadEmpty);
   }
 }
 
@@ -2598,6 +2600,19 @@ export function applyDesignStateToCanvas(
       ? [sd.ceremonyTime, derivedDate.dotFormat].filter(Boolean).join(' · ')
       : undefined;
     syncBespokeEntryCoverNames(doc, { coupleNames, dateLabel });
+  }
+
+  const v5 = doc.querySelector('[data-v5-cover]');
+  const v5Profile = getWeddingCoverV5(getSourceTemplate(doc)?.slug || '');
+  if (v5 && v5Profile) {
+    const photo = v5Profile.photoNodes.map(id => designState[id]?.imageUrl).find(Boolean);
+    v5.dispatchEvent(new CustomEvent('v5:data', {detail: {
+      bride: sd?.brideName, groom: sd?.groomName,
+      date: sd?.weddingDate?.split('-').reverse().join('/'), photo,
+    }}));
+    if (isEditorMode || settings?.openingEffect === 'direct') {
+      v5.dispatchEvent(new CustomEvent('v5:open', {detail:{immediate:true}}));
+    }
   }
 
   if (!isEditorMode && settings?.openingEffect === 'direct') {

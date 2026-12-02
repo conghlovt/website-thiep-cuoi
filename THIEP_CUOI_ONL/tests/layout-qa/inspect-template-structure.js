@@ -6,10 +6,8 @@ const catalog = JSON.parse(fs.readFileSync('d:/developer/Website/THIEP_CUOI_ONL/
 console.log('Total catalog templates:', catalog.length);
 
 const cineloveSample = catalog.find(t => t.source === 'CINELOVE');
-const chungdoiSample = catalog.find(t => t.source === 'CHUNGDOI');
 
 console.log('CineLove sample:', cineloveSample?.id, cineloveSample?.demoUrl);
-console.log('ChungDoi sample:', chungdoiSample?.id, chungdoiSample?.demoUrl);
 
 function inspectHtml(filePath) {
   const fullPath = path.join('d:/developer/Website/THIEP_CUOI_ONL/frontend/public', filePath.replace(/^\//, ''));
@@ -41,6 +39,3 @@ function inspectHtml(filePath) {
 
 console.log('\n--- CineLove Inspection ---');
 console.log(inspectHtml(cineloveSample.demoUrl));
-
-console.log('\n--- ChungDoi Inspection ---');
-console.log(inspectHtml(chungdoiSample.demoUrl));

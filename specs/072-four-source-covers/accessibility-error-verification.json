@@ -1,0 +1,58 @@
+[
+  {
+    "code": "CL122",
+    "before": {
+      "closed": true,
+      "focus": true,
+      "photoFallback": true,
+      "noCue": true
+    },
+    "after": {
+      "opened": true,
+      "once": true,
+      "focus": true
+    }
+  },
+  {
+    "code": "CL129",
+    "before": {
+      "closed": true,
+      "focus": true,
+      "photoFallback": true,
+      "noCue": true
+    },
+    "after": {
+      "opened": true,
+      "once": true,
+      "focus": true
+    }
+  },
+  {
+    "code": "CL135",
+    "before": {
+      "closed": true,
+      "focus": true,
+      "photoFallback": true,
+      "noCue": true
+    },
+    "after": {
+      "opened": true,
+      "once": true,
+      "focus": true
+    }
+  },
+  {
+    "code": "CL153",
+    "before": {
+      "closed": true,
+      "focus": true,
+      "photoFallback": true,
+      "noCue": true
+    },
+    "after": {
+      "opened": true,
+      "once": true,
+      "focus": true
+    }
+  }
+]

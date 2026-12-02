@@ -32,18 +32,18 @@ export function Header({ onOpenQuickCreator }: HeaderProps) {
             <Link
               to="/"
               className="group relative flex items-center gap-2 cursor-pointer focus:outline-none"
-              title="ChungĐôi.com - Nền tảng tạo thiệp cưới online cao cấp"
+              title="CineLove - Nền tảng tạo thiệp cưới online cao cấp"
             >
               <img
-                src="/legacy/chungdoi/chungdoi.com/_next/image.url_2Ficon.png_w_64_q_75.webp"
-                alt="ChungĐôi.com"
+                src="/legacy/cinelove/cinelove.me/images/logos/cinelove-logo-square.png"
+                alt="CineLove"
                 width={32}
                 height={32}
                 className="h-8 w-8 rounded-lg object-contain transition-transform duration-300 group-hover:scale-105"
               />
               <span className="text-xl font-bold tracking-tight">
-                <span className="font-pattaya font-normal text-[#e54153]">ChungĐôi</span>
-                <span className="text-sm font-bold text-[#161616]">.com</span>
+                <span className="font-pattaya font-normal text-[#e54153]">Cine</span>
+                <span className="text-xl font-bold text-[#161616]">Love</span>
               </span>
             </Link>
           </div>

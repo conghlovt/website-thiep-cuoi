@@ -10,7 +10,7 @@ export type TemplateStyleCategory =
 
 export type TemplatePlanTier = 'ALL' | 'FREE' | 'BASIC' | 'PREMIUM';
 
-export type TemplateSourceBrand = 'ALL' | 'CHUNGDOI' | 'CINELOVE';
+export type TemplateSourceBrand = 'ALL' | 'CINELOVE';
 
 export type TemplateEventCategory = 'ALL' | 'WEDDING' | 'BIRTHDAY' | 'GRADUATION' | 'EVENT';
 
@@ -67,6 +67,7 @@ export type TemplateOpeningFilter = 'ALL' | 'WITH_OPENING' | 'WITHOUT_OPENING';
 export type TemplateOpeningEffectType =
   | 'ALL'
   | 'NONE'
+  | 'BOOK'
   | 'ENVELOPE'
   | 'PHOTO_FRAME'
   | 'SLIDING_DOOR'
@@ -100,7 +101,6 @@ export interface WeddingTemplate {
   tier: Exclude<TemplatePlanTier, 'ALL'>;
   tierLabel: string;
   thumbnailUrl: string;
-  listingUrl?: string;
   showcaseUrl: string;
   demoUrl: string;
   detailUrl: string;

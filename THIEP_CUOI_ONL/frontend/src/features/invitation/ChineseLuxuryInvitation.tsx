@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type CSSProperties, type FormEvent, type ReactNode } from 'react';
 import { CalendarDays, ChevronLeft, ChevronRight, Clock, Copy, Check, Heart, MapPin, Music2, Send, VolumeX, X } from 'lucide-react';
-import { CHUNGDOI_MUSIC_TRACKS, DEFAULT_GALLERY_PHOTOS, buildVietQrUrl, type ChungDoiEditorData } from '../editor/editorConstants';
+import { WEDDING_MUSIC_TRACKS, DEFAULT_GALLERY_PHOTOS, buildVietQrUrl, type InvitationEditorData } from '../editor/editorConstants';
 import { rsvpService, type GuestResponseItem } from '../../services/rsvpService';
 import type { WeddingTemplate } from '../../types/domain';
 import {
@@ -17,7 +17,7 @@ import {
 import './chinese-luxury.css';
 
 export interface ChineseLuxuryInvitationProps {
-  data: ChungDoiEditorData;
+  data: InvitationEditorData;
   template?: WeddingTemplate;
   invitationId?: string;
   lunarDateLabel?: string;
@@ -284,7 +284,7 @@ export function ChineseLuxuryInvitation({
   const heroPhoto = data.heroPhoto || photos[0] || DEFAULT_GALLERY_PHOTOS[0];
 
   /* --- music --- */
-  const trackUrl = musicUrl || CHUNGDOI_MUSIC_TRACKS.find((t) => t.id === data.musicTrackId)?.url;
+  const trackUrl = musicUrl || WEDDING_MUSIC_TRACKS.find((t) => t.id === data.musicTrackId)?.url;
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const [playing, setPlaying] = useState(false);
   const toggleMusic = useCallback(() => {
@@ -319,7 +319,7 @@ export function ChineseLuxuryInvitation({
       <div
         className="cl-root relative"
         data-style={template?.styleCategory || 'TRADITIONAL'}
-        data-source={template?.source || 'CHUNGDOI'}
+        data-source={template?.source || 'CINELOVE'}
         style={themeStyles}
       >
         {trackUrl && <audio ref={audioRef} src={trackUrl} loop preload="none" />}
@@ -396,7 +396,7 @@ export function ChineseLuxuryInvitation({
 /* =================================================================== */
 type Person = { order: string; name: string; full: string };
 
-function Hero({ data, left, right, heroPhoto, dateDots, partyDate, lunar }: { data: ChungDoiEditorData; left: Person; right: Person; heroPhoto: string; dateDots: string; partyDate: Date | null; lunar?: string }) {
+function Hero({ data, left, right, heroPhoto, dateDots, partyDate, lunar }: { data: InvitationEditorData; left: Person; right: Person; heroPhoto: string; dateDots: string; partyDate: Date | null; lunar?: string }) {
   const photoRef = useParallax(0.06);
   const { styleCategory, initials } = useContext(TemplateStyleContext);
   const isTraditional = !styleCategory || styleCategory === 'TRADITIONAL';
@@ -487,7 +487,7 @@ function Hero({ data, left, right, heroPhoto, dateDots, partyDate, lunar }: { da
 }
 
 /* =================================================================== */
-function BrideAndGroomProfiles({ data, left, right }: { data: ChungDoiEditorData; left: Person; right: Person }) {
+function BrideAndGroomProfiles({ data, left, right }: { data: InvitationEditorData; left: Person; right: Person }) {
   const groomImg = data.groomPhoto || DEFAULT_GALLERY_PHOTOS[1];
   const brideImg = data.bridePhoto || DEFAULT_GALLERY_PHOTOS[2];
 
@@ -555,7 +555,7 @@ function BrideAndGroomProfiles({ data, left, right }: { data: ChungDoiEditorData
 }
 
 /* =================================================================== */
-function WeddingInfo({ data, partyDate, lunar }: { data: ChungDoiEditorData; partyDate: Date | null; lunar?: string }) {
+function WeddingInfo({ data, partyDate, lunar }: { data: InvitationEditorData; partyDate: Date | null; lunar?: string }) {
   const mapQuery = data.mapAddress || data.address;
   const mapLink = /^https?:\/\//.test(mapQuery) ? mapQuery : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapQuery)}`;
   const embed = /^https?:\/\//.test(mapQuery) ? '' : `https://maps.google.com/maps?q=${encodeURIComponent(mapQuery)}&z=15&output=embed`;
@@ -785,7 +785,7 @@ function Gallery({ photos }: { photos: string[] }) {
 }
 
 /* =================================================================== */
-function Letter({ data, left, right, partyDate }: { data: ChungDoiEditorData; left: Person; right: Person; partyDate: Date | null }) {
+function Letter({ data, left, right, partyDate }: { data: InvitationEditorData; left: Person; right: Person; partyDate: Date | null }) {
   const { styleCategory } = useContext(TemplateStyleContext);
   const isTraditional = !styleCategory || styleCategory === 'TRADITIONAL';
 
@@ -860,7 +860,7 @@ function Countdown({ target }: { target: Date }) {
 }
 
 /* =================================================================== */
-function BankGiftSection({ data }: { data: ChungDoiEditorData }) {
+function BankGiftSection({ data }: { data: InvitationEditorData }) {
   const [copiedId, setCopiedId] = useState<string | null>(null);
 
   const handleCopy = (id: string, text: string) => {
@@ -934,7 +934,7 @@ function BankGiftSection({ data }: { data: ChungDoiEditorData }) {
 }
 
 /* =================================================================== */
-function Rsvp({ data, invitationId, defaultName }: { data: ChungDoiEditorData; invitationId?: string; defaultName?: string }) {
+function Rsvp({ data, invitationId, defaultName }: { data: InvitationEditorData; invitationId?: string; defaultName?: string }) {
   const { styleCategory, initials } = useContext(TemplateStyleContext);
   const isTraditional = !styleCategory || styleCategory === 'TRADITIONAL';
   const [name, setName] = useState(defaultName ?? '');
@@ -1060,7 +1060,7 @@ function Rsvp({ data, invitationId, defaultName }: { data: ChungDoiEditorData; i
 }
 
 /* =================================================================== */
-function ThankYou({ data, left, right, photo }: { data: ChungDoiEditorData; left: Person; right: Person; photo: string }) {
+function ThankYou({ data, left, right, photo }: { data: InvitationEditorData; left: Person; right: Person; photo: string }) {
   const bgRef = useParallax(0.12);
   const { styleCategory, initials } = useContext(TemplateStyleContext);
   const isTraditional = !styleCategory || styleCategory === 'TRADITIONAL';

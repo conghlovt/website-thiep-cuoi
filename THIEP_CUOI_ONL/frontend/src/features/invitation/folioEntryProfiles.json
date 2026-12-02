@@ -1,0 +1,1169 @@
+{
+  "thiep-cuoi-7": {
+    "code": "CL07",
+    "title": "Thiệp mời cưới",
+    "size": [
+      1200,
+      1600
+    ],
+    "photo_file": "photo.webp",
+    "photo_box_px": [
+      90,
+      440,
+      1020,
+      610
+    ],
+    "paper_background": "paper.svg",
+    "frame_layer": "blank.svg",
+    "decoration": "overlay.svg",
+    "button_layer": "blank.svg",
+    "text_layers": [
+      {
+        "key": "bride",
+        "text": "Minh Anh",
+        "box": [
+          90,
+          80,
+          1000,
+          135
+        ],
+        "size": 116,
+        "color": "#811C27",
+        "font": "serif"
+      },
+      {
+        "key": "groom",
+        "text": "Hoàng Nam",
+        "box": [
+          90,
+          230,
+          1000,
+          135
+        ],
+        "size": 116,
+        "color": "#811C27",
+        "font": "serif"
+      },
+      {
+        "key": "date",
+        "text": "27/05/2025",
+        "box": [
+          90,
+          1070,
+          1020,
+          75
+        ],
+        "size": 58,
+        "color": "#811C27",
+        "font": "serif"
+      },
+      {
+        "key": "invitation",
+        "text": "Trân trọng kính mời",
+        "box": [
+          90,
+          1165,
+          1020,
+          60
+        ],
+        "size": 43,
+        "color": "#811C27",
+        "font": "serif"
+      },
+      {
+        "key": "guest",
+        "text": "Quý khách",
+        "box": [
+          90,
+          1235,
+          1020,
+          155
+        ],
+        "size": 62,
+        "color": "#811C27",
+        "font": "serif"
+      },
+      {
+        "key": "button",
+        "text": "Mở thiệp",
+        "box": [
+          340,
+          1420,
+          520,
+          160
+        ],
+        "size": 58,
+        "color": "#FFF9EF",
+        "font": "serif"
+      }
+    ],
+    "photoNodes": [
+      "5XGGfTPbPw"
+    ],
+    "effect": "fold",
+    "nameNodes": [
+      "fLoHeWrlPm"
+    ],
+    "dateNode": "8DVvrx8i3i",
+    "backdrop": "#D9D4CF",
+    "accent": "#811C27",
+    "gestureHint": "",
+    "brideFirst": true,
+    "photoPosition": "center 35%",
+    "buttonBackground": "#811C27",
+    "buttonBorder": "0 solid transparent",
+    "buttonShadow": "none",
+    "editorialCover": true,
+    "separateAmpersand": true,
+    "datePrefix": "",
+    "coverDesign": "signature",
+    "catalogOpeningLabel": "Tách hai mảnh giấy chéo",
+    "catalogOpeningType": "CURTAIN",
+    "signatureOpening": "print-composition",
+    "coverComposition": "folio-7",
+    "printOpening": {
+      "kind": "panels",
+      "split": "diagonal",
+      "count": 2,
+      "distance": 130,
+      "angle": 9
+    },
+    "sourceCalendarNode": "FTU0wNomev"
+  },
+  "thiep-bw-1": {
+    "code": "CL109",
+    "title": "Thiệp mời cưới",
+    "size": [
+      1200,
+      1600
+    ],
+    "photo_file": "photo.webp",
+    "photo_box_px": [
+      300,
+      470,
+      800,
+      650
+    ],
+    "paper_background": "paper.svg",
+    "frame_layer": "blank.svg",
+    "decoration": "overlay.svg",
+    "button_layer": "blank.svg",
+    "text_layers": [
+      {
+        "key": "bride",
+        "text": "Ngọc Anh",
+        "box": [
+          80,
+          70,
+          1000,
+          150
+        ],
+        "size": 130,
+        "color": "#20211F",
+        "font": "serif"
+      },
+      {
+        "key": "groom",
+        "text": "Minh Quân",
+        "box": [
+          250,
+          250,
+          870,
+          150
+        ],
+        "size": 130,
+        "color": "#20211F",
+        "font": "serif"
+      },
+      {
+        "key": "date",
+        "text": "18/09/2025",
+        "box": [
+          80,
+          470,
+          140,
+          650
+        ],
+        "size": 58,
+        "color": "#20211F",
+        "font": "serif"
+      },
+      {
+        "key": "invitation",
+        "text": "Trân trọng kính mời",
+        "box": [
+          90,
+          1165,
+          1020,
+          60
+        ],
+        "size": 43,
+        "color": "#20211F",
+        "font": "serif"
+      },
+      {
+        "key": "guest",
+        "text": "Quý khách",
+        "box": [
+          90,
+          1235,
+          1020,
+          155
+        ],
+        "size": 62,
+        "color": "#20211F",
+        "font": "serif"
+      },
+      {
+        "key": "button",
+        "text": "Mở thiệp",
+        "box": [
+          340,
+          1420,
+          520,
+          160
+        ],
+        "size": 58,
+        "color": "#FFF9EF",
+        "font": "serif"
+      }
+    ],
+    "photoNodes": [
+      "fwp598JFSs"
+    ],
+    "effect": "fold",
+    "nameNodes": [
+      "PLfw5wQBXF",
+      "R-8bkk35w5"
+    ],
+    "dateNode": "qrgDIjhhiT",
+    "backdrop": "#D5D4D0",
+    "accent": "#20211F",
+    "gestureHint": "",
+    "brideFirst": true,
+    "photoPosition": "center 35%",
+    "buttonBackground": "#20211F",
+    "buttonBorder": "0 solid transparent",
+    "buttonShadow": "none",
+    "editorialCover": true,
+    "separateAmpersand": true,
+    "datePrefix": "",
+    "coverDesign": "signature",
+    "catalogOpeningLabel": "Lật trang thư đen trắng",
+    "catalogOpeningType": "BOOK",
+    "signatureOpening": "print-composition",
+    "coverComposition": "folio-109",
+    "printOpening": {
+      "kind": "sheet",
+      "origin": "left center",
+      "transform": "perspective(1200px) rotateY(-105deg) translateX(-16%)"
+    }
+  },
+  "thiep-cuoi-6": {
+    "code": "CL06",
+    "title": "Thiệp mời cưới",
+    "size": [
+      1200,
+      1600
+    ],
+    "photo_file": "photo.webp",
+    "photo_box_px": [
+      180,
+      360,
+      840,
+      650
+    ],
+    "paper_background": "paper.svg",
+    "frame_layer": "blank.svg",
+    "decoration": "overlay.svg",
+    "button_layer": "blank.svg",
+    "text_layers": [
+      {
+        "key": "bride",
+        "text": "Khánh Linh",
+        "box": [
+          80,
+          70,
+          1040,
+          110
+        ],
+        "size": 106,
+        "color": "#F8F0E7",
+        "font": "serif"
+      },
+      {
+        "key": "groom",
+        "text": "Nhật Nam",
+        "box": [
+          80,
+          200,
+          1040,
+          110
+        ],
+        "size": 106,
+        "color": "#F8F0E7",
+        "font": "serif"
+      },
+      {
+        "key": "date",
+        "text": "20/05/2050",
+        "box": [
+          100,
+          1060,
+          1000,
+          85
+        ],
+        "size": 58,
+        "color": "#F8F0E7",
+        "font": "serif"
+      },
+      {
+        "key": "invitation",
+        "text": "Trân trọng kính mời",
+        "box": [
+          90,
+          1165,
+          1020,
+          60
+        ],
+        "size": 43,
+        "color": "#F8F0E7",
+        "font": "serif"
+      },
+      {
+        "key": "guest",
+        "text": "Quý khách",
+        "box": [
+          90,
+          1235,
+          1020,
+          155
+        ],
+        "size": 62,
+        "color": "#F8F0E7",
+        "font": "serif"
+      },
+      {
+        "key": "button",
+        "text": "Mở thiệp",
+        "box": [
+          340,
+          1420,
+          520,
+          160
+        ],
+        "size": 58,
+        "color": "#271C24",
+        "font": "serif"
+      }
+    ],
+    "photoNodes": [
+      "DASGsG_14A"
+    ],
+    "effect": "fold",
+    "nameNodes": [
+      "5Bc1vlS3Ft"
+    ],
+    "dateNode": "dXTOz9ghEA",
+    "backdrop": "#343035",
+    "accent": "#F8F0E7",
+    "gestureHint": "",
+    "brideFirst": true,
+    "photoPosition": "center 35%",
+    "buttonBackground": "#E8A6BB",
+    "buttonBorder": "0 solid transparent",
+    "buttonShadow": "none",
+    "editorialCover": true,
+    "separateAmpersand": true,
+    "datePrefix": "",
+    "coverDesign": "signature",
+    "catalogOpeningLabel": "Nhấc bìa album retro",
+    "catalogOpeningType": "PHOTO_FRAME",
+    "signatureOpening": "print-composition",
+    "coverComposition": "folio-6",
+    "printOpening": {
+      "kind": "sheet",
+      "origin": "center bottom",
+      "transform": "translateY(-125%) rotate(-12deg)"
+    }
+  },
+  "thiep-cuoi-66": {
+    "code": "CL66",
+    "title": "Thiệp mời cưới",
+    "size": [
+      1200,
+      1600
+    ],
+    "photo_file": "photo.webp",
+    "photo_box_px": [
+      70,
+      150,
+      610,
+      900
+    ],
+    "paper_background": "paper.svg",
+    "frame_layer": "blank.svg",
+    "decoration": "overlay.svg",
+    "button_layer": "blank.svg",
+    "text_layers": [
+      {
+        "key": "bride",
+        "text": "Thu Phương",
+        "box": [
+          725,
+          240,
+          390,
+          250
+        ],
+        "size": 99,
+        "color": "#FFF6E9",
+        "font": "serif"
+      },
+      {
+        "key": "groom",
+        "text": "Minh Hải",
+        "box": [
+          725,
+          650,
+          390,
+          250
+        ],
+        "size": 99,
+        "color": "#FFF6E9",
+        "font": "serif"
+      },
+      {
+        "key": "date",
+        "text": "28/11/2026",
+        "box": [
+          90,
+          1070,
+          1020,
+          75
+        ],
+        "size": 58,
+        "color": "#8D2028",
+        "font": "serif"
+      },
+      {
+        "key": "invitation",
+        "text": "Trân trọng kính mời",
+        "box": [
+          90,
+          1165,
+          1020,
+          60
+        ],
+        "size": 43,
+        "color": "#8D2028",
+        "font": "serif"
+      },
+      {
+        "key": "guest",
+        "text": "Quý khách",
+        "box": [
+          90,
+          1235,
+          1020,
+          155
+        ],
+        "size": 62,
+        "color": "#8D2028",
+        "font": "serif"
+      },
+      {
+        "key": "button",
+        "text": "Mở thiệp",
+        "box": [
+          340,
+          1420,
+          520,
+          160
+        ],
+        "size": 58,
+        "color": "#FFF9EF",
+        "font": "serif"
+      }
+    ],
+    "photoNodes": [
+      "HtNmEkbaxt"
+    ],
+    "effect": "fold",
+    "nameNodes": [
+      "xYg1etsWs-",
+      "_yxf9vjmjp"
+    ],
+    "dateNode": "vSSW1ZCuhb",
+    "backdrop": "#D8C6BF",
+    "accent": "#8D2028",
+    "gestureHint": "",
+    "brideFirst": true,
+    "photoPosition": "center top",
+    "buttonBackground": "#8D2028",
+    "buttonBorder": "0 solid transparent",
+    "buttonShadow": "none",
+    "editorialCover": true,
+    "separateAmpersand": true,
+    "datePrefix": "",
+    "coverDesign": "signature",
+    "catalogOpeningLabel": "Mở nếp thư lệch",
+    "catalogOpeningType": "ENVELOPE",
+    "signatureOpening": "print-composition",
+    "coverComposition": "folio-66",
+    "printOpening": {
+      "kind": "panels",
+      "split": "x",
+      "splitAt": 59,
+      "count": 2,
+      "distance": 130,
+      "angle": 0
+    }
+  },
+  "thiep-cuoi-72": {
+    "code": "CL72",
+    "title": "Thiệp mời cưới",
+    "size": [
+      1200,
+      1600
+    ],
+    "photo_file": "photo.webp",
+    "photo_box_px": [
+      260,
+      360,
+      680,
+      680
+    ],
+    "paper_background": "paper.svg",
+    "frame_layer": "blank.svg",
+    "decoration": "overlay.svg",
+    "button_layer": "blank.svg",
+    "text_layers": [
+      {
+        "key": "bride",
+        "text": "Hiểu Quyên",
+        "box": [
+          70,
+          60,
+          1060,
+          115
+        ],
+        "size": 116,
+        "color": "#302E29",
+        "font": "serif"
+      },
+      {
+        "key": "groom",
+        "text": "Tuấn Tú",
+        "box": [
+          70,
+          210,
+          1060,
+          115
+        ],
+        "size": 116,
+        "color": "#302E29",
+        "font": "serif"
+      },
+      {
+        "key": "date",
+        "text": "29/11/2026",
+        "box": [
+          90,
+          1060,
+          1020,
+          85
+        ],
+        "size": 58,
+        "color": "#302E29",
+        "font": "serif"
+      },
+      {
+        "key": "invitation",
+        "text": "Trân trọng kính mời",
+        "box": [
+          90,
+          1165,
+          1020,
+          60
+        ],
+        "size": 43,
+        "color": "#302E29",
+        "font": "serif"
+      },
+      {
+        "key": "guest",
+        "text": "Quý khách",
+        "box": [
+          90,
+          1235,
+          1020,
+          155
+        ],
+        "size": 62,
+        "color": "#302E29",
+        "font": "serif"
+      },
+      {
+        "key": "button",
+        "text": "Mở thiệp",
+        "box": [
+          340,
+          1420,
+          520,
+          160
+        ],
+        "size": 58,
+        "color": "#FFF9EF",
+        "font": "serif"
+      }
+    ],
+    "photoNodes": [
+      "HYUd8b4Lmr"
+    ],
+    "effect": "fold",
+    "nameNodes": [
+      "NR2k2JFynI",
+      "ES20VZOLFE"
+    ],
+    "dateNode": "CEZk82s4be",
+    "backdrop": "#D9D7CD",
+    "accent": "#302E29",
+    "gestureHint": "",
+    "brideFirst": true,
+    "photoPosition": "center 35%",
+    "buttonBackground": "#302E29",
+    "buttonBorder": "0 solid transparent",
+    "buttonShadow": "none",
+    "editorialCover": true,
+    "separateAmpersand": true,
+    "datePrefix": "",
+    "coverDesign": "signature",
+    "catalogOpeningLabel": "Vén hai màn giấy dọc",
+    "catalogOpeningType": "CURTAIN",
+    "signatureOpening": "print-composition",
+    "coverComposition": "folio-72",
+    "printOpening": {
+      "kind": "panels",
+      "split": "y",
+      "count": 2,
+      "distance": 130,
+      "angle": 0
+    }
+  },
+  "thiep-cuoi-95": {
+    "code": "CL95",
+    "title": "Thiệp mời cưới",
+    "size": [
+      1200,
+      1600
+    ],
+    "photo_file": "photo.webp",
+    "photo_box_px": [
+      90,
+      780,
+      1020,
+      345
+    ],
+    "paper_background": "paper.svg",
+    "frame_layer": "blank.svg",
+    "decoration": "overlay.svg",
+    "button_layer": "blank.svg",
+    "text_layers": [
+      {
+        "key": "bride",
+        "text": "BẢO NGỌC",
+        "box": [
+          90,
+          120,
+          1020,
+          150
+        ],
+        "size": 136,
+        "color": "#242422",
+        "font": "serif"
+      },
+      {
+        "key": "groom",
+        "text": "GIA HUY",
+        "box": [
+          90,
+          360,
+          1020,
+          150
+        ],
+        "size": 136,
+        "color": "#242422",
+        "font": "serif"
+      },
+      {
+        "key": "date",
+        "text": "30/11/2026",
+        "box": [
+          90,
+          555,
+          1020,
+          180
+        ],
+        "size": 58,
+        "color": "#242422",
+        "font": "serif"
+      },
+      {
+        "key": "invitation",
+        "text": "Trân trọng kính mời",
+        "box": [
+          90,
+          1165,
+          1020,
+          60
+        ],
+        "size": 43,
+        "color": "#242422",
+        "font": "serif"
+      },
+      {
+        "key": "guest",
+        "text": "Quý khách",
+        "box": [
+          90,
+          1235,
+          1020,
+          155
+        ],
+        "size": 62,
+        "color": "#242422",
+        "font": "serif"
+      },
+      {
+        "key": "button",
+        "text": "Mở thiệp",
+        "box": [
+          340,
+          1420,
+          520,
+          160
+        ],
+        "size": 58,
+        "color": "#FFF9EF",
+        "font": "serif"
+      }
+    ],
+    "photoNodes": [
+      "NKpHTHX1Tb"
+    ],
+    "effect": "fold",
+    "nameNodes": [
+      "38XWhSK5mS",
+      "1q4L_3JCuk"
+    ],
+    "dateNode": "u_7IZ5ijlT",
+    "backdrop": "#D7D3CC",
+    "accent": "#242422",
+    "gestureHint": "",
+    "brideFirst": true,
+    "photoPosition": "center 35%",
+    "buttonBackground": "#242422",
+    "buttonBorder": "0 solid transparent",
+    "buttonShadow": "none",
+    "editorialCover": true,
+    "separateAmpersand": true,
+    "datePrefix": "",
+    "coverDesign": "signature",
+    "catalogOpeningLabel": "Khép màn giấy vào tâm",
+    "catalogOpeningType": "CURTAIN",
+    "signatureOpening": "print-composition",
+    "coverComposition": "folio-95",
+    "printOpening": {
+      "kind": "wipe",
+      "clip": "circle(0% at 50% 50%)",
+      "startClip": "circle(100% at 50% 50%)"
+    }
+  },
+  "thiep-cuoi-64": {
+    "code": "CL64",
+    "title": "Thiệp mời cưới",
+    "size": [
+      1200,
+      1600
+    ],
+    "photo_file": "photo.webp",
+    "photo_box_px": [
+      0,
+      0,
+      1200,
+      820
+    ],
+    "paper_background": "paper.svg",
+    "frame_layer": "blank.svg",
+    "decoration": "overlay.svg",
+    "button_layer": "blank.svg",
+    "text_layers": [
+      {
+        "key": "bride",
+        "text": "Minh Trang",
+        "box": [
+          85,
+          855,
+          1030,
+          90
+        ],
+        "size": 100,
+        "color": "#244034",
+        "font": "serif"
+      },
+      {
+        "key": "groom",
+        "text": "Mạnh Dũng",
+        "box": [
+          85,
+          960,
+          1030,
+          90
+        ],
+        "size": 100,
+        "color": "#244034",
+        "font": "serif"
+      },
+      {
+        "key": "date",
+        "text": "28/11/2026",
+        "box": [
+          85,
+          1070,
+          1030,
+          75
+        ],
+        "size": 58,
+        "color": "#244034",
+        "font": "serif"
+      },
+      {
+        "key": "invitation",
+        "text": "Trân trọng kính mời",
+        "box": [
+          90,
+          1165,
+          1020,
+          60
+        ],
+        "size": 43,
+        "color": "#244034",
+        "font": "serif"
+      },
+      {
+        "key": "guest",
+        "text": "Quý khách",
+        "box": [
+          90,
+          1235,
+          1020,
+          155
+        ],
+        "size": 62,
+        "color": "#244034",
+        "font": "serif"
+      },
+      {
+        "key": "button",
+        "text": "Mở thiệp",
+        "box": [
+          340,
+          1420,
+          520,
+          160
+        ],
+        "size": 58,
+        "color": "#FFF9EF",
+        "font": "serif"
+      }
+    ],
+    "photoNodes": [
+      "f3PRT5Tv_2"
+    ],
+    "effect": "fold",
+    "nameNodes": [],
+    "dateNode": "y1ZzaxUY5f",
+    "backdrop": "#273F35",
+    "accent": "#244034",
+    "gestureHint": "",
+    "brideFirst": true,
+    "photoPosition": "center 35%",
+    "buttonBackground": "#244034",
+    "buttonBorder": "0 solid transparent",
+    "buttonShadow": "none",
+    "editorialCover": true,
+    "separateAmpersand": true,
+    "datePrefix": "",
+    "coverDesign": "signature",
+    "catalogOpeningLabel": "Mở hai cánh rừng",
+    "catalogOpeningType": "SLIDING_DOOR",
+    "signatureOpening": "print-composition",
+    "coverComposition": "folio-64",
+    "printOpening": {
+      "kind": "panels",
+      "split": "x",
+      "count": 2,
+      "distance": 140,
+      "angle": 0
+    }
+  },
+  "thiep-cuoi-94": {
+    "code": "CL94",
+    "title": "Thiệp mời cưới",
+    "size": [
+      1200,
+      1600
+    ],
+    "photo_file": "photo.webp",
+    "photo_box_px": [
+      610,
+      180,
+      500,
+      875
+    ],
+    "paper_background": "paper.svg",
+    "frame_layer": "blank.svg",
+    "decoration": "overlay.svg",
+    "button_layer": "blank.svg",
+    "text_layers": [
+      {
+        "key": "bride",
+        "text": "Diễm My",
+        "box": [
+          80,
+          280,
+          470,
+          210
+        ],
+        "size": 110,
+        "color": "#F6F1E7",
+        "font": "serif"
+      },
+      {
+        "key": "groom",
+        "text": "Minh Quân",
+        "box": [
+          80,
+          690,
+          470,
+          210
+        ],
+        "size": 110,
+        "color": "#F6F1E7",
+        "font": "serif"
+      },
+      {
+        "key": "date",
+        "text": "30/11/2026",
+        "box": [
+          80,
+          1060,
+          1030,
+          85
+        ],
+        "size": 58,
+        "color": "#F6F1E7",
+        "font": "serif"
+      },
+      {
+        "key": "invitation",
+        "text": "Trân trọng kính mời",
+        "box": [
+          90,
+          1165,
+          1020,
+          60
+        ],
+        "size": 43,
+        "color": "#F6F1E7",
+        "font": "serif"
+      },
+      {
+        "key": "guest",
+        "text": "Quý khách",
+        "box": [
+          90,
+          1235,
+          1020,
+          155
+        ],
+        "size": 62,
+        "color": "#F6F1E7",
+        "font": "serif"
+      },
+      {
+        "key": "button",
+        "text": "Mở thiệp",
+        "box": [
+          340,
+          1420,
+          520,
+          160
+        ],
+        "size": 58,
+        "color": "#222320",
+        "font": "serif"
+      }
+    ],
+    "photoNodes": [
+      "5DNhE9E3dA"
+    ],
+    "effect": "fold",
+    "nameNodes": [
+      "QgzcsajjTh",
+      "ARPzm9_cyp"
+    ],
+    "dateNode": "UicVPvea0O",
+    "backdrop": "#C8C7C1",
+    "accent": "#F6F1E7",
+    "gestureHint": "",
+    "brideFirst": true,
+    "photoPosition": "center 35%",
+    "buttonBackground": "#E8E3D8",
+    "buttonBorder": "0 solid transparent",
+    "buttonShadow": "none",
+    "editorialCover": true,
+    "separateAmpersand": true,
+    "datePrefix": "",
+    "coverDesign": "signature",
+    "catalogOpeningLabel": "Mở cánh cửa sổ cổ điển",
+    "catalogOpeningType": "BOOK",
+    "signatureOpening": "print-composition",
+    "coverComposition": "folio-94",
+    "printOpening": {
+      "kind": "sheet",
+      "origin": "right center",
+      "transform": "perspective(1200px) rotateY(105deg) translateX(18%)"
+    }
+  },
+  "mau-den-trang": {
+    "code": "CL45",
+    "title": "Thiệp mời cưới",
+    "size": [
+      1200,
+      1600
+    ],
+    "photo_file": "photo.jpg",
+    "photo_box_px": [
+      110,
+      85,
+      980,
+      730
+    ],
+    "paper_background": "paper.svg",
+    "frame_layer": "blank.svg",
+    "decoration": "overlay.svg",
+    "button_layer": "blank.svg",
+    "text_layers": [
+      {
+        "key": "bride",
+        "text": "Vuong Bao Anh",
+        "box": [
+          80,
+          860,
+          1040,
+          85
+        ],
+        "size": 82,
+        "color": "#252527",
+        "font": "serif"
+      },
+      {
+        "key": "groom",
+        "text": "Nguyen Vu Ky",
+        "box": [
+          80,
+          970,
+          1040,
+          85
+        ],
+        "size": 82,
+        "color": "#252527",
+        "font": "serif"
+      },
+      {
+        "key": "date",
+        "text": "28/03/2027",
+        "box": [
+          80,
+          1070,
+          1040,
+          75
+        ],
+        "size": 58,
+        "color": "#252527",
+        "font": "serif"
+      },
+      {
+        "key": "invitation",
+        "text": "Trân trọng kính mời",
+        "box": [
+          90,
+          1165,
+          1020,
+          60
+        ],
+        "size": 43,
+        "color": "#252527",
+        "font": "serif"
+      },
+      {
+        "key": "guest",
+        "text": "Quý khách",
+        "box": [
+          90,
+          1235,
+          1020,
+          155
+        ],
+        "size": 62,
+        "color": "#252527",
+        "font": "serif"
+      },
+      {
+        "key": "button",
+        "text": "Mở thiệp",
+        "box": [
+          340,
+          1420,
+          520,
+          160
+        ],
+        "size": 58,
+        "color": "#FFF9EF",
+        "font": "serif"
+      }
+    ],
+    "photoNodes": [
+      "PVEL8I19Zf"
+    ],
+    "effect": "fold",
+    "nameNodes": [
+      "oXjbji93lX",
+      "iz4nrG4uJk"
+    ],
+    "dateNode": "RRP5rX_8eD",
+    "backdrop": "#D4D3D0",
+    "accent": "#252527",
+    "gestureHint": "",
+    "brideFirst": true,
+    "photoPosition": "center top",
+    "buttonBackground": "#252527",
+    "buttonBorder": "0 solid transparent",
+    "buttonShadow": "none",
+    "editorialCover": true,
+    "separateAmpersand": true,
+    "datePrefix": "",
+    "coverDesign": "signature",
+    "catalogOpeningLabel": "Rút tờ ảnh trắng đen",
+    "catalogOpeningType": "PHOTO_FRAME",
+    "signatureOpening": "print-composition",
+    "coverComposition": "folio-45",
+    "printOpening": {
+      "kind": "sheet",
+      "origin": "center top",
+      "transform": "translateY(-125%)"
+    },
+    "sourceEnglishDate": true
+  }
+}

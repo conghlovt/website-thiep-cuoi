@@ -45,7 +45,7 @@ export function LegalPage() {
           Trung tâm Pháp lý &amp; Quyền riêng tư
         </h1>
         <p className="mt-2 max-w-2xl text-xs text-[#766b68]">
-          Cập nhật lần cuối: 03/11/2026 · Áp dụng cho toàn bộ người dùng và khách mời truy cập nền tảng thiệp cưới online ChungĐôi × CineLove.
+          Cập nhật lần cuối: 03/11/2026 · Áp dụng cho toàn bộ người dùng và khách mời truy cập nền tảng thiệp cưới online CineLove.
         </p>
 
         {/* Thanh chuyển mục pháp lý */}
@@ -146,7 +146,7 @@ export function LegalPage() {
                 5. Chính sách nội dung và Sở hữu trí tuệ
               </h2>
               <p>
-                <strong>Quyền sở hữu mẫu thiết kế:</strong> Toàn bộ bố cục mẫu thiệp, họa tiết minh họa, hiệu ứng mở phong bì và mã nguồn thuộc bản quyền của nền tảng ChungĐôi × CineLove. Người dùng được cấp quyền sử dụng để tạo thiệp mời cá nhân.
+                <strong>Quyền sở hữu mẫu thiết kế:</strong> Toàn bộ bố cục mẫu thiệp, họa tiết minh họa, hiệu ứng mở phong bì và mã nguồn thuộc bản quyền của nền tảng CineLove. Người dùng được cấp quyền sử dụng để tạo thiệp mời cá nhân.
               </p>
               <p>
                 <strong>Quyền sở hữu của người dùng:</strong> Cô dâu chú rể giữ nguyên 100% quyền sở hữu bản quyền đối với toàn bộ hình ảnh cưới, video, nhạc nền riêng và câu chuyện tình yêu do mình tải lên. Chúng tôi không sử dụng ảnh cưới cá nhân của bạn làm mẫu quảng cáo nếu chưa có sự đồng ý bằng văn bản.
@@ -164,7 +164,7 @@ export function LegalPage() {
               </p>
               <ul className="list-disc pl-5 space-y-1">
                 <li>Hotline / Zalo hỗ trợ trực tuyến: 1900 6868 (Phản hồi trung bình dưới 1 phút)</li>
-                <li>Email tiếp nhận yêu cầu pháp lý &amp; quyền riêng tư:法ly@chungdoi-cinelove.vn / hotro@chungdoi-cinelove.vn</li>
+                <li>Email tiếp nhận yêu cầu pháp lý &amp; quyền riêng tư: phaply@cinelove.me / hotro@cinelove.me</li>
                 <li>Địa chỉ văn phòng: Tầng 12, Tòa nhà Sáng Tạo, Quận 1, TP. Hồ Chí Minh</li>
               </ul>
               <p>

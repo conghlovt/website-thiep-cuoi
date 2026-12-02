@@ -204,7 +204,7 @@ flowchart TD
 
 | Tên Agent / Skill | Vai trò & Trách nhiệm chính | Khi nào nên gọi? |
 | :--- | :--- | :--- |
-| `agency-business-strategist` | **Chiến lược gia kinh doanh**: Phân tích đối thủ cạnh tranh (Chung Đôi, ZenLove, CineLove), định vị USP độc quyền. | Khi cần tìm ra điểm khác biệt nổi bật để thu hút thị trường. |
+| `agency-business-strategist` | **Chiến lược gia kinh doanh**: Phân tích đối thủ cạnh tranh (ZenLove, CineLove), định vị USP độc quyền. | Khi cần tìm ra điểm khác biệt nổi bật để thu hút thị trường. |
 | `agency-pricing-analyst` | **Chuyên gia phân tích giá**: Xây dựng cơ cấu gói dịch vụ (Gói Miễn phí, Gói Tiêu chuẩn, Gói VIP không giới hạn). | Khi định giá dịch vụ và phân chia tính năng tương ứng cho từng gói. |
 | `agency-legal-compliance-checker` | **Chuyên gia kiểm toán pháp lý**: Rà soát các chính sách Điều khoản dịch vụ, Chính sách bảo mật theo Luật Việt Nam. | Trước khi chính thức đưa website vào thương mại hóa thu tiền. |
 | `agency-legal-document-review` | **Soạn thảo văn bản pháp lý**: Soạn thảo các điều khoản hoàn tiền, xử lý sự cố gián đoạn dịch vụ, bảo vệ quyền sở hữu trí tuệ mẫu thiệp. | Khi xây dựng trang pháp lý `/phap-ly` cho website. |

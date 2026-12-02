@@ -64,10 +64,8 @@ async function main() {
     await screenshot('detail-numbered');
     await evaluate(`document.querySelector('[aria-label="Đóng"]').click()`);
     await send('Page.navigate',{url:base+'/mau-thiep/chungdoi'});
-    await pause(600);
-    await wait(`!!document.querySelector('[data-template-source="CHUNGDOI"]')`);
-    assert.equal(await evaluate(`document.querySelectorAll('[data-template-reference]').length`),0);
-    const result={mapped:188,rendered:labels.length,unique:true,preservedCNumbers:true,search:'CL-042',searchId:'cl-thiep-cuoi-42',sorted:true,detail:true};
+    await wait(`location.pathname==='/mau-thiep' && document.querySelectorAll('[data-template-source="CINELOVE"]').length > 0`);
+    const result={mapped:188,rendered:labels.length,unique:true,preservedCNumbers:true,search:'CL-042',searchId:'cl-thiep-cuoi-42',sorted:true,detail:true,redirectedFromChungDoi:true};
     fs.writeFileSync(path.join(out,process.env.REPAIR_PRODUCTION?'production.json':'development.json'),JSON.stringify(result,null,2));
     console.log('CineLove stable references passed',result);
   } finally {

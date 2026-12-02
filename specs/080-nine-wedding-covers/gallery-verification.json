@@ -1,0 +1,114 @@
+{
+  "links": [
+    {
+      "code": "CL07",
+      "url": "/images/covers/v5/CL07/preview.jpg",
+      "status": 200,
+      "bytes": 68586
+    },
+    {
+      "code": "CL109",
+      "url": "/images/covers/v5/CL109/preview.jpg",
+      "status": 200,
+      "bytes": 99572
+    },
+    {
+      "code": "CL06",
+      "url": "/images/covers/v5/CL06/preview.jpg",
+      "status": 200,
+      "bytes": 81781
+    },
+    {
+      "code": "CL66",
+      "url": "/images/covers/v5/CL66/preview.jpg",
+      "status": 200,
+      "bytes": 77743
+    },
+    {
+      "code": "CL72",
+      "url": "/images/covers/v5/CL72/preview.jpg",
+      "status": 200,
+      "bytes": 69106
+    },
+    {
+      "code": "CL95",
+      "url": "/images/covers/v5/CL95/preview.jpg",
+      "status": 200,
+      "bytes": 68766
+    },
+    {
+      "code": "CL64",
+      "url": "/images/covers/v5/CL64/preview.jpg",
+      "status": 200,
+      "bytes": 100836
+    },
+    {
+      "code": "CL94",
+      "url": "/images/covers/v5/CL94/preview.jpg",
+      "status": 200,
+      "bytes": 69576
+    },
+    {
+      "code": "CL45",
+      "url": "/images/covers/v5/CL45/preview.jpg",
+      "status": 200,
+      "bytes": 81724
+    }
+  ],
+  "previews": [
+    {
+      "code": "CL07",
+      "status": 200
+    },
+    {
+      "code": "CL109",
+      "status": 200
+    },
+    {
+      "code": "CL06",
+      "status": 200
+    },
+    {
+      "code": "CL66",
+      "status": 200
+    },
+    {
+      "code": "CL72",
+      "status": 200
+    },
+    {
+      "code": "CL95",
+      "status": 200
+    },
+    {
+      "code": "CL64",
+      "status": 200
+    },
+    {
+      "code": "CL94",
+      "status": 200
+    },
+    {
+      "code": "CL45",
+      "status": 200
+    }
+  ],
+  "gallery": [
+    {
+      "code": "CL07",
+      "src": "/images/covers/v5/CL07/preview.jpg",
+      "loaded": true,
+      "width": 580,
+      "height": 853,
+      "objectFit": "cover"
+    },
+    {
+      "code": "CL45",
+      "src": "/images/covers/v5/CL45/preview.jpg",
+      "loaded": true,
+      "width": 580,
+      "height": 853,
+      "objectFit": "cover"
+    }
+  ]
+}

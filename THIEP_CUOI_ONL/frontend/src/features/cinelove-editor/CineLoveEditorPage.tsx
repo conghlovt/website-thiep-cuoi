@@ -211,7 +211,7 @@ const AUDIO_TRACKS: AudioTrackItem[] = [
     artist: 'Đức Phúc x 911',
     mood: 'Lời ước hẹn trăm năm ngọt ngào',
     category: 'vietnam',
-    url: '/legacy/chungdoi/music/em-dong-y-i-do.mp3',
+    url: '/audio/em-dong-y-i-do.mp3',
   },
   {
     key: 'hon-ca-yeu-duc-phuc',
@@ -219,7 +219,7 @@ const AUDIO_TRACKS: AudioTrackItem[] = [
     artist: 'Đức Phúc',
     mood: 'Tình yêu chân thành, sâu lắng',
     category: 'vietnam',
-    url: '/legacy/chungdoi/music/hon-ca-yeu-duc-phuc.mp3',
+    url: '/audio/hon-ca-yeu-duc-phuc.mp3',
   },
   {
     key: 'cau-hon-van-mai-huong',
@@ -227,7 +227,7 @@ const AUDIO_TRACKS: AudioTrackItem[] = [
     artist: 'Văn Mai Hương',
     mood: 'Dịu dàng, khoảnh khắc cầu hôn thiêng liêng',
     category: 'vietnam',
-    url: '/legacy/chungdoi/music/cau-hon-van-mai-huong.mp3',
+    url: '/audio/cau-hon-van-mai-huong.mp3',
   },
   {
     key: 'ngay-minh-chung-doi',
@@ -235,7 +235,7 @@ const AUDIO_TRACKS: AudioTrackItem[] = [
     artist: 'Uyên Linh',
     mood: 'Rộn ràng ngày về chung một mái nhà',
     category: 'vietnam',
-    url: '/legacy/chungdoi/music/ngay-minh-chung-doi.mp3',
+    url: '/audio/ngay-minh-chung-doi.mp3',
   },
   {
     key: 'mot-nha-da-lab',
@@ -243,7 +243,7 @@ const AUDIO_TRACKS: AudioTrackItem[] = [
     artist: 'Da LAB',
     mood: 'Ấm áp, vui tươi, hạnh phúc đời thường',
     category: 'vietnam',
-    url: '/legacy/chungdoi/music/mot-nha-da-lab.mp3',
+    url: '/audio/mot-nha-da-lab.mp3',
   },
   {
     key: '50-nam-ve-sau',
@@ -251,7 +251,7 @@ const AUDIO_TRACKS: AudioTrackItem[] = [
     artist: 'Vũ Duy Khánh',
     mood: 'Hẹn ước cùng già đi bên nhau',
     category: 'vietnam',
-    url: '/legacy/chungdoi/music/50-nam-ve-sau.mp3',
+    url: '/audio/50-nam-ve-sau.mp3',
   },
   {
     key: 'mot-doi',
@@ -259,7 +259,7 @@ const AUDIO_TRACKS: AudioTrackItem[] = [
     artist: 'Trần Đại Nhân',
     mood: 'Sâu lắng, trọn vẹn yêu thương một đời',
     category: 'vietnam',
-    url: '/legacy/chungdoi/music/mot-doi.mp3',
+    url: '/audio/mot-doi.mp3',
   },
   {
     key: 'la-anh',
@@ -267,7 +267,7 @@ const AUDIO_TRACKS: AudioTrackItem[] = [
     artist: 'Phạm Lịch',
     mood: 'Ngọt ngào, cảm xúc thanh xuân',
     category: 'vietnam',
-    url: '/legacy/chungdoi/music/la-anh.mp3',
+    url: '/audio/la-anh.mp3',
   },
 
   // 2. NHẠC CƯỚI QUỐC TẾ KINH ĐIỂN
@@ -277,7 +277,7 @@ const AUDIO_TRACKS: AudioTrackItem[] = [
     artist: 'Shane Filan',
     mood: 'Kinh điển, lãng mạn xúc động nghẹn ngào',
     category: 'intl',
-    url: '/legacy/chungdoi/music/beautiful-in-white.mp3',
+    url: '/audio/beautiful-in-white.mp3',
   },
   {
     key: 'perfect-ed-sheeran',
@@ -285,7 +285,7 @@ const AUDIO_TRACKS: AudioTrackItem[] = [
     artist: 'Ed Sheeran',
     mood: 'Bản tình ca hoàn mỹ của mọi đám cưới',
     category: 'intl',
-    url: '/legacy/chungdoi/music/perfect-ed-sheeran.mp3',
+    url: '/audio/perfect-ed-sheeran.mp3',
   },
   {
     key: 'you-are-the-reason',
@@ -293,7 +293,7 @@ const AUDIO_TRACKS: AudioTrackItem[] = [
     artist: 'Calum Scott',
     mood: 'Nồng nàn, tha thiết, đắm say',
     category: 'intl',
-    url: '/legacy/chungdoi/music/you-are-the-reason.mp3',
+    url: '/audio/you-are-the-reason.mp3',
   },
   {
     key: 'cant-help-falling-in-love',
@@ -301,7 +301,7 @@ const AUDIO_TRACKS: AudioTrackItem[] = [
     artist: 'Kina Grannis (Acoustic)',
     mood: 'Mộc mạc, sâu lắng, dịu êm',
     category: 'intl',
-    url: '/legacy/chungdoi/music/cant-help-falling-in-love-kina-grannis.mp3',
+    url: '/audio/cant-help-falling-in-love-kina-grannis.mp3',
   },
   {
     key: 'my-love-westlife',
@@ -309,7 +309,7 @@ const AUDIO_TRACKS: AudioTrackItem[] = [
     artist: 'Westlife',
     mood: 'Thanh xuân hoài niệm nồng cháy',
     category: 'intl',
-    url: '/legacy/chungdoi/music/my-love-westlife.mp3',
+    url: '/audio/my-love-westlife.mp3',
   },
   {
     key: 'i-do-911',
@@ -317,7 +317,7 @@ const AUDIO_TRACKS: AudioTrackItem[] = [
     artist: '911 Band',
     mood: 'Thánh ca đám cưới kinh điển thế giới',
     category: 'intl',
-    url: '/legacy/chungdoi/music/i-do-911.mp3',
+    url: '/audio/i-do-911.mp3',
   },
   {
     key: 'nothings-going-to-change-my-love',
@@ -325,7 +325,7 @@ const AUDIO_TRACKS: AudioTrackItem[] = [
     artist: 'George Benson',
     mood: 'Mãi mãi một tình yêu không đổi thay',
     category: 'intl',
-    url: '/legacy/chungdoi/music/nothings-going-to-change-my-love-for-you.mp3',
+    url: '/audio/nothings-going-to-change-my-love-for-you.mp3',
   },
   {
     key: 'grow-old-with-you',
@@ -333,7 +333,7 @@ const AUDIO_TRACKS: AudioTrackItem[] = [
     artist: 'Adam Sandler',
     mood: 'Dễ thương, ấm áp cùng nhau già đi',
     category: 'intl',
-    url: '/legacy/chungdoi/music/grow-old-with-you.mp3',
+    url: '/audio/grow-old-with-you.mp3',
   },
   {
     key: 'photograph',
@@ -341,7 +341,7 @@ const AUDIO_TRACKS: AudioTrackItem[] = [
     artist: 'Ed Sheeran',
     mood: 'Lưu giữ tình yêu qua từng bức hình',
     category: 'intl',
-    url: '/legacy/chungdoi/music/photograph.mp3',
+    url: '/audio/photograph.mp3',
   },
   {
     key: 'thinking-out-loud',
@@ -349,7 +349,7 @@ const AUDIO_TRACKS: AudioTrackItem[] = [
     artist: 'Ed Sheeran',
     mood: 'Yêu em đến năm chúng ta 70 tuổi',
     category: 'intl',
-    url: '/legacy/chungdoi/music/thinking-out-loud.mp3',
+    url: '/audio/thinking-out-loud.mp3',
   },
   {
     key: 'ordinary-alex-warren',
@@ -357,7 +357,7 @@ const AUDIO_TRACKS: AudioTrackItem[] = [
     artist: 'Alex Warren',
     mood: 'Ấn tượng, cảm xúc dâng trào',
     category: 'intl',
-    url: '/legacy/chungdoi/music/ordinary-alex-warren.mp3',
+    url: '/audio/ordinary-alex-warren.mp3',
   },
   {
     key: 'i-think-they-call-this-love',
@@ -365,7 +365,7 @@ const AUDIO_TRACKS: AudioTrackItem[] = [
     artist: 'Elliot James Reay',
     mood: 'Cổ điển, ngọt ngào retro những năm 60',
     category: 'intl',
-    url: '/legacy/chungdoi/music/i-think-they-call-this-love-cover.mp3',
+    url: '/audio/i-think-they-call-this-love-cover.mp3',
   },
 
   // 3. VUI TƯƠI, HIỆN ĐẠI & TRUYỀN THỐNG
@@ -375,7 +375,7 @@ const AUDIO_TRACKS: AudioTrackItem[] = [
     artist: 'Masew x Masiu',
     mood: 'Trẻ trung, hiện đại, bắt tai',
     category: 'joyful',
-    url: '/legacy/chungdoi/music/cuoi-thoi-masew.mp3',
+    url: '/audio/cuoi-thoi-masew.mp3',
   },
   {
     key: 'xung-doi-cuoi-thoi',
@@ -383,7 +383,7 @@ const AUDIO_TRACKS: AudioTrackItem[] = [
     artist: 'Lê Thiện Hiếu',
     mood: 'Tươi vui, hân hoan rước nàng về dinh',
     category: 'joyful',
-    url: '/legacy/chungdoi/music/xung-doi-cuoi-thoi.mp3',
+    url: '/audio/xung-doi-cuoi-thoi.mp3',
   },
   {
     key: 'ngay-xuan-vui-cuoi',
@@ -391,7 +391,7 @@ const AUDIO_TRACKS: AudioTrackItem[] = [
     artist: 'Dân ca Nam Bộ',
     mood: 'Tưng bừng ngày vui truyền thống',
     category: 'joyful',
-    url: '/legacy/chungdoi/music/ngay-xuan-vui-cuoi.mp3',
+    url: '/audio/ngay-xuan-vui-cuoi.mp3',
   },
 
   // 4. HÒA TẤU LỄ ĐƯỜNG
@@ -401,17 +401,17 @@ const AUDIO_TRACKS: AudioTrackItem[] = [
     artist: 'Hòa tấu giao hưởng',
     mood: 'Trang trọng, thiêng liêng bước vào lễ đường',
     category: 'classical',
-    url: '/legacy/chungdoi/music/le-duong.mp3',
+    url: '/audio/le-duong.mp3',
   },
 ];
 
 const SAMPLE_STUDIO_PHOTOS = [
-  '/legacy/chungdoi/chungdoi.com/templates/song-hy-do/hero.webp',
-  '/legacy/chungdoi/chungdoi.com/templates/song-hy-do/groom.webp',
-  '/legacy/chungdoi/chungdoi.com/templates/song-hy-do/bride.webp',
-  '/legacy/chungdoi/chungdoi.com/templates/song-hy-do/album-1.webp',
-  '/legacy/chungdoi/chungdoi.com/templates/song-hy-do/album-2.webp',
-  '/legacy/chungdoi/chungdoi.com/templates/song-hy-do/album-3.webp',
+  '/legacy/cinelove/_external/assets.cinelove.me/templates/assets/5731de59-c0f3-4fa7-9860-e5e47b829ce3/0660702c-af3c-42e6-8978-b23bf1e51c39.jpg',
+  '/legacy/cinelove/_external/assets.cinelove.me/templates/assets/0189eb35-5cf1-4525-a8d0-867f70e0bf67/b51f0c79-7294-4c57-a8f2-227681a33969.jpg',
+  '/legacy/cinelove/_external/assets.cinelove.me/templates/assets/a2f11727-8717-46db-ada4-ff29271ce53b/0b6a64d0-658b-4bb9-916b-9fa6a26c68bc.jpeg',
+  '/legacy/cinelove/_external/assets.cinelove.me/templates/assets/6c40c8a5-5ead-4723-abff-bcb98f19d403/b05ac3fe-06d9-49a0-81d1-0b9cef3d5959.jpeg',
+  '/legacy/cinelove/_external/assets.cinelove.me/templates/assets/7e275458-268a-4dad-b147-1af6ad9abb46/3704682f-7302-4bc3-a129-e54716e3dc29.webp',
+  '/legacy/cinelove/_external/assets.cinelove.me/templates/assets/efd815e3-41ff-4eb3-b31b-c25b202bc08c/be6435a9-ec6c-4a04-837f-b37fefbfe30e.jpg',
 ];
 
 export function CineLoveEditorPage() {
@@ -3071,7 +3071,7 @@ export function CineLoveEditorPage() {
               <div className="flex h-full flex-col overflow-hidden">
                 <div className="border-b border-gray-100 px-3.5 py-3">
                   <h2 className="text-xs font-bold uppercase tracking-wider text-gray-800">
-                    🎨 Đổi mẫu trong bộ {collectionSource === 'CINELOVE' ? 'CineLove' : 'Chung Đôi'} ({collectionTemplates.length} mẫu)
+                    🎨 Đổi mẫu CineLove ({collectionTemplates.length} mẫu)
                   </h2>
                   <p className="mt-0.5 text-[11px] text-gray-500">
                     Hệ thống tự động sao lưu bản hiện tại trước khi chuyển mẫu

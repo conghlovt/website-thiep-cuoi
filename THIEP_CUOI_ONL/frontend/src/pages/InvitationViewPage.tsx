@@ -1,13 +1,14 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { getCineLovePageBySlug } from '../features/cinelove-editor/cineLoveAutosave';
+import type { CineLoveNodeOverride, CineLovePageSettings } from '../features/cinelove-editor/cineLoveTypes';
 import {
   applyDesignStateToCanvas,
   injectCineLoveEditorStyles,
   setupCineLoveCinematicReveals,
 } from '../features/cinelove-editor/cineLoveCanvasBridge';
 import { ChineseLuxuryInvitation } from '../features/invitation/ChineseLuxuryInvitation';
-import { INITIAL_EDITOR_DATA, extractShortName, type ChungDoiEditorData } from '../features/editor/editorConstants';
+import { INITIAL_EDITOR_DATA, extractShortName, type InvitationEditorData } from '../features/editor/editorConstants';
 import {
   bindOpeningAndAutoScroll,
   cleanTemplateWatermarks,
@@ -18,7 +19,7 @@ import {
 import { WEDDING_TEMPLATES } from '../services/catalogData';
 import { invitationService, type WeddingInvitationDto } from '../services/invitationService';
 
-function safeParse(json?: string | null): Partial<ChungDoiEditorData> | null {
+function safeParse(json?: string | null): Partial<InvitationEditorData> | null {
   if (!json) return null;
   try {
     const parsed = JSON.parse(json);
@@ -28,8 +29,19 @@ function safeParse(json?: string | null): Partial<ChungDoiEditorData> | null {
   }
 }
 
+function readPublishedCanvas(editorData?: string) {
+  if (!editorData) return null;
+  try {
+    const value = JSON.parse(editorData);
+    if (value?.engine !== 'CINELOVE_CANVAS_V1' || !value.settings || !value.designState) return null;
+    return { settings: value.settings as CineLovePageSettings, designState: value.designState as Record<string, CineLoveNodeOverride> };
+  } catch {
+    return null;
+  }
+}
+
 /** Hợp nhất dữ liệu thiệp từ backend vào cấu trúc editor (không làm mất trường nào) */
-function mergeFromDto(dto: WeddingInvitationDto): ChungDoiEditorData {
+function mergeFromDto(dto: WeddingInvitationDto): InvitationEditorData {
   const fromEditor = safeParse(dto.editorData) ?? {};
   const wedding = dto.weddingDate ? new Date(dto.weddingDate) : null;
   const pad = (n: number) => String(n).padStart(2, '0');
@@ -42,7 +54,7 @@ function mergeFromDto(dto: WeddingInvitationDto): ChungDoiEditorData {
       ? `${pad(wedding.getHours())}:${pad(wedding.getMinutes())}`
       : undefined;
 
-  const base: ChungDoiEditorData = {
+  const base: InvitationEditorData = {
     ...INITIAL_EDITOR_DATA,
     groomFullName: dto.groomName || INITIAL_EDITOR_DATA.groomFullName,
     brideFullName: dto.brideName || INITIAL_EDITOR_DATA.brideFullName,
@@ -62,7 +74,7 @@ function mergeFromDto(dto: WeddingInvitationDto): ChungDoiEditorData {
     thankYouNote: dto.thankYouNote || INITIAL_EDITOR_DATA.thankYouNote,
     slug: dto.slug,
   };
-  return { ...base, ...fromEditor } as ChungDoiEditorData;
+  return { ...base, ...fromEditor } as InvitationEditorData;
 }
 
 export function InvitationViewPage() {
@@ -141,9 +153,9 @@ export function InvitationViewPage() {
     };
   }, [slug, cineLovePage]);
 
-  const data = useMemo<ChungDoiEditorData>(() => {
+  const data = useMemo<InvitationEditorData>(() => {
     const merged = dto ? mergeFromDto(dto) : { ...INITIAL_EDITOR_DATA };
-    const final = previewData ? ({ ...merged, ...previewData } as ChungDoiEditorData) : merged;
+    const final = previewData ? ({ ...merged, ...previewData } as InvitationEditorData) : merged;
     return {
       ...final,
       groomShortName: final.groomShortName || extractShortName(final.groomFullName),
@@ -165,10 +177,11 @@ export function InvitationViewPage() {
       if (!doc) return;
       cleanTemplateWatermarks(doc);
 
-      if (cineLovePage) {
+      const remoteCanvas = readPublishedCanvas(dto?.editorData);
+      if (cineLovePage || remoteCanvas) {
         // Ưu tiên hiển thị bản Published (publishedDesignState) để tách biệt với các chỉnh sửa nháp chưa xuất bản
-        const activeState = cineLovePage.publishedDesignState || cineLovePage.designState;
-        const activeSettings = cineLovePage.publishedSettings || cineLovePage.settings;
+        const activeState = cineLovePage ? cineLovePage.publishedDesignState || cineLovePage.designState : remoteCanvas!.designState;
+        const activeSettings = cineLovePage ? cineLovePage.publishedSettings || cineLovePage.settings : remoteCanvas!.settings;
 
         const applyPublished = () => {
           injectCineLoveEditorStyles(
@@ -189,6 +202,7 @@ export function InvitationViewPage() {
         doc.addEventListener(
           'wheel',
           (ev) => {
+            if (doc.documentElement.hasAttribute('data-v5-pending')) return;
             const root = getTemplateScrollRoot(doc);
             if (root && root !== doc.documentElement && root !== doc.body) {
               root.scrollTop += ev.deltaY;
@@ -225,6 +239,7 @@ export function InvitationViewPage() {
         doc.addEventListener(
           'wheel',
           (ev) => {
+            if (doc.documentElement.hasAttribute('data-v5-pending')) return;
             const root = getTemplateScrollRoot(doc);
             if (root && root !== doc.documentElement && root !== doc.body) {
               root.scrollTop += ev.deltaY;

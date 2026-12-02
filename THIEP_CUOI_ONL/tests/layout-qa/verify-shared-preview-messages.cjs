@@ -29,7 +29,7 @@ async function main() {
     await send('Network.enable');
     await send('Network.setBlockedURLs', {urls:['https://*']});
     await send('Emulation.setDeviceMetricsOverride', {width:1280,height:1000,deviceScaleFactor:1,mobile:false});
-    for (const collection of [{slug:'cinelove',source:'CINELOVE',count:188},{slug:'chungdoi',source:'CHUNGDOI',count:89}]) {
+    for (const collection of [{slug:'cinelove',source:'CINELOVE',count:188}]) {
       await send('Page.navigate', {url:base+'/mau-thiep/'+collection.slug});
       await pause(600);
       await wait(`!!document.querySelector('[data-template-source="${collection.source}"]')`);
@@ -76,7 +76,7 @@ async function main() {
       console.log('Collection shared messages passed',collection.source,collection.count);
     }
     fs.writeFileSync(path.join(out,process.env.REPAIR_PRODUCTION?'production.json':'development.json'),JSON.stringify({total:results.length,settings:baseline,templates:results},null,2));
-    console.log('All 277 detail dialogs share the message seed and configuration');
+    console.log('All 188 detail dialogs share the message seed and configuration');
   } finally {
     await send('Page.close');
     ws.close();

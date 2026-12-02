@@ -1,0 +1,134 @@
+{
+  "links": [
+    {
+      "code": "CL157",
+      "url": "/images/covers/v5/CL157/preview.jpg",
+      "status": 200,
+      "bytes": 81994
+    },
+    {
+      "code": "CL40",
+      "url": "/images/covers/v5/CL40/preview.jpg",
+      "status": 200,
+      "bytes": 78039
+    },
+    {
+      "code": "CL08",
+      "url": "/images/covers/v5/CL08/preview.jpg",
+      "status": 200,
+      "bytes": 75952
+    },
+    {
+      "code": "CL22",
+      "url": "/images/covers/v5/CL22/preview.jpg",
+      "status": 200,
+      "bytes": 78907
+    },
+    {
+      "code": "CL29",
+      "url": "/images/covers/v5/CL29/preview.jpg",
+      "status": 200,
+      "bytes": 58695
+    },
+    {
+      "code": "CL70",
+      "url": "/images/covers/v5/CL70/preview.jpg",
+      "status": 200,
+      "bytes": 107638
+    },
+    {
+      "code": "CL107",
+      "url": "/images/covers/v5/CL107/preview.jpg",
+      "status": 200,
+      "bytes": 84317
+    },
+    {
+      "code": "CL78",
+      "url": "/images/covers/v5/CL78/preview.jpg",
+      "status": 200,
+      "bytes": 104188
+    },
+    {
+      "code": "CL148",
+      "url": "/images/covers/v5/CL148/preview.jpg",
+      "status": 200,
+      "bytes": 68768
+    },
+    {
+      "code": "CL133",
+      "url": "/images/covers/v5/CL133/preview.jpg",
+      "status": 200,
+      "bytes": 69699
+    },
+    {
+      "code": "CL162",
+      "url": "/images/covers/v5/CL162/preview.jpg",
+      "status": 200,
+      "bytes": 109896
+    }
+  ],
+  "previews": [
+    {
+      "code": "CL157",
+      "status": 200
+    },
+    {
+      "code": "CL40",
+      "status": 200
+    },
+    {
+      "code": "CL08",
+      "status": 200
+    },
+    {
+      "code": "CL22",
+      "status": 200
+    },
+    {
+      "code": "CL29",
+      "status": 200
+    },
+    {
+      "code": "CL70",
+      "status": 200
+    },
+    {
+      "code": "CL107",
+      "status": 200
+    },
+    {
+      "code": "CL78",
+      "status": 200
+    },
+    {
+      "code": "CL148",
+      "status": 200
+    },
+    {
+      "code": "CL133",
+      "status": 200
+    },
+    {
+      "code": "CL162",
+      "status": 200
+    }
+  ],
+  "gallery": [
+    {
+      "code": "CL157",
+      "src": "/images/covers/v5/CL157/preview.jpg",
+      "loaded": true,
+      "width": 580,
+      "height": 853,
+      "objectFit": "cover"
+    },
+    {
+      "code": "CL148",
+      "src": "/images/covers/v5/CL148/preview.jpg",
+      "loaded": true,
+      "width": 580,
+      "height": 853,
+      "objectFit": "cover"
+    }
+  ]
+}

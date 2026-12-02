@@ -1,8 +1,8 @@
 package vn.thiepcuoi.template.config;
 
-import com.fasterxml.jackson.core.type.TypeReference;
-import com.fasterxml.jackson.databind.JsonNode;
-import com.fasterxml.jackson.databind.ObjectMapper;
+import tools.jackson.core.type.TypeReference;
+import tools.jackson.databind.JsonNode;
+import tools.jackson.databind.ObjectMapper;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.boot.CommandLineRunner;
@@ -66,14 +66,14 @@ public class TemplateDataInitializer implements CommandLineRunner {
                     e.setOriginalSlug(n.path("originalSlug").asText(""));
                     e.setName(n.path("name").asText(""));
                     e.setDescription(n.path("description").asText(""));
-                    e.setSource(n.path("source").asText("CHUNGDOI"));
+                    e.setSource(n.path("source").asText("CINELOVE"));
                     e.setEventType(n.path("eventType").asText("WEDDING"));
                     e.setStyleCategory(n.path("styleCategory").asText("MINIMALIST"));
                     e.setColorCode(n.path("colorCode").asText("#8b5e5e"));
                     e.setColorLabel(n.path("colorLabel").asText("Đỏ"));
                     e.setTier(n.path("tier").asText("FREE"));
                     e.setThumbnailUrl(n.path("thumbnailUrl").asText(""));
-                    e.setPreviewUrl(n.path("listingUrl").asText(n.path("demoUrl").asText("")));
+                    e.setPreviewUrl(n.path("demoUrl").asText(""));
                     e.setNew(n.path("isNew").asBoolean(false));
                     e.setFeatured(n.path("isFeatured").asBoolean(false));
                     e.setBilingual(n.path("isBilingual").asBoolean(true));

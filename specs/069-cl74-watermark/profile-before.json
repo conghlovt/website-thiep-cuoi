@@ -1,0 +1,129 @@
+{
+  "code": "CL74",
+  "title": "Thiệp mời cưới",
+  "size": [
+    1200,
+    1600
+  ],
+  "photo_file": "blank.svg",
+  "photo_box_px": [
+    420,
+    100,
+    710,
+    1030
+  ],
+  "paper_background": "paper.svg",
+  "frame_layer": "blank.svg",
+  "decoration": "blank.svg",
+  "button_layer": "blank.svg",
+  "text_layers": [
+    {
+      "key": "title",
+      "text": "Thiệp mời cưới",
+      "box": [
+        80,
+        1180,
+        1040,
+        65
+      ],
+      "size": 58,
+      "font": "italic",
+      "color": "#9A262B"
+    },
+    {
+      "key": "bride",
+      "text": "Tên cô dâu",
+      "box": [
+        50,
+        310,
+        350,
+        240
+      ],
+      "size": 96,
+      "font": "serif",
+      "color": "#9A262B"
+    },
+    {
+      "key": "ampersand",
+      "text": "&",
+      "box": [
+        165,
+        580,
+        120,
+        80
+      ],
+      "size": 58,
+      "font": "italic",
+      "color": "#9A262B"
+    },
+    {
+      "key": "groom",
+      "text": "Tên chú rể",
+      "box": [
+        50,
+        720,
+        350,
+        300
+      ],
+      "size": 96,
+      "font": "serif",
+      "color": "#9A262B"
+    },
+    {
+      "key": "date",
+      "text": "Ngày cưới",
+      "box": [
+        80,
+        1330,
+        1040,
+        80
+      ],
+      "size": 62,
+      "font": "sans",
+      "color": "#9A262B"
+    },
+    {
+      "key": "button",
+      "text": "Mở thiệp",
+      "box": [
+        300,
+        1450,
+        600,
+        110
+      ],
+      "size": 62,
+      "font": "sans",
+      "color": "#FCF8F0"
+    }
+  ],
+  "photoNodes": [
+    "wuvpXrmbnb"
+  ],
+  "photo_clean_url": "/legacy/cinelove/restored/886291fa-0b1d-4006-b5d0-316839e9c488/3de1501a-feb3-40a4-bacd-9d802efb707a.jpg",
+  "effect": "fold",
+  "nameNodes": [
+    "qTgzngIjBJ",
+    "kBSd8okLoB"
+  ],
+  "dateNode": "OqjDDs1WfL",
+  "backdrop": "#D5CBC0",
+  "accent": "#9A262B",
+  "gestureHint": "",
+  "brideFirst": true,
+  "photoPosition": "center 20%",
+  "buttonBackground": "#9A262B",
+  "buttonBorder": "0 solid transparent",
+  "buttonShadow": "none",
+  "editorialCover": true,
+  "separateAmpersand": true,
+  "datePrefix": "",
+  "coverDesign": "signature",
+  "catalogOpeningLabel": "Mở bản in theo bố cục",
+  "signatureOpening": "print-composition",
+  "printOpening": {
+    "kind": "sheet",
+    "transform": "perspective(1200px) rotateY(105deg) translateX(15%)",
+    "origin": "right center"
+  },
+  "coverComposition": "linen-fold"
+}

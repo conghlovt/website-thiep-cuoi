@@ -2,6 +2,14 @@
 /// <reference lib="dom" />
 /** Self-contained functions also serialized into standalone archived previews. */
 export function installArchivedInteractions(doc: Document): void {
+  // Opening covers keep one deliberate action: the primary “Mở thiệp” control.
+  doc.querySelectorAll<HTMLElement>('.ip-skip-btn, [data-cl-cover-skip]').forEach(button => button.remove());
+  if (!doc.getElementById('cl-hide-legacy-cover-skip')) {
+    const skipStyle = doc.createElement('style');
+    skipStyle.id = 'cl-hide-legacy-cover-skip';
+    skipStyle.textContent = '.ip-skip-btn,[data-cl-cover-skip]{display:none!important}';
+    doc.head.append(skipStyle);
+  }
   const scrubBrand = (value: string) => value
     .replace(/thiết\s+kế\s+thiệp(?:\s+cưới)?(?:\s+online)?\s+tại\s+(?:cin+e*love?|zenlove)(?:\.me)?/gi, 'Thiệp cưới online')
     .replace(/(?:designed\s+by|created\s+by|design\s+by|powered\s+by)\s+(?:cin+e*love?|zenlove)(?:\.me)?/gi, '')

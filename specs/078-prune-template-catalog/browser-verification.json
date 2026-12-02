@@ -1,0 +1,482 @@
+{
+  "stats": {
+    "total": 157,
+    "wedding": 157,
+    "withCover": 118,
+    "withoutCover": 39,
+    "ids": [
+      "cl-thiep-cuoi-42",
+      "cl-thiep-cuoi-44",
+      "cl-thiep-cuoi-39",
+      "cl-thiep-cuoi-47",
+      "cl-thiep-cuoi-2",
+      "cl-thiep-cuoi-46",
+      "cl-thiep-cuoi-38",
+      "cl-thiep-cuoi-157",
+      "cl-thiep-cuoi-163",
+      "cl-thiep-cuoi-36",
+      "cl-thiep-cuoi-48",
+      "cl-thiep-cuoi-61",
+      "cl-thiep-cuoi-53",
+      "cl-thiep-cuoi-40",
+      "cl-thiep-cuoi-1",
+      "cl-thiep-cuoi-19",
+      "cl-thiep-cuoi-16",
+      "cl-thiep-cuoi-56",
+      "cl-thiep-cuoi-52",
+      "cl-thiep-cuoi-5",
+      "cl-thiep-cuoi-23",
+      "cl-thiep-cuoi-49",
+      "cl-thiep-cuoi-8",
+      "cl-thiep-cuoi-tone-xanh",
+      "cl-thiep-cuoi-60",
+      "cl-thiep-cuoi-28",
+      "cl-thiep-cuoi-17",
+      "cl-thiep-cuoi-57",
+      "cl-thiep-cuoi-7",
+      "cl-thiep-cuoi-11",
+      "cl-thiep-cuoi-30",
+      "cl-thiep-cuoi-12",
+      "cl-thiep-cuoi-4",
+      "cl-thiep-cuoi-55",
+      "cl-thiep-cuoi-41",
+      "cl-thiep-cuoi-21",
+      "cl-thiep-cuoi-14",
+      "cl-thiep-bw-1",
+      "cl-thiep-cuoi-6",
+      "cl-thiep-cuoi-43",
+      "cl-thiep-cuoi-10",
+      "cl-thiep-cuoi-31",
+      "cl-thiep-cuoi-3",
+      "cl-thiep-cuoi-18",
+      "cl-thiep-cuoi-15",
+      "cl-thiep-cuoi-20",
+      "cl-thiep-cuoi-34",
+      "cl-thiep-cuoi-50",
+      "cl-thiep-cuoi-9",
+      "cl-thiep-cuoi-24",
+      "cl-thiep-cuoi-37",
+      "cl-thiep-cuoi-54",
+      "cl-thiep-cuoi-114",
+      "cl-thiep-cuoi-32",
+      "cl-thiep-cuoi-22",
+      "cl-thiep-cuoi-33",
+      "cl-thiep-cuoi-35",
+      "cl-thiep-cuoi-29",
+      "cl-thiep-cuoi-13",
+      "cl-thiep-cuoi-26",
+      "cl-thiep-cuoi-81",
+      "cl-thiep-cuoi-27",
+      "cl-thiep-cuoi-101",
+      "cl-thiep-cuoi-69",
+      "cl-thiep-cuoi-25",
+      "cl-thiep-cuoi-79",
+      "cl-thiep-cuoi-70",
+      "cl-thiep-cuoi-75",
+      "cl-thiep-cuoi-66",
+      "cl-thiep-cuoi-106",
+      "cl-thiep-cuoi-74",
+      "cl-thiep-cuoi-73",
+      "cl-thiep-cuoi-102",
+      "cl-thiep-cuoi-92",
+      "cl-thiep-cuoi-71",
+      "cl-thiep-cuoi-63",
+      "cl-thiep-cuoi-88",
+      "cl-thiep-cuoi-91",
+      "cl-thiep-cuoi-85",
+      "cl-thiep-cuoi-100",
+      "cl-thiep-cuoi-72",
+      "cl-thiep-cuoi-68",
+      "cl-thiep-cuoi-103",
+      "cl-thiep-cuoi-95",
+      "cl-thiep-cuoi-58",
+      "cl-thiep-cuoi-62",
+      "cl-thiep-cuoi-76",
+      "cl-thiep-cuoi-87",
+      "cl-thiep-cuoi-67",
+      "cl-thiep-cuoi-80",
+      "cl-thiep-cuoi-104",
+      "cl-thiep-cuoi-107",
+      "cl-thiep-cuoi-98",
+      "cl-thiep-cuoi-84",
+      "cl-thiep-cuoi-83",
+      "cl-thiep-cuoi-64",
+      "cl-thiep-cuoi-82",
+      "cl-thiep-cuoi-108",
+      "cl-thiep-cuoi-93",
+      "cl-thiep-cuoi-77",
+      "cl-thiep-cuoi-105",
+      "cl-thiep-cuoi-94",
+      "cl-thiep-cuoi-78",
+      "cl-thiep-cuoi-99",
+      "cl-thiep-cuoi-89",
+      "cl-thiep-cuoi-65",
+      "cl-thiep-cuoi-96",
+      "cl-thiep-cuoi-59",
+      "cl-thiep-cuoi-97",
+      "cl-thiep-cuoi-90",
+      "cl-thiep-cuoi-86",
+      "cl-thiep-cuoi-117",
+      "cl-thiep-cuoi-148",
+      "cl-thiep-cuoi-165",
+      "cl-phong-bi-do",
+      "cl-thiep-cuoi-147",
+      "cl-thiep-cuoi-160",
+      "cl-thiep-cuoi-123",
+      "cl-thiep-cuoi-128",
+      "cl-thiep-cuoi-136",
+      "cl-thiep-cuoi-139",
+      "cl-thiep-cuoi-122",
+      "cl-thiep-cuoi-127",
+      "cl-thiep-cuoi-140",
+      "cl-thiep-cuoi-144",
+      "cl-thiep-cuoi-149",
+      "cl-thiep-cuoi-151",
+      "cl-thiep-cuoi-158",
+      "cl-thiep-cuoi-164",
+      "cl-mau-den-trang",
+      "cl-thiep-cuoi-116",
+      "cl-thiep-cuoi-119",
+      "cl-thiep-cuoi-120",
+      "cl-thiep-cuoi-125",
+      "cl-thiep-cuoi-126",
+      "cl-thiep-cuoi-132",
+      "cl-thiep-cuoi-133",
+      "cl-thiep-cuoi-137",
+      "cl-thiep-cuoi-143",
+      "cl-thiep-cuoi-146",
+      "cl-thiep-cuoi-150",
+      "cl-thiep-cuoi-159",
+      "cl-thiep-cuoi-115",
+      "cl-thiep-cuoi-118",
+      "cl-thiep-cuoi-124",
+      "cl-thiep-cuoi-129",
+      "cl-thiep-cuoi-130",
+      "cl-thiep-cuoi-131",
+      "cl-thiep-cuoi-134",
+      "cl-thiep-cuoi-138",
+      "cl-thiep-cuoi-141",
+      "cl-thiep-cuoi-142",
+      "cl-thiep-cuoi-145",
+      "cl-thiep-cuoi-152",
+      "cl-thiep-cuoi-153",
+      "cl-thiep-cuoi-161",
+      "cl-thiep-cuoi-162"
+    ]
+  },
+  "gallery": [
+    {
+      "width": 390,
+      "opening": "with",
+      "ids": [
+        "cl-thiep-cuoi-42",
+        "cl-thiep-cuoi-44",
+        "cl-thiep-cuoi-39",
+        "cl-thiep-cuoi-2",
+        "cl-thiep-cuoi-46",
+        "cl-thiep-cuoi-38",
+        "cl-thiep-cuoi-36",
+        "cl-thiep-cuoi-48",
+        "cl-thiep-cuoi-61",
+        "cl-thiep-cuoi-53",
+        "cl-thiep-cuoi-1",
+        "cl-thiep-cuoi-19",
+        "cl-thiep-cuoi-16",
+        "cl-thiep-cuoi-56",
+        "cl-thiep-cuoi-52",
+        "cl-thiep-cuoi-23",
+        "cl-thiep-cuoi-49",
+        "cl-thiep-cuoi-tone-xanh",
+        "cl-thiep-cuoi-60",
+        "cl-thiep-cuoi-28",
+        "cl-thiep-cuoi-17",
+        "cl-thiep-cuoi-57",
+        "cl-thiep-cuoi-11",
+        "cl-thiep-cuoi-30"
+      ],
+      "firstImages": [
+        1280,
+        1052,
+        580,
+        580
+      ]
+    },
+    {
+      "width": 390,
+      "opening": "without",
+      "ids": [
+        "cl-thiep-cuoi-47",
+        "cl-thiep-cuoi-157",
+        "cl-thiep-cuoi-163",
+        "cl-thiep-cuoi-40",
+        "cl-thiep-cuoi-5",
+        "cl-thiep-cuoi-8",
+        "cl-thiep-cuoi-7",
+        "cl-thiep-cuoi-12",
+        "cl-thiep-cuoi-21",
+        "cl-thiep-bw-1",
+        "cl-thiep-cuoi-6",
+        "cl-thiep-cuoi-10",
+        "cl-thiep-cuoi-50",
+        "cl-thiep-cuoi-22",
+        "cl-thiep-cuoi-29",
+        "cl-thiep-cuoi-13",
+        "cl-thiep-cuoi-26",
+        "cl-thiep-cuoi-27",
+        "cl-thiep-cuoi-70",
+        "cl-thiep-cuoi-66",
+        "cl-thiep-cuoi-72",
+        "cl-thiep-cuoi-95",
+        "cl-thiep-cuoi-58",
+        "cl-thiep-cuoi-62"
+      ],
+      "firstImages": [
+        1722,
+        500,
+        500,
+        978
+      ]
+    },
+    {
+      "width": 1280,
+      "opening": "with",
+      "ids": [
+        "cl-thiep-cuoi-42",
+        "cl-thiep-cuoi-44",
+        "cl-thiep-cuoi-39",
+        "cl-thiep-cuoi-2",
+        "cl-thiep-cuoi-46",
+        "cl-thiep-cuoi-38",
+        "cl-thiep-cuoi-36",
+        "cl-thiep-cuoi-48",
+        "cl-thiep-cuoi-61",
+        "cl-thiep-cuoi-53",
+        "cl-thiep-cuoi-1",
+        "cl-thiep-cuoi-19",
+        "cl-thiep-cuoi-16",
+        "cl-thiep-cuoi-56",
+        "cl-thiep-cuoi-52",
+        "cl-thiep-cuoi-23",
+        "cl-thiep-cuoi-49",
+        "cl-thiep-cuoi-tone-xanh",
+        "cl-thiep-cuoi-60",
+        "cl-thiep-cuoi-28",
+        "cl-thiep-cuoi-17",
+        "cl-thiep-cuoi-57",
+        "cl-thiep-cuoi-11",
+        "cl-thiep-cuoi-30"
+      ],
+      "firstImages": [
+        1280,
+        1052,
+        580,
+        580
+      ]
+    },
+    {
+      "width": 1280,
+      "opening": "without",
+      "ids": [
+        "cl-thiep-cuoi-47",
+        "cl-thiep-cuoi-157",
+        "cl-thiep-cuoi-163",
+        "cl-thiep-cuoi-40",
+        "cl-thiep-cuoi-5",
+        "cl-thiep-cuoi-8",
+        "cl-thiep-cuoi-7",
+        "cl-thiep-cuoi-12",
+        "cl-thiep-cuoi-21",
+        "cl-thiep-bw-1",
+        "cl-thiep-cuoi-6",
+        "cl-thiep-cuoi-10",
+        "cl-thiep-cuoi-50",
+        "cl-thiep-cuoi-22",
+        "cl-thiep-cuoi-29",
+        "cl-thiep-cuoi-13",
+        "cl-thiep-cuoi-26",
+        "cl-thiep-cuoi-27",
+        "cl-thiep-cuoi-70",
+        "cl-thiep-cuoi-66",
+        "cl-thiep-cuoi-72",
+        "cl-thiep-cuoi-95",
+        "cl-thiep-cuoi-58",
+        "cl-thiep-cuoi-62"
+      ],
+      "firstImages": [
+        1722,
+        500,
+        500,
+        978
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "path": "/template/thiep-cuoi-135/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-sinh-nhat-10/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-tat-nien-6/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-tot-nghiep-8/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-trung-thu-1/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-trung-thu-2/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-sinh-nhat-01/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-sinh-nhat-05/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-valentine-1/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-sinh-nhat-06/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-tot-nghiep-1/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-sinh-nhat-02/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-ky-yeu-2/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-tot-nghiep-3/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-sinh-nhat-04/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-ky-yeu-1/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-sinh-nhat-03/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-tot-nghiep-2/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-tat-nien-4/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-tat-nien-1/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-tan-gia-1/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-sinh-nhat-08/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-tan-gia-2/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-sinh-nhat-07/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-tat-nien-3/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-tot-nghiep-7/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-sinh-nhat-09/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-tot-nghiep-6/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-tot-nghiep-4/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-tat-nien-5/preview",
+      "redirected": true
+    },
+    {
+      "path": "/template/thiep-tat-nien-2/preview",
+      "redirected": true
+    },
+    {
+      "path": "/editor-template/cl-thiep-cuoi-135",
+      "redirected": true
+    },
+    {
+      "path": "/editor-template/cl-thiep-sinh-nhat-10",
+      "redirected": true
+    },
+    {
+      "path": "/editor-template/cl-thiep-tat-nien-6",
+      "redirected": true
+    },
+    {
+      "path": "/editor-template/cl-thiep-tot-nghiep-8",
+      "redirected": true
+    },
+    {
+      "path": "/editor-template/cl-thiep-trung-thu-1",
+      "redirected": true
+    },
+    {
+      "path": "/preview/cl135",
+      "redirected": true
+    },
+    {
+      "path": "/preview?template=C135",
+      "redirected": true
+    }
+  ],
+  "retained": [
+    {
+      "code": "CL122",
+      "ready": true
+    },
+    {
+      "code": "CL129",
+      "ready": true
+    },
+    {
+      "code": "CL153",
+      "ready": true
+    }
+  ],
+  "localDraftsUnchanged": true
+}

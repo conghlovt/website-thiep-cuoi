@@ -1,3 +1,4 @@
+import {getWeddingCoverV5,installWeddingCoverV5} from './weddingCoverV5';
 import type { SourceNode, SourceTemplate } from './sourceTemplateTypes';
 import { resolveCleanTemplateImageUrl } from './templateCleanImages';
 import { applyC42Presentation, installArchivedInteractions } from './archivedTemplateRepairs';
@@ -175,6 +176,8 @@ export function applySourceTemplate(doc: Document): void {
   }
   applyC42Presentation(doc, source.slug);
   applyTemplateLayoutCorrections(doc, source.slug);
-  installBespokeEntryCover(doc, source.slug);
+  const v5 = getWeddingCoverV5(source.slug);
+  if (v5) installWeddingCoverV5(doc, v5);
+  else installBespokeEntryCover(doc, source.slug);
   installArchivedInteractions(doc);
 }

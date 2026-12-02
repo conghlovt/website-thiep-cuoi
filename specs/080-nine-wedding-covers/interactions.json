@@ -1,0 +1,5084 @@
+[
+  {
+    "code": "CL07",
+    "reduced": false,
+    "method": "Enter",
+    "before": {
+      "hidden": false,
+      "opening": null,
+      "guest": "Anh Minh & Chị Lan",
+      "pending": "true",
+      "scroll": [
+        0,
+        0,
+        0
+      ],
+      "button": {
+        "x": 194.9921875,
+        "y": 633.1484375
+      }
+    },
+    "after": {
+      "hidden": true,
+      "pending": null,
+      "temporary": 0,
+      "inert": false,
+      "opacity": "1",
+      "filter": "none",
+      "focusInCover": false,
+      "qa": {
+        "started": 1101.0999999940395,
+        "opened": 2194.4000000059605,
+        "earlyScroll": false,
+        "samples": [
+          {
+            "t": 1118.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1134.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1151.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1167.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1185.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1201.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1218.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1234.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1251.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1269.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1286.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1302.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1319,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1335.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1352.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1369.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1385,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1402.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1419.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1435.7000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1452,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1469,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1486,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1502.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1519.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1535.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1551.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1568.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1585.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1601.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1619,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1635.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1651.7000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1668.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1685.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1702.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1719.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1735.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1751.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1768.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1785,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1802,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1818.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1835,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1852.7000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1868.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1886.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1901.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1917.7000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1934.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1950.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1968,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1985,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2001.7000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2018.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2034.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2052,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2067.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2085.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2101.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2118.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2135.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2151.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2167.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2194.5,
+            "hidden": true,
+            "opacity": "1",
+            "filter": "none"
+          }
+        ]
+      }
+    },
+    "scrollAfter": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "code": "CL109",
+    "reduced": false,
+    "method": "Space",
+    "before": {
+      "hidden": false,
+      "opening": null,
+      "guest": "Anh Minh & Chị Lan",
+      "pending": "true",
+      "scroll": [
+        0,
+        0,
+        0
+      ],
+      "button": {
+        "x": 194.9921875,
+        "y": 633.1484375
+      }
+    },
+    "after": {
+      "hidden": true,
+      "pending": null,
+      "temporary": 0,
+      "inert": false,
+      "opacity": "1",
+      "filter": "none",
+      "focusInCover": false,
+      "qa": {
+        "started": 814.2000000178814,
+        "opened": 1886.2000000178814,
+        "earlyScroll": false,
+        "samples": [
+          {
+            "t": 827.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 842,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 858.8000000119209,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 875.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 892.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 908.7000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 928.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 942,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 958.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 975.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 992.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1008.8000000119209,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1025.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1042.7000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1059.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1076,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1092.7000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1108.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1125.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1142.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1159.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1176,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1192.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1209.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1225.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1241.7000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1258.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1277.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1293.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1308.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1325.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1342.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1359.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1375.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1392.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1408.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1426.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1442,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1460.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1475.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1492.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1508.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1525.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1541.7000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1558.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1575.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1592.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1609.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1625.7000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1643.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1659,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1675.7000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1692.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1708.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1725.7000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1741.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1759.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1775.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1792.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1808.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1827.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1843.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1858.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1886.2000000178814,
+            "hidden": true,
+            "opacity": "1",
+            "filter": "none"
+          }
+        ]
+      }
+    },
+    "scrollAfter": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "code": "CL06",
+    "reduced": false,
+    "method": "touch",
+    "before": {
+      "hidden": false,
+      "opening": null,
+      "guest": "Anh Minh & Chị Lan",
+      "pending": "true",
+      "scroll": [
+        0,
+        0,
+        0
+      ],
+      "button": {
+        "x": 194.9921875,
+        "y": 633.1484375
+      }
+    },
+    "after": {
+      "hidden": true,
+      "pending": null,
+      "temporary": 0,
+      "inert": false,
+      "opacity": "1",
+      "filter": "none",
+      "focusInCover": false,
+      "qa": {
+        "started": 1037.5,
+        "opened": 2173.4000000059605,
+        "earlyScroll": false,
+        "samples": [
+          {
+            "t": 1043.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1057.699999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1074.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1096,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1110.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1124.699999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1141.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1158.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1176,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1191.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1209.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1226.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1242.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1258.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1275.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1292.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1308.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1325.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1342.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1359.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1375.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1392.699999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1408.699999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1424.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1442.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1458.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1474.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1491.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1508,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1524.699999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1542.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1558.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1575.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1592.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1608.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1624.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1642.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1658.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1674.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1691.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1708.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1725.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1743,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1758.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1775.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1791.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1808.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1825,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1842.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1858.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1875.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1891.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1908.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1924.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1941.699999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1958.699999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1975,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1992.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2008.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2024.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2041.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2058.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2074.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2091.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2109,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2125,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2140.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2173.4000000059605,
+            "hidden": true,
+            "opacity": "1",
+            "filter": "none"
+          }
+        ]
+      }
+    },
+    "scrollAfter": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "code": "CL66",
+    "reduced": false,
+    "method": "mouse",
+    "before": {
+      "hidden": false,
+      "opening": null,
+      "guest": "Anh Minh & Chị Lan",
+      "pending": "true",
+      "scroll": [
+        0,
+        0,
+        0
+      ],
+      "button": {
+        "x": 194.9921875,
+        "y": 633.1484375
+      }
+    },
+    "after": {
+      "hidden": true,
+      "pending": null,
+      "temporary": 0,
+      "inert": false,
+      "opacity": "1",
+      "filter": "none",
+      "focusInCover": false,
+      "qa": {
+        "started": 1280.300000011921,
+        "opened": 2421.2000000178814,
+        "earlyScroll": false,
+        "samples": [
+          {
+            "t": 1303.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1307.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1368.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1374.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1392.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1410.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1425.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1442.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1459.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1475.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1491.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1509.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1525.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1542.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1558.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1575.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1592.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1609.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1626,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1641.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1659.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1675.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1692,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1708.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1725.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1741.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1759.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1775,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1792.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1807.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1825.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1841.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1858.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1875.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1891.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1909.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1925.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1942.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1958.7000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1975.7000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1992.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2008.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2025.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2042.7000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2058.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2076.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2092.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2108,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2125.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2143.7000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2159,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2175.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2192,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2208.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2225.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2242.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2258.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2275.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2291.7000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2309.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2325.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2341.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2358.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2374.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2391.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2421.300000011921,
+            "hidden": true,
+            "opacity": "1",
+            "filter": "none"
+          }
+        ]
+      }
+    },
+    "scrollAfter": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "code": "CL72",
+    "reduced": false,
+    "method": "Enter",
+    "before": {
+      "hidden": false,
+      "opening": null,
+      "guest": "Anh Minh & Chị Lan",
+      "pending": "true",
+      "scroll": [
+        0,
+        0,
+        0
+      ],
+      "button": {
+        "x": 194.9921875,
+        "y": 633.1484375
+      }
+    },
+    "after": {
+      "hidden": true,
+      "pending": null,
+      "temporary": 0,
+      "inert": false,
+      "opacity": "1",
+      "filter": "none",
+      "focusInCover": false,
+      "qa": {
+        "started": 944.7000000178814,
+        "opened": 2006.5,
+        "earlyScroll": false,
+        "samples": [
+          {
+            "t": 957.3000000119209,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 974.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 990.8000000119209,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1007.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1024.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1042,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1058.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1074.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1091.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1108.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1125.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1144.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1158.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1174.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1191.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1207.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1225.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1240.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1257.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1275.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1291,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1308,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1324,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1341.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1358.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1375.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1392.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1407.7000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1425,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1441.7000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1457.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1475.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1491.7000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1510.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1525,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1541.7000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1558.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1575.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1591.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1607.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1624.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1641.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1658.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1675,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1691,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1707.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1724.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1741.7000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1758.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1775.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1791.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1808.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1825.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1841,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1858.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1875,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1891.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1907.7000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1925.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1940.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1958.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1974.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2006.5,
+            "hidden": true,
+            "opacity": "1",
+            "filter": "none"
+          }
+        ]
+      }
+    },
+    "scrollAfter": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "code": "CL64",
+    "reduced": false,
+    "method": "touch",
+    "before": {
+      "hidden": false,
+      "opening": null,
+      "guest": "Anh Minh & Chị Lan",
+      "pending": "true",
+      "scroll": [
+        0,
+        0,
+        0
+      ],
+      "button": {
+        "x": 194.9921875,
+        "y": 633.1484375
+      }
+    },
+    "after": {
+      "hidden": true,
+      "pending": null,
+      "temporary": 0,
+      "inert": false,
+      "opacity": "1",
+      "filter": "none",
+      "focusInCover": false,
+      "qa": {
+        "started": 1163.0999999940395,
+        "opened": 2308.4000000059605,
+        "earlyScroll": false,
+        "samples": [
+          {
+            "t": 1180.699999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1196,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1212,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1233.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1249.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1261.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1278.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1296.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1312.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1329.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1346.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1365.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1384.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1395.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1412.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1429.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1445.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1462,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1479.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1495.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1512.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1528.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1545.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1562.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1579.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1595.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1612.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1628.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1645.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1663.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1679.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1695.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1712.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1729.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1745.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1762,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1779.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1795.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1812,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1828.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1846,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1863.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1879.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1896.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1912.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1928.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1945.699999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1962.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1978.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1995.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2012.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2030,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2046.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2063.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2079.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2096.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2113.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2128.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2145.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2162,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2179.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2195.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2211.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2228.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2245.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2262.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2279.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2308.4000000059605,
+            "hidden": true,
+            "opacity": "1",
+            "filter": "none"
+          }
+        ]
+      }
+    },
+    "scrollAfter": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "code": "CL94",
+    "reduced": false,
+    "method": "mouse",
+    "before": {
+      "hidden": false,
+      "opening": null,
+      "guest": "Anh Minh & Chị Lan",
+      "pending": "true",
+      "scroll": [
+        0,
+        0,
+        0
+      ],
+      "button": {
+        "x": 194.9921875,
+        "y": 633.1484375
+      }
+    },
+    "after": {
+      "hidden": true,
+      "pending": null,
+      "temporary": 0,
+      "inert": false,
+      "opacity": "1",
+      "filter": "none",
+      "focusInCover": false,
+      "qa": {
+        "started": 1225.4000000059605,
+        "opened": 2417.800000011921,
+        "earlyScroll": false,
+        "samples": [
+          {
+            "t": 1245.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1251.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1360.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1368.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1384.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1403.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1418.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1435.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1452.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1469.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1485.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1502.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1518.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1535.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1551.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1568.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1584.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1602.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1618.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1635.7000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1651.7000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1669.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1685,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1702.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1718.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1735.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1752.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1768.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1785.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1802,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1818.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1834.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1852.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1868.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1885.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1901.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1917.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1935,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1953,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1968.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1985.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2002.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2019,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2036.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2052.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2068.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2084.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2101.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2118.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2135.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2152.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2168.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2184.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2202.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2218.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2234.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2252.7000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2268.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2285.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2302.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2318.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2334.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2351.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2368.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2384.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2417.800000011921,
+            "hidden": true,
+            "opacity": "1",
+            "filter": "none"
+          }
+        ]
+      }
+    },
+    "scrollAfter": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "code": "CL45",
+    "reduced": false,
+    "method": "Enter",
+    "before": {
+      "hidden": false,
+      "opening": null,
+      "guest": "Anh Minh & Chị Lan",
+      "pending": "true",
+      "scroll": [
+        0,
+        0,
+        0
+      ],
+      "button": {
+        "x": 194.9921875,
+        "y": 633.1484375
+      }
+    },
+    "after": {
+      "hidden": true,
+      "pending": null,
+      "temporary": 0,
+      "inert": false,
+      "opacity": "1",
+      "filter": "none",
+      "focusInCover": false,
+      "qa": {
+        "started": 928.6999999880791,
+        "opened": 2002.3999999761581,
+        "earlyScroll": false,
+        "samples": [
+          {
+            "t": 942.1999999880791,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 958.8999999761581,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 975.3999999761581,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 993.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1009.3999999761581,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1025.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1042.7999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1058.699999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1075.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1091.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1109.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1126.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1144,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1158.3999999761581,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1175.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1193,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1209.7999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1225.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1243.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1258.2999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1275.2999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1291.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1308.699999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1325.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1343,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1358.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1375.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1391.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1408.699999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1425.3999999761581,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1442.2999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1458.8999999761581,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1475.3999999761581,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1492.2999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1508.7999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1525.3999999761581,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1542.2999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1558.2999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1575.3999999761581,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1592.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1608.699999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1628.8999999761581,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1641.699999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1659.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1675.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1692.8999999761581,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1708.3999999761581,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1725.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1742.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1758.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1775.2999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1791.7999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1809.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1825.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1841.699999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1858.7999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1875.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1892.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1908.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1925.2999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1941.7999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1957.8999999761581,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1976.3999999761581,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2002.3999999761581,
+            "hidden": true,
+            "opacity": "1",
+            "filter": "none"
+          }
+        ]
+      }
+    },
+    "scrollAfter": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "code": "CL07",
+    "reduced": true,
+    "method": "Enter",
+    "before": {
+      "hidden": false,
+      "opening": null,
+      "guest": "Anh Minh & Chị Lan",
+      "pending": "true",
+      "scroll": [
+        0,
+        0,
+        0
+      ],
+      "button": {
+        "x": 194.9921875,
+        "y": 633.1484375
+      }
+    },
+    "after": {
+      "hidden": true,
+      "pending": null,
+      "temporary": 0,
+      "inert": false,
+      "opacity": "1",
+      "filter": "none",
+      "focusInCover": false,
+      "qa": {
+        "started": 1047.4000000059605,
+        "opened": 1291.0999999940395,
+        "earlyScroll": false,
+        "samples": [
+          {
+            "t": 1058.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1075.7999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1092.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1111,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1126.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1142.7999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1159.2999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1176.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1191.7999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1208.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1225.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1242.7999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1259,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1291.0999999940395,
+            "hidden": true,
+            "opacity": "1",
+            "filter": "none"
+          }
+        ]
+      }
+    },
+    "scrollAfter": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "code": "CL109",
+    "reduced": true,
+    "method": "Space",
+    "before": {
+      "hidden": false,
+      "opening": null,
+      "guest": "Anh Minh & Chị Lan",
+      "pending": "true",
+      "scroll": [
+        0,
+        0,
+        0
+      ],
+      "button": {
+        "x": 194.9921875,
+        "y": 633.1484375
+      }
+    },
+    "after": {
+      "hidden": true,
+      "pending": null,
+      "temporary": 0,
+      "inert": false,
+      "opacity": "1",
+      "filter": "none",
+      "focusInCover": false,
+      "qa": {
+        "started": 804.5,
+        "opened": 1021.7000000178814,
+        "earlyScroll": false,
+        "samples": [
+          {
+            "t": 812.2000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 830,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 849.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 862.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 879,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 896.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 913.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 928.7000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 945.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 963.8000000119209,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 979.8000000119209,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 995.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1021.7000000178814,
+            "hidden": true,
+            "opacity": "1",
+            "filter": "none"
+          }
+        ]
+      }
+    },
+    "scrollAfter": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "code": "CL06",
+    "reduced": true,
+    "method": "touch",
+    "before": {
+      "hidden": false,
+      "opening": null,
+      "guest": "Anh Minh & Chị Lan",
+      "pending": "true",
+      "scroll": [
+        0,
+        0,
+        0
+      ],
+      "button": {
+        "x": 194.9921875,
+        "y": 633.1484375
+      }
+    },
+    "after": {
+      "hidden": true,
+      "pending": null,
+      "temporary": 0,
+      "inert": false,
+      "opacity": "1",
+      "filter": "none",
+      "focusInCover": false,
+      "qa": {
+        "started": 968,
+        "opened": 1234.5999999940395,
+        "earlyScroll": false,
+        "samples": [
+          {
+            "t": 973.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 988.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1007.2999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1022.1999999880791,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1037.8999999761581,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1054.8999999761581,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1071.8999999761581,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1088.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1104.8999999761581,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1121.8999999761581,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1138.699999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1155.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1171.3999999761581,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1189.3999999761581,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1205.3999999761581,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1234.5999999940395,
+            "hidden": true,
+            "opacity": "1",
+            "filter": "none"
+          }
+        ]
+      }
+    },
+    "scrollAfter": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "code": "CL66",
+    "reduced": true,
+    "method": "mouse",
+    "before": {
+      "hidden": false,
+      "opening": null,
+      "guest": "Anh Minh & Chị Lan",
+      "pending": "true",
+      "scroll": [
+        0,
+        0,
+        0
+      ],
+      "button": {
+        "x": 194.9921875,
+        "y": 633.1484375
+      }
+    },
+    "after": {
+      "hidden": true,
+      "pending": null,
+      "temporary": 0,
+      "inert": false,
+      "opacity": "1",
+      "filter": "none",
+      "focusInCover": false,
+      "qa": {
+        "started": 1180.9000000059605,
+        "opened": 1460,
+        "earlyScroll": false,
+        "samples": [
+          {
+            "t": 1198.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1213.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1252.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1262.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1281.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1296.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1312.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1329.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1347.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1362.699999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1380.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1396.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1413,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1430.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1460,
+            "hidden": true,
+            "opacity": "1",
+            "filter": "none"
+          }
+        ]
+      }
+    },
+    "scrollAfter": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "code": "CL72",
+    "reduced": true,
+    "method": "Enter",
+    "before": {
+      "hidden": false,
+      "opening": null,
+      "guest": "Anh Minh & Chị Lan",
+      "pending": "true",
+      "scroll": [
+        0,
+        0,
+        0
+      ],
+      "button": {
+        "x": 194.9921875,
+        "y": 633.1484375
+      }
+    },
+    "after": {
+      "hidden": true,
+      "pending": null,
+      "temporary": 0,
+      "inert": false,
+      "opacity": "1",
+      "filter": "none",
+      "focusInCover": false,
+      "qa": {
+        "started": 1060.699999988079,
+        "opened": 1279.4000000059605,
+        "earlyScroll": false,
+        "samples": [
+          {
+            "t": 1061.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1072.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1085,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1102.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1118.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1135.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1151.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1168.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1185.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1201.699999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1218.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1236.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1253,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1279.4000000059605,
+            "hidden": true,
+            "opacity": "1",
+            "filter": "none"
+          }
+        ]
+      }
+    },
+    "scrollAfter": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "code": "CL64",
+    "reduced": true,
+    "method": "touch",
+    "before": {
+      "hidden": false,
+      "opening": null,
+      "guest": "Anh Minh & Chị Lan",
+      "pending": "true",
+      "scroll": [
+        0,
+        0,
+        0
+      ],
+      "button": {
+        "x": 194.9921875,
+        "y": 633.1484375
+      }
+    },
+    "after": {
+      "hidden": true,
+      "pending": null,
+      "temporary": 0,
+      "inert": false,
+      "opacity": "1",
+      "filter": "none",
+      "focusInCover": false,
+      "qa": {
+        "started": 1032.199999988079,
+        "opened": 1314.199999988079,
+        "earlyScroll": false,
+        "samples": [
+          {
+            "t": 1047.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1063.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1082.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1097.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1113.7999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1129.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1148.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1164,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1180.7999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1197.7999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1214.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1230.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1248,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1265.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1282.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1314.199999988079,
+            "hidden": true,
+            "opacity": "1",
+            "filter": "none"
+          }
+        ]
+      }
+    },
+    "scrollAfter": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "code": "CL94",
+    "reduced": true,
+    "method": "mouse",
+    "before": {
+      "hidden": false,
+      "opening": null,
+      "guest": "Anh Minh & Chị Lan",
+      "pending": "true",
+      "scroll": [
+        0,
+        0,
+        0
+      ],
+      "button": {
+        "x": 194.9921875,
+        "y": 633.1484375
+      }
+    },
+    "after": {
+      "hidden": true,
+      "pending": null,
+      "temporary": 0,
+      "inert": false,
+      "opacity": "1",
+      "filter": "none",
+      "focusInCover": false,
+      "qa": {
+        "started": 978.7999999821186,
+        "opened": 1297.2999999821186,
+        "earlyScroll": false,
+        "samples": [
+          {
+            "t": 997.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1002.7999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1047.2999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1052.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1069.3999999761581,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1085.3999999761581,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1102.699999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1118.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1135.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1152.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1168.7999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1185.2999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1202.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1219.3999999761581,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1235.7999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1252.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1268.7999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1297.3999999761581,
+            "hidden": true,
+            "opacity": "1",
+            "filter": "none"
+          }
+        ]
+      }
+    },
+    "scrollAfter": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "code": "CL45",
+    "reduced": true,
+    "method": "Enter",
+    "before": {
+      "hidden": false,
+      "opening": null,
+      "guest": "Anh Minh & Chị Lan",
+      "pending": "true",
+      "scroll": [
+        0,
+        0,
+        0
+      ],
+      "button": {
+        "x": 194.9921875,
+        "y": 633.1484375
+      }
+    },
+    "after": {
+      "hidden": true,
+      "pending": null,
+      "temporary": 0,
+      "inert": false,
+      "opacity": "1",
+      "filter": "none",
+      "focusInCover": false,
+      "qa": {
+        "started": 832.6000000238419,
+        "opened": 1033.7000000178814,
+        "earlyScroll": false,
+        "samples": [
+          {
+            "t": 843.8000000119209,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 860.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 877.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 893.7000000178814,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 910.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 927.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 945.3000000119209,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 960.8000000119209,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 977.1000000238419,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 993.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1009.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1033.7000000178814,
+            "hidden": true,
+            "opacity": "1",
+            "filter": "none"
+          }
+        ]
+      }
+    },
+    "scrollAfter": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "code": "CL95",
+    "reduced": false,
+    "method": "Space",
+    "before": {
+      "hidden": false,
+      "opening": null,
+      "guest": "Anh Minh & Chị Lan",
+      "pending": "true",
+      "scroll": [
+        0,
+        0,
+        0
+      ],
+      "button": {
+        "x": 194.9921875,
+        "y": 633.1484375
+      }
+    },
+    "after": {
+      "hidden": true,
+      "pending": null,
+      "temporary": 0,
+      "inert": false,
+      "opacity": "1",
+      "filter": "none",
+      "focusInCover": false,
+      "qa": {
+        "started": 1144,
+        "opened": 2360.699999988079,
+        "earlyScroll": false,
+        "samples": [
+          {
+            "t": 1145.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1169.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1179.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1299.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1313.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1330,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1346,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1363.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1379.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1396.699999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1413.699999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1429.7999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1446.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1462.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1479.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1496.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1513,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1529.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1546.2999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1563.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1580.2999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1597.2999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1613.2999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1630,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1646.699999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1663.699999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1679.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1696.699999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1712.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1729.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1745.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1762.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1779.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1795.7999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1812.7999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1829.7999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1846.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1863.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1879.7999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1897.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1912.2999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1929.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1945.7999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1963.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1979.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1996,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2012.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2028.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2046.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2063.2999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2080,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2095.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2113,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2129,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2146.7999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2162.2999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2179.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2196.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2213.2999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2229.699999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2246.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2262.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2279.7999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2296.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2314.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2329,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2360.699999988079,
+            "hidden": true,
+            "opacity": "1",
+            "filter": "none"
+          }
+        ]
+      }
+    },
+    "scrollAfter": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "code": "CL95",
+    "reduced": true,
+    "method": "Space",
+    "before": {
+      "hidden": false,
+      "opening": null,
+      "guest": "Anh Minh & Chị Lan",
+      "pending": "true",
+      "scroll": [
+        0,
+        0,
+        0
+      ],
+      "button": {
+        "x": 194.9921875,
+        "y": 633.1484375
+      }
+    },
+    "after": {
+      "hidden": true,
+      "pending": null,
+      "temporary": 0,
+      "inert": false,
+      "opacity": "1",
+      "filter": "none",
+      "focusInCover": false,
+      "qa": {
+        "started": 789,
+        "opened": 1135.5,
+        "earlyScroll": false,
+        "samples": [
+          {
+            "t": 804.2999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 809.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 935.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 942.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 959.6999999880791,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 976.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 993.1999999880791,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1010.2999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1026.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1043,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1059.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1076.2999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1092.7999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1109.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1135.5999999940395,
+            "hidden": true,
+            "opacity": "1",
+            "filter": "none"
+          }
+        ]
+      }
+    },
+    "scrollAfter": [
+      0,
+      0,
+      0
+    ]
+  }
+]

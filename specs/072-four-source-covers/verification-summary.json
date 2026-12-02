@@ -1,0 +1,286 @@
+[
+  {
+    "suite": "manual-open-verification",
+    "code": "CL122",
+    "passed": true,
+    "visibility": {
+      "coverHidden": true,
+      "pending": false,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "filter": "none",
+      "focusTransferred": true,
+      "temporaryPanels": 0
+    },
+    "eventTimes": [
+      {
+        "type": "click",
+        "t": 3719.4000000059605
+      },
+      {
+        "type": "open",
+        "t": 4927.700000017881
+      }
+    ]
+  },
+  {
+    "suite": "manual-open-verification",
+    "code": "CL129",
+    "passed": true,
+    "visibility": {
+      "coverHidden": true,
+      "pending": false,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "filter": "none",
+      "focusTransferred": true,
+      "temporaryPanels": 0
+    },
+    "eventTimes": [
+      {
+        "type": "click",
+        "t": 1786.7999999821186
+      },
+      {
+        "type": "open",
+        "t": 2911.899999976158
+      }
+    ]
+  },
+  {
+    "suite": "manual-open-verification",
+    "code": "CL135",
+    "passed": true,
+    "visibility": {
+      "coverHidden": true,
+      "pending": false,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "filter": "none",
+      "focusTransferred": true,
+      "temporaryPanels": 0
+    },
+    "eventTimes": [
+      {
+        "type": "click",
+        "t": 1955.199999988079
+      },
+      {
+        "type": "open",
+        "t": 3068.800000011921
+      }
+    ]
+  },
+  {
+    "suite": "manual-open-verification",
+    "code": "CL153",
+    "passed": true,
+    "visibility": {
+      "coverHidden": true,
+      "pending": false,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "filter": "none",
+      "focusTransferred": true,
+      "temporaryPanels": 0
+    },
+    "eventTimes": [
+      {
+        "type": "click",
+        "t": 8802.300000011921
+      },
+      {
+        "type": "open",
+        "t": 9922.90000000596
+      }
+    ]
+  },
+  {
+    "suite": "desktop-normal",
+    "code": "CL122",
+    "passed": true,
+    "visibility": {
+      "coverHidden": true,
+      "pending": false,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "filter": "none",
+      "focusTransferred": true,
+      "temporaryPanels": 0
+    },
+    "eventTimes": [
+      {
+        "type": "click",
+        "t": 3294.7999999821186
+      },
+      {
+        "type": "open",
+        "t": 4478.199999988079
+      }
+    ]
+  },
+  {
+    "suite": "desktop-normal",
+    "code": "CL129",
+    "passed": true,
+    "visibility": {
+      "coverHidden": true,
+      "pending": false,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "filter": "none",
+      "focusTransferred": true,
+      "temporaryPanels": 0
+    },
+    "eventTimes": [
+      {
+        "type": "click",
+        "t": 1854.300000011921
+      },
+      {
+        "type": "open",
+        "t": 2959.4000000059605
+      }
+    ]
+  },
+  {
+    "suite": "desktop-normal",
+    "code": "CL135",
+    "passed": true,
+    "visibility": {
+      "coverHidden": true,
+      "pending": false,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "filter": "none",
+      "focusTransferred": true,
+      "temporaryPanels": 0
+    },
+    "eventTimes": [
+      {
+        "type": "click",
+        "t": 1946.300000011921
+      },
+      {
+        "type": "open",
+        "t": 3056.5
+      }
+    ]
+  },
+  {
+    "suite": "desktop-normal",
+    "code": "CL153",
+    "passed": true,
+    "visibility": {
+      "coverHidden": true,
+      "pending": false,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "filter": "none",
+      "focusTransferred": true,
+      "temporaryPanels": 0
+    },
+    "eventTimes": [
+      {
+        "type": "click",
+        "t": 8866.699999988079
+      },
+      {
+        "type": "open",
+        "t": 10006
+      }
+    ]
+  },
+  {
+    "suite": "desktop-reduced",
+    "code": "CL122",
+    "passed": true,
+    "visibility": {
+      "coverHidden": true,
+      "pending": false,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "filter": "none",
+      "focusTransferred": true,
+      "temporaryPanels": 0
+    },
+    "eventTimes": [
+      {
+        "type": "open",
+        "t": 3434.0999999940395
+      }
+    ]
+  },
+  {
+    "suite": "desktop-reduced",
+    "code": "CL129",
+    "passed": true,
+    "visibility": {
+      "coverHidden": true,
+      "pending": false,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "filter": "none",
+      "focusTransferred": true,
+      "temporaryPanels": 0
+    },
+    "eventTimes": [
+      {
+        "type": "open",
+        "t": 2329.2000000178814
+      }
+    ]
+  },
+  {
+    "suite": "desktop-reduced",
+    "code": "CL135",
+    "passed": true,
+    "visibility": {
+      "coverHidden": true,
+      "pending": false,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "filter": "none",
+      "focusTransferred": true,
+      "temporaryPanels": 0
+    },
+    "eventTimes": [
+      {
+        "type": "open",
+        "t": 1744.300000011921
+      }
+    ]
+  },
+  {
+    "suite": "desktop-reduced",
+    "code": "CL153",
+    "passed": true,
+    "visibility": {
+      "coverHidden": true,
+      "pending": false,
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "filter": "none",
+      "focusTransferred": true,
+      "temporaryPanels": 0
+    },
+    "eventTimes": [
+      {
+        "type": "open",
+        "t": 8999
+      }
+    ]
+  }
+]

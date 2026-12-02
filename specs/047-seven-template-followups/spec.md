@@ -9,3 +9,5 @@ Latest user requirements (2026-11-23) supersede earlier requests:
 - CL188 (thiep-valentine-1): move name captions clear of portraits without changing names.
 
 Acceptance: production Chrome at 390x844 and 1280x800, opened invitation, direct screenshot inspection, bounding rectangle checks, lint/typecheck/build, and owned QA process cleanup.
+
+Latest CL090 calendar refinement: use a Sunday-first weekday row so November 2026 begins with a full row of dates 1–7 instead of six leading blanks. Preserve actual weekdays, wedding-day heart, transparent styling and editor-owned changes.
