@@ -1,0 +1,1239 @@
+{
+  "CL47": {
+    "art": "journey",
+    "photo": 2,
+    "bg": "#FCF7ED",
+    "ink": "#7C3531",
+    "bride": "Nguyễn Thị Thúy Vân",
+    "groom": "Nguyễn Vinh Quang",
+    "names": [
+      "2vbfsqIXvs",
+      "mlD0QDAQYC"
+    ],
+    "date": "20/12/2026",
+    "dateNode": "eJW1DNy0gL",
+    "image": [
+      80,
+      430,
+      540,
+      900
+    ],
+    "brideBox": [
+      660,
+      400,
+      460,
+      280
+    ],
+    "groomBox": [
+      660,
+      730,
+      460,
+      250
+    ],
+    "dateBox": [
+      660,
+      1060,
+      460,
+      90
+    ],
+    "inv": [
+      90,
+      80,
+      1020,
+      65
+    ],
+    "guest": [
+      90,
+      170,
+      1020,
+      210
+    ],
+    "button": [
+      660,
+      1230,
+      460,
+      180
+    ],
+    "size": 108,
+    "motion": {
+      "kind": "panels",
+      "split": "x",
+      "count": 2,
+      "angle": 0,
+      "splitAt": 53,
+      "distance": 135
+    },
+    "label": "Tách vé hành trình cưới",
+    "type": "CURTAIN"
+  },
+  "CL163": {
+    "art": "dance",
+    "photo": 2,
+    "bg": "#84351F",
+    "ink": "#FFF3DA",
+    "bride": "Mei Xiaomei",
+    "groom": "Man Xiaoman",
+    "names": [
+      "oyBJa9Eq_8"
+    ],
+    "date": "20/05/2050",
+    "dateNode": "wZ5Vxqq1VC",
+    "image": [
+      80,
+      470,
+      1040,
+      650
+    ],
+    "brideBox": [
+      80,
+      55,
+      1040,
+      130
+    ],
+    "groomBox": [
+      80,
+      210,
+      1040,
+      130
+    ],
+    "dateBox": [
+      100,
+      365,
+      1000,
+      85
+    ],
+    "inv": [
+      100,
+      1150,
+      1000,
+      65
+    ],
+    "guest": [
+      100,
+      1230,
+      1000,
+      180
+    ],
+    "button": [
+      300,
+      1430,
+      600,
+      155
+    ],
+    "size": 124,
+    "motion": {
+      "kind": "sheet",
+      "transform": "translate(-125%,-18%) rotate(-14deg)",
+      "origin": "center"
+    },
+    "label": "Bìa khiêu vũ xoay khỏi khung",
+    "type": "PHOTO_FRAME"
+  },
+  "CL05": {
+    "art": "red-photo",
+    "photo": 19,
+    "bg": "#8A2D26",
+    "ink": "#FDE8C0",
+    "bride": "Thiệp mời",
+    "groom": "cưới",
+    "names": [],
+    "date": "14/02/2025",
+    "dateNode": "iPrsY-C-LB",
+    "image": [
+      70,
+      395,
+      1060,
+      670
+    ],
+    "brideBox": [
+      70,
+      70,
+      1060,
+      130
+    ],
+    "groomBox": [
+      70,
+      215,
+      1060,
+      130
+    ],
+    "dateBox": [
+      100,
+      1090,
+      1000,
+      90
+    ],
+    "inv": [
+      100,
+      1200,
+      1000,
+      60
+    ],
+    "guest": [
+      100,
+      1270,
+      1000,
+      165
+    ],
+    "button": [
+      330,
+      1440,
+      540,
+      145
+    ],
+    "size": 144,
+    "motion": {
+      "kind": "sheet",
+      "transform": "perspective(1300px) rotateX(98deg) translateY(-20%)",
+      "origin": "center top"
+    },
+    "label": "Lật bìa ảnh đỏ đô",
+    "type": "BOOK"
+  },
+  "CL12": {
+    "art": "doors",
+    "photo": 7,
+    "bg": "#FFF7E8",
+    "ink": "#942F2E",
+    "bride": "Thanh Tú",
+    "groom": "Quốc Thiên",
+    "names": [
+      "9H4x5o7J0T",
+      "KHIXhWTzQn"
+    ],
+    "date": "30/05/2025",
+    "dateNode": "Ups2nZpvHp",
+    "image": [
+      260,
+      360,
+      680,
+      690
+    ],
+    "brideBox": [
+      40,
+      1040,
+      560,
+      130
+    ],
+    "groomBox": [
+      600,
+      1040,
+      560,
+      130
+    ],
+    "dateBox": [
+      100,
+      1190,
+      1000,
+      90
+    ],
+    "inv": [
+      100,
+      55,
+      1000,
+      65
+    ],
+    "guest": [
+      100,
+      145,
+      1000,
+      190
+    ],
+    "button": [
+      300,
+      1390,
+      600,
+      180
+    ],
+    "size": 126,
+    "motion": {
+      "kind": "panels",
+      "split": "x",
+      "count": 2,
+      "angle": 8,
+      "splitAt": 50,
+      "distance": 135
+    },
+    "label": "Mở đôi cánh cửa Hỷ",
+    "type": "SLIDING_DOOR"
+  },
+  "CL21": {
+    "art": "celebrate",
+    "photo": 13,
+    "bg": "#FAEED8",
+    "ink": "#75261E",
+    "bride": "Nguyễn Thảo My",
+    "groom": "Trịnh Quốc Đăng",
+    "names": [
+      "4_c_gf-6Yq"
+    ],
+    "date": "20/08/2025",
+    "dateNode": "5iu4iNO7D8",
+    "image": [
+      220,
+      380,
+      760,
+      650
+    ],
+    "brideBox": [
+      70,
+      80,
+      1060,
+      130
+    ],
+    "groomBox": [
+      70,
+      235,
+      1060,
+      130
+    ],
+    "dateBox": [
+      80,
+      1030,
+      1040,
+      85
+    ],
+    "inv": [
+      100,
+      1130,
+      1000,
+      60
+    ],
+    "guest": [
+      100,
+      1205,
+      1000,
+      225
+    ],
+    "button": [
+      300,
+      1440,
+      600,
+      145
+    ],
+    "size": 132,
+    "motion": {
+      "kind": "panels",
+      "split": "y",
+      "count": 3,
+      "angle": 0,
+      "splitAt": 50,
+      "distance": 135
+    },
+    "label": "Mở ba dải giấy hỷ sự",
+    "type": "CURTAIN"
+  },
+  "CL10": {
+    "art": "family",
+    "photo": 12,
+    "bg": "#F9F6EF",
+    "ink": "#283C39",
+    "bride": "Lisa",
+    "groom": "Mona",
+    "names": [
+      "DIqzBHdDXB",
+      "d0tfP6pumt"
+    ],
+    "date": "21/05/2025",
+    "dateNode": "Zb2xcGukqg",
+    "image": [
+      70,
+      850,
+      1060,
+      440
+    ],
+    "brideBox": [
+      80,
+      80,
+      500,
+      190
+    ],
+    "groomBox": [
+      620,
+      80,
+      500,
+      190
+    ],
+    "dateBox": [
+      100,
+      330,
+      1000,
+      100
+    ],
+    "inv": [
+      100,
+      500,
+      1000,
+      70
+    ],
+    "guest": [
+      100,
+      600,
+      1000,
+      220
+    ],
+    "button": [
+      300,
+      1400,
+      600,
+      165
+    ],
+    "size": 188,
+    "motion": {
+      "kind": "sheet",
+      "transform": "translateY(-120%) rotate(-3deg)",
+      "origin": "center"
+    },
+    "label": "Kéo tờ thư gia đình lên",
+    "type": "PHOTO_FRAME"
+  },
+  "CL50": {
+    "art": "gold-pocket",
+    "photo": 14,
+    "bg": "#F2DFC1",
+    "ink": "#6F252B",
+    "bride": "Lê Thị Cẩm Vân",
+    "groom": "Nguyễn Minh Phúc",
+    "names": [
+      "2ypwvMxitX",
+      "xCRtByonvb"
+    ],
+    "date": "20/06/2026",
+    "dateNode": "YmedHR_K4Y",
+    "image": [
+      130,
+      320,
+      940,
+      660
+    ],
+    "brideBox": [
+      70,
+      50,
+      1060,
+      110
+    ],
+    "groomBox": [
+      70,
+      180,
+      1060,
+      110
+    ],
+    "dateBox": [
+      100,
+      1000,
+      1000,
+      90
+    ],
+    "inv": [
+      110,
+      1150,
+      980,
+      65
+    ],
+    "guest": [
+      110,
+      1230,
+      980,
+      180
+    ],
+    "button": [
+      300,
+      1420,
+      600,
+      160
+    ],
+    "size": 107,
+    "guestInk": "#FFF1D6",
+    "buttonBg": "#FFF1D6",
+    "buttonInk": "#6F252B",
+    "motion": {
+      "kind": "panels",
+      "split": "y",
+      "count": 2,
+      "angle": 0,
+      "splitAt": 66,
+      "distance": 135
+    },
+    "label": "Mở nắp phong bì champagne đỏ",
+    "type": "ENVELOPE"
+  },
+  "CL13": {
+    "art": "comic",
+    "photo": 3,
+    "bg": "#FFDC87",
+    "ink": "#684017",
+    "bride": "Mai Anh",
+    "groom": "Tuấn Anh",
+    "names": [
+      "Y3SIkYMqbL",
+      "m8rJ9EuNnR"
+    ],
+    "date": "08/05/2025",
+    "dateNode": "jgr-F4aji6",
+    "image": [
+      440,
+      65,
+      710,
+      1000
+    ],
+    "brideBox": [
+      35,
+      150,
+      370,
+      230
+    ],
+    "groomBox": [
+      35,
+      470,
+      370,
+      260
+    ],
+    "dateBox": [
+      50,
+      880,
+      350,
+      155
+    ],
+    "inv": [
+      100,
+      1130,
+      1000,
+      65
+    ],
+    "guest": [
+      100,
+      1220,
+      1000,
+      170
+    ],
+    "button": [
+      300,
+      1430,
+      600,
+      155
+    ],
+    "size": 140,
+    "motion": {
+      "kind": "panels",
+      "split": "diagonal",
+      "count": 2,
+      "angle": 10,
+      "splitAt": 50,
+      "distance": 135
+    },
+    "label": "Tách hai trang truyện ngày cưới",
+    "type": "CURTAIN"
+  },
+  "CL26": {
+    "art": "banquet",
+    "photo": 9,
+    "bg": "#FFF9F0",
+    "ink": "#9B3F37",
+    "bride": "Hải Yến",
+    "groom": "Minh Quân",
+    "names": [
+      "TRoIHsDuf7",
+      "qACTwLXMIQ"
+    ],
+    "date": "20/08/2025",
+    "dateNode": "i7t5nMXD83",
+    "image": [
+      35,
+      330,
+      690,
+      900
+    ],
+    "brideBox": [
+      740,
+      365,
+      420,
+      210
+    ],
+    "groomBox": [
+      740,
+      655,
+      420,
+      250
+    ],
+    "dateBox": [
+      700,
+      1020,
+      460,
+      115
+    ],
+    "inv": [
+      100,
+      75,
+      1000,
+      65
+    ],
+    "guest": [
+      100,
+      160,
+      1000,
+      160
+    ],
+    "button": [
+      260,
+      1390,
+      680,
+      180
+    ],
+    "size": 132,
+    "motion": {
+      "kind": "sheet",
+      "transform": "translateX(125%) rotate(7deg)",
+      "origin": "center"
+    },
+    "label": "Rút thực đơn tiệc cưới sang phải",
+    "type": "PHOTO_FRAME"
+  },
+  "CL27": {
+    "art": "cinema",
+    "photo": 21,
+    "bg": "#EBE2D3",
+    "ink": "#493D32",
+    "bride": "An Nhiên",
+    "groom": "Anh Quân",
+    "names": [
+      "7IJNKdyaZ4"
+    ],
+    "date": "20/09/2025",
+    "dateNode": "A7ITXxpDon",
+    "image": [
+      30,
+      850,
+      1140,
+      460
+    ],
+    "brideBox": [
+      80,
+      85,
+      1040,
+      140
+    ],
+    "groomBox": [
+      80,
+      250,
+      1040,
+      140
+    ],
+    "dateBox": [
+      100,
+      430,
+      1000,
+      95
+    ],
+    "inv": [
+      100,
+      580,
+      1000,
+      65
+    ],
+    "guest": [
+      100,
+      680,
+      1000,
+      160
+    ],
+    "button": [
+      280,
+      1400,
+      640,
+      170
+    ],
+    "size": 155,
+    "motion": {
+      "kind": "panels",
+      "split": "y",
+      "count": 2,
+      "angle": 0,
+      "splitAt": 54,
+      "distance": 135
+    },
+    "label": "Mở màn điện ảnh theo chiều dọc",
+    "type": "CURTAIN"
+  },
+  "CL58": {
+    "art": "seaside",
+    "photo": "original-still.jpg",
+    "bg": "#F9F2E6",
+    "ink": "#79523A",
+    "bride": "Minh Ánh",
+    "groom": "Đăng Phúc",
+    "names": [
+      "VcbrtV6dX-",
+      "v2kOdkcT2O"
+    ],
+    "date": "10/05/2026",
+    "dateNode": "hrgKg6waPJ",
+    "image": [
+      0,
+      0,
+      1200,
+      1600
+    ],
+    "brideBox": [
+      100,
+      60,
+      1000,
+      125
+    ],
+    "groomBox": [
+      100,
+      195,
+      1000,
+      125
+    ],
+    "dateBox": [
+      100,
+      340,
+      1000,
+      85
+    ],
+    "inv": [
+      100,
+      1140,
+      1000,
+      65
+    ],
+    "guest": [
+      100,
+      1225,
+      1000,
+      180
+    ],
+    "button": [
+      300,
+      1430,
+      600,
+      155
+    ],
+    "size": 127,
+    "motion": {
+      "kind": "wipe",
+      "clip": "inset(0 50% 0 50%)"
+    },
+    "label": "Vén tranh màu nước vọng lâu biển",
+    "type": "CURTAIN"
+  },
+  "CL62": {
+    "art": "palace",
+    "photo": "original-still.jpg",
+    "bg": "#F8F0EE",
+    "ink": "#60466F",
+    "bride": "Nguyễn Thị My",
+    "groom": "Lê Trọng Nhân",
+    "names": [
+      "yj1UGVaPf9",
+      "ajyg5_dnWC"
+    ],
+    "date": "24/05/2026",
+    "dateNode": "__IAWjKCEX",
+    "image": [
+      60,
+      310,
+      1080,
+      740
+    ],
+    "brideBox": [
+      70,
+      50,
+      1060,
+      120
+    ],
+    "groomBox": [
+      70,
+      195,
+      1060,
+      120
+    ],
+    "dateBox": [
+      100,
+      1070,
+      1000,
+      85
+    ],
+    "inv": [
+      100,
+      1160,
+      1000,
+      60
+    ],
+    "guest": [
+      100,
+      1240,
+      1000,
+      190
+    ],
+    "button": [
+      300,
+      1440,
+      600,
+      145
+    ],
+    "size": 127,
+    "motion": {
+      "kind": "sheet",
+      "transform": "perspective(1400px) rotateY(-103deg) translateX(-14%)",
+      "origin": "left center"
+    },
+    "label": "Lật tờ thư cung điện lavender",
+    "type": "BOOK"
+  },
+  "CL67": {
+    "art": "confetti",
+    "photo": 8,
+    "bg": "#FEFAF3",
+    "ink": "#8E2A24",
+    "bride": "Lê Vân Anh",
+    "groom": "Nguyễn Hải Nam",
+    "names": [
+      "8Cf4JuGyj0",
+      "ep9vUpHx8a"
+    ],
+    "date": "28/11/2026",
+    "dateNode": "Z2pejFZPQo",
+    "image": [
+      20,
+      370,
+      720,
+      820
+    ],
+    "brideBox": [
+      740,
+      350,
+      420,
+      230
+    ],
+    "groomBox": [
+      740,
+      670,
+      420,
+      260
+    ],
+    "dateBox": [
+      720,
+      1040,
+      460,
+      100
+    ],
+    "inv": [
+      100,
+      60,
+      1000,
+      65
+    ],
+    "guest": [
+      100,
+      150,
+      1000,
+      185
+    ],
+    "button": [
+      270,
+      1390,
+      660,
+      180
+    ],
+    "size": 118,
+    "motion": {
+      "kind": "sheet",
+      "transform": "translate(125%,-50%) rotate(20deg)",
+      "origin": "center"
+    },
+    "label": "Tung tờ thiệp theo bó hoa",
+    "type": "PHOTO_FRAME"
+  },
+  "CL82": {
+    "art": "sketch",
+    "photo": 0,
+    "bg": "#FCFBF5",
+    "ink": "#262E28",
+    "bride": "Hà Anh",
+    "groom": "Văn Nam",
+    "names": [
+      "E46EFw1Mg9",
+      "wWso2R7S-3"
+    ],
+    "date": "29/11/2026",
+    "dateNode": "AA7Ex_irNF",
+    "image": [
+      570,
+      330,
+      580,
+      930
+    ],
+    "brideBox": [
+      60,
+      80,
+      1080,
+      120
+    ],
+    "groomBox": [
+      60,
+      220,
+      1080,
+      120
+    ],
+    "dateBox": [
+      65,
+      385,
+      470,
+      90
+    ],
+    "inv": [
+      65,
+      560,
+      470,
+      120
+    ],
+    "guest": [
+      65,
+      710,
+      470,
+      450
+    ],
+    "button": [
+      280,
+      1390,
+      640,
+      180
+    ],
+    "size": 145,
+    "motion": {
+      "kind": "panels",
+      "split": "x",
+      "count": 2,
+      "angle": 3,
+      "splitAt": 47,
+      "distance": 135
+    },
+    "label": "Tách hai nửa sổ vẽ tay",
+    "type": "BOOK"
+  },
+  "CL89": {
+    "art": "sticker",
+    "photo": 13,
+    "bg": "#FFF8ED",
+    "ink": "#9E3038",
+    "bride": "Diễm My",
+    "groom": "Đức Anh",
+    "names": [
+      "vc8uWCb62C",
+      "B6c0McJnMT"
+    ],
+    "date": "30/11/2026",
+    "dateNode": "ZStrFIE9fn",
+    "image": [
+      50,
+      500,
+      700,
+      820
+    ],
+    "brideBox": [
+      60,
+      70,
+      1080,
+      130
+    ],
+    "groomBox": [
+      60,
+      220,
+      1080,
+      130
+    ],
+    "dateBox": [
+      760,
+      1080,
+      370,
+      150
+    ],
+    "inv": [
+      755,
+      475,
+      390,
+      130
+    ],
+    "guest": [
+      755,
+      630,
+      390,
+      410
+    ],
+    "button": [
+      270,
+      1410,
+      660,
+      165
+    ],
+    "size": 155,
+    "motion": {
+      "kind": "wipe",
+      "clip": "polygon(0 0,0 0,0 0,0 0)"
+    },
+    "label": "Bóc tờ sticker chéo góc",
+    "type": "ENVELOPE"
+  },
+  "CL158": {
+    "art": "orange",
+    "photo": 5,
+    "bg": "#FFE9C6",
+    "ink": "#884119",
+    "bride": "Mei Tiểu Mỹ",
+    "groom": "Mạn Tiểu Mạn",
+    "names": [
+      "LJS72BwiA7",
+      "BkkidZhibn"
+    ],
+    "date": "20/05/2050",
+    "dateNode": "5qA4mz5f2W",
+    "image": [
+      380,
+      610,
+      770,
+      730
+    ],
+    "brideBox": [
+      80,
+      50,
+      1040,
+      140
+    ],
+    "groomBox": [
+      80,
+      220,
+      1040,
+      140
+    ],
+    "dateBox": [
+      100,
+      450,
+      1000,
+      90
+    ],
+    "inv": [
+      70,
+      630,
+      410,
+      130
+    ],
+    "guest": [
+      70,
+      780,
+      410,
+      450
+    ],
+    "button": [
+      80,
+      1410,
+      1040,
+      170
+    ],
+    "size": 140,
+    "motion": {
+      "kind": "panels",
+      "split": "x",
+      "count": 3,
+      "angle": 12,
+      "splitAt": 50,
+      "distance": 135
+    },
+    "label": "Ba cánh giấy Hỷ cam bung mở",
+    "type": "CURTAIN"
+  },
+  "CL120": {
+    "art": "garden",
+    "photo": 13,
+    "bg": "#FAF7EE",
+    "ink": "#6C4934",
+    "bride": "Diệu Nhi",
+    "groom": "Anh Tú",
+    "names": [
+      "QuQDd4mAdR",
+      "vzDt3i1MNI"
+    ],
+    "date": "22/05/2050",
+    "dateNode": "BL7A1Mw-l9",
+    "image": [
+      30,
+      280,
+      750,
+      970
+    ],
+    "brideBox": [
+      770,
+      330,
+      390,
+      210
+    ],
+    "groomBox": [
+      770,
+      640,
+      390,
+      210
+    ],
+    "dateBox": [
+      740,
+      980,
+      430,
+      120
+    ],
+    "inv": [
+      100,
+      60,
+      1000,
+      65
+    ],
+    "guest": [
+      100,
+      1200,
+      1000,
+      190
+    ],
+    "button": [
+      270,
+      1420,
+      660,
+      160
+    ],
+    "size": 138,
+    "motion": {
+      "kind": "wipe",
+      "clip": "inset(0 0 100% 0)"
+    },
+    "label": "Nâng bìa cổng hoa lên",
+    "type": "PHOTO_FRAME"
+  },
+  "CL125": {
+    "art": "ribbon",
+    "photo": 5,
+    "bg": "#FFF6F4",
+    "ink": "#794453",
+    "bride": "Mei Tiểu Mai",
+    "groom": "Mạn Tiểu Mạn",
+    "names": [
+      "8W6ZTa7R7t",
+      "BZETJ-LPTn"
+    ],
+    "date": "20/05/2050",
+    "dateNode": "yxOZABVdOe",
+    "image": [
+      340,
+      35,
+      520,
+      430
+    ],
+    "brideBox": [
+      80,
+      480,
+      1040,
+      125
+    ],
+    "groomBox": [
+      80,
+      630,
+      1040,
+      125
+    ],
+    "dateBox": [
+      100,
+      790,
+      1000,
+      85
+    ],
+    "inv": [
+      180,
+      1000,
+      840,
+      70
+    ],
+    "guest": [
+      180,
+      1100,
+      840,
+      230
+    ],
+    "button": [
+      280,
+      1430,
+      640,
+      155
+    ],
+    "size": 130,
+    "motion": {
+      "kind": "panels",
+      "split": "diagonal",
+      "count": 2,
+      "angle": -6,
+      "splitAt": 50,
+      "distance": 135
+    },
+    "label": "Mở dải thư hoa pastel",
+    "type": "ENVELOPE"
+  },
+  "CL126": {
+    "art": "leaves",
+    "photo": 0,
+    "bg": "#F5F6E9",
+    "ink": "#3E5437",
+    "bride": "Bạch Mai",
+    "groom": "Hoàng Dũng",
+    "names": [
+      "eom6oI0X1d",
+      "eFjUsnV0bp"
+    ],
+    "date": "20/05/2050",
+    "dateNode": "uKHT_00Em8",
+    "image": [
+      65,
+      380,
+      560,
+      900
+    ],
+    "brideBox": [
+      660,
+      400,
+      480,
+      180
+    ],
+    "groomBox": [
+      660,
+      660,
+      480,
+      230
+    ],
+    "dateBox": [
+      650,
+      1000,
+      490,
+      100
+    ],
+    "inv": [
+      100,
+      80,
+      1000,
+      65
+    ],
+    "guest": [
+      100,
+      175,
+      1000,
+      190
+    ],
+    "button": [
+      270,
+      1400,
+      660,
+      170
+    ],
+    "size": 130,
+    "motion": {
+      "kind": "sheet",
+      "transform": "perspective(1400px) rotateY(100deg) translateX(15%)",
+      "origin": "right center"
+    },
+    "label": "Mở bìa vòm lá từ gáy phải",
+    "type": "BOOK"
+  }
+}

@@ -7,8 +7,9 @@ import heirloomProfiles from './heirloomEntryProfiles.json' with { type: 'json' 
 import quartetProfiles from './quartetEntryProfiles.json' with { type: 'json' };
 import folioProfiles from './folioEntryProfiles.json' with { type: 'json' };
 import experimentalProfiles from './experimentalEntryProfiles.json' with { type: 'json' };
+import illustratedProfiles from './illustratedEntryProfiles.json' with { type: 'json' };
 
-const coverProfiles = { ...profiles, ...portraitProfiles, ...editorialProfiles, ...atelierProfiles, ...signatureProfiles, ...heirloomProfiles, ...quartetProfiles, ...folioProfiles, ...experimentalProfiles };
+const coverProfiles = { ...profiles, ...portraitProfiles, ...editorialProfiles, ...atelierProfiles, ...signatureProfiles, ...heirloomProfiles, ...quartetProfiles, ...folioProfiles, ...experimentalProfiles, ...illustratedProfiles };
 type Profile = (typeof coverProfiles)[keyof typeof coverProfiles];
 
 export function getWeddingCoverV5(slug: string): Profile | undefined {
@@ -32,7 +33,7 @@ export function installWeddingCoverV5(doc: Document, profile?: Profile): void {
   const buttonShadow = 'buttonShadow' in profile ? profile.buttonShadow : 'none';
   const isDarkTheme = profile.effect === 'doors' || profile.effect === 'diptych';
   const coverDesign = 'coverDesign' in profile ? profile.coverDesign : undefined;
-  const deliberateQuartet = 'coverComposition' in profile && /^(quartet|folio|avant)-/.test(profile.coverComposition);
+  const deliberateQuartet = 'coverComposition' in profile && /^(quartet|folio|avant|illustrated)-/.test(profile.coverComposition);
   const recipientPanel = 'recipientPanel' in profile && profile.recipientPanel;
   const materialLayers = new Map<string, HTMLElement>();
 
@@ -270,6 +271,21 @@ export function installWeddingCoverV5(doc: Document, profile?: Profile): void {
     [data-v5-composition='avant-29'] .v5-open{color:#234B5C!important}
     [data-v5-composition='avant-133'] .v5-open{color:#BA1728!important}
     [data-v5-composition^='avant-'] .v5-open span{color:inherit!important}
+    [data-v5-cover][data-v5-composition^='illustrated-'] .v5-paper{width:min(100%,calc((100svh - 32px)*.75),560px);height:auto;aspect-ratio:3/4;border-radius:0}
+    [data-v5-cover][data-v5-composition^='illustrated-'] .v5-copy{font-family:'Quartet Serif',Georgia,serif!important;font-synthesis:none;line-height:1.15}
+    [data-v5-composition^='illustrated-'] [data-copy-key='invitation']{font-size:max(12px,3.55cqw)!important;line-height:1.25}
+    [data-v5-composition^='illustrated-'] [data-copy-key='guest']{font-size:clamp(16px,5.1cqw,26px)!important;line-height:1.15}
+    [data-v5-composition^='illustrated-'] [data-copy-key='date']{font-size:max(14px,5cqw)!important;line-height:1.2}
+    [data-v5-composition^='illustrated-'] .v5-open{border-radius:0;min-height:44px;padding:0 .3em;white-space:nowrap}
+    [data-v5-composition^='illustrated-'] .v5-open span{color:inherit!important}
+    [data-v5-composition^='illustrated-'] .v5-copy::selection{background:#D6B993;color:#23221F}
+    [data-v5-composition^='illustrated-'] .v5-photo-wrap{background:transparent}
+    [data-v5-composition^='illustrated-'] .v5-photo{object-fit:contain}
+    [data-v5-composition='illustrated-5'] .v5-photo{object-fit:cover;object-position:center}
+    [data-v5-composition='illustrated-50'] .v5-photo{object-fit:cover;object-position:center 22%}
+    [data-v5-composition='illustrated-58'] .v5-photo{object-fit:cover;object-position:center bottom}
+    [data-v5-composition='illustrated-62'] .v5-photo{position:absolute;left:13%;bottom:0;width:74%;height:auto;object-fit:contain}
+    [data-v5-composition='illustrated-50'] .v5-open{color:#6F252B!important}
     [data-v5-cover][data-v5-composition^='folio-'] .v5-copy{font-family:'Quartet Serif',Georgia,serif!important;font-synthesis:none;line-height:1.12}
     [data-v5-cover][data-v5-composition^='folio-'] .v5-paper{width:min(100%,calc((100svh - 32px)*.75),560px);height:auto;aspect-ratio:3/4;border-radius:0}
     [data-v5-composition^='folio-'] [data-copy-key='invitation']{font-size:max(12px,3.55cqw)!important}
@@ -1505,7 +1521,7 @@ export function installWeddingCoverV5(doc: Document, profile?: Profile): void {
   root.addEventListener('v5:open', event => {
     // Folio covers require a real visitor action even when an archived preview
     // or host route requests open=true during its initial setup.
-    if ('coverComposition' in profile && /^(folio|avant)-/.test(profile.coverComposition) && !win.navigator.userActivation?.isActive) return;
+    if ('coverComposition' in profile && /^(folio|avant|illustrated)-/.test(profile.coverComposition) && !win.navigator.userActivation?.isActive) return;
     void open(Boolean((event as CustomEvent).detail?.immediate));
   });
   root.addEventListener('v5:data', event => update((event as CustomEvent).detail));
@@ -1618,7 +1634,7 @@ export function installWeddingCoverV5(doc: Document, profile?: Profile): void {
 
   const readNode = (id: string) => {
     const node = doc.querySelector(`[data-node-id="${id}"]`);
-    if ('coverComposition' in profile && profile.coverComposition.startsWith('avant-')) {
+    if ('coverComposition' in profile && /^(avant|illustrated)-/.test(profile.coverComposition)) {
       const editable = node?.querySelector<HTMLElement>('[contenteditable]');
       return (editable?.innerText || (node as HTMLElement | null)?.innerText || node?.textContent || '').trim();
     }
@@ -1638,7 +1654,7 @@ export function installWeddingCoverV5(doc: Document, profile?: Profile): void {
   };
 
   const cleanSourceName = (value: string) => {
-    const clean = value.replace(/^(?:bride|groom|cô\s*dâu|chú\s*rể)\s*[/:|-]\s*/iu, '').trim();
+    const clean = value.replace(/^(?:bride|groom|cô\s*dâu|chú\s*rể)\s*[/:：|-]\s*/iu, '').trim();
     return 'coverComposition' in profile ? clean.replace(/\s+/g, ' ').replace(/\s*\(/g, ' (') : clean;
   };
   const sourceNames = profile.nameNodes.flatMap(id =>

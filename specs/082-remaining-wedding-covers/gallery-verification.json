@@ -1,0 +1,214 @@
+{
+  "links": [
+    {
+      "code": "CL47",
+      "url": "/images/covers/v5/CL47/preview.jpg",
+      "status": 200,
+      "bytes": 71802
+    },
+    {
+      "code": "CL163",
+      "url": "/images/covers/v5/CL163/preview.jpg",
+      "status": 200,
+      "bytes": 57673
+    },
+    {
+      "code": "CL05",
+      "url": "/images/covers/v5/CL05/preview.jpg",
+      "status": 200,
+      "bytes": 80644
+    },
+    {
+      "code": "CL12",
+      "url": "/images/covers/v5/CL12/preview.jpg",
+      "status": 200,
+      "bytes": 72334
+    },
+    {
+      "code": "CL21",
+      "url": "/images/covers/v5/CL21/preview.jpg",
+      "status": 200,
+      "bytes": 75506
+    },
+    {
+      "code": "CL10",
+      "url": "/images/covers/v5/CL10/preview.jpg",
+      "status": 200,
+      "bytes": 62213
+    },
+    {
+      "code": "CL50",
+      "url": "/images/covers/v5/CL50/preview.jpg",
+      "status": 200,
+      "bytes": 83369
+    },
+    {
+      "code": "CL13",
+      "url": "/images/covers/v5/CL13/preview.jpg",
+      "status": 200,
+      "bytes": 100040
+    },
+    {
+      "code": "CL26",
+      "url": "/images/covers/v5/CL26/preview.jpg",
+      "status": 200,
+      "bytes": 74768
+    },
+    {
+      "code": "CL27",
+      "url": "/images/covers/v5/CL27/preview.jpg",
+      "status": 200,
+      "bytes": 46891
+    },
+    {
+      "code": "CL58",
+      "url": "/images/covers/v5/CL58/preview.jpg",
+      "status": 200,
+      "bytes": 111675
+    },
+    {
+      "code": "CL62",
+      "url": "/images/covers/v5/CL62/preview.jpg",
+      "status": 200,
+      "bytes": 102681
+    },
+    {
+      "code": "CL67",
+      "url": "/images/covers/v5/CL67/preview.jpg",
+      "status": 200,
+      "bytes": 65960
+    },
+    {
+      "code": "CL82",
+      "url": "/images/covers/v5/CL82/preview.jpg",
+      "status": 200,
+      "bytes": 65779
+    },
+    {
+      "code": "CL89",
+      "url": "/images/covers/v5/CL89/preview.jpg",
+      "status": 200,
+      "bytes": 68638
+    },
+    {
+      "code": "CL158",
+      "url": "/images/covers/v5/CL158/preview.jpg",
+      "status": 200,
+      "bytes": 60290
+    },
+    {
+      "code": "CL120",
+      "url": "/images/covers/v5/CL120/preview.jpg",
+      "status": 200,
+      "bytes": 84071
+    },
+    {
+      "code": "CL125",
+      "url": "/images/covers/v5/CL125/preview.jpg",
+      "status": 200,
+      "bytes": 55765
+    },
+    {
+      "code": "CL126",
+      "url": "/images/covers/v5/CL126/preview.jpg",
+      "status": 200,
+      "bytes": 77158
+    }
+  ],
+  "previews": [
+    {
+      "code": "CL47",
+      "status": 200
+    },
+    {
+      "code": "CL163",
+      "status": 200
+    },
+    {
+      "code": "CL05",
+      "status": 200
+    },
+    {
+      "code": "CL12",
+      "status": 200
+    },
+    {
+      "code": "CL21",
+      "status": 200
+    },
+    {
+      "code": "CL10",
+      "status": 200
+    },
+    {
+      "code": "CL50",
+      "status": 200
+    },
+    {
+      "code": "CL13",
+      "status": 200
+    },
+    {
+      "code": "CL26",
+      "status": 200
+    },
+    {
+      "code": "CL27",
+      "status": 200
+    },
+    {
+      "code": "CL58",
+      "status": 200
+    },
+    {
+      "code": "CL62",
+      "status": 200
+    },
+    {
+      "code": "CL67",
+      "status": 200
+    },
+    {
+      "code": "CL82",
+      "status": 200
+    },
+    {
+      "code": "CL89",
+      "status": 200
+    },
+    {
+      "code": "CL158",
+      "status": 200
+    },
+    {
+      "code": "CL120",
+      "status": 200
+    },
+    {
+      "code": "CL125",
+      "status": 200
+    },
+    {
+      "code": "CL126",
+      "status": 200
+    }
+  ],
+  "gallery": [
+    {
+      "code": "CL47",
+      "src": "/images/covers/v5/CL47/preview.jpg",
+      "loaded": true,
+      "width": 580,
+      "height": 853,
+      "objectFit": "cover"
+    },
+    {
+      "code": "CL126",
+      "src": "/images/covers/v5/CL126/preview.jpg",
+      "loaded": true,
+      "width": 580,
+      "height": 853,
+      "objectFit": "cover"
+    }
+  ]
+}

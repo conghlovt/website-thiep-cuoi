@@ -14,7 +14,7 @@ const cineloveTemplatesDir = path.join(publicDir, 'legacy', 'cinelove', 'cinelov
 function applyCoverCatalogUpdates(items) {
   items = items.filter(item => !retiredSlugs.has(item.originalSlug))
   const invitationDir = path.join(rootDir, 'frontend', 'src', 'features', 'invitation')
-  const profiles = Object.assign({}, ...['weddingCoverV5Profiles.json', 'portraitEntryProfiles.json', 'editorialEntryProfiles.json', 'folioEntryProfiles.json', 'experimentalEntryProfiles.json']
+  const profiles = Object.assign({}, ...['weddingCoverV5Profiles.json', 'portraitEntryProfiles.json', 'editorialEntryProfiles.json', 'folioEntryProfiles.json', 'experimentalEntryProfiles.json', 'illustratedEntryProfiles.json']
     .map(file => JSON.parse(fs.readFileSync(path.join(invitationDir, file), 'utf8'))))
   const effects = {
     autumn: ['BOOK', 'Lật bìa mùa thu & Dolly-In'],
@@ -51,6 +51,7 @@ function applyCoverCatalogUpdates(items) {
     item.thumbnailUrl = thumbnail
     item.hasEnvelope = true
     if (profile.coverComposition?.startsWith('avant-')) item.demoUrl = item.demoUrl.split('?')[0] + '?cover=avant-1'
+    if (profile.coverComposition?.startsWith('illustrated-')) item.demoUrl = item.demoUrl.split('?')[0] + '?cover=illustrated-1'
     ;[item.openingEffectType, item.openingEffectLabel] = effect
     if (profile.catalogOpeningLabel) item.openingEffectLabel = profile.catalogOpeningLabel
   }

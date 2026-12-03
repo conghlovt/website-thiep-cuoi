@@ -1,0 +1,47 @@
+{
+  "renders": {
+    "mobile": {
+      "checked": 19,
+      "failures": 0
+    },
+    "narrow": {
+      "checked": 19,
+      "failures": 0
+    },
+    "desktop": {
+      "checked": 19,
+      "failures": 0
+    }
+  },
+  "interactions": 38,
+  "demos": 19,
+  "sourceUnchanged": true,
+  "catalogs": {
+    "frontend": {
+      "total": 157,
+      "changed": 19
+    },
+    "backend": {
+      "total": 157,
+      "changed": 19
+    }
+  },
+  "links": [
+    {
+      "url": "http://127.0.0.1:5173/reports/illustrated-nineteen/index.html",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:5173/reports/illustrated-nineteen/covers-overview.jpg",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:5173/reports/illustrated-nineteen/long-names-overview.jpg",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:5173/reports/illustrated-nineteen/opening-frames.jpg",
+      "status": 200
+    }
+  ]
+}
