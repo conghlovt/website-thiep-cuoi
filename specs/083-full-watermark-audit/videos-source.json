@@ -1,0 +1,65 @@
+[
+  {
+    "code": "CL-058",
+    "slug": "thiep-cuoi-58",
+    "node": "Mjx2yKblsv",
+    "props": {
+      "autoplay": true,
+      "blendMode": "normal",
+      "customVideoUrl": "",
+      "height": 875.579,
+      "left": -0.1,
+      "locked": false,
+      "loop": true,
+      "muted": true,
+      "objectFit": "cover",
+      "opacity": 1,
+      "top": -1.17302,
+      "videoType": "weddingArchSeaside",
+      "width": 499.8,
+      "zIndex": 74
+    }
+  },
+  {
+    "code": "CL-062",
+    "slug": "thiep-cuoi-62",
+    "node": "IG6FZppuJj",
+    "props": {
+      "autoplay": true,
+      "blendMode": "normal",
+      "customVideoUrl": "",
+      "height": 909.403,
+      "left": 0,
+      "locked": false,
+      "loop": false,
+      "muted": false,
+      "objectFit": "cover",
+      "opacity": 1,
+      "top": -0.577636,
+      "videoType": "daynight",
+      "width": 500,
+      "zIndex": 1
+    }
+  },
+  {
+    "code": "CL-059",
+    "slug": "thiep-cuoi-59",
+    "node": "N6dht4i-Ma",
+    "props": {
+      "autoplay": true,
+      "blendMode": "normal",
+      "customVideoUrl": "",
+      "height": 789.436,
+      "left": 0.5,
+      "locked": false,
+      "loop": true,
+      "muted": true,
+      "objectFit": "cover",
+      "opacity": 1,
+      "top": -28.6159,
+      "videoType": "roseFloralFrame",
+      "width": 500,
+      "zIndex": 0
+    }
+  }
+]

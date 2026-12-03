@@ -1,0 +1,1000 @@
+[
+  {
+    "id": 1,
+    "digest": "bcd9e5b6cc844ffcac111c84e8dd2ae8807dfb216cf826016e95e029200c816e",
+    "size": [
+      1440,
+      960
+    ],
+    "input": "specs\\084-watermark-repair\\inputs\\bcd9e5b6cc844ffc.png",
+    "views": [
+      {
+        "id": 222,
+        "url": "/legacy/cinelove/repaired/78d1aa2b-c456-464d-b5e7-9434ac1a55e7-v2.webp",
+        "crop": null,
+        "aliases": [
+          "/legacy/cinelove/repaired/78d1aa2b-c456-464d-b5e7-9434ac1a55e7-v2.webp"
+        ],
+        "placements": [
+          {
+            "code": "CL-053",
+            "slug": "thiep-cuoi-53",
+            "cover": false,
+            "node": "qu4_wt2pM9",
+            "surface": "body"
+          },
+          {
+            "code": "CL-053",
+            "slug": "thiep-cuoi-53",
+            "cover": false,
+            "node": "qu4_wt2pM9",
+            "surface": "body"
+          }
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "key": "/legacy/cinelove/repaired/78d1aa2b-c456-464d-b5e7-9434ac1a55e7-v2.webp",
+        "url": "/images/covers/cleaned/batch071/asset-1012.png",
+        "crops": {}
+      }
+    ],
+    "canonicalCandidates": [],
+    "oldCleanCandidates": []
+  },
+  {
+    "id": 2,
+    "digest": "7b86d0e0e2da7bb62ee20f2c94c4fb9554fcf9f35d3af954f8caa83c50dc74f3",
+    "size": [
+      1080,
+      1620
+    ],
+    "input": "specs\\084-watermark-repair\\inputs\\7b86d0e0e2da7bb6.png",
+    "views": [
+      {
+        "id": 1255,
+        "url": "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/13abc863-e18f-47cb-86c7-09a14f0a9514.jpg",
+        "crop": null,
+        "aliases": [
+          "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/13abc863-e18f-47cb-86c7-09a14f0a9514.jpg"
+        ],
+        "placements": [
+          {
+            "code": "CL-066",
+            "slug": "thiep-cuoi-66",
+            "cover": false,
+            "node": "E6Ed8ogvNO",
+            "surface": "body"
+          }
+        ]
+      },
+      {
+        "id": 1262,
+        "url": "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/13abc863-e18f-47cb-86c7-09a14f0a9514-crop-0_167_1080_720.svg",
+        "crop": {
+          "width": "1080.0",
+          "height": "720.0",
+          "viewBox": "0.0 167.0 1080.0 720.0",
+          "preserveAspectRatio": "xMidYMid slice"
+        },
+        "aliases": [
+          "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/13abc863-e18f-47cb-86c7-09a14f0a9514-crop-0_167_1080_720.svg"
+        ],
+        "placements": [
+          {
+            "code": "CL-066",
+            "slug": "thiep-cuoi-66",
+            "cover": false,
+            "node": "ZxDg0YviTZ",
+            "surface": "body"
+          }
+        ]
+      }
+    ],
+    "candidates": [],
+    "canonicalCandidates": [],
+    "oldCleanCandidates": [
+      {
+        "url": "/legacy/cinelove/inpainted/89a95cf500753c3a61fc22d3.webp",
+        "sourcePath": "templates/assets/14c52501-d52c-4bbb-8af9-9a3a670f0768/13abc863-e18f-47cb-86c7-09a14f0a9514.jpg"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "digest": "5f2bc0e7fec05fa3db3df8cd58583114b9b93cc3da00fd186525b0a1f40abf5a",
+    "size": [
+      1080,
+      1620
+    ],
+    "input": "specs\\084-watermark-repair\\inputs\\5f2bc0e7fec05fa3.png",
+    "views": [
+      {
+        "id": 1258,
+        "url": "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/442111a0-689e-49ab-bc02-4115a1fd7bc6-crop-0_724_541_893.svg",
+        "crop": {
+          "width": "541.0",
+          "height": "893.0",
+          "viewBox": "0.0 724.0 541.0 893.0",
+          "preserveAspectRatio": "xMidYMid slice"
+        },
+        "aliases": [
+          "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/442111a0-689e-49ab-bc02-4115a1fd7bc6-crop-0_724_541_893.svg"
+        ],
+        "placements": [
+          {
+            "code": "CL-066",
+            "slug": "thiep-cuoi-66",
+            "cover": false,
+            "node": "nIAd7J1fm7",
+            "surface": "body"
+          }
+        ]
+      },
+      {
+        "id": 1265,
+        "url": "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/442111a0-689e-49ab-bc02-4115a1fd7bc6-crop-546_723_534_897.svg",
+        "crop": {
+          "width": "534.0",
+          "height": "897.0",
+          "viewBox": "546.0 723.0 534.0 897.0",
+          "preserveAspectRatio": "xMidYMid slice"
+        },
+        "aliases": [
+          "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/442111a0-689e-49ab-bc02-4115a1fd7bc6-crop-546_723_534_897.svg"
+        ],
+        "placements": [
+          {
+            "code": "CL-066",
+            "slug": "thiep-cuoi-66",
+            "cover": false,
+            "node": "xch6OlKbhw",
+            "surface": "body"
+          }
+        ]
+      }
+    ],
+    "candidates": [],
+    "canonicalCandidates": [],
+    "oldCleanCandidates": [
+      {
+        "url": "/legacy/cinelove/inpainted/7fd04c0f2eba5a0f37a1ffaf.webp",
+        "sourcePath": "templates/assets/14c52501-d52c-4bbb-8af9-9a3a670f0768/442111a0-689e-49ab-bc02-4115a1fd7bc6.jpg"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "digest": "29da431acba2b8c5b4232553ca33654a842c53768012b8dfc92ef55dbab0c5ff",
+    "size": [
+      526,
+      793
+    ],
+    "input": "specs\\084-watermark-repair\\inputs\\29da431acba2b8c5.png",
+    "views": [
+      {
+        "id": 1263,
+        "url": "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/539da7ee-153a-4eeb-bfeb-5edf1a4b4b92-crop-544_867_502_753.svg",
+        "crop": {
+          "width": "502.0",
+          "height": "753.0",
+          "viewBox": "0 0 526 793",
+          "preserveAspectRatio": "xMidYMid slice"
+        },
+        "aliases": [
+          "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/539da7ee-153a-4eeb-bfeb-5edf1a4b4b92-crop-544_867_502_753.svg",
+          "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/539da7ee-153a-4eeb-bfeb-5edf1a4b4b92-crop-0_3_526_793.svg",
+          "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/539da7ee-153a-4eeb-bfeb-5edf1a4b4b92.jpg"
+        ],
+        "placements": [
+          {
+            "code": "CL-066",
+            "slug": "thiep-cuoi-66",
+            "cover": false,
+            "node": "zYdUllRUZE",
+            "surface": "body"
+          },
+          {
+            "code": "CL-066",
+            "slug": "thiep-cuoi-66",
+            "cover": false,
+            "node": "_6eophwBEB",
+            "surface": "body"
+          },
+          {
+            "code": "CL-066",
+            "slug": "thiep-cuoi-66",
+            "cover": false,
+            "node": "xhzzrnQY2E",
+            "surface": "body"
+          },
+          {
+            "code": "CL-066",
+            "slug": "thiep-cuoi-66",
+            "cover": false,
+            "node": "ZQZ4ZcS63t",
+            "surface": "body"
+          }
+        ]
+      }
+    ],
+    "candidates": [],
+    "canonicalCandidates": [],
+    "oldCleanCandidates": [
+      {
+        "url": "/legacy/cinelove/inpainted/c531353eb5a5bdf7a5444aed.webp",
+        "sourcePath": "templates/assets/14c52501-d52c-4bbb-8af9-9a3a670f0768/539da7ee-153a-4eeb-bfeb-5edf1a4b4b92.jpg"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "digest": "fc2d9b3841df5a2615a487aef6c5d22922c2491ebc70cd094d2726785a22ab62",
+    "size": [
+      1080,
+      1620
+    ],
+    "input": "specs\\084-watermark-repair\\inputs\\fc2d9b3841df5a26.png",
+    "views": [
+      {
+        "id": 1269,
+        "url": "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/dadd6b8d-78c8-4e56-ad42-b619bb374b13-crop-6_1086_353_531.svg",
+        "crop": {
+          "width": "353.0",
+          "height": "531.0",
+          "viewBox": "6.0 1086.0 353.0 531.0",
+          "preserveAspectRatio": "xMidYMid slice"
+        },
+        "aliases": [
+          "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/dadd6b8d-78c8-4e56-ad42-b619bb374b13-crop-6_1086_353_531.svg"
+        ],
+        "placements": [
+          {
+            "code": "CL-066",
+            "slug": "thiep-cuoi-66",
+            "cover": false,
+            "node": "iMaFr9YDda",
+            "surface": "body"
+          }
+        ]
+      },
+      {
+        "id": 1270,
+        "url": "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/dadd6b8d-78c8-4e56-ad42-b619bb374b13-crop-731_0_349_548.svg",
+        "crop": {
+          "width": "349.0",
+          "height": "548.0",
+          "viewBox": "731.0 0.0 349.0 548.0",
+          "preserveAspectRatio": "xMidYMid slice"
+        },
+        "aliases": [
+          "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/dadd6b8d-78c8-4e56-ad42-b619bb374b13-crop-731_0_349_548.svg"
+        ],
+        "placements": [
+          {
+            "code": "CL-066",
+            "slug": "thiep-cuoi-66",
+            "cover": false,
+            "node": "ZH_lRjiTPv",
+            "surface": "body"
+          }
+        ]
+      }
+    ],
+    "candidates": [],
+    "canonicalCandidates": [],
+    "oldCleanCandidates": [
+      {
+        "url": "/legacy/cinelove/inpainted/343fd0111eb2a085227a08c6.webp",
+        "sourcePath": "templates/assets/14c52501-d52c-4bbb-8af9-9a3a670f0768/dadd6b8d-78c8-4e56-ad42-b619bb374b13.jpg"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "digest": "5348c9f75ac0c9935f9326265a9be6069c5db18e08d28d81a7ed60beab62223d",
+    "size": [
+      1041,
+      694
+    ],
+    "input": "specs\\084-watermark-repair\\inputs\\5348c9f75ac0c993.png",
+    "views": [
+      {
+        "id": 1275,
+        "url": "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/a9bd3683-0a23-4f08-9ac6-38ec158e4046-crop-39_16_1041_694.svg",
+        "crop": {
+          "width": "1041.0",
+          "height": "694.0",
+          "viewBox": "0 0 1041.0 694.0",
+          "preserveAspectRatio": "xMidYMid slice"
+        },
+        "aliases": [
+          "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/a9bd3683-0a23-4f08-9ac6-38ec158e4046-crop-39_16_1041_694.svg"
+        ],
+        "placements": [
+          {
+            "code": "CL-066",
+            "slug": "thiep-cuoi-66",
+            "cover": false,
+            "node": "YeBbIbkzkQ",
+            "surface": "body"
+          }
+        ]
+      }
+    ],
+    "candidates": [],
+    "canonicalCandidates": [],
+    "oldCleanCandidates": [
+      {
+        "url": "/legacy/cinelove/inpainted/196ca18ad6573d7fbd49676d.webp",
+        "sourcePath": "templates/assets/14c52501-d52c-4bbb-8af9-9a3a670f0768/a9bd3683-0a23-4f08-9ac6-38ec158e4046.jpg"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "digest": "3fb3239390d33ba5cb0ba3f8185e90a64a20753e5a7092b89b5f7cf6cb6b43d8",
+    "size": [
+      1080,
+      1441
+    ],
+    "input": "specs\\084-watermark-repair\\inputs\\3fb3239390d33ba5.png",
+    "views": [
+      {
+        "id": 1374,
+        "url": "/legacy/cinelove/restored/53ded3cd-46d2-4f3c-b0b2-ac74bf8ce2b3/5ed652d6-0507-4290-8333-857cc50d648e-crop-402_171_678_991.svg",
+        "crop": {
+          "width": "678.0",
+          "height": "991.0",
+          "viewBox": "402.0 171.0 678.0 991.0",
+          "preserveAspectRatio": "xMidYMid slice"
+        },
+        "aliases": [
+          "/legacy/cinelove/restored/53ded3cd-46d2-4f3c-b0b2-ac74bf8ce2b3/5ed652d6-0507-4290-8333-857cc50d648e-crop-402_171_678_991.svg"
+        ],
+        "placements": [
+          {
+            "code": "CL-071",
+            "slug": "thiep-cuoi-71",
+            "cover": false,
+            "node": "uPBIlmRqzo",
+            "surface": "body"
+          }
+        ]
+      },
+      {
+        "id": 1376,
+        "url": "/legacy/cinelove/restored/53ded3cd-46d2-4f3c-b0b2-ac74bf8ce2b3/5ed652d6-0507-4290-8333-857cc50d648e.jpg",
+        "crop": null,
+        "aliases": [
+          "/legacy/cinelove/restored/53ded3cd-46d2-4f3c-b0b2-ac74bf8ce2b3/5ed652d6-0507-4290-8333-857cc50d648e.jpg"
+        ],
+        "placements": [
+          {
+            "code": "CL-071",
+            "slug": "thiep-cuoi-71",
+            "cover": false,
+            "node": "q19qLBatJv",
+            "surface": "body"
+          }
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "key": "templates/assets/53ded3cd-46d2-4f3c-b0b2-ac74bf8ce2b3/5ed652d6-0507-4290-8333-857cc50d648e",
+        "url": "/legacy/cinelove/restored/53ded3cd-46d2-4f3c-b0b2-ac74bf8ce2b3/5ed652d6-0507-4290-8333-857cc50d648e.jpg",
+        "crops": {
+          "0,134,726,966": "/images/covers/cleaned/batch071/asset-1151-5ed652d6-0507-4290-8333-857cc50d648e-crop-0_134_726_966.svg",
+          "402,171,678,991": "/legacy/cinelove/restored/53ded3cd-46d2-4f3c-b0b2-ac74bf8ce2b3/5ed652d6-0507-4290-8333-857cc50d648e-crop-402_171_678_991.svg"
+        }
+      }
+    ],
+    "canonicalCandidates": [
+      {
+        "source": "/legacy/cinelove/restored/53ded3cd-46d2-4f3c-b0b2-ac74bf8ce2b3/5ed652d6-0507-4290-8333-857cc50d648e-crop-402_171_678_991.svg",
+        "key": "templates/assets/53ded3cd-46d2-4f3c-b0b2-ac74bf8ce2b3/5ed652d6-0507-4290-8333-857cc50d648e",
+        "url": "/legacy/cinelove/restored/53ded3cd-46d2-4f3c-b0b2-ac74bf8ce2b3/5ed652d6-0507-4290-8333-857cc50d648e.jpg",
+        "crops": {
+          "0,134,726,966": "/images/covers/cleaned/batch071/asset-1151-5ed652d6-0507-4290-8333-857cc50d648e-crop-0_134_726_966.svg",
+          "402,171,678,991": "/legacy/cinelove/restored/53ded3cd-46d2-4f3c-b0b2-ac74bf8ce2b3/5ed652d6-0507-4290-8333-857cc50d648e-crop-402_171_678_991.svg"
+        }
+      },
+      {
+        "source": "/legacy/cinelove/restored/53ded3cd-46d2-4f3c-b0b2-ac74bf8ce2b3/5ed652d6-0507-4290-8333-857cc50d648e.jpg",
+        "key": "templates/assets/53ded3cd-46d2-4f3c-b0b2-ac74bf8ce2b3/5ed652d6-0507-4290-8333-857cc50d648e",
+        "url": "/legacy/cinelove/restored/53ded3cd-46d2-4f3c-b0b2-ac74bf8ce2b3/5ed652d6-0507-4290-8333-857cc50d648e.jpg",
+        "crops": {
+          "0,134,726,966": "/images/covers/cleaned/batch071/asset-1151-5ed652d6-0507-4290-8333-857cc50d648e-crop-0_134_726_966.svg",
+          "402,171,678,991": "/legacy/cinelove/restored/53ded3cd-46d2-4f3c-b0b2-ac74bf8ce2b3/5ed652d6-0507-4290-8333-857cc50d648e-crop-402_171_678_991.svg"
+        }
+      }
+    ],
+    "oldCleanCandidates": [
+      {
+        "url": "/legacy/cinelove/inpainted/27e03856a01faca9e300103b.webp",
+        "sourcePath": "templates/assets/53ded3cd-46d2-4f3c-b0b2-ac74bf8ce2b3/5ed652d6-0507-4290-8333-857cc50d648e.jpg"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "digest": "4205bbced4abf0d5da182878611801b536bf0090a0f9866efae4970a9d03ba09",
+    "size": [
+      267,
+      236
+    ],
+    "input": "specs\\084-watermark-repair\\inputs\\4205bbced4abf0d5.png",
+    "views": [
+      {
+        "id": 1450,
+        "url": "/legacy/cinelove/restored/e95bebfe-1924-46bb-8799-dbf74433007a/c1ade04a-ac8d-4772-b88d-620ab5f68296.png",
+        "crop": null,
+        "aliases": [
+          "/legacy/cinelove/restored/e95bebfe-1924-46bb-8799-dbf74433007a/c1ade04a-ac8d-4772-b88d-620ab5f68296.png"
+        ],
+        "placements": [
+          {
+            "code": "CL-085",
+            "slug": "thiep-cuoi-85",
+            "cover": false,
+            "node": "9iZJ0X7UW_",
+            "surface": "body"
+          },
+          {
+            "code": "CL-085",
+            "slug": "thiep-cuoi-85",
+            "cover": false,
+            "node": "9iZJ0X7UW_",
+            "surface": "body"
+          }
+        ]
+      }
+    ],
+    "candidates": [],
+    "canonicalCandidates": [],
+    "oldCleanCandidates": [
+      {
+        "url": "/legacy/cinelove/inpainted/25a15a8ce07a449a9f29b28c.png",
+        "sourcePath": "templates/assets/e95bebfe-1924-46bb-8799-dbf74433007a/c1ade04a-ac8d-4772-b88d-620ab5f68296.png"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "digest": "9727725805ca7525e201fc075a760b87a5889ae567e255c8cf4c4232615bb422",
+    "size": [
+      797,
+      531
+    ],
+    "input": "specs\\084-watermark-repair\\inputs\\9727725805ca7525.png",
+    "views": [
+      {
+        "id": 1483,
+        "url": "/legacy/cinelove/restored/25a94f03-016f-4d1d-8f8c-a67a680eeee1/b870de7a-370c-495e-a889-0e7cb0ba05dc-crop-274_0_805_537.svg",
+        "crop": {
+          "width": "805.0",
+          "height": "537.0",
+          "viewBox": "0 0 797 531",
+          "preserveAspectRatio": "xMidYMid slice"
+        },
+        "aliases": [
+          "/legacy/cinelove/restored/25a94f03-016f-4d1d-8f8c-a67a680eeee1/b870de7a-370c-495e-a889-0e7cb0ba05dc-crop-274_0_805_537.svg",
+          "/legacy/cinelove/restored/25a94f03-016f-4d1d-8f8c-a67a680eeee1/b870de7a-370c-495e-a889-0e7cb0ba05dc-crop-74_1089_797_531.svg"
+        ],
+        "placements": [
+          {
+            "code": "CL-068",
+            "slug": "thiep-cuoi-68",
+            "cover": false,
+            "node": "t9rNgv6x2r",
+            "surface": "body"
+          },
+          {
+            "code": "CL-068",
+            "slug": "thiep-cuoi-68",
+            "cover": false,
+            "node": "kzuW4Jy-e7",
+            "surface": "body"
+          }
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "key": "templates/assets/25a94f03-016f-4d1d-8f8c-a67a680eeee1/b870de7a-370c-495e-a889-0e7cb0ba05dc",
+        "url": "/legacy/cinelove/restored/25a94f03-016f-4d1d-8f8c-a67a680eeee1/b870de7a-370c-495e-a889-0e7cb0ba05dc.jpg",
+        "crops": {
+          "274,0,805,537": "/legacy/cinelove/restored/25a94f03-016f-4d1d-8f8c-a67a680eeee1/b870de7a-370c-495e-a889-0e7cb0ba05dc-crop-274_0_805_537.svg",
+          "48,547,800,533": "/images/covers/cleaned/batch071/asset-0533-b870de7a-370c-495e-a889-0e7cb0ba05dc-crop-48_547_800_533.svg",
+          "74,1089,797,531": "/legacy/cinelove/restored/25a94f03-016f-4d1d-8f8c-a67a680eeee1/b870de7a-370c-495e-a889-0e7cb0ba05dc-crop-74_1089_797_531.svg"
+        }
+      }
+    ],
+    "canonicalCandidates": [
+      {
+        "source": "/legacy/cinelove/restored/25a94f03-016f-4d1d-8f8c-a67a680eeee1/b870de7a-370c-495e-a889-0e7cb0ba05dc-crop-274_0_805_537.svg",
+        "key": "templates/assets/25a94f03-016f-4d1d-8f8c-a67a680eeee1/b870de7a-370c-495e-a889-0e7cb0ba05dc",
+        "url": "/legacy/cinelove/restored/25a94f03-016f-4d1d-8f8c-a67a680eeee1/b870de7a-370c-495e-a889-0e7cb0ba05dc.jpg",
+        "crops": {
+          "274,0,805,537": "/legacy/cinelove/restored/25a94f03-016f-4d1d-8f8c-a67a680eeee1/b870de7a-370c-495e-a889-0e7cb0ba05dc-crop-274_0_805_537.svg",
+          "48,547,800,533": "/images/covers/cleaned/batch071/asset-0533-b870de7a-370c-495e-a889-0e7cb0ba05dc-crop-48_547_800_533.svg",
+          "74,1089,797,531": "/legacy/cinelove/restored/25a94f03-016f-4d1d-8f8c-a67a680eeee1/b870de7a-370c-495e-a889-0e7cb0ba05dc-crop-74_1089_797_531.svg"
+        }
+      }
+    ],
+    "oldCleanCandidates": [
+      {
+        "url": "/legacy/cinelove/inpainted/df85daf03410f1ce6d5baa82.webp",
+        "sourcePath": "templates/assets/25a94f03-016f-4d1d-8f8c-a67a680eeee1/b870de7a-370c-495e-a889-0e7cb0ba05dc.jpg"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "digest": "5b3cd267566cb0080d433147bc9a6a735e9c85e7a925ef8b576f3dd049f3dee3",
+    "size": [
+      1024,
+      1536
+    ],
+    "input": "specs\\084-watermark-repair\\inputs\\5b3cd267566cb008.png",
+    "views": [
+      {
+        "id": 1517,
+        "url": "/legacy/cinelove/restored/db3ab381-4252-4a57-a724-b2fa674775c2/ac94bb23-bdf7-4658-9f98-a1de790baeb9-crop-0_598_510_401.svg",
+        "crop": {
+          "width": "510.0",
+          "height": "401.0",
+          "viewBox": "0.0 598.0 510.0 401.0",
+          "preserveAspectRatio": "xMidYMid slice"
+        },
+        "aliases": [
+          "/legacy/cinelove/restored/db3ab381-4252-4a57-a724-b2fa674775c2/ac94bb23-bdf7-4658-9f98-a1de790baeb9-crop-0_598_510_401.svg"
+        ],
+        "placements": [
+          {
+            "code": "CL-058",
+            "slug": "thiep-cuoi-58",
+            "cover": false,
+            "node": "93Z876vIzN",
+            "surface": "body"
+          }
+        ]
+      },
+      {
+        "id": 1525,
+        "url": "/legacy/cinelove/restored/db3ab381-4252-4a57-a724-b2fa674775c2/ac94bb23-bdf7-4658-9f98-a1de790baeb9-crop-0_1009_333_465.svg",
+        "crop": {
+          "width": "333.0",
+          "height": "465.0",
+          "viewBox": "0.0 1009.0 333.0 465.0",
+          "preserveAspectRatio": "xMidYMid slice"
+        },
+        "aliases": [
+          "/legacy/cinelove/restored/db3ab381-4252-4a57-a724-b2fa674775c2/ac94bb23-bdf7-4658-9f98-a1de790baeb9-crop-0_1009_333_465.svg"
+        ],
+        "placements": [
+          {
+            "code": "CL-058",
+            "slug": "thiep-cuoi-58",
+            "cover": false,
+            "node": "GN3ejPXP4j",
+            "surface": "body"
+          }
+        ]
+      }
+    ],
+    "candidates": [],
+    "canonicalCandidates": [],
+    "oldCleanCandidates": []
+  },
+  {
+    "id": 11,
+    "digest": "f32a45da9194a8f2a88a61f1647364eb3172bbc464d4e81835765f490f851949",
+    "size": [
+      1080,
+      1080
+    ],
+    "input": "specs\\084-watermark-repair\\inputs\\f32a45da9194a8f2.png",
+    "views": [
+      {
+        "id": 1521,
+        "url": "/legacy/cinelove/inpainted/96133f2d1e67c961251e49aa-crop-727_158_238_353.svg",
+        "crop": {
+          "width": "238.0",
+          "height": "353.0",
+          "viewBox": "727.0 158.0 238.0 353.0",
+          "preserveAspectRatio": "xMidYMid slice"
+        },
+        "aliases": [
+          "/legacy/cinelove/inpainted/96133f2d1e67c961251e49aa-crop-727_158_238_353.svg"
+        ],
+        "placements": [
+          {
+            "code": "CL-058",
+            "slug": "thiep-cuoi-58",
+            "cover": false,
+            "node": "vex3-lzxwe",
+            "surface": "body"
+          }
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "key": "templates/assets/61381a9c-7aee-4dc2-8451-6c82e649afdc/19d4287f-497a-4167-b4be-efcaeb960653",
+        "url": "/legacy/cinelove/inpainted/96133f2d1e67c961251e49aa.webp",
+        "crops": {
+          "101,132,260,373": "/legacy/cinelove/inpainted/96133f2d1e67c961251e49aa-crop-101_132_260_373.svg",
+          "105,610,208,295": "/legacy/cinelove/inpainted/96133f2d1e67c961251e49aa-crop-105_610_208_295.svg",
+          "368,621,195,277": "/legacy/cinelove/inpainted/96133f2d1e67c961251e49aa-crop-368_621_195_277.svg",
+          "405,125,260,384": "/legacy/cinelove/inpainted/96133f2d1e67c961251e49aa-crop-405_125_260_384.svg",
+          "603,625,188,269": "/legacy/cinelove/inpainted/96133f2d1e67c961251e49aa-crop-603_625_188_269.svg",
+          "727,158,238,353": "/legacy/cinelove/inpainted/96133f2d1e67c961251e49aa-crop-727_158_238_353.svg",
+          "840,632,177,245": "/legacy/cinelove/inpainted/96133f2d1e67c961251e49aa-crop-840_632_177_245.svg"
+        }
+      }
+    ],
+    "canonicalCandidates": [],
+    "oldCleanCandidates": []
+  },
+  {
+    "id": 12,
+    "digest": "2f20d4632a73df2557f2ad48e665fb6b3e3ced53eda18d0bd8f039416cbb386f",
+    "size": [
+      972,
+      1459
+    ],
+    "input": "specs\\084-watermark-repair\\inputs\\2f20d4632a73df25.png",
+    "views": [
+      {
+        "id": 1537,
+        "url": "/legacy/cinelove/restored/db3ab381-4252-4a57-a724-b2fa674775c2/970f9717-9c47-4fc0-acca-d6c03b2b77fe-crop-11_505_456_342.svg",
+        "crop": {
+          "width": "456.0",
+          "height": "342.0",
+          "viewBox": "11.0 505.0 456.0 342.0",
+          "preserveAspectRatio": "xMidYMid slice"
+        },
+        "aliases": [
+          "/legacy/cinelove/restored/db3ab381-4252-4a57-a724-b2fa674775c2/970f9717-9c47-4fc0-acca-d6c03b2b77fe-crop-11_505_456_342.svg"
+        ],
+        "placements": [
+          {
+            "code": "CL-058",
+            "slug": "thiep-cuoi-58",
+            "cover": false,
+            "node": "COeAIQDvVr",
+            "surface": "body"
+          }
+        ]
+      }
+    ],
+    "candidates": [],
+    "canonicalCandidates": [],
+    "oldCleanCandidates": []
+  },
+  {
+    "id": 13,
+    "digest": "7857242b2e10af1bafea4c038f3fa97695ec82815fbe2dab8ffc5df69bcbeaad",
+    "size": [
+      1080,
+      1080
+    ],
+    "input": "specs\\084-watermark-repair\\inputs\\7857242b2e10af1b.png",
+    "views": [
+      {
+        "id": 1699,
+        "url": "/legacy/cinelove/restored/b0b43d4b-a3fa-49fe-b117-a1a26fe54031/6f6cceb0-a2d0-400e-bef0-67e0c7dc123d.jpg",
+        "crop": null,
+        "aliases": [
+          "/legacy/cinelove/restored/b0b43d4b-a3fa-49fe-b117-a1a26fe54031/6f6cceb0-a2d0-400e-bef0-67e0c7dc123d.jpg"
+        ],
+        "placements": [
+          {
+            "code": "CL-098",
+            "slug": "thiep-cuoi-98",
+            "cover": false,
+            "node": "jMWGKC0fQU",
+            "surface": "body"
+          },
+          {
+            "code": "CL-098",
+            "slug": "thiep-cuoi-98",
+            "cover": false,
+            "node": "jMWGKC0fQU",
+            "surface": "body"
+          }
+        ]
+      }
+    ],
+    "candidates": [],
+    "canonicalCandidates": [],
+    "oldCleanCandidates": [
+      {
+        "url": "/legacy/cinelove/inpainted/f61932890261854a6e369fa4.webp",
+        "sourcePath": "templates/assets/b0b43d4b-a3fa-49fe-b117-a1a26fe54031/6f6cceb0-a2d0-400e-bef0-67e0c7dc123d.jpg"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "digest": "47aa7d638e3a2c2fba2232762bcc6976ec59bda6fbe5bf66c94e6feffe3dd442",
+    "size": [
+      1024,
+      1536
+    ],
+    "input": "specs\\084-watermark-repair\\inputs\\47aa7d638e3a2c2f.png",
+    "views": [
+      {
+        "id": 2180,
+        "url": "/legacy/cinelove/inpainted/2c816a1baaf1904da3af9b1a-crop-0_603_504_388.svg",
+        "crop": {
+          "width": "504.0",
+          "height": "388.0",
+          "viewBox": "0.0 603.0 504.0 388.0",
+          "preserveAspectRatio": "xMidYMid slice"
+        },
+        "aliases": [
+          "/legacy/cinelove/inpainted/2c816a1baaf1904da3af9b1a-crop-0_603_504_388.svg"
+        ],
+        "placements": [
+          {
+            "code": "CL-122",
+            "slug": "thiep-cuoi-122",
+            "cover": false,
+            "node": "ZP0aX_4NEL",
+            "surface": "body"
+          }
+        ]
+      },
+      {
+        "id": 2188,
+        "url": "/legacy/cinelove/inpainted/2c816a1baaf1904da3af9b1a-crop-0_606_371_387.svg",
+        "crop": {
+          "width": "371.0",
+          "height": "387.0",
+          "viewBox": "0.0 606.0 371.0 387.0",
+          "preserveAspectRatio": "xMidYMid slice"
+        },
+        "aliases": [
+          "/legacy/cinelove/inpainted/2c816a1baaf1904da3af9b1a-crop-0_606_371_387.svg"
+        ],
+        "placements": [
+          {
+            "code": "CL-122",
+            "slug": "thiep-cuoi-122",
+            "cover": false,
+            "node": "Tvw8cHY0AM",
+            "surface": "body"
+          }
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "key": "templates/assets/ae78af38-7571-4627-98e2-c5fa2e3e873b/9a1daa04-dcff-45e1-a066-4faea1eb38cf",
+        "url": "/legacy/cinelove/inpainted/2c816a1baaf1904da3af9b1a.webp",
+        "crops": {
+          "0,1009,334,527": "/legacy/cinelove/inpainted/2c816a1baaf1904da3af9b1a-crop-0_1009_334_527.svg",
+          "0,603,504,388": "/legacy/cinelove/inpainted/2c816a1baaf1904da3af9b1a-crop-0_603_504_388.svg",
+          "0,606,371,387": "/legacy/cinelove/inpainted/2c816a1baaf1904da3af9b1a-crop-0_606_371_387.svg",
+          "346,0,328,583": "/legacy/cinelove/inpainted/2c816a1baaf1904da3af9b1a-crop-346_0_328_583.svg",
+          "348,1010,324,519": "/legacy/cinelove/inpainted/2c816a1baaf1904da3af9b1a-crop-348_1010_324_519.svg",
+          "687,1010,337,526": "/legacy/cinelove/inpainted/2c816a1baaf1904da3af9b1a-crop-687_1010_337_526.svg"
+        }
+      }
+    ],
+    "canonicalCandidates": [],
+    "oldCleanCandidates": []
+  },
+  {
+    "id": 15,
+    "digest": "31eed01ae6694c25482d1257f878cd2f40f054aba5ab382939e0c0a62e112c0c",
+    "size": [
+      923,
+      1386
+    ],
+    "input": "specs\\084-watermark-repair\\inputs\\31eed01ae6694c25.png",
+    "views": [
+      {
+        "id": 2184,
+        "url": "/legacy/cinelove/restored/ae78af38-7571-4627-98e2-c5fa2e3e873b/0d4c9b2d-1026-4194-b658-6bbddaf2d513-crop-0_466_460_456.svg",
+        "crop": {
+          "width": "460.0",
+          "height": "456.0",
+          "viewBox": "0.0 466.0 460.0 456.0",
+          "preserveAspectRatio": "xMidYMid slice"
+        },
+        "aliases": [
+          "/legacy/cinelove/restored/ae78af38-7571-4627-98e2-c5fa2e3e873b/0d4c9b2d-1026-4194-b658-6bbddaf2d513-crop-0_466_460_456.svg"
+        ],
+        "placements": [
+          {
+            "code": "CL-122",
+            "slug": "thiep-cuoi-122",
+            "cover": false,
+            "node": "Y-4jxqvfab",
+            "surface": "body"
+          }
+        ]
+      }
+    ],
+    "candidates": [],
+    "canonicalCandidates": [],
+    "oldCleanCandidates": []
+  },
+  {
+    "id": 16,
+    "digest": "32d60bcbc12a1d347012bd12a6fa5dcc5c37131adad8450540b2e16bedf92a81",
+    "size": [
+      1080,
+      1080
+    ],
+    "input": "specs\\084-watermark-repair\\inputs\\32d60bcbc12a1d34.png",
+    "views": [
+      {
+        "id": 2193,
+        "url": "/legacy/cinelove/inpainted/e46759995a915be1e457f3c6-crop-722_150_250_362.svg",
+        "crop": {
+          "width": "250.0",
+          "height": "362.0",
+          "viewBox": "722.0 150.0 250.0 362.0",
+          "preserveAspectRatio": "xMidYMid slice"
+        },
+        "aliases": [
+          "/legacy/cinelove/inpainted/e46759995a915be1e457f3c6-crop-722_150_250_362.svg"
+        ],
+        "placements": [
+          {
+            "code": "CL-122",
+            "slug": "thiep-cuoi-122",
+            "cover": false,
+            "node": "p08wum1Fi8",
+            "surface": "body"
+          }
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "key": "templates/assets/ae78af38-7571-4627-98e2-c5fa2e3e873b/4238c0a7-fadd-442c-b35f-ea2368c1174a",
+        "url": "/legacy/cinelove/inpainted/e46759995a915be1e457f3c6.webp",
+        "crops": {
+          "103,606,208,292": "/legacy/cinelove/inpainted/e46759995a915be1e457f3c6-crop-103_606_208_292.svg",
+          "368,615,196,281": "/legacy/cinelove/inpainted/e46759995a915be1e457f3c6-crop-368_615_196_281.svg",
+          "602,622,191,275": "/legacy/cinelove/inpainted/e46759995a915be1e457f3c6-crop-602_622_191_275.svg",
+          "722,150,250,362": "/legacy/cinelove/inpainted/e46759995a915be1e457f3c6-crop-722_150_250_362.svg"
+        }
+      }
+    ],
+    "canonicalCandidates": [],
+    "oldCleanCandidates": []
+  },
+  {
+    "id": 17,
+    "digest": "e79159a3ecd585b32ba931bcd88f52b5e1cb8b704b35353d2d88680a9f421594",
+    "size": [
+      690,
+      920
+    ],
+    "input": "specs\\084-watermark-repair\\inputs\\e79159a3ecd585b3.png",
+    "views": [
+      {
+        "id": 2306,
+        "url": "/legacy/cinelove/restored/4d7f34e7-4127-4dc4-b1ba-067ceaaee47a/e7fa97ed-0af6-4c26-a502-9e679d04cdc7-crop-84_129_493_329.svg",
+        "crop": {
+          "width": "493.0",
+          "height": "329.0",
+          "viewBox": "84.0 129.0 493.0 329.0",
+          "preserveAspectRatio": "xMidYMid slice"
+        },
+        "aliases": [
+          "/legacy/cinelove/restored/4d7f34e7-4127-4dc4-b1ba-067ceaaee47a/e7fa97ed-0af6-4c26-a502-9e679d04cdc7-crop-84_129_493_329.svg"
+        ],
+        "placements": [
+          {
+            "code": "CL-158",
+            "slug": "thiep-cuoi-158",
+            "cover": false,
+            "node": "U4voZEwhJ8",
+            "surface": "body"
+          }
+        ]
+      }
+    ],
+    "candidates": [],
+    "canonicalCandidates": [],
+    "oldCleanCandidates": []
+  },
+  {
+    "id": 18,
+    "digest": "43d2dc724c1482ca2719afa1942df25fef76df4818d2487f79f60cba309f15eb",
+    "size": [
+      1080,
+      1621
+    ],
+    "input": "specs\\084-watermark-repair\\inputs\\43d2dc724c1482ca.png",
+    "views": [
+      {
+        "id": 2478,
+        "url": "/legacy/cinelove/inpainted/007f45ce2bdbf46cf03ae2ef-crop-224_199_648_822.svg",
+        "crop": {
+          "width": "648.0",
+          "height": "822.0",
+          "viewBox": "224.0 199.0 648.0 822.0",
+          "preserveAspectRatio": "xMidYMid slice"
+        },
+        "aliases": [
+          "/legacy/cinelove/inpainted/007f45ce2bdbf46cf03ae2ef-crop-224_199_648_822.svg"
+        ],
+        "placements": [
+          {
+            "code": "CL-133",
+            "slug": "thiep-cuoi-133",
+            "cover": false,
+            "node": "buB4OBvskQ",
+            "surface": "body"
+          }
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "key": "templates/assets/afe5ced7-1dfc-44f9-bcc6-8345340dc3c0/68f27fca-431e-41cb-b907-f09fa6e8e698",
+        "url": "/legacy/cinelove/inpainted/007f45ce2bdbf46cf03ae2ef.webp",
+        "crops": {
+          "224,199,648,822": "/legacy/cinelove/inpainted/007f45ce2bdbf46cf03ae2ef-crop-224_199_648_822.svg"
+        }
+      }
+    ],
+    "canonicalCandidates": [],
+    "oldCleanCandidates": []
+  },
+  {
+    "id": 19,
+    "digest": "ce4ae0127906641bed92466e30b7c9c01a6b2d4148944252509bb101db86f748",
+    "size": [
+      450,
+      675
+    ],
+    "input": "specs\\084-watermark-repair\\inputs\\ce4ae0127906641b.png",
+    "views": [
+      {
+        "id": 2733,
+        "url": "/legacy/cinelove/restored/57c07c6b-0fc4-482e-bb56-11f1ee00d5d5/dde98c3e-403e-4cb9-9703-08c2371302db.jpg",
+        "crop": null,
+        "aliases": [
+          "/legacy/cinelove/restored/57c07c6b-0fc4-482e-bb56-11f1ee00d5d5/dde98c3e-403e-4cb9-9703-08c2371302db.jpg"
+        ],
+        "placements": [
+          {
+            "code": "CL-153",
+            "slug": "thiep-cuoi-153",
+            "cover": false,
+            "node": "1XLAgvhK8p",
+            "surface": "body"
+          }
+        ]
+      }
+    ],
+    "candidates": [],
+    "canonicalCandidates": [
+      {
+        "source": "/legacy/cinelove/restored/57c07c6b-0fc4-482e-bb56-11f1ee00d5d5/dde98c3e-403e-4cb9-9703-08c2371302db.jpg",
+        "key": "templates/assets/57c07c6b-0fc4-482e-bb56-11f1ee00d5d5/dde98c3e-403e-4cb9-9703-08c2371302db",
+        "url": "/legacy/cinelove/inpainted/f58857baa8318aea7d553d66.webp",
+        "crops": {
+          "0,98,450,450": "/legacy/cinelove/inpainted/f58857baa8318aea7d553d66-crop-0_98_450_450.svg"
+        }
+      }
+    ],
+    "oldCleanCandidates": [
+      {
+        "url": "/legacy/cinelove/inpainted/f58857baa8318aea7d553d66.webp",
+        "sourcePath": "templates/assets/57c07c6b-0fc4-482e-bb56-11f1ee00d5d5/dde98c3e-403e-4cb9-9703-08c2371302db.jpg"
+      }
+    ]
+  }
+]

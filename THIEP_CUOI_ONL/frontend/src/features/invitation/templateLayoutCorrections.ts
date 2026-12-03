@@ -2617,7 +2617,7 @@ export function applyTemplateLayoutCorrections(doc: Document, slug: string): voi
       guestPhoto.style.overflow = 'hidden';
       guestPhoto.style.borderRadius = '10px';
       guestPhoto.style.boxShadow = '0 4px 12px rgba(0, 0, 0, 0.12)';
-      const targetSrc = '/legacy/cinelove/restored/57c07c6b-0fc4-482e-bb56-11f1ee00d5d5/dde98c3e-403e-4cb9-9703-08c2371302db.jpg';
+      const targetSrc = '/images/covers/cleaned/batch084/view-2733.svg';
       const inner = guestPhoto.querySelector<HTMLElement>('[data-transition-key]') || guestPhoto;
       const freshImg = doc.createElement('img');
       freshImg.src = targetSrc;

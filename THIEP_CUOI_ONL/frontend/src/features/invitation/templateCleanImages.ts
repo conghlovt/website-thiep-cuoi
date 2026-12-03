@@ -12,6 +12,13 @@ const assets: TemplateImageOverrides = rawAssets;
 export function resolveCleanTemplateImageUrl(value: string, restored: TemplateImageOverrides = {}): string {
   const decoded = value.replace(/&amp;/g, '&');
   if (assets[decoded] || restored[decoded]) return (assets[decoded] || restored[decoded]).url;
+  // Archived HTML also contains relative links into the local image archive.
+  // Resolve only known archive folders and exact reviewed aliases.
+  const archived = decoded.match(/^(?:\.\.\/)+(restored|repaired|inpainted|cleaned)\/(.+)$/);
+  if (archived) {
+    const local = `/legacy/cinelove/${archived[1]}/${archived[2]}`;
+    if (assets[local] || restored[local]) return (assets[local] || restored[local]).url;
+  }
   const match = decoded.match(/(?:assets|img|cdn)\.cinelove\.me\/((?:templates\/assets|uploads)\/[^/?#]+\/[^/?#.]+)/i);
   if (!match) return value;
   const replacement = assets[match[1]] || restored[match[1]];

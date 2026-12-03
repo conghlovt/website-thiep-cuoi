@@ -8,12 +8,22 @@ import quartetProfiles from './quartetEntryProfiles.json' with { type: 'json' };
 import folioProfiles from './folioEntryProfiles.json' with { type: 'json' };
 import experimentalProfiles from './experimentalEntryProfiles.json' with { type: 'json' };
 import illustratedProfiles from './illustratedEntryProfiles.json' with { type: 'json' };
+import { resolveCleanTemplateImageUrl } from './templateCleanImages.js';
 
 const coverProfiles = { ...profiles, ...portraitProfiles, ...editorialProfiles, ...atelierProfiles, ...signatureProfiles, ...heirloomProfiles, ...quartetProfiles, ...folioProfiles, ...experimentalProfiles, ...illustratedProfiles };
 type Profile = (typeof coverProfiles)[keyof typeof coverProfiles];
 
 export function getWeddingCoverV5(slug: string): Profile | undefined {
-  return coverProfiles[slug as keyof typeof coverProfiles];
+  const profile = coverProfiles[slug as keyof typeof coverProfiles];
+  if (!profile) return undefined;
+  const reviewed = { ...profile };
+  if ('photo_clean_url' in reviewed && typeof reviewed.photo_clean_url === 'string') {
+    reviewed.photo_clean_url = resolveCleanTemplateImageUrl(reviewed.photo_clean_url);
+  }
+  if ('secondaryPhoto' in reviewed && reviewed.secondaryPhoto) {
+    reviewed.secondaryPhoto = { ...reviewed.secondaryPhoto, url: resolveCleanTemplateImageUrl(reviewed.secondaryPhoto.url) };
+  }
+  return reviewed;
 }
 
 /** Also serialized into the archived invitation document. Keep dependencies inside. */

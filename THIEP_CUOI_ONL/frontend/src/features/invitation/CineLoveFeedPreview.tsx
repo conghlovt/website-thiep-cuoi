@@ -246,20 +246,8 @@ export function CineLoveFeedPreview({
       {/* CỘT 1: THANH THÔNG TIN BÊN TRÁI (feedLayout_side__cEJ5f) */}
       <aside className="feedLayout_side__cEJ5f">
         <div className="flex items-center justify-between">
-          <a href="/" className="feedLayout_brand__jp8cJ">
-            <svg
-              width="26"
-              height="26"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="#e8436a"
-              strokeWidth="2.4"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            >
-              <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
-            </svg>
-            <span>CineLove</span>
+          <a href="/mau-thiep/cinelove" className="feedLayout_brand__jp8cJ">
+            <span>Kho mẫu thiệp</span>
           </a>
 
           {onClose && (
@@ -323,7 +311,6 @@ export function CineLoveFeedPreview({
           )}
         </div>
 
-        <p className="feedLayout_sideFoot__AckKV">© 2026 CineLove</p>
       </aside>
 
       {/* CỘT 2: KHÔNG GIAN TRÌNH DIỄN THIỆP Ở GIỮA (feedLayout_stage__zQjhY) */}

@@ -1,0 +1,517 @@
+{
+  "links": [
+    {
+      "path": "index.html",
+      "status": 200
+    },
+    {
+      "path": "before-after.jpg",
+      "status": 200
+    },
+    {
+      "path": "report.txt",
+      "status": 200
+    },
+    {
+      "path": "summary.json",
+      "status": 200
+    },
+    {
+      "path": "before/222.jpg",
+      "status": 200
+    },
+    {
+      "path": "after/222.png",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-053-222-qu4_wt2pM9-390.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-053-222-qu4_wt2pM9-1440.jpg",
+      "status": 200
+    },
+    {
+      "path": "before/1255.jpg",
+      "status": 200
+    },
+    {
+      "path": "after/1255.png",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-066-1255-E6Ed8ogvNO-390.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-066-1255-E6Ed8ogvNO-1440.jpg",
+      "status": 200
+    },
+    {
+      "path": "before/1258.jpg",
+      "status": 200
+    },
+    {
+      "path": "after/1258.png",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-066-1258-nIAd7J1fm7-390.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-066-1258-nIAd7J1fm7-1440.jpg",
+      "status": 200
+    },
+    {
+      "path": "before/1262.jpg",
+      "status": 200
+    },
+    {
+      "path": "after/1262.png",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-066-1262-ZxDg0YviTZ-390.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-066-1262-ZxDg0YviTZ-1440.jpg",
+      "status": 200
+    },
+    {
+      "path": "before/1263.jpg",
+      "status": 200
+    },
+    {
+      "path": "after/1263.png",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-066-1263-zYdUllRUZE-390.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-066-1263-_6eophwBEB-390.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-066-1263-xhzzrnQY2E-390.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-066-1263-ZQZ4ZcS63t-390.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-066-1263-zYdUllRUZE-1440.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-066-1263-_6eophwBEB-1440.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-066-1263-xhzzrnQY2E-1440.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-066-1263-ZQZ4ZcS63t-1440.jpg",
+      "status": 200
+    },
+    {
+      "path": "before/1265.jpg",
+      "status": 200
+    },
+    {
+      "path": "after/1265.png",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-066-1265-xch6OlKbhw-390.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-066-1265-xch6OlKbhw-1440.jpg",
+      "status": 200
+    },
+    {
+      "path": "before/1269.jpg",
+      "status": 200
+    },
+    {
+      "path": "after/1269.png",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-066-1269-iMaFr9YDda-390.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-066-1269-iMaFr9YDda-1440.jpg",
+      "status": 200
+    },
+    {
+      "path": "before/1270.jpg",
+      "status": 200
+    },
+    {
+      "path": "after/1270.png",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-066-1270-ZH_lRjiTPv-390.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-066-1270-ZH_lRjiTPv-1440.jpg",
+      "status": 200
+    },
+    {
+      "path": "before/1275.jpg",
+      "status": 200
+    },
+    {
+      "path": "after/1275.png",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-066-1275-YeBbIbkzkQ-390.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-066-1275-YeBbIbkzkQ-1440.jpg",
+      "status": 200
+    },
+    {
+      "path": "before/1374.jpg",
+      "status": 200
+    },
+    {
+      "path": "after/1374.png",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-071-1374-uPBIlmRqzo-390.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-071-1374-uPBIlmRqzo-1440.jpg",
+      "status": 200
+    },
+    {
+      "path": "before/1376.jpg",
+      "status": 200
+    },
+    {
+      "path": "after/1376.png",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-071-1376-q19qLBatJv-390.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-071-1376-q19qLBatJv-1440.jpg",
+      "status": 200
+    },
+    {
+      "path": "before/1450.jpg",
+      "status": 200
+    },
+    {
+      "path": "after/1450.png",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-085-1450-9iZJ0X7UW_-390.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-085-1450-9iZJ0X7UW_-1440.jpg",
+      "status": 200
+    },
+    {
+      "path": "before/1483.jpg",
+      "status": 200
+    },
+    {
+      "path": "after/1483.png",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-068-1483-t9rNgv6x2r-390.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-068-1483-kzuW4Jy-e7-390.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-068-1483-t9rNgv6x2r-1440.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-068-1483-kzuW4Jy-e7-1440.jpg",
+      "status": 200
+    },
+    {
+      "path": "before/1517.jpg",
+      "status": 200
+    },
+    {
+      "path": "after/1517.png",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-058-1517-93Z876vIzN-390.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-058-1517-93Z876vIzN-1440.jpg",
+      "status": 200
+    },
+    {
+      "path": "before/1521.jpg",
+      "status": 200
+    },
+    {
+      "path": "after/1521.png",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-058-1521-vex3-lzxwe-390.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-058-1521-vex3-lzxwe-1440.jpg",
+      "status": 200
+    },
+    {
+      "path": "before/1525.jpg",
+      "status": 200
+    },
+    {
+      "path": "after/1525.png",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-058-1525-GN3ejPXP4j-390.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-058-1525-GN3ejPXP4j-1440.jpg",
+      "status": 200
+    },
+    {
+      "path": "before/1537.jpg",
+      "status": 200
+    },
+    {
+      "path": "after/1537.png",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-058-1537-COeAIQDvVr-390.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-058-1537-COeAIQDvVr-1440.jpg",
+      "status": 200
+    },
+    {
+      "path": "before/1699.jpg",
+      "status": 200
+    },
+    {
+      "path": "after/1699.png",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-098-1699-jMWGKC0fQU-390.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-098-1699-jMWGKC0fQU-1440.jpg",
+      "status": 200
+    },
+    {
+      "path": "before/2180.jpg",
+      "status": 200
+    },
+    {
+      "path": "after/2180.png",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-122-2180-ZP0aX_4NEL-390.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-122-2180-ZP0aX_4NEL-1440.jpg",
+      "status": 200
+    },
+    {
+      "path": "before/2184.jpg",
+      "status": 200
+    },
+    {
+      "path": "after/2184.png",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-122-2184-Y-4jxqvfab-390.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-122-2184-Y-4jxqvfab-1440.jpg",
+      "status": 200
+    },
+    {
+      "path": "before/2188.jpg",
+      "status": 200
+    },
+    {
+      "path": "after/2188.png",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-122-2188-Tvw8cHY0AM-390.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-122-2188-Tvw8cHY0AM-1440.jpg",
+      "status": 200
+    },
+    {
+      "path": "before/2193.jpg",
+      "status": 200
+    },
+    {
+      "path": "after/2193.png",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-122-2193-p08wum1Fi8-390.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-122-2193-p08wum1Fi8-1440.jpg",
+      "status": 200
+    },
+    {
+      "path": "before/2306.jpg",
+      "status": 200
+    },
+    {
+      "path": "after/2306.png",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-158-2306-U4voZEwhJ8-390.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-158-2306-U4voZEwhJ8-1440.jpg",
+      "status": 200
+    },
+    {
+      "path": "before/2478.jpg",
+      "status": 200
+    },
+    {
+      "path": "after/2478.png",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-133-2478-buB4OBvskQ-390.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-133-2478-buB4OBvskQ-1440.jpg",
+      "status": 200
+    },
+    {
+      "path": "before/2733.jpg",
+      "status": 200
+    },
+    {
+      "path": "after/2733.png",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-153-2733-1XLAgvhK8p-390.jpg",
+      "status": 200
+    },
+    {
+      "path": "renders/CL-153-2733-1XLAgvhK8p-1440.jpg",
+      "status": 200
+    },
+    {
+      "path": "../../../template/thiep-cuoi-53/preview",
+      "status": 200
+    },
+    {
+      "path": "../../../template/thiep-cuoi-58/preview",
+      "status": 200
+    },
+    {
+      "path": "../../../template/thiep-cuoi-66/preview",
+      "status": 200
+    },
+    {
+      "path": "../../../template/thiep-cuoi-68/preview",
+      "status": 200
+    },
+    {
+      "path": "../../../template/thiep-cuoi-71/preview",
+      "status": 200
+    },
+    {
+      "path": "../../../template/thiep-cuoi-85/preview",
+      "status": 200
+    },
+    {
+      "path": "../../../template/thiep-cuoi-88/preview",
+      "status": 200
+    },
+    {
+      "path": "../../../template/thiep-cuoi-98/preview",
+      "status": 200
+    },
+    {
+      "path": "../../../template/thiep-cuoi-122/preview",
+      "status": 200
+    },
+    {
+      "path": "../../../template/thiep-cuoi-133/preview",
+      "status": 200
+    },
+    {
+      "path": "../../../template/thiep-cuoi-153/preview",
+      "status": 200
+    },
+    {
+      "path": "../../../template/thiep-cuoi-158/preview",
+      "status": 200
+    }
+  ],
+  "renders": [
+    {
+      "width": 1440,
+      "rows": 12,
+      "cards": 25,
+      "overflow": false,
+      "filterRows": null
+    },
+    {
+      "width": 390,
+      "rows": 12,
+      "cards": 25,
+      "overflow": false,
+      "filterRows": null
+    }
+  ],
+  "sourceJsonUnchanged": true
+}

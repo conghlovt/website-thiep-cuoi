@@ -1,0 +1,2246 @@
+[
+  {
+    "url": "/legacy/cinelove/repaired/78d1aa2b-c456-464d-b5e7-9434ac1a55e7-v2.webp",
+    "placements": [
+      {
+        "code": "CL-053",
+        "slug": "thiep-cuoi-53",
+        "cover": false,
+        "node": "qu4_wt2pM9",
+        "surface": "body"
+      },
+      {
+        "code": "CL-053",
+        "slug": "thiep-cuoi-53",
+        "cover": false,
+        "node": "qu4_wt2pM9",
+        "surface": "body"
+      }
+    ],
+    "id": 222,
+    "digest": "bcd9e5b6cc844ffcac111c84e8dd2ae8807dfb216cf826016e95e029200c816e",
+    "fileSha256": "91b1095068a7da1c27666b0ff9f54f9a6875ceb0b2fc94b737daea6c2e96d063",
+    "size": [
+      1440,
+      960
+    ],
+    "aliases": [
+      "/legacy/cinelove/repaired/78d1aa2b-c456-464d-b5e7-9434ac1a55e7-v2.webp"
+    ],
+    "priorReview": "watermark",
+    "priorId": 1012,
+    "image": "assets/bcd9e5b6cc844ffcac111c84e8dd2ae8807dfb216cf826016e95e029200c816e.jpg",
+    "ocrHits": []
+  },
+  {
+    "url": "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/13abc863-e18f-47cb-86c7-09a14f0a9514.jpg",
+    "placements": [
+      {
+        "code": "CL-066",
+        "slug": "thiep-cuoi-66",
+        "cover": false,
+        "node": "E6Ed8ogvNO",
+        "surface": "body"
+      }
+    ],
+    "id": 1255,
+    "digest": "7b86d0e0e2da7bb62ee20f2c94c4fb9554fcf9f35d3af954f8caa83c50dc74f3",
+    "fileSha256": "89a95cf500753c3a61fc22d35d0140d5051194b789ee2e3b4adb988eb76401b0",
+    "size": [
+      1080,
+      1620
+    ],
+    "aliases": [
+      "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/13abc863-e18f-47cb-86c7-09a14f0a9514.jpg"
+    ],
+    "priorReview": null,
+    "priorId": null,
+    "image": "assets/7b86d0e0e2da7bb62ee20f2c94c4fb9554fcf9f35d3af954f8caa83c50dc74f3.jpg",
+    "ocrHits": [
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9992939938198436,
+        "angle": 0,
+        "points": [
+          [
+            188.0,
+            233.0
+          ],
+          [
+            396.0,
+            144.0
+          ],
+          [
+            413.0,
+            184.0
+          ],
+          [
+            205.0,
+            273.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.m",
+        "confidence": 0.9857217609882355,
+        "angle": 0,
+        "points": [
+          [
+            526.0,
+            730.0
+          ],
+          [
+            715.0,
+            652.0
+          ],
+          [
+            732.0,
+            693.0
+          ],
+          [
+            543.0,
+            771.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9987910281528126,
+        "angle": -24,
+        "points": [
+          [
+            647.0,
+            290.0
+          ],
+          [
+            874.0,
+            295.0
+          ],
+          [
+            874.0,
+            334.0
+          ],
+          [
+            647.0,
+            330.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.m",
+        "confidence": 0.9717833459377289,
+        "angle": -24,
+        "points": [
+          [
+            751.0,
+            885.0
+          ],
+          [
+            958.0,
+            887.0
+          ],
+          [
+            958.0,
+            924.0
+          ],
+          [
+            751.0,
+            922.0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/442111a0-689e-49ab-bc02-4115a1fd7bc6-crop-0_724_541_893.svg",
+    "placements": [
+      {
+        "code": "CL-066",
+        "slug": "thiep-cuoi-66",
+        "cover": false,
+        "node": "nIAd7J1fm7",
+        "surface": "body"
+      }
+    ],
+    "id": 1258,
+    "digest": "c5cbb4f7bca000f7189516a2ec84e1b2e21bae7d71fd85230b35621d65d3429c",
+    "fileSha256": "302b02863083174b44164046f35f4466fd8c16add3909ec01834eea64530cb64",
+    "size": [
+      541,
+      893
+    ],
+    "aliases": [
+      "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/442111a0-689e-49ab-bc02-4115a1fd7bc6-crop-0_724_541_893.svg"
+    ],
+    "priorReview": null,
+    "priorId": null,
+    "image": "assets/c5cbb4f7bca000f7189516a2ec84e1b2e21bae7d71fd85230b35621d65d3429c.jpg",
+    "ocrHits": [
+      {
+        "text": "cinelove",
+        "confidence": 0.9852057620882988,
+        "angle": 0,
+        "points": [
+          [
+            109.0,
+            104.0
+          ],
+          [
+            187.0,
+            71.0
+          ],
+          [
+            197.0,
+            94.0
+          ],
+          [
+            119.0,
+            128.0
+          ]
+        ]
+      },
+      {
+        "text": "cinerove.me",
+        "confidence": 0.9086954160170122,
+        "angle": 0,
+        "points": [
+          [
+            205.0,
+            460.0
+          ],
+          [
+            324.0,
+            413.0
+          ],
+          [
+            334.0,
+            439.0
+          ],
+          [
+            215.0,
+            486.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove",
+        "confidence": 0.9613109156489372,
+        "angle": -24,
+        "points": [
+          [
+            424.0,
+            143.0
+          ],
+          [
+            514.0,
+            143.0
+          ],
+          [
+            514.0,
+            164.0
+          ],
+          [
+            424.0,
+            164.0
+          ]
+        ]
+      },
+      {
+        "text": "cimelove.me",
+        "confidence": 0.949356572194533,
+        "angle": -24,
+        "points": [
+          [
+            309.0,
+            876.0
+          ],
+          [
+            434.0,
+            876.0
+          ],
+          [
+            434.0,
+            896.0
+          ],
+          [
+            309.0,
+            896.0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/13abc863-e18f-47cb-86c7-09a14f0a9514-crop-0_167_1080_720.svg",
+    "placements": [
+      {
+        "code": "CL-066",
+        "slug": "thiep-cuoi-66",
+        "cover": false,
+        "node": "ZxDg0YviTZ",
+        "surface": "body"
+      }
+    ],
+    "id": 1262,
+    "digest": "06c2c603197b192563ef3113abf94b3dd39ba77aeae57d490809d1dc8ea1e07f",
+    "fileSha256": "3c37d4db0bd03722b29aabafb0b2ba16134e53c1616ad4853f65c32cddf41497",
+    "size": [
+      1080,
+      720
+    ],
+    "aliases": [
+      "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/13abc863-e18f-47cb-86c7-09a14f0a9514-crop-0_167_1080_720.svg"
+    ],
+    "priorReview": null,
+    "priorId": null,
+    "image": "assets/06c2c603197b192563ef3113abf94b3dd39ba77aeae57d490809d1dc8ea1e07f.jpg",
+    "ocrHits": [
+      {
+        "text": "cinelove.me",
+        "confidence": 0.998684823513031,
+        "angle": 0,
+        "points": [
+          [
+            221.0,
+            105.0
+          ],
+          [
+            457.0,
+            4.0
+          ],
+          [
+            475.0,
+            44.0
+          ],
+          [
+            238.0,
+            145.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.m",
+        "confidence": 0.9867451310157775,
+        "angle": 0,
+        "points": [
+          [
+            609.0,
+            680.0
+          ],
+          [
+            826.0,
+            590.0
+          ],
+          [
+            843.0,
+            632.0
+          ],
+          [
+            627.0,
+            719.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.me",
+        "confidence": 0.998009058562192,
+        "angle": -24,
+        "points": [
+          [
+            451.0,
+            186.0
+          ],
+          [
+            710.0,
+            191.0
+          ],
+          [
+            710.0,
+            232.0
+          ],
+          [
+            451.0,
+            228.0
+          ]
+        ]
+      },
+      {
+        "text": "Cireloverme",
+        "confidence": 0.7701746794310483,
+        "angle": -24,
+        "points": [
+          [
+            504.0,
+            531.0
+          ],
+          [
+            770.0,
+            535.0
+          ],
+          [
+            770.0,
+            572.0
+          ],
+          [
+            504.0,
+            568.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.m",
+        "confidence": 0.962577474117279,
+        "angle": -24,
+        "points": [
+          [
+            573.0,
+            873.0
+          ],
+          [
+            810.0,
+            876.0
+          ],
+          [
+            810.0,
+            913.0
+          ],
+          [
+            573.0,
+            910.0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/539da7ee-153a-4eeb-bfeb-5edf1a4b4b92-crop-544_867_502_753.svg",
+    "placements": [
+      {
+        "code": "CL-066",
+        "slug": "thiep-cuoi-66",
+        "cover": false,
+        "node": "zYdUllRUZE",
+        "surface": "body"
+      },
+      {
+        "code": "CL-066",
+        "slug": "thiep-cuoi-66",
+        "cover": false,
+        "node": "_6eophwBEB",
+        "surface": "body"
+      },
+      {
+        "code": "CL-066",
+        "slug": "thiep-cuoi-66",
+        "cover": false,
+        "node": "xhzzrnQY2E",
+        "surface": "body"
+      },
+      {
+        "code": "CL-066",
+        "slug": "thiep-cuoi-66",
+        "cover": false,
+        "node": "ZQZ4ZcS63t",
+        "surface": "body"
+      }
+    ],
+    "id": 1263,
+    "digest": "29da431acba2b8c5b4232553ca33654a842c53768012b8dfc92ef55dbab0c5ff",
+    "fileSha256": "eecb5f49c5babe1572fcb649cfa82ed40a8f473f24ec8192a6366943aa5dbaed",
+    "size": [
+      526,
+      793
+    ],
+    "aliases": [
+      "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/539da7ee-153a-4eeb-bfeb-5edf1a4b4b92-crop-544_867_502_753.svg",
+      "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/539da7ee-153a-4eeb-bfeb-5edf1a4b4b92-crop-0_3_526_793.svg",
+      "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/539da7ee-153a-4eeb-bfeb-5edf1a4b4b92.jpg"
+    ],
+    "priorReview": null,
+    "priorId": null,
+    "image": "assets/29da431acba2b8c5b4232553ca33654a842c53768012b8dfc92ef55dbab0c5ff.jpg",
+    "ocrHits": [
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9803841168230231,
+        "angle": 0,
+        "points": [
+          [
+            106.0,
+            97.0
+          ],
+          [
+            222.0,
+            48.0
+          ],
+          [
+            231.0,
+            69.0
+          ],
+          [
+            116.0,
+            118.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9162108573046598,
+        "angle": 0,
+        "points": [
+          [
+            205.0,
+            413.0
+          ],
+          [
+            320.0,
+            365.0
+          ],
+          [
+            330.0,
+            387.0
+          ],
+          [
+            215.0,
+            435.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9826345660469749,
+        "angle": 0,
+        "points": [
+          [
+            300.0,
+            731.0
+          ],
+          [
+            412.0,
+            684.0
+          ],
+          [
+            420.0,
+            703.0
+          ],
+          [
+            309.0,
+            750.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.mo",
+        "confidence": 0.896309492262927,
+        "angle": -24,
+        "points": [
+          [
+            381.0,
+            134.0
+          ],
+          [
+            508.0,
+            134.0
+          ],
+          [
+            508.0,
+            157.0
+          ],
+          [
+            381.0,
+            157.0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/442111a0-689e-49ab-bc02-4115a1fd7bc6-crop-546_723_534_897.svg",
+    "placements": [
+      {
+        "code": "CL-066",
+        "slug": "thiep-cuoi-66",
+        "cover": false,
+        "node": "xch6OlKbhw",
+        "surface": "body"
+      }
+    ],
+    "id": 1265,
+    "digest": "8d3035f604fa829b9f7682d407ea1cce072cdf67c8f697c37dd12ec0c629e747",
+    "fileSha256": "8fabc34de3d73dbb46811c32a1c6159f2d8ef6911fb23cb65ca1d110f70fe44f",
+    "size": [
+      534,
+      897
+    ],
+    "aliases": [
+      "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/442111a0-689e-49ab-bc02-4115a1fd7bc6-crop-546_723_534_897.svg"
+    ],
+    "priorReview": null,
+    "priorId": null,
+    "image": "assets/8d3035f604fa829b9f7682d407ea1cce072cdf67c8f697c37dd12ec0c629e747.jpg",
+    "ocrHits": [
+      {
+        "text": "cinelov",
+        "confidence": 0.9817561762673515,
+        "angle": 0,
+        "points": [
+          [
+            302.0,
+            819.0
+          ],
+          [
+            373.0,
+            792.0
+          ],
+          [
+            383.0,
+            818.0
+          ],
+          [
+            312.0,
+            845.0
+          ]
+        ]
+      },
+      {
+        "text": "cinalove.me",
+        "confidence": 0.9044731774113395,
+        "angle": -24,
+        "points": [
+          [
+            310.0,
+            875.0
+          ],
+          [
+            435.0,
+            875.0
+          ],
+          [
+            435.0,
+            898.0
+          ],
+          [
+            310.0,
+            898.0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/dadd6b8d-78c8-4e56-ad42-b619bb374b13-crop-6_1086_353_531.svg",
+    "placements": [
+      {
+        "code": "CL-066",
+        "slug": "thiep-cuoi-66",
+        "cover": false,
+        "node": "iMaFr9YDda",
+        "surface": "body"
+      }
+    ],
+    "id": 1269,
+    "digest": "7a79a514ef932987331b2f618059e1071cb598ffe77000827db69cea68f29c97",
+    "fileSha256": "6ef724fa413a438f6284bc1b5c5f32291e26a5fcac7ef8b6f580c8b801fcb2a4",
+    "size": [
+      353,
+      531
+    ],
+    "aliases": [
+      "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/dadd6b8d-78c8-4e56-ad42-b619bb374b13-crop-6_1086_353_531.svg"
+    ],
+    "priorReview": null,
+    "priorId": null,
+    "image": "assets/7a79a514ef932987331b2f618059e1071cb598ffe77000827db69cea68f29c97.jpg",
+    "ocrHits": [
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9819214777512983,
+        "angle": 0,
+        "points": [
+          [
+            199.0,
+            488.0
+          ],
+          [
+            277.0,
+            455.0
+          ],
+          [
+            283.0,
+            469.0
+          ],
+          [
+            205.0,
+            503.0
+          ]
+        ]
+      },
+      {
+        "text": "cinetoveme",
+        "confidence": 0.9017615199089051,
+        "angle": -24,
+        "points": [
+          [
+            200.0,
+            529.0
+          ],
+          [
+            285.0,
+            529.0
+          ],
+          [
+            285.0,
+            543.0
+          ],
+          [
+            200.0,
+            543.0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/dadd6b8d-78c8-4e56-ad42-b619bb374b13-crop-731_0_349_548.svg",
+    "placements": [
+      {
+        "code": "CL-066",
+        "slug": "thiep-cuoi-66",
+        "cover": false,
+        "node": "ZH_lRjiTPv",
+        "surface": "body"
+      }
+    ],
+    "id": 1270,
+    "digest": "c5129ff8bb6daa7e24d56485aa54132524c173b89e6e42cfaca73fcc879deb1b",
+    "fileSha256": "96f0626328a38eede07f767491752387de449e138cf161805ea57b06b124f03c",
+    "size": [
+      349,
+      548
+    ],
+    "aliases": [
+      "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/dadd6b8d-78c8-4e56-ad42-b619bb374b13-crop-731_0_349_548.svg"
+    ],
+    "priorReview": null,
+    "priorId": null,
+    "image": "assets/c5129ff8bb6daa7e24d56485aa54132524c173b89e6e42cfaca73fcc879deb1b.jpg",
+    "ocrHits": [
+      {
+        "text": "cinelove.me",
+        "confidence": 0.960712427442724,
+        "angle": 0,
+        "points": [
+          [
+            197.0,
+            502.0
+          ],
+          [
+            277.0,
+            467.0
+          ],
+          [
+            285.0,
+            484.0
+          ],
+          [
+            204.0,
+            519.0
+          ]
+        ]
+      },
+      {
+        "text": "cinetove.me",
+        "confidence": 0.9043185927651145,
+        "angle": -24,
+        "points": [
+          [
+            195.0,
+            540.0
+          ],
+          [
+            288.0,
+            539.0
+          ],
+          [
+            288.0,
+            557.0
+          ],
+          [
+            196.0,
+            558.0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/a9bd3683-0a23-4f08-9ac6-38ec158e4046-crop-39_16_1041_694.svg",
+    "placements": [
+      {
+        "code": "CL-066",
+        "slug": "thiep-cuoi-66",
+        "cover": false,
+        "node": "YeBbIbkzkQ",
+        "surface": "body"
+      }
+    ],
+    "id": 1275,
+    "digest": "5348c9f75ac0c9935f9326265a9be6069c5db18e08d28d81a7ed60beab62223d",
+    "fileSha256": "b0b9f73f2a3843b67e4af1e8dd410ff07a1aa6f02ca05d5856fa680e32b67687",
+    "size": [
+      1041,
+      694
+    ],
+    "aliases": [
+      "/legacy/cinelove/restored/14c52501-d52c-4bbb-8af9-9a3a670f0768/a9bd3683-0a23-4f08-9ac6-38ec158e4046-crop-39_16_1041_694.svg"
+    ],
+    "priorReview": null,
+    "priorId": null,
+    "image": "assets/5348c9f75ac0c9935f9326265a9be6069c5db18e08d28d81a7ed60beab62223d.jpg",
+    "ocrHits": [
+      {
+        "text": "cinelove.me",
+        "confidence": 0.992764565077695,
+        "angle": 0,
+        "points": [
+          [
+            247.0,
+            116.0
+          ],
+          [
+            483.0,
+            15.0
+          ],
+          [
+            503.0,
+            59.0
+          ],
+          [
+            266.0,
+            160.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.m",
+        "confidence": 0.9380617409944534,
+        "angle": 0,
+        "points": [
+          [
+            437.0,
+            391.0
+          ],
+          [
+            646.0,
+            308.0
+          ],
+          [
+            664.0,
+            353.0
+          ],
+          [
+            455.0,
+            435.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9898478280414235,
+        "angle": -24,
+        "points": [
+          [
+            464.0,
+            213.0
+          ],
+          [
+            715.0,
+            213.0
+          ],
+          [
+            715.0,
+            253.0
+          ],
+          [
+            464.0,
+            253.0
+          ]
+        ]
+      },
+      {
+        "text": "cineloveme",
+        "confidence": 0.9929763317108155,
+        "angle": -24,
+        "points": [
+          [
+            524.0,
+            544.0
+          ],
+          [
+            772.0,
+            544.0
+          ],
+          [
+            772.0,
+            581.0
+          ],
+          [
+            524.0,
+            581.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9865122708407316,
+        "angle": -24,
+        "points": [
+          [
+            584.0,
+            863.0
+          ],
+          [
+            845.0,
+            873.0
+          ],
+          [
+            843.0,
+            920.0
+          ],
+          [
+            582.0,
+            910.0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "/legacy/cinelove/restored/53ded3cd-46d2-4f3c-b0b2-ac74bf8ce2b3/5ed652d6-0507-4290-8333-857cc50d648e-crop-402_171_678_991.svg",
+    "placements": [
+      {
+        "code": "CL-071",
+        "slug": "thiep-cuoi-71",
+        "cover": false,
+        "node": "uPBIlmRqzo",
+        "surface": "body"
+      }
+    ],
+    "id": 1374,
+    "digest": "32e59e2faefd029bf06702f960d81c69dbb0d1f91446c62f53fd22fb9e258c3a",
+    "fileSha256": "6fa273d3ba36b813672ae81d9506d5299db94bddb756334a3c309704bfefb26c",
+    "size": [
+      678,
+      991
+    ],
+    "aliases": [
+      "/legacy/cinelove/restored/53ded3cd-46d2-4f3c-b0b2-ac74bf8ce2b3/5ed652d6-0507-4290-8333-857cc50d648e-crop-402_171_678_991.svg"
+    ],
+    "priorReview": "watermark",
+    "priorId": 1151,
+    "image": "assets/32e59e2faefd029bf06702f960d81c69dbb0d1f91446c62f53fd22fb9e258c3a.jpg",
+    "ocrHits": [
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9974670085040006,
+        "angle": 0,
+        "points": [
+          [
+            6.0,
+            852.0
+          ],
+          [
+            169.0,
+            785.0
+          ],
+          [
+            182.0,
+            816.0
+          ],
+          [
+            19.0,
+            883.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9935092980211432,
+        "angle": 0,
+        "points": [
+          [
+            380.0,
+            909.0
+          ],
+          [
+            533.0,
+            846.0
+          ],
+          [
+            546.0,
+            877.0
+          ],
+          [
+            393.0,
+            940.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9958193789828907,
+        "angle": -24,
+        "points": [
+          [
+            63.0,
+            781.0
+          ],
+          [
+            239.0,
+            787.0
+          ],
+          [
+            238.0,
+            821.0
+          ],
+          [
+            62.0,
+            815.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.me",
+        "confidence": 0.992660945112055,
+        "angle": -24,
+        "points": [
+          [
+            380.0,
+            989.0
+          ],
+          [
+            547.0,
+            992.0
+          ],
+          [
+            547.0,
+            1022.0
+          ],
+          [
+            380.0,
+            1019.0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "/legacy/cinelove/restored/53ded3cd-46d2-4f3c-b0b2-ac74bf8ce2b3/5ed652d6-0507-4290-8333-857cc50d648e.jpg",
+    "placements": [
+      {
+        "code": "CL-071",
+        "slug": "thiep-cuoi-71",
+        "cover": false,
+        "node": "q19qLBatJv",
+        "surface": "body"
+      }
+    ],
+    "id": 1376,
+    "digest": "3fb3239390d33ba5cb0ba3f8185e90a64a20753e5a7092b89b5f7cf6cb6b43d8",
+    "fileSha256": "27e03856a01faca9e300103b3fe1578560321aa77fc931400c23e46bfcc0a14f",
+    "size": [
+      1080,
+      1441
+    ],
+    "aliases": [
+      "/legacy/cinelove/restored/53ded3cd-46d2-4f3c-b0b2-ac74bf8ce2b3/5ed652d6-0507-4290-8333-857cc50d648e.jpg"
+    ],
+    "priorReview": "watermark",
+    "priorId": 1151,
+    "image": "assets/3fb3239390d33ba5cb0ba3f8185e90a64a20753e5a7092b89b5f7cf6cb6b43d8.jpg",
+    "ocrHits": [
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9908786470239813,
+        "angle": 0,
+        "points": [
+          [
+            137.0,
+            244.0
+          ],
+          [
+            300.0,
+            175.0
+          ],
+          [
+            314.0,
+            208.0
+          ],
+          [
+            151.0,
+            277.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9974829066883434,
+        "angle": 0,
+        "points": [
+          [
+            398.0,
+            993.0
+          ],
+          [
+            556.0,
+            929.0
+          ],
+          [
+            568.0,
+            960.0
+          ],
+          [
+            410.0,
+            1024.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9935555024580522,
+        "angle": 0,
+        "points": [
+          [
+            761.0,
+            1048.0
+          ],
+          [
+            908.0,
+            989.0
+          ],
+          [
+            921.0,
+            1020.0
+          ],
+          [
+            773.0,
+            1079.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.me",
+        "confidence": 0.995075908574191,
+        "angle": -24,
+        "points": [
+          [
+            599.0,
+            281.0
+          ],
+          [
+            773.0,
+            283.0
+          ],
+          [
+            772.0,
+            314.0
+          ],
+          [
+            598.0,
+            312.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9953086484562267,
+        "angle": -24,
+        "points": [
+          [
+            529.0,
+            1070.0
+          ],
+          [
+            698.0,
+            1073.0
+          ],
+          [
+            697.0,
+            1104.0
+          ],
+          [
+            528.0,
+            1100.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9922898357564752,
+        "angle": -24,
+        "points": [
+          [
+            835.0,
+            1270.0
+          ],
+          [
+            998.0,
+            1273.0
+          ],
+          [
+            997.0,
+            1302.0
+          ],
+          [
+            835.0,
+            1299.0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "/legacy/cinelove/restored/e95bebfe-1924-46bb-8799-dbf74433007a/c1ade04a-ac8d-4772-b88d-620ab5f68296.png",
+    "placements": [
+      {
+        "code": "CL-085",
+        "slug": "thiep-cuoi-85",
+        "cover": false,
+        "node": "9iZJ0X7UW_",
+        "surface": "body"
+      },
+      {
+        "code": "CL-085",
+        "slug": "thiep-cuoi-85",
+        "cover": false,
+        "node": "9iZJ0X7UW_",
+        "surface": "body"
+      }
+    ],
+    "id": 1450,
+    "digest": "4205bbced4abf0d5da182878611801b536bf0090a0f9866efae4970a9d03ba09",
+    "fileSha256": "25a15a8ce07a449a9f29b28ca3694765bd392f660e326e7bce02d45b3857ceb2",
+    "size": [
+      267,
+      236
+    ],
+    "aliases": [
+      "/legacy/cinelove/restored/e95bebfe-1924-46bb-8799-dbf74433007a/c1ade04a-ac8d-4772-b88d-620ab5f68296.png"
+    ],
+    "priorReview": null,
+    "priorId": null,
+    "image": "assets/4205bbced4abf0d5da182878611801b536bf0090a0f9866efae4970a9d03ba09.jpg",
+    "ocrHits": [
+      {
+        "text": "cinelove.",
+        "confidence": 0.8262738883495331,
+        "angle": -24,
+        "points": [
+          [
+            139.0,
+            159.0
+          ],
+          [
+            189.0,
+            159.0
+          ],
+          [
+            189.0,
+            169.0
+          ],
+          [
+            139.0,
+            169.0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "/legacy/cinelove/restored/25a94f03-016f-4d1d-8f8c-a67a680eeee1/b870de7a-370c-495e-a889-0e7cb0ba05dc-crop-274_0_805_537.svg",
+    "placements": [
+      {
+        "code": "CL-068",
+        "slug": "thiep-cuoi-68",
+        "cover": false,
+        "node": "t9rNgv6x2r",
+        "surface": "body"
+      },
+      {
+        "code": "CL-068",
+        "slug": "thiep-cuoi-68",
+        "cover": false,
+        "node": "kzuW4Jy-e7",
+        "surface": "body"
+      }
+    ],
+    "id": 1483,
+    "digest": "9727725805ca7525e201fc075a760b87a5889ae567e255c8cf4c4232615bb422",
+    "fileSha256": "7352769270a83deb42e04c96a25a490aa3d85f7426b2aa947be26bfb9b572d0b",
+    "size": [
+      797,
+      531
+    ],
+    "aliases": [
+      "/legacy/cinelove/restored/25a94f03-016f-4d1d-8f8c-a67a680eeee1/b870de7a-370c-495e-a889-0e7cb0ba05dc-crop-274_0_805_537.svg",
+      "/legacy/cinelove/restored/25a94f03-016f-4d1d-8f8c-a67a680eeee1/b870de7a-370c-495e-a889-0e7cb0ba05dc-crop-74_1089_797_531.svg"
+    ],
+    "priorReview": "watermark",
+    "priorId": 533,
+    "image": "assets/9727725805ca7525e201fc075a760b87a5889ae567e255c8cf4c4232615bb422.jpg",
+    "ocrHits": [
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9977018128741871,
+        "angle": 0,
+        "points": [
+          [
+            438.0,
+            77.0
+          ],
+          [
+            617.0,
+            3.0
+          ],
+          [
+            630.0,
+            34.0
+          ],
+          [
+            451.0,
+            108.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9967784285545349,
+        "angle": -24,
+        "points": [
+          [
+            582.0,
+            249.0
+          ],
+          [
+            780.0,
+            253.0
+          ],
+          [
+            779.0,
+            286.0
+          ],
+          [
+            582.0,
+            283.0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "/legacy/cinelove/restored/db3ab381-4252-4a57-a724-b2fa674775c2/ac94bb23-bdf7-4658-9f98-a1de790baeb9-crop-0_598_510_401.svg",
+    "placements": [
+      {
+        "code": "CL-058",
+        "slug": "thiep-cuoi-58",
+        "cover": false,
+        "node": "93Z876vIzN",
+        "surface": "body"
+      }
+    ],
+    "id": 1517,
+    "digest": "191bee9677d90f0330cf7d44049daa95aa5eb0dad426c89dd0c373d90314ac12",
+    "fileSha256": "8891fb3a66933ab9ff0ddc9c18980dcec0c9dedb9cba2478c9c25ffa570416e8",
+    "size": [
+      510,
+      401
+    ],
+    "aliases": [
+      "/legacy/cinelove/restored/db3ab381-4252-4a57-a724-b2fa674775c2/ac94bb23-bdf7-4658-9f98-a1de790baeb9-crop-0_598_510_401.svg"
+    ],
+    "priorReview": null,
+    "priorId": null,
+    "image": "assets/191bee9677d90f0330cf7d44049daa95aa5eb0dad426c89dd0c373d90314ac12.jpg",
+    "ocrHits": [
+      {
+        "text": "cinelov",
+        "confidence": 0.9811256783349174,
+        "angle": 0,
+        "points": [
+          [
+            287.0,
+            375.0
+          ],
+          [
+            358.0,
+            345.0
+          ],
+          [
+            367.0,
+            366.0
+          ],
+          [
+            296.0,
+            396.0
+          ]
+        ]
+      },
+      {
+        "text": "cimelov",
+        "confidence": 0.842565085206713,
+        "angle": -24,
+        "points": [
+          [
+            276.0,
+            462.0
+          ],
+          [
+            344.0,
+            462.0
+          ],
+          [
+            344.0,
+            484.0
+          ],
+          [
+            276.0,
+            484.0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "/legacy/cinelove/inpainted/96133f2d1e67c961251e49aa-crop-727_158_238_353.svg",
+    "placements": [
+      {
+        "code": "CL-058",
+        "slug": "thiep-cuoi-58",
+        "cover": false,
+        "node": "vex3-lzxwe",
+        "surface": "body"
+      }
+    ],
+    "id": 1521,
+    "digest": "0220c63d4d3fbdab8c4da40df8337ac177f36cd7c62b38f579f6a1bde6d681d9",
+    "fileSha256": "99cfc4ae5113f35e41280d791e32fb0e6683b05b6a9d4650fdb196d3a0b3d1fc",
+    "size": [
+      238,
+      353
+    ],
+    "aliases": [
+      "/legacy/cinelove/inpainted/96133f2d1e67c961251e49aa-crop-727_158_238_353.svg"
+    ],
+    "priorReview": null,
+    "priorId": null,
+    "image": "assets/0220c63d4d3fbdab8c4da40df8337ac177f36cd7c62b38f579f6a1bde6d681d9.jpg",
+    "ocrHits": [
+      {
+        "text": "cimelove.me",
+        "confidence": 0.9270016063343395,
+        "angle": 0,
+        "points": [
+          [
+            91.0,
+            184.0
+          ],
+          [
+            145.0,
+            160.0
+          ],
+          [
+            149.0,
+            170.0
+          ],
+          [
+            95.0,
+            193.0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "/legacy/cinelove/restored/db3ab381-4252-4a57-a724-b2fa674775c2/ac94bb23-bdf7-4658-9f98-a1de790baeb9-crop-0_1009_333_465.svg",
+    "placements": [
+      {
+        "code": "CL-058",
+        "slug": "thiep-cuoi-58",
+        "cover": false,
+        "node": "GN3ejPXP4j",
+        "surface": "body"
+      }
+    ],
+    "id": 1525,
+    "digest": "6a3e2ccc82205ca1fd0c2cc3def79f7dffe388655bddd57019dceefa3b48bbe7",
+    "fileSha256": "4e9f4634738e1a7e7bf1af735da2d167ddd44c368a81155cd67ed23cc8aed87e",
+    "size": [
+      333,
+      465
+    ],
+    "aliases": [
+      "/legacy/cinelove/restored/db3ab381-4252-4a57-a724-b2fa674775c2/ac94bb23-bdf7-4658-9f98-a1de790baeb9-crop-0_1009_333_465.svg"
+    ],
+    "priorReview": null,
+    "priorId": null,
+    "image": "assets/6a3e2ccc82205ca1fd0c2cc3def79f7dffe388655bddd57019dceefa3b48bbe7.jpg",
+    "ocrHits": [
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9896629235961221,
+        "angle": 0,
+        "points": [
+          [
+            69.0,
+            55.0
+          ],
+          [
+            142.0,
+            25.0
+          ],
+          [
+            147.0,
+            39.0
+          ],
+          [
+            74.0,
+            69.0
+          ]
+        ]
+      },
+      {
+        "text": "cimelove.me",
+        "confidence": 0.9122492616826837,
+        "angle": -24,
+        "points": [
+          [
+            230.0,
+            82.0
+          ],
+          [
+            309.0,
+            82.0
+          ],
+          [
+            309.0,
+            94.0
+          ],
+          [
+            230.0,
+            94.0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "/legacy/cinelove/restored/db3ab381-4252-4a57-a724-b2fa674775c2/970f9717-9c47-4fc0-acca-d6c03b2b77fe-crop-11_505_456_342.svg",
+    "placements": [
+      {
+        "code": "CL-058",
+        "slug": "thiep-cuoi-58",
+        "cover": false,
+        "node": "COeAIQDvVr",
+        "surface": "body"
+      }
+    ],
+    "id": 1537,
+    "digest": "5362e25037aef4ec7d714224863508f98cc55cd58b1f32f1c59a519282b8ffb9",
+    "fileSha256": "d1f7a43fe5fe0d7e6f7da92020b0b1c718b8cac8f352ea44ea70fc2e5389cd4e",
+    "size": [
+      456,
+      342
+    ],
+    "aliases": [
+      "/legacy/cinelove/restored/db3ab381-4252-4a57-a724-b2fa674775c2/970f9717-9c47-4fc0-acca-d6c03b2b77fe-crop-11_505_456_342.svg"
+    ],
+    "priorReview": null,
+    "priorId": null,
+    "image": "assets/5362e25037aef4ec7d714224863508f98cc55cd58b1f32f1c59a519282b8ffb9.jpg",
+    "ocrHits": [
+      {
+        "text": "cinelove.",
+        "confidence": 0.9061736067136129,
+        "angle": 0,
+        "points": [
+          [
+            176.0,
+            183.0
+          ],
+          [
+            250.0,
+            153.0
+          ],
+          [
+            257.0,
+            172.0
+          ],
+          [
+            183.0,
+            202.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9675248265266418,
+        "angle": 0,
+        "points": [
+          [
+            257.0,
+            321.0
+          ],
+          [
+            357.0,
+            279.0
+          ],
+          [
+            364.0,
+            296.0
+          ],
+          [
+            264.0,
+            338.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9544145193966952,
+        "angle": -24,
+        "points": [
+          [
+            222.0,
+            240.0
+          ],
+          [
+            329.0,
+            240.0
+          ],
+          [
+            329.0,
+            260.0
+          ],
+          [
+            222.0,
+            260.0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "/legacy/cinelove/restored/b0b43d4b-a3fa-49fe-b117-a1a26fe54031/6f6cceb0-a2d0-400e-bef0-67e0c7dc123d.jpg",
+    "placements": [
+      {
+        "code": "CL-098",
+        "slug": "thiep-cuoi-98",
+        "cover": false,
+        "node": "jMWGKC0fQU",
+        "surface": "body"
+      },
+      {
+        "code": "CL-098",
+        "slug": "thiep-cuoi-98",
+        "cover": false,
+        "node": "jMWGKC0fQU",
+        "surface": "body"
+      }
+    ],
+    "id": 1699,
+    "digest": "7857242b2e10af1bafea4c038f3fa97695ec82815fbe2dab8ffc5df69bcbeaad",
+    "fileSha256": "f61932890261854a6e369fa443f1ea38dd54b6b5a817894069146e12c5370d6f",
+    "size": [
+      1080,
+      1080
+    ],
+    "aliases": [
+      "/legacy/cinelove/restored/b0b43d4b-a3fa-49fe-b117-a1a26fe54031/6f6cceb0-a2d0-400e-bef0-67e0c7dc123d.jpg"
+    ],
+    "priorReview": null,
+    "priorId": null,
+    "image": "assets/7857242b2e10af1bafea4c038f3fa97695ec82815fbe2dab8ffc5df69bcbeaad.jpg",
+    "ocrHits": [
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9896951859647577,
+        "angle": 0,
+        "points": [
+          [
+            221.0,
+            140.0
+          ],
+          [
+            460.0,
+            40.0
+          ],
+          [
+            476.0,
+            80.0
+          ],
+          [
+            238.0,
+            181.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9919508966532621,
+        "angle": 0,
+        "points": [
+          [
+            415.0,
+            573.0
+          ],
+          [
+            661.0,
+            469.0
+          ],
+          [
+            678.0,
+            509.0
+          ],
+          [
+            432.0,
+            613.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9313626479018818,
+        "angle": 0,
+        "points": [
+          [
+            601.0,
+            1000.0
+          ],
+          [
+            851.0,
+            902.0
+          ],
+          [
+            871.0,
+            950.0
+          ],
+          [
+            621.0,
+            1049.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9885343746705488,
+        "angle": -24,
+        "points": [
+          [
+            584.0,
+            220.0
+          ],
+          [
+            843.0,
+            223.0
+          ],
+          [
+            842.0,
+            263.0
+          ],
+          [
+            583.0,
+            259.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9920128096233715,
+        "angle": -24,
+        "points": [
+          [
+            585.0,
+            694.0
+          ],
+          [
+            837.0,
+            697.0
+          ],
+          [
+            836.0,
+            737.0
+          ],
+          [
+            584.0,
+            734.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9375986998731439,
+        "angle": -24,
+        "points": [
+          [
+            584.0,
+            1163.0
+          ],
+          [
+            848.0,
+            1171.0
+          ],
+          [
+            847.0,
+            1214.0
+          ],
+          [
+            583.0,
+            1207.0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "/legacy/cinelove/inpainted/2c816a1baaf1904da3af9b1a-crop-0_603_504_388.svg",
+    "placements": [
+      {
+        "code": "CL-122",
+        "slug": "thiep-cuoi-122",
+        "cover": false,
+        "node": "ZP0aX_4NEL",
+        "surface": "body"
+      }
+    ],
+    "id": 2180,
+    "digest": "b2e36edde57230132774f7f43202c36feb4d1c722a3cece9d2ae56febce160c0",
+    "fileSha256": "59ee1c40054dd9d35d7d87d54f64233f664aaf79b14a9a19e86f6f643b29913f",
+    "size": [
+      504,
+      388
+    ],
+    "aliases": [
+      "/legacy/cinelove/inpainted/2c816a1baaf1904da3af9b1a-crop-0_603_504_388.svg"
+    ],
+    "priorReview": null,
+    "priorId": null,
+    "image": "assets/b2e36edde57230132774f7f43202c36feb4d1c722a3cece9d2ae56febce160c0.jpg",
+    "ocrHits": [
+      {
+        "text": "cinelove.ne",
+        "confidence": 0.8972916196693074,
+        "angle": 0,
+        "points": [
+          [
+            209.0,
+            360.0
+          ],
+          [
+            291.0,
+            327.0
+          ],
+          [
+            297.0,
+            343.0
+          ],
+          [
+            215.0,
+            376.0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "/legacy/cinelove/restored/ae78af38-7571-4627-98e2-c5fa2e3e873b/0d4c9b2d-1026-4194-b658-6bbddaf2d513-crop-0_466_460_456.svg",
+    "placements": [
+      {
+        "code": "CL-122",
+        "slug": "thiep-cuoi-122",
+        "cover": false,
+        "node": "Y-4jxqvfab",
+        "surface": "body"
+      }
+    ],
+    "id": 2184,
+    "digest": "c1df7222e6412e56596e6fad333a8cf9e16ca3d3b05adb61f983a03020c02938",
+    "fileSha256": "65a4976c6e3eea6e05965a543f7882be897a17016bae049422929034f1d4f8c9",
+    "size": [
+      460,
+      456
+    ],
+    "aliases": [
+      "/legacy/cinelove/restored/ae78af38-7571-4627-98e2-c5fa2e3e873b/0d4c9b2d-1026-4194-b658-6bbddaf2d513-crop-0_466_460_456.svg"
+    ],
+    "priorReview": null,
+    "priorId": null,
+    "image": "assets/c1df7222e6412e56596e6fad333a8cf9e16ca3d3b05adb61f983a03020c02938.jpg",
+    "ocrHits": [
+      {
+        "text": "cinelove.m",
+        "confidence": 0.9622856855392456,
+        "angle": 0,
+        "points": [
+          [
+            263.0,
+            423.0
+          ],
+          [
+            352.0,
+            385.0
+          ],
+          [
+            359.0,
+            402.0
+          ],
+          [
+            270.0,
+            440.0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "/legacy/cinelove/inpainted/2c816a1baaf1904da3af9b1a-crop-0_606_371_387.svg",
+    "placements": [
+      {
+        "code": "CL-122",
+        "slug": "thiep-cuoi-122",
+        "cover": false,
+        "node": "Tvw8cHY0AM",
+        "surface": "body"
+      }
+    ],
+    "id": 2188,
+    "digest": "695bbc35924bc249bea6960592d41306119fd2714a82f5a70a02f24f520eca13",
+    "fileSha256": "5cbdb8bae18ca3b7cb9e94455c842a7bae6e04491fc195c4f116e40f94229467",
+    "size": [
+      371,
+      387
+    ],
+    "aliases": [
+      "/legacy/cinelove/inpainted/2c816a1baaf1904da3af9b1a-crop-0_606_371_387.svg"
+    ],
+    "priorReview": null,
+    "priorId": null,
+    "image": "assets/695bbc35924bc249bea6960592d41306119fd2714a82f5a70a02f24f520eca13.jpg",
+    "ocrHits": [
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9806502407247369,
+        "angle": 0,
+        "points": [
+          [
+            208.0,
+            358.0
+          ],
+          [
+            291.0,
+            324.0
+          ],
+          [
+            298.0,
+            340.0
+          ],
+          [
+            215.0,
+            374.0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "/legacy/cinelove/inpainted/e46759995a915be1e457f3c6-crop-722_150_250_362.svg",
+    "placements": [
+      {
+        "code": "CL-122",
+        "slug": "thiep-cuoi-122",
+        "cover": false,
+        "node": "p08wum1Fi8",
+        "surface": "body"
+      }
+    ],
+    "id": 2193,
+    "digest": "4da588e7ebcd2e73571b6a4cdd36f0d84f82865b8dc8f3128267544454e104c0",
+    "fileSha256": "25dbf51577baf7ce759ceccbecb9cbb03053fc32966f71f459f4ab06f33a1782",
+    "size": [
+      250,
+      362
+    ],
+    "aliases": [
+      "/legacy/cinelove/inpainted/e46759995a915be1e457f3c6-crop-722_150_250_362.svg"
+    ],
+    "priorReview": null,
+    "priorId": null,
+    "image": "assets/4da588e7ebcd2e73571b6a4cdd36f0d84f82865b8dc8f3128267544454e104c0.jpg",
+    "ocrHits": [
+      {
+        "text": "cinelove.mc",
+        "confidence": 0.8610347265546973,
+        "angle": 0,
+        "points": [
+          [
+            97.0,
+            187.0
+          ],
+          [
+            151.0,
+            164.0
+          ],
+          [
+            156.0,
+            175.0
+          ],
+          [
+            101.0,
+            198.0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "/legacy/cinelove/restored/4d7f34e7-4127-4dc4-b1ba-067ceaaee47a/e7fa97ed-0af6-4c26-a502-9e679d04cdc7-crop-84_129_493_329.svg",
+    "placements": [
+      {
+        "code": "CL-158",
+        "slug": "thiep-cuoi-158",
+        "cover": false,
+        "node": "U4voZEwhJ8",
+        "surface": "body"
+      }
+    ],
+    "id": 2306,
+    "digest": "b1f03abd97932e56e173d480af91b43aff7921098301916b1a48dc014c21be60",
+    "fileSha256": "a2bf25ab62c3bf46f383c1efa61ce1a59ef2de916488ac0cb2472ed25c68da11",
+    "size": [
+      493,
+      329
+    ],
+    "aliases": [
+      "/legacy/cinelove/restored/4d7f34e7-4127-4dc4-b1ba-067ceaaee47a/e7fa97ed-0af6-4c26-a502-9e679d04cdc7-crop-84_129_493_329.svg"
+    ],
+    "priorReview": null,
+    "priorId": null,
+    "image": "assets/b1f03abd97932e56e173d480af91b43aff7921098301916b1a48dc014c21be60.jpg",
+    "ocrHits": [
+      {
+        "text": "cineloveme",
+        "confidence": 0.8858640313148498,
+        "angle": 0,
+        "points": [
+          [
+            101.0,
+            48.0
+          ],
+          [
+            212.0,
+            2.0
+          ],
+          [
+            219.0,
+            20.0
+          ],
+          [
+            109.0,
+            66.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.m",
+        "confidence": 0.9878316104412079,
+        "angle": 0,
+        "points": [
+          [
+            187.0,
+            182.0
+          ],
+          [
+            284.0,
+            139.0
+          ],
+          [
+            291.0,
+            156.0
+          ],
+          [
+            194.0,
+            198.0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "/legacy/cinelove/inpainted/007f45ce2bdbf46cf03ae2ef-crop-224_199_648_822.svg",
+    "placements": [
+      {
+        "code": "CL-133",
+        "slug": "thiep-cuoi-133",
+        "cover": false,
+        "node": "buB4OBvskQ",
+        "surface": "body"
+      }
+    ],
+    "id": 2478,
+    "digest": "210e750535a26b0d1fb780c169aab6d1ecd00eaab47f44037ab93f09c4af8619",
+    "fileSha256": "6427f9a4f9d90bccde10a9ac35da6e69301ba4ee711552439b69553d073bd9e3",
+    "size": [
+      648,
+      822
+    ],
+    "aliases": [
+      "/legacy/cinelove/inpainted/007f45ce2bdbf46cf03ae2ef-crop-224_199_648_822.svg"
+    ],
+    "priorReview": null,
+    "priorId": null,
+    "image": "assets/210e750535a26b0d1fb780c169aab6d1ecd00eaab47f44037ab93f09c4af8619.jpg",
+    "ocrHits": [
+      {
+        "text": "cineloveme",
+        "confidence": 0.9292825609445572,
+        "angle": -24,
+        "points": [
+          [
+            385.0,
+            492.0
+          ],
+          [
+            548.0,
+            496.0
+          ],
+          [
+            547.0,
+            530.0
+          ],
+          [
+            384.0,
+            526.0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "/legacy/cinelove/restored/57c07c6b-0fc4-482e-bb56-11f1ee00d5d5/dde98c3e-403e-4cb9-9703-08c2371302db.jpg",
+    "placements": [
+      {
+        "code": "CL-153",
+        "slug": "thiep-cuoi-153",
+        "cover": false,
+        "node": "1XLAgvhK8p",
+        "surface": "body"
+      }
+    ],
+    "id": 2733,
+    "digest": "ce4ae0127906641bed92466e30b7c9c01a6b2d4148944252509bb101db86f748",
+    "fileSha256": "f58857baa8318aea7d553d66233a092f24b7912ece404727fd89872b6be17199",
+    "size": [
+      450,
+      675
+    ],
+    "aliases": [
+      "/legacy/cinelove/restored/57c07c6b-0fc4-482e-bb56-11f1ee00d5d5/dde98c3e-403e-4cb9-9703-08c2371302db.jpg"
+    ],
+    "priorReview": null,
+    "priorId": null,
+    "image": "assets/ce4ae0127906641bed92466e30b7c9c01a6b2d4148944252509bb101db86f748.jpg",
+    "ocrHits": [
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9898356307636608,
+        "angle": 0,
+        "points": [
+          [
+            90.0,
+            79.0
+          ],
+          [
+            190.0,
+            37.0
+          ],
+          [
+            199.0,
+            58.0
+          ],
+          [
+            99.0,
+            100.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9904695478352633,
+        "angle": 0,
+        "points": [
+          [
+            253.0,
+            621.0
+          ],
+          [
+            354.0,
+            578.0
+          ],
+          [
+            362.0,
+            596.0
+          ],
+          [
+            260.0,
+            640.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9755515889687971,
+        "angle": -24,
+        "points": [
+          [
+            324.0,
+            113.0
+          ],
+          [
+            433.0,
+            113.0
+          ],
+          [
+            433.0,
+            132.0
+          ],
+          [
+            324.0,
+            132.0
+          ]
+        ]
+      },
+      {
+        "text": "cinelove.me",
+        "confidence": 0.9831050417639993,
+        "angle": -24,
+        "points": [
+          [
+            252.0,
+            670.0
+          ],
+          [
+            364.0,
+            672.0
+          ],
+          [
+            363.0,
+            692.0
+          ],
+          [
+            252.0,
+            690.0
+          ]
+        ]
+      }
+    ]
+  }
+]

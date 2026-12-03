@@ -11,6 +11,13 @@ import { installBespokeEntryCover } from './bespokeEntryCovers.js'
 import { replayOpeningHero } from './heroOpeningMotion.js'
 
 export function prepareCineLovePreviewHtml(html: string, templateSlug: string, source?: SourceTemplate): string {
+  // Galleries and material interactions read media again after the initial HTML
+  // rewrite. Give their serialized source the same reviewed URLs as the canvas.
+  // Clone only the runtime media map; keep the archived source data untouched.
+  if (source) source = {
+    ...source,
+    media: Object.fromEntries(Object.entries(source.media).map(([key, url]) => [key, resolveCleanTemplateImageUrl(url)])),
+  }
   const canvasWidth = typeof source?.canvas.width === 'number' && source.canvas.width > 0 ? source.canvas.width : 500
   const sourceEnvelopeDefaults = Object.fromEntries(
     Object.entries(source?.nodes || {})

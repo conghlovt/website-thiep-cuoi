@@ -26,10 +26,16 @@ for (const [key, item] of Object.entries(manifest)) {
     }
   } else {
     assert.equal(resolveCleanTemplateImageUrl(key), item.url);
+    if (/^\/legacy\/cinelove\/(?:restored|repaired|inpainted|cleaned)\//.test(key)) {
+      const relative = '../../../' + key.replace('/legacy/cinelove/', '');
+      assert.equal(resolveCleanTemplateImageUrl(relative), item.url, relative);
+      assert.ok(rewriteCleanTemplateImageUrls(`<img src="${relative}">`).includes(item.url));
+    }
   }
   checked++;
 }
 assert.equal(resolveCleanTemplateImageUrl('https://example.com/my-wedding.jpg'), 'https://example.com/my-wedding.jpg');
+assert.equal(resolveCleanTemplateImageUrl('../../../restored/unknown-photo.jpg'), '../../../restored/unknown-photo.jpg');
 assert.equal(rewriteCleanTemplateImageUrls('<div>Thank you</div>'), '<div>Thank you</div>');
 const reviews = JSON.parse(fs.readFileSync(path.join(workspace, 'specs/005-template-footer-clean-images/ai-results.json'), 'utf8').replace(/^\uFEFF/, ''));
 const policy = JSON.parse(fs.readFileSync(path.join(workspace, 'THIEP_CUOI_ONL/frontend/src/features/invitation/templateImagePolicy.json'), 'utf8'));
@@ -49,7 +55,7 @@ for (const item of originals) {
   const file = fs.readFileSync(path.join(publicDir, item.url));
   assert.equal(createHash('sha256').update(file).digest('hex'), item.sha256, item.path);
   const resolved = resolveCleanTemplateImageUrl(`https://assets.cinelove.me/${item.path}`, restored);
-  assert.ok(resolved.startsWith('/legacy/cinelove/'), item.path);
+  assert.ok(resolved.startsWith('/legacy/cinelove/') || resolved.startsWith('/images/covers/'), item.path);
   assert.ok(fs.existsSync(path.join(publicDir, resolved)), resolved);
   restoredCount++;
 }

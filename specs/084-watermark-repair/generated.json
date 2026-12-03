@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1537,
+    "path": "C:\\Users\\ChienCong\\.codex\\generated_images\\01a2355b-1479-7081-9b7e-5086872badb1\\exec-5f0302cc-33ab-4ab8-90bc-795e37f062aa.png",
+    "prompt": "Edit this exact wedding photograph only. Remove every diagonal 'cinelove.me' watermark and all residual letter outlines, including over the man's hair, the bride's hair/chest, and the white skirt. Reconstruct only the narrow affected areas with the natural underlying hair, skin, flowers and dress folds. Preserve the exact identities, faces, expressions, gaze, pose, hands, clothing, bouquet, sofa, flowers, lighting, colors and camera framing. No beautification, redesign, extra objects, blur patches or other text. Maintain the exact 4:3 landscape crop of the supplied image; do not zoom, shift, crop or change the arrangement. Return only the repaired photograph.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": 2184,
+    "path": "C:\\Users\\ChienCong\\.codex\\generated_images\\01a2355b-1479-7081-9b7e-5086872badb1\\exec-ad04c676-85bb-4503-b771-b1d56630815c.png",
+    "prompt": "Repair this exact nearly square wedding photograph. Remove ALL diagonal cinelove.me watermark text and ghost outlines: above/on the groom's hair, across the bride's chest and on the lower skirt. Touch only affected pixels as much as possible, restoring believable original hair, skin and fabric. Keep exactly the same couple's facial identities, expressions, poses, hands, suit, dress, sofa, floral background, warm light, tones and original composition. This is a faithful cleanup, not a new photograph. Preserve this full nearly-square image crop with no reframing, zooming, additions, smoothing or new text. Output only the repaired photograph.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": 2306,
+    "path": "C:\\Users\\ChienCong\\.codex\\generated_images\\01a2355b-1479-7081-9b7e-5086872badb1\\exec-b6c09418-e04b-4711-8d08-bece2b0348f3.png",
+    "prompt": "Faithfully retouch this exact landscape wedding photo: remove every diagonal cinelove.me watermark and letter outline, including across the groom's hair, the grey wall, and flowers. Restore only those affected narrow areas. Keep the exact same man and woman, recognizable facial identities, smiling expressions, head angles, hands, white wedding clothes, veil, bouquet, background, light and colors. Preserve the exact wide 3:2 crop, camera position, face sizes and placement. Do not reimagine the scene, beautify, change people, add text or blur patches. Return only the cleaned photo.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": 2478,
+    "path": "C:\\Users\\ChienCong\\.codex\\generated_images\\01a2355b-1479-7081-9b7e-5086872badb1\\exec-532b4d9b-20a9-44be-9277-b160e1086815.png",
+    "prompt": "Perform a precise localized repair on this exact portrait photograph. Remove all cinelove.me watermark letters across the bride's hair and chest, and remove small residual letter fragments/retouch specks on the grey background and white dress. Reconstruct the original hair strands, natural skin and white fabric folds only where the lettering was. Keep this SAME woman's face and identity, expression, hairstyle, pose, hand and body proportions, white dress, grey background, camera crop and soft lighting exactly. No new scene, no face beautification, no reframing or added text. Preserve the supplied 648:822 portrait aspect ratio and complete framing. Output the clean repaired photograph.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": 2733,
+    "path": "C:\\Users\\ChienCong\\.codex\\generated_images\\01a2355b-1479-7081-9b7e-5086872badb1\\exec-dd494721-58db-45e5-9bae-51abd9b56446.png",
+    "prompt": "Make only a tiny localized cleanup to this exact existing wedding photograph. There are residual ghost watermark letters/grey scratch-like marks on the lower right portion of the bride's white skirt/train, and tiny residual artifacts at the former lettering areas near the man's jacket/background. Remove these remaining logo/letter remnants completely, reconstructing the adjacent natural white fabric folds/background without smearing. Preserve the exact original couple's faces, identities, profiles, hairstyle, veil, bouquet, hands, pose, sunlight, color grading, balcony, blue background and all framing. Do not change the people or regenerate the scene. Maintain the entire original 2:3 portrait crop. No text/logos or new details. Output only the repaired photograph.",
+    "tool": "built-in image_gen"
+  }
+]
