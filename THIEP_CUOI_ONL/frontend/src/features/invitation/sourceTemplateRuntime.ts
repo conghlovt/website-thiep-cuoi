@@ -3,6 +3,7 @@ import { resolveCleanTemplateImageUrl } from './templateCleanImages';
 import { applyC42Presentation, installArchivedInteractions } from './archivedTemplateRepairs';
 import { applyTemplateLayoutCorrections } from './templateLayoutCorrections';
 import { installBespokeEntryCover } from './bespokeEntryCovers';
+import { installCollectionEntryCover } from './collectionEntryCovers';
 
 const configurations = new WeakMap<Document, SourceTemplate | null>();
 const initialized = new WeakSet<Document>();
@@ -176,5 +177,7 @@ export function applySourceTemplate(doc: Document): void {
   applyC42Presentation(doc, source.slug);
   applyTemplateLayoutCorrections(doc, source.slug);
   installBespokeEntryCover(doc, source.slug);
+  installCollectionEntryCover(doc, source.slug);
   installArchivedInteractions(doc);
 }
+

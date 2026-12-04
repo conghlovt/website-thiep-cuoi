@@ -1734,6 +1734,13 @@ function enrichNodesWithSemanticBindings(sortedNodes: CineLoveNodeMeta[]): CineL
     }
   }
 
+  // Reuse the editor's semantic field detection for the cover's source names.
+  const entryFields: Record<string, string> = {};
+  for (const [key, binding] of [['bride', 'brideName'], ['groom', 'groomName']] as const) {
+    const node = sortedNodes.find(item => item.fieldBinding === binding && item.defaultText?.trim());
+    if (node?.defaultText) entryFields[key] = node.defaultText;
+  }
+  doc.dispatchEvent(new (doc.defaultView?.CustomEvent || CustomEvent)('cl:entry-cover-data', { detail: entryFields }));
   return sortedNodes;
 }
 
@@ -2598,6 +2605,9 @@ export function applyDesignStateToCanvas(
       ? [sd.ceremonyTime, derivedDate.dotFormat].filter(Boolean).join(' · ')
       : undefined;
     syncBespokeEntryCoverNames(doc, { coupleNames, dateLabel });
+    doc.dispatchEvent(new (doc.defaultView?.CustomEvent || CustomEvent)('cl:entry-cover-data', {
+      detail: { bride: sd.brideName, groom: sd.groomName, date: dateLabel || '' },
+    }));
   }
 
   if (!isEditorMode && settings?.openingEffect === 'direct') {
@@ -2953,3 +2963,4 @@ export function bindCineLoveEditorEvents(
     doc.removeEventListener('dblclick', handleDoubleClick, true);
   };
 }
+

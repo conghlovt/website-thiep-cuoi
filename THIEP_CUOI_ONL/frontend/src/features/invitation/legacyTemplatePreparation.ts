@@ -7,6 +7,7 @@ import type { SourceTemplate } from './sourceTemplateTypes.js'
 import { applyC42Presentation, installArchivedInteractions } from './archivedTemplateRepairs.js'
 import { applyTemplateLayoutCorrections } from './templateLayoutCorrections.js'
 import { installBespokeEntryCover } from './bespokeEntryCovers.js'
+import { installCollectionEntryCover } from './collectionEntryCovers.js'
 import { replayOpeningHero } from './heroOpeningMotion.js'
 
 export function prepareCineLovePreviewHtml(html: string, templateSlug: string, source?: SourceTemplate): string {
@@ -473,6 +474,10 @@ export function prepareCineLovePreviewHtml(html: string, templateSlug: string, s
       setTimeout(startAutoScroll, 1100);
     }
 
+    document.addEventListener('cl:cover-open', function() {
+      if (document.querySelector('[data-cl-collection-cover]')) playAudioSafe();
+    });
+
     if (openingEls.length > 0 || inlineEnvelopes.length > 0) {
       openingEls.forEach(function(el) {
         el.style.cursor = 'pointer';
@@ -542,6 +547,7 @@ export function prepareCineLovePreviewHtml(html: string, templateSlug: string, s
 })();
 </script>`
 
-  const repairs = `<script>(${installArchivedInteractions.toString()})(document);(${applyC42Presentation.toString()})(document,${JSON.stringify(templateSlug)});(${applyTemplateLayoutCorrections.toString()})(document,${JSON.stringify(templateSlug)});(${installBespokeEntryCover.toString()})(document,${JSON.stringify(templateSlug)});(function(){var replay=${replayOpeningHero.toString()};function run(){if(!document.querySelector('[data-cl-animation-bound]'))replay(document);}document.addEventListener('cl:cover-open',run);if(!document.querySelector('.slr-root,.photobooth-opening,.opening-envelope-splash,.envelope-container,.animated-envelope-component,.card-opening-container,.canvas-sliding-door,.ip-opening-container,.animated-image-overlay,[data-cl-entry-cover]')){document.addEventListener('pointerdown',run,{once:true});function key(event){if(event.key==='Enter'||event.key===' '){run();document.removeEventListener('keydown',key);}}document.addEventListener('keydown',key);}})();</script>`
+  const repairs = `<script>(${installArchivedInteractions.toString()})(document);(${applyC42Presentation.toString()})(document,${JSON.stringify(templateSlug)});(${applyTemplateLayoutCorrections.toString()})(document,${JSON.stringify(templateSlug)});(${installBespokeEntryCover.toString()})(document,${JSON.stringify(templateSlug)});(${installCollectionEntryCover.toString()})(document,${JSON.stringify(templateSlug)});(function(){var replay=${replayOpeningHero.toString()};function run(){if(!document.querySelector('[data-cl-animation-bound]'))replay(document);}document.addEventListener('cl:cover-open',run);if(!document.querySelector('.slr-root,.photobooth-opening,.opening-envelope-splash,.envelope-container,.animated-envelope-component,.card-opening-container,.canvas-sliding-door,.ip-opening-container,.animated-image-overlay,[data-cl-entry-cover]')){document.addEventListener('pointerdown',run,{once:true});function key(event){if(event.key==='Enter'||event.key===' '){run();document.removeEventListener('keydown',key);}}document.addEventListener('keydown',key);}})();</script>`
   return html.replace('</body>', `${fontStyles}${sourceImageData}${enhancer}${repairs}</body>`)
 }
+

@@ -713,7 +713,7 @@ export function bindOpeningAndAutoScroll(
 
   let hasTriggered = false;
   const sourceSlug = getSourceTemplate(doc)?.slug || '';
-  const deliberateCover = Boolean(doc.querySelector('.envelope-container')) || sourceSlug === 'thiep-cuoi-42' || sourceSlug === 'thiep-cuoi-44';
+  const deliberateCover = !doc.querySelector('[data-cl-collection-cover]') && (Boolean(doc.querySelector('.envelope-container')) || sourceSlug === 'thiep-cuoi-42' || sourceSlug === 'thiep-cuoi-44');
   const fireOpen = () => {
     if (deliberateCover && doc.documentElement.dataset.clCoverOpen === 'true') return;
     if (hasTriggered && doc.documentElement.dataset.clCoverOpen !== 'false') return;
@@ -1395,3 +1395,4 @@ export function setupTemplateObserver(iframe: HTMLIFrameElement, ..._args: any[]
 export function syncTemplateDom(..._args: any[]) {}
 export function enableInlineEditing(..._args: any[]) {}
 export function setDocumentText(..._args: any[]) {}
+
