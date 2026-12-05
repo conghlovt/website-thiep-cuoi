@@ -4,6 +4,7 @@ import { resolveCleanTemplateImageUrl } from './templateCleanImages';
 import { applyC42Presentation, installArchivedInteractions } from './archivedTemplateRepairs';
 import { applyTemplateLayoutCorrections } from './templateLayoutCorrections';
 import { installBespokeEntryCover } from './bespokeEntryCovers';
+import { hasCollectionEntryCover, installCollectionEntryCover } from './collectionEntryCovers';
 
 const configurations = new WeakMap<Document, SourceTemplate | null>();
 const initialized = new WeakSet<Document>();
@@ -177,7 +178,8 @@ export function applySourceTemplate(doc: Document): void {
   applyC42Presentation(doc, source.slug);
   applyTemplateLayoutCorrections(doc, source.slug);
   const v5 = getWeddingCoverV5(source.slug);
-  if (v5) installWeddingCoverV5(doc, v5);
+  if (hasCollectionEntryCover(source.slug)) installCollectionEntryCover(doc, source.slug, v5);
+  else if (v5) installWeddingCoverV5(doc, v5);
   else installBespokeEntryCover(doc, source.slug);
   installArchivedInteractions(doc);
 }

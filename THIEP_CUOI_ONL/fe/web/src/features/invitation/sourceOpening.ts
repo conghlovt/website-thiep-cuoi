@@ -137,10 +137,16 @@ export function setSourceOpening(doc: Document, open: boolean): void {
   const curtainDuration = win.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0
     : openingType === 'curtain' ? Math.min(duration, 1.15) : duration;
   const fadeDuration = open ? Math.min(curtainDuration, 0.9) : curtainDuration;
-  const selector = openingType ? OPENING_LAYERS[openingType] || OVERLAYS
+  const collectionCover = doc.querySelector('[data-cl-collection-cover]');
+  const selector = collectionCover ? '[data-cl-entry-cover]' : openingType ? OPENING_LAYERS[openingType] || OVERLAYS
     : doc.querySelector('[data-cl-entry-cover]') ? '[data-cl-entry-cover]' : source ? '' : OVERLAYS;
   const overlays = selector ? Array.from(doc.querySelectorAll<HTMLElement>(selector)) : [];
   overlays.forEach(overlay => {
+    // Collection covers own display, spring and completion, including repeated state updates.
+    if (overlay.hasAttribute('data-cl-collection-cover')) {
+      overlay.dataset.clCoverOpen = String(open);
+      return;
+    }
     overlay.classList.remove('cinelove-opening-dismissed');
     overlay.style.removeProperty('display');
     if (overlay.hasAttribute('data-cl-entry-cover')) {
@@ -201,7 +207,7 @@ export function setSourceOpening(doc: Document, open: boolean): void {
           : fadeDuration * 1000;
     const timer = win.setTimeout(() => {
       overlays.forEach(overlay => {
-        if (overlay.dataset.clCoverOpen === 'true') overlay.style.display = 'none';
+        if (!overlay.hasAttribute('data-cl-collection-cover') && overlay.dataset.clCoverOpen === 'true') overlay.style.display = 'none';
       });
       modalBackdrops.forEach(backdrop => {
         if (backdrop.dataset.clCoverOpen === 'true') {
@@ -265,3 +271,4 @@ export function setSourceOpening(doc: Document, open: boolean): void {
   const EventCtor = doc.defaultView?.CustomEvent || CustomEvent;
   doc.dispatchEvent(new EventCtor(open ? 'cl:cover-open' : 'cl:cover-close'));
 }
+

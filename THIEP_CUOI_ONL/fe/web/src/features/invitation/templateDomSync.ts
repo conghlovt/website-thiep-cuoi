@@ -664,9 +664,13 @@ export function bindOpeningAndAutoScroll(
   onOpenAndScroll: () => void
 ): () => void {
   if (!doc) return () => {};
-  if (doc.querySelector('[data-v5-cover]')) {
-    doc.addEventListener('cl:cover-open', onOpenAndScroll);
-    return () => doc.removeEventListener('cl:cover-open', onOpenAndScroll);
+  if (doc.querySelector('[data-v5-cover],[data-cl-collection-cover]')) {
+    const completed = () => {
+      const collection = doc.querySelector<HTMLElement>('[data-cl-collection-cover]');
+      if (!collection || collection.dataset.clCollectionOpened === 'true') onOpenAndScroll();
+    };
+    doc.addEventListener('cl:cover-open', completed);
+    return () => doc.removeEventListener('cl:cover-open', completed);
   }
   const triggerSelectors = [
     CINELOVE_OPENING_TRIGGERS,
@@ -682,7 +686,7 @@ export function bindOpeningAndAutoScroll(
 
   let hasTriggered = false;
   const sourceSlug = getSourceTemplate(doc)?.slug || '';
-  const deliberateCover = Boolean(doc.querySelector('.envelope-container')) || sourceSlug === 'thiep-cuoi-42' || sourceSlug === 'thiep-cuoi-44';
+  const deliberateCover = !doc.querySelector('[data-cl-collection-cover]') && (Boolean(doc.querySelector('.envelope-container')) || sourceSlug === 'thiep-cuoi-42' || sourceSlug === 'thiep-cuoi-44');
   const fireOpen = () => {
     if (deliberateCover && doc.documentElement.dataset.clCoverOpen === 'true') return;
     if (hasTriggered && doc.documentElement.dataset.clCoverOpen !== 'false') return;
@@ -1364,3 +1368,4 @@ export function setupTemplateObserver(iframe: HTMLIFrameElement, ..._args: any[]
 export function syncTemplateDom(..._args: any[]) {}
 export function enableInlineEditing(..._args: any[]) {}
 export function setDocumentText(..._args: any[]) {}
+

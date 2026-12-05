@@ -8,6 +8,7 @@ import type { SourceTemplate } from './sourceTemplateTypes.js'
 import { applyC42Presentation, installArchivedInteractions } from './archivedTemplateRepairs.js'
 import { applyTemplateLayoutCorrections } from './templateLayoutCorrections.js'
 import { installBespokeEntryCover } from './bespokeEntryCovers.js'
+import { hasCollectionEntryCover, installCollectionEntryCover } from './collectionEntryCovers.js'
 import { replayOpeningHero } from './heroOpeningMotion.js'
 
 export function prepareCineLovePreviewHtml(html: string, templateSlug: string, source?: SourceTemplate): string {
@@ -432,13 +433,17 @@ export function prepareCineLovePreviewHtml(html: string, templateSlug: string, s
     var openingEls = [];
     openingSelectors.forEach(function(sel) {
       var found = document.querySelectorAll(sel);
-      Array.prototype.forEach.call(found, function(el) { openingEls.push(el); });
+      Array.prototype.forEach.call(found, function(el) { if(!el.hasAttribute('data-cl-collection-cover'))openingEls.push(el); });
     });
 
     // Phong bì nằm bên trong #root-page-container (.animated-envelope-component / .envelope-container)
     var inlineEnvelopes = Array.prototype.slice.call(document.querySelectorAll('.animated-envelope-component, .envelope-container'));
 
+    document.addEventListener('cl:entry-cover-activate', function() {playAudioSafe();});
+
     function unlockScrollAndOpen() {
+      var collection = document.querySelector('[data-cl-collection-cover]');
+      if (collection) {document.dispatchEvent(new CustomEvent('cl:cover-open'));return;}
       var cover = document.querySelector('[data-v5-cover]');
       if (cover) {cover.dispatchEvent(new CustomEvent('v5:open'));return;}
       if (document.documentElement.hasAttribute('data-cl-shared-opening')) return;
@@ -568,8 +573,10 @@ export function prepareCineLovePreviewHtml(html: string, templateSlug: string, s
 })();
 </script>`
 
-  const v5 = getWeddingCoverV5(templateSlug)
-  const coverScript = v5 ? `<script>(${installWeddingCoverV5.toString()})(document,${JSON.stringify(v5)});</script>` : ''
-  const repairs = `<script>(${installArchivedInteractions.toString()})(document);(${applyC42Presentation.toString()})(document,${JSON.stringify(templateSlug)});(${applyTemplateLayoutCorrections.toString()})(document,${JSON.stringify(templateSlug)});${v5 ? '' : `(${installBespokeEntryCover.toString()})(document,${JSON.stringify(templateSlug)});`}(function(){var replay=${replayOpeningHero.toString()};function run(){if(!document.querySelector('[data-cl-animation-bound]'))replay(document);}document.addEventListener('cl:cover-open',run);if(!document.querySelector('.slr-root,.photobooth-opening,.opening-envelope-splash,.envelope-container,.animated-envelope-component,.card-opening-container,.canvas-sliding-door,.ip-opening-container,.animated-image-overlay,[data-cl-entry-cover]')){document.addEventListener('pointerdown',run,{once:true});function key(event){if(event.key==='Enter'||event.key===' '){run();document.removeEventListener('keydown',key);}}document.addEventListener('keydown',key);}})();</script>`
+  const profile = getWeddingCoverV5(templateSlug)
+  const collection = hasCollectionEntryCover(templateSlug)
+  const v5 = collection ? undefined : profile
+  const coverScript = collection ? `<script>(${installCollectionEntryCover.toString()})(document,${JSON.stringify(templateSlug)},${JSON.stringify(profile)});</script>` : v5 ? `<script>(${installWeddingCoverV5.toString()})(document,${JSON.stringify(v5)});</script>` : ''
+  const repairs = `<script>(${installArchivedInteractions.toString()})(document);(${applyC42Presentation.toString()})(document,${JSON.stringify(templateSlug)});(${applyTemplateLayoutCorrections.toString()})(document,${JSON.stringify(templateSlug)});${v5 ? '' : `(${installBespokeEntryCover.toString()})(document,${JSON.stringify(templateSlug)});`}(function(){var replay=${replayOpeningHero.toString()};var collectionActivated=false;function run(){if(!document.querySelector('[data-cl-animation-bound]'))replay(document);}document.addEventListener('cl:entry-cover-activate',function(){collectionActivated=true;run();});document.addEventListener('cl:cover-open',function(){if(!collectionActivated)run();});document.addEventListener('cl:cover-close',function(){collectionActivated=false;});if(!document.querySelector('.slr-root,.photobooth-opening,.opening-envelope-splash,.envelope-container,.animated-envelope-component,.card-opening-container,.canvas-sliding-door,.ip-opening-container,.animated-image-overlay,[data-cl-entry-cover]')){document.addEventListener('pointerdown',run,{once:true});function key(event){if(event.key==='Enter'||event.key===' '){run();document.removeEventListener('keydown',key);}}document.addEventListener('keydown',key);}})();</script>`
   return html.replace('</body>', `${fontStyles}${sourceImageData}${coverScript}${enhancer}${repairs}</body>`)
 }

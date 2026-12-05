@@ -2890,10 +2890,10 @@
     "semantic_hash": "f0af2c4988f9962e27ea9c36ef9565e7"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveCanvasBridge.ts": {
-    "mtime": 1795878623.28733,
-    "seen": 1796444655.366726,
-    "ast_hash": "e155be972aa3caaea094a1fe249d1401",
-    "semantic_hash": "e155be972aa3caaea094a1fe249d1401"
+    "mtime": 1796449979.2347722,
+    "seen": 1796450454.5987666,
+    "ast_hash": "bb7d9dba1e3487d36f1ad65e4701d612",
+    "semantic_hash": "bb7d9dba1e3487d36f1ad65e4701d612"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveSaveSupport.ts": {
     "mtime": 1796395514.8449936,
@@ -3087,10 +3087,10 @@
     "ast_empty": true
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/legacyTemplatePreparation.ts": {
-    "mtime": 1796226213.4623303,
-    "seen": 1796444655.3707323,
-    "ast_hash": "aa94bde1f997350723be6f528685f377",
-    "semantic_hash": "aa94bde1f997350723be6f528685f377"
+    "mtime": 1796450091.4293625,
+    "seen": 1796450454.6038694,
+    "ast_hash": "e744b7de8f02d8a9d9c6b88835f060c0",
+    "semantic_hash": "e744b7de8f02d8a9d9c6b88835f060c0"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/portraitEntryProfiles.json": {
     "mtime": 1796199401.2156465,
@@ -3127,16 +3127,16 @@
     "ast_empty": true
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/sourceOpening.ts": {
-    "mtime": 1796014163.735339,
-    "seen": 1796444655.3707323,
-    "ast_hash": "a1bd6b073063314ffca293c2f285200d",
-    "semantic_hash": "a1bd6b073063314ffca293c2f285200d"
+    "mtime": 1796450836.5191061,
+    "seen": 1796450878.4491863,
+    "ast_hash": "8d5dd16f66e6b39eeed6bba0b13dc8e7",
+    "semantic_hash": "8d5dd16f66e6b39eeed6bba0b13dc8e7"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/sourceTemplateRuntime.ts": {
-    "mtime": 1795878623.2823253,
-    "seen": 1796444655.3707323,
-    "ast_hash": "e1ea8ef43a1b53b0960c59c8f0e91f15",
-    "semantic_hash": "e1ea8ef43a1b53b0960c59c8f0e91f15"
+    "mtime": 1796449979.2322476,
+    "seen": 1796450454.6049044,
+    "ast_hash": "cdc39b14ae54c7af32751a42ac2d3f4c",
+    "semantic_hash": "cdc39b14ae54c7af32751a42ac2d3f4c"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/sourceTemplateTypes.ts": {
     "mtime": 1794799196.9550674,
@@ -3151,10 +3151,10 @@
     "semantic_hash": "5be6b21ffc7f9f5ac3696caadd99438a"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateDomSync.ts": {
-    "mtime": 1795878850.2696896,
-    "seen": 1796444655.3717322,
-    "ast_hash": "d309d8ff9edfc1a97a61a6a2921c1337",
-    "semantic_hash": "d309d8ff9edfc1a97a61a6a2921c1337"
+    "mtime": 1796449979.2327528,
+    "seen": 1796450454.6049044,
+    "ast_hash": "b572008d6d75ee2bd671a96f1cc8535f",
+    "semantic_hash": "b572008d6d75ee2bd671a96f1cc8535f"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateEnvelopeDefaults.ts": {
     "mtime": 1794488921.2744792,
@@ -3868,5 +3868,23 @@
     "seen": 1796446433.9033298,
     "ast_hash": "c70a5af5fa583c0a8516d11ddd801816",
     "semantic_hash": "c70a5af5fa583c0a8516d11ddd801816"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/invitation/collectionEntryCovers.ts": {
+    "mtime": 1796450487.2788503,
+    "seen": 1796450751.764462,
+    "ast_hash": "cfb99a8cc24986f810c400a086fce5e8",
+    "semantic_hash": "cfb99a8cc24986f810c400a086fce5e8"
+  },
+  "THIEP_CUOI_ONL/tests/layout-qa/verify-collection-entry-covers.mjs": {
+    "mtime": 1796450198.001436,
+    "seen": 1796450454.6255562,
+    "ast_hash": "3eca041b92fe418ada9c8cb47b15ea52",
+    "semantic_hash": "3eca041b92fe418ada9c8cb47b15ea52"
+  },
+  "THIEP_CUOI_ONL/tests/layout-qa/verify-collection-entry-opening.cjs": {
+    "mtime": 1796450836.52077,
+    "seen": 1796450878.4709356,
+    "ast_hash": "3797ac0b0d531271dde4ce5f8b1e0f07",
+    "semantic_hash": "3797ac0b0d531271dde4ce5f8b1e0f07"
   }
 }

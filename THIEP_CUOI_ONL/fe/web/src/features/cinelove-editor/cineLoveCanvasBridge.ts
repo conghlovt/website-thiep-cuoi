@@ -1578,7 +1578,15 @@ export function scanCineLoveNodes(doc: Document): CineLoveNodeMeta[] {
   }
 
   const sorted = nodes.sort((a, b) => a.top - b.top || a.left - b.left);
-  return enrichNodesWithSemanticBindings(sorted);
+  const enriched = enrichNodesWithSemanticBindings(sorted);
+  // Reuse the editor's semantic field detection for the cover's source names.
+  const entryFields: Record<string, string> = {};
+  for (const [key, binding] of [['bride', 'brideName'], ['groom', 'groomName']] as const) {
+    const node = enriched.find(item => item.fieldBinding === binding && item.defaultText?.trim());
+    if (node?.defaultText) entryFields[key] = node.defaultText;
+  }
+  doc.dispatchEvent(new (doc.defaultView?.CustomEvent || CustomEvent)('cl:entry-cover-data', { detail: entryFields }));
+  return enriched;
 }
 
 /**
@@ -2600,6 +2608,9 @@ export function applyDesignStateToCanvas(
       ? [sd.ceremonyTime, derivedDate.dotFormat].filter(Boolean).join(' · ')
       : undefined;
     syncBespokeEntryCoverNames(doc, { coupleNames, dateLabel });
+    doc.dispatchEvent(new (doc.defaultView?.CustomEvent || CustomEvent)('cl:entry-cover-data', {
+      detail: { bride: sd.brideName, groom: sd.groomName, date: dateLabel || '' },
+    }));
   }
 
   const v5 = doc.querySelector('[data-v5-cover]');
@@ -2968,3 +2979,4 @@ export function bindCineLoveEditorEvents(
     doc.removeEventListener('dblclick', handleDoubleClick, true);
   };
 }
+
