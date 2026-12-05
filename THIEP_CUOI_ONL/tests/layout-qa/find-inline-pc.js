@@ -1,5 +1,5 @@
 const fs = require('fs');
-const html = fs.readFileSync('d:/developer/Website/THIEP_CUOI_ONL/frontend/public/legacy/cinelove/cinelove.me/template/thiep-cuoi-42/preview.html', 'utf8');
+const html = fs.readFileSync('d:/developer/Website/THIEP_CUOI_ONL/fe/web/public/legacy/cinelove/cinelove.me/template/thiep-cuoi-42/preview.html', 'utf8');
 
 const matches = html.match(/<div[^>]*class="[^"]*pc-content[^"]*"[^>]*>/g);
 console.log('pc-content match:', matches);

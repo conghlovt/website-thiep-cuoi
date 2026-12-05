@@ -138,7 +138,7 @@ async function main() {
     await send('Page.navigate', { url: baseUrl + '/preview/thiep-cuoi-42?play=true' });
     await pause(600); await ready();
     assert.equal(await evaluate(`fd.documentElement.dataset.clCoverOpen`), 'true', 'Explicit autoplay still opens');
-    const publicDir = path.resolve(__dirname, '../../frontend/public');
+    const publicDir = path.resolve(__dirname, '../../fe/web/public');
     const originals = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../../../specs/010-c42-seven-repairs/original-image-verification.json'), 'utf8'));
     for (const image of originals) {
       assert.equal(createHash('sha256').update(fs.readFileSync(path.join(publicDir, image.url))).digest('hex'), image.sha256);

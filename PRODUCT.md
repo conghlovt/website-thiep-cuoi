@@ -8,7 +8,7 @@ web
 
 ## Stack
 
-delegated: React 19 + TypeScript + Vite 8 + Tailwind CSS v4 + React Router v7 + Lucide React in standalone `THIEP_CUOI_ONL/frontend-admin` (port 5174), matching the sibling `THIEP_CUOI_ONL/frontend` toolchain.
+delegated: React 19 + TypeScript + Vite 8 + Tailwind CSS v4 + React Router v7 + Lucide React in standalone `THIEP_CUOI_ONL/fe/admin` (port 5184), matching the sibling `THIEP_CUOI_ONL/fe/web` toolchain.
 
 ## Users
 
@@ -31,7 +31,7 @@ Khác với các bảng điều khiển quản trị chung chung, hệ thống t
 ## Capabilities and Constraints
 
 - Bao phủ đúng 8 nhóm chức năng và 19 đường dẫn con theo sitemap (`/admin`, `/admin/templates*`, `/admin/invitations*`, `/admin/orders*`, `/admin/customers*`, `/admin/plans*`, `/admin/finance*`, `/admin/settings/*`).
-- Tách biệt hoàn toàn khỏi `THIEP_CUOI_ONL/frontend` (port 5173) và `THIEP_CUOI_ONL/backend`; không sửa đổi các tệp nguồn hiện có ngoài thư mục mới `THIEP_CUOI_ONL/frontend-admin`.
+- Tách biệt hoàn toàn khỏi `THIEP_CUOI_ONL/fe/web` (port 5183) và `THIEP_CUOI_ONL/be`; không sửa đổi các tệp nguồn hiện có ngoài thư mục `THIEP_CUOI_ONL/fe/admin` khi chỉ làm giao diện quản trị.
 - Tài nguyên xem trước mẫu thiệp phải tự chủ hoàn toàn (không phụ thuộc thư mục `public/legacy` vốn không tồn tại trong worktree này).
 
 ## Brand Commitments
@@ -41,7 +41,7 @@ Khác với các bảng điều khiển quản trị chung chung, hệ thống t
 
 ## Evidence on Hand
 
-- Các loại mẫu thiệp, phân loại gói (`FREE`, `BASIC`, `PREMIUM`), danh sách 8 hiệu ứng mở bìa (`NONE`, `ENVELOPE`, `PHOTO_FRAME`, `SLIDING_DOOR`, `CURTAIN`, `IPHONE_SCREEN`, `MOTION_INTRO`, `PHOTOBOOTH`), quy trình VietQR và cấu trúc domain được đối chiếu từ `THIEP_CUOI_ONL/frontend/src/types/domain.ts` và `orderService.ts`.
+- Các loại mẫu thiệp, phân loại gói (`FREE`, `BASIC`, `PREMIUM`), danh sách 8 hiệu ứng mở bìa (`NONE`, `ENVELOPE`, `PHOTO_FRAME`, `SLIDING_DOOR`, `CURTAIN`, `IPHONE_SCREEN`, `MOTION_INTRO`, `PHOTOBOOTH`), quy trình VietQR và cấu trúc domain được đối chiếu từ `THIEP_CUOI_ONL/fe/web/src/types/domain.ts` và `orderService.ts`.
 - Số liệu giao dịch, doanh thu tháng, chi phí vận hành và nguồn vốn là dữ liệu minh họa tổng hợp phục vụ vận hành thử nghiệm FE-only (được gắn nhãn rõ và có nút khôi phục dữ liệu mẫu).
 
 ## Product Principles

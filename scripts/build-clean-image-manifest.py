@@ -1,5 +1,6 @@
 """Publish reviewed image_gen results; only metadata/SVG framing, no raster editing."""
 from pathlib import Path
+from workspace_paths import resolve_recorded_path
 from urllib.parse import urlsplit, parse_qs
 import base64
 import hashlib
@@ -9,7 +10,7 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 FEATURE = ROOT / 'specs/005-template-footer-clean-images'
-PUBLIC = ROOT / 'THIEP_CUOI_ONL/frontend/public'
+PUBLIC = ROOT / 'THIEP_CUOI_ONL/fe/web/public'
 
 
 def index_crop_references(references):
@@ -21,7 +22,7 @@ def index_crop_references(references):
 
 
 def publish_catalog_images(manifest):
-    registry = ROOT / 'THIEP_CUOI_ONL/frontend/src/services'
+    registry = ROOT / 'THIEP_CUOI_ONL/fe/web/src/services'
     catalog = json.loads((registry / 'fullTemplateCatalog.json').read_text(encoding='utf-8'))
     images = {}
     for template in catalog:
@@ -228,7 +229,7 @@ def apply_reviewed_photo_repairs(manifest, restored, policy):
 
 
 def main():
-    policy_path = ROOT / 'THIEP_CUOI_ONL/frontend/src/features/invitation/templateImagePolicy.json'
+    policy_path = ROOT / 'THIEP_CUOI_ONL/fe/web/src/features/invitation/templateImagePolicy.json'
     if policy_path.is_file() and json.loads(policy_path.read_text(encoding='utf-8')).get('mode') == 'originals':
         import importlib.util
         spec = importlib.util.spec_from_file_location('original_images', ROOT / 'scripts/restore-original-image-manifest.py')
@@ -251,7 +252,7 @@ def main():
     for item in results:
         if not item.get('review', '').startswith('visually'):
             continue
-        source = ROOT / item['source']
+        source = resolve_recorded_path(item['source'])
         if not source.is_file():
             continue
         assert hashlib.sha256(source.read_bytes()).hexdigest() == item['sourceSha256'], source
@@ -338,13 +339,13 @@ def main():
             restored[recovery['sourceKey']] = value
             if replacement and replacement in manifest:
                 manifest[recovery['sourceKey']] = manifest[replacement]
-    restored_output = ROOT / 'THIEP_CUOI_ONL/frontend/src/features/invitation/restoredTemplateAssets.json'
+    restored_output = ROOT / 'THIEP_CUOI_ONL/fe/web/src/features/invitation/restoredTemplateAssets.json'
     policy = json.loads(policy_path.read_text(encoding='utf-8')) if policy_path.is_file() else {}
     apply_original_source_repairs(manifest, restored, policy)
     apply_reviewed_photo_repairs(manifest, restored, policy)
     restored_output.write_text(json.dumps(restored, indent=2) + '\n', encoding='utf-8')
     (FEATURE / 'local-publication.json').write_text(json.dumps(published, indent=2) + '\n', encoding='utf-8')
-    output = ROOT / 'THIEP_CUOI_ONL/frontend/src/features/invitation/cleanedTemplateAssets.json'
+    output = ROOT / 'THIEP_CUOI_ONL/fe/web/src/features/invitation/cleanedTemplateAssets.json'
     output.write_text(json.dumps(manifest, indent=2) + '\n', encoding='utf-8')
     publish_catalog_images({**restored, **manifest})
     print(f'Published {len(manifest)} reviewed image mappings ({len(published)} local AI outputs), {len(restored)} restored/recovered sources, {sum(len(x["crops"]) for x in manifest.values())} cleaned crop views')

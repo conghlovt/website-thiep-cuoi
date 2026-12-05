@@ -7,7 +7,7 @@ import json
 
 ROOT = Path(__file__).resolve().parents[1]
 FEATURE = ROOT / 'specs/005-template-footer-clean-images'
-PUBLIC = ROOT / 'THIEP_CUOI_ONL/frontend/public'
+PUBLIC = ROOT / 'THIEP_CUOI_ONL/fe/web/public'
 
 
 def main():

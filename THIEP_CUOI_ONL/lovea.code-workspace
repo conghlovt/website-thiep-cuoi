@@ -1,0 +1,23 @@
+{
+  "folders": [
+    { "name": "Web FE", "path": "fe/web" },
+    { "name": "Admin FE", "path": "fe/admin" },
+    { "name": "Backend", "path": "be" },
+    { "name": "Shared QA", "path": "tests" },
+    { "name": "Application tools", "path": "scripts" },
+    { "name": "Architecture & review", "path": "docs" }
+  ],
+  "settings": {
+    "search.exclude": {
+      "**/node_modules": true,
+      "**/dist": true,
+      "**/target": true,
+      "**/public/legacy": true
+    },
+    "files.watcherExclude": {
+      "**/node_modules/**": true,
+      "**/dist/**": true,
+      "**/target/**": true
+    }
+  }
+}

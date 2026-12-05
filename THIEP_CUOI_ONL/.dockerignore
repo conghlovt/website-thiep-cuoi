@@ -3,7 +3,7 @@
 **/target
 **/.git
 data_pg5433
-backend/uploads
+be/uploads
 tests/artifacts
 *.zip
 *.log

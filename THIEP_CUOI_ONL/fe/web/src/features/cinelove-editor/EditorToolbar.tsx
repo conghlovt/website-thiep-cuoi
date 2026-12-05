@@ -1,0 +1,39 @@
+import { useId, type ReactNode, type RefObject } from 'react';
+import { Link } from 'react-router-dom';
+import { ArrowLeft, Eye, Layers, MoreHorizontal, Moon, Play, Save, Share2, Sliders, Sun, Undo2, Heart } from 'lucide-react';
+
+interface EditorToolbarProps {
+  toolbarRef: RefObject<HTMLElement | null>;
+  title: string; onTitleChange: (value: string) => void;
+  customizedCount: number;
+  status: ReactNode; error: boolean; saving: boolean;
+  compact: boolean; activePanel: 'library' | 'inspector' | null;
+  onPanel: (panel: 'library' | 'inspector') => void;
+  onPreview: () => void; onDemo: () => void; onSave: () => void; onPublish: () => void;
+  onUndo: () => void; canUndo: boolean;
+  theme: 'warm' | 'light' | 'dark'; onTheme: (theme: 'warm' | 'light' | 'dark') => void;
+}
+
+export function EditorToolbar({ toolbarRef, ...p }: EditorToolbarProps) {
+  const options = useId();
+  return <header ref={toolbarRef} className="editor-toolbar">
+    <div className="editor-toolbar-identity">
+      <Link to="/pages" className="editor-icon-button" aria-label="Quản lý thiệp của tôi" title="Thiệp của tôi"><ArrowLeft size={19} aria-hidden="true" /></Link>
+      <label className="editor-title-field"><span>Tên thiệp</span><input value={p.title} onChange={e => p.onTitleChange(e.target.value)} placeholder="Đặt tên thiệp" /></label>
+      <span className="editor-customized-count">{p.customizedCount} mục đã chỉnh</span>
+      <button type="button" className="editor-icon-button" popoverTarget={options} aria-label="Tùy chọn trình chỉnh sửa" title="Tùy chọn"><MoreHorizontal size={22} aria-hidden="true" /></button>
+    </div>
+    <div className="editor-toolbar-actions" aria-label="Thao tác với thiệp">
+      {p.compact && <><button type="button" aria-expanded={p.activePanel === 'library'} aria-controls="editor-library-panel" onClick={() => p.onPanel('library')}><Layers size={18} aria-hidden="true" /><span>Nội dung</span></button><button type="button" aria-expanded={p.activePanel === 'inspector'} aria-controls="editor-inspector-panel" onClick={() => p.onPanel('inspector')}><Sliders size={18} aria-hidden="true" /><span>Thuộc tính</span></button></>}
+      <button type="button" onClick={p.onPreview}><Eye size={18} aria-hidden="true" /><span>Xem trước</span></button>
+      <button type="button" onClick={p.onSave} disabled={p.saving}><Save size={18} aria-hidden="true" /><span>{p.saving ? 'Đang lưu' : 'Lưu nháp'}</span></button>
+      <button type="button" className="editor-primary-action" onClick={p.onPublish} disabled={p.saving}><Share2 size={18} aria-hidden="true" /><span>Xuất bản</span></button>
+    </div>
+    <div className="editor-toolbar-status" role={p.error ? 'alert' : 'status'} aria-live={p.error ? 'assertive' : 'polite'} aria-atomic="true">{p.status}</div>
+    <div id={options} popover="auto" className="editor-options-popover" aria-label="Tùy chọn vùng làm việc">
+      <button type="button" onClick={p.onUndo} disabled={!p.canUndo}><Undo2 size={18} aria-hidden="true" />Hoàn tác bước vừa sửa</button>
+      <button type="button" onClick={p.onDemo}><Play size={18} aria-hidden="true" />Chạy hiệu ứng thiệp</button>
+      <fieldset><legend>Nền vùng làm việc</legend><div className="editor-theme-options">{([{ id: 'warm', label: 'Ấm', icon: Heart }, { id: 'light', label: 'Sáng', icon: Sun }, { id: 'dark', label: 'Tối', icon: Moon }] as const).map(({ id, label, icon: Icon }) => <button type="button" key={id} aria-pressed={p.theme === id} onClick={() => p.onTheme(id)}><Icon size={17} aria-hidden="true" />{label}</button>)}</div></fieldset>
+    </div>
+  </header>;
+}

@@ -3,12 +3,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
-import { resolveCleanTemplateImageUrl, rewriteCleanTemplateImageUrls } from '../../frontend/src/features/invitation/templateCleanImages.ts';
+import { resolveRecordedPath } from '../../scripts/workspace-paths.cjs';
+import { resolveCleanTemplateImageUrl, rewriteCleanTemplateImageUrls } from '../../fe/web/src/features/invitation/templateCleanImages.ts';
 
 const workspace = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
-const publicDir = path.join(workspace, 'THIEP_CUOI_ONL/frontend/public');
-const manifest = JSON.parse(fs.readFileSync(path.join(workspace, 'THIEP_CUOI_ONL/frontend/src/features/invitation/cleanedTemplateAssets.json'), 'utf8'));
-const restored = JSON.parse(fs.readFileSync(path.join(workspace, 'THIEP_CUOI_ONL/frontend/src/features/invitation/restoredTemplateAssets.json'), 'utf8'));
+const publicDir = path.join(workspace, 'THIEP_CUOI_ONL/fe/web/public');
+const manifest = JSON.parse(fs.readFileSync(path.join(workspace, 'THIEP_CUOI_ONL/fe/web/src/features/invitation/cleanedTemplateAssets.json'), 'utf8'));
+const restored = JSON.parse(fs.readFileSync(path.join(workspace, 'THIEP_CUOI_ONL/fe/web/src/features/invitation/restoredTemplateAssets.json'), 'utf8'));
 let checked = 0;
 for (const [key, item] of Object.entries(manifest)) {
   assert.ok(fs.existsSync(path.join(publicDir, item.url)), item.url);
@@ -38,13 +39,13 @@ assert.equal(resolveCleanTemplateImageUrl('https://example.com/my-wedding.jpg'),
 assert.equal(resolveCleanTemplateImageUrl('../../../restored/unknown-photo.jpg'), '../../../restored/unknown-photo.jpg');
 assert.equal(rewriteCleanTemplateImageUrls('<div>Thank you</div>'), '<div>Thank you</div>');
 const reviews = JSON.parse(fs.readFileSync(path.join(workspace, 'specs/005-template-footer-clean-images/ai-results.json'), 'utf8').replace(/^\uFEFF/, ''));
-const policy = JSON.parse(fs.readFileSync(path.join(workspace, 'THIEP_CUOI_ONL/frontend/src/features/invitation/templateImagePolicy.json'), 'utf8'));
+const policy = JSON.parse(fs.readFileSync(path.join(workspace, 'THIEP_CUOI_ONL/fe/web/src/features/invitation/templateImagePolicy.json'), 'utf8'));
 const restorationPath = path.join(workspace, 'specs/005-template-footer-clean-images/original-image-restoration.json');
 const restorationAll = fs.existsSync(restorationPath) ? JSON.parse(fs.readFileSync(restorationPath, 'utf8')) : null;
 const restoration = policy.mode === 'originals' ? restorationAll : null;
 for (const item of reviews) {
   if (restorationAll?.derivedAliasesFromOriginal.some(entry => entry.missingResizedCache === item.source)) continue;
-  const original = fs.readFileSync(path.join(workspace, item.source));
+  const original = fs.readFileSync(resolveRecordedPath(item.source));
   assert.equal(createHash('sha256').update(original).digest('hex'), item.sourceSha256);
 }
 console.log(`Clean image URL checks passed: ${checked} entries, source originals preserved`);

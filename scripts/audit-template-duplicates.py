@@ -15,8 +15,8 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageOps
 
 ROOT = Path(__file__).resolve().parents[1]
-PUBLIC = ROOT / 'THIEP_CUOI_ONL/frontend/public'
-CATALOG = ROOT / 'THIEP_CUOI_ONL/frontend/src/services/fullTemplateCatalog.json'
+PUBLIC = ROOT / 'THIEP_CUOI_ONL/fe/web/public'
+CATALOG = ROOT / 'THIEP_CUOI_ONL/fe/web/src/services/fullTemplateCatalog.json'
 
 
 class BodyFingerprint(HTMLParser):

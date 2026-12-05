@@ -1,0 +1,36 @@
+[data-card-preview] { position: relative; }
+.lovea-showcase-visual { margin: 0; }
+.card-interior-viewport { position: absolute; inset: 0; overflow: hidden; z-index: 1; pointer-events: none; }
+.card-interior-frame { position: absolute; top: 0; left: 0; width: 500px; height: calc(100% / var(--card-preview-scale, 1)); max-width: none; border: 0; transform: scale(var(--card-preview-scale, 1)); transform-origin: top left; opacity: 0; transition: opacity 160ms ease-out; pointer-events: none; }
+.card-interior-viewport[data-ready="true"] .card-interior-frame { opacity: 1; }
+.card-interior-viewport[data-returning="true"] .card-interior-frame { opacity: 0; }
+.card-interior-strip-track { position: absolute; top: 0; left: 0; width: 500px; height: 3000px; transform-origin: top left; opacity: 0; pointer-events: none; will-change: transform; }
+.card-interior-viewport[data-ready="true"] .card-interior-strip-track { opacity: 1; }
+.card-interior-viewport[data-returning="true"] .card-interior-strip-track { opacity: 0; transition: opacity 160ms ease-out; }
+.card-interior-strip-track .card-interior-strip { position: absolute; left: 0; display: block; width: 500px; height: auto; max-width: none; margin: 0; border: 0; border-radius: 0; object-fit: fill; transform: none; }
+.card-preview-trigger { position: absolute; inset: 0; z-index: 3; display: block; width: 100%; height: 100%; border: 0; padding: 0; background: transparent; cursor: pointer; }
+.card-preview-status { position: absolute; top: 50%; left: 8px; right: 8px; padding: 10px; border-radius: 8px; background: #fff6ef; color: #7a1027; font: 500 12px/1.5 Inter, system-ui, sans-serif; text-align: center; }
+.card-preview-actions { position: absolute; inset: auto 0 0; z-index: 5; display: grid; gap: 4px; padding: 40px 8px 8px; background: linear-gradient(transparent, #2c1019 48%); opacity: 0; visibility: hidden; pointer-events: none; transition: opacity 160ms ease-out, visibility 160ms; }
+[data-card-preview]:is(:hover, :focus-within) .card-preview-actions,
+[data-card-preview]:not([data-card-preview="idle"]) .card-preview-actions { opacity: 1; visibility: visible; }
+[data-card-preview][data-card-preview="returning"] .card-preview-actions { opacity: 0; visibility: hidden; }
+.card-preview-actions button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; border: 0; border-radius: 8px; padding: 8px; cursor: pointer; pointer-events: auto; font: 600 12px/1.4 Inter, system-ui, sans-serif; }
+.card-preview-main-actions { display: flex; gap: 4px; }
+.card-preview-actions .card-preview-information { flex: 1; min-width: 0; background: #fff6ef; color: #7a1027; font-size: 12px; }
+.card-preview-information svg { flex-shrink: 0; }
+.card-preview-actions .card-preview-stop { width: 44px; flex-shrink: 0; color: #fff6ef; background: #4e2330; }
+.card-preview-actions .card-preview-manual-step { color: #fff6ef; background: #4e2330; font-size: 12px; }
+.card-preview-secondary { display: flex; justify-content: center; gap: 4px; }
+.card-preview-actions .card-preview-secondary button { flex: 1; padding: 6px; font-size: 11px; color: #fff6ef; background: #4e2330; }
+.card-preview-actions .card-preview-selection button { width: 100%; color: #fff6ef; background: #4e2330; font-size: 12px; }
+.lovea-public-page .lovea-catalog-portrait:has([data-card-preview]) > div { visibility: hidden; }
+@media (max-width: 700px) {
+  .lovea-public-page .lovea-catalog-portrait:has([data-card-preview]) > div { visibility: visible; }
+  .lovea-catalog-portrait .card-preview-selection { display: none; }
+}
+.card-preview-actions button:focus-visible { outline: 2px solid #fff6ef; outline-offset: 2px; }
+.card-preview-actions .card-preview-information:focus-visible { outline-color: #bd7887; outline-offset: -4px; }
+[data-card-preview] .card-preview-trigger:focus-visible { outline: 3px solid #7a1027; outline-offset: -4px; }
+@media (hover: hover) { .card-preview-information:hover { background: #f3e8e4; } .card-preview-secondary button:hover { background: #7a1027; } }
+@media (hover: none), (pointer: coarse) { .card-preview-actions { opacity: 1; visibility: visible; } }
+@media (prefers-reduced-motion: reduce) { .card-interior-frame,.card-interior-strip-track { transition: none !important; } .card-preview-actions { transition: opacity 120ms ease-out; } }

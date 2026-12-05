@@ -4,7 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
-const publicDir = path.join(root, 'THIEP_CUOI_ONL/frontend/public');
+const publicDir = path.join(root, 'THIEP_CUOI_ONL/fe/web/public');
 const configDir = path.join(publicDir, 'legacy/cinelove/config');
 const reportDir = path.join(root, 'specs/006-cinelove-source-runtime');
 const read = file => JSON.parse(fs.readFileSync(file, 'utf8'));

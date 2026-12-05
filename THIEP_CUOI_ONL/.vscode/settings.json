@@ -1,4 +1,17 @@
 {
     "java.configuration.updateBuildConfiguration": "automatic",
-    "java.compile.nullAnalysis.mode": "automatic"
+    "java.compile.nullAnalysis.mode": "automatic",
+    "search.exclude": {
+        "**/node_modules": true,
+        "**/dist": true,
+        "**/target": true,
+        "fe/web/public/legacy": true,
+        "data_pg5433": true
+    },
+    "files.watcherExclude": {
+        "**/node_modules/**": true,
+        "**/dist/**": true,
+        "**/target/**": true,
+        "**/data_pg5433/**": true
+    }
 }

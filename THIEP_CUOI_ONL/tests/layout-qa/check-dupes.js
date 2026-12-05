@@ -13,5 +13,5 @@ function checkFile(p) {
   console.log(p, 'Dupe IDs (>2):', dupes);
 }
 
-checkFile('THIEP_CUOI_ONL/frontend/public/legacy/cinelove/cinelove.me/template/thiep-cuoi-42/index.html');
-checkFile('THIEP_CUOI_ONL/frontend/public/legacy/cinelove/cinelove.me/template/thiep-cuoi-42/preview.html');
+checkFile('THIEP_CUOI_ONL/fe/web/public/legacy/cinelove/cinelove.me/template/thiep-cuoi-42/index.html');
+checkFile('THIEP_CUOI_ONL/fe/web/public/legacy/cinelove/cinelove.me/template/thiep-cuoi-42/preview.html');

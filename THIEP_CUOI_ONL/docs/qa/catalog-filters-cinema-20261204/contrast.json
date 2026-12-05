@@ -1,0 +1,44 @@
+[
+  {
+    "name": "panel text",
+    "fg": "#fff6ef",
+    "bg": "#2c1019",
+    "contrast": 16.47
+  },
+  {
+    "name": "secondary text",
+    "fg": "#e4bcaf",
+    "bg": "#2c1019",
+    "contrast": 10.13
+  },
+  {
+    "name": "control border",
+    "fg": "#bd7887",
+    "bg": "#2c1019",
+    "contrast": 5.19
+  },
+  {
+    "name": "active text",
+    "fg": "#7a1027",
+    "bg": "#fff6ef",
+    "contrast": 10.19
+  },
+  {
+    "name": "active count",
+    "fg": "#705c60",
+    "bg": "#fff6ef",
+    "contrast": 5.81
+  },
+  {
+    "name": "hover text",
+    "fg": "#fff6ef",
+    "bg": "#4e2330",
+    "contrast": 12.25
+  },
+  {
+    "name": "focus",
+    "fg": "#fff6ef",
+    "bg": "#2c1019",
+    "contrast": 16.47
+  }
+]

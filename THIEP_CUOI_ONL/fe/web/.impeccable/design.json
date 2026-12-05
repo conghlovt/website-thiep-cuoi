@@ -1,0 +1,1968 @@
+{
+  "version": 2,
+  "scope": "Lovea public shell and authenticated account dashboard; excludes admin/editor/original invitation documents",
+  "motion": {
+    "transitionMs": 180,
+    "homeSceneArrivalMs": 650,
+    "homeSceneEasing": "cubic-bezier(.16,1,.3,1)",
+    "reducedMotion": "instant; no autoplay"
+  },
+  "breakpoints": [
+    320,
+    390,
+    768,
+    1024,
+    1440
+  ],
+  "source": "../DESIGN.md",
+  "notes": "Scoped record; root admin design system untouched.",
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T08:09:56.608Z",
+  "title": "Lovea Design System",
+  "extensions": {
+    "colorMeta": {
+      "catalog-deep": {
+        "role": "primary",
+        "displayName": "Catalog / deep",
+        "canonical": "#490b15",
+        "scope": "Origin catalog093; shared material adopted across public shell094, art-specific use remains scoped.",
+        "tonalRamp": [
+          "oklch(15% 0.0320 17.39)",
+          "oklch(25% 0.0593 17.39)",
+          "oklch(35% 0.0822 17.39)",
+          "oklch(45% 0.0913 17.39)",
+          "oklch(60% 0.0822 17.39)",
+          "oklch(72% 0.0593 17.39)",
+          "oklch(85% 0.0320 17.39)",
+          "oklch(95% 0.0091 17.39)"
+        ]
+      },
+      "catalog-wine": {
+        "role": "primary",
+        "displayName": "Catalog / wine",
+        "canonical": "#790c24",
+        "scope": "Origin catalog093; shared material adopted across public shell094, art-specific use remains scoped.",
+        "tonalRamp": [
+          "oklch(15% 0.0489 17.05)",
+          "oklch(25% 0.0908 17.05)",
+          "oklch(35% 0.1257 17.05)",
+          "oklch(45% 0.1396 17.05)",
+          "oklch(60% 0.1257 17.05)",
+          "oklch(72% 0.0908 17.05)",
+          "oklch(85% 0.0489 17.05)",
+          "oklch(95% 0.0140 17.05)"
+        ]
+      },
+      "catalog-accent": {
+        "role": "primary",
+        "displayName": "Catalog / accent",
+        "canonical": "#a21c35",
+        "scope": "Origin catalog093; shared material adopted across public shell094, art-specific use remains scoped."
+      },
+      "catalog-shadow": {
+        "role": "neutral",
+        "displayName": "Catalog / shadow",
+        "canonical": "#260b10",
+        "scope": "exact /mau-thiep opening"
+      },
+      "catalog-gold": {
+        "role": "secondary",
+        "displayName": "Catalog / gold",
+        "canonical": "#d8b88a",
+        "scope": "Origin catalog093; shared material adopted across public shell094, art-specific use remains scoped.",
+        "tonalRamp": [
+          "oklch(15% 0.0249 76.45)",
+          "oklch(25% 0.0462 76.45)",
+          "oklch(35% 0.0640 76.45)",
+          "oklch(45% 0.0711 76.45)",
+          "oklch(60% 0.0640 76.45)",
+          "oklch(72% 0.0462 76.45)",
+          "oklch(85% 0.0249 76.45)",
+          "oklch(95% 0.0071 76.45)"
+        ]
+      },
+      "catalog-soft-gold": {
+        "role": "secondary",
+        "displayName": "Catalog / soft gold",
+        "canonical": "#f2d9ac",
+        "scope": "Origin catalog093; shared material adopted across public shell094, art-specific use remains scoped."
+      },
+      "catalog-ivory": {
+        "role": "neutral",
+        "displayName": "Catalog / ivory",
+        "canonical": "#fff8ef",
+        "scope": "Origin catalog093; shared material adopted across public shell094, art-specific use remains scoped.",
+        "tonalRamp": [
+          "oklch(15% 0.0049 74.43)",
+          "oklch(25% 0.0091 74.43)",
+          "oklch(35% 0.0127 74.43)",
+          "oklch(45% 0.0141 74.43)",
+          "oklch(60% 0.0127 74.43)",
+          "oklch(72% 0.0091 74.43)",
+          "oklch(85% 0.0049 74.43)",
+          "oklch(95% 0.0014 74.43)"
+        ]
+      },
+      "catalog-cream": {
+        "role": "neutral",
+        "displayName": "Catalog / cream",
+        "canonical": "#f5e8dc",
+        "scope": "Origin catalog093; shared material adopted across public shell094, art-specific use remains scoped."
+      },
+      "catalog-blush": {
+        "role": "neutral",
+        "displayName": "Catalog / blush",
+        "canonical": "#ead5c6",
+        "scope": "Origin catalog093; shared material adopted across public shell094, art-specific use remains scoped."
+      },
+      "catalog-ink": {
+        "role": "neutral",
+        "displayName": "Catalog / ink",
+        "canonical": "#38221c",
+        "scope": "Origin catalog093; shared material adopted across public shell094, art-specific use remains scoped.",
+        "tonalRamp": [
+          "oklch(15% 0.0126 35.94)",
+          "oklch(25% 0.0234 35.94)",
+          "oklch(35% 0.0323 35.94)",
+          "oklch(45% 0.0359 35.94)",
+          "oklch(60% 0.0323 35.94)",
+          "oklch(72% 0.0234 35.94)",
+          "oklch(85% 0.0126 35.94)",
+          "oklch(95% 0.0036 35.94)"
+        ]
+      },
+      "catalog-search-paper": {
+        "role": "neutral",
+        "displayName": "Catalog / search paper",
+        "canonical": "#f2ded0",
+        "scope": "exact /mau-thiep opening"
+      },
+      "catalog-placeholder": {
+        "role": "neutral",
+        "displayName": "Catalog / placeholder",
+        "canonical": "#746156",
+        "scope": "exact /mau-thiep opening"
+      },
+      "catalog-script-gold": {
+        "role": "secondary",
+        "displayName": "Catalog / script gold",
+        "canonical": "#aa7e51",
+        "scope": "exact /mau-thiep opening"
+      },
+      "catalog-field-stroke": {
+        "role": "neutral",
+        "displayName": "Catalog / field stroke",
+        "canonical": "#d9baa6",
+        "scope": "exact /mau-thiep opening"
+      },
+      "catalog-nav-stroke": {
+        "role": "neutral",
+        "displayName": "Catalog / nav stroke",
+        "canonical": "#b3474b",
+        "scope": "exact /mau-thiep opening"
+      },
+      "catalog-submit-start": {
+        "role": "primary",
+        "displayName": "Catalog / submit start",
+        "canonical": "#ad2840",
+        "scope": "exact /mau-thiep opening"
+      },
+      "catalog-submit-end": {
+        "role": "primary",
+        "displayName": "Catalog / submit end",
+        "canonical": "#6a0a1e",
+        "scope": "exact /mau-thiep opening"
+      },
+      "catalog-category-start": {
+        "role": "primary",
+        "displayName": "Catalog / category start",
+        "canonical": "#982237",
+        "scope": "exact /mau-thiep opening"
+      },
+      "catalog-category-end": {
+        "role": "primary",
+        "displayName": "Catalog / category end",
+        "canonical": "#590617",
+        "scope": "exact /mau-thiep opening"
+      },
+      "catalog-create-start": {
+        "role": "primary",
+        "displayName": "Catalog / create start",
+        "canonical": "#a81e38",
+        "scope": "exact /mau-thiep opening"
+      },
+      "catalog-create-end": {
+        "role": "primary",
+        "displayName": "Catalog / create end",
+        "canonical": "#62081d",
+        "scope": "exact /mau-thiep opening"
+      },
+      "catalog-gold-rule": {
+        "role": "secondary",
+        "displayName": "Catalog / gold rule",
+        "canonical": "#d8b88a99",
+        "scope": "exact /mau-thiep opening"
+      },
+      "catalog-light-tint": {
+        "role": "neutral",
+        "displayName": "Catalog / light tint",
+        "canonical": "#f2d9ac45",
+        "scope": "exact /mau-thiep opening"
+      },
+      "catalog-chip-stroke": {
+        "role": "neutral",
+        "displayName": "Catalog / chip stroke",
+        "canonical": "#f4d6c99c",
+        "scope": "exact /mau-thiep opening"
+      },
+      "catalog-chip-glass": {
+        "role": "neutral",
+        "displayName": "Catalog / chip glass",
+        "canonical": "#aa7d675e",
+        "scope": "exact /mau-thiep opening"
+      },
+      "catalog-chip-selected": {
+        "role": "neutral",
+        "displayName": "Catalog / chip selected",
+        "canonical": "#790c24ba",
+        "scope": "exact /mau-thiep opening"
+      },
+      "catalog-category-glass": {
+        "role": "neutral",
+        "displayName": "Catalog / category glass",
+        "canonical": "#fff8ef94",
+        "scope": "exact /mau-thiep opening"
+      },
+      "catalog-category-glass-mobile": {
+        "role": "neutral",
+        "displayName": "Catalog / category glass mobile",
+        "canonical": "#fff8efc9",
+        "scope": "exact /mau-thiep opening"
+      },
+      "catalog-category-divider": {
+        "role": "neutral",
+        "displayName": "Catalog / category divider",
+        "canonical": "#cda98e99",
+        "scope": "exact /mau-thiep opening"
+      },
+      "catalog-category-hover": {
+        "role": "neutral",
+        "displayName": "Catalog / category hover",
+        "canonical": "#790c240d",
+        "scope": "exact /mau-thiep opening"
+      },
+      "catalog-field-paper": {
+        "role": "neutral",
+        "displayName": "Catalog / field paper",
+        "canonical": "#fffaf4e0",
+        "scope": "exact /mau-thiep opening"
+      },
+      "catalog-header-rule": {
+        "role": "neutral",
+        "displayName": "Catalog / header rule",
+        "canonical": "#fff8ef33",
+        "scope": "exact /mau-thiep opening"
+      },
+      "catalog-nav-glass": {
+        "role": "neutral",
+        "displayName": "Catalog / nav glass",
+        "canonical": "#490b1599",
+        "scope": "exact /mau-thiep opening"
+      },
+      "catalog-account-glass": {
+        "role": "neutral",
+        "displayName": "Catalog / account glass",
+        "canonical": "#fff8ef73",
+        "scope": "exact /mau-thiep opening"
+      },
+      "catalog-header-scrolled": {
+        "role": "neutral",
+        "displayName": "Catalog / header scrolled",
+        "canonical": "#fff8eff5",
+        "scope": "exact /mau-thiep opening"
+      },
+      "catalog-transition-faint": {
+        "role": "neutral",
+        "displayName": "Catalog / transition faint",
+        "canonical": "#fff8ef12",
+        "scope": "exact /mau-thiep opening"
+      },
+      "catalog-transition-soft": {
+        "role": "neutral",
+        "displayName": "Catalog / transition soft",
+        "canonical": "#fff8ef66",
+        "scope": "exact /mau-thiep opening"
+      },
+      "catalog-transition-mid": {
+        "role": "neutral",
+        "displayName": "Catalog / transition mid",
+        "canonical": "#fff8efb3",
+        "scope": "exact /mau-thiep opening"
+      },
+      "catalog-transition-shadow": {
+        "role": "neutral",
+        "displayName": "Catalog / transition shadow",
+        "canonical": "#260b104d",
+        "scope": "exact /mau-thiep opening"
+      },
+      "wine": {
+        "role": "primary",
+        "displayName": "wine",
+        "canonical": "#790c24",
+        "scope": "Public route shell; see lovea-public-system.css and compact surface styles."
+      },
+      "wine-deep": {
+        "role": "neutral",
+        "displayName": "wine deep",
+        "canonical": "#490b15",
+        "scope": "Public route shell; see lovea-public-system.css and compact surface styles."
+      },
+      "ivory": {
+        "role": "neutral",
+        "displayName": "ivory",
+        "canonical": "#fff8ef",
+        "scope": "Public route shell; see lovea-public-system.css and compact surface styles."
+      },
+      "blush": {
+        "role": "neutral",
+        "displayName": "blush",
+        "canonical": "#f5e8dc",
+        "scope": "Public route shell; see lovea-public-system.css and compact surface styles."
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "ink",
+        "canonical": "#38221c",
+        "scope": "Public route shell; see lovea-public-system.css and compact surface styles."
+      },
+      "muted-wine": {
+        "role": "neutral",
+        "displayName": "muted wine",
+        "canonical": "#70564b",
+        "scope": "Public route shell; see lovea-public-system.css and compact surface styles."
+      },
+      "border-rose": {
+        "role": "neutral",
+        "displayName": "border rose",
+        "canonical": "#d9baa6",
+        "scope": "Public route shell; see lovea-public-system.css and compact surface styles."
+      },
+      "public-sidebar-label": {
+        "role": "neutral",
+        "displayName": "public sidebar label",
+        "canonical": "#684337",
+        "scope": "Public route shell; see lovea-public-system.css and compact surface styles."
+      },
+      "public-field-paper": {
+        "role": "neutral",
+        "displayName": "public field paper",
+        "canonical": "#fffaf4",
+        "scope": "Public route shell; see lovea-public-system.css and compact surface styles."
+      },
+      "public-header-border": {
+        "role": "neutral",
+        "displayName": "public header border",
+        "canonical": "#d9baa650",
+        "scope": "Public route shell; see lovea-public-system.css and compact surface styles."
+      },
+      "public-outline-glass": {
+        "role": "neutral",
+        "displayName": "public outline glass",
+        "canonical": "#490b1566",
+        "scope": "Public route shell; see lovea-public-system.css and compact surface styles."
+      },
+      "public-soft-paper": {
+        "role": "neutral",
+        "displayName": "public soft paper",
+        "canonical": "#f5e8dc80",
+        "scope": "Public route shell; see lovea-public-system.css and compact surface styles."
+      },
+      "public-style-hover": {
+        "role": "neutral",
+        "displayName": "public style hover",
+        "canonical": "#ead5c666",
+        "scope": "Public route shell; see lovea-public-system.css and compact surface styles."
+      },
+      "about-wine": {
+        "role": "primary",
+        "displayName": "About / wine",
+        "canonical": "#8c1230",
+        "scope": "Exact /ve-lovea variant, spec098; source CSS remains normative.",
+        "tonalRamp": [
+          "oklch(15% 0.0538 14.84)",
+          "oklch(25% 0.1000 14.84)",
+          "oklch(35% 0.1385 14.84)",
+          "oklch(45% 0.1538 14.84)",
+          "oklch(60% 0.1385 14.84)",
+          "oklch(72% 0.1000 14.84)",
+          "oklch(85% 0.0538 14.84)",
+          "oklch(95% 0.0154 14.84)"
+        ]
+      },
+      "about-deep": {
+        "role": "primary",
+        "displayName": "About / deep",
+        "canonical": "#3b050e",
+        "scope": "Exact /ve-lovea variant, spec098; source CSS remains normative.",
+        "tonalRamp": [
+          "oklch(15% 0.0288 17.46)",
+          "oklch(25% 0.0535 17.46)",
+          "oklch(35% 0.0741 17.46)",
+          "oklch(45% 0.0823 17.46)",
+          "oklch(60% 0.0741 17.46)",
+          "oklch(72% 0.0535 17.46)",
+          "oklch(85% 0.0288 17.46)",
+          "oklch(95% 0.0082 17.46)"
+        ]
+      },
+      "about-ivory": {
+        "role": "neutral",
+        "displayName": "About / ivory",
+        "canonical": "#fcf0e6",
+        "scope": "Exact /ve-lovea variant, spec098; source CSS remains normative.",
+        "tonalRamp": [
+          "oklch(15% 0.0065 62.46)",
+          "oklch(25% 0.0121 62.46)",
+          "oklch(35% 0.0168 62.46)",
+          "oklch(45% 0.0186 62.46)",
+          "oklch(60% 0.0168 62.46)",
+          "oklch(72% 0.0121 62.46)",
+          "oklch(85% 0.0065 62.46)",
+          "oklch(95% 0.0019 62.46)"
+        ]
+      },
+      "about-gold": {
+        "role": "secondary",
+        "displayName": "About / gold",
+        "canonical": "#c5a16e",
+        "scope": "Exact /ve-lovea variant, spec098; source CSS remains normative.",
+        "tonalRamp": [
+          "oklch(15% 0.0279 75.63)",
+          "oklch(25% 0.0519 75.63)",
+          "oklch(35% 0.0718 75.63)",
+          "oklch(45% 0.0798 75.63)",
+          "oklch(60% 0.0718 75.63)",
+          "oklch(72% 0.0519 75.63)",
+          "oklch(85% 0.0279 75.63)",
+          "oklch(95% 0.0080 75.63)"
+        ]
+      },
+      "about-champagne": {
+        "role": "secondary",
+        "displayName": "About / champagne",
+        "canonical": "#f2d6ac",
+        "scope": "Exact /ve-lovea variant, spec098; source CSS remains normative.",
+        "tonalRamp": [
+          "oklch(15% 0.0221 77.81)",
+          "oklch(25% 0.0411 77.81)",
+          "oklch(35% 0.0569 77.81)",
+          "oklch(45% 0.0632 77.81)",
+          "oklch(60% 0.0569 77.81)",
+          "oklch(72% 0.0411 77.81)",
+          "oklch(85% 0.0221 77.81)",
+          "oklch(95% 0.0063 77.81)"
+        ]
+      },
+      "about-ink": {
+        "role": "neutral",
+        "displayName": "About / ink",
+        "canonical": "#382722",
+        "scope": "Exact /ve-lovea variant, spec098; source CSS remains normative.",
+        "tonalRamp": [
+          "oklch(15% 0.0096 37.03)",
+          "oklch(25% 0.0178 37.03)",
+          "oklch(35% 0.0247 37.03)",
+          "oklch(45% 0.0274 37.03)",
+          "oklch(60% 0.0247 37.03)",
+          "oklch(72% 0.0178 37.03)",
+          "oklch(85% 0.0096 37.03)",
+          "oklch(95% 0.0027 37.03)"
+        ]
+      },
+      "about-body": {
+        "role": "neutral",
+        "displayName": "About / body",
+        "canonical": "#594b47",
+        "scope": "Exact /ve-lovea variant, spec098; source CSS remains normative.",
+        "tonalRamp": [
+          "oklch(15% 0.0070 36.49)",
+          "oklch(25% 0.0131 36.49)",
+          "oklch(35% 0.0181 36.49)",
+          "oklch(45% 0.0201 36.49)",
+          "oklch(60% 0.0181 36.49)",
+          "oklch(72% 0.0131 36.49)",
+          "oklch(85% 0.0070 36.49)",
+          "oklch(95% 0.0020 36.49)"
+        ]
+      },
+      "about-hero-copy": {
+        "role": "neutral",
+        "displayName": "About / hero copy",
+        "canonical": "#fff5ea",
+        "scope": "Exact /ve-lovea variant, spec098; source CSS remains normative.",
+        "tonalRamp": [
+          "oklch(15% 0.0063 70.25)",
+          "oklch(25% 0.0118 70.25)",
+          "oklch(35% 0.0163 70.25)",
+          "oklch(45% 0.0181 70.25)",
+          "oklch(60% 0.0163 70.25)",
+          "oklch(72% 0.0118 70.25)",
+          "oklch(85% 0.0063 70.25)",
+          "oklch(95% 0.0018 70.25)"
+        ]
+      },
+      "about-action": {
+        "role": "primary",
+        "displayName": "About / action",
+        "canonical": "#78041e",
+        "scope": "Exact /ve-lovea variant, spec098; source CSS remains normative.",
+        "tonalRamp": [
+          "oklch(15% 0.0501 18.93)",
+          "oklch(25% 0.0931 18.93)",
+          "oklch(35% 0.1289 18.93)",
+          "oklch(45% 0.1432 18.93)",
+          "oklch(60% 0.1289 18.93)",
+          "oklch(72% 0.0931 18.93)",
+          "oklch(85% 0.0501 18.93)",
+          "oklch(95% 0.0143 18.93)"
+        ]
+      },
+      "about-action-hover": {
+        "role": "primary",
+        "displayName": "About / action hover",
+        "canonical": "#9b1230",
+        "scope": "Exact /ve-lovea variant, spec098; source CSS remains normative.",
+        "tonalRamp": [
+          "oklch(15% 0.0586 17.25)",
+          "oklch(25% 0.1088 17.25)",
+          "oklch(35% 0.1507 17.25)",
+          "oklch(45% 0.1674 17.25)",
+          "oklch(60% 0.1507 17.25)",
+          "oklch(72% 0.1088 17.25)",
+          "oklch(85% 0.0586 17.25)",
+          "oklch(95% 0.0167 17.25)"
+        ]
+      },
+      "about-action-active": {
+        "role": "primary",
+        "displayName": "About / action active",
+        "canonical": "#530515",
+        "scope": "Exact /ve-lovea variant, spec098; source CSS remains normative.",
+        "tonalRamp": [
+          "oklch(15% 0.0377 17.62)",
+          "oklch(25% 0.0700 17.62)",
+          "oklch(35% 0.0969 17.62)",
+          "oklch(45% 0.1076 17.62)",
+          "oklch(60% 0.0969 17.62)",
+          "oklch(72% 0.0700 17.62)",
+          "oklch(85% 0.0377 17.62)",
+          "oklch(95% 0.0108 17.62)"
+        ]
+      },
+      "about-on-wine": {
+        "role": "neutral",
+        "displayName": "About / on wine",
+        "canonical": "#fff4e7",
+        "scope": "Exact /ve-lovea variant, spec098; source CSS remains normative.",
+        "tonalRamp": [
+          "oklch(15% 0.0073 72.16)",
+          "oklch(25% 0.0136 72.16)",
+          "oklch(35% 0.0188 72.16)",
+          "oklch(45% 0.0209 72.16)",
+          "oklch(60% 0.0188 72.16)",
+          "oklch(72% 0.0136 72.16)",
+          "oklch(85% 0.0073 72.16)",
+          "oklch(95% 0.0021 72.16)"
+        ]
+      },
+      "about-quote-paper": {
+        "role": "neutral",
+        "displayName": "About / quote paper",
+        "canonical": "#f5e1d6",
+        "scope": "Exact /ve-lovea variant, spec098; source CSS remains normative.",
+        "tonalRamp": [
+          "oklch(15% 0.0093 50.85)",
+          "oklch(25% 0.0173 50.85)",
+          "oklch(35% 0.0239 50.85)",
+          "oklch(45% 0.0266 50.85)",
+          "oklch(60% 0.0239 50.85)",
+          "oklch(72% 0.0173 50.85)",
+          "oklch(85% 0.0093 50.85)",
+          "oklch(95% 0.0027 50.85)"
+        ]
+      },
+      "about-audience-paper": {
+        "role": "neutral",
+        "displayName": "About / audience paper",
+        "canonical": "#faeade",
+        "scope": "Exact /ve-lovea variant, spec098; source CSS remains normative.",
+        "tonalRamp": [
+          "oklch(15% 0.0083 59.39)",
+          "oklch(25% 0.0154 59.39)",
+          "oklch(35% 0.0213 59.39)",
+          "oklch(45% 0.0237 59.39)",
+          "oklch(60% 0.0213 59.39)",
+          "oklch(72% 0.0154 59.39)",
+          "oklch(85% 0.0083 59.39)",
+          "oklch(95% 0.0024 59.39)"
+        ]
+      },
+      "about-button-paper": {
+        "role": "neutral",
+        "displayName": "About / button paper",
+        "canonical": "#ffecdc",
+        "scope": "Exact /ve-lovea variant, spec098; source CSS remains normative.",
+        "tonalRamp": [
+          "oklch(15% 0.0104 62.59)",
+          "oklch(25% 0.0193 62.59)",
+          "oklch(35% 0.0267 62.59)",
+          "oklch(45% 0.0297 62.59)",
+          "oklch(60% 0.0267 62.59)",
+          "oklch(72% 0.0193 62.59)",
+          "oklch(85% 0.0104 62.59)",
+          "oklch(95% 0.0030 62.59)"
+        ]
+      },
+      "about-button-paper-hover": {
+        "role": "neutral",
+        "displayName": "About / button paper hover",
+        "canonical": "#fff9f2",
+        "scope": "Exact /ve-lovea variant, spec098; source CSS remains normative.",
+        "tonalRamp": [
+          "oklch(15% 0.0039 71.90)",
+          "oklch(25% 0.0073 71.90)",
+          "oklch(35% 0.0102 71.90)",
+          "oklch(45% 0.0113 71.90)",
+          "oklch(60% 0.0102 71.90)",
+          "oklch(72% 0.0073 71.90)",
+          "oklch(85% 0.0039 71.90)",
+          "oklch(95% 0.0011 71.90)"
+        ]
+      },
+      "about-button-wine": {
+        "role": "primary",
+        "displayName": "About / button wine",
+        "canonical": "#6d0d20",
+        "scope": "Exact /ve-lovea variant, spec098; source CSS remains normative.",
+        "tonalRamp": [
+          "oklch(15% 0.0446 17.43)",
+          "oklch(25% 0.0828 17.43)",
+          "oklch(35% 0.1147 17.43)",
+          "oklch(45% 0.1274 17.43)",
+          "oklch(60% 0.1147 17.43)",
+          "oklch(72% 0.0828 17.43)",
+          "oklch(85% 0.0446 17.43)",
+          "oklch(95% 0.0127 17.43)"
+        ]
+      },
+      "about-outline": {
+        "role": "secondary",
+        "displayName": "About / outline",
+        "canonical": "#eaceba",
+        "scope": "Exact /ve-lovea variant, spec098; source CSS remains normative.",
+        "tonalRamp": [
+          "oklch(15% 0.0146 57.69)",
+          "oklch(25% 0.0270 57.69)",
+          "oklch(35% 0.0374 57.69)",
+          "oklch(45% 0.0416 57.69)",
+          "oklch(60% 0.0374 57.69)",
+          "oklch(72% 0.0270 57.69)",
+          "oklch(85% 0.0146 57.69)",
+          "oklch(95% 0.0042 57.69)"
+        ]
+      },
+      "about-footer-paper": {
+        "role": "neutral",
+        "displayName": "About / footer paper",
+        "canonical": "#fff2e7",
+        "scope": "Exact /ve-lovea variant, spec098; source CSS remains normative.",
+        "tonalRamp": [
+          "oklch(15% 0.0071 62.87)",
+          "oklch(25% 0.0132 62.87)",
+          "oklch(35% 0.0183 62.87)",
+          "oklch(45% 0.0203 62.87)",
+          "oklch(60% 0.0183 62.87)",
+          "oklch(72% 0.0132 62.87)",
+          "oklch(85% 0.0071 62.87)",
+          "oklch(95% 0.0020 62.87)"
+        ]
+      },
+      "about-footer-ink": {
+        "role": "neutral",
+        "displayName": "About / footer ink",
+        "canonical": "#4b302d",
+        "scope": "Exact /ve-lovea variant, spec098; source CSS remains normative.",
+        "tonalRamp": [
+          "oklch(15% 0.0141 26.38)",
+          "oklch(25% 0.0262 26.38)",
+          "oklch(35% 0.0362 26.38)",
+          "oklch(45% 0.0402 26.38)",
+          "oklch(60% 0.0362 26.38)",
+          "oklch(72% 0.0262 26.38)",
+          "oklch(85% 0.0141 26.38)",
+          "oklch(95% 0.0040 26.38)"
+        ]
+      },
+      "about-footer-heading": {
+        "role": "primary",
+        "displayName": "About / footer heading",
+        "canonical": "#590e20",
+        "scope": "Exact /ve-lovea variant, spec098; source CSS remains normative.",
+        "tonalRamp": [
+          "oklch(15% 0.0372 12.95)",
+          "oklch(25% 0.0691 12.95)",
+          "oklch(35% 0.0956 12.95)",
+          "oklch(45% 0.1063 12.95)",
+          "oklch(60% 0.0956 12.95)",
+          "oklch(72% 0.0691 12.95)",
+          "oklch(85% 0.0372 12.95)",
+          "oklch(95% 0.0106 12.95)"
+        ]
+      },
+      "about-footer-muted": {
+        "role": "neutral",
+        "displayName": "About / footer muted",
+        "canonical": "#634743",
+        "scope": "Exact /ve-lovea variant, spec098; source CSS remains normative.",
+        "tonalRamp": [
+          "oklch(15% 0.0138 28.00)",
+          "oklch(25% 0.0256 28.00)",
+          "oklch(35% 0.0354 28.00)",
+          "oklch(45% 0.0393 28.00)",
+          "oklch(60% 0.0354 28.00)",
+          "oklch(72% 0.0256 28.00)",
+          "oklch(85% 0.0138 28.00)",
+          "oklch(95% 0.0039 28.00)"
+        ]
+      },
+      "about-account-glass": {
+        "role": "primary",
+        "displayName": "About / account backing",
+        "canonical": "#43090fbb",
+        "scope": "Exact /ve-lovea About header account action at hero top.",
+        "compositing": "Alpha Burgundy backing keeps Ivory account label readable over bright Champagne artwork;scrolled state uses existing Ivory/Wine shell tokens."
+      },
+      "account-provider-ink": {
+        "role": "neutral",
+        "displayName": "account provider ink",
+        "canonical": "#1f1f1f",
+        "scope": "Exact /dang-nhap and /dang-ky provider buttons only.",
+        "purpose": "Provider control state only; not a shared Lovea palette.",
+        "brandConstraint": "Do not recolor official marks or synthesize a provider tonal palette for Lovea."
+      },
+      "account-provider-stroke": {
+        "role": "neutral",
+        "displayName": "account provider stroke",
+        "canonical": "#747775",
+        "scope": "Exact /dang-nhap and /dang-ky provider buttons only.",
+        "purpose": "Provider control state only; not a shared Lovea palette.",
+        "brandConstraint": "Do not recolor official marks or synthesize a provider tonal palette for Lovea."
+      },
+      "account-provider-hover": {
+        "role": "neutral",
+        "displayName": "account provider hover",
+        "canonical": "#f2f2f2",
+        "scope": "Exact /dang-nhap and /dang-ky provider buttons only.",
+        "purpose": "Provider control state only; not a shared Lovea palette.",
+        "brandConstraint": "Do not recolor official marks or synthesize a provider tonal palette for Lovea."
+      },
+      "account-provider-disabled-paper": {
+        "role": "neutral",
+        "displayName": "account provider disabled paper",
+        "canonical": "#f6f2ed",
+        "scope": "Exact /dang-nhap and /dang-ky provider buttons only.",
+        "purpose": "Provider control state only; not a shared Lovea palette.",
+        "brandConstraint": "Do not recolor official marks or synthesize a provider tonal palette for Lovea."
+      },
+      "account-provider-disabled-ink": {
+        "role": "neutral",
+        "displayName": "account provider disabled ink",
+        "canonical": "#70685f",
+        "scope": "Exact /dang-nhap and /dang-ky provider buttons only.",
+        "purpose": "Provider control state only; not a shared Lovea palette.",
+        "brandConstraint": "Do not recolor official marks or synthesize a provider tonal palette for Lovea."
+      },
+      "account-provider-disabled-stroke": {
+        "role": "neutral",
+        "displayName": "account provider disabled stroke",
+        "canonical": "#c9c0b8",
+        "scope": "Exact /dang-nhap and /dang-ky provider buttons only.",
+        "purpose": "Provider control state only; not a shared Lovea palette.",
+        "brandConstraint": "Do not recolor official marks or synthesize a provider tonal palette for Lovea."
+      },
+      "dashboard-page": {
+        "role": "neutral",
+        "displayName": "dashboard page",
+        "canonical": "#f7f5f3",
+        "scope": "Account dashboard only (/dashboard/*); not a marketing palette.",
+        "purpose": "Scoped owner-workspace UI; incumbent Lovea Wine/Ivory remains."
+      },
+      "dashboard-ink": {
+        "role": "neutral",
+        "displayName": "dashboard ink",
+        "canonical": "#302826",
+        "scope": "Account dashboard only (/dashboard/*); not a marketing palette.",
+        "purpose": "Scoped owner-workspace UI; incumbent Lovea Wine/Ivory remains."
+      },
+      "dashboard-muted": {
+        "role": "neutral",
+        "displayName": "dashboard muted",
+        "canonical": "#73645e",
+        "scope": "Account dashboard only (/dashboard/*); not a marketing palette.",
+        "purpose": "Scoped owner-workspace UI; incumbent Lovea Wine/Ivory remains."
+      },
+      "dashboard-line": {
+        "role": "neutral",
+        "displayName": "dashboard line",
+        "canonical": "#e8e0d9",
+        "scope": "Account dashboard only (/dashboard/*); not a marketing palette.",
+        "purpose": "Scoped owner-workspace UI; incumbent Lovea Wine/Ivory remains."
+      },
+      "dashboard-selected": {
+        "role": "neutral",
+        "displayName": "dashboard selected",
+        "canonical": "#f5e8e7",
+        "scope": "Account dashboard only (/dashboard/*); not a marketing palette.",
+        "purpose": "Scoped owner-workspace UI; incumbent Lovea Wine/Ivory remains."
+      },
+      "dashboard-field-line": {
+        "role": "neutral",
+        "displayName": "dashboard field line",
+        "canonical": "#ded4cd",
+        "scope": "Account dashboard only (/dashboard/*); not a marketing palette.",
+        "purpose": "Scoped owner-workspace UI; incumbent Lovea Wine/Ivory remains."
+      },
+      "dashboard-success": {
+        "role": "semantic",
+        "displayName": "dashboard success",
+        "canonical": "#335c3e",
+        "scope": "Account dashboard only (/dashboard/*); not a marketing palette.",
+        "purpose": "Scoped owner-workspace UI; incumbent Lovea Wine/Ivory remains."
+      },
+      "dashboard-success-paper": {
+        "role": "semantic",
+        "displayName": "dashboard success paper",
+        "canonical": "#edf3ed",
+        "scope": "Account dashboard only (/dashboard/*); not a marketing palette.",
+        "purpose": "Scoped owner-workspace UI; incumbent Lovea Wine/Ivory remains."
+      },
+      "dashboard-declined": {
+        "role": "semantic",
+        "displayName": "dashboard declined",
+        "canonical": "#8a2630",
+        "scope": "Account dashboard only (/dashboard/*); not a marketing palette.",
+        "purpose": "Scoped owner-workspace UI; incumbent Lovea Wine/Ivory remains."
+      },
+      "dashboard-declined-paper": {
+        "role": "semantic",
+        "displayName": "dashboard declined paper",
+        "canonical": "#f9e9e8",
+        "scope": "Account dashboard only (/dashboard/*); not a marketing palette.",
+        "purpose": "Scoped owner-workspace UI; incumbent Lovea Wine/Ivory remains."
+      }
+    },
+    "typographyMeta": {
+      "catalog-display": {
+        "displayName": "Catalog / display",
+        "purpose": "Exact /mau-thiep opening only; responsive source role. Italic display, Inter UI; script is decorative Latin only."
+      },
+      "catalog-display-laptop": {
+        "displayName": "Catalog / display laptop",
+        "purpose": "Exact /mau-thiep opening only; responsive source role. Italic display, Inter UI; script is decorative Latin only."
+      },
+      "catalog-display-tablet": {
+        "displayName": "Catalog / display tablet",
+        "purpose": "Exact /mau-thiep opening only; responsive source role. Italic display, Inter UI; script is decorative Latin only."
+      },
+      "catalog-display-mobile": {
+        "displayName": "Catalog / display mobile",
+        "purpose": "Exact /mau-thiep opening only; responsive source role. Italic display, Inter UI; script is decorative Latin only."
+      },
+      "catalog-description": {
+        "displayName": "Catalog / description",
+        "purpose": "Exact /mau-thiep opening only; responsive source role. Italic display, Inter UI; script is decorative Latin only."
+      },
+      "catalog-description-tablet": {
+        "displayName": "Catalog / description tablet",
+        "purpose": "Exact /mau-thiep opening only; responsive source role. Italic display, Inter UI; script is decorative Latin only."
+      },
+      "catalog-description-mobile": {
+        "displayName": "Catalog / description mobile",
+        "purpose": "Exact /mau-thiep opening only; responsive source role. Italic display, Inter UI; script is decorative Latin only."
+      },
+      "catalog-search-input": {
+        "displayName": "Catalog / search input",
+        "purpose": "Exact /mau-thiep opening only; responsive source role. Italic display, Inter UI; script is decorative Latin only."
+      },
+      "catalog-control-large": {
+        "displayName": "Catalog / control large",
+        "purpose": "Exact /mau-thiep opening only; responsive source role. Italic display, Inter UI; script is decorative Latin only."
+      },
+      "catalog-control": {
+        "displayName": "Catalog / control",
+        "purpose": "Exact /mau-thiep opening only; responsive source role. Italic display, Inter UI; script is decorative Latin only."
+      },
+      "catalog-control-compact": {
+        "displayName": "Catalog / control compact",
+        "purpose": "Exact /mau-thiep opening only; responsive source role. Italic display, Inter UI; script is decorative Latin only."
+      },
+      "catalog-category": {
+        "displayName": "Catalog / category",
+        "purpose": "Exact /mau-thiep opening only; responsive source role. Italic display, Inter UI; script is decorative Latin only."
+      },
+      "catalog-reference-library": {
+        "displayName": "Catalog / reference library",
+        "purpose": "Exact /mau-thiep opening only; responsive source role. Italic display, Inter UI; script is decorative Latin only."
+      },
+      "catalog-reference-library-mobile": {
+        "displayName": "Catalog / reference library mobile",
+        "purpose": "Exact /mau-thiep opening only; responsive source role. Italic display, Inter UI; script is decorative Latin only."
+      },
+      "catalog-script": {
+        "displayName": "Catalog / script",
+        "purpose": "Exact /mau-thiep opening only; responsive source role. Italic display, Inter UI; script is decorative Latin only."
+      },
+      "catalog-script-mobile": {
+        "displayName": "Catalog / script mobile",
+        "purpose": "Exact /mau-thiep opening only; responsive source role. Italic display, Inter UI; script is decorative Latin only."
+      },
+      "catalog-brand-desktop": {
+        "displayName": "Catalog / brand desktop",
+        "purpose": "Exact /mau-thiep opening only; responsive source role. Italic display, Inter UI; script is decorative Latin only."
+      },
+      "catalog-brand-laptop": {
+        "displayName": "Catalog / brand laptop",
+        "purpose": "Exact /mau-thiep opening only; responsive source role. Italic display, Inter UI; script is decorative Latin only."
+      },
+      "catalog-brand-mobile": {
+        "displayName": "Catalog / brand mobile",
+        "purpose": "Exact /mau-thiep opening only; responsive source role. Italic display, Inter UI; script is decorative Latin only."
+      },
+      "public-navigation": {
+        "displayName": "public navigation",
+        "purpose": "Current compact shared public header; Inter UI and incumbent Lovea Display wordmark."
+      },
+      "public-action": {
+        "displayName": "public action",
+        "purpose": "Current compact shared public header; Inter UI and incumbent Lovea Display wordmark."
+      },
+      "public-action-phone": {
+        "displayName": "public action phone",
+        "purpose": "Current compact shared public header; Inter UI and incumbent Lovea Display wordmark."
+      },
+      "public-brand": {
+        "displayName": "public brand",
+        "purpose": "Current compact shared public header; Inter UI and incumbent Lovea Display wordmark."
+      },
+      "public-brand-compact": {
+        "displayName": "public brand compact",
+        "purpose": "Current compact shared public header; Inter UI and incumbent Lovea Display wordmark."
+      },
+      "about-display": {
+        "displayName": "about display",
+        "purpose": "About-only source-backed role; see DESIGN.md for italic, breakpoint and local caption overrides."
+      },
+      "about-display-phone": {
+        "displayName": "about display phone",
+        "purpose": "About-only source-backed role; see DESIGN.md for italic, breakpoint and local caption overrides."
+      },
+      "about-section-heading": {
+        "displayName": "about section heading",
+        "purpose": "About-only source-backed role; see DESIGN.md for italic, breakpoint and local caption overrides."
+      },
+      "about-story-headline": {
+        "displayName": "about story headline",
+        "purpose": "About-only source-backed role; see DESIGN.md for italic, breakpoint and local caption overrides."
+      },
+      "about-body": {
+        "displayName": "about body",
+        "purpose": "About-only source-backed role; see DESIGN.md for italic, breakpoint and local caption overrides."
+      },
+      "about-hero-body": {
+        "displayName": "about hero body",
+        "purpose": "About-only source-backed role; see DESIGN.md for italic, breakpoint and local caption overrides."
+      },
+      "about-body-phone": {
+        "displayName": "about body phone",
+        "purpose": "About-only source-backed role; see DESIGN.md for italic, breakpoint and local caption overrides."
+      },
+      "about-action": {
+        "displayName": "about action",
+        "purpose": "About-only source-backed role; see DESIGN.md for italic, breakpoint and local caption overrides."
+      },
+      "about-footer": {
+        "displayName": "about footer",
+        "purpose": "About-only source-backed role; see DESIGN.md for italic, breakpoint and local caption overrides."
+      },
+      "account-display": {
+        "displayName": "account display",
+        "scope": "Exact /dang-nhap and /dang-ky only.",
+        "purpose": "Compact account-specific role extracted from implemented source."
+      },
+      "account-display-phone": {
+        "displayName": "account display phone",
+        "scope": "Exact /dang-nhap and /dang-ky only.",
+        "purpose": "Compact account-specific role extracted from implemented source."
+      },
+      "account-provider-label": {
+        "displayName": "account provider label",
+        "scope": "Exact /dang-nhap and /dang-ky only.",
+        "purpose": "Local Google Sans500 subset for provider labels and redirecting copy only; leaves all other Lovea font roles intact."
+      },
+      "account-input": {
+        "displayName": "account input",
+        "scope": "Exact /dang-nhap and /dang-ky only.",
+        "purpose": "16px input text at every width."
+      },
+      "account-mode-label": {
+        "displayName": "account mode label",
+        "scope": "Exact /dang-nhap and /dang-ky only.",
+        "purpose": "Compact account-specific role extracted from implemented source."
+      },
+      "account-field-label": {
+        "displayName": "account field label",
+        "scope": "Exact /dang-nhap and /dang-ky only.",
+        "purpose": "Compact account-specific role extracted from implemented source."
+      },
+      "account-provider-status": {
+        "displayName": "account provider status",
+        "scope": "Exact /dang-nhap and /dang-ky only.",
+        "purpose": "Compact account-specific role extracted from implemented source."
+      }
+    },
+    "shadows": [
+      {
+        "name": "catalog-search",
+        "value": "0 8px 30px #260b1029",
+        "purpose": "Ambient material depth in exact catalog opening only."
+      },
+      {
+        "name": "catalog-category-panel",
+        "value": "0 10px 28px #53201212",
+        "purpose": "Ambient material depth in exact catalog opening only."
+      },
+      {
+        "name": "catalog-category-active",
+        "value": "0 5px 15px #490b151c",
+        "purpose": "Ambient material depth in exact catalog opening only."
+      },
+      {
+        "name": "catalog-header-create",
+        "value": "0 5px 20px #490b1519",
+        "purpose": "Ambient material depth in exact catalog opening only."
+      },
+      {
+        "name": "public-menu",
+        "value": "0 12px 28px #260b1026",
+        "purpose": "Compact right-anchored mobile menu only."
+      },
+      {
+        "name": "about-button-hover",
+        "value": "0 6px 16px #3b050e20",
+        "purpose": "About CTA hover; control stays fixed."
+      },
+      {
+        "name": "about-laptop-screen",
+        "value": "0 9px 16px #694a3533",
+        "purpose": "CSS laptop around genuine editor capture."
+      },
+      {
+        "name": "about-laptop-base",
+        "value": "0 9px 14px #714b3440",
+        "purpose": "Contact depth under laptop base."
+      },
+      {
+        "name": "about-editor-palette",
+        "value": "0 8px 17px #77513929",
+        "purpose": "Aria-hidden decorative palette only."
+      }
+    ],
+    "motion": [
+      {
+        "name": "catalog-state",
+        "value": "160ms",
+        "purpose": "Control color/border feedback."
+      },
+      {
+        "name": "catalog-header",
+        "value": "discrete scroll range 0px–1px; border160ms",
+        "purpose": "Compositor Ivory backing and wine native labels swap in steps(1,end); no background fade or label transition. Scoped readability state retained under reduced motion."
+      },
+      {
+        "name": "catalog-arrival",
+        "value": "850ms cubic-bezier(.16,1,.3,1)",
+        "purpose": "Once per scene mount; settle on input."
+      },
+      {
+        "name": "catalog-title",
+        "value": "600ms; stagger 70ms",
+        "purpose": "Two HTML title lines; no text opacity fade."
+      },
+      {
+        "name": "catalog-flourish",
+        "value": "950ms",
+        "purpose": "Decorative SVG stroke only."
+      },
+      {
+        "name": "catalog-light",
+        "value": "14s ease-in-out alternate",
+        "purpose": "Opacity .35 to .7; paused offscreen/hidden/reduced."
+      },
+      {
+        "name": "home-pointer-intent",
+        "value": "400ms",
+        "purpose": "Actual mouse coordinate movement only; Home opt-in, stationary boundary changes do not arm."
+      },
+      {
+        "name": "home-scroll-settle",
+        "value": "200ms",
+        "purpose": "Cancel previews and block new intent after wheel/page scroll; does not pause both tracks."
+      },
+      {
+        "name": "home-swipe-click-suppression",
+        "value": "500ms",
+        "purpose": "Only prevent accidental click after actual gesture/cancel, never block native touch/wheel scrolling."
+      },
+      {
+        "name": "about-title",
+        "value": "850ms cubic-bezier(.16,1,.3,1)",
+        "purpose": "Finite9px title arrival;opacity.75 to1."
+      },
+      {
+        "name": "about-scene",
+        "value": "1000ms cubic-bezier(.16,1,.3,1)",
+        "purpose": "Finite10px/6px and1deg image settle."
+      },
+      {
+        "name": "about-heart",
+        "value": "1100ms cubic-bezier(.16,1,.3,1)",
+        "purpose": "Decorative SVG pathLength1 stroke."
+      },
+      {
+        "name": "about-reveal",
+        "value": "700ms opacity/transform;800ms clip-path; cubic-bezier(.16,1,.3,1)",
+        "purpose": "Initially below-viewport targets;one-shot12% observer;opacity.8,image3% clip,editor12px,audience8px."
+      },
+      {
+        "name": "about-feedback",
+        "value": "180ms ease normal motion;0s effective reduced motion",
+        "purpose": "CTA color/border/shadow feedback changes and returns in both modes. Browser computed transitionDuration is0s under reduced motion; nominal scoped100ms is overridden by existing global preference rules,not a measured running duration. Arrow translation is removed."
+      },
+      {
+        "name": "about-audience-hover",
+        "value": "260ms surface;500ms image cubic-bezier(.16,1,.3,1)",
+        "purpose": "Fine-hover only:surface-4px,image1.03;reduced motion removes transforms."
+      },
+      {
+        "name": "account-feedback",
+        "value": "160ms color/border;0s effective reduced motion",
+        "purpose": "Account controls only;no ornamental entrance or moving targets. Real pending spinner has readable accompanying text."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "catalog-phone",
+        "value": "767px"
+      },
+      {
+        "name": "catalog-rail",
+        "value": "900px"
+      },
+      {
+        "name": "catalog-filter-reflow",
+        "value": "1050px"
+      },
+      {
+        "name": "catalog-laptop",
+        "value": "1439px"
+      },
+      {
+        "name": "public-header-compact",
+        "value": "1100px"
+      },
+      {
+        "name": "public-phone-actions",
+        "value": "600px"
+      },
+      {
+        "name": "catalog-sidebar-desktop",
+        "value": "1100px"
+      },
+      {
+        "name": "catalog-sidebar-wide",
+        "value": "1400px"
+      },
+      {
+        "name": "about-wide",
+        "value": "1280px"
+      },
+      {
+        "name": "about-tablet",
+        "value": "900px"
+      },
+      {
+        "name": "about-phone",
+        "value": "640px"
+      },
+      {
+        "name": "about-footer-tablet",
+        "value": "800px"
+      },
+      {
+        "name": "about-footer-phone",
+        "value": "560px"
+      },
+      {
+        "name": "account-single-column",
+        "value": "900px"
+      },
+      {
+        "name": "account-edge-to-edge",
+        "value": "480px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Catalog Search Submit",
+      "kind": "button",
+      "description": "Gradient Burgundy action nested in the catalog search; exact route only.",
+      "html": "<button class=\"ds-catalog-submit\" type=\"button\">Tìm kiếm <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" aria-hidden=\"true\"><path d=\"m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5Z\"/></svg></button>",
+      "css": ".ds-catalog-submit{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-width:154px;height:52px;border:0;border-radius:999px;padding:0 16px;background:linear-gradient(145deg,#ad2840,#6a0a1e 75%);color:#fff8ef;font:400 17px Inter,system-ui,sans-serif;transition:filter 160ms}.ds-catalog-submit:hover{filter:brightness(1.1)}.ds-catalog-submit:focus-visible{outline:2px solid #f2d9ac;outline-offset:4px}.ds-catalog-submit:active{filter:brightness(.96)}"
+    },
+    {
+      "name": "Catalog Search Field",
+      "kind": "input",
+      "refersTo": "catalog-search",
+      "description": "Ivory pill, stable 16px input and visible shared focus.",
+      "html": "<label class=\"ds-catalog-search\"><svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" aria-hidden=\"true\"><circle cx=\"10\" cy=\"10\" r=\"7\"/><path d=\"m15 15 6 6\"/></svg><input aria-label=\"Tìm mẫu thiệp\" placeholder=\"Tên mẫu, phong cách, mã thiệp...\"></label>",
+      "css": ".ds-catalog-search{display:flex;align-items:center;gap:14px;max-width:640px;height:66px;padding:5px 22px;border:2px solid #fff8ef;border-radius:999px;background:linear-gradient(110deg,#fff8ef,#f2ded0);box-shadow:0 8px 30px #260b1029;color:#790c24}.ds-catalog-search input{width:100%;min-width:0;border:0;outline:0;background:transparent;color:#38221c;font:400 16px/1.5 Inter,system-ui,sans-serif}.ds-catalog-search input::placeholder{color:#746156;opacity:1}.ds-catalog-search:focus-within{outline:2px solid #f2d9ac;outline-offset:4px}"
+    },
+    {
+      "name": "Catalog Native Filter",
+      "kind": "input",
+      "refersTo": "catalog-filter",
+      "description": "Historical093 inline filter; current094 sidebar uses8px radius,13px desktop/16px compact input.",
+      "html": "<label class=\"ds-catalog-filter\">Màu sắc<select><option>Tất cả</option><option>Đỏ</option></select></label>",
+      "css": ".ds-catalog-filter{display:flex;align-items:center;gap:17px;color:#38221c;font:400 15px Inter,system-ui,sans-serif}.ds-catalog-filter select{height:44px;min-width:150px;padding:0 20px;color:#38221c;border:1px solid #d9baa6;border-radius:14px;background:#fffaf4e0;font:400 15px Inter,system-ui,sans-serif;transition:border-color 160ms,background-color 160ms}.ds-catalog-filter select:hover{border-color:#790c24;background:#fff8ef}.ds-catalog-filter select:focus-visible{outline:2px solid #790c24;outline-offset:3px}"
+    },
+    {
+      "name": "Catalog Category",
+      "kind": "nav",
+      "description": "Historical093 horizontal panel; replaced on catalog by094 single-DOM sidebar disclosure. Kept as provenance, not current layout.",
+      "html": "<nav class=\"ds-catalog-panel\" aria-label=\"Lọc phong cách\"><button type=\"button\" aria-pressed=\"true\">Tất cả</button><button type=\"button\" aria-pressed=\"false\">Lãng mạn &amp; Thanh lịch</button></nav>",
+      "css": ".ds-catalog-panel{display:flex;gap:0;padding:8px 10px;border:1px solid #fff8ef;border-radius:28px;background:#fff8ef94;backdrop-filter:blur(8px);box-shadow:0 10px 28px #53201212}.ds-catalog-panel button{min-height:76px;max-width:180px;padding:0 20px;border:0;border-radius:17px;background:transparent;color:#38221c;font:400 16px/1.4 Inter,system-ui,sans-serif;transition:background-color 160ms,color 160ms}.ds-catalog-panel button[aria-pressed=\"true\"]{background:linear-gradient(145deg,#982237,#590617 80%);color:#fff8ef;box-shadow:0 5px 15px #490b151c}.ds-catalog-panel button:not([aria-pressed=\"true\"]):hover{background:#790c240d}.ds-catalog-panel button:focus-visible{outline:2px solid #790c24;outline-offset:3px}"
+    },
+    {
+      "name": "Catalog Quick Style",
+      "kind": "chip",
+      "description": "User-pinned40px desktop chip geometry (brief VIII); phone/tablet target grows to44px (brief XIV). Exact catalog only.",
+      "html": "<button class=\"ds-catalog-chip\" type=\"button\" aria-pressed=\"false\">Lãng mạn</button>",
+      "css": ".ds-catalog-chip{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:7px 20px;border:1px solid #f4d6c99c;border-radius:999px;background:#aa7d675e;color:#fff8ef;font:400 15px/1.3 Inter,system-ui,sans-serif;transition:background-color 160ms,border-color 160ms}.ds-catalog-chip:hover,.ds-catalog-chip[aria-pressed=\"true\"]{background:#790c24ba;border-color:#fff8ef}.ds-catalog-chip:focus-visible{outline:2px solid #f2d9ac;outline-offset:4px}@media(max-width:900px){.ds-catalog-chip{min-height:44px}}"
+    },
+    {
+      "name": "Public Compact Action",
+      "kind": "button",
+      "description": "Shared14px action geometry;actual header gradient on wine.",
+      "html": "<button class=\"ds-public-action\" type=\"button\">Tạo thiệp ngay</button>",
+      "css": ".ds-public-action{min-height:44px;padding:9px 16px;border:0;border-radius:14px;background:linear-gradient(140deg,#a21c35,#790c24 80%);color:#fff8ef;font:500 14px Inter,system-ui,sans-serif}.ds-public-action:hover{filter:brightness(1.1)}.ds-public-action:focus-visible{outline:2px solid #790c24;outline-offset:3px}@media(max-width:600px){.ds-public-action{font-size:12px;padding-inline:12px}}"
+    },
+    {
+      "name": "Public Compact Menu",
+      "kind": "nav",
+      "description": "Right-anchored popup menu material;stateful container positioning belongs to header.",
+      "html": "<nav class=\"ds-public-menu\" aria-label=\"Điều hướng\"><a href=\"/mau-thiep\" aria-current=\"page\">Mẫu thiệp</a><a href=\"/bang-gia\">Bảng giá</a></nav>",
+      "css": ".ds-public-menu{width:min(280px,calc(100vw - 32px));padding:8px;border:1px solid #d9baa6;border-radius:16px;background:#fff8ef;box-shadow:0 12px 28px #260b1026}.ds-public-menu a{display:flex;align-items:center;min-height:44px;padding:10px 14px;border-radius:10px;color:#790c24;font:400 14px/1.5 Inter,system-ui,sans-serif;text-decoration:none}.ds-public-menu a:hover{background:#f5e8dc}.ds-public-menu [aria-current=\"page\"]{background:#790c24;color:#fff8ef}.ds-public-menu a:focus-visible{outline:2px solid #790c24;outline-offset:3px}"
+    },
+    {
+      "name": "Catalog Compact Disclosure",
+      "kind": "custom",
+      "description": "One native disclosure used as sidebar/compact filters;real page owns options,state and callbacks.",
+      "html": "<details class=\"ds-catalog-details\" open><summary>Bộ lọc mẫu thiệp</summary><label>Màu sắc<select><option>Tất cả</option><option>Đỏ</option></select></label></details>",
+      "css": ".ds-catalog-details{max-width:224px;border:1px solid #d9baa6;border-radius:14px;background:#fff8ef;color:#38221c;overflow:clip;font:400 13px/1.4 Inter,system-ui,sans-serif}.ds-catalog-details summary{display:flex;align-items:center;min-height:52px;padding:12px 14px;color:#790c24;font-size:14px;font-weight:600;cursor:pointer}.ds-catalog-details label{display:grid;gap:7px;padding:0 14px 16px;font-size:12px;font-weight:600}.ds-catalog-details select{height:44px;min-width:0;padding:0 34px 0 11px;border:1px solid #d9baa6;border-radius:8px;background:#fffaf4;color:#38221c;font:400 13px Inter,system-ui,sans-serif}.ds-catalog-details :is(summary,select):focus-visible{outline:2px solid #790c24;outline-offset:3px}.ds-catalog-details select:hover{border-color:#790c24}@media(max-width:1099px){.ds-catalog-details{max-width:none}.ds-catalog-details select{font-size:16px}}"
+    },
+    {
+      "name": "About Burgundy Action",
+      "kind": "button",
+      "refersTo": "about-button",
+      "description": "Visual sample; actual hero button focuses/scrolls story. About desktop min36px,narrow/coarse44px.",
+      "html": "<button class=\"ds-about-button\" type=\"button\">Khám phá Lovea <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5l7 7-7 7\"/></svg></button>",
+      "css": ".ds-about-button{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:36px;padding:9px 23px;border:1px solid transparent;border-radius:999px;background:#78041e;color:#fff4e7;text-decoration:none;font:600 clamp(11px,1.02vw,13px)/1.3 Inter,sans-serif;cursor:pointer;transition:background-color 180ms ease,border-color 180ms ease,box-shadow 180ms ease}.ds-about-button svg{flex-shrink:0;transition:transform 180ms ease}.ds-about-button:hover{background:#9b1230;box-shadow:0 6px 16px #3b050e20}.ds-about-button:hover svg{transform:translateX(3px)}.ds-about-button:active{background:#530515;box-shadow:none}.ds-about-button:focus-visible{outline:2px solid #8c1230;outline-offset:4px}@media(max-width:900px),(pointer:coarse){.ds-about-button{min-height:44px;font-size:12px}}@media(prefers-reduced-motion:reduce){.ds-about-button{transition-duration:0s}.ds-about-button svg{transition:none}.ds-about-button:hover svg{transform:none}}"
+    },
+    {
+      "name": "About Final Ivory Action",
+      "kind": "button",
+      "refersTo": "about-button-ivory",
+      "description": "Real template destination; dark backing shows actual final-banner focus.",
+      "html": "<div class=\"ds-about-final\"><a class=\"ds-about-button ds-about-ivory\" href=\"/mau-thiep\">Khám phá mẫu thiệp <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5l7 7-7 7\"/></svg></a></div>",
+      "css": ".ds-about-button{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:36px;padding:9px 23px;border:1px solid transparent;border-radius:999px;background:#78041e;color:#fff4e7;text-decoration:none;font:600 clamp(11px,1.02vw,13px)/1.3 Inter,sans-serif;cursor:pointer;transition:background-color 180ms ease,border-color 180ms ease,box-shadow 180ms ease}.ds-about-button svg{flex-shrink:0;transition:transform 180ms ease}.ds-about-button:hover{background:#9b1230;box-shadow:0 6px 16px #3b050e20}.ds-about-button:hover svg{transform:translateX(3px)}.ds-about-button:active{background:#530515;box-shadow:none}.ds-about-button:focus-visible{outline:2px solid #8c1230;outline-offset:4px}@media(max-width:900px),(pointer:coarse){.ds-about-button{min-height:44px;font-size:12px}}@media(prefers-reduced-motion:reduce){.ds-about-button{transition-duration:0s}.ds-about-button svg{transition:none}.ds-about-button:hover svg{transform:none}}.ds-about-final{padding:20px;background:#640616}.ds-about-final .ds-about-button{min-height:32px;padding:8px 24px;font-size:10px}.ds-about-final .ds-about-button:focus-visible{outline-color:#f2d6ac}@media(min-width:1280px){.ds-about-final .ds-about-button{min-height:40px;font-size:12px}}@media(max-width:900px),(pointer:coarse){.ds-about-final .ds-about-button{min-height:44px;font-size:12px}}@media(max-width:640px){.ds-about-final .ds-about-button{padding-inline:18px;font-size:11px}}.ds-about-ivory{background:#ffecdc;color:#6d0d20}.ds-about-ivory:hover{background:#fff9f2;color:#6d0d20}"
+    },
+    {
+      "name": "About Final Outline Action",
+      "kind": "button",
+      "refersTo": "about-button-outline",
+      "description": "Actual registration destination; About final banner only.",
+      "html": "<div class=\"ds-about-final\"><a class=\"ds-about-button ds-about-outline\" href=\"/dang-ky\">Tạo tài khoản</a></div>",
+      "css": ".ds-about-button{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:36px;padding:9px 23px;border:1px solid transparent;border-radius:999px;background:#78041e;color:#fff4e7;text-decoration:none;font:600 clamp(11px,1.02vw,13px)/1.3 Inter,sans-serif;cursor:pointer;transition:background-color 180ms ease,border-color 180ms ease,box-shadow 180ms ease}.ds-about-button svg{flex-shrink:0;transition:transform 180ms ease}.ds-about-button:hover{background:#9b1230;box-shadow:0 6px 16px #3b050e20}.ds-about-button:hover svg{transform:translateX(3px)}.ds-about-button:active{background:#530515;box-shadow:none}.ds-about-button:focus-visible{outline:2px solid #8c1230;outline-offset:4px}@media(max-width:900px),(pointer:coarse){.ds-about-button{min-height:44px;font-size:12px}}@media(prefers-reduced-motion:reduce){.ds-about-button{transition-duration:0s}.ds-about-button svg{transition:none}.ds-about-button:hover svg{transform:none}}.ds-about-final{padding:20px;background:#640616}.ds-about-final .ds-about-button{min-height:32px;padding:8px 24px;font-size:10px}.ds-about-final .ds-about-button:focus-visible{outline-color:#f2d6ac}@media(min-width:1280px){.ds-about-final .ds-about-button{min-height:40px;font-size:12px}}@media(max-width:900px),(pointer:coarse){.ds-about-final .ds-about-button{min-height:44px;font-size:12px}}@media(max-width:640px){.ds-about-final .ds-about-button{padding-inline:18px;font-size:11px}}.ds-about-outline{background:#43090f40;color:#fff4e7;border-color:#eaceba}.ds-about-outline:hover{background:#43090f}"
+    },
+    {
+      "name": "About Story Quote",
+      "kind": "custom",
+      "refersTo": "about-quote",
+      "description": "Brand-authored static quote; not a customer testimonial.",
+      "html": "<blockquote class=\"ds-about-quote\">“Kể câu chuyện tình yêu bằng một lời mời mang dấu ấn của hai bạn.”<cite>— Lovea</cite></blockquote>",
+      "css": ".ds-about-quote{max-width:220px;background:#f5e1d6;border:0;border-radius:14px;margin:0;padding:24px 21px 20px;font:italic 500 clamp(14px,1.35vw,18px)/1.55 \"Lovea Display\",Georgia,serif;color:#8c1230}.ds-about-quote cite{display:block;margin-top:6px;color:#62423e;font:400 11px/1.5 Inter,sans-serif}@media(max-width:900px){.ds-about-quote{max-width:none;padding:16px 24px;text-align:center}.ds-about-quote cite{display:inline;margin-left:10px}}@media(max-width:640px){.ds-about-quote{padding:23px;font-size:17px}.ds-about-quote cite{display:block;margin:9px 0 0;font-size:12px}}"
+    },
+    {
+      "name": "Account Email Field",
+      "kind": "input",
+      "refersTo": "account-input",
+      "description": "Associated native email input;16px text and44px control in the account variant.",
+      "html": "<label class=\"ds-account-field\" for=\"ds-account-email\">Email<input id=\"ds-account-email\" type=\"email\" autocomplete=\"email\" inputmode=\"email\" required maxlength=\"254\" /></label>",
+      "css": ".ds-account-field { display:block;color:#38221c;font:500 12px/1.6 Inter,sans-serif; } .ds-account-field input { display:block;width:100%;min-height:44px;height:44px;margin-top:5px;padding:9px 12px;border:1px solid #d9baa6;border-radius:8px;background:#fff;color:#38221c;font:400 16px/1.5 Inter,sans-serif; } .ds-account-field input:disabled { background:#f3e8e4; } .ds-account-field input:focus-visible { outline:2px solid #790c24;outline-offset:1px; }"
+    },
+    {
+      "name": "Account Mode Navigation",
+      "kind": "nav",
+      "refersTo": "account-mode-link",
+      "description": "Two native route links with aria-current;account-only rail.",
+      "html": "<nav class=\"ds-account-modes\" aria-label=\"Đăng nhập hoặc tạo tài khoản\"><a href=\"/dang-nhap\" aria-current=\"page\">Đăng nhập</a><a href=\"/dang-ky\">Đăng ký</a></nav>",
+      "css": ".ds-account-modes { display:grid;grid-template-columns:1fr 1fr;gap:3px;padding:3px;border-radius:10px;background:#f5e8dc; } .ds-account-modes a { display:flex;align-items:center;justify-content:center;min-height:40px;border-radius:8px;color:#70564b;font:500 13px/1.4 Inter,sans-serif;text-decoration:none;transition:background-color 160ms,color 160ms; } .ds-account-modes [aria-current='page'] { background:#790c24;color:#fff8ef; } .ds-account-modes a:not([aria-current]):hover { background:#fff8ef;color:#790c24; } .ds-account-modes a:focus-visible { outline:2px solid #790c24;outline-offset:3px; } @media(max-width:900px) { .ds-account-modes a { min-height:44px; } } @media(prefers-reduced-motion:reduce) { .ds-account-modes a { transition:none; } }"
+    }
+  ],
+  "catalogCinema": {
+    "scope": "Catalog artwork/H1/motion opening remains exact /mau-thiep; shared palette/type/control promoted to public shell by094.",
+    "mode": "Operate: discover/filter/select with user-pinned cinematic art; code-led build",
+    "approval": "Additive reference brief spec093; merge existing system and preserve spec092.",
+    "sourceStyles": "src/styles/lovea-catalog-cinema.css",
+    "sourceComponents": [
+      "src/features/marketing/catalog/CatalogCinematicHero.tsx",
+      "src/features/marketing/catalog/CatalogDiscoveryControls.tsx",
+      "src/features/marketing/catalog/useCatalogCinema.ts",
+      "src/components/layout/Header.tsx",
+      "src/app/router/AppRouter.tsx"
+    ],
+    "tokenPrefix": "catalog-",
+    "rampPolicy": "OKLCH ramps are derived swatch previews only; canonical source CSS values remain normative.",
+    "narrative": {
+      "northStar": "Khung phim cưới Burgundy",
+      "overview": "Catalog là luồng thao tác tìm, lọc và chọn mẫu thật, mang hình thức một cảnh phim cưới: nhung Burgundy, giấy Ivory, ánh Champagne và phong thư nhiều lớp. Ảnh nguyên bản sinh riêng cho vật liệu; logo, H1, mô tả, tìm kiếm, danh mục và bộ lọc là DOM/SVG thật. Nguồn quyết định: `../../specs/093-catalog-cinematic-reference/brief.vi.md` và `surface-brief.md`; nguồn token: `src/styles/lovea-catalog-cinema.css`.",
+      "rules": [
+        {
+          "name": "The Public Shell Rule",
+          "body": "Theo phê duyệt spec094, màu/chữ/control kế thừa catalog dùng chung trong nhánh public; cảnh nhiều lớp, chữ script, eyebrow và các lớp kính/gradient tham chiếu vẫn gắn với thành phần đã có. Không áp dụng lớp public lên editor, admin hoặc tài liệu thiệp.",
+          "section": "colors"
+        },
+        {
+          "name": "The Decoration Only Rule",
+          "body": "Local **Lovea Catalog Script** là Allura 400 Latin (`public/fonts/catalog/allura-400-latin.woff2`), chỉ cho chữ trang trí “Our Wedding”, ẩn khỏi cây accessibility. Không dùng font Latin này cho tên tiếng Việt, UI hoặc H1.",
+          "section": "typography"
+        }
+      ],
+      "keyCharacteristics": [
+        "Phạm vi chính xác một route, với token có tiền tố `catalog-`.",
+        "Màu giấy–rượu vang và serif Việt hóa; ảnh trang trí không gánh chức năng UI.",
+        "Nội dung, kết quả và đường đi dùng dữ liệu/catalog callback hiện có.",
+        "Chuyển động trang trí độc lập với vùng nhập và điều khiển."
+      ],
+      "dos": [
+        "**Do** giữ mọi nhãn/tiêu đề/control dưới dạng DOM, ảnh nguyên bản chỉ mang vật liệu và minh họa.",
+        "**Do** giới hạn token/style `catalog-` vào exact route `/mau-thiep`, dùng callback và số lượng mẫu thật.",
+        "**Do** giữ nội dung đọc và điều khiển tương tác được khi motion tắt, art chưa tải hoặc reduced motion bật."
+      ],
+      "donts": [
+        "**Don't** biến eyebrow, kính mờ, gradient và hai dòng tiêu đề được khóa riêng trong tham chiếu này thành mặc định cho các màn hình khác.",
+        "**Don't** sửa nhận diện Home/admin, mở thiệp, animation hoặc cơ chế Card spec092 để hợp thức hóa opening mới."
+      ]
+    },
+    "art": "Original generated backdrop, stationery, filmstrip, petal are separate from native HTML/SVG UI.",
+    "preserved": [
+      "Admin/editor/original invitation documents",
+      "Card geometry/photos/content and092 preview rendering",
+      "Exact catalog artwork and H1 structure"
+    ],
+    "referenceExceptions": [
+      "User-pinned uppercase library label and rules; mobile decorative label 10px is not a future functional text token.",
+      "User-pinned local glass and Burgundy gradients; no global material replacement.",
+      "Two exact HTML H1 lines requested by reference."
+    ],
+    "motionSafety": {
+      "reduced": "No decorative entrances, light loop or layer travel; controls remain usable. Discrete header readability state remains enabled through scoped !important animation/timeline/range rules.",
+      "pause": "IntersectionObserver, document visibility, unmount cleanup.",
+      "pointer": "Only fine hover mouse; no touch pointer parallax.",
+      "raf": "Event-driven settling, exact target snap and data-cinema-raf idle; pointer return x/y exactly0 at scroll top. Stationary250ms dwell verified, not a runtime delay."
+    },
+    "evidence": "../../specs/093-catalog-cinematic-reference/",
+    "notCanonized": [
+      "Desktop quick-chip height40px follows brief VIII (36–40px); max900px uses44px. This scoped desktop geometry does not change the shared touch-target rule.",
+      "Pre-existing historical Home prose and earlier card-preview documentation are preserved, not re-audited."
+    ],
+    "headerState": {
+      "scope": "Exact catalog only",
+      "native": "CSS scroll(root block) timeline; discrete opacity steps(1,end), range0px–1px. Ivory backing +wine native labels; aria-hidden visual Ivory clones. One interactive control per action.",
+      "fallback": "Passive intent (wheel/touch/keyboard) and scroll set data-scrolled; no preventDefault or native scroll interception.",
+      "transitions": "Border160ms only; labels none; no200ms background fade.",
+      "reducedMotion": "Scoped !important timeline/animation state overrides global animation:none for readable discrete state only; decorative motion remains disabled.",
+      "review": "Source synchronized after parent fix; final motion reviewer verdict is tracked by parent."
+    },
+    "supersededBy": "094-public-motion-system: exact-route-only material restriction replaced by explicit user approval; historical093 evidence retained."
+  },
+  "publicSystem": {
+    "feature": "095-catalog-base-sync",
+    "approval": "User explicitly adopted catalog design as shared base across all public pages; additive merge authorized.",
+    "source": [
+      "src/styles/lovea-public-system.css",
+      "src/styles/lovea-catalog-compact.css",
+      "src/styles/lovea-collection-compact.css",
+      "src/features/marketing/catalog/CatalogDiscoveryControls.tsx",
+      "src/features/marketing/useWallInteraction.ts",
+      "src/features/marketing/LoveaCollections.tsx",
+      "src/styles/lovea-template-rails.css",
+      "src/components/common/card-preview/useCardPreview.ts",
+      "src/app/router/AppRouter.tsx"
+    ],
+    "boundary": "lovea-public-shell route branch only; excludes admin/editor/original invitation routes",
+    "header": {
+      "height": "clamp(60px,5.86vw,78px);64px at max900px",
+      "brand": "clamp(28px,2.7vw,37px);27px glyph;27px text at max640px",
+      "nav": "Static flow;11px/400;min34px desktop,44px coarse pointer",
+      "actions": "10px/500;pill32px desktop;12px/min44px at max900px;login/create hidden at max640px",
+      "menu": "max240px/viewport minus32px;right16px;header gap8px;padding6px;radius12px;item44px/13px;max-height viewport minus96px;internal overflow",
+      "catalogState": "Preserve093 discrete readable state and specific scrolled Ivory fallback before @supports.",
+      "source": "src/styles/lovea-reference-header.css;eager Header import;unconditional public-shell class",
+      "palette": "Dark heroes retain bright top then paper/Wine scrolled;account and generic non-dark headers use paper/Wine from entry",
+      "logout": "Eager header style;12px/min44px;bright on dark hero,Wine scrolled/paper;hidden at max600px",
+      "dismissal": "Shared Escape/focus return,outside pointer/focus and navigation dismissal"
+    },
+    "catalog": {
+      "sidebar": "200px/gap24px from1400px;192px/gap20px at1100?1399px;sticky top100px",
+      "compact": "Below1100px native details default closed on breakpoint;one set of controls;two-column styles/metadata",
+      "results": "4/3/2 columns;native sort+live count toolbar;real data and URL state",
+      "transition": "transparent68%,ivory alpha80%/93%,ivory100%;padding88px/22px phone;keeps quick labels on dark material",
+      "collection": "Separate compact old filter layout;metadata/handlers retained",
+      "styleItem": "36px/12px desktop;44px/13px narrow or coarsepointer"
+    },
+    "homeRails": {
+      "intentMs": 400,
+      "scrollCooldownMs": 200,
+      "gestureThresholdPx": 8,
+      "swipeClickSuppressionMs": 500,
+      "eligibility": "Genuine pointer movement >=.5px,connected hit target,visible Home;stationary crossings do not arm",
+      "ownRowPause": [
+        "active/returning preview",
+        "keyboard focus-visible",
+        "own touch gesture/native horizontal inertia"
+      ],
+      "sharedPause": [
+        "explicit global button",
+        "reduced motion",
+        "outside viewport",
+        "hidden tab"
+      ],
+      "scroll": "Cancel preview/timer,require fresh pointer after cooldown;never pause both rows from ordinary page scrolling",
+      "touch": "Native both axes,vertical releasesrow,nativepan offset bounded to one group minus viewport,200ms idle release",
+      "continuity": "Keep animation instances/time/direction;translate3d0 to-50%;duration max(60,row.length*6)s;no per-frame React",
+      "previewBoundary": "Home opt-in hoverIntent=true;catalog/default immediate hover unchanged;one global preview owner",
+      "preserved": "Card210px/185px,aspect2:3,gap20px/14px,photos/content/original invitations retained"
+    },
+    "narrative": {
+      "northStar": "Lời mời bằng giấy, trải nghiệm trên màn hình",
+      "rules": [
+        {
+          "name": "The Own Row Rule",
+          "body": "Preview/focus/gesture chỉ pause track sở hữu nó; global pause, reduced motion và điều kiện visibility mới pause cả wall. Timer ý định400ms chỉ bật trên Home; không đưa độ trễ này sang catalog hoặc làm chậm thao tác chọn Card/keyboard/touch đã rõ.",
+          "section": "components"
+        }
+      ]
+    },
+    "evidence": "spec094: Chrome52/52, Edge52/52, extended19/19, unit6/6; final parent manual review substituted after independent service usage limit; no hardware/browser universal certification",
+    "documentControls": "Shared lovea-document-chip: Burgundy/Ivory selected via aria-pressed;8pxradius,40pxdesktop/44pxtouch"
+  },
+  "publicWorld": {
+    "feature": "096-public-catalog-world",
+    "source": "src/styles/lovea-public-world.css",
+    "header": "hasDarkHero across public mastheads; isCatalog only CTA scroll; account paper header; menu44px Wine backing/Ivory glyph",
+    "documentHero": "PublicDocumentHero, existing single H1/copy/actions, native outside container;128/110/102px top clearance;Gold italic on sharedvelvet;Ivory body",
+    "marketingHero": "72/66px top clearance,430px grid,330px/250px framed photo,10px paper,filmstrip/fade",
+    "account": "Paper header and form, existing cleanphoto, velvet surrounding;no authcontract change",
+    "contentBoundary": "No originalinvitation/editor/admin/marquee changes",
+    "typography": [
+      "public-hero-display",
+      "public-document-display",
+      "public-document-display-phone"
+    ]
+  },
+  "catalogSearch": {
+    "feature": "097-catalog-search-polish",
+    "scope": "CatalogCinematicHero search and quickstyles only",
+    "form": "54px;14pxradius;max560desktop/420tablet/100%phone;Ivory/gold1px",
+    "input": "16px,clear44px",
+    "submit": "44px;14px/13pxphone;Wine solid;ArrowRight16px;radius10px",
+    "quick": "13px/icon16px;36pxdesktop/44pxtouch;phone3equalcolumns;group accessible name",
+    "selected": "Ivory paper/Wine text;160ms color transition;existing reduced-motion path",
+    "behavior": "Enter/query/clear/focus/URL/styletoggle retained"
+  },
+  "aboutReference": {
+    "feature": "098-about-reference",
+    "scope": "Exact pathname /ve-lovea for About page/footer variant;reference Header geometry is shared by every public-shell Header.",
+    "approval": "Approved complete user reference; merge into existing Lovea Wine/Ivory identity,preserving prior contracts.",
+    "mode": "Persuade; surface brief owns composition.",
+    "tokenPrefix": "about-",
+    "sourceStyles": [
+      "src/styles/lovea-about-reference.css",
+      "src/styles/lovea-about-footer.css",
+      "src/styles/lovea-reference-header.css"
+    ],
+    "sourceComponents": [
+      "src/features/marketing/pages/AboutPage.tsx",
+      "src/features/marketing/about/AboutCinematicHero.tsx",
+      "src/features/marketing/about/AboutBrandSections.tsx",
+      "src/features/marketing/about/AboutEditorShowcase.tsx",
+      "src/features/marketing/about/AboutFinalCta.tsx",
+      "src/features/marketing/about/AboutFooter.tsx",
+      "src/features/marketing/about/useAboutMotion.ts",
+      "src/components/layout/Header.tsx",
+      "src/components/layout/Footer.tsx",
+      "src/app/router/AppRouter.tsx"
+    ],
+    "boundary": "AppRouter keeps variant=about only at pathname=/ve-lovea for its page/footer;Header always mounts lovea-reference-header and eagerly imports shared geometry.All public shell routes share it;account/non-dark paper palette remains separate.Editor,invitation documents and admin do not mount it.",
+    "rampPolicy": "OKLCH ramps are derived swatch previews only; canonical source CSS remains normative.",
+    "layout": {
+      "container": "89%;max1280px;below640px viewport minus40px",
+      "hero": "clamp(390px,38.09vw,548px);44%copy/61%art;below640px660px stacked",
+      "story": "32%/flex/21%;quote full-row below900px,single column below640px",
+      "values": "3 unboxed columns;1 below640px",
+      "audience": "4 columns;2 below900px;distinct photo assets",
+      "editor": "37%/63%;42%/58% below900px;copy then laptop below640px",
+      "footer": "5 columns;3 below800px;brand full-width plus2 below560px"
+    },
+    "geometryExceptions": {
+      "cta": "Desktop min36px;final32px/font10px,40px/font12px from1280px;narrow/coarse44px",
+      "header": "clamp(60px,5.86vw,78px);64px below900px;nav34px/11px,action32px/10px;action44px below900px,nav44px coarse",
+      "footer": "Desktop link min20px;44px coarse or below800px",
+      "policy": "Observed About content geometry remains local;Header geometry is shared by the explicit public-menu request.Coarse/narrow touch-target rules remain."
+    },
+    "motionSafety": {
+      "finite": "Title850ms,scene1000ms,heart1100ms;no perpetual animation.Initially below-viewport sections reveal once at12%.",
+      "pointer": "Mouse only;viewport-normalized±5px/±3px scene depth,lerp.12,snap threshold.06,RAF stops settled.",
+      "pause": "Hero observer/hidden document reset pointer depth;cleanup removes listeners/observers/RAF.Finite CSS entrances are not documented as visibility-paused.",
+      "reduced": "No entrance/depth/clip/zoom/icon translation;CTA color feedback is instant with browser-computed transitionDuration0s from existing global reduce rules;instant native anchor scrolling.Nominal scoped100ms is overridden.",
+      "react": "No per-frame React state,no scroll hijack."
+    },
+    "accessibility": {
+      "semantics": "Single DOM H1;H2/H3 hierarchy;content image alt;decorative images/icons aria-hidden;story tabIndex=-1",
+      "focus": "About wine2px/offset4px;hero/final Champagne;footer wine;shared header/menu keyboard contract",
+      "media": "Hero1536w/900w srcset/sizes/high priority;explicit dimensions;below-fold lazy",
+      "truth": "Source contract;full rendered contrast/keyboard/responsive QA remains in feature verification,not WCAG certification."
+    },
+    "routes": {
+      "explore": "Focus/scroll #lovea-about-story",
+      "create": "/mau-thiep",
+      "templates": "/mau-thiep",
+      "register": "/dang-ky",
+      "contact": "/phap-ly?tab=contact",
+      "language": "Static Tiếng Việt;no locale switcher"
+    },
+    "assets": {
+      "directory": "public/media/lovea/about-reference/",
+      "generated": [
+        "hero-scene.webp",
+        "hero-scene-mobile.webp",
+        "hero-silk.webp",
+        "story-envelope.webp",
+        "audience-couple.webp",
+        "audience-studio.webp",
+        "audience-planner.webp",
+        "audience-creator.webp",
+        "editor-decor.webp",
+        "final-cta.webp"
+      ],
+      "sourceCapture": "editor-real.webp:actual CL122 editor1600x1000,WebP conversion only;sample data unchanged;sidecar SHA/provenance.",
+      "reused": "public/media/lovea/catalog-cinema/velvet-backdrop.webp",
+      "prompts": "Per-asset .webp.json and specs/098-about-reference/assets/.",
+      "decorativePanel": "Six actual editor palette colors;three CSS layout rectangles,aria-hidden;no interactive/new product controls."
+    },
+    "preserved": [
+      "Other public page content and default footer;their Header now shares About geometry",
+      "Catalog compact search/filter and Home marquee/hover previews",
+      "Authentication/editor/original invitation content and animations",
+      "Root workspace/admin DESIGN.md and all prior frontend design contracts"
+    ],
+    "notCanonized": [
+      "About page composition/compact body text and page/footer geometry remain local;shared Header geometry follows the current public-menu request.",
+      "No invented social destinations,locale menu,counts,testimonials or contact identity.",
+      "No numerical pixel-equivalence claim:original reference raster unavailable.",
+      "No unmeasured LCP/CLS/INP/FPS/device-wide claims."
+    ],
+    "evidence": "../../specs/098-about-reference/evidence/;documenter inspected1024/390 captures;parent owns full browser QA.",
+    "narrative": {
+      "northStar": "Lời mời bằng giấy, trải nghiệm trên màn hình",
+      "overview": "Trang `/ve-lovea` mở rộng nhận diện giấy–wine hiện hành theo ảnh tham chiếu người dùng đã duyệt: rèm nhung Burgundy, ảnh cưới trong phong bì, ánh Champagne và lụa chuyển xuống Ivory. Logo, hệ chữ và đường đi sản phẩm thật được giữ; đây là biến thể của trang giới thiệu, không thay các quy tắc public, catalog, Home, Card, admin hoặc editor đã có.\n\nPhạm vi được chọn bằng pathname chính xác trong `AppRouter.tsx`, truyền `variant=\"about\"` cho Header/Footer; nội dung nằm trong `lovea-about-page`. Nguồn token trang/footer là `src/styles/lovea-about-reference.css` và `src/styles/lovea-about-footer.css`; geometry header do `src/styles/lovea-reference-header.css` sở hữu và được Header tải trực tiếp. Sau bước chia sẻ với hai route tài khoản ở spec100, yêu cầu hiện tại dùng geometry này cho mọi Header trong nhánh public shell. Brief trang tại `../../specs/098-about-reference/`. Màu hero, footer sáng và token nội dung `about-*` vẫn chỉ áp dụng trong biến thể About.",
+      "rules": [
+        {
+          "name": "The About Variant Rule",
+          "body": "Chỉ `/ve-lovea` nhận cảnh, màu hero và footer sáng của spec098. Geometry/menu Về Lovea được dùng chung cho mọi Header trong public shell; palette tài khoản và route không có hero tối dùng giấy/Wine, còn các hero tối giữ trạng thái đọc sáng rồi đổi sang giấy/Wine khi cuộn. Không đưa tỷ lệ nội dung, chữ nhỏ hoặc thành phần trang trí của trang About thành chuẩn cho nội dung mọi trang public; editor, tài liệu thiệp và admin không nhận Header này.",
+          "section": "colors"
+        }
+      ]
+    },
+    "finalSourceDelta": {
+      "headerAccount": {
+        "top": "background #43090fbb;text #fff4e7;border #eaceba",
+        "scrolled": "background #fff8ef;text/border #790c24",
+        "purpose": "Stable dark backing under the account label over bright Champagne hero artwork;scrolled state keeps existing shell contrast."
+      },
+      "audience": "Surface height100%,display:flex,flex-direction:column;equal row heights through mobile caption wrapping.",
+      "loading": {
+        "scope": "About-only Suspense fallback",
+        "reservation": "min-height100svh;background #3b050e;role=status,aria-label=Đang tải trang Về Lovea",
+        "settledMain": "About min-height:auto;other public main remains100svh",
+        "claim": "Source-backed loading/settled layout contract;no numerical CLS claim."
+      }
+    },
+    "feedbackMeasurement": {
+      "preference": "prefers-reduced-motion:reduce",
+      "computedTransitionDuration": "0s",
+      "result": "Color feedback changes and returns in both normal/reduced modes.",
+      "sourceNote": "Scoped100ms declaration is overridden by existing global reduce rules;motion review does not measure or certify a100ms effective transition.",
+      "preview": "Standalone About component snippets mirror effective0s reduced-motion feedback."
+    }
+  },
+  "accountCompact": {
+    "spec": "099-account-social-auth",
+    "scope": [
+      "/dang-nhap",
+      "/dang-ky"
+    ],
+    "sources": [
+      "src/features/marketing/pages/AccountPage.tsx",
+      "src/features/marketing/account/",
+      "src/styles/lovea-account-compact.css",
+      "src/styles/lovea-account-header.css",
+      "src/components/layout/Header.tsx",
+      "src/components/layout/Footer.tsx",
+      "src/app/router/AppRouter.tsx",
+      "src/styles/lovea-reference-header.css"
+    ],
+    "identity": "Appended account variant;incumbent Wine/Ivory,Lovea Display,Inter and brand remain.",
+    "providerTypography": {
+      "family": "Google Sans",
+      "localFamily": "Lovea Google Sans",
+      "weight": 500,
+      "asset": "public/fonts/account/google-sans-500.ttf",
+      "bytes": 10272,
+      "license": "public/fonts/account/OFL.txt",
+      "provenance": "public/fonts/account/provenance.json",
+      "purpose": "Google-label and redirecting-text subset only;not a full Vietnamese interface font.",
+      "detectorResolution": "Undeclared font role now recorded in account-provider-label;other font roles unchanged."
+    },
+    "providerMarks": {
+      "google": {
+        "asset": "public/media/lovea/account/google-g.png",
+        "provenance": "public/media/lovea/account/google-g.png.json",
+        "source": "https://developers.google.com/static/identity/images/g-logo.png",
+        "treatment": "Official original raster preserved;20px displayed."
+      }
+    },
+    "layout": {
+      "desktop": "Max960px;viewport minus48px;28px margin;0.9fr/1.1fr photo/form;paper26px34px22px.",
+      "max900": "Single column,max440px;viewport minus40px;photo/caption hidden;paper22px24px20px;header64px.",
+      "max480": "Full-width borderless scene;paper18px20px17px;H1 28px.",
+      "flow": "Natural form/main height inside existing flex shell.",
+      "footer": "Copyright,terms,privacy,support only;same960px/440px width;links36px desktop,44px max900.",
+      "headerOffset": "padding-top clamp(60px,5.86vw,78px) desktop;64px at max900px,matching the shared header."
+    },
+    "header": {
+      "scope": "Về Lovea reference geometry on every shared public Header;exact account paths select only paper/Wine palette.",
+      "owner": "src/styles/lovea-reference-header.css",
+      "desktop": "89% frame,max1280px;height clamp(60px,5.86vw,78px);brand clamp(28px,2.7vw,37px),27px glyph;nav34px/11px;actions32px/10px,pill.",
+      "max900": "64px height,viewport minus40px;actions44px/12px.",
+      "mobile": "At max640px brand27px;bar retains brand and44px Burgundy menu;login/create hidden.No alternate account action.",
+      "menu": "Public-shell popup:max240px or viewport minus32px;right16px;header gap8px;padding6px;max-height viewport minus96px;internal overflow;links44px/13px;radius12px.",
+      "native": "Same four public native links plus login row on all public Header routes;signed-in tasks remain conditional.Aria-current,Escape/focus return,outside pointer/focus and navigation dismissal.No separate auth button grid;form mode links retain login/register switching.",
+      "palette": "Account and generic non-dark header background #fff8ef,border #d9baa650,login Wine/outline on Ivory.Dark hero routes retain bright top and Wine paper/scrolled states.About page/footer remain scoped.",
+      "sourceStyles": [
+        "src/styles/lovea-reference-header.css",
+        "src/styles/lovea-account-header.css",
+        "src/styles/lovea-public-system.css"
+      ],
+      "logout": "Eager reference CSS owns12px/min44px,bright dark-hero top and Wine scrolled/paper;hidden at max600px;independent of lazy route CSS order."
+    },
+    "accessibility": {
+      "fields": "Native labels,autocomplete,validation,registration consent;16px inputs;44px provider/submit/password-toggle/field controls.",
+      "modeLinks": "40px desktop,44px max900;native route links,not a tab widget.",
+      "feedback": "Focused role=alert;fieldset disabled while pending/completing;aria-busy;polite provider status and describedby;role=status completion.",
+      "focus": "Wine2px/offset3px;input offset1px.",
+      "limit": "Scoped source contract;not whole-site WCAG certification."
+    },
+    "states": {
+      "availability": "Loading or unavailable Google configuration disables the Google button;status names Google;API failure offers retry and email recovery.",
+      "pending": "Real email/redirect/exchange operation disables fields;spinner plus explicit text.",
+      "errors": [
+        "access_denied",
+        "provider_unavailable",
+        "email_required",
+        "email_unverified",
+        "email_conflict",
+        "session_expired",
+        "oauth_failed"
+      ],
+      "success": "Real exchange returns existing session and opens /dashboard;no fabricated success."
+    },
+    "motion": "No ornamental entrance/moving targets;160ms color/border normal;account and global reduced-motion rules produce effective0s with readable statuses.",
+    "activation": "Google is the sole OAuth provider;email authentication remains.Live Google sign-in requires a configured Google application and running backend;current availability comes from the API.Prior activation reports remain historical evidence;disabled screenshots or stub tests do not demonstrate live consent or fresh verification of this change.",
+    "preserved": [
+      "All incumbent frontend contracts and About/catalog/Home/Card variants",
+      "Root workspace/admin DESIGN.md",
+      "Editor/invitation data and animation",
+      "Existing email session contract"
+    ],
+    "evidence": {
+      "directory": "../../specs/099-account-social-auth/evidence/",
+      "renders": "final-{dang-nhap,dang-ky}-{320,360,390,820,1440}.png",
+      "documenterReviewed": [
+        "final-dang-ky-390.png",
+        "final-dang-nhap-1440.png"
+      ],
+      "owner": "Parent verification owns complete interaction/error/security QA;no live OAuth or device-performance claim.",
+      "status": "Historical spec099 captures predate the current Google-only authentication change."
+    },
+    "narrative": {
+      "northStar": "Lời mời bằng giấy, trải nghiệm trên màn hình",
+      "overview": "Hai route chính xác `/dang-nhap` và `/dang-ky` giữ nhận diện Wine/Ivory, Lovea Display, Inter và logo Lovea hiện hành. Màn hình tập trung vào hoàn thành tác vụ tài khoản; ảnh cưới CL122 chỉ hỗ trợ trên desktop, không còn đẩy form xuống dưới ảnh trên điện thoại. Đây là biến thể tài khoản, không thay hợp đồng About, catalog, Home, Card, admin hoặc editor.\n\nNguồn thực tế là `src/features/marketing/pages/AccountPage.tsx`, thư mục `src/features/marketing/account/`, `src/styles/lovea-account-compact.css`, `src/styles/lovea-account-header.css` và geometry chung trong `src/styles/lovea-reference-header.css`; Header/Footer và `AppRouter.tsx` giữ phạm vi route hiện có. Theo yêu cầu spec100, thanh menu tài khoản dùng chung thiết kế Về Lovea, chỉ đổi sang palette giấy phù hợp nền sáng. Yêu cầu hiện tại giữ bố cục form/footer và luồng email/Google, đồng thời chỉ dùng Google làm nhà cung cấp OAuth. Các token `account-*` dưới đây không tạo một hệ màu hoặc bộ font public mới; ảnh và báo cáo spec099 ghi lại phiên bản trước thay đổi này.",
+      "rules": [
+        {
+          "name": "The Account Variant Rule",
+          "body": "Chỉ hai route tài khoản dùng bố cục gọn, bộ control và footer spec099; màu/logo nhà cung cấp nằm trong nút của nhà cung cấp, còn nhận diện Lovea giữ Wine/Ivory.",
+          "section": "colors"
+        }
+      ]
+    }
+  },
+  "referenceHeader": {
+    "feature": "100-account-header-sync",
+    "authority": "User requests every shared public menu match the Về Lovea page in the browser.",
+    "scope": [
+      "/",
+      "/ve-lovea",
+      "/mau-thiep",
+      "/mau-thiep/:collection",
+      "/bang-gia",
+      "/ho-tro",
+      "/huong-dan",
+      "/phap-ly",
+      "/pages",
+      "/dang-nhap",
+      "/dang-ky"
+    ],
+    "selector": ".lovea-reference-header",
+    "selection": "Every Header mount unconditionally includes lovea-reference-header inside the public-shell branch.",
+    "sourceStyles": [
+      "src/styles/lovea-reference-header.css",
+      "src/styles/lovea-account-header.css",
+      "src/styles/lovea-public-system.css"
+    ],
+    "loading": "Geometry and session logout styling eagerly imported by Header;direct navigation and CSS route-load order must not choose different header geometry.",
+    "contract": "Canonical About frame,typography,action sizing and public240px menu on all public Header routes;dark hero versus paper palettes remain appropriate to route.See accountCompact.header for unchanged source geometry.",
+    "preserved": [
+      "About hero/scrolled palettes and page/footer variant",
+      "Other public page content,hero layouts and default footers",
+      "Compact forms,Google availability and OAuth/email flow",
+      "Existing auth session tasks",
+      "Editor,invitation documents and admin outside public shell"
+    ],
+    "verification": "Source-backed documentation only;root owns current browser render/interaction verification.Historic spec100 evidence retains its original scope;no new browser claim here."
+  },
+  "accountDashboard": {
+    "spec": "105-account-dashboard",
+    "mode": "Operate",
+    "scope": [
+      "/dashboard/*",
+      "Authenticated account entry in shared public Header"
+    ],
+    "sources": [
+      "src/features/account",
+      "src/features/account-dashboard",
+      "src/features/marketing/useAccountSession.ts"
+    ],
+    "palette": {
+      "dashboard-page": "#f7f5f3",
+      "dashboard-ink": "#302826",
+      "dashboard-muted": "#73645e",
+      "dashboard-line": "#e8e0d9",
+      "dashboard-selected": "#f5e8e7",
+      "dashboard-field-line": "#ded4cd",
+      "dashboard-success": "#335c3e",
+      "dashboard-success-paper": "#edf3ed",
+      "dashboard-declined": "#8a2630",
+      "dashboard-declined-paper": "#f9e9e8"
+    },
+    "supplementalNeutralTones": [
+      "#7b6b64",
+      "#645752",
+      "#8a7c75",
+      "#f7f2ee",
+      "#fcf7f3",
+      "#fbf9f7",
+      "#f1ece7",
+      "#a9837a",
+      "#a68d7d",
+      "#9a8374",
+      "#8a7569",
+      "#d0aca9",
+      "#eadbcf",
+      "#b59b8b",
+      "#f2eeea"
+    ],
+    "typography": {
+      "family": "Inter",
+      "title": {
+        "desktop": 30,
+        "large": 34,
+        "tablet": 27,
+        "phone": 25,
+        "smallPhone": 23,
+        "weight": 600,
+        "lineHeight": 1.25,
+        "tracking": "-.035em"
+      },
+      "label": 13,
+      "caption": 11,
+      "micro": 10,
+      "promoTitle": 23,
+      "brand": "Existing Lovea Display wordmark only"
+    },
+    "geometry": {
+      "sidebar": 238,
+      "compactSidebar": 220,
+      "topbar": 82,
+      "tabletTopbar": 72,
+      "collapseAt": 980,
+      "searchOwnRowBelow": 700,
+      "panelRadius": 14,
+      "controlRadius": 8,
+      "thumbnailRadius": [
+        6,
+        7
+      ],
+      "statusRadius": 5,
+      "otherCompactRadii": [
+        9,
+        10
+      ],
+      "touchTarget": 44
+    },
+    "motion": {
+      "feedbackMs": 160,
+      "reduced": "No transitions; no entrance sequence"
+    },
+    "avatar": {
+      "source": "Validated HTTPS Googleusercontent profile photo; initials fallback",
+      "trigger": "58x44px tablet/desktop;44x44px circle at <=640px;30px photo; flex parent eliminates inline baseline gap",
+      "popup": "304px maximum,14px labels,44px controls; grouped overview/invitations/favorites/create, profile/plans, guide/logout; actual plan and upgrade. Scroll within short screens; public phone fixed16px from right. Pointer/focus outside and Escape close; Escape returns focus",
+      "googleRefresh": "Backend googleLinked=true alone enables explicit refresh via real Google OAuth; missing old photo stays initials until user authenticates. Email-only has no refresh action.",
+      "qa": "Official Google G raster used only as synthetic intercepted image fixture, not default avatar",
+      "appearance": "Light outline/tint on dark hero; paper/Wine on scrolled or light header and dashboard. Ivory dark-hero focus, Wine on paper. Chevron hidden on phone; reduced motion skips its transition.",
+      "fitVerification": "../../specs/107-avatar-header-fit/verification.vi.md"
+    },
+    "data": {
+      "ownership": "Server owner-list and private RSVP enforce account. Omitted owner field normalized only for authenticated my-invitations response.",
+      "device": "Unlinked drafts labeled on device; server-linked caches require owner-list confirmation; original records not deleted.",
+      "favorites": "Per-user local device store; catalog IDs validated.",
+      "counts": "Plan limits from existing pricing; no fabricated photo use, credits, balances or notifications."
+    },
+    "excluded": [
+      "Video dạm ngõ",
+      "Màn hình LED",
+      "Quà tặng",
+      "Credit AI"
+    ],
+    "verification": "../../specs/105-account-dashboard/verification.vi.md"
+  },
+  "homeReference": {
+    "spec": "106-home-reference",
+    "authority": "User screenshot and MASTER PROMPT04/12/2026; pinned",
+    "scope": [
+      "/",
+      "Shared header logo geometry only"
+    ],
+    "sources": [
+      "src/pages/HomePage.tsx",
+      "src/features/marketing/LoveaHero.tsx",
+      "src/features/marketing/home",
+      "src/styles/lovea-home-reference.css",
+      "src/styles/lovea-home-reference-sections.css"
+    ],
+    "regions": 13,
+    "order": [
+      "Header",
+      "Hero",
+      "Intro",
+      "OriginalDualRow",
+      "Editor",
+      "Benefits",
+      "Process",
+      "Events",
+      "Pricing",
+      "RealTemplateStories",
+      "FAQ",
+      "FinalCTA",
+      "HomeFooter"
+    ],
+    "type": {
+      "heading": "Lovea Display normal/italic",
+      "body": "Inter",
+      "heroMax": 70,
+      "heroLineHeight": 1.02
+    },
+    "geometry": {
+      "container": 1240,
+      "desktopGutter": 48,
+      "phoneGutter": 20,
+      "header": 76,
+      "phoneHeader": 64,
+      "hero": 620,
+      "wideHero": 700
+    },
+    "logo": {
+      "viewBox": "0 0 32 30",
+      "stroke": 1.65,
+      "headerWordmark": 34,
+      "phoneWordmark": 29,
+      "icon": 27,
+      "phoneIcon": 24
+    },
+    "media": {
+      "hero": "/images/covers/v5/CL122/photo.webp",
+      "editor": "/media/lovea/about-reference/editor-real.webp",
+      "envelope": "/media/lovea/about-reference/story-envelope.webp",
+      "final": "/media/lovea/about-reference/final-cta.webp",
+      "video": "No video asset; honest poster and actual demo/guide links",
+      "reviews": "Actual template cases labeled Thi?p m?u; no invented customer review"
+    },
+    "data": {
+      "templates": 157,
+      "prices": [
+        0,
+        199000,
+        299000
+      ],
+      "unavailable": [
+        "Other event catalogs",
+        "Verified customer count/rating",
+        "Newsletter backend",
+        "Official social URLs",
+        "Monthly/yearly billing"
+      ]
+    },
+    "motion": {
+      "binding": "Existing native WAAPI/IO; no new engine",
+      "revealMs": 520,
+      "maxConcurrent": 6,
+      "visibleDefault": true,
+      "reduced": "Skip finite reveals",
+      "preserved": "19 frozen marquee/card/animation files; no wall ancestor transforms/remount"
+    },
+    "verification": "../../specs/106-home-reference/verification.vi.md"
+  }
+}

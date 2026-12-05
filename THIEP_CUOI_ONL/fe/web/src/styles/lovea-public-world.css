@@ -1,0 +1,56 @@
+/* Structural catalog family for public routes. Card/preview transforms remain
+   owned by their original components; account pages retain a paper header. */
+.lovea-public-shell .lovea-marketing:not(.lovea-catalog-page):not(:has(.lovea-account-scene)) { padding-top: 0; }
+.lovea-public-shell :is(.lovea-page-hero, .lovea-cinema-hero) { position: relative; isolation: isolate; padding-top: 72px; overflow: clip; }
+.lovea-public-shell .lovea-cinema-hero { background: #490b15 url('/media/lovea/catalog-cinema/velvet-backdrop.webp') center top / cover; }
+.lovea-public-shell .lovea-cinema-copy h1 { font-style: italic; }
+.lovea-public-shell .lovea-page-hero-grid { position: relative; z-index: 1; min-height: 430px; padding-block: 44px 70px; gap: 64px; }
+.lovea-public-shell .lovea-page-hero h1 { font-family: 'Lovea Display', Georgia, serif; font-size: clamp(40px, 4vw, 68px); letter-spacing: -.025em; line-height: 1.08; }
+.lovea-public-shell .lovea-page-hero-art { height: 330px; padding: 10px; box-shadow: 0 16px 28px #260b1033; }
+.lovea-public-shell .lovea-page-hero::after { content: ''; position: absolute; inset: auto 0 0; height: 70px; z-index: 2; pointer-events: none; background: linear-gradient(transparent, #fff8ef); }
+.lovea-public-shell .lovea-page-hero::before { content: ''; position: absolute; inset: auto auto -30px -36px; width: 290px; height: 100px; z-index: 3; pointer-events: none; opacity: .4; background: url('/media/lovea/catalog-cinema/cinematic-filmstrip-mobile.webp') left center / contain no-repeat; transform: rotate(9deg); }
+.lovea-public-shell .lovea-document-masthead {
+  position: relative; isolation: isolate; padding: 128px 0 62px;
+  background: #490b15 url('/media/lovea/catalog-cinema/velvet-backdrop.webp') center 30% / cover;
+  color: #fff8ef;
+}
+.lovea-public-shell .lovea-document-masthead::after { content: ''; position: absolute; inset: auto 0 0; height: 40px; background: linear-gradient(transparent, #fff8ef); pointer-events: none; }
+.lovea-public-shell .lovea-document-masthead h1 { max-width: 24ch; margin-top: 14px; font: italic 400 clamp(36px, 3.7vw, 62px)/1.1 'Lovea Display', Georgia, serif; letter-spacing: -.025em; color: #f2d9ac; }
+.lovea-public-shell .lovea-document-masthead h1 + p { max-width: 70ch; margin-top: 18px; color: #fff8ef; font-size: 15px; line-height: 1.65; }
+.lovea-public-shell .lovea-masthead-meta { color: #fff8ef; }
+.lovea-public-shell .lovea-document-masthead .lovea-document-chip { min-height: 44px; }
+.lovea-public-shell .lovea-document-masthead .lovea-document-chip[aria-pressed='true'] { border-color: #f2d9ac; background: #490b15; color: #fff8ef; }
+.lovea-public-shell .lovea-document-masthead :is(a, button):focus-visible { outline-color: #f2d9ac; }
+.lovea-public-shell .lovea-document-body { padding-block: 32px 64px; }
+.lovea-public-shell .lovea-public-document--catalog { padding: 0; max-width: none; width: 100%; }
+.lovea-public-shell .lovea-public-document--catalog > .lovea-document-body { background: transparent; border: 0; border-radius: 0; }
+.lovea-public-shell .lovea-collection-compact { padding-top: 0; }
+.lovea-public-shell .lovea-collection-masthead > .lovea-container > div { max-width: none; text-align: left; margin-bottom: 0; }
+.lovea-public-shell .lovea-collection-masthead h1 { margin-top: 0; max-width: none; }
+.lovea-public-shell .lovea-collection-masthead h1 > span { color: #f2d9ac; -webkit-text-fill-color: currentColor; }
+.lovea-public-shell .lovea-collection-masthead h1 + p { margin-left: 0; }
+.lovea-public-shell .lovea-collection-masthead nav[aria-label='Breadcrumb'] { color: #fff8ef; }
+.lovea-public-shell .lovea-collection-masthead nav[aria-label='Breadcrumb'] :is(a, span, li) { color: inherit; }
+.lovea-public-shell .lovea-collection-masthead .pointer-events-none { display: none; }
+.lovea-public-shell .lovea-account-scene { background: #f5e8dc url('/media/lovea/catalog-cinema/velvet-backdrop.webp') left center / cover; padding: 38px max(24px, calc((100% - 1240px)/2)); gap: 0; }
+.lovea-public-shell .lovea-account-photo { border: 10px solid #fff8ef; border-right: 0; }
+.lovea-public-shell .lovea-account-paper { border: 1px solid #d9baa6; background: #fff8ef; }
+.lovea-public-shell .lovea-catalog-header .lovea-menu-button { background: #790c24; color: #fff8ef; border-radius: 8px; }
+.lovea-public-shell .lovea-catalog-header .lovea-menu-button :is(.catalog-header-live, .catalog-header-top) { color: #fff8ef; }
+.lovea-public-shell .lovea-catalog-header .lovea-menu-button:hover { background: #490b15; }
+@media (max-width: 1100px) {
+  .lovea-public-shell :is(.lovea-page-hero, .lovea-cinema-hero) { padding-top: 66px; }
+  .lovea-public-shell .lovea-document-masthead { padding-top: 110px; }
+}
+@media (max-width: 767px) {
+  .lovea-public-shell .lovea-page-hero-grid { min-height: 0; gap: 28px; padding-block: 34px 52px; }
+  .lovea-public-shell .lovea-page-hero h1 { font-size: clamp(36px, 9vw, 48px); }
+  .lovea-public-shell .lovea-page-hero-art { height: 250px; }
+  .lovea-public-shell .lovea-document-masthead { padding-block: 102px 44px; background-image: url('/media/lovea/catalog-cinema/velvet-backdrop-mobile.webp'); }
+  .lovea-public-shell .lovea-document-masthead h1 { font-size: clamp(34px, 8.6vw, 44px); max-width: 100%; }
+  .lovea-public-shell .lovea-document-masthead h1 + p { font-size: 14px; }
+  .lovea-public-shell .lovea-document-body { padding-block: 24px 44px; }
+  .lovea-public-shell .lovea-account-scene { padding: 24px 16px; }
+  .lovea-public-shell .lovea-account-photo { border: 8px solid #fff8ef; border-bottom: 0; }
+  .lovea-public-shell .lovea-account-paper { margin-top: 0; border-radius: 0 0 14px 14px; }
+}

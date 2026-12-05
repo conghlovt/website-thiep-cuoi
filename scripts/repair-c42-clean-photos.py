@@ -8,7 +8,7 @@ import numpy as np
 from PIL import Image, ImageOps, ImageDraw
 
 ROOT = Path(__file__).resolve().parents[1]
-PUBLIC = ROOT / 'THIEP_CUOI_ONL/frontend/public'
+PUBLIC = ROOT / 'THIEP_CUOI_ONL/fe/web/public'
 REPORT = ROOT / 'specs/011-c42-clean-photo-repair'
 OUTPUT = PUBLIC / 'legacy/cinelove/repaired'
 

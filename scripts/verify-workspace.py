@@ -4,6 +4,7 @@ import hashlib
 import json
 import sys
 from urllib.parse import unquote, urlsplit
+from workspace_paths import resolve_recorded_path
 
 ROOT = Path(__file__).resolve().parents[1]
 APP = ROOT / 'THIEP_CUOI_ONL'
@@ -33,37 +34,37 @@ def main():
         'cinelove.me-1794389573457.' + suffix for suffix in ('zip', 'z01', 'z02', 'z03')}
     if {entry['name'] for entry in manifest['files']} != expected_archives:
         failures.append('Original archive manifest must contain all five canonical CineLove archive files')
-    catalog = json.loads((APP / 'frontend/src/services/fullTemplateCatalog.json').read_text(encoding='utf-8'))
+    catalog = json.loads((APP / 'fe/web/src/services/fullTemplateCatalog.json').read_text(encoding='utf-8'))
     for template in catalog:
         url = urlsplit(template['demoUrl'])
         if url.scheme or url.netloc:
             failures.append(f'Unexpected external demo URL: {template["id"]}')
             continue
-        target = (APP / 'frontend/public' / unquote(url.path).lstrip('/')).resolve()
-        if not target.is_relative_to((APP / 'frontend/public').resolve()) or not target.is_file():
+        target = (APP / 'fe/web/public' / unquote(url.path).lstrip('/')).resolve()
+        if not target.is_relative_to((APP / 'fe/web/public').resolve()) or not target.is_file():
             failures.append(f'Missing/invalid catalog demo: {template["id"]}')
-    retired_path = APP / 'frontend/src/services/retiredTemplateSlugs.json'
+    retired_path = APP / 'fe/web/src/services/retiredTemplateSlugs.json'
     retired = set(json.loads(retired_path.read_text(encoding='utf-8'))) if retired_path.exists() else set()
     expected_active = 188 - len(retired)
     if len(catalog) != expected_active:
         failures.append(f'Expected {expected_active} active templates, got {len(catalog)}')
     if any(template['originalSlug'] in retired for template in catalog):
         failures.append('Retired template remains in active catalog')
-    backend_catalog = json.loads((APP / 'backend/src/main/resources/data/fullTemplateCatalog.json').read_text(encoding='utf-8'))
+    backend_catalog = json.loads((APP / 'be/src/main/resources/data/fullTemplateCatalog.json').read_text(encoding='utf-8'))
     if backend_catalog != catalog:
         failures.append('Frontend and backend catalogs differ')
-    for base in (APP / 'frontend/src', APP / 'backend/src'):
+    for base in (APP / 'fe/web/src', APP / 'be/src'):
         for source in base.rglob('*'):
             if source.is_file() and source.suffix in ('.bak', '.old', '.tmp'):
                 failures.append(f'Source backup remains: {source.relative_to(ROOT)}')
-    for folder in ('frontend/src/app/router', 'frontend/src/features', 'backend/src/main/java/vn/thiepcuoi',
-                   'backend/src/main/resources/db/migration', 'tests/layout-qa', 'docs'):
+    for folder in ('fe/web/src/app/router', 'fe/web/src/features', 'be/src/main/java/vn/thiepcuoi',
+                   'be/src/main/resources/db/migration', 'tests/layout-qa', 'docs'):
         if not (APP / folder).is_dir():
             failures.append(f'Missing documented application directory: {folder}')
     for op in operations:
         if (ROOT / op['source']).exists():
             failures.append(f'Old cleanup path remains: {op["source"]}')
-        if op['action'] == 'move' and not (ROOT / op['destination']).exists():
+        if op['action'] == 'move' and not resolve_recorded_path(op['destination']).exists():
             failures.append(f'Moved path missing: {op["destination"]}')
     result = {'archives': len(manifest['files']), 'catalogDemos': len(catalog),
               'catalogsEqual': backend_catalog == catalog, 'failures': failures}

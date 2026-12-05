@@ -1,8 +1,9 @@
 # Layout QA
 
-Từ workspace root, với FE dev server ở port5173:
+Từ workspace root, với FE dev server ở cổng `5183`. Đặt `BASE_URL` vì một số script lịch sử vẫn mặc định cổng cũ:
 
 ```powershell
+$env:BASE_URL = 'http://127.0.0.1:5183'
 node THIEP_CUOI_ONL/tests/layout-qa/verify-cinelove-regressions.js
 node THIEP_CUOI_ONL/tests/layout-qa/verify-c42-typography.js
 node THIEP_CUOI_ONL/tests/layout-qa/verify-template-footer.js

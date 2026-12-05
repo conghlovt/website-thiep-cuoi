@@ -1,5 +1,6 @@
 """Restore original image registries without deleting retouched alternatives."""
 from pathlib import Path
+from workspace_paths import resolve_recorded_path
 import hashlib
 import importlib.util
 import json
@@ -9,8 +10,8 @@ from urllib.parse import parse_qs, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 FEATURE = ROOT / 'specs/005-template-footer-clean-images'
-PUBLIC = ROOT / 'THIEP_CUOI_ONL/frontend/public'
-REGISTRY = ROOT / 'THIEP_CUOI_ONL/frontend/src/features/invitation'
+PUBLIC = ROOT / 'THIEP_CUOI_ONL/fe/web/public'
+REGISTRY = ROOT / 'THIEP_CUOI_ONL/fe/web/src/features/invitation'
 POLICY = REGISTRY / 'templateImagePolicy.json'
 
 
@@ -36,7 +37,7 @@ def restore_originals():
     for record in records:
         if record['status'] == 'unavailable':
             continue
-        url = publish(ROOT / record['original'], PUBLIC / record['url'].lstrip('/'), record['sha256'])
+        url = publish(resolve_recorded_path(record['original']), PUBLIC / record['url'].lstrip('/'), record['sha256'])
         key = re.sub(r'\.[^/.]+$', '', record['path'])
         restored[key] = helper.make_views(key, url, record['size'], record['urls'])
 

@@ -1,5 +1,5 @@
 const fs = require('fs');
-const html = fs.readFileSync('d:/developer/Website/THIEP_CUOI_ONL/frontend/public/legacy/cinelove/cinelove.me/template/thiep-cuoi-42/preview.html', 'utf8');
+const html = fs.readFileSync('d:/developer/Website/THIEP_CUOI_ONL/fe/web/public/legacy/cinelove/cinelove.me/template/thiep-cuoi-42/preview.html', 'utf8');
 
 const targetNodes = ['gGIGEA6OsO', 'qwGJp4zhBD', 'kwkIyNdroq', 'yzG9SiFPMT'];
 for (const id of targetNodes) {

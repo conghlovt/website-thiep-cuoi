@@ -1,0 +1,96 @@
+/* Public brand system derived from the catalog. Never mounted around an editor
+   or invitation document. Media/card transforms belong to their own controllers. */
+.lovea-public-shell {
+  --lovea-wine: #790c24;
+  --lovea-deep: #490b15;
+  --lovea-ivory: #fff8ef;
+  --lovea-ink: #38221c;
+  --lovea-muted: #70564b;
+  --lovea-border: #d9baa6;
+  --lovea-blush: #f5e8dc;
+  --lovea-radius-control: 8px;
+  --lovea-nav-size: 13px;
+  background: var(--lovea-ivory);
+  color: var(--lovea-ink);
+  font: 400 15px/1.6 Inter, system-ui, sans-serif;
+}
+.lovea-public-shell :is(.lovea-marketing, .lovea-header, .lovea-footer) {
+  --lovea-wine: #790c24; --lovea-deep: #490b15; --lovea-ivory: #fff8ef;
+  --lovea-ink: #38221c; --lovea-muted: #70564b;
+  --lovea-border: #d9baa6; --lovea-blush: #f5e8dc;
+}
+.lovea-public-shell ::selection { background: #ead5c6; color: #490b15; }
+.lovea-public-shell :is(input, select, textarea) { accent-color: #790c24; caret-color: #790c24; }
+.lovea-public-shell :is(a, button, input, select, textarea, summary):focus-visible { outline: 2px solid #790c24; outline-offset: 3px; }
+.lovea-public-shell .lovea-header { background-color: #fff8ef; border-color: #d9baa650; }
+.lovea-public-shell .lovea-header-inner { height: 72px; }
+.lovea-public-shell .lovea-header .lovea-brand { font-size: 30px; }
+.lovea-public-shell .lovea-header .lovea-brand svg { width: 29px; height: 29px; }
+.lovea-public-shell .lovea-desktop-nav { gap: 12px; }
+.lovea-public-shell .lovea-desktop-nav a { font-size: var(--lovea-nav-size); font-weight: 400; padding: 10px 12px; line-height: 24px; min-height: 44px; }
+.lovea-public-shell .lovea-desktop-nav .is-active { background: #790c24; color: #fff8ef; border: 1px solid #a21c35; border-radius: 999px; }
+.lovea-public-shell .lovea-desktop-nav .is-active::after { background: #f2d9ac; left: 16px; right: 16px; bottom: 7px; }
+.lovea-public-shell .lovea-header :is(.lovea-account, .lovea-header-create) { min-height: 44px; height: 44px; font-size: 13px !important; font-weight: 500 !important; padding: 9px 14px; border-radius: var(--lovea-radius-control); }
+.lovea-public-shell .lovea-header-create { background: linear-gradient(140deg, #a21c35, #790c24 80%); }
+.lovea-public-shell .lovea-header.lovea-catalog-header { background: transparent; }
+.lovea-public-shell .lovea-header.lovea-catalog-header[data-scrolled='true'] { background: #fff8ef; }
+@supports (animation-timeline: scroll(root block)) {
+  .lovea-public-shell .lovea-header.lovea-catalog-header[data-scrolled='true'] { background: transparent; }
+}
+.lovea-public-shell .lovea-catalog-header .lovea-header-inner { height: 72px; padding-inline: 2% 0; }
+.lovea-public-shell .lovea-catalog-header .lovea-desktop-nav { top: 13px; }
+.lovea-public-shell .lovea-catalog-header .lovea-desktop-nav a { padding-inline: 14px; }
+.lovea-public-shell .lovea-catalog-header :is(a, button):focus-visible { outline-color: #f2d9ac; }
+.lovea-public-shell .lovea-catalog-header[data-scrolled='true'] :is(a, button):focus-visible,
+.lovea-public-shell .lovea-catalog-header .lovea-mobile-nav :is(a, button):focus-visible { outline-color: #790c24; }
+.lovea-public-shell .lovea-button { border-radius: var(--lovea-radius-control); }
+.lovea-public-shell .lovea-document-chip {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 40px;
+  padding: 8px 12px; border: 1px solid #d9baa6; border-radius: var(--lovea-radius-control);
+  background: #fff8ef; color: #38221c; font: 500 13px/1.4 Inter, system-ui, sans-serif;
+}
+.lovea-public-shell .lovea-document-chip[aria-pressed='true'] { background: #790c24; border-color: #790c24; color: #fff8ef; }
+.lovea-public-shell .lovea-document-chip:not([aria-pressed='true']):hover { border-color: #790c24; background: #f5e8dc; }
+.lovea-public-shell :is(.lovea-marketing, .lovea-public-document) .font-serif-heading { font-family: 'Lovea Display', Georgia, serif; font-weight: 400; }
+.lovea-public-shell .lovea-page-hero {
+  background: #490b15 url('/media/lovea/catalog-cinema/velvet-backdrop.webp') center 36%/cover;
+}
+.lovea-public-shell .lovea-page-hero h1 { color: #f2d9ac; font-style: italic; font-weight: 400; }
+.lovea-public-shell .lovea-page-hero h1 + p { color: #fff8ef; }
+.lovea-public-shell .lovea-page-hero .lovea-quick-search > span { color: #fff8ef; }
+.lovea-public-shell .lovea-page-hero .lovea-button--outline { color: #fff8ef !important; border-color: #d8b88a; background: #490b1566; }
+.lovea-public-shell .lovea-page-hero-art { background: #fff8ef; }
+.lovea-public-shell .lovea-page-soft { background: #f5e8dc80; }
+.lovea-public-shell .lovea-footer { background: #490b15; color: #fff8ef; }
+.lovea-public-shell .lovea-cinema-hero { background-color: #490b15; }
+.lovea-public-shell .lovea-cinema-copy h1 em { color: #f2d9ac; }
+.lovea-public-document > div:first-child { background: #fff8ef; border-color: #d9baa6; border-radius: 16px; }
+.lovea-public-document h1 { font-family: 'Lovea Display', Georgia, serif; font-weight: 400; color: #790c24; }
+.lovea-public-document button { min-height: 44px; }
+@media (max-width: 1100px) {
+  .lovea-public-shell .lovea-header .lovea-header-inner { width: calc(100% - 40px); height: 66px; padding-inline: 0; }
+  .lovea-public-shell .lovea-header .lovea-brand { font-size: 28px; }
+}
+@media (max-width: 900px) {
+  .lovea-public-shell .lovea-header .lovea-mobile-nav {
+    position: absolute; inset: 72px 16px auto auto; top: calc(100% + 8px);
+    width: min(240px, calc(100vw - 32px)); max-height: calc(100svh - 96px);
+    overflow-y: auto; overscroll-behavior: contain;
+    padding: 6px; border: 1px solid #d9baa6; border-radius: 12px;
+    background: #fff8ef; box-shadow: 0 12px 28px #260b1026;
+  }
+  .lovea-public-shell .lovea-header .lovea-mobile-nav :is(a, button) {
+    display: flex; align-items: center; justify-content: space-between;
+    width: 100%; min-height: 44px; padding: 9px 12px; border: 0; border-radius: 8px;
+    color: #790c24; font: 400 var(--lovea-nav-size)/1.5 Inter, system-ui, sans-serif; background: transparent;
+  }
+  .lovea-public-shell .lovea-header .lovea-mobile-nav :is(a, button):hover { background: #f5e8dc; }
+  .lovea-public-shell .lovea-header .lovea-mobile-nav [aria-current='page'] { background: #790c24; color: #fff8ef; }
+}
+@media (max-width: 600px) {
+  .lovea-public-shell .lovea-header :is(.lovea-account, .lovea-header-create) { font-size: 12px !important; padding-inline: 12px; }
+  .lovea-public-shell .lovea-header-inner { gap: 8px; }
+  .lovea-public-shell .lovea-page-hero { background-image: url('/media/lovea/catalog-cinema/velvet-backdrop-mobile.webp'); }
+  .lovea-public-shell :is(.lovea-account-form, .lovea-contact-form) input { font-size: 16px; }
+}
+@media (max-width: 1099px), (pointer: coarse) { .lovea-public-shell .lovea-document-chip { min-height: 44px; } }

@@ -1,0 +1,12 @@
+{
+  "applications": {
+    "web": "fe/web",
+    "admin": "fe/admin",
+    "api": "be"
+  },
+  "legacyRoots": {
+    "frontend-admin": "fe/admin",
+    "frontend": "fe/web",
+    "backend": "be"
+  }
+}

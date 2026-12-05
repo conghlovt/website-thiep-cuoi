@@ -5,7 +5,7 @@ const { ensureChrome, stopChrome, CDP_PORT } = require('./chrome-harness');
 
 const baseUrl = process.env.BASE_URL || 'http://127.0.0.1:5173';
 const reports = path.resolve(__dirname, '../../../specs/006-cinelove-source-runtime');
-const publicDir = path.resolve(__dirname, '../../frontend/public');
+const publicDir = path.resolve(__dirname, '../../fe/web/public');
 const catalog = JSON.parse(fs.readFileSync(path.join(publicDir, 'legacy/cinelove/config/index.json'), 'utf8'));
 
 async function main() {

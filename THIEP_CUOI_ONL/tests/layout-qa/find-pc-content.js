@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const cssDir = 'd:/developer/Website/THIEP_CUOI_ONL/frontend/public/legacy/cinelove/cinelove.me/_next/static/css';
+const cssDir = 'd:/developer/Website/THIEP_CUOI_ONL/fe/web/public/legacy/cinelove/cinelove.me/_next/static/css';
 const files = fs.readdirSync(cssDir).filter(f => f.endsWith('.css'));
 
 for (const file of files) {

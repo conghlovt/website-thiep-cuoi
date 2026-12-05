@@ -1,0 +1,196 @@
+/* Approved About reference. Deliberately isolated from catalog/invitations. */
+.lovea-public-shell .lovea-about-page {
+  --about-wine: #8c1230; --about-deep: #3b050e; --about-ivory: #fcf0e6;
+  --about-gold: #c5a16e; --about-champagne: #f2d6ac; --about-ink: #382722;
+  background: var(--about-ivory); color: var(--about-ink); overflow: clip;
+  padding: 0; font: 400 13px/1.55 Inter, sans-serif;
+}
+.lovea-about-page .about-wrap { width: 89%; max-width: 1280px; margin-inline: auto; }
+.lovea-public-shell .lovea-about-page :is(h1,h2,h3) { margin: 0; font-family: 'Lovea Display', Georgia, serif; font-weight: 400; letter-spacing: -.025em; color: var(--about-wine); }
+.lovea-public-shell .lovea-about-page p { margin: 0; color: #594b47; font-size: clamp(12px, 1.17vw, 15px); line-height: 1.55; }
+.lovea-about-page figure { margin: 0; }
+.lovea-about-page img { display: block; max-width: 100%; }
+.lovea-about-page ::selection { color: #fcf0e6; background: #8c1230; }
+.lovea-about-page :is(a,button):focus-visible { outline: 2px solid #8c1230; outline-offset: 4px; }
+.lovea-about-page .about-hero :is(a,button):focus-visible, .lovea-about-page .about-final :is(a,button):focus-visible { outline-color: #f2d6ac; }
+.lovea-about-page .about-button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+  min-height: 36px; padding: 9px 23px; border: 1px solid transparent; border-radius: 999px;
+  background: #78041e; color: #fff4e7; text-decoration: none;
+  font: 600 clamp(11px,1.02vw,13px)/1.3 Inter,sans-serif; cursor: pointer;
+  transition: background-color 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+.lovea-about-page .about-button svg { transition: transform 180ms ease; flex-shrink: 0; }
+.lovea-about-page .about-button:hover { background: #9b1230; box-shadow: 0 6px 16px #3b050e20; }
+.lovea-about-page .about-button:hover svg { transform: translateX(3px); }
+.lovea-about-page .about-button:active { background: #530515; box-shadow: none; }
+.lovea-about-page .about-hero {
+  height: clamp(390px,38.09vw,548px); position: relative; isolation: isolate; overflow: clip;
+  background: #3b050e url('/media/lovea/catalog-cinema/velvet-backdrop.webp') left center/cover;
+}
+.lovea-about-page .about-hero::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg,#29010980,transparent 65%,#f7dabb30); }
+.lovea-about-page .about-hero-inner { position: relative; z-index: 3; padding-top: clamp(106px,10.35vw,149px); pointer-events: none; }
+.lovea-about-page .about-hero-copy { width: 44%; position: relative; padding-left: 24px; pointer-events: auto; }
+.lovea-public-shell .lovea-about-page .about-hero h1 { color: var(--about-champagne); font-style: italic; font-size: clamp(54px,5.67vw,78px); line-height: 1.01; letter-spacing: -.03em; }
+.lovea-about-page .about-hero h1 span { display: block; width: max-content; max-width: 100%; }
+.lovea-about-page .about-heart-line { position: absolute; width: 145px; height: 58px; top: 60px; right: -24px; overflow: visible; stroke: #dbb58c; stroke-width: 1.8; stroke-linecap: round; }
+.lovea-public-shell .lovea-about-page .about-hero p { color: #fff5ea; max-width: 37ch; margin-block: 19px 18px; font-size: clamp(13px,1.26vw,16px); font-weight: 400; line-height: 1.55; }
+.lovea-about-page .about-hero-scene { position: absolute; width: 61%; max-width: 1000px; right: -1.5%; top: 15px; z-index: 1; transform: translate3d(var(--depth-x,0px),var(--depth-y,0px),0); }
+.lovea-about-page .about-hero-scene img { width: 100%; height: auto; }
+.lovea-about-page .about-wedding-script { position: absolute; top: 15%; right: 14%; color: #a97156; font: 400 clamp(22px,2.5vw,38px)/.82 'Lovea Catalog Script',cursive; text-align: center; transform: rotate(14deg); }
+.lovea-about-page .about-hero-silk { position: absolute; width: 100%; max-width: none; height: 85px; object-fit: fill; inset: auto 0 -1px; pointer-events: none; z-index: 2; }
+.lovea-about-page .about-story { display: grid; grid-template-columns: 32% minmax(0,1fr) 21%; gap: 3.4%; align-items: center; padding-block: 12px 19px; min-height: 200px; scroll-margin-top: 82px; outline: none; }
+.lovea-about-page .about-story-photo { overflow: hidden; border-radius: 14px; aspect-ratio: 1.7; }
+.lovea-about-page .about-story-photo img { width: 100%; height: 100%; object-fit: cover; }
+.lovea-public-shell .lovea-about-page .about-story h2 { font-size: clamp(21px,2.15vw,29px); line-height: 1.25; text-wrap: pretty; }
+.lovea-about-page .about-story-copy h2::after { content: ''; display: block; width: 43px; height: 1px; background: #c5a16e; margin-block: 11px; }
+.lovea-about-page .about-story blockquote { background: #f5e1d6; border: 0; border-radius: 14px; margin: 0; padding: 24px 21px 20px; font: italic 500 clamp(14px,1.35vw,18px)/1.55 'Lovea Display',Georgia,serif; color: #8c1230; }
+.lovea-about-page .about-story cite { display: block; margin-top: 6px; color: #62423e; font: 400 11px/1.5 Inter,sans-serif; }
+.lovea-about-page .about-values { padding-block: 2px 17px; min-height: 175px; }
+.lovea-public-shell .lovea-about-page .about-section-heading { display: flex; align-items: center; justify-content: center; gap: 26px; font-size: clamp(26px,2.68vw,36px); line-height: 1.25; text-align: center; }
+.lovea-about-page .about-section-heading::before,.lovea-about-page .about-section-heading::after { content: ''; height: 1px; flex: 1; max-width: 25%; background: linear-gradient(90deg,transparent,#c5a16e); }
+.lovea-about-page .about-section-heading::after { transform: rotate(180deg); }
+.lovea-about-page .about-values-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); margin-top: 13px; }
+.lovea-about-page .about-values-grid article { text-align: center; padding: 0 30px; position: relative; }
+.lovea-about-page .about-values-grid article+article::before { content: ''; width: 1px; height: 90%; position: absolute; top: 14%; left: 0; background: #d7b296; }
+.lovea-about-page .about-values-grid svg { color: #8c1230; margin: 0 auto 6px; }
+.lovea-public-shell .lovea-about-page .about-values-grid h3 { font-size: clamp(16px,1.65vw,21px); font-weight: 600; line-height: 1.3; margin-bottom: 5px; }
+.lovea-about-page .about-values-grid p { max-width: 27ch; margin-inline: auto; }
+.lovea-about-page .about-audience { padding-block: 0 1px; min-height: 260px; }
+.lovea-about-page .about-audience-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 20px; margin-top: 12px; }
+.lovea-about-page .about-audience-surface { overflow: hidden; height: 100%; display: flex; flex-direction: column; border-radius: 10px; background: #faeade; box-shadow: 0 2px 0 #e9cbb8; transition: transform 260ms cubic-bezier(.16,1,.3,1); }
+.lovea-about-page .about-audience-photo { height: clamp(106px,10.4vw,150px); overflow: hidden; }
+.lovea-about-page .about-audience-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center; transition: transform 500ms cubic-bezier(.16,1,.3,1); }
+.lovea-about-page .about-audience-card:first-child img { object-position: center top; }
+.lovea-about-page .about-audience-caption { padding: 10px 12px 12px; text-align: center; }
+.lovea-about-page .about-audience-caption svg { color: #8c1230; margin: 0 auto 2px; }
+.lovea-public-shell .lovea-about-page .about-audience-caption h3 { font-size: clamp(15px,1.4vw,19px); font-weight: 600; line-height: 1.35; margin-block: 0 5px; }
+.lovea-about-page .about-audience-caption p { font-size: clamp(11px,1.03vw,14px); line-height: 1.45; }
+@media (hover:hover) and (pointer:fine) { .lovea-about-page .about-audience-card:hover .about-audience-surface { transform: translateY(-4px); } .lovea-about-page .about-audience-card:hover img { transform: scale(1.03); } }
+.lovea-about-page .about-editor { min-height: 240px; position: relative; background: url('/media/lovea/about-reference/editor-decor.webp') center bottom/100% 100%; }
+.lovea-about-page .about-editor-inner { display: grid; grid-template-columns: 37% 63%; align-items: center; min-height: 240px; }
+.lovea-about-page .about-editor-copy { position: relative; z-index: 2; padding-block: 17px 27px; }
+.lovea-public-shell .lovea-about-page .about-editor h2 { font-size: clamp(26px,2.75vw,37px); font-style: italic; line-height: 1.12; margin-bottom: 10px; }
+.lovea-about-page .about-editor-copy p { max-width: 36ch; margin-bottom: 13px; }
+.lovea-about-page .about-editor-scene { position: relative; width: 100%; height: 240px; }
+.lovea-about-page .about-laptop { position: absolute; width: 52%; left: 31%; bottom: 35px; transform: perspective(900px) rotateY(-9deg) rotateZ(-1deg); }
+.lovea-about-page .about-laptop-screen { padding: 8px 7px 10px; background: #302521; border-radius: 10px 10px 5px 5px; box-shadow: 0 9px 16px #694a3533; }
+.lovea-about-page .about-laptop-screen img { width: 100%; height: auto; aspect-ratio: 1.6; border-radius: 3px; }
+.lovea-about-page .about-laptop-base { position: absolute; height: 10px; width: 119%; bottom: -8px; left: -9.5%; border-radius: 2px 2px 50% 50%; background: linear-gradient(#e2c9b5,#917563 65%,#b2927b); box-shadow: 0 9px 14px #714b3440; }
+.lovea-about-page .about-laptop-base::before { content: ''; position: absolute; width: 15%; height: 3px; left: 43%; top: 0; background: #8e7569; border-radius: 0 0 7px 7px; }
+.lovea-about-page .about-editor-palette { position: absolute; right: 3%; top: 40px; width: 66px; padding: 12px 9px; border-radius: 6px; background: #fff8ef; box-shadow: 0 8px 17px #77513929; transform: rotate(4deg); }
+.lovea-about-page .about-palette-dots { display: grid; grid-template-columns: repeat(3,1fr); gap: 5px; padding-bottom: 12px; }
+.lovea-about-page .about-palette-dots span { aspect-ratio: 1; border-radius: 50%; opacity: .72; }
+.lovea-about-page .about-palette-layouts { display: grid; grid-template-columns: repeat(2,1fr); gap: 5px; }
+.lovea-about-page .about-palette-layouts span { height: 28px; background: #ead4c2; border-radius: 2px; }
+.lovea-about-page .about-palette-layouts span:nth-child(2) { background: #bd9c85; }
+.lovea-about-page .about-final { text-align: center; background: #640616 url('/media/lovea/about-reference/final-cta.webp') center/cover; padding-block: 16px 18px; min-height: 139px; }
+.lovea-public-shell .lovea-about-page .about-final h2 { color: #f2d6ac; font-size: clamp(28px,3.12vw,43px); font-style: italic; line-height: 1.25; }
+.lovea-public-shell .lovea-about-page .about-final p { color: #fff4e7; margin-block: 5px 11px; font-size: clamp(12px,1.15vw,15px); }
+.lovea-about-page .about-final-actions { display: flex; justify-content: center; gap: 15px; }
+.lovea-about-page .about-final .about-button { min-height: 32px; padding: 8px 24px; font-size: 10px; }
+.lovea-about-page .about-button-ivory { background: #ffecdc; color: #6d0d20; }
+.lovea-about-page .about-button-ivory:hover { background: #fff9f2; color: #6d0d20; }
+.lovea-about-page .about-button-outline { background: #43090f40; color: #fff4e7; border-color: #eaceba; }
+.lovea-about-page .about-button-outline:hover { background: #43090f; }
+/* A finite invitation reveal; each section keeps its own material and rhythm. */
+.lovea-about-page.about-motion .about-hero h1 { animation: about-title-arrive 850ms cubic-bezier(.16,1,.3,1) both; }
+.lovea-about-page.about-motion .about-hero-scene img { animation: about-scene-arrive 1000ms cubic-bezier(.16,1,.3,1) both; }
+.lovea-about-page.about-motion .about-heart-line path { stroke-dasharray: 1; animation: about-heart-draw 1100ms cubic-bezier(.16,1,.3,1) both; }
+.lovea-about-page .about-reveal-ready { transition: opacity 700ms cubic-bezier(.16,1,.3,1), transform 700ms cubic-bezier(.16,1,.3,1), clip-path 800ms cubic-bezier(.16,1,.3,1); opacity: .8; }
+.lovea-about-page [data-about-reveal='image'].about-reveal-ready { clip-path: inset(0 3% 0 0 round 14px); }
+.lovea-about-page [data-about-reveal='editor'].about-reveal-ready { transform: translate3d(12px,0,0); }
+.lovea-about-page [data-about-reveal='audience'].about-reveal-ready { transform: translate3d(0,8px,0); }
+.lovea-about-page .about-reveal-ready.about-reveal-in { opacity: 1; transform: none; clip-path: inset(0 round 14px); }
+@keyframes about-title-arrive { from { transform: translate3d(0,9px,0); opacity: .75; } to { transform: none; opacity: 1; } }
+@keyframes about-scene-arrive { from { transform: translate3d(10px,6px,0) rotate(1deg); opacity: .75; } to { transform: none; opacity: 1; } }
+@keyframes about-heart-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@media (min-width: 1280px) {
+  .lovea-about-page .about-story { min-height: 250px; padding-block: 18px 28px; }
+  .lovea-about-page .about-values { min-height: 212px; padding-bottom: 25px; }
+  .lovea-about-page .about-audience { padding-bottom: 30px; }
+  .lovea-about-page .about-editor-inner { min-height: 310px; }
+  .lovea-about-page .about-editor-scene { height: 310px; }
+  .lovea-about-page .about-editor-palette { width: 86px; top: 42px; }
+  .lovea-about-page .about-laptop { bottom: 35px; }
+  .lovea-about-page .about-final { padding-block: 24px; }
+  .lovea-about-page .about-final .about-button { min-height: 40px; font-size: 12px; }
+}
+@media (max-width: 900px) {
+  .lovea-about-page .about-hero-copy { padding-left: 0; width: 48%; }
+  .lovea-public-shell .lovea-about-page .about-hero h1 { font-size: 49px; }
+  .lovea-about-page .about-heart-line { width: 105px; right: -10px; top: 52px; }
+  .lovea-about-page .about-hero-scene { width: 65%; right: -9%; top: 65px; }
+  .lovea-about-page .about-story { grid-template-columns: 33% 1fr; gap: 22px; padding-block: 24px; }
+  .lovea-about-page .about-story blockquote { grid-column: 1/-1; padding: 16px 24px; text-align: center; }
+  .lovea-about-page .about-story cite { display: inline; margin-left: 10px; }
+  .lovea-about-page .about-values { padding-block: 10px 30px; }
+  .lovea-about-page .about-values-grid article { padding-inline: 17px; }
+  .lovea-about-page .about-audience-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; }
+  .lovea-about-page .about-audience-photo { height: auto; aspect-ratio: 2; }
+  .lovea-about-page .about-audience-caption { padding-block: 14px; }
+  .lovea-about-page .about-audience-caption p { max-width: 30ch; margin-inline: auto; font-size: 13px; }
+  .lovea-public-shell .lovea-about-page .about-audience-caption h3 { font-size: 19px; }
+  .lovea-about-page .about-editor-inner { grid-template-columns: 42% 58%; min-height: 280px; }
+  .lovea-about-page .about-editor-scene { height: 220px; }
+  .lovea-about-page .about-laptop { width: 76%; left: 9%; }
+  .lovea-about-page .about-editor-palette { width: 54px; top: 45px; right: -1%; padding: 9px 7px; }
+  .lovea-about-page .about-button, .lovea-about-page .about-final .about-button { min-height: 44px; font-size: 12px; }
+  .lovea-about-page .about-final { padding-block: 24px; }
+}
+@media (max-width: 640px) {
+  .lovea-about-page .about-wrap { width: calc(100% - 40px); }
+  .lovea-public-shell .lovea-about-page p { font-size: 14px; }
+  .lovea-about-page .about-hero { height: 660px; }
+  .lovea-about-page .about-hero-inner { padding-top: 96px; }
+  .lovea-about-page .about-hero-copy { width: 100%; }
+  .lovea-public-shell .lovea-about-page .about-hero h1 { font-size: clamp(44px,11.6vw,58px); line-height: 1.03; }
+  .lovea-about-page .about-heart-line { top: 43px; right: 2px; width: 110px; }
+  .lovea-public-shell .lovea-about-page .about-hero p { max-width: 36ch; margin-block: 18px 16px; font-size: 14px; }
+  .lovea-about-page .about-hero-scene { width: 112%; right: -12%; top: 340px; }
+  .lovea-about-page .about-wedding-script { font-size: 25px; }
+  .lovea-about-page .about-hero-silk { height: 150px; }
+  .lovea-about-page .about-story { grid-template-columns: 1fr; gap: 23px; padding-block: 12px 27px; }
+  .lovea-about-page .about-story-photo { width: 100%; aspect-ratio: 1.8; }
+  .lovea-public-shell .lovea-about-page .about-story h2 { font-size: 28px; text-wrap: pretty; }
+  .lovea-about-page .about-story-copy h2::after { margin-block: 12px; }
+  .lovea-about-page .about-story blockquote { font-size: 17px; padding: 23px; }
+  .lovea-about-page .about-story cite { display: block; margin: 9px 0 0; font-size: 12px; }
+  .lovea-about-page .about-values { padding-block: 10px 30px; }
+  .lovea-public-shell .lovea-about-page .about-section-heading { font-size: 29px; gap: 12px; }
+  .lovea-about-page .about-section-heading::before,.lovea-about-page .about-section-heading::after { max-width: 20px; }
+  .lovea-about-page .about-values-grid { grid-template-columns: 1fr; gap: 24px; margin-top: 24px; }
+  .lovea-about-page .about-values-grid article { padding: 0; }
+  .lovea-about-page .about-values-grid article+article::before { display: none; }
+  .lovea-public-shell .lovea-about-page .about-values-grid h3 { font-size: 21px; }
+  .lovea-about-page .about-values-grid p { max-width: 32ch; }
+  .lovea-about-page .about-audience { padding-block: 12px 30px; }
+  .lovea-about-page .about-audience-grid { gap: 17px 12px; margin-top: 20px; }
+  .lovea-about-page .about-audience-photo { aspect-ratio: 1.5; }
+  .lovea-about-page .about-audience-caption { padding: 12px 9px; }
+  .lovea-public-shell .lovea-about-page .about-audience-caption h3 { font-size: 17px; min-height: 44px; display: grid; align-items: center; }
+  .lovea-public-shell .lovea-about-page .about-audience-caption p { font-size: 12px; line-height: 1.5; }
+  .lovea-about-page .about-editor { background-size: auto 260px; background-repeat: no-repeat; }
+  .lovea-about-page .about-editor-inner { display: flex; flex-direction: column; align-items: stretch; }
+  .lovea-about-page .about-editor-copy { padding-block: 8px 0; }
+  .lovea-public-shell .lovea-about-page .about-editor h2 { font-size: 31px; }
+  .lovea-about-page .about-editor-copy p { max-width: 38ch; margin-block: 14px; }
+  .lovea-about-page .about-editor-scene { height: 255px; margin-top: 12px; }
+  .lovea-about-page .about-laptop { width: 79%; left: 7%; bottom: 32px; }
+  .lovea-about-page .about-editor-palette { width: 55px; top: 55px; right: 1%; }
+  .lovea-about-page .about-final { padding-block: 29px; background-position: center; }
+  .lovea-public-shell .lovea-about-page .about-final h2 { font-size: 30px; text-wrap: balance; }
+  .lovea-public-shell .lovea-about-page .about-final p { font-size: 13px; margin-block: 12px 18px; }
+  .lovea-about-page .about-final-actions { gap: 10px; flex-wrap: wrap; }
+  .lovea-about-page .about-final .about-button { padding-inline: 18px; font-size: 11px; }
+}
+@media (pointer: coarse) {
+  .lovea-about-page .about-button, .lovea-about-page .about-final .about-button { min-height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lovea-about-page *, .lovea-about-page *::before, .lovea-about-page *::after { animation: none !important; scroll-behavior: auto; }
+  .lovea-about-page .about-hero-scene, .lovea-about-page .about-audience-surface, .lovea-about-page .about-audience-photo img, .lovea-about-page .about-reveal-ready { transform: none !important; opacity: 1; clip-path: none; }
+  .lovea-about-page .about-button { transition-duration: 100ms; }
+  .lovea-about-page .about-button svg { transition: none; }
+  .lovea-about-page .about-button:hover svg { transform: none; }
+}

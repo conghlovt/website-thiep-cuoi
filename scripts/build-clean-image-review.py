@@ -2,6 +2,7 @@
 from pathlib import Path
 from PIL import Image, ImageDraw
 import json
+from workspace_paths import resolve_recorded_path
 
 ROOT = Path(__file__).resolve().parents[1]
 FEATURE = ROOT / 'specs/005-template-footer-clean-images'
@@ -13,7 +14,7 @@ for page in range((len(items) + 7) // 8):
     for index, item in enumerate(items[page * 8:(page + 1) * 8]):
         x, y = index % 2 * 640, index // 2 * 290
         label.text((x + 5, y + 2), f'{item["candidateId"]}: ORIGINAL / AI', fill='black')
-        for side, filename in enumerate([ROOT / item['source'], ROOT / 'THIEP_CUOI_ONL/frontend/public' / item['cleanedUrl'].lstrip('/')]):
+        for side, filename in enumerate([resolve_recorded_path(item['source']), ROOT / 'THIEP_CUOI_ONL/fe/web/public' / item['cleanedUrl'].lstrip('/')]):
             image = Image.open(filename).convert('RGB')
             image.thumbnail((310, 260))
             sheet.paste(image, (x + side * 320, y + 24))

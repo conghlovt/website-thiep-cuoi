@@ -1,0 +1,66 @@
+/* Compact discovery inherits the catalog's wine, ivory and paper materials. */
+.lovea-catalog-page .catalog-cinema-intro { padding-bottom: 88px; }
+.lovea-catalog-page .catalog-cinema-intro::after { background: linear-gradient(180deg, transparent 68%, #fff8ef12 80%, #fff8efb3 93%, #fff8ef 100%); }
+.lovea-catalog-page .catalog-cinema-film { top: auto; bottom: -38px; width: min(30vw, 480px); opacity: .42; }
+.lovea-catalog-page .lovea-catalog { padding-top: 16px; }
+.catalog-discovery-layout { display: grid; grid-template-columns: 200px minmax(0, 1fr); align-items: start; gap: 24px; scroll-margin-top: 100px; }
+.catalog-filter-sidebar { position: sticky; top: 100px; min-width: 0; color: var(--catalog-ink); }
+.catalog-filter-disclosure { border: 1px solid #d9baa6; border-radius: 14px; background: #fff8ef; overflow: clip; }
+.catalog-filter-disclosure > summary { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 9px 12px; color: var(--catalog-wine); font-size: 13px; font-weight: 600; cursor: pointer; list-style: none; }
+.catalog-filter-disclosure > summary::-webkit-details-marker { display: none; }
+.catalog-filter-caret { margin-left: auto; flex-shrink: 0; transition: transform 160ms; }
+.catalog-filter-disclosure[open] .catalog-filter-caret { transform: rotate(180deg); }
+.catalog-filter-total { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: var(--catalog-wine); color: var(--catalog-ivory); font-size: 12px; }
+.catalog-filter-content { padding: 0 8px 12px; max-height: calc(100svh - 160px); overflow-y: auto; scrollbar-width: thin; scrollbar-color: #a21c35 #ead5c6; }
+.catalog-sidebar-heading { display: flex; align-items: center; justify-content: space-between; min-height: 40px; padding-inline: 4px; font-size: 12px; font-weight: 600; color: #684337; }
+.lovea-catalog-page .catalog-filter-reset { min-height: 40px; padding: 6px 0 6px 8px; border: 0; background: transparent; color: var(--catalog-wine); font-size: 12px; text-decoration: underline; text-underline-offset: 3px; }
+.catalog-sidebar-styles { display: grid; gap: 2px; }
+.lovea-catalog-page .catalog-sidebar-styles button { display: flex; align-items: center; gap: 8px; min-width: 0; min-height: 36px; padding: 7px 8px; text-align: left; border: 0; border-radius: 8px; background: transparent; color: var(--catalog-ink); font-size: 12px; line-height: 1.45; }
+.catalog-sidebar-styles button > svg { width: 16px; height: 16px; }
+.catalog-sidebar-styles button > svg { flex-shrink: 0; color: var(--catalog-wine); }
+.catalog-sidebar-styles button > span { flex: 1; }
+.lovea-catalog-page .catalog-sidebar-styles button[aria-pressed='true'] { color: var(--catalog-ivory); background: var(--catalog-wine); }
+.catalog-sidebar-styles button[aria-pressed='true'] > svg { color: inherit; }
+.lovea-catalog-page .catalog-sidebar-styles button:not([aria-pressed='true']):hover { background: #ead5c666; }
+.catalog-sidebar-fields { display: grid; gap: 12px; margin-top: 14px; padding-inline: 4px; }
+.catalog-sidebar-fields label { display: grid; gap: 7px; font-size: 12px; font-weight: 600; }
+.catalog-sidebar-fields select, .catalog-results-sort select { width: 100%; min-width: 0; height: 44px; appearance: none; border: 1px solid #d9baa6; border-radius: 8px; padding: 0 34px 0 11px; background: #fffaf4; color: var(--catalog-ink); font: 400 13px Inter, system-ui, sans-serif; cursor: pointer; }
+.catalog-results-panel { min-width: 0; }
+.catalog-results-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 18px; min-height: 52px; margin-bottom: 16px; }
+.lovea-catalog-page .catalog-results-toolbar .catalog-cinema-count { display: inline-flex; align-items: center; gap: 8px; margin: 0; color: var(--catalog-wine); font-size: 14px; white-space: nowrap; }
+.catalog-results-toolbar .catalog-cinema-count strong { font-weight: 600; font-variant-numeric: tabular-nums; }
+.catalog-results-sort { display: flex; align-items: center; gap: 10px; color: var(--catalog-ink); font-size: 13px; white-space: nowrap; }
+.catalog-results-sort .catalog-select-shell { width: 170px; }
+.lovea-catalog-page .catalog-results-panel .lovea-catalog-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.catalog-discovery-layout :is(button, select, summary):focus-visible { outline: 2px solid var(--catalog-wine); outline-offset: 3px; }
+@media (min-width: 1100px) and (max-width: 1399px) {
+  .catalog-discovery-layout { grid-template-columns: 192px minmax(0, 1fr); gap: 20px; }
+  .lovea-catalog-page .catalog-results-panel .lovea-catalog-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 1099px) {
+  .catalog-discovery-layout { grid-template-columns: minmax(0, 1fr); gap: 16px; scroll-margin-top: 88px; }
+  .catalog-filter-sidebar { position: static; }
+  .catalog-filter-disclosure > summary { min-height: 48px; font-size: 14px; }
+  .catalog-filter-content { max-height: none; padding: 0 14px 16px; }
+  .catalog-sidebar-styles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px; }
+  .lovea-catalog-page .catalog-sidebar-styles button { min-height: 44px; font-size: 13px; }
+  .catalog-sidebar-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); padding-inline: 0; }
+  .catalog-sidebar-fields label { font-size: 13px; }
+  .catalog-sidebar-fields select, .catalog-results-sort select { font-size: 16px; }
+  .lovea-catalog-page .catalog-filter-reset { min-height: 44px; }
+  .catalog-results-toolbar { min-height: 44px; margin-bottom: 16px; }
+}
+@media (max-width: 767px) {
+  .lovea-catalog-page .catalog-cinema-intro { padding-bottom: 22px; }
+  .lovea-catalog-page .catalog-cinema-film { width: 230px; bottom: -45px; opacity: .28; }
+  .catalog-discovery-layout { gap: 12px; }
+  .catalog-results-toolbar { gap: 12px; align-items: flex-start; }
+  .lovea-catalog-page .catalog-results-toolbar .catalog-cinema-count { min-height: 44px; font-size: 12px; gap: 5px; }
+  .catalog-results-sort > span:first-child { display: none; }
+  .catalog-results-sort .catalog-select-shell { width: 164px; }
+  .catalog-results-sort select { font-size: 16px; }
+  .lovea-catalog-page .catalog-results-panel .lovea-catalog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lovea-catalog-page .catalog-sidebar-styles button { font-size: 13px; padding-inline: 8px; gap: 7px; }
+}
+@media (pointer: coarse) { .lovea-catalog-page .catalog-sidebar-styles button { min-height: 44px; } }
+@media (prefers-reduced-motion: reduce) { .catalog-filter-caret { transition: none; } }

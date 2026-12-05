@@ -1,4 +1,4 @@
-# Giải nén bộ mẫu thiệp gốc (CineLove & Chung Đôi) từ file zip vào frontend/public/legacy.
+# Giải nén bộ mẫu thiệp gốc (CineLove & Chung Đôi) từ file zip vào fe/web/public/legacy.
 # Chỉ lấy phần cần cho trang mẫu/demo (bỏ các ngôn ngữ khác và công cụ phụ) để giảm dung lượng.
 # Thư mục đích được .gitignore vì chứa tài nguyên nhị phân lớn; production nên đẩy lên Object Storage/CDN.
 param(
@@ -9,7 +9,7 @@ param(
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 
-$targetRoot = Join-Path $ProjectRoot 'frontend\public\legacy'
+$targetRoot = Join-Path $ProjectRoot 'fe\web\public\legacy'
 
 $sources = @(
     @{

@@ -16,7 +16,7 @@ import base64
 
 ROOT = Path(__file__).resolve().parents[1]
 ARCHIVES = ROOT / 'reference-assets/archives'
-PUBLIC = ROOT / 'THIEP_CUOI_ONL/frontend/public'
+PUBLIC = ROOT / 'THIEP_CUOI_ONL/fe/web/public'
 DESTINATION = PUBLIC / 'legacy/cinelove/config'
 REPORTS = ROOT / 'specs/006-cinelove-source-runtime'
 ORIGINAL = ARCHIVES / '1cinelove.me.zip'
@@ -218,7 +218,7 @@ def main():
     REPORTS.mkdir(parents=True, exist_ok=True)
     provenance = {'originalArchive': ORIGINAL.name, 'originalSha256': fingerprint(ORIGINAL),
                   'supplementArchive': SUPPLEMENT.name, 'supplementSha256': fingerprint(SUPPLEMENT)}
-    replacement_root = ROOT / 'THIEP_CUOI_ONL/frontend/src/features/invitation'
+    replacement_root = ROOT / 'THIEP_CUOI_ONL/fe/web/src/features/invitation'
     replacements = {}
     for name in ['restoredTemplateAssets.json', 'cleanedTemplateAssets.json']:
         replacements.update(json.loads((replacement_root / name).read_text(encoding='utf-8')))

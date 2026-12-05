@@ -1,5 +1,6 @@
 """OCR analysis only: locate CineLove domain marks in restored originals."""
 from pathlib import Path
+from workspace_paths import resolve_recorded_path
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from PIL import Image
 import json
@@ -48,7 +49,7 @@ def is_watermark(text, slope):
 def analyze(source, enhanced=False):
     import numpy as np
     try:
-        original = Image.open(ROOT / source['original']).convert('RGB')
+        original = Image.open(resolve_recorded_path(source['original'])).convert('RGB')
         small = original.copy()
         small.thumbnail((1800, 1800))
         if enhanced and max(small.size) < 900:

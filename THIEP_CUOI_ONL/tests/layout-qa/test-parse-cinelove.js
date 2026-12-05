@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const samplePreview = 'd:/developer/Website/THIEP_CUOI_ONL/frontend/public/legacy/cinelove/cinelove.me/template/thiep-cuoi-42/preview.html';
+const samplePreview = 'd:/developer/Website/THIEP_CUOI_ONL/fe/web/public/legacy/cinelove/cinelove.me/template/thiep-cuoi-42/preview.html';
 const html = fs.readFileSync(samplePreview, 'utf8');
 
 // Parse text-box-components

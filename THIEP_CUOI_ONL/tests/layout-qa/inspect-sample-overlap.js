@@ -4,14 +4,14 @@ const { parseCineLoveDOM, estimateTextWidth } = require('./layout-geometry-engin
 const { runAllAssertions } = require('./layout-assertions');
 const { TEST_DATASETS, VIEWPORTS } = require('./test-datasets');
 
-const CATALOG_PATH = path.resolve('THIEP_CUOI_ONL/frontend/src/services/fullTemplateCatalog.json');
+const CATALOG_PATH = path.resolve('THIEP_CUOI_ONL/fe/web/src/services/fullTemplateCatalog.json');
 const catalog = JSON.parse(fs.readFileSync(CATALOG_PATH, 'utf8'));
 
 // Find thiep-cuoi-42 or first CineLove template
 const item = catalog.find(t => t.id.includes('42')) || catalog.find(t => t.source === 'CINELOVE');
 console.log('Sample Template:', item.id, item.name, item.demoUrl);
 
-const fullPath = path.resolve('THIEP_CUOI_ONL/frontend/public', item.demoUrl.replace(/^\//, ''));
+const fullPath = path.resolve('THIEP_CUOI_ONL/fe/web/public', item.demoUrl.replace(/^\//, ''));
 const html = fs.readFileSync(fullPath, 'utf8');
 const parsed = parseCineLoveDOM(html);
 

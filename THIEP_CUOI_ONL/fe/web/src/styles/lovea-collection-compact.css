@@ -1,0 +1,31 @@
+/* Collection filters retain their own metadata/handlers and use catalog materials. */
+.lovea-collection-compact { background: #fff8ef; color: #38221c; }
+.lovea-collection-compact h1 { font-family: 'Lovea Display', Georgia, serif; font-weight: 400; color: #790c24; letter-spacing: -.025em; }
+.lovea-collection-compact h1 > span { font: inherit; font-style: italic; color: #790c24; background: none; -webkit-text-fill-color: currentColor; }
+.lovea-collection-compact nav[aria-label='Breadcrumb'] { color: #684337; font-size: 12px; }
+.lovea-collection-compact nav[aria-label='Breadcrumb'] a { display: inline-flex; align-items: center; min-height: 40px; color: #790c24; }
+.lovea-collection-compact section[aria-label='Bộ lọc chi tiết 5 chiều'] { padding: 14px 16px; border: 1px solid #d9baa6; border-radius: 14px; background: #fffaf4; box-shadow: none; backdrop-filter: none; }
+.lovea-collection-compact section[aria-label='Bộ lọc chi tiết 5 chiều'] button,
+.lovea-collection-compact [data-opening-filter] { min-height: 40px; border-color: #d9baa6; padding: 7px 11px; background: #fff8ef; color: #684337; font-size: 12px; line-height: 1.4; box-shadow: none; }
+.lovea-collection-compact section[aria-label='Bộ lọc chi tiết 5 chiều'] button[class*='h-8'][class*='w-8'] { min-width: 40px; padding: 8px; }
+.lovea-collection-compact :is([data-event-sub-filter],[data-style-filter],[data-substyle-filter],[data-color-filter],[data-tier-filter],[data-opening-type-filter]):is([class*='bg-indigo-50'],[class*='bg-amber-50'],[class*='bg-rose-50'],[class*='bg-[#e54153]/10'],[class*='bg-gray-900'],[class*='bg-[#161616]']),
+.lovea-collection-compact [data-opening-filter][aria-checked='true'] { border-color: #790c24; background: #790c24; color: #fff8ef; }
+.lovea-collection-compact section[aria-label='Bộ lọc chi tiết 5 chiều'] button:hover { border-color: #790c24; }
+.lovea-collection-compact [data-filter-group] > div:first-child,
+.lovea-collection-compact [data-filter-group] > div:first-child > span:first-child { color: #684337; font-size: 12px; text-transform: none; letter-spacing: 0; }
+.lovea-collection-compact [data-results-summary] { color: #684337; font-size: 13px; }
+.lovea-collection-compact [data-results-summary] strong { color: #790c24; }
+.lovea-collection-compact section[aria-label='Bộ lọc chi tiết 5 chiều'] :is(input,select) { min-height: 40px; border: 1px solid #d9baa6; border-radius: 8px; background-color: #fff8ef; color: #38221c; font-size: 13px; box-shadow: none; }
+.lovea-collection-compact section[aria-label='Bộ lọc chi tiết 5 chiều'] input::placeholder { color: #746156; }
+.lovea-collection-compact :is(button,input,select,a):focus-visible { outline: 2px solid #790c24; outline-offset: 3px; }
+.lovea-collection-compact [data-active-filters] { border-color: #ead5c6; }
+.lovea-collection-compact [data-active-filters] button { color: #790c24; }
+@media (max-width: 767px) {
+  .lovea-collection-compact section[aria-label='Bộ lọc chi tiết 5 chiều'] { padding: 12px; }
+  .lovea-collection-compact section[aria-label='Bộ lọc chi tiết 5 chiều'] button,
+  .lovea-collection-compact [data-opening-filter],
+  .lovea-collection-compact nav[aria-label='Breadcrumb'] a { min-height: 44px; }
+  .lovea-collection-compact section[aria-label='Bộ lọc chi tiết 5 chiều'] button[class*='h-8'][class*='w-8'] { min-width: 44px; }
+  .lovea-collection-compact section[aria-label='Bộ lọc chi tiết 5 chiều'] :is(input,select) { min-height: 44px; font-size: 16px; }
+  .lovea-collection-compact [data-filter-group] > div { scrollbar-width: thin; scrollbar-color: #a21c35 #ead5c6; }
+}

@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const dir = path.resolve('THIEP_CUOI_ONL/frontend/public/legacy/cinelove/cinelove.me/template');
+const dir = path.resolve('THIEP_CUOI_ONL/fe/web/public/legacy/cinelove/cinelove.me/template');
 const templates = fs.readdirSync(dir);
 const dupesFound = [];
 

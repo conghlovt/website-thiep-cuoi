@@ -1,0 +1,11 @@
+/* Account pages use the Về Lovea header's paper/scrolled palette. Geometry,
+   controls and popup come from lovea-reference-header.css and the public shell. */
+.lovea-public-shell .lovea-header.lovea-reference-header.lovea-account-header {
+  background: #fff8ef;
+  border-color: #d9baa650;
+}
+.lovea-public-shell .lovea-header.lovea-reference-header.lovea-account-header .lovea-account {
+  color: #790c24;
+  border-color: #790c24;
+  background: #fff8ef;
+}

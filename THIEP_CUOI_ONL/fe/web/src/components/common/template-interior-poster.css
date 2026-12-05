@@ -1,0 +1,13 @@
+.template-interior-unavailable {
+  display: grid !important;
+  width: 100%;
+  height: 100%;
+  place-items: center;
+  padding: 14px;
+  background: #f3e8e4;
+  color: #705c60;
+  font:
+    12px/1.6 Inter,
+    sans-serif;
+  text-align: center;
+}

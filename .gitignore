@@ -9,9 +9,9 @@
 .env.*
 !.env.example
 THIEP_CUOI_ONL/data_pg5433/
-THIEP_CUOI_ONL/backend/uploads/
+THIEP_CUOI_ONL/be/uploads/
 THIEP_CUOI_ONL/tests/artifacts/
-THIEP_CUOI_ONL/frontend/public/legacy/
+THIEP_CUOI_ONL/fe/web/public/legacy/
 reference-assets/archives/*
 !reference-assets/archives/manifest.json
 reference-assets/before-retouch/
@@ -23,5 +23,19 @@ Thumbs.db
 **/.tmp-*/
 **/template_bak_*/
 
+# Isolated QA browser state; keep screenshots and reports beside it reviewable.
+specs/**/.chrome-profile/
+specs/**/.edge-profile/
+specs/**/.editor-chrome-profile/
+artifacts/screenshots/.fullpage-chrome-profile/
+tmp/cl60-browser/
+tmp/cover-browser-*/
+
+# Reproducible Graphify extraction cache; keep the shared graph and HTML.
+graphify-out/cache/
+
 # Independent nested Git checkouts (preserved locally per README.md)
 spec-kit/
+
+# Local Google OAuth downloads; never commit client credentials.
+client_secret*.json

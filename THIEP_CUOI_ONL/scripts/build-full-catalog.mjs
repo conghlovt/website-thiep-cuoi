@@ -4,16 +4,16 @@ import { fileURLToPath } from 'node:url'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const rootDir = path.resolve(__dirname, '..')
-const publicDir = path.join(rootDir, 'frontend', 'public')
+const publicDir = path.join(rootDir, 'fe/web', 'public')
 
-const retiredSlugs = new Set(JSON.parse(fs.readFileSync(path.join(rootDir, 'frontend/src/services/retiredTemplateSlugs.json'), 'utf8')))
+const retiredSlugs = new Set(JSON.parse(fs.readFileSync(path.join(rootDir, 'fe/web/src/services/retiredTemplateSlugs.json'), 'utf8')))
 
 const cineloveTemplatesDir = path.join(publicDir, 'legacy', 'cinelove', 'cinelove.me', 'template')
 
 // Replacement covers are the authority for catalog thumbnails and opening filters.
 function applyCoverCatalogUpdates(items) {
   items = items.filter(item => !retiredSlugs.has(item.originalSlug))
-  const invitationDir = path.join(rootDir, 'frontend', 'src', 'features', 'invitation')
+  const invitationDir = path.join(rootDir, 'fe/web', 'src', 'features', 'invitation')
   const profiles = Object.assign({}, ...['weddingCoverV5Profiles.json', 'portraitEntryProfiles.json', 'editorialEntryProfiles.json', 'folioEntryProfiles.json', 'experimentalEntryProfiles.json', 'illustratedEntryProfiles.json']
     .map(file => JSON.parse(fs.readFileSync(path.join(invitationDir, file), 'utf8'))))
   const effects = {
@@ -60,7 +60,7 @@ function applyCoverCatalogUpdates(items) {
 
 // Update only the existing cover entries, preserving all other curated catalog data.
 if (process.argv.includes('--sync-covers')) {
-  for (const relative of ['frontend/src/services/fullTemplateCatalog.json', 'backend/src/main/resources/data/fullTemplateCatalog.json']) {
+  for (const relative of ['fe/web/src/services/fullTemplateCatalog.json', 'be/src/main/resources/data/fullTemplateCatalog.json']) {
     const destination = path.join(rootDir, relative)
     const items = JSON.parse(fs.readFileSync(destination, 'utf8'))
     fs.writeFileSync(destination, JSON.stringify(applyCoverCatalogUpdates(items), null, 2), 'utf8')
@@ -272,7 +272,7 @@ catalog.sort((a, b) => {
   return b.viewsCount - a.viewsCount
 })
 
-const outPath = path.join(rootDir, 'frontend', 'src', 'services', 'fullTemplateCatalog.json')
+const outPath = path.join(rootDir, 'fe/web', 'src', 'services', 'fullTemplateCatalog.json')
 fs.writeFileSync(outPath, JSON.stringify(applyCoverCatalogUpdates(catalog), null, 2), 'utf8')
 
 const clCount = catalog.filter((t) => t.source === 'CINELOVE').length

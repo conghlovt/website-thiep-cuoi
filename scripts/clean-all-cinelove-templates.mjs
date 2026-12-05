@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = 'd:/developer/Website';
-const FRONTEND = path.join(ROOT, 'THIEP_CUOI_ONL/frontend');
+const FRONTEND = path.join(ROOT, 'THIEP_CUOI_ONL/fe/web');
 const TPL_ROOT = path.join(FRONTEND, 'public/legacy/cinelove/cinelove.me/template');
 const CLEANED_JSON = path.join(FRONTEND, 'src/features/invitation/cleanedTemplateAssets.json');
 const RESTORED_JSON = path.join(FRONTEND, 'src/features/invitation/restoredTemplateAssets.json');

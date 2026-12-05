@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const p = path.resolve('THIEP_CUOI_ONL/frontend/public/legacy/cinelove/cinelove.me/template/thiep-cuoi-42/preview.html');
+const p = path.resolve('THIEP_CUOI_ONL/fe/web/public/legacy/cinelove/cinelove.me/template/thiep-cuoi-42/preview.html');
 let content = fs.readFileSync(p, 'utf8');
 
 const dupeIds = ['qwGJp4zhBD', 'kwkIyNdroq', 'nH7HtbJpq4', 'JBgwRLwkbL', 'papp_oyCWW', '8B86R18A1v'];

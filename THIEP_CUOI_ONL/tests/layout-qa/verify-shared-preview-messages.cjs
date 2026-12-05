@@ -20,7 +20,7 @@ async function main() {
     await send('Input.dispatchMouseEvent',{type:'mouseMoved',...p});
   };
   const screenshot = async name => {const r=await send('Page.captureScreenshot',{format:'png'});fs.writeFileSync(path.join(out,name+'.png'),Buffer.from(r.data,'base64'))};
-  const catalog = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../../frontend/src/services/fullTemplateCatalog.json'), 'utf8'));
+  const catalog = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../../fe/web/src/services/fullTemplateCatalog.json'), 'utf8'));
   const results = [];
   let baseline;
   try {

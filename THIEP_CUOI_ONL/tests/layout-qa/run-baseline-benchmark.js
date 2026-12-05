@@ -11,8 +11,8 @@ const { parseCineLoveDOM, simulateTextWrap } = require('./layout-geometry-engine
 const { runAllAssertions } = require('./layout-assertions');
 
 const BASE_DIR = path.resolve('d:/developer/Website/THIEP_CUOI_ONL');
-const CATALOG_PATH = path.join(BASE_DIR, 'frontend/src/services/fullTemplateCatalog.json');
-const PUBLIC_DIR = path.join(BASE_DIR, 'frontend/public');
+const CATALOG_PATH = path.join(BASE_DIR, 'fe/web/src/services/fullTemplateCatalog.json');
+const PUBLIC_DIR = path.join(BASE_DIR, 'fe/web/public');
 
 /**
  * Áp dụng bộ dữ liệu thử nghiệm vào danh sách Text Boxes

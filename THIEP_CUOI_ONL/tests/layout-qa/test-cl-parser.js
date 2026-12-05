@@ -142,11 +142,11 @@ function parseCineLoveTemplate(htmlContent) {
 }
 
 // Test on first 5 cinelove templates
-const catalog = JSON.parse(fs.readFileSync('d:/developer/Website/THIEP_CUOI_ONL/frontend/src/services/fullTemplateCatalog.json', 'utf8'));
+const catalog = JSON.parse(fs.readFileSync('d:/developer/Website/THIEP_CUOI_ONL/fe/web/src/services/fullTemplateCatalog.json', 'utf8'));
 const clTemplates = catalog.filter(t => t.source === 'CINELOVE').slice(0, 5);
 
 clTemplates.forEach(t => {
-  const filePath = path.join('d:/developer/Website/THIEP_CUOI_ONL/frontend/public', t.demoUrl.replace(/^\//, ''));
+  const filePath = path.join('d:/developer/Website/THIEP_CUOI_ONL/fe/web/public', t.demoUrl.replace(/^\//, ''));
   const html = fs.readFileSync(filePath, 'utf8');
   const parsed = parseCineLoveTemplate(html);
   console.log(`\nTemplate ${t.id} (${t.name}): ${parsed.textBoxes.length} text boxes, canvasWidth=${parsed.canvasWidth}`);

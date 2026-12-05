@@ -1,5 +1,5 @@
 const fs = require('fs');
-const p = 'THIEP_CUOI_ONL/frontend/public/legacy/cinelove/cinelove.me/template/thiep-cuoi-42/preview.html';
+const p = 'THIEP_CUOI_ONL/fe/web/public/legacy/cinelove/cinelove.me/template/thiep-cuoi-42/preview.html';
 const content = fs.readFileSync(p, 'utf8');
 const regex = /<div\s+[^>]*data-node-id="qwGJp4zhBD"[^>]*class="[^>]*text-box-component[^>]*"[^>]*>[\s\S]*?<\/div>(?=\s*(?:<div\s+data-node-id|<\/div\s*>))/g;
 let m;

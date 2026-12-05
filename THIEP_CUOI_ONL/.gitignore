@@ -1,8 +1,10 @@
-frontend/node_modules/
-frontend/dist/
-frontend/public/legacy/
-backend/target/
-backend/uploads/
+fe/web/node_modules/
+fe/web/dist/
+fe/admin/node_modules/
+fe/admin/dist/
+fe/web/public/legacy/
+be/target/
+be/uploads/
 data_pg5433/
 tests/artifacts/
 *.log

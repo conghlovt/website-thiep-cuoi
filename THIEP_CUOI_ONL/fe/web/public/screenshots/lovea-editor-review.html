@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kiểm tra trình chỉnh sửa thiệp Lovea</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fff8ef;color:#302826;font:16px/1.65 system-ui,sans-serif}main{max-width:1200px;margin:auto;padding:32px 20px 64px}h1{font-size:clamp(26px,4vw,38px);line-height:1.2;color:#790c24}h2{font-size:22px;margin-top:32px}a{color:#790c24;text-underline-offset:4px}a:focus-visible{outline:2px solid #790c24;outline-offset:4px}figure{margin:24px 0}img{display:block;width:100%;height:auto;border-radius:10px}figcaption{margin-top:8px;color:#73645e}.phones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}table{border-collapse:collapse;width:100%;background:white}td,th{text-align:left;padding:12px;border:1px solid #e8e0d9}.note{padding:16px;background:#f5e8dc;border-radius:10px}@media(max-width:680px){.phones{grid-template-columns:1fr}figure{max-width:430px;margin-inline:auto}.desktop{max-width:none}td,th{padding:8px;font-size:14px}}
+</style>
+<main>
+<h1>Trình chỉnh sửa thiệp Lovea</h1>
+<p>Ảnh render ngày04/12/2026. Đã thu gọn thanh thao tác, bổ sung bảng công cụ trên điện thoại, vừa khung thiệp và báo trạng thái lưu đúng.</p>
+<p><a href="/editor-template/thiep-cuoi-122">Mở trình chỉnh sửa CL122 →</a></p>
+<p class="note">Bản cục bộ, chưa xuất bản. Địa chỉ localhost dùng trên máy chạy dự án. Ảnh dưới đây là giao diện thực; chọn ảnh để mở kích thước đầy đủ.</p>
+<figure class="desktop"><a href="lovea-editor-desktop.png"><img src="lovea-editor-desktop.png" alt="Trình chỉnh sửa trên máy tính với hai bảng công cụ và khung thiệp ở giữa"></a><figcaption>Máy tính1440×1000.</figcaption></figure>
+<div class="phones">
+<figure><a href="lovea-editor-mobile.png"><img loading="lazy" src="lovea-editor-mobile.png" alt="Thanh thao tác và khung thiệp vừa chiều rộng điện thoại"></a><figcaption>Điện thoại390×844.</figcaption></figure>
+<figure><a href="lovea-editor-mobile-tools.png"><img loading="lazy" src="lovea-editor-mobile-tools.png" alt="Bảng nội dung thiệp trên điện thoại"></a><figcaption>Bảng công cụ có vùng cuộn riêng.</figcaption></figure>
+<figure><a href="lovea-editor-mobile-preview.png"><img loading="lazy" src="lovea-editor-mobile-preview.png" alt="Bản xem trước đã tải xong bìa thiệp CL122"></a><figcaption>Bản xem trước đã tải xong.</figcaption></figure>
+</div>
+<h2>Kết quả kiểm tra</h2>
+<table><tr><th>Phần kiểm tra</th><th>Kết quả</th></tr><tr><td>Chrome / Edge</td><td>51/51 và9/9 kiểm tra bổ sung trên mỗi trình duyệt</td></tr><tr><td>Lưu nháp và xuất bản bằng fixture</td><td>35/35 kiểm tra helper</td></tr><tr><td>Kích thước</td><td>10viewport từ320 đến1920px, có màn hình ngang thấp</td></tr><tr><td>Build / lint</td><td>Đạt; lint còn7 cảnh báo mã cũ</td></tr><tr><td>Workspace integrity</td><td>Còn5 lỗi sẵn có về catalog/archive/đường dẫn</td></tr></table>
+<p>Đã kiểm tra giữ nội dung khi đóng/mở bảng, canvas không tải lại khi resize, Escape và trả focus, nhãn truy cập, lỗi401/503, offline, quota, nháp mới sau xuất bản và tải lại. API trong suite được giả lập; không xuất bản thiệp thật.</p>
+<p>CL122 đang có ngày16/12/2025 trong dữ liệu chung và28.12.2026 trên chữ canvas gốc. Đợt sửa giao diện giữ nguyên dữ liệu này; cần đối chiếu trước khi dùng thiệp thật.</p>
+<p>Chưa kiểm thử thiết bị vật lý hoặc Safari/Firefox; thao tác chạm là mô phỏng CDP. Báo cáo chi tiết nằm trong dự án tại specs/108-editor-ui-remediation/verification.vi.md.</p>
+</main></html>

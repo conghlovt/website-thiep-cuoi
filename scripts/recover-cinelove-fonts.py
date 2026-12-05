@@ -9,7 +9,7 @@ import zipfile
 from hashlib import sha256
 
 ROOT = Path(__file__).resolve().parents[1]
-PUBLIC = ROOT / 'THIEP_CUOI_ONL/frontend/public'
+PUBLIC = ROOT / 'THIEP_CUOI_ONL/fe/web/public'
 CONFIG = PUBLIC / 'legacy/cinelove/config'
 REPORTS = ROOT / 'specs/006-cinelove-source-runtime'
 HEADERS = {'User-Agent': 'Mozilla/5.0', 'Referer': 'https://cinelove.me/'}

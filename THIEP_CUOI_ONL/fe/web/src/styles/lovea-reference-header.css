@@ -1,0 +1,42 @@
+/* Canonical header geometry from Về Lovea; eager-loaded by Header. */
+.lovea-public-shell .lovea-header.lovea-reference-header { border-color: #eaceba33; }
+.lovea-public-shell .lovea-header.lovea-reference-header .lovea-header-inner { width: 89%; max-width: 1280px; height: clamp(60px,5.86vw,78px); padding-inline: 0; }
+.lovea-public-shell .lovea-header.lovea-reference-header .lovea-brand { font-size: clamp(28px,2.7vw,37px); }
+.lovea-public-shell .lovea-header.lovea-reference-header .lovea-brand svg { width: 27px; height: 27px; }
+.lovea-public-shell .lovea-header.lovea-reference-header .lovea-desktop-nav { position: static; transform: none; gap: 10px; }
+.lovea-public-shell .lovea-header.lovea-reference-header .lovea-desktop-nav a { min-height: 34px; font-size: 11px; padding: 5px 12px; }
+.lovea-public-shell .lovea-header.lovea-reference-header .lovea-header-actions { gap: 12px; }
+.lovea-public-shell .lovea-header.lovea-reference-header :is(.lovea-account,.lovea-header-create) { height: 32px; min-height: 32px; padding: 7px 13px; border-radius: 999px; font-size: 10px !important; }
+.lovea-public-shell .lovea-header.lovea-reference-header :is(.lovea-account,.lovea-header-create) svg { width: 13px; height: 13px; }
+.lovea-public-shell .lovea-header.lovea-reference-header .catalog-header-top { color: #f2d6ac; }
+.lovea-public-shell .lovea-header.lovea-reference-header .lovea-desktop-nav .catalog-header-top { color: #fff5ea; }
+.lovea-public-shell .lovea-header.lovea-reference-header .lovea-account { display: inline-flex; align-items: center; justify-content: center; gap: 9px; border-color: #eaceba; background: #43090fbb; color: #fff4e7; }
+.lovea-public-shell .lovea-header.lovea-reference-header[data-scrolled='true'] .lovea-account { color: #790c24; border-color: #790c24; background: #fff8ef; }
+.lovea-public-shell .lovea-header.lovea-reference-header .lovea-header-create { background: #78041e; }
+.lovea-public-shell .lovea-header.lovea-reference-header:not(.lovea-catalog-header) { background: #fff8ef; border-color: #d9baa650; }
+.lovea-public-shell .lovea-header.lovea-reference-header:not(.lovea-catalog-header) .lovea-account { color: #790c24; border-color: #790c24; background: #fff8ef; }
+/* Session actions belong to the eager header, independent of route CSS order. */
+.lovea-public-shell .lovea-header.lovea-reference-header .lovea-session-logout { min-height: 44px; border: 0; background: transparent; padding: 0 4px; color: #fff4e7; font: 400 12px/1.4 Inter,sans-serif; cursor: pointer; }
+.lovea-public-shell .lovea-header.lovea-reference-header[data-scrolled='true'] .lovea-session-logout,
+.lovea-public-shell .lovea-header.lovea-reference-header:not(.lovea-catalog-header) .lovea-session-logout { color: #790c24; }
+@media (max-width: 900px) {
+  .lovea-public-shell .lovea-header.lovea-reference-header .lovea-header-inner { height: 64px; width: calc(100% - 40px); }
+  .lovea-public-shell .lovea-header.lovea-reference-header :is(.lovea-account,.lovea-header-create) { min-height: 44px; height: 44px; font-size: 12px !important; }
+}
+@media (max-width: 640px) {
+  .lovea-public-shell .lovea-header.lovea-reference-header .lovea-brand { font-size: 27px; }
+  .lovea-public-shell .lovea-header.lovea-reference-header .lovea-header-actions { gap: 8px; }
+  .lovea-public-shell .lovea-header.lovea-reference-header .lovea-header-create { display: none; }
+  .lovea-public-shell .lovea-header.lovea-reference-header .lovea-account { padding-inline: 12px; }
+}
+@media (pointer: coarse) {
+  .lovea-public-shell .lovea-header.lovea-reference-header .lovea-desktop-nav a { min-height: 44px; }
+}
+.lovea-public-shell .lovea-header.lovea-reference-header .lovea-menu-button { width: 44px; height: 44px; border-radius: 8px; background: #790c24; color: #fff8ef; }
+.lovea-public-shell .lovea-header.lovea-reference-header .lovea-menu-button:hover { background: #490b15; }
+@media (max-width:600px) {
+  .lovea-public-shell .lovea-header.lovea-reference-header .lovea-session-logout { display: none; }
+}
+@media (max-width:640px) {
+  .lovea-public-shell .lovea-header.lovea-reference-header .lovea-account { display: none; }
+}

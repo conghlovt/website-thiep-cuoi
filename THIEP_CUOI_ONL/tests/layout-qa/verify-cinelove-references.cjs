@@ -21,7 +21,7 @@ async function main() {
     await send('Input.dispatchMouseEvent',{type:'mouseMoved',...p});
   };
   const screenshot = async name => {const r=await send('Page.captureScreenshot',{format:'png'});fs.writeFileSync(path.join(out,name+'.png'),Buffer.from(r.data,'base64'))};
-  const serviceRoot = path.resolve(__dirname, '../../frontend/src/services');
+  const serviceRoot = path.resolve(__dirname, '../../fe/web/src/services');
   const mapping = JSON.parse(fs.readFileSync(path.join(serviceRoot, 'cineLoveTemplateReferences.json'), 'utf8'));
   const originals = JSON.parse(fs.readFileSync(path.join(serviceRoot, 'fullTemplateCatalog.json'), 'utf8')).filter(item => item.source === 'CINELOVE');
   assert.equal(originals.length, 188);

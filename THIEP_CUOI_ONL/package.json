@@ -1,0 +1,20 @@
+{
+  "name": "lovea-workspace",
+  "private": true,
+  "description": "Application commands; dependencies remain isolated in fe/web and fe/admin.",
+  "scripts": {
+    "dev:web": "npm --prefix fe/web run dev",
+    "dev:admin": "npm --prefix fe/admin run dev",
+    "dev:be": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/backend.ps1 -Action Dev",
+    "build:web": "npm --prefix fe/web run build",
+    "build:admin": "npm --prefix fe/admin run build",
+    "build": "npm run build:web && npm run build:admin",
+    "lint:web": "npm --prefix fe/web run lint",
+    "lint:admin": "npm --prefix fe/admin run lint",
+    "lint": "npm run lint:web && npm run lint:admin",
+    "test:be": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/backend.ps1 -Action Test",
+    "build:be": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/backend.ps1 -Action Build",
+    "db:up": "docker compose up -d postgres",
+    "db:status": "docker compose ps"
+  }
+}

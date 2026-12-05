@@ -8,7 +8,7 @@ const runLabel = process.env.C42_RUN_LABEL || 'development';
 const evidenceDir = path.resolve(__dirname, '../../../specs/003-animation-typography-editor/evidence/c42');
 const pause = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const imageOverrides = JSON.parse(fs.readFileSync(path.resolve(__dirname,
-  '../../frontend/src/features/invitation/cleanedTemplateAssets.json'), 'utf8'));
+  '../../fe/web/src/features/invitation/cleanedTemplateAssets.json'), 'utf8'));
 const envelopeSource = '/legacy/cinelove/images/c4d45265-947c-414c-b53f-f291586faeea-envelope.jpg';
 const expectedEnvelope = imageOverrides[envelopeSource]?.url || envelopeSource;
 

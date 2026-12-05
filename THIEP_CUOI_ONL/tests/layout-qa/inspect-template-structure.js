@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const catalog = JSON.parse(fs.readFileSync('d:/developer/Website/THIEP_CUOI_ONL/frontend/src/services/fullTemplateCatalog.json', 'utf8'));
+const catalog = JSON.parse(fs.readFileSync('d:/developer/Website/THIEP_CUOI_ONL/fe/web/src/services/fullTemplateCatalog.json', 'utf8'));
 
 console.log('Total catalog templates:', catalog.length);
 
@@ -10,7 +10,7 @@ const cineloveSample = catalog.find(t => t.source === 'CINELOVE');
 console.log('CineLove sample:', cineloveSample?.id, cineloveSample?.demoUrl);
 
 function inspectHtml(filePath) {
-  const fullPath = path.join('d:/developer/Website/THIEP_CUOI_ONL/frontend/public', filePath.replace(/^\//, ''));
+  const fullPath = path.join('d:/developer/Website/THIEP_CUOI_ONL/fe/web/public', filePath.replace(/^\//, ''));
   if (!fs.existsSync(fullPath)) {
     return { error: 'File not found: ' + fullPath };
   }

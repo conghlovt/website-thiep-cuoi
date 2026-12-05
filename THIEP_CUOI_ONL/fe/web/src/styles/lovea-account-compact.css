@@ -1,0 +1,70 @@
+@font-face { font-family: 'Lovea Google Sans'; src: url('/fonts/account/google-sans-500.ttf') format('truetype'); font-style: normal; font-weight: 500; font-display: swap; }
+/* Account task surface only. Invitation/catalog/About retain their own layout. */
+.lovea-public-shell .lovea-account-page { padding-top: clamp(60px,5.86vw,78px); background: #fff8ef; }
+.lovea-public-shell .lovea-account-page .lovea-account-scene { display: grid; grid-template-columns: .9fr 1.1fr; width: min(960px,calc(100% - 48px)); min-height: 0; margin: 28px auto; padding: 0; gap: 0; background: #fff8ef; border: 1px solid #d9baa6; border-radius: 16px; overflow: clip; }
+.lovea-public-shell .lovea-account-page .lovea-account-photo { position: relative; inset: auto; width: auto; height: auto; margin: 0; border: 0; min-width: 0; }
+.lovea-account-page .lovea-account-photo img { height: 100%; width: 100%; object-fit: cover; object-position: center 32%; }
+.lovea-account-page .account-photo-caption { position: absolute; inset: auto 0 0; padding: 70px 26px 28px; background: linear-gradient(transparent,#350a14c9); color: #fff8ef; font: 400 27px/1.3 'Lovea Display',Georgia,serif; letter-spacing: -.02em; }
+.lovea-public-shell .lovea-account-page .lovea-account-paper { width: auto; max-width: none; margin: 0; padding: 26px 34px 22px; border: 0; border-radius: 0; box-shadow: none; background: #fff8ef; text-align: left; display: block; }
+.lovea-account-page .account-mode-nav { display: grid; grid-template-columns: 1fr 1fr; padding: 3px; gap: 3px; border-radius: 10px; background: #f5e8dc; margin-bottom: 20px; }
+.lovea-public-shell .lovea-account-page .account-mode-nav a { display: flex; align-items: center; justify-content: center; min-height: 40px; border-radius: 8px; text-decoration: none; color: #70564b; font: 500 13px/1.4 Inter,sans-serif; transition: background-color 160ms,color 160ms; }
+.lovea-public-shell .lovea-account-page .account-mode-nav [aria-current='page'] { background: #790c24; color: #fff8ef; }
+.lovea-account-page .account-mode-nav a:not([aria-current]):hover { color: #790c24; background: #fff8ef; }
+.lovea-public-shell .lovea-account-page .lovea-account-paper h1 { font: 400 31px/1.2 'Lovea Display',Georgia,serif; letter-spacing: -.025em; color: #790c24; margin: 0; }
+.lovea-public-shell .lovea-account-page .account-intro { font: 400 13px/1.55 Inter,sans-serif; color: #70564b; margin: 7px 0 17px; }
+.lovea-account-page .lovea-social-options { display: grid; grid-template-columns: 1fr; gap: 8px; margin: 0; }
+.lovea-account-page .lovea-social-options button { position: relative; gap: 10px; min-height: 44px; border-radius: 8px; border: 1px solid #747775; background: #fff; color: #1f1f1f; font: 500 14px/20px 'Lovea Google Sans',Inter,sans-serif; padding: 10px 12px; cursor: pointer; transition: background-color 160ms,border-color 160ms; }
+.lovea-account-page .lovea-social-options button img,.lovea-account-page .lovea-social-options button svg { flex: none; object-fit: contain; }
+.lovea-account-page .lovea-social-options button:hover:not(:disabled) { background: #f2f2f2; border-color: #1f1f1f; }
+.lovea-account-page .lovea-social-options button:disabled { cursor: not-allowed; background: #f6f2ed; color: #70685f; border-color: #c9c0b8; }
+.lovea-account-page .lovea-social-options button:disabled img,.lovea-account-page .lovea-social-options button:disabled svg { opacity: .68; }
+.lovea-account-page .account-social-status { min-height: 28px; margin-top: 7px; display: flex; align-items: center; flex-wrap: wrap; gap: 0 7px; color: #70564b; font: 400 11px/1.45 Inter,sans-serif; }
+.lovea-account-page .account-social-status:empty { display: none; }
+.lovea-account-page .account-social-status button { color: #790c24; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; background: none; border: 0; min-height: 32px; padding: 0 5px; cursor: pointer; }
+.lovea-account-page .account-email-divider { display: flex; align-items: center; gap: 12px; margin: 12px 0 14px; font: 400 11px/1.4 Inter,sans-serif; color: #70564b; }
+.lovea-account-page .account-email-divider::before,.lovea-account-page .account-email-divider::after { content: ''; flex: 1; height: 1px; background: #d9baa6; }
+.lovea-account-page .lovea-account-form { margin: 0; }
+.lovea-account-page .lovea-account-form legend.lovea-visually-hidden { width: 1px; margin: -1px; padding: 0; }
+.lovea-account-page .lovea-account-form label:not(.lovea-agreement) { font-size: 12px; font-weight: 500; margin-bottom: 11px; color: #38221c; }
+.lovea-account-page .lovea-account-form input:not([type='checkbox']) { min-height: 44px; height: 44px; margin-top: 5px; padding: 9px 12px; border-color: #d9baa6; border-radius: 8px; font: 400 16px/1.5 Inter,sans-serif; background: #fff; }
+.lovea-account-page .lovea-password-field { margin-top: -6px; }
+.lovea-account-page .lovea-account-form .lovea-password-field input { margin: 0; padding-right: 48px; }
+.lovea-account-page .lovea-password-field button { width: 44px; height: 44px; top: 0; right: 1px; color: #70564b; border-radius: 8px; cursor: pointer; }
+.lovea-account-page .lovea-field-hint { font-size: 11px; color: #70564b; }
+.lovea-account-page .lovea-agreement { min-height: 44px; align-items: center; gap: 9px; margin: 10px 0 0; font: 400 11px/1.55 Inter,sans-serif; color: #70564b; }
+.lovea-account-page .lovea-agreement input { width: 19px; height: 19px; }
+.lovea-account-page .lovea-account-submit { min-height: 44px; margin-top: 13px; padding: 10px 17px; font-size: 13px; font-weight: 600; }
+.lovea-account-page .lovea-account-submit:disabled { cursor: wait; }
+.lovea-account-page .lovea-account-error { margin-top: 12px; padding: 10px 12px; font-size: 12px; line-height: 1.55; }
+.lovea-public-shell .lovea-account-page .lovea-account-privacy { gap: 7px; margin-top: 14px; padding: 0; background: none; align-items: flex-start; border-radius: 0; }
+.lovea-public-shell .lovea-account-page .lovea-account-privacy p { margin: 0; color: #70564b; font: 400 11px/1.55 Inter,sans-serif; }
+.lovea-account-page .lovea-account-privacy svg { margin-top: 2px; }
+.lovea-account-page .account-completing { display: flex; align-items: center; gap: 8px; color: #790c24; font-size: 13px; }
+.lovea-account-page :is(a,button,input):focus-visible { outline: 2px solid #790c24; outline-offset: 3px; }
+.lovea-account-page input:focus-visible { outline-offset: 1px; }
+.lovea-public-shell .lovea-account-footer { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: min(960px,calc(100% - 48px)); margin: 0 auto; padding: 12px 0 20px; background: #fff8ef; border-top: 1px solid #d9baa6; color: #70564b; font: 400 12px/1.5 Inter,sans-serif; }
+.lovea-account-footer small { font-size: 11px; }
+.lovea-account-footer nav { display: flex; gap: 18px; }
+.lovea-account-footer a { display: flex; align-items: center; min-height: 36px; color: #70564b; text-decoration: none; text-underline-offset: 4px; }
+.lovea-account-footer a:hover { color: #790c24; text-decoration: underline; }
+.lovea-account-footer a:focus-visible { outline: 2px solid #790c24; outline-offset: 3px; }
+@media (max-width:900px) {
+  .lovea-public-shell .lovea-account-page { padding-top: 64px; }
+  .lovea-public-shell .lovea-account-page .lovea-account-scene { display: block; width: min(440px,calc(100% - 40px)); margin: 20px auto 18px; background: #fff8ef; }
+  .lovea-public-shell .lovea-account-page .lovea-account-photo { display: none; }
+  .lovea-public-shell .lovea-account-page .lovea-account-paper { padding: 22px 24px 20px; }
+  .lovea-public-shell .lovea-account-page .account-mode-nav a { min-height: 44px; }
+  .lovea-account-page .account-social-status button { min-height: 44px; }
+  .lovea-public-shell .lovea-account-footer { width: min(440px,calc(100% - 40px)); padding-block: 6px 14px; gap: 6px; flex-wrap: wrap; }
+  .lovea-account-footer a { min-height: 44px; }
+}
+@media (max-width:480px) {
+  .lovea-public-shell .lovea-account-page .lovea-account-scene { width: 100%; margin: 0; border: 0; border-radius: 0; }
+  .lovea-public-shell .lovea-account-page .lovea-account-paper { padding: 18px 20px 17px; }
+  .lovea-account-page .account-mode-nav { margin-bottom: 18px; }
+  .lovea-public-shell .lovea-account-page .lovea-account-paper h1 { font-size: 28px; }
+  .lovea-public-shell .lovea-account-page .account-intro { font-size: 13px; margin-bottom: 16px; }
+  .lovea-account-page .lovea-agreement { font-size: 11px; }
+  .lovea-public-shell .lovea-account-footer { width: calc(100% - 40px); }
+}
+@media (prefers-reduced-motion:reduce) { .lovea-account-page * { animation: none !important; transition: none !important; scroll-behavior: auto; } }

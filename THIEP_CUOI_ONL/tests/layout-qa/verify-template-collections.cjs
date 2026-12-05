@@ -4,7 +4,7 @@ const path = require('node:path');
 const { ensureChrome, stopChrome, CDP_PORT } = require('./chrome-harness');
 const baseUrl = process.env.BASE_URL || 'http://127.0.0.1:5174';
 const production = process.env.COLLECTION_PRODUCTION === '1';
-const catalog = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../../frontend/src/services/fullTemplateCatalog.json'), 'utf8'));
+const catalog = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../../fe/web/src/services/fullTemplateCatalog.json'), 'utf8'));
 const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
 
 async function main() {

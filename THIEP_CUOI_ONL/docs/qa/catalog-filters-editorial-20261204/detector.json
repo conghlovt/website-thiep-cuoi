@@ -1,0 +1,36 @@
+﻿[
+  {
+    "antipattern": "overused-font",
+    "name": "Overused font",
+    "description": "Inter, Roboto, Fraunces, Geist, Plus Jakarta Sans, and Space Grotesk are used on so many sites they no longer feel distinctive. Each new wave of AI-generated UIs converges on the same handful of faces. Choose a face that gives your interface personality.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "D:\\developer\\Website\\THIEP_CUOI_ONL\\frontend\\src\\styles\\lovea-catalog-filters.css",
+    "line": 126,
+    "snippet": "font-family: Inter"
+  },
+  {
+    "antipattern": "design-system-color",
+    "name": "Color outside DESIGN.md",
+    "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
+    "severity": "advisory",
+    "category": "quality",
+    "file": "D:\\developer\\Website\\THIEP_CUOI_ONL\\frontend\\src\\styles\\lovea-catalog-filters.css",
+    "line": 70,
+    "snippet": "Undocumented color rgb(0 0 0 / 24%) is outside DESIGN.md colors",
+    "advisory": true,
+    "ignoreValue": "rgb(0 0 0 / 24%)"
+  },
+  {
+    "antipattern": "design-system-font-size",
+    "name": "Font size outside DESIGN.md",
+    "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
+    "severity": "advisory",
+    "category": "quality",
+    "file": "D:\\developer\\Website\\THIEP_CUOI_ONL\\frontend\\src\\styles\\lovea-catalog-filters.css",
+    "line": 360,
+    "snippet": "font-size: 24px is off the DESIGN.md type ramp",
+    "advisory": true,
+    "ignoreValue": "24px"
+  }
+]

@@ -3,15 +3,15 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
-import { resolveCleanTemplateImageUrl, rewriteCleanTemplateImageUrls } from '../../frontend/src/features/invitation/templateCleanImages.ts';
+import { resolveCleanTemplateImageUrl, rewriteCleanTemplateImageUrls } from '../../fe/web/src/features/invitation/templateCleanImages.ts';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
-const publicDir = path.join(root, 'THIEP_CUOI_ONL/frontend/public');
+const publicDir = path.join(root, 'THIEP_CUOI_ONL/fe/web/public');
 const read = file => JSON.parse(fs.readFileSync(path.join(root, file), 'utf8'));
 const approved = read('specs/011-c42-clean-photo-repair/reviewed-assets.json');
 const originals = read('specs/011-c42-clean-photo-repair/inventory.json');
-const assets = read('THIEP_CUOI_ONL/frontend/src/features/invitation/cleanedTemplateAssets.json');
-const restored = read('THIEP_CUOI_ONL/frontend/src/features/invitation/restoredTemplateAssets.json');
+const assets = read('THIEP_CUOI_ONL/fe/web/src/features/invitation/cleanedTemplateAssets.json');
+const restored = read('THIEP_CUOI_ONL/fe/web/src/features/invitation/restoredTemplateAssets.json');
 let crops = 0;
 assert.equal(approved.length, 14);
 for (const item of approved) {

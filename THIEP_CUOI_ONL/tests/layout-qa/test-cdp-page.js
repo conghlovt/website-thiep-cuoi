@@ -63,7 +63,7 @@ async function testPage() {
   console.log('Set viewport to 375x812 mobile emulation');
 
   // Navigate to template
-  const templatePath = 'file:///d:/developer/Website/THIEP_CUOI_ONL/frontend/public/legacy/cinelove/cinelove.me/template/thiep-cuoi-42/preview.html';
+  const templatePath = 'file:///d:/developer/Website/THIEP_CUOI_ONL/fe/web/public/legacy/cinelove/cinelove.me/template/thiep-cuoi-42/preview.html';
   await send('Page.navigate', { url: templatePath });
 
   // Wait for load & styles

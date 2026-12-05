@@ -1,0 +1,49 @@
+.lovea-public-shell .lovea-home-reference.lovea-marketing{padding-top:0;background:#fff8ef;color:#38221c}
+.lovea-public-shell .lovea-home-reference .lovea-home-ref-wrap{width:min(1240px,calc(100% - 96px));margin-inline:auto}
+.lovea-public-shell .lovea-header.lovea-reference-header .lovea-brand{font-size:34px;line-height:1;letter-spacing:-.035em;gap:8px}
+.lovea-public-shell .lovea-header.lovea-reference-header .lovea-brand svg{width:27px;height:27px;display:block;flex:none}
+.lovea-public-shell .lovea-header.lovea-reference-header .lovea-brand-link{display:inline-flex;align-items:center;min-height:44px}
+.lovea-public-shell .lovea-home-header.lovea-reference-header:not([data-scrolled=true]) .lovea-account{background:#fff8ef;color:#790c24;border-color:#fff8ef}
+.lovea-public-shell .lovea-home-header.lovea-reference-header .lovea-header-inner{width:min(1240px,calc(100% - 96px));height:76px}
+.lovea-public-shell .lovea-home-header.lovea-reference-header .lovea-desktop-nav a{font-size:12px;padding:7px 12px}
+.lovea-public-shell .lovea-home-header.lovea-reference-header :is(.lovea-account,.lovea-header-create){font-size:11px!important;min-height:36px;height:36px;padding-inline:16px}
+.lovea-home-reference .lovea-home-ref-hero{position:relative;isolation:isolate;min-height:620px;display:flex;align-items:center;overflow:hidden;background:#2b080d}
+.lovea-home-ref-hero-media{position:absolute;inset:0 0 0 auto;width:63%;z-index:-3;mask-image:linear-gradient(90deg,transparent,#000 22%)}
+.lovea-home-ref-hero-media img{width:100%;height:100%;display:block;object-fit:cover;object-position:50% 31%}
+.lovea-home-ref-hero-shade{position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,#2b080d 0%,#390a12 27%,#390a12dc 38%,#390a1250 52%,transparent 70%),linear-gradient(0deg,#27060d8a,transparent 34%);pointer-events:none}
+.lovea-home-reference .lovea-home-ref-hero-content{position:relative;padding-block:114px 80px}
+.lovea-home-ref-hero-copy{width:44%;max-width:545px}
+.lovea-public-shell .lovea-home-reference .lovea-home-ref-hero-copy h1{color:#fff4e7;font:400 clamp(44px,4.8vw,70px)/1.02 'Lovea Display',Georgia,serif;letter-spacing:-.035em;margin:0 0 20px;text-wrap:balance}
+.lovea-home-ref-hero-copy h1 em{font-weight:400}
+.lovea-public-shell .lovea-home-reference .lovea-home-ref-hero-copy>p{font:400 14px/1.7 Inter,system-ui,sans-serif;color:#fff4e7;max-width:45ch;margin:0 0 25px}
+.lovea-home-ref-promises{display:flex;flex-wrap:wrap;gap:7px 13px;padding:0;list-style:none;margin:20px 0 0;color:#f3dccb;font:400 11px/1.5 Inter,system-ui,sans-serif}
+.lovea-home-ref-promises li{display:inline-flex;align-items:center;gap:4px}
+.lovea-home-ref-hero-note{position:absolute;right:5%;bottom:100px;display:flex;gap:10px;align-items:center;color:#fff8ef;text-shadow:0 2px 8px #260b10;font:400 18px/1.45 'Lovea Display',Georgia,serif;pointer-events:none}
+.lovea-home-ref-hero-fade{position:absolute;inset:auto 0 -1px;height:56px;background:linear-gradient(transparent,#fff8ef);z-index:1;pointer-events:none}
+.lovea-public-shell .lovea-home-reference .lovea-template-wall{background:#fff8ef;padding-block:30px 36px}
+.lovea-public-shell .lovea-home-reference .lovea-template-wall>.lovea-section-heading{width:min(1240px,calc(100% - 96px));padding-inline:0;margin-bottom:24px}
+.lovea-public-shell .lovea-home-reference .lovea-template-wall h2{font:400 clamp(30px,3vw,44px)/1.06 'Lovea Display',Georgia,serif;letter-spacing:-.025em;color:#790c24}
+.lovea-public-shell .lovea-home-reference .lovea-template-wall .lovea-wall-actions{gap:14px}
+.lovea-public-shell .lovea-home-reference .lovea-template-wall .lovea-wall-pause{font-size:11px}
+.lovea-public-shell .lovea-home-reference .lovea-template-wall .lovea-wall-hint{margin-top:20px}
+.lovea-home-ref-footer{background:#3b0713;color:#fff4e7;padding:34px 0 10px;font:400 12px/1.65 Inter,system-ui,sans-serif}
+.lovea-home-ref-footer-wrap{width:min(1240px,calc(100% - 96px));margin-inline:auto}
+.lovea-home-ref-footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr 1.35fr;gap:40px}
+.lovea-home-ref-footer h2{font:600 12px/1.5 Inter,system-ui,sans-serif;margin:5px 0 13px;color:#fff4e7}
+.lovea-home-ref-footer a{color:#f0d8cc;text-decoration:none;display:inline-flex;align-items:center;gap:7px;min-height:32px;font-size:11px}
+.lovea-home-ref-footer a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.lovea-home-ref-footer :is(a,button):focus-visible{outline:2px solid #fff4e7;outline-offset:4px}
+.lovea-home-ref-footer ul{padding:0;margin:0;list-style:none}
+.lovea-home-ref-footer p{color:#e6c7bc;font-size:11px;line-height:1.7;margin:13px 0;max-width:29ch}
+.lovea-home-ref-footer .lovea-brand{font-size:31px;letter-spacing:-.035em;gap:7px}
+.lovea-home-ref-footer .lovea-brand svg{width:26px;height:26px}
+.lovea-home-ref-footer-updates>a{padding:9px 12px;min-height:44px;background:#fff8ef;border-radius:999px;color:#790c24;justify-content:space-between;gap:10px}
+.lovea-home-ref-footer-updates>a:hover{color:#490b15;background:#f5e8dc}
+.lovea-home-ref-footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:20px;border-top:1px solid #fff8ef33;margin-top:28px;padding-top:12px}
+.lovea-home-ref-footer-bottom small{font-size:10px;color:#e6c7bc}
+.lovea-home-ref-footer-bottom button{display:grid;place-items:center;width:44px;height:44px;border:1px solid #e6c7bc;border-radius:50%;color:#fff8ef;background:transparent;cursor:pointer}
+@media(min-width:1600px){.lovea-home-reference .lovea-home-ref-hero{min-height:700px}.lovea-home-ref-hero-copy{width:44%}}
+@media(max-width:1100px){.lovea-public-shell .lovea-home-header.lovea-reference-header .lovea-header-inner{width:calc(100% - 56px)}.lovea-public-shell .lovea-home-reference .lovea-home-ref-wrap,.lovea-home-ref-footer-wrap{width:calc(100% - 56px)}.lovea-home-ref-hero-copy{width:46%}.lovea-home-reference .lovea-home-ref-hero{min-height:580px}.lovea-public-shell .lovea-home-reference .lovea-home-ref-hero-copy h1{font-size:clamp(42px,5vw,58px)}.lovea-home-ref-hero-note{right:3%;bottom:75px;font-size:16px}.lovea-home-ref-footer-grid{gap:24px;grid-template-columns:1.2fr 1fr 1fr}.lovea-home-ref-footer-updates{grid-column:2/4}}
+@media(max-width:700px){.lovea-public-shell .lovea-header.lovea-reference-header .lovea-brand{font-size:29px;gap:7px}.lovea-public-shell .lovea-header.lovea-reference-header .lovea-brand svg{width:24px;height:24px}.lovea-public-shell .lovea-home-header.lovea-reference-header .lovea-header-inner{height:64px;width:calc(100% - 40px)}.lovea-public-shell .lovea-home-reference .lovea-home-ref-wrap,.lovea-home-ref-footer-wrap{width:calc(100% - 40px)}.lovea-home-reference .lovea-home-ref-hero{min-height:0;display:block;padding-top:64px}.lovea-home-ref-hero-media{inset:auto 0 0;width:100%;height:375px}.lovea-home-ref-hero-media img{object-position:50% 28%}.lovea-home-ref-hero-shade{background:linear-gradient(180deg,#2b080d 0%,#390a12 42%,#390a12dd 50%,transparent 69%)}.lovea-home-reference .lovea-home-ref-hero-content{padding-top:35px;padding-bottom:350px}.lovea-home-ref-hero-copy{width:100%;max-width:480px}.lovea-public-shell .lovea-home-reference .lovea-home-ref-hero-copy h1{font-size:clamp(40px,10.3vw,58px);line-height:1.04;margin-bottom:17px}.lovea-public-shell .lovea-home-reference .lovea-home-ref-hero-copy>p{font-size:13px;line-height:1.7;max-width:44ch;margin-bottom:20px}.lovea-home-ref-hero-copy .lovea-home-ref-actions{gap:8px}.lovea-home-ref-hero-copy .lovea-home-ref-button{font-size:11px;padding-inline:15px}.lovea-home-ref-promises{font-size:10px;margin-top:16px;gap:6px 11px}.lovea-home-ref-hero-note{right:20px;bottom:55px;font-size:15px}.lovea-home-ref-hero-fade{height:40px}.lovea-public-shell .lovea-home-reference .lovea-template-wall>.lovea-section-heading{width:calc(100% - 40px)}.lovea-home-ref-footer{padding-top:30px}.lovea-home-ref-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 20px}.lovea-home-ref-footer-brand{grid-column:1/-1}.lovea-home-ref-footer-updates{grid-column:auto}.lovea-home-ref-footer nav a{min-height:44px}.lovea-home-ref-footer .lovea-brand{font-size:29px}}
+@media(max-width:359px){.lovea-public-shell .lovea-home-reference .lovea-home-ref-wrap,.lovea-home-ref-footer-wrap{width:calc(100% - 32px)}.lovea-home-ref-hero-copy .lovea-home-ref-actions{align-items:stretch;flex-direction:column}.lovea-home-ref-hero-copy .lovea-home-ref-button{justify-content:center}.lovea-home-ref-promises{gap:6px 9px}.lovea-home-ref-footer-grid{column-gap:16px}}
+@media(max-width:700px){.lovea-home-ref-hero-media{mask-image:none}}

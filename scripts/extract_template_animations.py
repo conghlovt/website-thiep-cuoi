@@ -4,8 +4,8 @@ import json
 from pathlib import Path
 
 workspace_root = Path(__file__).resolve().parents[1]
-base_dir = workspace_root / 'THIEP_CUOI_ONL/frontend/public/legacy/cinelove/cinelove.me/template'
-output_json_path = workspace_root / 'THIEP_CUOI_ONL/frontend/src/features/invitation/animations/templateAnimationCatalog.json'
+base_dir = workspace_root / 'THIEP_CUOI_ONL/fe/web/public/legacy/cinelove/cinelove.me/template'
+output_json_path = workspace_root / 'THIEP_CUOI_ONL/fe/web/src/features/invitation/animations/templateAnimationCatalog.json'
 output_report_path = workspace_root / 'specs/002-per-template-animations/audit_report.md'
 
 os.makedirs(os.path.dirname(output_json_path), exist_ok=True)

@@ -46,7 +46,7 @@ async function testPage() {
   await send('Page.enable');
   await send('DOM.enable');
 
-  const templatePath = 'file:///D:/developer/Website/THIEP_CUOI_ONL/frontend/public/legacy/cinelove/cinelove.me/template/thiep-cuoi-42/preview.html';
+  const templatePath = 'file:///D:/developer/Website/THIEP_CUOI_ONL/fe/web/public/legacy/cinelove/cinelove.me/template/thiep-cuoi-42/preview.html';
   await send('Page.navigate', { url: templatePath });
 
   await new Promise(resolve => setTimeout(resolve, 2000));

@@ -1,21 +1,52 @@
-# Website Thiệp Cưới Online
-
-Frontend React ở [frontend/](frontend/README.md), API Spring Boot ở [backend/](backend/README.md), PostgreSQL và bộ mẫu CineLove.
+﻿# Lovea — FE / BE
 
 | Đường dẫn | Trách nhiệm |
 |---|---|
-| `frontend/` | Giao diện, editor, renderer và tài nguyên public |
-| `backend/` | API, nghiệp vụ, persistence, migrations |
-| `tests/layout-qa/` | Kiểm tra layout và regression |
-| `scripts/` | Sinh catalog, giải nén nguồn mẫu |
-| `docs/` | Kiến trúc, báo cáo, lịch sử |
-| `specs/` | Đặc tả lịch sử trong app; đặc tả hiện hành ở `../specs/` |
-| `data_pg5433/` | Dữ liệu PostgreSQL cục bộ được bảo toàn |
+| [fe/web](fe/web/README.md) | Trang khách hàng, danh mục, editor, renderer, tài nguyên public |
+| fe/admin | Ứng dụng quản trị độc lập |
+| [be](be/README.md) | API, nghiệp vụ, persistence, migrations, uploads |
+| tests/layout-qa | Kiểm tra trình duyệt và regression dùng chung |
+| scripts | Lệnh backend, catalog và nhập nguồn mẫu |
+| docs | Kiến trúc và hướng dẫn review |
+| specs | Đặc tả lịch sử trong app; spec hiện hành ở ../specs |
+| data_pg5433 | Dữ liệu PostgreSQL cục bộ được bảo toàn |
 
-Chạy `start-all.bat` từ bất kỳ thư mục làm việc nào. Script bật PostgreSQL qua Docker rồi chạy FE/BE trong hai terminal. Có thể chạy riêng `start-frontend.bat`, `start-backend.bat`. Launcher BE hiện dùng đường dẫn Java/Maven của máy phát triển; cần kiểm tra lại nếu chuyển máy.
+Chạy các lệnh sau từ thư mục này. Không cần cài npm dependencies ở root; mỗi FE giữ package-lock và node_modules riêng.
 
-FE: http://localhost:5173 · API: http://localhost:8080 · PostgreSQL: localhost:5433. Compose dùng named volume `pgdata`; thư mục `data_pg5433` là dữ liệu cục bộ riêng.
+```powershell
+npm --prefix fe/web ci
+npm --prefix fe/admin ci
+npm run dev:web
+npm run dev:admin
+npm run dev:be
+```
 
-ZIP nguồn chuyển tới `../reference-assets/archives/`; script giải nén đã cập nhật. `frontend/public/legacy/` là tài nguyên chạy thực tế đã có các bản sửa. Chỉ giải nén lại khi chủ động nhập nguồn vì có thể ghi đè bản sửa.
+Chạy từng dịch vụ trong terminal riêng. `dev:be`, `test:be`, `build:be` dùng PowerShell trên Windows và launcher Java/Maven hiện có; trên hệ điều hành khác dùng `mvn -f be/pom.xml test` hoặc `mvn -f be/pom.xml spring-boot:run` với biến OAuth được cấu hình trong môi trường.
 
-Xem [kiến trúc](docs/architecture.md), [hướng dẫn QA](tests/layout-qa/README.md), [Spec Kit](../AGENTS.md).
+```powershell
+npm run build        # hai FE
+npm run lint         # hai FE
+npm run test:be
+npm run build:be
+npm run db:up
+npm run db:status
+```
+
+Launcher cũ vẫn hoạt động: start-all.bat, start-frontend.bat, start-backend.bat; quản trị chạy riêng bằng start-admin.bat. start-all bật PostgreSQL rồi mở terminal FE/BE.
+
+| Dịch vụ | Địa chỉ local |
+|---|---|
+| FE web | http://localhost:5183 |
+| FE admin | http://localhost:5184 |
+| API / Swagger | http://localhost:8093/swagger-ui.html |
+| PostgreSQL | 127.0.0.1:15433, database wedding_invitation |
+
+Dev và preview dùng cùng cổng; chỉ chạy một chế độ mỗi ứng dụng. Proxy web `/api/v1`, `/uploads`, `/oauth2`, `/login/oauth2` giữ nguyên. OAuth loader của BE tiếp tục tìm credential JSON bị ignore tại workspace root; không đưa secret vào FE/public.
+
+Compose giữ tại đây, chỉ chạy PostgreSQL 16; named volume pgdata và project identity giữ nguyên. Không dùng `down -v` khi chuyển cấu trúc. Biến môi trường SERVER_PORT, DB_URL, CORS_ALLOWED_ORIGINS vẫn ưu tiên hơn giá trị mặc định.
+
+ZIP nguồn ở ../reference-assets/archives. fe/web/public/legacy là tài nguyên runtime đã có bản sửa; không giải nén lại trong migration. Catalog FE/BE có chênh lệch từ trước, không tự đồng bộ ghi đè.
+
+Mở [lovea.code-workspace](lovea.code-workspace) để review source theo ứng dụng. Xem [kiến trúc](docs/architecture.md), [mapping/rollback](docs/fe-be-restructure.md), [QA](tests/layout-qa/README.md), [Spec Kit](../AGENTS.md).
+
+Dọn code và tối ưu 05/12/2026: xem [những phần đã bỏ, phần được giữ và kết quả đo](docs/codebase-cleanup.md). Các công cụ audit là read-only; chỉ xóa theo manifest đã đối chiếu, không xóa tài nguyên thiệp vì thiếu import tĩnh.

@@ -1,0 +1,190 @@
+{
+  "checks": [
+    "Initial total 157, eight style choices, 18 cards",
+    "Style 1: two loaded uncropped non-cover images",
+    "Style 2: two loaded uncropped non-cover images",
+    "Style 3: two loaded uncropped non-cover images",
+    "Style 4: two loaded uncropped non-cover images",
+    "Style 5: two loaded uncropped non-cover images",
+    "Style 6: two loaded uncropped non-cover images",
+    "Style 7: two loaded uncropped non-cover images",
+    "Style 8: two loaded uncropped non-cover images",
+    "Romantic style filters 34 templates and exposes removable condition",
+    "Red palette filters matching data",
+    "Palette selection has non-color state",
+    "Color and effect combine correctly",
+    "Remove one condition preserves others and restores focus",
+    "Reset keeps selected sort",
+    "Changing filters resets pagination",
+    "Enter search retains input node and keyboard focus",
+    "Empty result with long query stays inside viewport",
+    "Empty recovery clears search field and returns all templates",
+    "Viewport 320: no document overflow",
+    "Viewport 320: filter control target sizes",
+    "Viewport 320: style font >=14px",
+    "Viewport 320: extra filters collapsed",
+    "Viewport 320: Space expands options",
+    "Viewport 320: tap collapses options",
+    "Viewport 320: URL-selected last style is visible in rail",
+    "Viewport 320: keyboard focus ring fits inside scrolling rail",
+    "Viewport 390: no document overflow",
+    "Viewport 390: filter control target sizes",
+    "Viewport 390: style font >=14px",
+    "Viewport 390: extra filters collapsed",
+    "Viewport 390: Space expands options",
+    "Viewport 390: tap collapses options",
+    "Viewport 390: URL-selected last style is visible in rail",
+    "Viewport 390: keyboard focus ring fits inside scrolling rail",
+    "Viewport 768: no document overflow",
+    "Viewport 768: filter control target sizes",
+    "Viewport 768: style font >=14px",
+    "Viewport 1024: no document overflow",
+    "Viewport 1024: filter control target sizes",
+    "Viewport 1024: style font >=14px",
+    "Viewport 1440: no document overflow",
+    "Viewport 1440: filter control target sizes",
+    "Viewport 1440: style font >=14px",
+    "200% desktop zoom equivalent viewport has no overflow",
+    "Invalid URL filters safely fall back and page clamps",
+    "Reduced motion disables filter transitions",
+    "No browser JavaScript exceptions"
+  ],
+  "captures": [
+    "desktop-1440.png",
+    "desktop-filtered.png",
+    "desktop-empty.png",
+    "mobile-320-expanded.png",
+    "mobile-320-collapsed.png",
+    "mobile-320-focus.png",
+    "mobile-390-expanded.png",
+    "mobile-390-collapsed.png",
+    "mobile-390-focus.png",
+    "viewport-768.png",
+    "viewport-1024.png",
+    "viewport-1440.png"
+  ],
+  "exceptions": [],
+  "posterByStyle": [
+    {
+      "index": 1,
+      "posters": [
+        {
+          "src": "/legacy/cinelove/repaired/55189485e5f7e2697890ca02-v2.webp",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "src": "/legacy/cinelove/inpainted/39e5d6c4f17ec43f91fbbb22.webp",
+          "loaded": true,
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "posters": [
+        {
+          "src": "/legacy/cinelove/repaired/55189485e5f7e2697890ca02-v2.webp",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "src": "/legacy/cinelove/restored/428a253a-0bb7-412b-8861-ec12c5f06582/e5164f40-b0a1-4939-a0a1-c7d4c59d22e4.jpeg",
+          "loaded": true,
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "posters": [
+        {
+          "src": "/legacy/cinelove/inpainted/39e5d6c4f17ec43f91fbbb22.webp",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "src": "/legacy/cinelove/repaired/825353a2f3cb3fff0c17e55c-v2.webp",
+          "loaded": true,
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "posters": [
+        {
+          "src": "/legacy/cinelove/restored/c6238e18-d92b-4eea-ba14-3fe832517e62/4bc31f2c-9f29-410c-806f-07e08348da08.png",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "src": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/7db302d8-f91e-49a2-a214-c09710943d13/1ab9bdc0-9321-48e9-a996-2706d74ecb8e.png",
+          "loaded": true,
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "posters": [
+        {
+          "src": "/legacy/cinelove/inpainted/6ba9925b5cd328fad092fe9b.webp",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "src": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/b49ebb99-4761-4d7c-a882-65acb18b39cf/f377020b-8385-48e7-a7b3-71257670bbee.png",
+          "loaded": true,
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "posters": [
+        {
+          "src": "/legacy/cinelove/inpainted/4c22fdf0161f9a2b8882a7c3.webp",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "src": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/2dd49a02-ba6c-4f25-82ab-be2e1decc113/5eb00ba0-b1f7-4392-adc1-77ee2177913d.webp",
+          "loaded": true,
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "posters": [
+        {
+          "src": "/legacy/cinelove/inpainted/fce9394b04a5bfe14ad1ec32.png",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "src": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/d9d44fae-ce8c-4e75-bcdb-2552ada3084a/d822c5c2-94af-4739-b0c0-10003f002e77.png",
+          "loaded": true,
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "posters": [
+        {
+          "src": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/4176ae66-2dec-4d78-994a-09e51431f538/94567361-420f-4ce5-a446-510ca4195fcc.webp",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "src": "/legacy/cinelove/_external/assets.cinelove.me/templates/assets/c6777ae8-ffea-466c-a21b-5d720c71514a/6045486e-d2cf-4247-b059-774a2e2507b0.webp",
+          "loaded": true,
+          "fit": "contain"
+        }
+      ]
+    }
+  ],
+  "status": "passed"
+}

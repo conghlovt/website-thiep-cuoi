@@ -12,7 +12,7 @@ import time
 ROOT = Path(__file__).resolve().parents[1]
 FEATURE = ROOT / 'specs/005-template-footer-clean-images'
 CACHE = ROOT / 'reference-assets/before-retouch/cdn'
-PUBLIC = ROOT / 'THIEP_CUOI_ONL/frontend/public/legacy/cinelove/restored'
+PUBLIC = ROOT / 'THIEP_CUOI_ONL/fe/web/public/legacy/cinelove/restored'
 
 
 def main():
