@@ -1,0 +1,292 @@
+{
+  "fixtureOnly": true,
+  "engine": "chrome",
+  "checks": [
+    {
+      "name": "email login enters owner dashboard",
+      "passed": true
+    },
+    {
+      "name": "dashboard layout 320",
+      "passed": true,
+      "details": {
+        "noOverflow": true,
+        "avatarLoaded": true,
+        "excludedAbsent": true,
+        "deviceLabel": true,
+        "sidebarVisible": false,
+        "menuVisible": true
+      }
+    },
+    {
+      "name": "drawer touch Escape 320",
+      "passed": true
+    },
+    {
+      "name": "dashboard layout 390",
+      "passed": true,
+      "details": {
+        "noOverflow": true,
+        "avatarLoaded": true,
+        "excludedAbsent": true,
+        "deviceLabel": true,
+        "sidebarVisible": false,
+        "menuVisible": true
+      }
+    },
+    {
+      "name": "drawer touch Escape 390",
+      "passed": true
+    },
+    {
+      "name": "dashboard layout 820",
+      "passed": true,
+      "details": {
+        "noOverflow": true,
+        "avatarLoaded": true,
+        "excludedAbsent": true,
+        "deviceLabel": true,
+        "sidebarVisible": false,
+        "menuVisible": true
+      }
+    },
+    {
+      "name": "drawer touch Escape 820",
+      "passed": true
+    },
+    {
+      "name": "dashboard layout 1440",
+      "passed": true,
+      "details": {
+        "noOverflow": true,
+        "avatarLoaded": true,
+        "excludedAbsent": true,
+        "deviceLabel": true,
+        "sidebarVisible": true,
+        "menuVisible": false
+      }
+    },
+    {
+      "name": "dashboard layout 1920",
+      "passed": true,
+      "details": {
+        "noOverflow": true,
+        "avatarLoaded": true,
+        "excludedAbsent": true,
+        "deviceLabel": true,
+        "sidebarVisible": true,
+        "menuVisible": false
+      }
+    },
+    {
+      "name": "account popup keyboard focus stays Wine on paper",
+      "passed": true
+    },
+    {
+      "name": "public account menu Tab Enter Escape",
+      "passed": true
+    },
+    {
+      "name": "account dropdown matches requested seven entries and routes",
+      "passed": true
+    },
+    {
+      "name": "Google account can refresh actual profile photo",
+      "passed": true
+    },
+    {
+      "name": "account dropdown has real upgrade and no AI credits",
+      "passed": true
+    },
+    {
+      "name": "favorite dropdown navigates and closes",
+      "passed": true
+    },
+    {
+      "name": "public account menu outside click",
+      "passed": true
+    },
+    {
+      "name": "public avatar menu on phone",
+      "passed": true
+    },
+    {
+      "name": "account dropdown fits 320x640",
+      "passed": true
+    },
+    {
+      "name": "logout remains reachable 320x640",
+      "passed": true
+    },
+    {
+      "name": "account dropdown fits 844x390",
+      "passed": true
+    },
+    {
+      "name": "logout remains reachable 844x390",
+      "passed": true
+    },
+    {
+      "name": "older Google account without photo has initials and working refresh action",
+      "passed": true
+    },
+    {
+      "name": "sidebar invitations",
+      "passed": true
+    },
+    {
+      "name": "sidebar wedding-profile",
+      "passed": true
+    },
+    {
+      "name": "sidebar websites",
+      "passed": true
+    },
+    {
+      "name": "sidebar favorites",
+      "passed": true
+    },
+    {
+      "name": "sidebar wishes",
+      "passed": true
+    },
+    {
+      "name": "sidebar rsvp",
+      "passed": true
+    },
+    {
+      "name": "sidebar plans",
+      "passed": true
+    },
+    {
+      "name": "sidebar profile",
+      "passed": true
+    },
+    {
+      "name": "sidebar support",
+      "passed": true
+    },
+    {
+      "name": "search filters invitations",
+      "passed": true
+    },
+    {
+      "name": "search empty result is explicit",
+      "passed": true
+    },
+    {
+      "name": "copy action uses the published invitation link",
+      "passed": true
+    },
+    {
+      "name": "favorite is stored per account",
+      "passed": true
+    },
+    {
+      "name": "second account does not inherit favorite or owner invitation",
+      "passed": true
+    },
+    {
+      "name": "second account never exposes a cached first-account server draft",
+      "passed": true
+    },
+    {
+      "name": "broken Google photo falls back to initials",
+      "passed": true
+    },
+    {
+      "name": "email-only account never gets Google refresh action",
+      "passed": true
+    },
+    {
+      "name": "account data error does not display successful zero",
+      "passed": true
+    },
+    {
+      "name": "account data retry recovers",
+      "passed": true
+    },
+    {
+      "name": "RSVP error is distinct from true empty",
+      "passed": true
+    },
+    {
+      "name": "real empty responses have an empty state",
+      "passed": true
+    },
+    {
+      "name": "RSVP requests limited to four concurrent loads",
+      "passed": true,
+      "details": {
+        "maxRsvp": 4
+      }
+    },
+    {
+      "name": "Ctrl K focuses invitation search",
+      "passed": true
+    },
+    {
+      "name": "reduced motion removes control transitions",
+      "passed": true
+    },
+    {
+      "name": "logout removes session and leaves dashboard",
+      "passed": true
+    },
+    {
+      "name": "registration enters dashboard",
+      "passed": true
+    }
+  ],
+  "renders": [
+    {
+      "width": 320,
+      "noOverflow": true,
+      "avatarLoaded": true,
+      "excludedAbsent": true,
+      "deviceLabel": true,
+      "sidebarVisible": false,
+      "menuVisible": true
+    },
+    {
+      "width": 390,
+      "noOverflow": true,
+      "avatarLoaded": true,
+      "excludedAbsent": true,
+      "deviceLabel": true,
+      "sidebarVisible": false,
+      "menuVisible": true
+    },
+    {
+      "width": 820,
+      "noOverflow": true,
+      "avatarLoaded": true,
+      "excludedAbsent": true,
+      "deviceLabel": true,
+      "sidebarVisible": false,
+      "menuVisible": true
+    },
+    {
+      "width": 1440,
+      "noOverflow": true,
+      "avatarLoaded": true,
+      "excludedAbsent": true,
+      "deviceLabel": true,
+      "sidebarVisible": true,
+      "menuVisible": false
+    },
+    {
+      "width": 1920,
+      "noOverflow": true,
+      "avatarLoaded": true,
+      "excludedAbsent": true,
+      "deviceLabel": true,
+      "sidebarVisible": true,
+      "menuVisible": false
+    }
+  ],
+  "errors": [],
+  "unexpectedApi": [],
+  "maxRsvpConcurrency": 4,
+  "allPassed": true
+}

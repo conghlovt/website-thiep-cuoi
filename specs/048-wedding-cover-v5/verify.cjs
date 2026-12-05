@@ -7,7 +7,7 @@ const syncOnly = process.env.QA_SYNC === '1';
 const realApi = process.env.QA_REAL_API === '1';
 const published = remote || process.env.QA_PUBLISHED === '1';
 const guestRoute = published || process.env.QA_GUEST_ROUTE === '1';
-const profiles = require('../../THIEP_CUOI_ONL/frontend/src/features/invitation/weddingCoverV5Profiles.json');
+const profiles = require('../../THIEP_CUOI_ONL/fe/web/src/features/invitation/weddingCoverV5Profiles.json');
 async function verify() {
   await ensureChrome();
   const endpoint = 'http://127.0.0.1:'+CDP_PORT;

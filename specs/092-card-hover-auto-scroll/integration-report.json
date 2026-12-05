@@ -1,0 +1,194 @@
+{
+  "checks": [
+    "Idle catalog has no live frame",
+    "Real document matches card slug and is larger than window",
+    "Preview moves forward after readiness",
+    "Public catalog card and badge remain fixed",
+    "Switch releases old browsing context before successor",
+    "Leave enters a bounded returning state",
+    "Leave removes the frame",
+    "Escape stops and restores focus to trigger",
+    "Enter starts preview without leaving catalog",
+    "Information action opens existing template details",
+    "Collection card and all statistics badges remain fixed",
+    "Collection uses same single preview runner",
+    "Offscreen card releases frame",
+    "Home moving rail holds card and badge fixed during preview",
+    "Both home rails pause while preview is requested",
+    "Home Escape return does not recenter the card",
+    "phone: first tap starts preview without navigation",
+    "phone: action targets at least 44px",
+    "phone: outside tap releases preview",
+    "tablet: first tap starts preview without navigation",
+    "tablet: action targets at least 44px",
+    "tablet: outside tap releases preview",
+    "Reduced motion has no automatic scroll",
+    "Reduced motion permits deliberate content stepping",
+    "Route unmount releases preview",
+    "No browser JavaScript exceptions"
+  ],
+  "geometry": [
+    {
+      "name": "Public catalog card and badge remain fixed",
+      "delta": 0,
+      "before": {
+        "windowY": 302,
+        "card": {
+          "x": 92.5,
+          "y": 356.21875,
+          "w": 191.65625,
+          "h": 287.484375
+        },
+        "badges": [
+          {
+            "x": 226.640625,
+            "y": 366.21875,
+            "w": 48.515625,
+            "h": 26
+          }
+        ]
+      },
+      "after": {
+        "windowY": 302,
+        "card": {
+          "x": 92.5,
+          "y": 356.21875,
+          "w": 191.65625,
+          "h": 287.484375
+        },
+        "badges": [
+          {
+            "x": 226.640625,
+            "y": 366.21875,
+            "w": 48.515625,
+            "h": 26
+          }
+        ]
+      }
+    },
+    {
+      "name": "Collection card and all statistics badges remain fixed",
+      "delta": 0,
+      "before": {
+        "windowY": 388,
+        "card": {
+          "x": 104.5,
+          "y": 325.5,
+          "w": 189.328125,
+          "h": 349.828125
+        },
+        "badges": [
+          {
+            "x": 114.5,
+            "y": 335.5,
+            "w": 169.328125,
+            "h": 47.5
+          }
+        ]
+      },
+      "after": {
+        "windowY": 388,
+        "card": {
+          "x": 104.5,
+          "y": 325.5,
+          "w": 189.328125,
+          "h": 349.828125
+        },
+        "badges": [
+          {
+            "x": 114.5,
+            "y": 335.5,
+            "w": 169.328125,
+            "h": 47.5
+          }
+        ]
+      }
+    },
+    {
+      "name": "Home moving rail holds card and badge fixed during preview",
+      "delta": 0,
+      "before": {
+        "windowY": 958,
+        "card": {
+          "x": 224.24789428710938,
+          "y": 342.109375,
+          "w": 210,
+          "h": 315
+        },
+        "badges": [
+          {
+            "x": 376.7322692871094,
+            "y": 352.109375,
+            "w": 48.515625,
+            "h": 26
+          }
+        ]
+      },
+      "after": {
+        "windowY": 958,
+        "card": {
+          "x": 224.24789428710938,
+          "y": 342.109375,
+          "w": 210,
+          "h": 315
+        },
+        "badges": [
+          {
+            "x": 376.7322692871094,
+            "y": 352.109375,
+            "w": 48.515625,
+            "h": 26
+          }
+        ]
+      }
+    },
+    {
+      "name": "Home Escape return does not recenter the card",
+      "delta": 0,
+      "before": {
+        "windowY": 958,
+        "card": {
+          "x": 224.24789428710938,
+          "y": 342.109375,
+          "w": 210,
+          "h": 315
+        },
+        "badges": [
+          {
+            "x": 376.7322692871094,
+            "y": 352.109375,
+            "w": 48.515625,
+            "h": 26
+          }
+        ]
+      },
+      "after": {
+        "windowY": 958,
+        "card": {
+          "x": 224.24789428710938,
+          "y": 342.109375,
+          "w": 210,
+          "h": 315
+        },
+        "badges": [
+          {
+            "x": 376.7322692871094,
+            "y": 352.109375,
+            "w": 48.515625,
+            "h": 26
+          }
+        ]
+      }
+    }
+  ],
+  "screenshots": [
+    "catalog-active.png",
+    "collection-active.png",
+    "home-active.png",
+    "phone-active.png",
+    "tablet-active.png",
+    "reduced-manual.png"
+  ],
+  "status": "passed",
+  "exceptions": []
+}

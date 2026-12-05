@@ -1,6 +1,6 @@
 import pathlib
 from PIL import Image,ImageDraw,ImageFont
-root=pathlib.Path(__file__).resolve().parents[2];base=root/'specs/085-lovea-introduction';pub=root/'THIEP_CUOI_ONL/frontend/public'
+root=pathlib.Path(__file__).resolve().parents[2];base=root/'specs/085-lovea-introduction';pub=root/'THIEP_CUOI_ONL/fe/web/public'
 font=lambda n:ImageFont.truetype('C:/Windows/Fonts/segoeui.ttf',n)
 board=Image.new('RGB',(1440,1100),'#FBF7F3');d=ImageDraw.Draw(board)
 d.text((40,24),'Lovea · Đề xuất màu và tài nguyên hiện có',font=font(34),fill='#7A1027')

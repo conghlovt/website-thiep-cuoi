@@ -7,7 +7,7 @@ let id=0;const pending=new Map();ws.onmessage=e=>{const m=JSON.parse(e.data);pen
 const send=(method,params={})=>new Promise(r=>{pending.set(++id,r);ws.send(JSON.stringify({id,method,params}))});
 const run=async expression=>{const r=await send('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(JSON.stringify(r.exceptionDetails));return r.result?.value};
 await send('Page.enable');await send('Network.enable');await send('Network.setCacheDisabled',{cacheDisabled:true});
-const profiles=require('../../THIEP_CUOI_ONL/frontend/src/features/invitation/heirloomEntryProfiles.json');
+const profiles=require('../../THIEP_CUOI_ONL/fe/web/src/features/invitation/heirloomEntryProfiles.json');
 const results=[];
 for(const width of [390,1280])for(const [slug,p] of Object.entries(profiles)){
 if(process.env.SCREEN_ONLY && !['CL52','CL77'].includes(p.code))continue;

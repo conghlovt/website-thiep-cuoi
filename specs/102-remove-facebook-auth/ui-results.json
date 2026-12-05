@@ -1,0 +1,107 @@
+{
+  "renders": [
+    {
+      "route": "/dang-nhap",
+      "width": 320,
+      "googleOnly": true,
+      "noFacebook": true,
+      "noOverflow": true,
+      "googleTouchTarget": true,
+      "controlsInViewport": true,
+      "emailAvailable": true,
+      "noUnusedStatusSpace": true
+    },
+    {
+      "route": "/dang-nhap",
+      "width": 390,
+      "googleOnly": true,
+      "noFacebook": true,
+      "noOverflow": true,
+      "googleTouchTarget": true,
+      "controlsInViewport": true,
+      "emailAvailable": true,
+      "noUnusedStatusSpace": true
+    },
+    {
+      "route": "/dang-nhap",
+      "width": 820,
+      "googleOnly": true,
+      "noFacebook": true,
+      "noOverflow": true,
+      "googleTouchTarget": true,
+      "controlsInViewport": true,
+      "emailAvailable": true,
+      "noUnusedStatusSpace": true
+    },
+    {
+      "route": "/dang-nhap",
+      "width": 1440,
+      "googleOnly": true,
+      "noFacebook": true,
+      "noOverflow": true,
+      "googleTouchTarget": true,
+      "controlsInViewport": true,
+      "emailAvailable": true,
+      "noUnusedStatusSpace": true
+    },
+    {
+      "route": "/dang-ky",
+      "width": 320,
+      "googleOnly": true,
+      "noFacebook": true,
+      "noOverflow": true,
+      "googleTouchTarget": true,
+      "controlsInViewport": true,
+      "emailAvailable": true,
+      "noUnusedStatusSpace": true
+    },
+    {
+      "route": "/dang-ky",
+      "width": 390,
+      "googleOnly": true,
+      "noFacebook": true,
+      "noOverflow": true,
+      "googleTouchTarget": true,
+      "controlsInViewport": true,
+      "emailAvailable": true,
+      "noUnusedStatusSpace": true
+    },
+    {
+      "route": "/dang-ky",
+      "width": 820,
+      "googleOnly": true,
+      "noFacebook": true,
+      "noOverflow": true,
+      "googleTouchTarget": true,
+      "controlsInViewport": true,
+      "emailAvailable": true,
+      "noUnusedStatusSpace": true
+    },
+    {
+      "route": "/dang-ky",
+      "width": 1440,
+      "googleOnly": true,
+      "noFacebook": true,
+      "noOverflow": true,
+      "googleTouchTarget": true,
+      "controlsInViewport": true,
+      "emailAvailable": true,
+      "noUnusedStatusSpace": true
+    }
+  ],
+  "states": {
+    "emailValidation": true,
+    "passwordReveal": true,
+    "passwordHide": true,
+    "unavailable": true,
+    "error": true,
+    "retryAndIgnoreLegacyFacebook": true,
+    "providerRetrySent": true
+  },
+  "google": {
+    "keyboardFocus": true,
+    "keyboardRedirect": true
+  },
+  "runtimeErrors": [],
+  "allPassed": true
+}

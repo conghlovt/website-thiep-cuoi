@@ -1,0 +1,388 @@
+{
+  "checked": 64,
+  "allPassed": true,
+  "results": [
+    {
+      "name": "screen-02-desktop.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-02-mobile.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-01-mobile.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-01-desktop.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-03-desktop.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-03-mobile.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-04-desktop.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-05-mobile.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-05-desktop.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-07-mobile.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-04-mobile.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-06-desktop.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-06-mobile.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-07-desktop.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-08-mobile.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-08-desktop.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-09-desktop.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-09-mobile.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-10-desktop.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-10-mobile.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-11-mobile.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-12-desktop.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-12-mobile.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-11-desktop.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-13-mobile.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-13-desktop.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-14-mobile.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-14-desktop.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-15-mobile.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-15-desktop.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-16-mobile.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-16-desktop.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-17-mobile.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-17-desktop.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-18-mobile.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-18-desktop.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-19-mobile.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-19-desktop.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-20-mobile.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-20-desktop.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-21-mobile.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-22-mobile.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-21-desktop.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-22-desktop.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-23-mobile.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-24-mobile.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-23-desktop.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-24-desktop.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-25-desktop.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-25-mobile.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-26-mobile.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "screen-26-desktop.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "preview-after-mobile.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "details-after-mobile.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "preview-qr-after-mobile.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "details-after-desktop.png",
+      "status": 200,
+      "type": "image/png",
+      "same": true
+    },
+    {
+      "name": "about-full.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "same": true
+    },
+    {
+      "name": "pricing-full.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "same": true
+    },
+    {
+      "name": "home-full.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "same": true
+    },
+    {
+      "name": "guide-full.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "same": true
+    },
+    {
+      "name": "support-full.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "same": true
+    },
+    {
+      "name": "legal-full.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "same": true
+    },
+    {
+      "name": "index.html",
+      "status": 200,
+      "type": "text/html;charset=utf-8"
+    },
+    {
+      "name": "verification.vi.md",
+      "status": 200,
+      "type": "text/markdown"
+    }
+  ]
+}

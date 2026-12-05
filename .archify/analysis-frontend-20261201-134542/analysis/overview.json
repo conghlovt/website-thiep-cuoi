@@ -1,0 +1,1930 @@
+{
+  "verdict": "attention",
+  "counts": {
+    "findings": 89,
+    "error": 0,
+    "warning": 49,
+    "info": 40,
+    "accepted": 0,
+    "acceptedErrors": 0,
+    "offDiagram": null
+  },
+  "review": null,
+  "groups": [
+    {
+      "code": "complexity/function",
+      "severity": "warning",
+      "count": 73,
+      "ids": [
+        "COMP-7ac460ecdec7",
+        "COMP-f8198f9050c8",
+        "COMP-ff5a4215e18f",
+        "COMP-a197fd1f102d",
+        "COMP-9ac1a64ad3d2",
+        "COMP-0bf5b6fc02b5",
+        "COMP-e85c1f471ba9",
+        "COMP-1796ca733325",
+        "COMP-d0a96f994d1c",
+        "COMP-afb5e579960b",
+        "COMP-759345f5e684",
+        "COMP-d1b524067ad1",
+        "COMP-80991cf74927",
+        "COMP-8860208fd56a",
+        "COMP-f17c0b0e5cdd",
+        "COMP-712d37e40f71",
+        "COMP-07bb6725741e",
+        "COMP-c1cd9b6b86b2",
+        "COMP-d2f06cb4cc1c",
+        "COMP-790678214ff0",
+        "COMP-e6175e24f5d5",
+        "COMP-92acecef5389",
+        "COMP-22dd7e590e47",
+        "COMP-7d8fc822ce13",
+        "COMP-e9ee62ba581a",
+        "COMP-b337abaf7914",
+        "COMP-7747d084d1dd",
+        "COMP-be0358660281",
+        "COMP-f9e82da28919",
+        "COMP-678eb731d346",
+        "COMP-722b05490661",
+        "COMP-d6caf9339201",
+        "COMP-bdf26054f1d5",
+        "COMP-87f4f4928709",
+        "COMP-88f2bbb19758",
+        "COMP-5eae29593031",
+        "COMP-88a62eba1393",
+        "COMP-ea4a8403dab9",
+        "COMP-d51d5efaccff",
+        "COMP-201e819f30dc",
+        "COMP-a8e5935219d1",
+        "COMP-6f2bdd74e25f",
+        "COMP-171a2c881810",
+        "COMP-99974010b822",
+        "COMP-f625573e22a2",
+        "COMP-fbe2974866c3",
+        "COMP-2b506589ca43",
+        "COMP-04c73e2eddc3",
+        "COMP-c4b3a0c95e2c",
+        "COMP-5ad7238e8ceb",
+        "COMP-6a00317ff155",
+        "COMP-1351b9b05b5f",
+        "COMP-3ac8d6283945",
+        "COMP-98f00883d925",
+        "COMP-19f3656a195e",
+        "COMP-7e56c667805b",
+        "COMP-80a034bf313e",
+        "COMP-f8a951fc693d",
+        "COMP-027e052e65d9",
+        "COMP-3a3620f9673f",
+        "COMP-6dddc86ee095",
+        "COMP-eadd80f8ef02",
+        "COMP-e4ec9c00b242",
+        "COMP-e9496715f115",
+        "COMP-492dc7f22a19",
+        "COMP-6e5e67f7915b",
+        "COMP-8ffe6c7ca32c",
+        "COMP-cbaa7c5b268a",
+        "COMP-e82537a0c8ef",
+        "COMP-170f68e12fbf",
+        "COMP-261179960701",
+        "COMP-5c829421da36",
+        "COMP-6227f3180405"
+      ]
+    },
+    {
+      "code": "coupling/concentration",
+      "severity": "warning",
+      "count": 11,
+      "ids": [
+        "COUP-2f50fb3d5bfb",
+        "COUP-07a58c6b2549",
+        "COUP-1663496c42d8",
+        "COUP-9a8ca0c498bf",
+        "COUP-0f43567cfe8b",
+        "COUP-91b06bb4393b",
+        "COUP-ebfbeb7da318",
+        "COUP-07801a853dea",
+        "COUP-023507d3611f",
+        "COUP-2d97f2c21f5c",
+        "COUP-ae877a36a168"
+      ]
+    },
+    {
+      "code": "coupling/cycle",
+      "severity": "warning",
+      "count": 1,
+      "ids": [
+        "COUP-78101c62c426"
+      ]
+    },
+    {
+      "code": "coupling/internal-leak",
+      "severity": "info",
+      "count": 4,
+      "ids": [
+        "COUP-33d2beafe95b",
+        "COUP-e4b8b8002e28",
+        "COUP-bcec74ae6a19",
+        "COUP-ac7f4672f397"
+      ]
+    }
+  ],
+  "priorities": [
+    "COUP-78101c62c426",
+    "COMP-7ac460ecdec7",
+    "COUP-2f50fb3d5bfb"
+  ],
+  "investigation": {
+    "leads": [
+      {
+        "id": "COUP-78101c62c426",
+        "code": "coupling/cycle",
+        "severity": "warning",
+        "message": "2 modules form a package-level dependency component containing deferred, conditional, or type-only edges: features/cinelove-editor → features/invitation → features/cinelove-editor. This grouping does not establish initialization behavior; it may also contain module-scope subcycles.",
+        "where": "features/cinelove-editor/CineLoveEditorPage.tsx:60",
+        "symbol": null,
+        "impact": {
+          "modules": 2,
+          "size": 0,
+          "fanIn": 6,
+          "files": 29
+        }
+      },
+      {
+        "id": "COMP-7ac460ecdec7",
+        "code": "complexity/function",
+        "severity": "warning",
+        "message": "CineLoveEditorPage in features/cinelove-editor/CineLoveEditorPage.tsx has cyclomatic complexity 390 (5265 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+        "where": "features/cinelove-editor/CineLoveEditorPage.tsx:417",
+        "symbol": "CineLoveEditorPage",
+        "impact": {
+          "modules": 1,
+          "size": 390,
+          "fanIn": 3,
+          "files": 4
+        }
+      },
+      {
+        "id": "COUP-2f50fb3d5bfb",
+        "code": "coupling/concentration",
+        "severity": "warning",
+        "message": "services: 7 of the other 12 modules depend on it directly or through other modules (58%). This is a static fact about where the project is concentrated, not proof that the module should be split.",
+        "where": "module services",
+        "symbol": null,
+        "impact": {
+          "modules": 1,
+          "size": 0,
+          "fanIn": 4,
+          "files": 8
+        }
+      }
+    ],
+    "architecture": {
+      "modules": 13,
+      "edges": 29,
+      "hotspots": [
+        {
+          "id": "features-invitation",
+          "path": "features/invitation",
+          "files": 25,
+          "loc": 14362,
+          "fanIn": 3,
+          "fanOut": 5,
+          "instability": 0.625,
+          "entry": [
+            "features/invitation/templateDomSync.ts",
+            "features/invitation/previewMessagesConfig.ts",
+            "features/invitation/CineLoveFeedPreview.tsx"
+          ],
+          "readingWeight": 43086
+        },
+        {
+          "id": "features-cinelove-editor",
+          "path": "features/cinelove-editor",
+          "files": 4,
+          "loc": 9372,
+          "fanIn": 3,
+          "fanOut": 4,
+          "instability": 0.571,
+          "entry": [
+            "features/cinelove-editor/cineLoveAutosave.ts",
+            "features/cinelove-editor/cineLoveCanvasBridge.ts",
+            "features/cinelove-editor/cineLoveTypes.ts"
+          ],
+          "readingWeight": 28116
+        },
+        {
+          "id": "pages",
+          "path": "pages",
+          "files": 8,
+          "loc": 4309,
+          "fanIn": 1,
+          "fanOut": 7,
+          "instability": 0.875,
+          "entry": [
+            "pages/GuidePage.tsx",
+            "pages/HomePage.tsx",
+            "pages/InvitationViewPage.tsx"
+          ],
+          "readingWeight": 8618
+        },
+        {
+          "id": "services",
+          "path": "services",
+          "files": 8,
+          "loc": 1210,
+          "fanIn": 4,
+          "fanOut": 1,
+          "instability": 0.2,
+          "entry": [
+            "services/catalogData.ts",
+            "services/catalogService.ts",
+            "services/invitationService.ts"
+          ],
+          "readingWeight": 4019.533
+        },
+        {
+          "id": "components-common",
+          "path": "components/common",
+          "files": 5,
+          "loc": 819,
+          "fanIn": 2,
+          "fanOut": 3,
+          "instability": 0.6,
+          "entry": [
+            "components/common/InvitationDemoModal.tsx",
+            "components/common/TemplateCard.tsx",
+            "components/common/FloatingPreviewWishes.tsx"
+          ],
+          "readingWeight": 2117.084
+        }
+      ],
+      "hotspotRanking": "Connected modules ordered by loc * (1 + log2(1 + fanIn)), then fanIn, fanOut and id. A bounded reading order, not inferred business importance, defect severity or refactoring advice.",
+      "strongestEdges": [
+        {
+          "from": "components-common",
+          "to": "features-invitation",
+          "weight": 9,
+          "sample": "components/common/FloatingPreviewWishes.tsx:2"
+        },
+        {
+          "from": "app-router",
+          "to": "pages",
+          "weight": 8,
+          "sample": "app/router/AppRouter.tsx:5"
+        },
+        {
+          "from": "features-cinelove-editor",
+          "to": "features-invitation",
+          "weight": 8,
+          "sample": "features/cinelove-editor/CineLoveEditorPage.tsx:60"
+        },
+        {
+          "from": "pages",
+          "to": "services",
+          "weight": 8,
+          "sample": "pages/GuidePage.tsx:5"
+        },
+        {
+          "from": "pages",
+          "to": "hooks",
+          "weight": 6,
+          "sample": "pages/GuidePage.tsx:4"
+        }
+      ],
+      "structuralSignals": [
+        {
+          "id": "COUP-07a58c6b2549",
+          "code": "coupling/concentration",
+          "severity": "warning",
+          "message": "features/invitation/archivedTemplateRepairs.ts is 3038 lines long (threshold 1500). A file this size is hard to review and to find things in; whether to split it depends on what it is responsible for.",
+          "where": "features/invitation/archivedTemplateRepairs.ts",
+          "impact": {
+            "modules": 1,
+            "size": 0,
+            "fanIn": 3,
+            "files": 25
+          }
+        },
+        {
+          "id": "COUP-33d2beafe95b",
+          "code": "coupling/internal-leak",
+          "severity": "info",
+          "message": "services has no entry file: 4 modules import 4 of its 8 files directly (13 imports).",
+          "where": "app/router/AppRouter.tsx:6",
+          "impact": {
+            "modules": 1,
+            "size": 0,
+            "fanIn": 4,
+            "files": 8
+          }
+        },
+        {
+          "id": "COUP-1663496c42d8",
+          "code": "coupling/concentration",
+          "severity": "warning",
+          "message": "features/invitation/templateLayoutCorrections.ts is 3037 lines long (threshold 1500). A file this size is hard to review and to find things in; whether to split it depends on what it is responsible for.",
+          "where": "features/invitation/templateLayoutCorrections.ts",
+          "impact": {
+            "modules": 1,
+            "size": 0,
+            "fanIn": 3,
+            "files": 25
+          }
+        },
+        {
+          "id": "COUP-9a8ca0c498bf",
+          "code": "coupling/concentration",
+          "severity": "warning",
+          "message": "features/invitation: 6 of the other 12 modules depend on it directly or through other modules (50%); it holds 45% of the analyzed source lines (14362 of 31966, in 25 files). This is a static fact about where the project is concentrated, not proof that the module should be split.",
+          "where": "module features-invitation",
+          "impact": {
+            "modules": 1,
+            "size": 0,
+            "fanIn": 3,
+            "files": 25
+          }
+        },
+        {
+          "id": "COUP-0f43567cfe8b",
+          "code": "coupling/concentration",
+          "severity": "warning",
+          "message": "features/cinelove-editor: 6 of the other 12 modules depend on it directly or through other modules (50%). This is a static fact about where the project is concentrated, not proof that the module should be split.",
+          "where": "module features-cinelove-editor",
+          "impact": {
+            "modules": 1,
+            "size": 0,
+            "fanIn": 3,
+            "files": 4
+          }
+        }
+      ]
+    }
+  },
+  "findings": [
+    {
+      "id": "COUP-78101c62c426",
+      "code": "coupling/cycle",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-cinelove-editor",
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 2,
+        "size": 0,
+        "fanIn": 6,
+        "files": 29
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-7ac460ecdec7",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-cinelove-editor"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 390,
+        "fanIn": 3,
+        "files": 4
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-f8198f9050c8",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 324,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-ff5a4215e18f",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 283,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-a197fd1f102d",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 242,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-9ac1a64ad3d2",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 147,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-0bf5b6fc02b5",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 109,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-e85c1f471ba9",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-cinelove-editor"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 100,
+        "fanIn": 3,
+        "files": 4
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-1796ca733325",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 85,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-d0a96f994d1c",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "pages"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 73,
+        "fanIn": 1,
+        "files": 8
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-afb5e579960b",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-cinelove-editor"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 69,
+        "fanIn": 3,
+        "files": 4
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-759345f5e684",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "utils"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 58,
+        "fanIn": 3,
+        "files": 1
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-d1b524067ad1",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-cinelove-editor"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 56,
+        "fanIn": 3,
+        "files": 4
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-80991cf74927",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 53,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-8860208fd56a",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 51,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-f17c0b0e5cdd",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "pages"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 51,
+        "fanIn": 1,
+        "files": 8
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-712d37e40f71",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 46,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-07bb6725741e",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 44,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-c1cd9b6b86b2",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-cinelove-editor"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 44,
+        "fanIn": 3,
+        "files": 4
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-d2f06cb4cc1c",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "pages"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 42,
+        "fanIn": 1,
+        "files": 8
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-790678214ff0",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 40,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-e6175e24f5d5",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 39,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-92acecef5389",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 37,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-22dd7e590e47",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "pages"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 36,
+        "fanIn": 1,
+        "files": 8
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-7d8fc822ce13",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 35,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-e9ee62ba581a",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 34,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-b337abaf7914",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 33,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-7747d084d1dd",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "services"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 32,
+        "fanIn": 4,
+        "files": 8
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-be0358660281",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-cinelove-editor"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 32,
+        "fanIn": 3,
+        "files": 4
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-f9e82da28919",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 31,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-678eb731d346",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 28,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-722b05490661",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 28,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-d6caf9339201",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 28,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-bdf26054f1d5",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-editor"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 28,
+        "fanIn": 2,
+        "files": 1
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-87f4f4928709",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 26,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-88f2bbb19758",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "components-common"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 26,
+        "fanIn": 2,
+        "files": 5
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-5eae29593031",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "pages"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 26,
+        "fanIn": 1,
+        "files": 8
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-88a62eba1393",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-cinelove-editor"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 25,
+        "fanIn": 3,
+        "files": 4
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-ea4a8403dab9",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-cinelove-editor"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 24,
+        "fanIn": 3,
+        "files": 4
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-d51d5efaccff",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-cinelove-editor"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 10,
+        "fanIn": 3,
+        "files": 4
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COUP-2f50fb3d5bfb",
+      "code": "coupling/concentration",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "services"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 0,
+        "fanIn": 4,
+        "files": 8
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COUP-07a58c6b2549",
+      "code": "coupling/concentration",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 0,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COUP-1663496c42d8",
+      "code": "coupling/concentration",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 0,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COUP-9a8ca0c498bf",
+      "code": "coupling/concentration",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 0,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COUP-0f43567cfe8b",
+      "code": "coupling/concentration",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-cinelove-editor"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 0,
+        "fanIn": 3,
+        "files": 4
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COUP-91b06bb4393b",
+      "code": "coupling/concentration",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-cinelove-editor"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 0,
+        "fanIn": 3,
+        "files": 4
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COUP-ebfbeb7da318",
+      "code": "coupling/concentration",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-cinelove-editor"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 0,
+        "fanIn": 3,
+        "files": 4
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COUP-07801a853dea",
+      "code": "coupling/concentration",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "features-editor"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 0,
+        "fanIn": 2,
+        "files": 1
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COUP-023507d3611f",
+      "code": "coupling/concentration",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "pages"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 0,
+        "fanIn": 1,
+        "files": 8
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-201e819f30dc",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-cinelove-editor"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 24,
+        "fanIn": 3,
+        "files": 4
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-a8e5935219d1",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 23,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-6f2bdd74e25f",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 22,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-171a2c881810",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "components-common"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 22,
+        "fanIn": 2,
+        "files": 5
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-99974010b822",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 21,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-f625573e22a2",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 21,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-fbe2974866c3",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 21,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-2b506589ca43",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-cinelove-editor"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 21,
+        "fanIn": 3,
+        "files": 4
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-04c73e2eddc3",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 20,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-c4b3a0c95e2c",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 20,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-5ad7238e8ceb",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 19,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-6a00317ff155",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 19,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-1351b9b05b5f",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-cinelove-editor"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 19,
+        "fanIn": 3,
+        "files": 4
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-3ac8d6283945",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "utils"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 19,
+        "fanIn": 3,
+        "files": 1
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-98f00883d925",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "pages"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 19,
+        "fanIn": 1,
+        "files": 8
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-19f3656a195e",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 18,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-7e56c667805b",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 17,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-80a034bf313e",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 17,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-f8a951fc693d",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 17,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-027e052e65d9",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-cinelove-editor"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 17,
+        "fanIn": 3,
+        "files": 4
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-3a3620f9673f",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 16,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-6dddc86ee095",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 16,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-eadd80f8ef02",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 16,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-e4ec9c00b242",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-cinelove-editor"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 16,
+        "fanIn": 3,
+        "files": 4
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-e9496715f115",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-cinelove-editor"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 16,
+        "fanIn": 3,
+        "files": 4
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-492dc7f22a19",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "components-common"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 16,
+        "fanIn": 2,
+        "files": 5
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-6e5e67f7915b",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "components-common"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 16,
+        "fanIn": 2,
+        "files": 5
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-8ffe6c7ca32c",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-cbaa7c5b268a",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-e82537a0c8ef",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-170f68e12fbf",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-cinelove-editor"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 3,
+        "files": 4
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-261179960701",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-cinelove-editor"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 3,
+        "files": 4
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-5c829421da36",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-cinelove-editor"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 3,
+        "files": 4
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COMP-6227f3180405",
+      "code": "complexity/function",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-cinelove-editor"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 15,
+        "fanIn": 3,
+        "files": 4
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COUP-2d97f2c21f5c",
+      "code": "coupling/concentration",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "types"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 0,
+        "fanIn": 7,
+        "files": 1
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COUP-33d2beafe95b",
+      "code": "coupling/internal-leak",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "services"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 0,
+        "fanIn": 4,
+        "files": 8
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COUP-e4b8b8002e28",
+      "code": "coupling/internal-leak",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 0,
+        "fanIn": 3,
+        "files": 25
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COUP-bcec74ae6a19",
+      "code": "coupling/internal-leak",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "features-cinelove-editor"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 0,
+        "fanIn": 3,
+        "files": 4
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COUP-ae877a36a168",
+      "code": "coupling/concentration",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "utils"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 0,
+        "fanIn": 3,
+        "files": 1
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COUP-ac7f4672f397",
+      "code": "coupling/internal-leak",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "pages"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 0,
+        "fanIn": 1,
+        "files": 8
+      },
+      "relatedIds": [],
+      "status": "open"
+    }
+  ],
+  "coverage": {
+    "language": "ts",
+    "adapter": "typescript@5.9.3",
+    "files": {
+      "analyzed": 59,
+      "excludedByRole": 0,
+      "excludedRoles": [
+        "generated",
+        "test"
+      ],
+      "excludePatterns": [
+        "**/node_modules/**",
+        "**/dist/**",
+        "**/build/**",
+        "**/target/**/*.java",
+        "**/coverage/**",
+        "**/*.d.ts",
+        "**/venv/**",
+        "**/venv-*/**",
+        "**/.venv/**",
+        "**/site-packages/**",
+        "**/__pycache__/**",
+        "**/.pytest_cache/**",
+        "**/.git/**",
+        "**/_archive/**"
+      ],
+      "parseErrors": []
+    },
+    "otherLanguages": [],
+    "unresolved": {
+      "external": 48,
+      "outside": 0,
+      "unknown": 14,
+      "opaque": 0
+    },
+    "rules": {
+      "run": [
+        "coupling/import-cycle",
+        "coupling/cycle",
+        "coupling/hub",
+        "coupling/concentration",
+        "coupling/internal-leak",
+        "complexity/function"
+      ],
+      "suppressed": []
+    },
+    "unmappedModules": [],
+    "boundaries": null,
+    "duplicates": null
+  }
+}

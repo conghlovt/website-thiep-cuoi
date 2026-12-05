@@ -1,0 +1,90 @@
+{
+  "count": 21,
+  "allPassed": true,
+  "checks": [
+    {
+      "name": "All 157 prepared production templates preserve exact bytes",
+      "passed": true
+    },
+    {
+      "name": "Old root absent: frontend",
+      "passed": true
+    },
+    {
+      "name": "Old root absent: frontend-admin",
+      "passed": true
+    },
+    {
+      "name": "Old root absent: backend",
+      "passed": true
+    },
+    {
+      "name": "New root: fe/web/package-lock.json",
+      "passed": true
+    },
+    {
+      "name": "New root: fe/admin/package-lock.json",
+      "passed": true
+    },
+    {
+      "name": "New root: be/pom.xml",
+      "passed": true
+    },
+    {
+      "name": "Recorded old image path resolves to current public",
+      "passed": true
+    },
+    {
+      "name": "Recorded paths cannot escape workspace",
+      "passed": true
+    },
+    {
+      "name": "HTTP 200: /",
+      "passed": true
+    },
+    {
+      "name": "HTTP 200: /admin",
+      "passed": true
+    },
+    {
+      "name": "HTTP 200: /favicon.svg",
+      "passed": true
+    },
+    {
+      "name": "HTTP 403: /client_secret_canary.json",
+      "passed": true
+    },
+    {
+      "name": "HTTP 403: /%2e%2e%2fbe%2fpom.xml",
+      "passed": true
+    },
+    {
+      "name": "HTTP 400: /%FF",
+      "passed": true
+    },
+    {
+      "name": "HTTP 410: /screenshots/lovea-account-setup.html",
+      "passed": true
+    },
+    {
+      "name": "HTTP 404: /legacy/cinelove/cinelove.me/template/no-such-template/preview.html",
+      "passed": true
+    },
+    {
+      "name": "Dev template HTML matches prepared production bytes",
+      "passed": true
+    },
+    {
+      "name": "Curated catalog thumbnail is served as image",
+      "passed": true
+    },
+    {
+      "name": "Backend/proxy read same template catalog",
+      "passed": true
+    },
+    {
+      "name": "Unauthenticated account endpoint remains protected",
+      "passed": true
+    }
+  ]
+}

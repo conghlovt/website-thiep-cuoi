@@ -1,10 +1,10 @@
 # Implementation Plan: Trang giới thiệu Lovea
 
-**Branch thực tế**: `feat/wedding-covers-guest-names-20261202` | **Date**: 2026-12-03 | **Spec**: [spec.md](spec.md)
+**Branch thực tế**: `feat/completed-covers-watermark-lovea-20261203` | **Date**: 2026-12-03 | **Spec**: [spec.md](spec.md)
 
 **Input**: `specs/085-lovea-introduction/spec.md`. Feature context của Spec Kit là `085-lovea-introduction`; script báo tên feature này, không phải đã tạo/chuyển nhánh Git.
 
-**Status**: Kế hoạch cho lần triển khai sau. Đợt hiện tại chỉ tài liệu, không sửa UI hoặc xuất bản.
+**Status**: Đã triển khai UI cục bộ theo yêu cầu tiếp theo; chưa xuất bản. Kết quả và phần còn mở ở verification.md/tasks.md.
 
 ## Summary
 

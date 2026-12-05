@@ -1,0 +1,861 @@
+{
+  "mode": "final",
+  "engine": "edge",
+  "checks": [
+    {
+      "name": "responsive 320",
+      "passed": true,
+      "details": {
+        "width": 320,
+        "scrollWidth": 320,
+        "h1": 1,
+        "rows": 2,
+        "images": [],
+        "fontStatus": "loaded",
+        "sections": [
+          "lovea-home-ref-hero",
+          "ve-lovea",
+          "bo-suu-tap",
+          "lovea-home-ref-editor",
+          "lovea-features-title",
+          "cach-tao-thiep",
+          "lovea-home-ref-events",
+          "bang-gia-lovea",
+          "lovea-home-ref-stories lovea-home-ref-wrap",
+          "cau-hoi",
+          "lovea-home-ref-final"
+        ],
+        "homeNav": false
+      }
+    },
+    {
+      "name": "responsive 375",
+      "passed": true,
+      "details": {
+        "width": 375,
+        "scrollWidth": 375,
+        "h1": 1,
+        "rows": 2,
+        "images": [],
+        "fontStatus": "loaded",
+        "sections": [
+          "lovea-home-ref-hero",
+          "ve-lovea",
+          "bo-suu-tap",
+          "lovea-home-ref-editor",
+          "lovea-features-title",
+          "cach-tao-thiep",
+          "lovea-home-ref-events",
+          "bang-gia-lovea",
+          "lovea-home-ref-stories lovea-home-ref-wrap",
+          "cau-hoi",
+          "lovea-home-ref-final"
+        ],
+        "homeNav": false
+      }
+    },
+    {
+      "name": "responsive 390",
+      "passed": true,
+      "details": {
+        "width": 390,
+        "scrollWidth": 390,
+        "h1": 1,
+        "rows": 2,
+        "images": [],
+        "fontStatus": "loaded",
+        "sections": [
+          "lovea-home-ref-hero",
+          "ve-lovea",
+          "bo-suu-tap",
+          "lovea-home-ref-editor",
+          "lovea-features-title",
+          "cach-tao-thiep",
+          "lovea-home-ref-events",
+          "bang-gia-lovea",
+          "lovea-home-ref-stories lovea-home-ref-wrap",
+          "cau-hoi",
+          "lovea-home-ref-final"
+        ],
+        "homeNav": false
+      }
+    },
+    {
+      "name": "responsive 430",
+      "passed": true,
+      "details": {
+        "width": 430,
+        "scrollWidth": 430,
+        "h1": 1,
+        "rows": 2,
+        "images": [],
+        "fontStatus": "loaded",
+        "sections": [
+          "lovea-home-ref-hero",
+          "ve-lovea",
+          "bo-suu-tap",
+          "lovea-home-ref-editor",
+          "lovea-features-title",
+          "cach-tao-thiep",
+          "lovea-home-ref-events",
+          "bang-gia-lovea",
+          "lovea-home-ref-stories lovea-home-ref-wrap",
+          "cau-hoi",
+          "lovea-home-ref-final"
+        ],
+        "homeNav": false
+      }
+    },
+    {
+      "name": "responsive 768",
+      "passed": true,
+      "details": {
+        "width": 768,
+        "scrollWidth": 753,
+        "h1": 1,
+        "rows": 2,
+        "images": [],
+        "fontStatus": "loaded",
+        "sections": [
+          "lovea-home-ref-hero",
+          "ve-lovea",
+          "bo-suu-tap",
+          "lovea-home-ref-editor",
+          "lovea-features-title",
+          "cach-tao-thiep",
+          "lovea-home-ref-events",
+          "bang-gia-lovea",
+          "lovea-home-ref-stories lovea-home-ref-wrap",
+          "cau-hoi",
+          "lovea-home-ref-final"
+        ],
+        "homeNav": false
+      }
+    },
+    {
+      "name": "responsive 1024",
+      "passed": true,
+      "details": {
+        "width": 1024,
+        "scrollWidth": 1009,
+        "h1": 1,
+        "rows": 2,
+        "images": [],
+        "fontStatus": "loaded",
+        "sections": [
+          "lovea-home-ref-hero",
+          "ve-lovea",
+          "bo-suu-tap",
+          "lovea-home-ref-editor",
+          "lovea-features-title",
+          "cach-tao-thiep",
+          "lovea-home-ref-events",
+          "bang-gia-lovea",
+          "lovea-home-ref-stories lovea-home-ref-wrap",
+          "cau-hoi",
+          "lovea-home-ref-final"
+        ],
+        "homeNav": false
+      }
+    },
+    {
+      "name": "responsive 1280",
+      "passed": true,
+      "details": {
+        "width": 1280,
+        "scrollWidth": 1265,
+        "h1": 1,
+        "rows": 2,
+        "images": [],
+        "fontStatus": "loaded",
+        "sections": [
+          "lovea-home-ref-hero",
+          "ve-lovea",
+          "bo-suu-tap",
+          "lovea-home-ref-editor",
+          "lovea-features-title",
+          "cach-tao-thiep",
+          "lovea-home-ref-events",
+          "bang-gia-lovea",
+          "lovea-home-ref-stories lovea-home-ref-wrap",
+          "cau-hoi",
+          "lovea-home-ref-final"
+        ],
+        "homeNav": false
+      }
+    },
+    {
+      "name": "responsive 1440",
+      "passed": true,
+      "details": {
+        "width": 1440,
+        "scrollWidth": 1425,
+        "h1": 1,
+        "rows": 2,
+        "images": [],
+        "fontStatus": "loaded",
+        "sections": [
+          "lovea-home-ref-hero",
+          "ve-lovea",
+          "bo-suu-tap",
+          "lovea-home-ref-editor",
+          "lovea-features-title",
+          "cach-tao-thiep",
+          "lovea-home-ref-events",
+          "bang-gia-lovea",
+          "lovea-home-ref-stories lovea-home-ref-wrap",
+          "cau-hoi",
+          "lovea-home-ref-final"
+        ],
+        "homeNav": false
+      }
+    },
+    {
+      "name": "responsive 1920",
+      "passed": true,
+      "details": {
+        "width": 1920,
+        "scrollWidth": 1905,
+        "h1": 1,
+        "rows": 2,
+        "images": [],
+        "fontStatus": "loaded",
+        "sections": [
+          "lovea-home-ref-hero",
+          "ve-lovea",
+          "bo-suu-tap",
+          "lovea-home-ref-editor",
+          "lovea-features-title",
+          "cach-tao-thiep",
+          "lovea-home-ref-events",
+          "bang-gia-lovea",
+          "lovea-home-ref-stories lovea-home-ref-wrap",
+          "cau-hoi",
+          "lovea-home-ref-final"
+        ],
+        "homeNav": false
+      }
+    },
+    {
+      "name": "frozen marquee source is byte-identical",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "two rows move in opposite directions",
+      "passed": true,
+      "details": {
+        "a": [
+          {
+            "x": -14.6939,
+            "play": "running",
+            "time": 383.3200000004637,
+            "name": "lovea-wall-travel",
+            "direction": "normal",
+            "duration": "474s",
+            "active": 0
+          },
+          {
+            "x": -17925.3,
+            "play": "running",
+            "time": 383.3200000004637,
+            "name": "lovea-wall-travel",
+            "direction": "reverse",
+            "duration": "468s",
+            "active": 0
+          }
+        ],
+        "b": [
+          {
+            "x": -40.2467,
+            "play": "running",
+            "time": 1049.9140000004638,
+            "name": "lovea-wall-travel",
+            "direction": "normal",
+            "duration": "474s",
+            "active": 0
+          },
+          {
+            "x": -17899.8,
+            "play": "running",
+            "time": 1049.9140000004638,
+            "name": "lovea-wall-travel",
+            "direction": "reverse",
+            "duration": "468s",
+            "active": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "marquee and ancestors receive no extra transform animation",
+      "passed": true,
+      "details": [
+        {
+          "tag": "SECTION",
+          "classes": "lovea-template-wall",
+          "transform": "none",
+          "translate": "none",
+          "scale": "none",
+          "animations": 0
+        },
+        {
+          "tag": "DIV",
+          "classes": "lovea-marketing lovea-home-reference",
+          "transform": "none",
+          "translate": "none",
+          "scale": "none",
+          "animations": 0
+        },
+        {
+          "tag": "MAIN",
+          "classes": "flex-1",
+          "transform": "none",
+          "translate": "none",
+          "scale": "none",
+          "animations": 0
+        },
+        {
+          "tag": "DIV",
+          "classes": "lovea-public-shell flex min-h-screen flex-col",
+          "transform": "none",
+          "translate": "none",
+          "scale": "none",
+          "animations": 0
+        },
+        {
+          "tag": "DIV",
+          "classes": "",
+          "transform": "none",
+          "translate": "none",
+          "scale": "none",
+          "animations": 0
+        }
+      ]
+    },
+    {
+      "name": "deliberate hover pauses only the interacted row",
+      "passed": true,
+      "details": {
+        "running": "true",
+        "paused": "false",
+        "scrollY": 880,
+        "rows": [
+          {
+            "x": -58.1363,
+            "play": "paused",
+            "time": 1516.5980000004638,
+            "name": "lovea-wall-travel",
+            "direction": "normal",
+            "duration": "474s",
+            "active": 1
+          },
+          {
+            "x": -17876.8,
+            "play": "running",
+            "time": 1649.898000000464,
+            "name": "lovea-wall-travel",
+            "direction": "reverse",
+            "duration": "468s",
+            "active": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "vertical wheel leaves horizontal animation running",
+      "passed": true,
+      "details": {
+        "before": {
+          "running": "true",
+          "paused": "false",
+          "scrollY": 880,
+          "rows": [
+            {
+              "x": -58.1363,
+              "play": "paused",
+              "time": 1516.5980000004638,
+              "name": "lovea-wall-travel",
+              "direction": "normal",
+              "duration": "474s",
+              "active": 1
+            },
+            {
+              "x": -17876.8,
+              "play": "running",
+              "time": 1649.898000000464,
+              "name": "lovea-wall-travel",
+              "direction": "reverse",
+              "duration": "468s",
+              "active": 0
+            }
+          ]
+        },
+        "after": {
+          "running": "true",
+          "paused": "false",
+          "scrollY": 955,
+          "rows": [
+            {
+              "x": -73.4691,
+              "play": "running",
+              "time": 1916.584000002329,
+              "name": "lovea-wall-travel",
+              "direction": "normal",
+              "duration": "474s",
+              "active": 0
+            },
+            {
+              "x": -17858.2,
+              "play": "running",
+              "time": 2133.250000000464,
+              "name": "lovea-wall-travel",
+              "direction": "reverse",
+              "duration": "468s",
+              "active": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "stationary pointer does not restart chained previews after scrolling",
+      "passed": true,
+      "details": {
+        "running": "true",
+        "paused": "false",
+        "scrollY": 986,
+        "rows": [
+          {
+            "x": -145.662,
+            "play": "running",
+            "time": 3799.870000005056,
+            "name": "lovea-wall-travel",
+            "direction": "normal",
+            "duration": "474s",
+            "active": 0
+          },
+          {
+            "x": -17777.1,
+            "play": "running",
+            "time": 4249.866000000464,
+            "name": "lovea-wall-travel",
+            "direction": "reverse",
+            "duration": "468s",
+            "active": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "scroll and pointer input keep original DOM and animation instances",
+      "passed": true
+    },
+    {
+      "name": "tap activates one card preview on phone",
+      "passed": true,
+      "details": {
+        "running": "true",
+        "paused": "false",
+        "scrollY": 1154,
+        "rows": [
+          {
+            "x": -13.2652,
+            "play": "paused",
+            "time": 399.95599999990094,
+            "name": "lovea-wall-travel",
+            "direction": "normal",
+            "duration": "474s",
+            "gesture": "false",
+            "active": 1
+          },
+          {
+            "x": -15488.8,
+            "play": "running",
+            "time": 999.955999999901,
+            "name": "lovea-wall-travel",
+            "direction": "reverse",
+            "duration": "468s",
+            "active": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "vertical touch swipe scrolls page without activating preview",
+      "passed": true,
+      "details": {
+        "before": 1154,
+        "after": {
+          "running": "true",
+          "paused": "false",
+          "scrollY": 1264,
+          "rows": [
+            {
+              "x": -45.8816,
+              "play": "running",
+              "time": 1383.3639999998409,
+              "name": "lovea-wall-travel",
+              "direction": "normal",
+              "duration": "474s",
+              "gesture": "false",
+              "active": 0
+            },
+            {
+              "x": -15445.7,
+              "play": "running",
+              "time": 2299.971999999901,
+              "name": "lovea-wall-travel",
+              "direction": "reverse",
+              "duration": "468s",
+              "active": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "horizontal touch swipe pans its row without preview",
+      "passed": true,
+      "details": {
+        "before": 0,
+        "after": {
+          "left": 160,
+          "active": 0
+        }
+      }
+    },
+    {
+      "name": "touch cancel releases row interaction",
+      "passed": true
+    },
+    {
+      "name": "reduced motion disables marquee animation without removing both rows",
+      "passed": true,
+      "details": {
+        "running": "true",
+        "paused": "false",
+        "scrollY": 1154,
+        "rows": [
+          {
+            "x": 0,
+            "play": "running",
+            "name": "none",
+            "direction": "normal",
+            "duration": "0s",
+            "gesture": "false",
+            "active": 0
+          },
+          {
+            "x": 0,
+            "play": "running",
+            "name": "none",
+            "direction": "normal",
+            "duration": "0s",
+            "active": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "internal URLs respond successfully",
+      "passed": true,
+      "details": []
+    }
+  ],
+  "viewports": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "h1": 1,
+      "rows": 2,
+      "images": [],
+      "fontStatus": "loaded",
+      "sections": [
+        "lovea-home-ref-hero",
+        "ve-lovea",
+        "bo-suu-tap",
+        "lovea-home-ref-editor",
+        "lovea-features-title",
+        "cach-tao-thiep",
+        "lovea-home-ref-events",
+        "bang-gia-lovea",
+        "lovea-home-ref-stories lovea-home-ref-wrap",
+        "cau-hoi",
+        "lovea-home-ref-final"
+      ],
+      "homeNav": false
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "h1": 1,
+      "rows": 2,
+      "images": [],
+      "fontStatus": "loaded",
+      "sections": [
+        "lovea-home-ref-hero",
+        "ve-lovea",
+        "bo-suu-tap",
+        "lovea-home-ref-editor",
+        "lovea-features-title",
+        "cach-tao-thiep",
+        "lovea-home-ref-events",
+        "bang-gia-lovea",
+        "lovea-home-ref-stories lovea-home-ref-wrap",
+        "cau-hoi",
+        "lovea-home-ref-final"
+      ],
+      "homeNav": false
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "rows": 2,
+      "images": [],
+      "fontStatus": "loaded",
+      "sections": [
+        "lovea-home-ref-hero",
+        "ve-lovea",
+        "bo-suu-tap",
+        "lovea-home-ref-editor",
+        "lovea-features-title",
+        "cach-tao-thiep",
+        "lovea-home-ref-events",
+        "bang-gia-lovea",
+        "lovea-home-ref-stories lovea-home-ref-wrap",
+        "cau-hoi",
+        "lovea-home-ref-final"
+      ],
+      "homeNav": false
+    },
+    {
+      "width": 430,
+      "scrollWidth": 430,
+      "h1": 1,
+      "rows": 2,
+      "images": [],
+      "fontStatus": "loaded",
+      "sections": [
+        "lovea-home-ref-hero",
+        "ve-lovea",
+        "bo-suu-tap",
+        "lovea-home-ref-editor",
+        "lovea-features-title",
+        "cach-tao-thiep",
+        "lovea-home-ref-events",
+        "bang-gia-lovea",
+        "lovea-home-ref-stories lovea-home-ref-wrap",
+        "cau-hoi",
+        "lovea-home-ref-final"
+      ],
+      "homeNav": false
+    },
+    {
+      "width": 768,
+      "scrollWidth": 753,
+      "h1": 1,
+      "rows": 2,
+      "images": [],
+      "fontStatus": "loaded",
+      "sections": [
+        "lovea-home-ref-hero",
+        "ve-lovea",
+        "bo-suu-tap",
+        "lovea-home-ref-editor",
+        "lovea-features-title",
+        "cach-tao-thiep",
+        "lovea-home-ref-events",
+        "bang-gia-lovea",
+        "lovea-home-ref-stories lovea-home-ref-wrap",
+        "cau-hoi",
+        "lovea-home-ref-final"
+      ],
+      "homeNav": false
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1009,
+      "h1": 1,
+      "rows": 2,
+      "images": [],
+      "fontStatus": "loaded",
+      "sections": [
+        "lovea-home-ref-hero",
+        "ve-lovea",
+        "bo-suu-tap",
+        "lovea-home-ref-editor",
+        "lovea-features-title",
+        "cach-tao-thiep",
+        "lovea-home-ref-events",
+        "bang-gia-lovea",
+        "lovea-home-ref-stories lovea-home-ref-wrap",
+        "cau-hoi",
+        "lovea-home-ref-final"
+      ],
+      "homeNav": false
+    },
+    {
+      "width": 1280,
+      "scrollWidth": 1265,
+      "h1": 1,
+      "rows": 2,
+      "images": [],
+      "fontStatus": "loaded",
+      "sections": [
+        "lovea-home-ref-hero",
+        "ve-lovea",
+        "bo-suu-tap",
+        "lovea-home-ref-editor",
+        "lovea-features-title",
+        "cach-tao-thiep",
+        "lovea-home-ref-events",
+        "bang-gia-lovea",
+        "lovea-home-ref-stories lovea-home-ref-wrap",
+        "cau-hoi",
+        "lovea-home-ref-final"
+      ],
+      "homeNav": false
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1425,
+      "h1": 1,
+      "rows": 2,
+      "images": [],
+      "fontStatus": "loaded",
+      "sections": [
+        "lovea-home-ref-hero",
+        "ve-lovea",
+        "bo-suu-tap",
+        "lovea-home-ref-editor",
+        "lovea-features-title",
+        "cach-tao-thiep",
+        "lovea-home-ref-events",
+        "bang-gia-lovea",
+        "lovea-home-ref-stories lovea-home-ref-wrap",
+        "cau-hoi",
+        "lovea-home-ref-final"
+      ],
+      "homeNav": false
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1905,
+      "h1": 1,
+      "rows": 2,
+      "images": [],
+      "fontStatus": "loaded",
+      "sections": [
+        "lovea-home-ref-hero",
+        "ve-lovea",
+        "bo-suu-tap",
+        "lovea-home-ref-editor",
+        "lovea-features-title",
+        "cach-tao-thiep",
+        "lovea-home-ref-events",
+        "bang-gia-lovea",
+        "lovea-home-ref-stories lovea-home-ref-wrap",
+        "cau-hoi",
+        "lovea-home-ref-final"
+      ],
+      "homeNav": false
+    }
+  ],
+  "errors": [],
+  "badImages": [],
+  "badLinks": [],
+  "frozen": {
+    "THIEP_CUOI_ONL/frontend/src/components/common/InteriorHoverPreview.tsx": "b778f9358f047ad17f2dd24a534cd704724e9cdfb8258392f2189636b991f15d",
+    "THIEP_CUOI_ONL/frontend/src/components/common/ShowcaseVisual.tsx": "ad690b17df06079b97ba5a8eab09abbf7ab209ad61c46456f889a486a6223639",
+    "THIEP_CUOI_ONL/frontend/src/components/common/TemplateInteriorPoster.tsx": "ff31399819e7ee98421f9ae6a1908fb57797baf748a24866f466a4f1ea650bbb",
+    "THIEP_CUOI_ONL/frontend/src/components/common/card-preview/CardInteriorRunner.tsx": "964682d0b324596f8b8a69ebb70a234148f01855fdaaaeddda65ed0088a705b7",
+    "THIEP_CUOI_ONL/frontend/src/components/common/card-preview/CardPreviewControls.tsx": "491b5d97eb85256446b194cc876b9f17f6d615e711cefb92732d0ab967641e21",
+    "THIEP_CUOI_ONL/frontend/src/components/common/card-preview/CardStripPreview.tsx": "ad121d286261898806a95df337859eecaf0f8d935f7c903e4c2c895395240386",
+    "THIEP_CUOI_ONL/frontend/src/components/common/card-preview/card-preview.css": "3ab51fb3a9ba430cc4debd87687191ab8f8db2618e87d74b66d3f42e75d78066",
+    "THIEP_CUOI_ONL/frontend/src/components/common/card-preview/cardPreviewAssets.ts": "257b357d03130a5e8f664e6da313edbcd6b495268c7adc0bfb7813a1ea848abf",
+    "THIEP_CUOI_ONL/frontend/src/components/common/card-preview/cardPreviewCoordinator.ts": "143285d64049ca92fc2af4e5dfe47f6ec6b7752c109fca0e24a2ab4b881e7522",
+    "THIEP_CUOI_ONL/frontend/src/components/common/card-preview/interior-strips.json": "6c0a3a41dc5175764bb53aefcbf02e1da8028bc427a6079fe636de8b7c460cb2",
+    "THIEP_CUOI_ONL/frontend/src/components/common/card-preview/useCardPreview.ts": "eade4c05ec143f4364db3504b506c73aa0446bd67a0d361c05289e1d0250dba4",
+    "THIEP_CUOI_ONL/frontend/src/features/invitation/animations/animationEngine.ts": "0478596fa3071e8a25cd925784b7cf6e5ef91b69816a745333d4f839ee20b891",
+    "THIEP_CUOI_ONL/frontend/src/features/invitation/animations/animationKeyframes.ts": "91b73fc713222c86625d50390f4e99b425f0eda03d9286b95db0193ee516a6ca",
+    "THIEP_CUOI_ONL/frontend/src/features/invitation/animations/animationRegistry.ts": "12486ee00a6376b81f630def0273fb48a43510b6b9f8e387e47c846bf00d6594",
+    "THIEP_CUOI_ONL/frontend/src/features/invitation/animations/templateAnimationCatalog.json": "9a0472b0870f87d43e8a7ab2865f83b8801fca88c2b5ea51c85c8d67f41fe2a8",
+    "THIEP_CUOI_ONL/frontend/src/features/invitation/animations/transitionKey.ts": "883b5a040d70b842dd271db92f17d4dbf6d47f32683e775ac49282e7e524ba3d",
+    "THIEP_CUOI_ONL/frontend/src/features/marketing/LoveaCollections.tsx": "baba4d40253f6b1bd246ee7e94cada10ad5114e1156a1114169efd7d52ac60f8",
+    "THIEP_CUOI_ONL/frontend/src/features/marketing/useWallInteraction.ts": "bfe402cfa5a68cf24ac025bcc7b28c9e712ba466825a30dffd2a53d346ba1051",
+    "THIEP_CUOI_ONL/frontend/src/styles/lovea-template-rails.css": "fc16ab7e0a9b4c4c57f2a4f22b04e186521c5cebeea61d72377b7dc6011f4a3e"
+  },
+  "frozenChanges": [],
+  "motionIdle": {
+    "a": {
+      "running": "true",
+      "paused": "false",
+      "scrollY": 880,
+      "rows": [
+        {
+          "x": -14.6939,
+          "play": "running",
+          "time": 383.3200000004637,
+          "name": "lovea-wall-travel",
+          "direction": "normal",
+          "duration": "474s",
+          "active": 0
+        },
+        {
+          "x": -17925.3,
+          "play": "running",
+          "time": 383.3200000004637,
+          "name": "lovea-wall-travel",
+          "direction": "reverse",
+          "duration": "468s",
+          "active": 0
+        }
+      ]
+    },
+    "b": {
+      "running": "true",
+      "paused": "false",
+      "scrollY": 880,
+      "rows": [
+        {
+          "x": -40.2467,
+          "play": "running",
+          "time": 1049.9140000004638,
+          "name": "lovea-wall-travel",
+          "direction": "normal",
+          "duration": "474s",
+          "active": 0
+        },
+        {
+          "x": -17899.8,
+          "play": "running",
+          "time": 1049.9140000004638,
+          "name": "lovea-wall-travel",
+          "direction": "reverse",
+          "duration": "468s",
+          "active": 0
+        }
+      ]
+    }
+  },
+  "frameSample": {
+    "sampleMs": 3000,
+    "frames": 180,
+    "p50": 16.699999999999818,
+    "p95": 16.799999999999272,
+    "max": 33.29999999999927,
+    "gapsOver50": 0,
+    "longTasks": []
+  },
+  "performanceDelta": {
+    "TaskDuration": 1.2047670000000001,
+    "ScriptDuration": 0.02237,
+    "LayoutDuration": 0.002115,
+    "RecalcStyleDuration": 0.065116,
+    "LayoutCount": 3,
+    "RecalcStyleCount": 183
+  },
+  "allPassed": true
+}

@@ -1,0 +1,46 @@
+{
+  "capture": "Native Chrome CDP screencast fallback; Impeccable motion-capture could not reach its page-rest gate. Actual compositor frames, paired viewport/actions. Arrival replays the actual CSS entrance after images/fonts decode, isolating it from navigation/loading.",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "reduced": true,
+  "focus": "lovea-about-story",
+  "activeAnimations": [],
+  "headerAnimations": [],
+  "phases": {
+    "arrival": [
+      {
+        "file": "arrival-000.jpg",
+        "timestamp": 1796369248.651056,
+        "scrollY": 0
+      }
+    ],
+    "anchor": [
+      {
+        "file": "anchor-000.jpg",
+        "timestamp": 1796369250.491527,
+        "scrollY": 0
+      },
+      {
+        "file": "anchor-001.jpg",
+        "timestamp": 1796369250.629482,
+        "scrollY": 0
+      },
+      {
+        "file": "anchor-002.jpg",
+        "timestamp": 1796369250.635961,
+        "scrollY": 466
+      }
+    ],
+    "hover": [
+      {
+        "file": "hover-000.jpg",
+        "timestamp": 1796369253.179663,
+        "scrollY": 737
+      }
+    ]
+  },
+  "limits": "Headless Chrome only; no physical-device FPS, production INP or cross-browser certification.",
+  "supplement": "supplement.json"
+}

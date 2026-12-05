@@ -1,0 +1,819 @@
+{
+  "scope": "Local Chrome DevTools CDP trace; beforeCSS restores exact previous ancestor pause selectors on current page, not a historical full-build benchmark.",
+  "runs": [
+    {
+      "mode": "before-css",
+      "samples": [
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 1
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 1
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 1
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 1
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 1
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 1
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 1
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 1
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 1
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 1
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            },
+            {
+              "play": "paused",
+              "time": 1086.4530000000027
+            }
+          ],
+          "active": 0
+        }
+      ],
+      "traceEvents": 24909,
+      "longTasksOver50ms": 0,
+      "longTaskMaxMs": 0,
+      "droppedFrameEvents": 32,
+      "metricsDelta": {
+        "TaskDuration": 0.76394,
+        "ScriptDuration": 0.024978,
+        "LayoutDuration": 0.004271,
+        "RecalcStyleDuration": 0.078265,
+        "LayoutCount": 5,
+        "RecalcStyleCount": 215
+      }
+    },
+    {
+      "mode": "after",
+      "samples": [
+        {
+          "rows": [
+            {
+              "play": "running",
+              "time": 1509.4860000006242
+            },
+            {
+              "play": "running",
+              "time": 1509.4860000006242
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "running",
+              "time": 1609.518000000624
+            },
+            {
+              "play": "running",
+              "time": 1609.518000000624
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "running",
+              "time": 1724.7820000006238
+            },
+            {
+              "play": "running",
+              "time": 1724.7820000006238
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1834.1820000006237
+            },
+            {
+              "play": "running",
+              "time": 1834.1820000006237
+            }
+          ],
+          "active": 1
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1834.1820000006237
+            },
+            {
+              "play": "running",
+              "time": 1970.786000000624
+            }
+          ],
+          "active": 1
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1834.1820000006237
+            },
+            {
+              "play": "running",
+              "time": 2086.086000000624
+            }
+          ],
+          "active": 1
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1834.1820000006237
+            },
+            {
+              "play": "running",
+              "time": 2189.2860000006235
+            }
+          ],
+          "active": 1
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1834.1820000006237
+            },
+            {
+              "play": "running",
+              "time": 2298.486000000624
+            }
+          ],
+          "active": 1
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1834.1820000006237
+            },
+            {
+              "play": "running",
+              "time": 2407.786000000624
+            }
+          ],
+          "active": 1
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1834.1820000006237
+            },
+            {
+              "play": "running",
+              "time": 2511.086000000624
+            }
+          ],
+          "active": 1
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1834.1820000006237
+            },
+            {
+              "play": "running",
+              "time": 2620.186000000624
+            }
+          ],
+          "active": 1
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1834.1820000006237
+            },
+            {
+              "play": "running",
+              "time": 2735.4860000006242
+            }
+          ],
+          "active": 1
+        },
+        {
+          "rows": [
+            {
+              "play": "paused",
+              "time": 1834.1820000006237
+            },
+            {
+              "play": "running",
+              "time": 2838.6860000006236
+            }
+          ],
+          "active": 1
+        },
+        {
+          "rows": [
+            {
+              "play": "running",
+              "time": 1906.9720000016232
+            },
+            {
+              "play": "running",
+              "time": 2960.050000000624
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "running",
+              "time": 2010.1720000016226
+            },
+            {
+              "play": "running",
+              "time": 3063.2500000006235
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "running",
+              "time": 2119.372000001623
+            },
+            {
+              "play": "running",
+              "time": 3172.4500000006237
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "running",
+              "time": 2228.772000001623
+            },
+            {
+              "play": "running",
+              "time": 3281.850000000624
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "running",
+              "time": 2337.9720000016223
+            },
+            {
+              "play": "running",
+              "time": 3391.050000000623
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "running",
+              "time": 2447.2720000016234
+            },
+            {
+              "play": "running",
+              "time": 3500.3500000006243
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "running",
+              "time": 2556.3720000016233
+            },
+            {
+              "play": "running",
+              "time": 3609.450000000624
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "running",
+              "time": 2659.5720000016227
+            },
+            {
+              "play": "running",
+              "time": 3712.6500000006235
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "running",
+              "time": 2768.772000001622
+            },
+            {
+              "play": "running",
+              "time": 3821.850000000623
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "running",
+              "time": 2878.072000001623
+            },
+            {
+              "play": "running",
+              "time": 3931.150000000624
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "running",
+              "time": 2987.3720000016224
+            },
+            {
+              "play": "running",
+              "time": 4040.4500000006233
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "running",
+              "time": 3096.5720000016236
+            },
+            {
+              "play": "running",
+              "time": 4149.6500000006245
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "running",
+              "time": 3205.872000001623
+            },
+            {
+              "play": "running",
+              "time": 4258.950000000624
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "running",
+              "time": 3315.0720000016227
+            },
+            {
+              "play": "running",
+              "time": 4368.150000000624
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "running",
+              "time": 3424.272000001622
+            },
+            {
+              "play": "running",
+              "time": 4477.350000000623
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "running",
+              "time": 3527.9720000016237
+            },
+            {
+              "play": "running",
+              "time": 4581.050000000625
+            }
+          ],
+          "active": 0
+        },
+        {
+          "rows": [
+            {
+              "play": "running",
+              "time": 3636.872000001622
+            },
+            {
+              "play": "running",
+              "time": 4689.950000000623
+            }
+          ],
+          "active": 0
+        }
+      ],
+      "traceEvents": 41111,
+      "longTasksOver50ms": 0,
+      "longTaskMaxMs": 0,
+      "droppedFrameEvents": 7,
+      "metricsDelta": {
+        "TaskDuration": 0.86763,
+        "ScriptDuration": 0.021706999999999997,
+        "LayoutDuration": 0.0024719999999999994,
+        "RecalcStyleDuration": 0.08698299999999999,
+        "LayoutCount": 4,
+        "RecalcStyleCount": 261
+      }
+    }
+  ]
+}

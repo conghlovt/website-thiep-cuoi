@@ -1,0 +1,2 @@
+﻿from pathlib import Path
+p=Path('specs/070-covered-watermark-audit/assets.py');s=p.read_text();s=s.replace("rows=json.loads((out/'rendered-inventory.json').read_text());unique={}","rows=json.loads((out/'rendered-inventory.json').read_text())+json.loads((out/'body-inventory.json').read_text());unique={}");s=s.replace("str(a['id'])+' '+','.join(a['codes'])","str(a['id'])+' '+','.join(a['codes'])[:40]");p.write_text(s)

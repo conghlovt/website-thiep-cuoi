@@ -1,0 +1,53 @@
+{
+  "fixtureOnly": true,
+  "scope": "Avatar/header fitting only; no real session, user mutation, or provider consent.",
+  "engines": [
+    {
+      "engine": "chrome",
+      "coveredChecks": 58,
+      "passed": 58,
+      "allPassed": true,
+      "method": "57 checks from full suite plus one native-focus targeted recheck after correcting harness focus traversal; initial attempt retained.",
+      "fullReport": "final-chrome-results.json",
+      "targetedRecheck": "focus-recheck-chrome-results.json",
+      "maxCenterDelta": 0,
+      "runtimeExceptions": 0
+    },
+    {
+      "engine": "edge",
+      "coveredChecks": 58,
+      "passed": 58,
+      "allPassed": true,
+      "method": "Full 58-check suite with corrected readiness/focus logic.",
+      "fullReport": "final-edge-results.json",
+      "maxCenterDelta": 0,
+      "runtimeExceptions": 0
+    }
+  ],
+  "viewportWidths": [
+    320,
+    375,
+    390,
+    430,
+    768,
+    1024,
+    1280,
+    1440,
+    1920
+  ],
+  "shortViewports": [
+    "320x568",
+    "844x390"
+  ],
+  "files": [
+    {
+      "path": "THIEP_CUOI_ONL/frontend/src/features/account/AccountMenu.tsx",
+      "sha256": "3a3991de35020cf150fa830aca97a8e1da400e21527c80b8fe89cde5a61a63f8"
+    },
+    {
+      "path": "THIEP_CUOI_ONL/frontend/src/features/account/account-menu.css",
+      "sha256": "4ff7cabee5fda720e00e35bab06c847c6c65131d7116f06463a77f00bcbbc898"
+    }
+  ],
+  "allPassed": true
+}

@@ -1,0 +1,672 @@
+{
+  "schema_version": 1,
+  "repository": {
+    "revision": null,
+    "baseRevision": "5db3adde3ac7259cc5da67177266c5f4be85b80d",
+    "sourceKind": "working-tree",
+    "root": "THIEP_CUOI_ONL/backend",
+    "url": "https://github.com/conghlovt/website-thiep-cuoi.git",
+    "language": "java",
+    "adapter": "java-parser@3.0.1",
+    "adapterRevision": 14,
+    "snapshotId": "0dcd5ba31d08394a1b04586767884ec310d04c257da73b54793c338e9ee349c1"
+  },
+  "grouping": {
+    "depth": 2,
+    "packageBoundaries": true,
+    "groups": [],
+    "java": "packages"
+  },
+  "excluded": {
+    "roles": [
+      "generated",
+      "test"
+    ],
+    "files": 3
+  },
+  "modules": [
+    {
+      "id": "src-main-java-vn-thiepcuoi",
+      "label": "src/main/java/vn/thiepcuoi",
+      "path": "src/main/java/vn/thiepcuoi",
+      "files": 1,
+      "loc": 13,
+      "fanIn": 0,
+      "fanOut": 0,
+      "instability": null,
+      "entry": [
+        "src/main/java/vn/thiepcuoi/WeddingInvitationApplication.java"
+      ]
+    },
+    {
+      "id": "src-main-java-vn-thiepcuoi-auth",
+      "label": "src/main/java/vn/thiepcuoi/auth",
+      "path": "src/main/java/vn/thiepcuoi/auth",
+      "files": 5,
+      "loc": 201,
+      "fanIn": 0,
+      "fanOut": 2,
+      "instability": 1,
+      "entry": [
+        "src/main/java/vn/thiepcuoi/auth/controller/AuthController.java",
+        "src/main/java/vn/thiepcuoi/auth/dto/AuthResponse.java",
+        "src/main/java/vn/thiepcuoi/auth/dto/LoginRequest.java"
+      ]
+    },
+    {
+      "id": "src-main-java-vn-thiepcuoi-common",
+      "label": "src/main/java/vn/thiepcuoi/common",
+      "path": "src/main/java/vn/thiepcuoi/common",
+      "files": 10,
+      "loc": 370,
+      "fanIn": 7,
+      "fanOut": 0,
+      "instability": 0,
+      "entry": [
+        "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java",
+        "src/main/java/vn/thiepcuoi/common/exception/ResourceNotFoundException.java",
+        "src/main/java/vn/thiepcuoi/common/exception/BusinessException.java"
+      ]
+    },
+    {
+      "id": "src-main-java-vn-thiepcuoi-guest",
+      "label": "src/main/java/vn/thiepcuoi/guest",
+      "path": "src/main/java/vn/thiepcuoi/guest",
+      "files": 6,
+      "loc": 327,
+      "fanIn": 0,
+      "fanOut": 2,
+      "instability": 1,
+      "entry": [
+        "src/main/java/vn/thiepcuoi/guest/controller/GuestController.java",
+        "src/main/java/vn/thiepcuoi/guest/dto/CreateGuestRequest.java",
+        "src/main/java/vn/thiepcuoi/guest/dto/GuestResponse.java"
+      ]
+    },
+    {
+      "id": "src-main-java-vn-thiepcuoi-invitation",
+      "label": "src/main/java/vn/thiepcuoi/invitation",
+      "path": "src/main/java/vn/thiepcuoi/invitation",
+      "files": 8,
+      "loc": 989,
+      "fanIn": 3,
+      "fanOut": 2,
+      "instability": 0.4,
+      "entry": [
+        "src/main/java/vn/thiepcuoi/invitation/repository/WeddingInvitationRepository.java",
+        "src/main/java/vn/thiepcuoi/invitation/entity/WeddingInvitationEntity.java",
+        "src/main/java/vn/thiepcuoi/invitation/controller/WeddingInvitationController.java"
+      ]
+    },
+    {
+      "id": "src-main-java-vn-thiepcuoi-media",
+      "label": "src/main/java/vn/thiepcuoi/media",
+      "path": "src/main/java/vn/thiepcuoi/media",
+      "files": 3,
+      "loc": 116,
+      "fanIn": 0,
+      "fanOut": 1,
+      "instability": 1,
+      "entry": [
+        "src/main/java/vn/thiepcuoi/media/controller/MediaController.java",
+        "src/main/java/vn/thiepcuoi/media/dto/UploadResponse.java",
+        "src/main/java/vn/thiepcuoi/media/service/MediaService.java"
+      ]
+    },
+    {
+      "id": "src-main-java-vn-thiepcuoi-order",
+      "label": "src/main/java/vn/thiepcuoi/order",
+      "path": "src/main/java/vn/thiepcuoi/order",
+      "files": 8,
+      "loc": 452,
+      "fanIn": 0,
+      "fanOut": 2,
+      "instability": 1,
+      "entry": [
+        "src/main/java/vn/thiepcuoi/order/controller/OrderController.java",
+        "src/main/java/vn/thiepcuoi/order/controller/PricingPlanController.java",
+        "src/main/java/vn/thiepcuoi/order/dto/CreateOrderRequest.java"
+      ]
+    },
+    {
+      "id": "src-main-java-vn-thiepcuoi-rsvp",
+      "label": "src/main/java/vn/thiepcuoi/rsvp",
+      "path": "src/main/java/vn/thiepcuoi/rsvp",
+      "files": 6,
+      "loc": 379,
+      "fanIn": 0,
+      "fanOut": 2,
+      "instability": 1,
+      "entry": [
+        "src/main/java/vn/thiepcuoi/rsvp/controller/RsvpController.java",
+        "src/main/java/vn/thiepcuoi/rsvp/dto/GuestResponseDto.java",
+        "src/main/java/vn/thiepcuoi/rsvp/dto/SubmitRsvpRequest.java"
+      ]
+    },
+    {
+      "id": "src-main-java-vn-thiepcuoi-template",
+      "label": "src/main/java/vn/thiepcuoi/template",
+      "path": "src/main/java/vn/thiepcuoi/template",
+      "files": 7,
+      "loc": 601,
+      "fanIn": 1,
+      "fanOut": 2,
+      "instability": 0.667,
+      "entry": [
+        "src/main/java/vn/thiepcuoi/template/entity/WeddingTemplateEntity.java",
+        "src/main/java/vn/thiepcuoi/template/repository/WeddingTemplateRepository.java",
+        "src/main/java/vn/thiepcuoi/template/config/TemplateDataInitializer.java"
+      ]
+    },
+    {
+      "id": "src-main-java-vn-thiepcuoi-user",
+      "label": "src/main/java/vn/thiepcuoi/user",
+      "path": "src/main/java/vn/thiepcuoi/user",
+      "files": 3,
+      "loc": 161,
+      "fanIn": 2,
+      "fanOut": 0,
+      "instability": 0,
+      "entry": [
+        "src/main/java/vn/thiepcuoi/user/dto/UserResponse.java",
+        "src/main/java/vn/thiepcuoi/user/entity/UserEntity.java",
+        "src/main/java/vn/thiepcuoi/user/repository/UserRepository.java"
+      ]
+    }
+  ],
+  "fileModules": {
+    "src/main/java/vn/thiepcuoi/WeddingInvitationApplication.java": "src-main-java-vn-thiepcuoi",
+    "src/main/java/vn/thiepcuoi/auth/controller/AuthController.java": "src-main-java-vn-thiepcuoi-auth",
+    "src/main/java/vn/thiepcuoi/auth/dto/AuthResponse.java": "src-main-java-vn-thiepcuoi-auth",
+    "src/main/java/vn/thiepcuoi/auth/dto/LoginRequest.java": "src-main-java-vn-thiepcuoi-auth",
+    "src/main/java/vn/thiepcuoi/auth/dto/RegisterRequest.java": "src-main-java-vn-thiepcuoi-auth",
+    "src/main/java/vn/thiepcuoi/auth/service/AuthService.java": "src-main-java-vn-thiepcuoi-auth",
+    "src/main/java/vn/thiepcuoi/common/config/SecurityConfig.java": "src-main-java-vn-thiepcuoi-common",
+    "src/main/java/vn/thiepcuoi/common/config/WebConfig.java": "src-main-java-vn-thiepcuoi-common",
+    "src/main/java/vn/thiepcuoi/common/exception/BusinessException.java": "src-main-java-vn-thiepcuoi-common",
+    "src/main/java/vn/thiepcuoi/common/exception/BusinessValidationException.java": "src-main-java-vn-thiepcuoi-common",
+    "src/main/java/vn/thiepcuoi/common/exception/GlobalExceptionHandler.java": "src-main-java-vn-thiepcuoi-common",
+    "src/main/java/vn/thiepcuoi/common/exception/ResourceNotFoundException.java": "src-main-java-vn-thiepcuoi-common",
+    "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java": "src-main-java-vn-thiepcuoi-common",
+    "src/main/java/vn/thiepcuoi/common/response/PagedResponse.java": "src-main-java-vn-thiepcuoi-common",
+    "src/main/java/vn/thiepcuoi/common/security/JwtAuthenticationFilter.java": "src-main-java-vn-thiepcuoi-common",
+    "src/main/java/vn/thiepcuoi/common/security/JwtService.java": "src-main-java-vn-thiepcuoi-common",
+    "src/main/java/vn/thiepcuoi/guest/controller/GuestController.java": "src-main-java-vn-thiepcuoi-guest",
+    "src/main/java/vn/thiepcuoi/guest/dto/CreateGuestRequest.java": "src-main-java-vn-thiepcuoi-guest",
+    "src/main/java/vn/thiepcuoi/guest/dto/GuestResponse.java": "src-main-java-vn-thiepcuoi-guest",
+    "src/main/java/vn/thiepcuoi/guest/entity/GuestEntity.java": "src-main-java-vn-thiepcuoi-guest",
+    "src/main/java/vn/thiepcuoi/guest/repository/GuestRepository.java": "src-main-java-vn-thiepcuoi-guest",
+    "src/main/java/vn/thiepcuoi/guest/service/GuestService.java": "src-main-java-vn-thiepcuoi-guest",
+    "src/main/java/vn/thiepcuoi/invitation/controller/WeddingInvitationController.java": "src-main-java-vn-thiepcuoi-invitation",
+    "src/main/java/vn/thiepcuoi/invitation/dto/CreateInvitationRequest.java": "src-main-java-vn-thiepcuoi-invitation",
+    "src/main/java/vn/thiepcuoi/invitation/dto/InvitationResponse.java": "src-main-java-vn-thiepcuoi-invitation",
+    "src/main/java/vn/thiepcuoi/invitation/dto/SaveInvitationRequest.java": "src-main-java-vn-thiepcuoi-invitation",
+    "src/main/java/vn/thiepcuoi/invitation/entity/WeddingInvitationEntity.java": "src-main-java-vn-thiepcuoi-invitation",
+    "src/main/java/vn/thiepcuoi/invitation/mapper/WeddingInvitationMapper.java": "src-main-java-vn-thiepcuoi-invitation",
+    "src/main/java/vn/thiepcuoi/invitation/repository/WeddingInvitationRepository.java": "src-main-java-vn-thiepcuoi-invitation",
+    "src/main/java/vn/thiepcuoi/invitation/service/WeddingInvitationService.java": "src-main-java-vn-thiepcuoi-invitation",
+    "src/main/java/vn/thiepcuoi/media/controller/MediaController.java": "src-main-java-vn-thiepcuoi-media",
+    "src/main/java/vn/thiepcuoi/media/dto/UploadResponse.java": "src-main-java-vn-thiepcuoi-media",
+    "src/main/java/vn/thiepcuoi/media/service/MediaService.java": "src-main-java-vn-thiepcuoi-media",
+    "src/main/java/vn/thiepcuoi/order/controller/OrderController.java": "src-main-java-vn-thiepcuoi-order",
+    "src/main/java/vn/thiepcuoi/order/controller/PricingPlanController.java": "src-main-java-vn-thiepcuoi-order",
+    "src/main/java/vn/thiepcuoi/order/dto/CreateOrderRequest.java": "src-main-java-vn-thiepcuoi-order",
+    "src/main/java/vn/thiepcuoi/order/dto/OrderResponse.java": "src-main-java-vn-thiepcuoi-order",
+    "src/main/java/vn/thiepcuoi/order/dto/PricingPlanResponse.java": "src-main-java-vn-thiepcuoi-order",
+    "src/main/java/vn/thiepcuoi/order/entity/PricingOrderEntity.java": "src-main-java-vn-thiepcuoi-order",
+    "src/main/java/vn/thiepcuoi/order/repository/PricingOrderRepository.java": "src-main-java-vn-thiepcuoi-order",
+    "src/main/java/vn/thiepcuoi/order/service/OrderService.java": "src-main-java-vn-thiepcuoi-order",
+    "src/main/java/vn/thiepcuoi/rsvp/controller/RsvpController.java": "src-main-java-vn-thiepcuoi-rsvp",
+    "src/main/java/vn/thiepcuoi/rsvp/dto/GuestResponseDto.java": "src-main-java-vn-thiepcuoi-rsvp",
+    "src/main/java/vn/thiepcuoi/rsvp/dto/SubmitRsvpRequest.java": "src-main-java-vn-thiepcuoi-rsvp",
+    "src/main/java/vn/thiepcuoi/rsvp/entity/GuestResponseEntity.java": "src-main-java-vn-thiepcuoi-rsvp",
+    "src/main/java/vn/thiepcuoi/rsvp/repository/GuestResponseRepository.java": "src-main-java-vn-thiepcuoi-rsvp",
+    "src/main/java/vn/thiepcuoi/rsvp/service/RsvpService.java": "src-main-java-vn-thiepcuoi-rsvp",
+    "src/main/java/vn/thiepcuoi/template/config/TemplateDataInitializer.java": "src-main-java-vn-thiepcuoi-template",
+    "src/main/java/vn/thiepcuoi/template/controller/WeddingTemplateController.java": "src-main-java-vn-thiepcuoi-template",
+    "src/main/java/vn/thiepcuoi/template/dto/WeddingTemplateResponse.java": "src-main-java-vn-thiepcuoi-template",
+    "src/main/java/vn/thiepcuoi/template/entity/WeddingTemplateEntity.java": "src-main-java-vn-thiepcuoi-template",
+    "src/main/java/vn/thiepcuoi/template/mapper/WeddingTemplateMapper.java": "src-main-java-vn-thiepcuoi-template",
+    "src/main/java/vn/thiepcuoi/template/repository/WeddingTemplateRepository.java": "src-main-java-vn-thiepcuoi-template",
+    "src/main/java/vn/thiepcuoi/template/service/WeddingTemplateService.java": "src-main-java-vn-thiepcuoi-template",
+    "src/main/java/vn/thiepcuoi/user/dto/UserResponse.java": "src-main-java-vn-thiepcuoi-user",
+    "src/main/java/vn/thiepcuoi/user/entity/UserEntity.java": "src-main-java-vn-thiepcuoi-user",
+    "src/main/java/vn/thiepcuoi/user/repository/UserRepository.java": "src-main-java-vn-thiepcuoi-user"
+  },
+  "edges": [
+    {
+      "from": "src-main-java-vn-thiepcuoi-auth",
+      "to": "src-main-java-vn-thiepcuoi-common",
+      "weight": 13,
+      "kinds": {
+        "eager": 0,
+        "static": 13
+      },
+      "evidence": [
+        {
+          "file": "src/main/java/vn/thiepcuoi/auth/controller/AuthController.java",
+          "line": 16,
+          "to": "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/auth/controller/AuthController.java",
+          "line": 32,
+          "to": "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/auth/controller/AuthController.java",
+          "line": 39,
+          "to": "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/auth/controller/AuthController.java",
+          "line": 45,
+          "to": "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/auth/service/AuthService.java",
+          "line": 9,
+          "to": "src/main/java/vn/thiepcuoi/common/exception/BusinessValidationException.java"
+        }
+      ]
+    },
+    {
+      "from": "src-main-java-vn-thiepcuoi-auth",
+      "to": "src-main-java-vn-thiepcuoi-user",
+      "weight": 21,
+      "kinds": {
+        "eager": 0,
+        "static": 21
+      },
+      "evidence": [
+        {
+          "file": "src/main/java/vn/thiepcuoi/auth/controller/AuthController.java",
+          "line": 17,
+          "to": "src/main/java/vn/thiepcuoi/user/dto/UserResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/auth/controller/AuthController.java",
+          "line": 45,
+          "to": "src/main/java/vn/thiepcuoi/user/dto/UserResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/auth/controller/AuthController.java",
+          "line": 50,
+          "to": "src/main/java/vn/thiepcuoi/user/dto/UserResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/auth/dto/AuthResponse.java",
+          "line": 3,
+          "to": "src/main/java/vn/thiepcuoi/user/dto/UserResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/auth/dto/AuthResponse.java",
+          "line": 9,
+          "to": "src/main/java/vn/thiepcuoi/user/dto/UserResponse.java"
+        }
+      ]
+    },
+    {
+      "from": "src-main-java-vn-thiepcuoi-guest",
+      "to": "src-main-java-vn-thiepcuoi-common",
+      "weight": 7,
+      "kinds": {
+        "eager": 0,
+        "static": 7
+      },
+      "evidence": [
+        {
+          "file": "src/main/java/vn/thiepcuoi/guest/controller/GuestController.java",
+          "line": 13,
+          "to": "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/guest/controller/GuestController.java",
+          "line": 32,
+          "to": "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/guest/controller/GuestController.java",
+          "line": 40,
+          "to": "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/guest/controller/GuestController.java",
+          "line": 50,
+          "to": "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/guest/service/GuestService.java",
+          "line": 5,
+          "to": "src/main/java/vn/thiepcuoi/common/exception/ResourceNotFoundException.java"
+        }
+      ]
+    },
+    {
+      "from": "src-main-java-vn-thiepcuoi-guest",
+      "to": "src-main-java-vn-thiepcuoi-invitation",
+      "weight": 3,
+      "kinds": {
+        "eager": 0,
+        "static": 3
+      },
+      "evidence": [
+        {
+          "file": "src/main/java/vn/thiepcuoi/guest/service/GuestService.java",
+          "line": 10,
+          "to": "src/main/java/vn/thiepcuoi/invitation/repository/WeddingInvitationRepository.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/guest/service/GuestService.java",
+          "line": 19,
+          "to": "src/main/java/vn/thiepcuoi/invitation/repository/WeddingInvitationRepository.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/guest/service/GuestService.java",
+          "line": 22,
+          "to": "src/main/java/vn/thiepcuoi/invitation/repository/WeddingInvitationRepository.java"
+        }
+      ]
+    },
+    {
+      "from": "src-main-java-vn-thiepcuoi-invitation",
+      "to": "src-main-java-vn-thiepcuoi-common",
+      "weight": 18,
+      "kinds": {
+        "eager": 0,
+        "static": 18
+      },
+      "evidence": [
+        {
+          "file": "src/main/java/vn/thiepcuoi/invitation/controller/WeddingInvitationController.java",
+          "line": 17,
+          "to": "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/invitation/controller/WeddingInvitationController.java",
+          "line": 37,
+          "to": "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/invitation/controller/WeddingInvitationController.java",
+          "line": 43,
+          "to": "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/invitation/controller/WeddingInvitationController.java",
+          "line": 52,
+          "to": "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/invitation/controller/WeddingInvitationController.java",
+          "line": 62,
+          "to": "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java"
+        }
+      ]
+    },
+    {
+      "from": "src-main-java-vn-thiepcuoi-invitation",
+      "to": "src-main-java-vn-thiepcuoi-template",
+      "weight": 8,
+      "kinds": {
+        "eager": 0,
+        "static": 8
+      },
+      "evidence": [
+        {
+          "file": "src/main/java/vn/thiepcuoi/invitation/service/WeddingInvitationService.java",
+          "line": 13,
+          "to": "src/main/java/vn/thiepcuoi/template/entity/WeddingTemplateEntity.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/invitation/service/WeddingInvitationService.java",
+          "line": 14,
+          "to": "src/main/java/vn/thiepcuoi/template/repository/WeddingTemplateRepository.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/invitation/service/WeddingInvitationService.java",
+          "line": 26,
+          "to": "src/main/java/vn/thiepcuoi/template/repository/WeddingTemplateRepository.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/invitation/service/WeddingInvitationService.java",
+          "line": 31,
+          "to": "src/main/java/vn/thiepcuoi/template/repository/WeddingTemplateRepository.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/invitation/service/WeddingInvitationService.java",
+          "line": 50,
+          "to": "src/main/java/vn/thiepcuoi/template/entity/WeddingTemplateEntity.java"
+        }
+      ]
+    },
+    {
+      "from": "src-main-java-vn-thiepcuoi-media",
+      "to": "src-main-java-vn-thiepcuoi-common",
+      "weight": 7,
+      "kinds": {
+        "eager": 0,
+        "static": 7
+      },
+      "evidence": [
+        {
+          "file": "src/main/java/vn/thiepcuoi/media/controller/MediaController.java",
+          "line": 9,
+          "to": "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/media/controller/MediaController.java",
+          "line": 24,
+          "to": "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/media/service/MediaService.java",
+          "line": 6,
+          "to": "src/main/java/vn/thiepcuoi/common/exception/BusinessException.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/media/service/MediaService.java",
+          "line": 45,
+          "to": "src/main/java/vn/thiepcuoi/common/exception/BusinessException.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/media/service/MediaService.java",
+          "line": 49,
+          "to": "src/main/java/vn/thiepcuoi/common/exception/BusinessException.java"
+        }
+      ]
+    },
+    {
+      "from": "src-main-java-vn-thiepcuoi-order",
+      "to": "src-main-java-vn-thiepcuoi-common",
+      "weight": 12,
+      "kinds": {
+        "eager": 0,
+        "static": 12
+      },
+      "evidence": [
+        {
+          "file": "src/main/java/vn/thiepcuoi/order/controller/OrderController.java",
+          "line": 13,
+          "to": "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/order/controller/OrderController.java",
+          "line": 32,
+          "to": "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/order/controller/OrderController.java",
+          "line": 44,
+          "to": "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/order/controller/OrderController.java",
+          "line": 50,
+          "to": "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/order/controller/OrderController.java",
+          "line": 57,
+          "to": "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java"
+        }
+      ]
+    },
+    {
+      "from": "src-main-java-vn-thiepcuoi-order",
+      "to": "src-main-java-vn-thiepcuoi-invitation",
+      "weight": 4,
+      "kinds": {
+        "eager": 0,
+        "static": 4
+      },
+      "evidence": [
+        {
+          "file": "src/main/java/vn/thiepcuoi/order/service/OrderService.java",
+          "line": 7,
+          "to": "src/main/java/vn/thiepcuoi/invitation/entity/WeddingInvitationEntity.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/order/service/OrderService.java",
+          "line": 8,
+          "to": "src/main/java/vn/thiepcuoi/invitation/repository/WeddingInvitationRepository.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/order/service/OrderService.java",
+          "line": 23,
+          "to": "src/main/java/vn/thiepcuoi/invitation/repository/WeddingInvitationRepository.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/order/service/OrderService.java",
+          "line": 26,
+          "to": "src/main/java/vn/thiepcuoi/invitation/repository/WeddingInvitationRepository.java"
+        }
+      ]
+    },
+    {
+      "from": "src-main-java-vn-thiepcuoi-rsvp",
+      "to": "src-main-java-vn-thiepcuoi-common",
+      "weight": 7,
+      "kinds": {
+        "eager": 0,
+        "static": 7
+      },
+      "evidence": [
+        {
+          "file": "src/main/java/vn/thiepcuoi/rsvp/controller/RsvpController.java",
+          "line": 12,
+          "to": "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/rsvp/controller/RsvpController.java",
+          "line": 31,
+          "to": "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/rsvp/controller/RsvpController.java",
+          "line": 38,
+          "to": "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/rsvp/controller/RsvpController.java",
+          "line": 61,
+          "to": "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/rsvp/controller/RsvpController.java",
+          "line": 67,
+          "to": "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java"
+        }
+      ]
+    },
+    {
+      "from": "src-main-java-vn-thiepcuoi-rsvp",
+      "to": "src-main-java-vn-thiepcuoi-invitation",
+      "weight": 3,
+      "kinds": {
+        "eager": 0,
+        "static": 3
+      },
+      "evidence": [
+        {
+          "file": "src/main/java/vn/thiepcuoi/rsvp/service/RsvpService.java",
+          "line": 6,
+          "to": "src/main/java/vn/thiepcuoi/invitation/repository/WeddingInvitationRepository.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/rsvp/service/RsvpService.java",
+          "line": 19,
+          "to": "src/main/java/vn/thiepcuoi/invitation/repository/WeddingInvitationRepository.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/rsvp/service/RsvpService.java",
+          "line": 23,
+          "to": "src/main/java/vn/thiepcuoi/invitation/repository/WeddingInvitationRepository.java"
+        }
+      ]
+    },
+    {
+      "from": "src-main-java-vn-thiepcuoi-template",
+      "to": "src-main-java-vn-thiepcuoi-common",
+      "weight": 11,
+      "kinds": {
+        "eager": 0,
+        "static": 11
+      },
+      "evidence": [
+        {
+          "file": "src/main/java/vn/thiepcuoi/template/controller/WeddingTemplateController.java",
+          "line": 9,
+          "to": "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/template/controller/WeddingTemplateController.java",
+          "line": 10,
+          "to": "src/main/java/vn/thiepcuoi/common/response/PagedResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/template/controller/WeddingTemplateController.java",
+          "line": 25,
+          "to": "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/template/controller/WeddingTemplateController.java",
+          "line": 25,
+          "to": "src/main/java/vn/thiepcuoi/common/response/PagedResponse.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/template/controller/WeddingTemplateController.java",
+          "line": 35,
+          "to": "src/main/java/vn/thiepcuoi/common/response/PagedResponse.java"
+        }
+      ]
+    },
+    {
+      "from": "src-main-java-vn-thiepcuoi-template",
+      "to": "src-main-java-vn-thiepcuoi-user",
+      "weight": 2,
+      "kinds": {
+        "eager": 0,
+        "static": 2
+      },
+      "evidence": [
+        {
+          "file": "src/main/java/vn/thiepcuoi/template/config/TemplateDataInitializer.java",
+          "line": 13,
+          "to": "src/main/java/vn/thiepcuoi/user/entity/UserEntity.java"
+        },
+        {
+          "file": "src/main/java/vn/thiepcuoi/template/config/TemplateDataInitializer.java",
+          "line": 14,
+          "to": "src/main/java/vn/thiepcuoi/user/repository/UserRepository.java"
+        }
+      ]
+    }
+  ],
+  "unresolved": {
+    "external": 332,
+    "outside": 0,
+    "unknown": 24,
+    "opaque": 0
+  }
+}

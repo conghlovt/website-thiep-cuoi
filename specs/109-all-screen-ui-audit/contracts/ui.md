@@ -1,0 +1,3 @@
+# UI contract109
+
+ModalSurface: children/name/onDismiss/open/className; native dialog, trả focus về card mở, khóa cuộn có nesting, Escape trong iframe cùng nguồn, không đóng vì click nội dung. useMediaQuery: matchMedia subscription không polling/frame loop. PublicRouteState: heading/detail/actions/metadata phù hợp, recovery links không điều hướng sang mẫu ngẫu nhiên. Feed panel/toolbar chỉ thay shell; refs/src/key và handler mở thiệp giữ nguyên. Clipboard có success/error, URL luôn chọn được khi copy denied. Public viewer dùng source/templateCode snapshot đã xuất bản hoặc mapping UUID theo metadata chính xác; thay slug phải chờ dữ liệu của slug hiện tại.

@@ -1,0 +1,137 @@
+{
+  "normal": [
+    {
+      "label": "01-moving",
+      "tracks": [
+        {
+          "x": -8.30564,
+          "state": "running",
+          "name": "lovea-wall-travel"
+        },
+        {
+          "x": -17931.7,
+          "state": "running",
+          "name": "lovea-wall-travel"
+        }
+      ],
+      "scroll": null
+    },
+    {
+      "label": "02-moving",
+      "tracks": [
+        {
+          "x": -44.7223,
+          "state": "running",
+          "name": "lovea-wall-travel"
+        },
+        {
+          "x": -17895.3,
+          "state": "running",
+          "name": "lovea-wall-travel"
+        }
+      ],
+      "scroll": null
+    },
+    {
+      "label": "03-hover-ready",
+      "tracks": [
+        {
+          "x": -58.7773,
+          "state": "paused",
+          "name": "lovea-wall-travel"
+        },
+        {
+          "x": -17881.2,
+          "state": "paused",
+          "name": "lovea-wall-travel"
+        }
+      ],
+      "scroll": 264
+    },
+    {
+      "label": "04-hover-middle",
+      "tracks": [
+        {
+          "x": -58.7773,
+          "state": "paused",
+          "name": "lovea-wall-travel"
+        },
+        {
+          "x": -17881.2,
+          "state": "paused",
+          "name": "lovea-wall-travel"
+        }
+      ],
+      "scroll": 315
+    },
+    {
+      "label": "05-hover-later",
+      "tracks": [
+        {
+          "x": -58.7773,
+          "state": "paused",
+          "name": "lovea-wall-travel"
+        },
+        {
+          "x": -17881.2,
+          "state": "paused",
+          "name": "lovea-wall-travel"
+        }
+      ],
+      "scroll": 365
+    }
+  ],
+  "reduced": [
+    {
+      "label": "01-static",
+      "tracks": [
+        {
+          "x": 0,
+          "state": "running",
+          "name": "none"
+        },
+        {
+          "x": 0,
+          "state": "running",
+          "name": "none"
+        }
+      ],
+      "scroll": null
+    },
+    {
+      "label": "02-hover",
+      "tracks": [
+        {
+          "x": 0,
+          "state": "running",
+          "name": "none"
+        },
+        {
+          "x": 0,
+          "state": "running",
+          "name": "none"
+        }
+      ],
+      "scroll": null
+    },
+    {
+      "label": "03-later",
+      "tracks": [
+        {
+          "x": 0,
+          "state": "running",
+          "name": "none"
+        },
+        {
+          "x": 0,
+          "state": "running",
+          "name": "none"
+        }
+      ],
+      "scroll": null
+    }
+  ],
+  "limitations": [
+    "Native motion-capture refused both captures: Page did not reach rest before the interaction. CDP frames and DOM measurements substitute; no frame-time/FPS or physical-device claim."
+  ]
+}

@@ -1,0 +1,3 @@
+# Plan
+React/TS/Vite existingarchitecture, nodependencies/schema/backendchange. Constitution:AA/nativekeyboard,44pxtouch,sourcebasedmetadata,isolatededitor/invitations/admin. Sourcecause:firstglobalhover/activepreview/focusCSS pausesbothtracks;mouseenter grantslease instantly. NoGSAP.
+Tasks:baseline,perrowinteractioncontroller+Homepreviewoptin,catalogcompactsidebar,sharedpublictokens/compactmenu,responsive/browser/trace,review/docs/build/Graphify. Stateupdatesonlyinteraction/lifecycle, notpositionframes. Scrollaffectsprevieweligibilityonly. Publicpalette followslatestuserauthorizationover093exactrouteconstraint.

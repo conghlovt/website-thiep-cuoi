@@ -37,7 +37,7 @@ async function main(){
  await pause(1300);
  // Pause automatic scrolling while inspecting a fixed section.
  await ev(`document.querySelector('iframe').dispatchEvent(new WheelEvent('wheel',{bubbles:true,deltaY:1}));true`);
- const source=JSON.parse(fs.readFileSync(path.join(__dirname,`../../THIEP_CUOI_ONL/frontend/public/legacy/cinelove/config/thiep-cuoi-${n}.json`),'utf8'));
+ const source=JSON.parse(fs.readFileSync(path.join(__dirname,`../../THIEP_CUOI_ONL/fe/web/public/legacy/cinelove/config/thiep-cuoi-${n}.json`),'utf8'));
  const geometry=await ev(`(()=>{const root=fd.querySelector('[data-autoscroll-root]')||fd.scrollingElement;window.sr=root;return {closed:${JSON.stringify(closed)},cover:fd.documentElement.dataset.clCoverOpen,root:{height:root.scrollHeight,width:root.clientWidth},nodes:[...fd.querySelectorAll('[data-node-id]')].filter(x=>!x.parentElement?.closest('[data-node-id]')).map(x=>({id:x.dataset.nodeId,top:x.style.top,left:x.style.left,width:x.style.width,height:x.style.height,text:x.textContent.slice(0,180),html:x.querySelector('.calendar,.countdown')?.outerHTML}))}})()`);
  results.push({n,width,...geometry,sourceCanvas:source.canvas});
  for(const y of sections[n]){

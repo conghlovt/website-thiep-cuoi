@@ -1,0 +1,148 @@
+{
+  "fixtureOnly": true,
+  "checks": [
+    {
+      "name": "new local draft starts at server acknowledgement zero",
+      "passed": true
+    },
+    {
+      "name": "legacy unlinked fake acknowledgement is read as zero without changing content",
+      "passed": true
+    },
+    {
+      "name": "cloned invitation is an unlinked unacknowledged draft",
+      "passed": true
+    },
+    {
+      "name": "successful update acknowledges only requested revision and persists ID",
+      "passed": true
+    },
+    {
+      "name": "HTTP 401 keeps draft and previous acknowledgement",
+      "passed": true
+    },
+    {
+      "name": "HTTP 503 keeps draft and previous acknowledgement",
+      "passed": true
+    },
+    {
+      "name": "offline skips API and saves only on device",
+      "passed": true
+    },
+    {
+      "name": "missing session cannot claim server success or send private writes",
+      "passed": true
+    },
+    {
+      "name": "network rejection cannot become success while navigator is online",
+      "passed": true
+    },
+    {
+      "name": "malformed acknowledgement {} rejected",
+      "passed": true
+    },
+    {
+      "name": "malformed acknowledgement {\"id\":\"not-an-id\"} rejected",
+      "passed": true
+    },
+    {
+      "name": "malformed acknowledgement {\"id\":\"00000000-0000-0000-0000-000000000000\"} rejected",
+      "passed": true
+    },
+    {
+      "name": "update response from a different invitation is not acknowledged",
+      "passed": true
+    },
+    {
+      "name": "new cloud invitation POST is followed by PUT of editorData",
+      "passed": true
+    },
+    {
+      "name": "partial create failure keeps ID but does not advance ack and retry avoids duplicate POST",
+      "passed": true
+    },
+    {
+      "name": "quota failure is explicit and does not replace existing primary draft",
+      "passed": true
+    },
+    {
+      "name": "silent storage write rejection is verified rather than reported saved",
+      "passed": true
+    },
+    {
+      "name": "failed initial draft persistence does not have a saved timestamp",
+      "passed": true
+    },
+    {
+      "name": "corrupt local store is preserved when checked upsert cannot read it",
+      "passed": true
+    },
+    {
+      "name": "server acknowledgement remains real when device metadata write fails",
+      "passed": true
+    },
+    {
+      "name": "newer local edits survive a pending older save and snapshot values are immutable",
+      "passed": true
+    },
+    {
+      "name": "account change during request never attaches its acknowledgement",
+      "passed": true
+    },
+    {
+      "name": "concurrent saves serialize identity creation and preserve newest draft",
+      "passed": true
+    },
+    {
+      "name": "published autosave preserves frozen public data and does not acknowledge newer draft revision",
+      "passed": true
+    },
+    {
+      "name": "failed publication leaves earlier published snapshot intact",
+      "passed": true
+    },
+    {
+      "name": "successful publication waits for full server PUT before freezing its snapshot",
+      "passed": true
+    },
+    {
+      "name": "newer edits during publication stay draft content while published snapshot freezes requested revision",
+      "passed": true
+    },
+    {
+      "name": "autosave queued during publish cannot overwrite new public snapshot with an old draft",
+      "passed": true
+    },
+    {
+      "name": "changing a private template after publication does not change public template identity",
+      "passed": true
+    },
+    {
+      "name": "explicitly unpublished server response cannot confirm publication",
+      "passed": true
+    },
+    {
+      "name": "successful server publication exposes a local persistence error when quota blocks local commit",
+      "passed": true
+    },
+    {
+      "name": "exact public template metadata maps local source identity to UUID across pages",
+      "passed": true
+    },
+    {
+      "name": "unknown template metadata never falls back to another wedding",
+      "passed": true
+    },
+    {
+      "name": "ambiguous exact metadata is rejected without private writes",
+      "passed": true
+    },
+    {
+      "name": "wrong source provider cannot satisfy a matching template code",
+      "passed": true
+    }
+  ],
+  "allPassed": true,
+  "count": 35,
+  "network": "All fetch requests intercepted in memory; no real API/database writes."
+}

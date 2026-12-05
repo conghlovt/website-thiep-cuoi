@@ -1,4 +1,4 @@
-$assetRoot = (Resolve-Path 'THIEP_CUOI_ONL/frontend/public/images/covers/cleaned/batch084').Path
+$assetRoot = (Resolve-Path 'THIEP_CUOI_ONL/fe/web/public/images/covers/cleaned/batch084').Path
 $supportRoot = New-Item -ItemType Directory -Force -Path 'specs/084-watermark-repair/support-assets'
 $activeNames = (Get-Content 'specs/084-watermark-repair/replacements.json' -Raw | ConvertFrom-Json).PSObject.Properties.Value | ForEach-Object { Split-Path $_ -Leaf }
 Get-ChildItem -LiteralPath $assetRoot -File | Where-Object { $_.Name -notin $activeNames } | ForEach-Object {

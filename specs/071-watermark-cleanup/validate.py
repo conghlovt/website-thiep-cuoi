@@ -1,5 +1,5 @@
 ﻿import pathlib,json
-out=pathlib.Path('specs/071-watermark-cleanup');b=pathlib.Path('THIEP_CUOI_ONL/frontend/src/features/invitation');changes=[]
+out=pathlib.Path('specs/071-watermark-cleanup');b=pathlib.Path('THIEP_CUOI_ONL/fe/web/src/features/invitation');changes=[]
 def diff(a,b,p=''):
  if isinstance(a,dict) and isinstance(b,dict):
   for k in set(a)|set(b):diff(a.get(k),b.get(k),p+'/'+k)

@@ -1,0 +1,56 @@
+[
+  {
+    "route": "/mau-thiep",
+    "width": 1440,
+    "innerWidth": 1440,
+    "overflow": false,
+    "posters": 12,
+    "failed": 0,
+    "height": 2745
+  },
+  {
+    "route": "/mau-thiep/cinelove",
+    "width": 1440,
+    "innerWidth": 1440,
+    "overflow": false,
+    "posters": 24,
+    "failed": 0,
+    "height": 2750
+  },
+  {
+    "route": "/mau-thiep",
+    "width": 390,
+    "innerWidth": 390,
+    "overflow": false,
+    "posters": 12,
+    "failed": 0,
+    "height": 4982
+  },
+  {
+    "route": "/mau-thiep/cinelove",
+    "width": 390,
+    "innerWidth": 390,
+    "overflow": false,
+    "posters": 24,
+    "failed": 0,
+    "height": 5700
+  },
+  {
+    "route": "/mau-thiep",
+    "width": 320,
+    "innerWidth": 320,
+    "overflow": false,
+    "posters": 12,
+    "failed": 0,
+    "height": 4942
+  },
+  {
+    "route": "/mau-thiep/cinelove",
+    "width": 320,
+    "innerWidth": 367,
+    "overflow": false,
+    "posters": 24,
+    "failed": 0,
+    "height": 5107
+  }
+]

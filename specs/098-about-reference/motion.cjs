@@ -1,0 +1,16 @@
+const fs=require('node:fs');const path=require('node:path');const{connect}=require('./browser.cjs');
+(async()=>{const b=await connect();try{await b.viewport(1440,1000,false);await b.send('Emulation.setTouchEmulationEnabled',{enabled:false});
+for(const reduced of[false,true]){const name=reduced?'reduced':'normal';const dir=path.join(__dirname,'motion',name);fs.mkdirSync(dir,{recursive:true});
+await b.send('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:reduced?'reduce':'no-preference'}]});await b.navigate('/ve-lovea','!!document.querySelector(".lovea-about-page")');await b.run('Promise.all([...document.images].map(i=>i.decode().catch(()=>{})))');await b.wait(1400);
+const frames=[];const capture=async(label)=>{const shot=await b.send('Page.captureScreenshot',{format:'png'});fs.writeFileSync(path.join(dir,label+'.png'),Buffer.from(shot.data,'base64'));frames.push({label,time:await b.run('performance.now()'),scrollY:await b.run('scrollY')})};
+await capture('before');await b.run(`window.__motionFrames=[];window.__collectFrames=true;let lastTime=0;function collectFrame(t){if(lastTime)window.__motionFrames.push(t-lastTime);lastTime=t;if(window.__collectFrames)requestAnimationFrame(collectFrame)}requestAnimationFrame(collectFrame);true`);
+await b.run('document.querySelector(".about-hero button").click()');
+for(let i=0;i<10;i++){await b.wait(70);await capture('anchor-'+String(i).padStart(2,'0'))}await b.wait(500);await capture('settled');
+await b.run('window.__collectFrames=false');
+const data=await b.run(`({reduced:matchMedia('(prefers-reduced-motion:reduce)').matches,focus:document.activeElement.id,frameTimes:window.__motionFrames,activeAnimations:document.querySelector('.lovea-about-page').getAnimations({subtree:true}).filter(a=>a.playState==='running').map(a=>a.animationName),depth:document.querySelector('[data-about-depth]').style.cssText})`);
+// Actual pointer feedback and return, with a fixed article hit box.
+await b.run('document.querySelector(".about-audience-card").scrollIntoView({block:"center",behavior:"instant"})');await b.wait(900);
+const bounds=await b.run('(()=>{const r=document.querySelector(".about-audience-card").getBoundingClientRect();return{x:r.x+30,y:r.y+30,w:r.width,h:r.height}})()');await capture('hover-before');await b.send('Input.dispatchMouseEvent',{type:'mouseMoved',x:bounds.x,y:bounds.y});await b.wait(120);await capture('hover-middle');await b.wait(450);await capture('hover-settled');await b.leave();await b.wait(500);await capture('hover-exit');
+const after=await b.run('(()=>{const r=document.querySelector(".about-audience-card").getBoundingClientRect();return{w:r.width,h:r.height,transform:getComputedStyle(document.querySelector(".about-audience-surface")).transform}})()');
+fs.writeFileSync(path.join(dir,'report.json'),JSON.stringify({capture:'Native Chrome CDP fallback; official motion-capture failed its page-rest gate on existing scroll-timeline header.',viewport:{width:1440,height:1000},frames,...data,hover:{before:bounds,after},limits:'Headless frame samples include screenshot overhead; not physical-device FPS/INP certification.'},null,2));
+}console.log('motion captures complete');}finally{await b.close()}})().catch(e=>{console.error(e);process.exitCode=1});

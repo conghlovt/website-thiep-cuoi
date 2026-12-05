@@ -1,0 +1,64 @@
+{
+  "checks": [
+    "Six direct routes, Lovea metadata, four nav destinations/no Home item, active page, no desktop overflow",
+    "Logo Enter returns to preserved homepage gallery",
+    "Catalog real count, twelve cards, page2 changes results and survives reload",
+    "Catalog search, zero-state/reset and CL122 actual preview",
+    "Color filter uses actual option and all displayed results match",
+    "Three actual plan prices, comparison, reconciled catalog copy, featured CTA contrast and FAQ Space",
+    "Support search zero/reset and selected real guide route",
+    "Mobile touch standalone navigation closes menu; Escape restores focus",
+    "Pricing mobile viewport/header remain320/390 wide; working email form precedes unavailable providers",
+    "Auth contract simulation: invalid email blocks request; 401 error retry state; password reveal; no token on failure; social disabled",
+    "Auth contract simulation: login success token, My invitations destination, header session and logout",
+    "Auth contract simulation: register agreement required, duplicate email feedback, retry success and exact register fields"
+  ],
+  "errors": [],
+  "auth": "Synthetic intercepted API contracts; not live account creation or OAuth",
+  "requestShapes": [
+    {
+      "url": "http://127.0.0.1:5173/api/v1/auth/login",
+      "method": "POST",
+      "fields": [
+        "email",
+        "password"
+      ]
+    },
+    {
+      "url": "http://127.0.0.1:5173/api/v1/auth/login",
+      "method": "POST",
+      "fields": [
+        "email",
+        "password"
+      ]
+    },
+    {
+      "url": "http://127.0.0.1:5173/api/v1/auth/me",
+      "method": "GET",
+      "fields": []
+    },
+    {
+      "url": "http://127.0.0.1:5173/api/v1/auth/register",
+      "method": "POST",
+      "fields": [
+        "email",
+        "password",
+        "fullName"
+      ]
+    },
+    {
+      "url": "http://127.0.0.1:5173/api/v1/auth/register",
+      "method": "POST",
+      "fields": [
+        "email",
+        "password",
+        "fullName"
+      ]
+    },
+    {
+      "url": "http://127.0.0.1:5173/api/v1/auth/me",
+      "method": "GET",
+      "fields": []
+    }
+  ]
+}

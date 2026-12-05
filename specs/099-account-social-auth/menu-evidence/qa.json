@@ -1,0 +1,415 @@
+{
+  "results": [
+    {
+      "w": 320,
+      "route": "/dang-nhap",
+      "header": {
+        "class": "lovea-header lovea-account-header",
+        "h": 65,
+        "alternate": {
+          "text": "Đăng ký",
+          "href": "/dang-ky",
+          "x": 170.28125,
+          "y": 10,
+          "w": 81.71875,
+          "h": 44
+        },
+        "menu": {
+          "x": 260,
+          "y": 10,
+          "w": 44,
+          "h": 44
+        },
+        "genericCreate": "none",
+        "scrollWidth": 320,
+        "viewport": 320
+      },
+      "menu": {
+        "x": 40,
+        "y": 72,
+        "w": 264,
+        "h": 256,
+        "links": [
+          {
+            "href": "/ve-lovea",
+            "current": null,
+            "h": 44
+          },
+          {
+            "href": "/mau-thiep",
+            "current": null,
+            "h": 44
+          },
+          {
+            "href": "/bang-gia",
+            "current": null,
+            "h": 44
+          },
+          {
+            "href": "/ho-tro",
+            "current": null,
+            "h": 44
+          },
+          {
+            "href": "/dang-nhap",
+            "current": "page",
+            "h": 44
+          },
+          {
+            "href": "/dang-ky",
+            "current": null,
+            "h": 44
+          }
+        ]
+      },
+      "escape": true,
+      "outside": true,
+      "focusOutside": true,
+      "routeClosed": true
+    },
+    {
+      "w": 320,
+      "route": "/dang-ky",
+      "header": {
+        "class": "lovea-header lovea-account-header",
+        "h": 65,
+        "alternate": {
+          "text": "Đăng nhập",
+          "href": "/dang-nhap",
+          "x": 153.90625,
+          "y": 10,
+          "w": 98.09375,
+          "h": 44
+        },
+        "menu": {
+          "x": 260,
+          "y": 10,
+          "w": 44,
+          "h": 44
+        },
+        "genericCreate": "none",
+        "scrollWidth": 320,
+        "viewport": 320
+      },
+      "menu": {
+        "x": 40,
+        "y": 72,
+        "w": 264,
+        "h": 256,
+        "links": [
+          {
+            "href": "/ve-lovea",
+            "current": null,
+            "h": 44
+          },
+          {
+            "href": "/mau-thiep",
+            "current": null,
+            "h": 44
+          },
+          {
+            "href": "/bang-gia",
+            "current": null,
+            "h": 44
+          },
+          {
+            "href": "/ho-tro",
+            "current": null,
+            "h": 44
+          },
+          {
+            "href": "/dang-nhap",
+            "current": null,
+            "h": 44
+          },
+          {
+            "href": "/dang-ky",
+            "current": "page",
+            "h": 44
+          }
+        ]
+      },
+      "escape": true,
+      "outside": true,
+      "focusOutside": true,
+      "routeClosed": true
+    },
+    {
+      "w": 390,
+      "route": "/dang-nhap",
+      "header": {
+        "class": "lovea-header lovea-account-header",
+        "h": 65,
+        "alternate": {
+          "text": "Đăng ký",
+          "href": "/dang-ky",
+          "x": 240.28125,
+          "y": 10,
+          "w": 81.71875,
+          "h": 44
+        },
+        "menu": {
+          "x": 330,
+          "y": 10,
+          "w": 44,
+          "h": 44
+        },
+        "genericCreate": "none",
+        "scrollWidth": 390,
+        "viewport": 390
+      },
+      "menu": {
+        "x": 110,
+        "y": 72,
+        "w": 264,
+        "h": 256,
+        "links": [
+          {
+            "href": "/ve-lovea",
+            "current": null,
+            "h": 44
+          },
+          {
+            "href": "/mau-thiep",
+            "current": null,
+            "h": 44
+          },
+          {
+            "href": "/bang-gia",
+            "current": null,
+            "h": 44
+          },
+          {
+            "href": "/ho-tro",
+            "current": null,
+            "h": 44
+          },
+          {
+            "href": "/dang-nhap",
+            "current": "page",
+            "h": 44
+          },
+          {
+            "href": "/dang-ky",
+            "current": null,
+            "h": 44
+          }
+        ]
+      },
+      "escape": true,
+      "outside": true,
+      "focusOutside": true,
+      "routeClosed": true
+    },
+    {
+      "w": 390,
+      "route": "/dang-ky",
+      "header": {
+        "class": "lovea-header lovea-account-header",
+        "h": 65,
+        "alternate": {
+          "text": "Đăng nhập",
+          "href": "/dang-nhap",
+          "x": 223.90625,
+          "y": 10,
+          "w": 98.09375,
+          "h": 44
+        },
+        "menu": {
+          "x": 330,
+          "y": 10,
+          "w": 44,
+          "h": 44
+        },
+        "genericCreate": "none",
+        "scrollWidth": 390,
+        "viewport": 390
+      },
+      "menu": {
+        "x": 110,
+        "y": 72,
+        "w": 264,
+        "h": 256,
+        "links": [
+          {
+            "href": "/ve-lovea",
+            "current": null,
+            "h": 44
+          },
+          {
+            "href": "/mau-thiep",
+            "current": null,
+            "h": 44
+          },
+          {
+            "href": "/bang-gia",
+            "current": null,
+            "h": 44
+          },
+          {
+            "href": "/ho-tro",
+            "current": null,
+            "h": 44
+          },
+          {
+            "href": "/dang-nhap",
+            "current": null,
+            "h": 44
+          },
+          {
+            "href": "/dang-ky",
+            "current": "page",
+            "h": 44
+          }
+        ]
+      },
+      "escape": true,
+      "outside": true,
+      "focusOutside": true,
+      "routeClosed": true
+    },
+    {
+      "w": 820,
+      "route": "/dang-nhap",
+      "header": {
+        "class": "lovea-header lovea-account-header",
+        "h": 65,
+        "alternate": {
+          "text": "Đăng ký",
+          "href": "/dang-ky",
+          "x": 670.28125,
+          "y": 10,
+          "w": 81.71875,
+          "h": 44
+        },
+        "menu": {
+          "x": 760,
+          "y": 10,
+          "w": 44,
+          "h": 44
+        },
+        "genericCreate": "none",
+        "scrollWidth": 820,
+        "viewport": 820
+      },
+      "menu": {
+        "x": 540,
+        "y": 72,
+        "w": 264,
+        "h": 256,
+        "links": [
+          {
+            "href": "/ve-lovea",
+            "current": null,
+            "h": 44
+          },
+          {
+            "href": "/mau-thiep",
+            "current": null,
+            "h": 44
+          },
+          {
+            "href": "/bang-gia",
+            "current": null,
+            "h": 44
+          },
+          {
+            "href": "/ho-tro",
+            "current": null,
+            "h": 44
+          },
+          {
+            "href": "/dang-nhap",
+            "current": "page",
+            "h": 44
+          },
+          {
+            "href": "/dang-ky",
+            "current": null,
+            "h": 44
+          }
+        ]
+      },
+      "escape": true,
+      "outside": true,
+      "focusOutside": true,
+      "routeClosed": true
+    },
+    {
+      "w": 820,
+      "route": "/dang-ky",
+      "header": {
+        "class": "lovea-header lovea-account-header",
+        "h": 65,
+        "alternate": {
+          "text": "Đăng nhập",
+          "href": "/dang-nhap",
+          "x": 653.90625,
+          "y": 10,
+          "w": 98.09375,
+          "h": 44
+        },
+        "menu": {
+          "x": 760,
+          "y": 10,
+          "w": 44,
+          "h": 44
+        },
+        "genericCreate": "none",
+        "scrollWidth": 820,
+        "viewport": 820
+      },
+      "menu": {
+        "x": 540,
+        "y": 72,
+        "w": 264,
+        "h": 256,
+        "links": [
+          {
+            "href": "/ve-lovea",
+            "current": null,
+            "h": 44
+          },
+          {
+            "href": "/mau-thiep",
+            "current": null,
+            "h": 44
+          },
+          {
+            "href": "/bang-gia",
+            "current": null,
+            "h": 44
+          },
+          {
+            "href": "/ho-tro",
+            "current": null,
+            "h": 44
+          },
+          {
+            "href": "/dang-nhap",
+            "current": null,
+            "h": 44
+          },
+          {
+            "href": "/dang-ky",
+            "current": "page",
+            "h": 44
+          }
+        ]
+      },
+      "escape": true,
+      "outside": true,
+      "focusOutside": true,
+      "routeClosed": true
+    },
+    {
+      "route": "/ve-lovea",
+      "isolated": true
+    },
+    {
+      "route": "/mau-thiep",
+      "isolated": true
+    }
+  ],
+  "exceptions": []
+}

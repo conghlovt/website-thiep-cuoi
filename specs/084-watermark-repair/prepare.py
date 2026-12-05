@@ -1,6 +1,6 @@
 import pathlib,json,hashlib,xml.etree.ElementTree as ET,base64,io
 from PIL import Image
-pub=pathlib.Path('THIEP_CUOI_ONL/frontend/public');out=pathlib.Path('specs/084-watermark-repair');findings=json.loads(pathlib.Path('specs/083-full-watermark-audit/findings.json').read_text(encoding='utf8'));registry=json.loads(pathlib.Path('THIEP_CUOI_ONL/frontend/src/features/invitation/cleanedTemplateAssets.json').read_text(encoding='utf8'));groups={}
+pub=pathlib.Path('THIEP_CUOI_ONL/fe/web/public');out=pathlib.Path('specs/084-watermark-repair');findings=json.loads(pathlib.Path('specs/083-full-watermark-audit/findings.json').read_text(encoding='utf8'));registry=json.loads(pathlib.Path('THIEP_CUOI_ONL/fe/web/src/features/invitation/cleanedTemplateAssets.json').read_text(encoding='utf8'));groups={}
 (out/'inputs').mkdir(exist_ok=True)
 for a in findings:
  p=pub/a['url'].lstrip('/');crop=None

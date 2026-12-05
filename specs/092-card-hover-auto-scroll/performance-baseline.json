@@ -1,0 +1,10 @@
+{
+  "source": "Actual Chromium CDP probe before performance changes, 04/12/2026",
+  "route": "http://127.0.0.1:5183/mau-thiep",
+  "viewport": "1440x1000",
+  "slug": "thiep-cuoi-42",
+  "mountMs": 193,
+  "readyMs": 1009,
+  "firstMovementMs": 1044,
+  "limitations": "Local development server and desktop Chromium; not a device-independent SLA."
+}

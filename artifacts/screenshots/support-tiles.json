@@ -1,0 +1,28 @@
+{
+  "route": "/ho-tro",
+  "width": 1425,
+  "height": 3220,
+  "fonts": "loaded",
+  "tiles": [
+    {
+      "y": 0,
+      "actual": 0,
+      "file": "tiles-support/0.png"
+    },
+    {
+      "y": 1000,
+      "actual": 1000,
+      "file": "tiles-support/1000.png"
+    },
+    {
+      "y": 2000,
+      "actual": 2000,
+      "file": "tiles-support/2000.png"
+    },
+    {
+      "y": 3000,
+      "actual": 2220,
+      "file": "tiles-support/3000.png"
+    }
+  ]
+}

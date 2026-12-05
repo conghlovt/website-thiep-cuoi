@@ -1,0 +1,1953 @@
+[
+  {
+    "path": ".tmp-audit-tools",
+    "kind": "scratch-review",
+    "files": 1274,
+    "bytes": 74907536,
+    "largeFiles": [],
+    "children": [
+      "asset-review",
+      "get-pip.py",
+      "make-final-sheets.py",
+      "make-section-sheets.py",
+      "python",
+      "python.zip",
+      "review-assets.py"
+    ]
+  },
+  {
+    "path": ".tmp-b47-qa",
+    "kind": "scratch-review",
+    "files": 1468,
+    "bytes": 344288413,
+    "largeFiles": [],
+    "children": [
+      "CL-090-app-1280-footer.png",
+      "CL-090-app-1280-section.png",
+      "CL-090-app-390-footer.png",
+      "CL-090-app-390-section.png",
+      "CL-090-html-1280-footer.png",
+      "CL-090-html-1280-section.png",
+      "CL-090-html-390-footer.png",
+      "CL-090-html-390-section.png",
+      "CL-137-app-1280-footer.png",
+      "CL-137-app-1280-motion.png",
+      "CL-137-app-1280-section.png",
+      "CL-137-app-390-footer.png",
+      "CL-137-app-390-motion.png",
+      "CL-137-app-390-section.png",
+      "CL-137-html-1280-footer.png"
+    ]
+  },
+  {
+    "path": ".tmp-batch36",
+    "kind": "scratch-review",
+    "files": 13975,
+    "bytes": 3439218901,
+    "largeFiles": [],
+    "children": [
+      "b47-baseline",
+      "b47-final",
+      "catalog-chrome-profile",
+      "cl77-source.png",
+      "completion-audit",
+      "completion-final",
+      "detail",
+      "followup-baseline",
+      "followup-final",
+      "standalone"
+    ]
+  },
+  {
+    "path": ".tmp-catalog-cinema",
+    "kind": "scratch-review",
+    "files": 4,
+    "bytes": 2071596,
+    "largeFiles": [],
+    "children": [
+      "final",
+      "home"
+    ]
+  },
+  {
+    "path": ".tmp-catalog-editorial",
+    "kind": "scratch-review",
+    "files": 2,
+    "bytes": 876417,
+    "largeFiles": [],
+    "children": [
+      "final"
+    ]
+  },
+  {
+    "path": ".tmp-catalog-filters",
+    "kind": "scratch-review",
+    "files": 5,
+    "bytes": 2466754,
+    "largeFiles": [],
+    "children": [
+      "after-first",
+      "before",
+      "verify.cjs"
+    ]
+  },
+  {
+    "path": ".tmp-cdp-probe",
+    "kind": "browser-profile",
+    "files": 1294,
+    "bytes": 105007344,
+    "largeFiles": [],
+    "children": [
+      "ActorSafetyLists",
+      "AmountExtractionHeuristicRegexes",
+      "CaptchaProviders",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "Crowd Deny",
+      "Default",
+      "FileTypePolicies",
+      "FirstPartySetsPreloaded",
+      "GPUPersistentCache",
+      "GrShaderCache",
+      "Last Browser",
+      "Last Version",
+      "Local State"
+    ]
+  },
+  {
+    "path": ".tmp-editor-ui-audit",
+    "kind": "scratch-review",
+    "files": 521,
+    "bytes": 111388886,
+    "largeFiles": [],
+    "children": [
+      ".tmp-chrome-profile",
+      "Page.before-root108.tsx",
+      "a11y-review.cjs",
+      "a11y-review.json",
+      "a11y-review.vi.md",
+      "audit-interactions.json",
+      "evidence",
+      "inventory.json"
+    ]
+  },
+  {
+    "path": ".tmp-followup-qa",
+    "kind": "scratch-review",
+    "files": 1593,
+    "bytes": 356287111,
+    "largeFiles": [],
+    "children": [
+      "CL-051-app-1280-footer.png",
+      "CL-051-app-1280-section.png",
+      "CL-051-app-390-footer.png",
+      "CL-051-app-390-section.png",
+      "CL-051-html-1280-footer.png",
+      "CL-051-html-1280-section.png",
+      "CL-051-html-390-footer.png",
+      "CL-051-html-390-section.png",
+      "CL-065-app-1280-footer.png",
+      "CL-065-app-1280-section.png",
+      "CL-065-app-390-footer.png",
+      "CL-065-app-390-section.png",
+      "CL-065-html-1280-footer.png",
+      "CL-065-html-1280-section.png",
+      "CL-065-html-390-footer.png"
+    ]
+  },
+  {
+    "path": ".tmp-ui-before-restore-20261204-083831",
+    "kind": "scratch-review",
+    "files": 6,
+    "bytes": 103334,
+    "largeFiles": [],
+    "children": [
+      "changes.patch",
+      "files",
+      "manifest.json"
+    ]
+  },
+  {
+    "path": ".tmp-ui-restored-0800",
+    "kind": "scratch-review",
+    "files": 2,
+    "bytes": 1221898,
+    "largeFiles": [],
+    "children": [
+      "1440x1000.png",
+      "390x1000.png"
+    ]
+  },
+  {
+    "path": "tmp",
+    "kind": "scratch-review",
+    "files": 4119,
+    "bytes": 571414044,
+    "largeFiles": [],
+    "children": [
+      "0RlqYqEuHc.jpg",
+      "0_TXcujljb.jpg",
+      "HaDlFts__U.jpg",
+      "Ol72IftxgW.jpg",
+      "all-covered-templates-verification.json",
+      "backend-catalog-before-all-covered-sync.json",
+      "backend-catalog-before-cover-sync.json",
+      "batch-source.jpg",
+      "candidates-audit.py",
+      "capture-all-covered-templates.cjs",
+      "capture-catalog-covers.cjs",
+      "capture-cl65-studio.cjs",
+      "capture-cl79-window.cjs",
+      "capture-dec-disc.cjs",
+      "capture-dec.cjs"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/PIL/__pycache__",
+    "kind": "python-cache",
+    "files": 97,
+    "bytes": 1396994,
+    "largeFiles": [],
+    "children": [
+      "AvifImagePlugin.cpython-312.pyc",
+      "BdfFontFile.cpython-312.pyc",
+      "BlpImagePlugin.cpython-312.pyc",
+      "BmpImagePlugin.cpython-312.pyc",
+      "BufrStubImagePlugin.cpython-312.pyc",
+      "ContainerIO.cpython-312.pyc",
+      "CurImagePlugin.cpython-312.pyc",
+      "DcxImagePlugin.cpython-312.pyc",
+      "DdsImagePlugin.cpython-312.pyc",
+      "EpsImagePlugin.cpython-312.pyc",
+      "ExifTags.cpython-312.pyc",
+      "FitsImagePlugin.cpython-312.pyc",
+      "FliImagePlugin.cpython-312.pyc",
+      "FontFile.cpython-312.pyc",
+      "FpxImagePlugin.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/__pycache__",
+    "kind": "python-cache",
+    "files": 3,
+    "bytes": 3819,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "__main__.cpython-312.pyc",
+      "__pip-runner__.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/__pycache__",
+    "kind": "python-cache",
+    "files": 7,
+    "bytes": 59519,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "cache.cpython-312.pyc",
+      "configuration.cpython-312.pyc",
+      "main.cpython-312.pyc",
+      "pyproject.cpython-312.pyc",
+      "self_outdated_check.cpython-312.pyc",
+      "wheel_builder.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/build_env/__pycache__",
+    "kind": "python-cache",
+    "files": 6,
+    "bytes": 35539,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "base.cpython-312.pyc",
+      "installer.cpython-312.pyc",
+      "noop.cpython-312.pyc",
+      "venv.cpython-312.pyc",
+      "virtual.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/cli/__pycache__",
+    "kind": "python-cache",
+    "files": 13,
+    "bytes": 138886,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "autocompletion.cpython-312.pyc",
+      "base_command.cpython-312.pyc",
+      "cmdoptions.cpython-312.pyc",
+      "command_context.cpython-312.pyc",
+      "index_command.cpython-312.pyc",
+      "main.cpython-312.pyc",
+      "main_parser.cpython-312.pyc",
+      "parser.cpython-312.pyc",
+      "progress_bars.cpython-312.pyc",
+      "req_command.cpython-312.pyc",
+      "spinners.cpython-312.pyc",
+      "status_codes.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/commands/__pycache__",
+    "kind": "python-cache",
+    "files": 19,
+    "bytes": 174928,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "cache.cpython-312.pyc",
+      "check.cpython-312.pyc",
+      "completion.cpython-312.pyc",
+      "configuration.cpython-312.pyc",
+      "debug.cpython-312.pyc",
+      "download.cpython-312.pyc",
+      "freeze.cpython-312.pyc",
+      "hash.cpython-312.pyc",
+      "help.cpython-312.pyc",
+      "index.cpython-312.pyc",
+      "inspect.cpython-312.pyc",
+      "install.cpython-312.pyc",
+      "list.cpython-312.pyc",
+      "lock.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/distributions/__pycache__",
+    "kind": "python-cache",
+    "files": 5,
+    "bytes": 17832,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "base.cpython-312.pyc",
+      "installed.cpython-312.pyc",
+      "sdist.cpython-312.pyc",
+      "wheel.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/exceptions/__pycache__",
+    "kind": "python-cache",
+    "files": 8,
+    "bytes": 58748,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "_base.cpython-312.pyc",
+      "build.cpython-312.pyc",
+      "hashes.cpython-312.pyc",
+      "network.cpython-312.pyc",
+      "pyproject.cpython-312.pyc",
+      "uninstall.cpython-312.pyc",
+      "wheel.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/index/__pycache__",
+    "kind": "python-cache",
+    "files": 4,
+    "bytes": 80164,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "collector.cpython-312.pyc",
+      "package_finder.cpython-312.pyc",
+      "sources.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/locations/__pycache__",
+    "kind": "python-cache",
+    "files": 4,
+    "bytes": 33699,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "_distutils.cpython-312.pyc",
+      "_sysconfig.cpython-312.pyc",
+      "base.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/metadata/__pycache__",
+    "kind": "python-cache",
+    "files": 5,
+    "bytes": 62885,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "_json.cpython-312.pyc",
+      "base.cpython-312.pyc",
+      "direct_references.cpython-312.pyc",
+      "pkg_resources.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/metadata/importlib/__pycache__",
+    "kind": "python-cache",
+    "files": 4,
+    "bytes": 25919,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "_compat.cpython-312.pyc",
+      "_dists.cpython-312.pyc",
+      "_envs.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/models/__pycache__",
+    "kind": "python-cache",
+    "files": 13,
+    "bytes": 62012,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "candidate.cpython-312.pyc",
+      "direct_url.cpython-312.pyc",
+      "format_control.cpython-312.pyc",
+      "index.cpython-312.pyc",
+      "installation_report.cpython-312.pyc",
+      "link.cpython-312.pyc",
+      "release_control.cpython-312.pyc",
+      "scheme.cpython-312.pyc",
+      "search_scope.cpython-312.pyc",
+      "selection_prefs.cpython-312.pyc",
+      "target_python.cpython-312.pyc",
+      "wheel.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/network/__pycache__",
+    "kind": "python-cache",
+    "files": 8,
+    "bytes": 89477,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "auth.cpython-312.pyc",
+      "cache.cpython-312.pyc",
+      "download.cpython-312.pyc",
+      "lazy_wheel.cpython-312.pyc",
+      "session.cpython-312.pyc",
+      "utils.cpython-312.pyc",
+      "xmlrpc.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/operations/__pycache__",
+    "kind": "python-cache",
+    "files": 4,
+    "bytes": 48923,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "check.cpython-312.pyc",
+      "freeze.cpython-312.pyc",
+      "prepare.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/operations/build/__pycache__",
+    "kind": "python-cache",
+    "files": 6,
+    "bytes": 15308,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "build_tracker.cpython-312.pyc",
+      "metadata.cpython-312.pyc",
+      "metadata_editable.cpython-312.pyc",
+      "wheel.cpython-312.pyc",
+      "wheel_editable.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/operations/install/__pycache__",
+    "kind": "python-cache",
+    "files": 2,
+    "bytes": 42636,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "wheel.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/req/__pycache__",
+    "kind": "python-cache",
+    "files": 8,
+    "bytes": 137475,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "constructors.cpython-312.pyc",
+      "pep723.cpython-312.pyc",
+      "req_dependency_group.cpython-312.pyc",
+      "req_file.cpython-312.pyc",
+      "req_install.cpython-312.pyc",
+      "req_set.cpython-312.pyc",
+      "req_uninstall.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/resolution/__pycache__",
+    "kind": "python-cache",
+    "files": 2,
+    "bytes": 1353,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "base.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/resolution/legacy/__pycache__",
+    "kind": "python-cache",
+    "files": 2,
+    "bytes": 22845,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "resolver.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/resolution/resolvelib/__pycache__",
+    "kind": "python-cache",
+    "files": 9,
+    "bytes": 128636,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "base.cpython-312.pyc",
+      "candidates.cpython-312.pyc",
+      "factory.cpython-312.pyc",
+      "found_candidates.cpython-312.pyc",
+      "provider.cpython-312.pyc",
+      "reporter.cpython-312.pyc",
+      "requirements.cpython-312.pyc",
+      "resolver.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/utils/__pycache__",
+    "kind": "python-cache",
+    "files": 26,
+    "bytes": 176212,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "_jaraco_text.cpython-312.pyc",
+      "_log.cpython-312.pyc",
+      "appdirs.cpython-312.pyc",
+      "compat.cpython-312.pyc",
+      "compatibility_tags.cpython-312.pyc",
+      "datetime.cpython-312.pyc",
+      "deprecation.cpython-312.pyc",
+      "direct_url_helpers.cpython-312.pyc",
+      "egg_link.cpython-312.pyc",
+      "entrypoints.cpython-312.pyc",
+      "filesystem.cpython-312.pyc",
+      "filetypes.cpython-312.pyc",
+      "glibc.cpython-312.pyc",
+      "hashes.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/vcs/__pycache__",
+    "kind": "python-cache",
+    "files": 6,
+    "bytes": 74785,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "bazaar.cpython-312.pyc",
+      "git.cpython-312.pyc",
+      "mercurial.cpython-312.pyc",
+      "subversion.cpython-312.pyc",
+      "versioncontrol.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/__pycache__",
+    "kind": "python-cache",
+    "files": 1,
+    "bytes": 4627,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/cachecontrol/__pycache__",
+    "kind": "python-cache",
+    "files": 9,
+    "bytes": 48528,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "_cmd.cpython-312.pyc",
+      "adapter.cpython-312.pyc",
+      "cache.cpython-312.pyc",
+      "controller.cpython-312.pyc",
+      "filewrapper.cpython-312.pyc",
+      "heuristics.cpython-312.pyc",
+      "serialize.cpython-312.pyc",
+      "wrapper.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/cachecontrol/caches/__pycache__",
+    "kind": "python-cache",
+    "files": 3,
+    "bytes": 10202,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "file_cache.cpython-312.pyc",
+      "redis_cache.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/certifi/__pycache__",
+    "kind": "python-cache",
+    "files": 3,
+    "bytes": 3045,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "__main__.cpython-312.pyc",
+      "core.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/certifi/tests/__pycache__",
+    "kind": "python-cache",
+    "files": 2,
+    "bytes": 1753,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "test_certify.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/distlib/__pycache__",
+    "kind": "python-cache",
+    "files": 5,
+    "bytes": 176928,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "compat.cpython-312.pyc",
+      "resources.cpython-312.pyc",
+      "scripts.cpython-312.pyc",
+      "util.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/distro/__pycache__",
+    "kind": "python-cache",
+    "files": 3,
+    "bytes": 55044,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "__main__.cpython-312.pyc",
+      "distro.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/idna/__pycache__",
+    "kind": "python-cache",
+    "files": 10,
+    "bytes": 175274,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "__main__.cpython-312.pyc",
+      "cli.cpython-312.pyc",
+      "codec.cpython-312.pyc",
+      "compat.cpython-312.pyc",
+      "core.cpython-312.pyc",
+      "idnadata.cpython-312.pyc",
+      "intranges.cpython-312.pyc",
+      "package_data.cpython-312.pyc",
+      "uts46data.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/msgpack/__pycache__",
+    "kind": "python-cache",
+    "files": 4,
+    "bytes": 54761,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "exceptions.cpython-312.pyc",
+      "ext.cpython-312.pyc",
+      "fallback.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/packaging/__pycache__",
+    "kind": "python-cache",
+    "files": 20,
+    "bytes": 439701,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "_elffile.cpython-312.pyc",
+      "_manylinux.cpython-312.pyc",
+      "_musllinux.cpython-312.pyc",
+      "_parser.cpython-312.pyc",
+      "_ranges.cpython-312.pyc",
+      "_structures.cpython-312.pyc",
+      "_tokenizer.cpython-312.pyc",
+      "dependency_groups.cpython-312.pyc",
+      "direct_url.cpython-312.pyc",
+      "errors.cpython-312.pyc",
+      "markers.cpython-312.pyc",
+      "metadata.cpython-312.pyc",
+      "pylock.cpython-312.pyc",
+      "ranges.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/packaging/licenses/__pycache__",
+    "kind": "python-cache",
+    "files": 2,
+    "bytes": 55644,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "_spdx.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/pkg_resources/__pycache__",
+    "kind": "python-cache",
+    "files": 1,
+    "bytes": 161249,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/platformdirs/__pycache__",
+    "kind": "python-cache",
+    "files": 12,
+    "bytes": 175070,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "__main__.cpython-312.pyc",
+      "_xdg.cpython-312.pyc",
+      "android.cpython-312.pyc",
+      "api.cpython-312.pyc",
+      "ios.cpython-312.pyc",
+      "macos.cpython-312.pyc",
+      "pytest_plugin.cpython-312.pyc",
+      "testing.cpython-312.pyc",
+      "unix.cpython-312.pyc",
+      "version.cpython-312.pyc",
+      "windows.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/pygments/__pycache__",
+    "kind": "python-cache",
+    "files": 15,
+    "bytes": 141572,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "__main__.cpython-312.pyc",
+      "console.cpython-312.pyc",
+      "filter.cpython-312.pyc",
+      "formatter.cpython-312.pyc",
+      "lexer.cpython-312.pyc",
+      "modeline.cpython-312.pyc",
+      "plugin.cpython-312.pyc",
+      "regexopt.cpython-312.pyc",
+      "scanner.cpython-312.pyc",
+      "sphinxext.cpython-312.pyc",
+      "style.cpython-312.pyc",
+      "token.cpython-312.pyc",
+      "unistring.cpython-312.pyc",
+      "util.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/pygments/filters/__pycache__",
+    "kind": "python-cache",
+    "files": 1,
+    "bytes": 37917,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/pygments/formatters/__pycache__",
+    "kind": "python-cache",
+    "files": 2,
+    "bytes": 11122,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "_mapping.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/pygments/lexers/__pycache__",
+    "kind": "python-cache",
+    "files": 3,
+    "bytes": 128819,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "_mapping.cpython-312.pyc",
+      "python.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/pygments/styles/__pycache__",
+    "kind": "python-cache",
+    "files": 2,
+    "bytes": 6625,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "_mapping.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/pyproject_hooks/__pycache__",
+    "kind": "python-cache",
+    "files": 2,
+    "bytes": 19940,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "_impl.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/pyproject_hooks/_in_process/__pycache__",
+    "kind": "python-cache",
+    "files": 2,
+    "bytes": 17510,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "_in_process.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/requests/__pycache__",
+    "kind": "python-cache",
+    "files": 19,
+    "bytes": 242621,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "__version__.cpython-312.pyc",
+      "_internal_utils.cpython-312.pyc",
+      "_types.cpython-312.pyc",
+      "adapters.cpython-312.pyc",
+      "api.cpython-312.pyc",
+      "auth.cpython-312.pyc",
+      "certs.cpython-312.pyc",
+      "compat.cpython-312.pyc",
+      "cookies.cpython-312.pyc",
+      "exceptions.cpython-312.pyc",
+      "help.cpython-312.pyc",
+      "hooks.cpython-312.pyc",
+      "models.cpython-312.pyc",
+      "packages.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/resolvelib/__pycache__",
+    "kind": "python-cache",
+    "files": 4,
+    "bytes": 26496,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "providers.cpython-312.pyc",
+      "reporters.cpython-312.pyc",
+      "structs.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/resolvelib/resolvers/__pycache__",
+    "kind": "python-cache",
+    "files": 5,
+    "bytes": 35693,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "abstract.cpython-312.pyc",
+      "criterion.cpython-312.pyc",
+      "exceptions.cpython-312.pyc",
+      "resolution.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/rich/__pycache__",
+    "kind": "python-cache",
+    "files": 76,
+    "bytes": 1136480,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "__main__.cpython-312.pyc",
+      "_emoji_codes.cpython-312.pyc",
+      "_emoji_replace.cpython-312.pyc",
+      "_export_format.cpython-312.pyc",
+      "_extension.cpython-312.pyc",
+      "_fileno.cpython-312.pyc",
+      "_inspect.cpython-312.pyc",
+      "_log_render.cpython-312.pyc",
+      "_loop.cpython-312.pyc",
+      "_null_file.cpython-312.pyc",
+      "_palettes.cpython-312.pyc",
+      "_pick.cpython-312.pyc",
+      "_ratio.cpython-312.pyc",
+      "_spinners.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/rich/_unicode_data/__pycache__",
+    "kind": "python-cache",
+    "files": 23,
+    "bytes": 168077,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "_versions.cpython-312.pyc",
+      "unicode10-0-0.cpython-312.pyc",
+      "unicode11-0-0.cpython-312.pyc",
+      "unicode12-0-0.cpython-312.pyc",
+      "unicode12-1-0.cpython-312.pyc",
+      "unicode13-0-0.cpython-312.pyc",
+      "unicode14-0-0.cpython-312.pyc",
+      "unicode15-0-0.cpython-312.pyc",
+      "unicode15-1-0.cpython-312.pyc",
+      "unicode16-0-0.cpython-312.pyc",
+      "unicode17-0-0.cpython-312.pyc",
+      "unicode4-1-0.cpython-312.pyc",
+      "unicode5-0-0.cpython-312.pyc",
+      "unicode5-1-0.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/tomli/__pycache__",
+    "kind": "python-cache",
+    "files": 4,
+    "bytes": 34566,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "_parser.cpython-312.pyc",
+      "_re.cpython-312.pyc",
+      "_types.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/tomli_w/__pycache__",
+    "kind": "python-cache",
+    "files": 2,
+    "bytes": 10678,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "_writer.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/truststore/__pycache__",
+    "kind": "python-cache",
+    "files": 6,
+    "bytes": 59025,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "_api.cpython-312.pyc",
+      "_macos.cpython-312.pyc",
+      "_openssl.cpython-312.pyc",
+      "_ssl_constants.cpython-312.pyc",
+      "_windows.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/urllib3/__pycache__",
+    "kind": "python-cache",
+    "files": 12,
+    "bytes": 246364,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "_base_connection.cpython-312.pyc",
+      "_collections.cpython-312.pyc",
+      "_request_methods.cpython-312.pyc",
+      "_version.cpython-312.pyc",
+      "connection.cpython-312.pyc",
+      "connectionpool.cpython-312.pyc",
+      "exceptions.cpython-312.pyc",
+      "fields.cpython-312.pyc",
+      "filepost.cpython-312.pyc",
+      "poolmanager.cpython-312.pyc",
+      "response.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/urllib3/contrib/__pycache__",
+    "kind": "python-cache",
+    "files": 3,
+    "bytes": 38519,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "pyopenssl.cpython-312.pyc",
+      "socks.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/urllib3/contrib/emscripten/__pycache__",
+    "kind": "python-cache",
+    "files": 5,
+    "bytes": 53781,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "connection.cpython-312.pyc",
+      "fetch.cpython-312.pyc",
+      "request.cpython-312.pyc",
+      "response.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/urllib3/http2/__pycache__",
+    "kind": "python-cache",
+    "files": 3,
+    "bytes": 22391,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "connection.cpython-312.pyc",
+      "probe.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/urllib3/util/__pycache__",
+    "kind": "python-cache",
+    "files": 13,
+    "bytes": 113904,
+    "largeFiles": [],
+    "children": [
+      "__init__.cpython-312.pyc",
+      "connection.cpython-312.pyc",
+      "proxy.cpython-312.pyc",
+      "request.cpython-312.pyc",
+      "response.cpython-312.pyc",
+      "retry.cpython-312.pyc",
+      "ssl_.cpython-312.pyc",
+      "ssl_match_hostname.cpython-312.pyc",
+      "ssltransport.cpython-312.pyc",
+      "timeout.cpython-312.pyc",
+      "url.cpython-312.pyc",
+      "util.cpython-312.pyc",
+      "wait.cpython-312.pyc"
+    ]
+  },
+  {
+    "path": ".tmp-b47-qa/profile",
+    "kind": "browser-profile",
+    "files": 1396,
+    "bytes": 328849972,
+    "largeFiles": [],
+    "children": [
+      "ActorSafetyLists",
+      "AmountExtractionHeuristicRegexes",
+      "BrowserMetrics-spare.pma",
+      "CaptchaProviders",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "Crowd Deny",
+      "Default",
+      "FileTypePolicies",
+      "GPUPersistentCache",
+      "Last Browser",
+      "Last Version",
+      "Local State",
+      "MEIPreload"
+    ]
+  },
+  {
+    "path": ".tmp-batch36/catalog-chrome-profile",
+    "kind": "browser-profile",
+    "files": 1341,
+    "bytes": 284739316,
+    "largeFiles": [],
+    "children": [
+      "ActorSafetyLists",
+      "AmountExtractionHeuristicRegexes",
+      "CaptchaProviders",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "Crowd Deny",
+      "Default",
+      "FileTypePolicies",
+      "GPUPersistentCache",
+      "Last Browser",
+      "Last Version",
+      "Local State",
+      "MEIPreload",
+      "OnDeviceHeadSuggestModel"
+    ]
+  },
+  {
+    "path": ".tmp-batch36/b47-baseline/chrome-profile",
+    "kind": "browser-profile",
+    "files": 1030,
+    "bytes": 156003512,
+    "largeFiles": [],
+    "children": [
+      "ActorSafetyLists",
+      "AmountExtractionHeuristicRegexes",
+      "BrowserMetrics-spare.pma",
+      "CaptchaProviders",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "Crowd Deny",
+      "Default",
+      "FileTypePolicies",
+      "GPUPersistentCache",
+      "Last Browser",
+      "Last Version",
+      "Local State",
+      "MEIPreload"
+    ]
+  },
+  {
+    "path": ".tmp-batch36/b47-final/chrome-profile",
+    "kind": "browser-profile",
+    "files": 1341,
+    "bytes": 315857391,
+    "largeFiles": [],
+    "children": [
+      "ActorSafetyLists",
+      "AmountExtractionHeuristicRegexes",
+      "BrowserMetrics-spare.pma",
+      "CaptchaProviders",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "Crowd Deny",
+      "Default",
+      "FileTypePolicies",
+      "GPUPersistentCache",
+      "Last Browser",
+      "Last Version",
+      "Local State",
+      "MEIPreload"
+    ]
+  },
+  {
+    "path": ".tmp-batch36/completion-audit/chrome-profile",
+    "kind": "browser-profile",
+    "files": 1492,
+    "bytes": 397493532,
+    "largeFiles": [],
+    "children": [
+      "ActorSafetyLists",
+      "AmountExtractionHeuristicRegexes",
+      "BrowserMetrics-spare.pma",
+      "CaptchaProviders",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "Crowd Deny",
+      "Default",
+      "FileTypePolicies",
+      "GPUPersistentCache",
+      "Last Browser",
+      "Last Version",
+      "Local State",
+      "MEIPreload"
+    ]
+  },
+  {
+    "path": ".tmp-batch36/completion-final/chrome-profile",
+    "kind": "browser-profile",
+    "files": 1554,
+    "bytes": 404453171,
+    "largeFiles": [],
+    "children": [
+      "ActorSafetyLists",
+      "AmountExtractionHeuristicRegexes",
+      "BrowserMetrics-spare.pma",
+      "CaptchaProviders",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "Crowd Deny",
+      "Default",
+      "FileTypePolicies",
+      "GPUPersistentCache",
+      "Last Browser",
+      "Last Version",
+      "Local State",
+      "MEIPreload"
+    ]
+  },
+  {
+    "path": ".tmp-batch36/detail/profile",
+    "kind": "browser-profile",
+    "files": 1557,
+    "bytes": 397604249,
+    "largeFiles": [],
+    "children": [
+      "ActorSafetyLists",
+      "AmountExtractionHeuristicRegexes",
+      "BrowserMetrics-spare.pma",
+      "CaptchaProviders",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "Crowd Deny",
+      "Default",
+      "FileTypePolicies",
+      "GPUPersistentCache",
+      "Last Browser",
+      "Last Version",
+      "Local State",
+      "MEIPreload"
+    ]
+  },
+  {
+    "path": ".tmp-batch36/followup-baseline/chrome-profile",
+    "kind": "browser-profile",
+    "files": 1527,
+    "bytes": 402054127,
+    "largeFiles": [],
+    "children": [
+      "ActorSafetyLists",
+      "AmountExtractionHeuristicRegexes",
+      "BrowserMetrics-spare.pma",
+      "CaptchaProviders",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "Crowd Deny",
+      "Default",
+      "FileTypePolicies",
+      "GPUPersistentCache",
+      "Last Browser",
+      "Last Version",
+      "Local State",
+      "MEIPreload"
+    ]
+  },
+  {
+    "path": ".tmp-batch36/followup-final/chrome-profile",
+    "kind": "browser-profile",
+    "files": 1496,
+    "bytes": 396799409,
+    "largeFiles": [],
+    "children": [
+      "ActorSafetyLists",
+      "AmountExtractionHeuristicRegexes",
+      "BrowserMetrics-spare.pma",
+      "CaptchaProviders",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "Crowd Deny",
+      "Default",
+      "FileTypePolicies",
+      "GPUPersistentCache",
+      "Last Browser",
+      "Last Version",
+      "Local State",
+      "MEIPreload"
+    ]
+  },
+  {
+    "path": ".tmp-batch36/standalone/profile",
+    "kind": "browser-profile",
+    "files": 916,
+    "bytes": 209284213,
+    "largeFiles": [],
+    "children": [
+      "ActorSafetyLists",
+      "AmountExtractionHeuristicRegexes",
+      "CaptchaProviders",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "CrashpadMetrics.pma",
+      "Crowd Deny",
+      "Default",
+      "FileTypePolicies",
+      "GPUPersistentCache",
+      "Last Version",
+      "Local State",
+      "MEIPreload",
+      "OnDeviceHeadSuggestModel"
+    ]
+  },
+  {
+    "path": ".tmp-editor-ui-audit/.tmp-chrome-profile",
+    "kind": "browser-profile",
+    "files": 511,
+    "bytes": 110448461,
+    "largeFiles": [],
+    "children": [
+      "ActorSafetyLists",
+      "AmountExtractionHeuristicRegexes",
+      "CaptchaProviders",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "CrashpadMetrics.pma",
+      "Crowd Deny",
+      "Default",
+      "FileTypePolicies",
+      "GPUPersistentCache",
+      "GrShaderCache",
+      "Last Version",
+      "Local State",
+      "MEIPreload"
+    ]
+  },
+  {
+    "path": ".tmp-followup-qa/profile",
+    "kind": "browser-profile",
+    "files": 1471,
+    "bytes": 331744681,
+    "largeFiles": [],
+    "children": [
+      "ActorSafetyLists",
+      "AmountExtractionHeuristicRegexes",
+      "BrowserMetrics-spare.pma",
+      "CaptchaProviders",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "Crowd Deny",
+      "Default",
+      "FileTypePolicies",
+      "GPUPersistentCache",
+      "Last Browser",
+      "Last Version",
+      "Local State",
+      "MEIPreload"
+    ]
+  },
+  {
+    "path": "artifacts/screenshots/.fullpage-chrome-profile",
+    "kind": "browser-profile",
+    "files": 453,
+    "bytes": 50999421,
+    "largeFiles": [],
+    "children": [
+      "ActorSafetyLists",
+      "AmountExtractionHeuristicRegexes",
+      "CaptchaProviders",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "Crowd Deny",
+      "Default",
+      "FileTypePolicies",
+      "GPUPersistentCache",
+      "Last Browser",
+      "Last Version",
+      "Local State",
+      "MEIPreload",
+      "OnDeviceHeadSuggestModel"
+    ]
+  },
+  {
+    "path": "scripts/__pycache__",
+    "kind": "python-cache",
+    "files": 7,
+    "bytes": 43899,
+    "largeFiles": [],
+    "children": [
+      "audit-restored-image-watermarks.cpython-310.pyc",
+      "build-clean-image-manifest.cpython-310.pyc",
+      "build-clean-image-review.cpython-310.pyc",
+      "import-cinelove-source.cpython-310.pyc",
+      "restore-original-image-manifest.cpython-310.pyc",
+      "verify-workspace.cpython-310.pyc",
+      "workspace_paths.cpython-310.pyc"
+    ]
+  },
+  {
+    "path": "specs/094-public-motion-system/.chrome-profile",
+    "kind": "browser-profile",
+    "files": 1864,
+    "bytes": 290733382,
+    "largeFiles": [],
+    "children": [
+      "ActorSafetyLists",
+      "AmountExtractionHeuristicRegexes",
+      "BrowserMetrics-spare.pma",
+      "CaptchaProviders",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "Crowd Deny",
+      "Default",
+      "FileTypePolicies",
+      "GPUPersistentCache",
+      "Last Browser",
+      "Last Version",
+      "Local State",
+      "MEIPreload"
+    ]
+  },
+  {
+    "path": "specs/094-public-motion-system/.edge-profile",
+    "kind": "browser-profile",
+    "files": 1150,
+    "bytes": 95439400,
+    "largeFiles": [],
+    "children": [
+      "Ad Blocking",
+      "AutoLaunchProtocolsComponent",
+      "Autofill",
+      "Breadcrumbs",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "Default",
+      "Domain Actions",
+      "EADPData Component",
+      "Edge Data Protection Lists",
+      "Edge Entity Extraction",
+      "Edge Notifications",
+      "Edge Shopping",
+      "Edge Sidebar"
+    ]
+  },
+  {
+    "path": "specs/098-about-reference/assets/.editor-chrome-profile",
+    "kind": "browser-profile",
+    "files": 610,
+    "bytes": 105266290,
+    "largeFiles": [],
+    "children": [
+      "ActorSafetyLists",
+      "AmountExtractionHeuristicRegexes",
+      "CaptchaProviders",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "Crowd Deny",
+      "Default",
+      "FileTypePolicies",
+      "GPUPersistentCache",
+      "Last Browser",
+      "Last Version",
+      "Local State",
+      "Local State76d3486e-3e1f-4a7c-8e21-09a5c2dad1e7.tmp",
+      "MEIPreload"
+    ]
+  },
+  {
+    "path": "specs/099-account-social-auth/menu-evidence/.chrome-profile",
+    "kind": "browser-profile",
+    "files": 484,
+    "bytes": 48662302,
+    "largeFiles": [],
+    "children": [
+      "ActorSafetyLists",
+      "AmountExtractionHeuristicRegexes",
+      "CaptchaProviders",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "Crowd Deny",
+      "Default",
+      "FileTypePolicies",
+      "GPUPersistentCache",
+      "Last Browser",
+      "Last Version",
+      "Local State",
+      "MEIPreload",
+      "OnDeviceHeadSuggestModel"
+    ]
+  },
+  {
+    "path": "specs/101-google-oauth-activation/.tmp-chrome-profile",
+    "kind": "browser-profile",
+    "files": 311,
+    "bytes": 39886338,
+    "largeFiles": [],
+    "children": [
+      "ActorSafetyLists",
+      "AmountExtractionHeuristicRegexes",
+      "CaptchaProviders",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "CrashpadMetrics.pma",
+      "Crowd Deny",
+      "Default",
+      "FileTypePolicies",
+      "GPUPersistentCache",
+      "Last Version",
+      "Local State",
+      "MEIPreload",
+      "OnDeviceHeadSuggestModel"
+    ]
+  },
+  {
+    "path": "specs/102-remove-facebook-auth/.tmp-chrome-profile",
+    "kind": "browser-profile",
+    "files": 297,
+    "bytes": 47266044,
+    "largeFiles": [],
+    "children": [
+      "ActorSafetyLists",
+      "AmountExtractionHeuristicRegexes",
+      "CaptchaProviders",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "CrashpadMetrics.pma",
+      "Crowd Deny",
+      "Default",
+      "FileTypePolicies",
+      "GPUPersistentCache",
+      "Last Version",
+      "Local State",
+      "MEIPreload",
+      "OnDeviceHeadSuggestModel"
+    ]
+  },
+  {
+    "path": "specs/103-public-reference-menu/.tmp-chrome-profile",
+    "kind": "browser-profile",
+    "files": 787,
+    "bytes": 95587507,
+    "largeFiles": [],
+    "children": [
+      "ActorSafetyLists",
+      "AmountExtractionHeuristicRegexes",
+      "CaptchaProviders",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "CrashpadMetrics.pma",
+      "Crowd Deny",
+      "Default",
+      "FileTypePolicies",
+      "GPUPersistentCache",
+      "Last Browser",
+      "Last Version",
+      "Local State",
+      "MEIPreload"
+    ]
+  },
+  {
+    "path": "specs/103-public-reference-menu/.tmp-edge-profile",
+    "kind": "browser-profile",
+    "files": 502,
+    "bytes": 55863431,
+    "largeFiles": [],
+    "children": [
+      "Ad Blocking",
+      "AutoLaunchProtocolsComponent",
+      "Autofill",
+      "Breadcrumbs",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "Default",
+      "Domain Actions",
+      "EADPData Component",
+      "Edge Data Protection Lists",
+      "Edge Entity Extraction",
+      "Edge Notifications",
+      "Edge Shopping",
+      "Edge Sidebar"
+    ]
+  },
+  {
+    "path": "specs/105-account-dashboard/browser-checks/.tmp-chrome-profile",
+    "kind": "browser-profile",
+    "files": 938,
+    "bytes": 88959742,
+    "largeFiles": [],
+    "children": [
+      "ActorSafetyLists",
+      "AmountExtractionHeuristicRegexes",
+      "CaptchaProviders",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "Crowd Deny",
+      "Default",
+      "FileTypePolicies",
+      "GPUPersistentCache",
+      "Last Browser",
+      "Last Version",
+      "Local State",
+      "MEIPreload",
+      "OnDeviceHeadSuggestModel"
+    ]
+  },
+  {
+    "path": "specs/105-account-dashboard/browser-checks/.tmp-edge-profile",
+    "kind": "browser-profile",
+    "files": 913,
+    "bytes": 83145433,
+    "largeFiles": [],
+    "children": [
+      "Ad Blocking",
+      "AutoLaunchProtocolsComponent",
+      "Autofill",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "Default",
+      "Domain Actions",
+      "EADPData Component",
+      "Edge Data Protection Lists",
+      "Edge Entity Extraction",
+      "Edge Notifications",
+      "Edge Shopping",
+      "Edge Sidebar",
+      "Edge Signal Triggers"
+    ]
+  },
+  {
+    "path": "specs/106-home-reference/browser-checks/.tmp-chrome-profile",
+    "kind": "browser-profile",
+    "files": 737,
+    "bytes": 130267103,
+    "largeFiles": [],
+    "children": [
+      "ActorSafetyLists",
+      "AmountExtractionHeuristicRegexes",
+      "CaptchaProviders",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "CrashpadMetrics.pma",
+      "Crowd Deny",
+      "Default",
+      "FileTypePolicies",
+      "GPUPersistentCache",
+      "GrShaderCache",
+      "Last Browser",
+      "Last Version",
+      "Local State"
+    ]
+  },
+  {
+    "path": "specs/106-home-reference/browser-checks/.tmp-edge-profile",
+    "kind": "browser-profile",
+    "files": 1393,
+    "bytes": 135989088,
+    "largeFiles": [],
+    "children": [
+      "Ad Blocking",
+      "AutoLaunchProtocolsComponent",
+      "Autofill",
+      "Breadcrumbs",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "CrashpadMetrics.pma",
+      "Default",
+      "Domain Actions",
+      "EADPData Component",
+      "Edge Data Protection Lists",
+      "Edge Entity Extraction",
+      "Edge Notifications",
+      "Edge Shopping"
+    ]
+  },
+  {
+    "path": "specs/107-avatar-header-fit/browser-checks/.tmp-avatar-chrome-profile",
+    "kind": "browser-profile",
+    "files": 627,
+    "bytes": 113987478,
+    "largeFiles": [],
+    "children": [
+      "ActorSafetyLists",
+      "AmountExtractionHeuristicRegexes",
+      "CaptchaProviders",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "CrashpadMetrics.pma",
+      "Crowd Deny",
+      "Default",
+      "FileTypePolicies",
+      "GPUPersistentCache",
+      "GrShaderCache",
+      "Last Version",
+      "Local State",
+      "MEIPreload"
+    ]
+  },
+  {
+    "path": "specs/107-avatar-header-fit/browser-checks/.tmp-avatar-edge-profile",
+    "kind": "browser-profile",
+    "files": 1317,
+    "bytes": 131161136,
+    "largeFiles": [],
+    "children": [
+      "Ad Blocking",
+      "AutoLaunchProtocolsComponent",
+      "Autofill",
+      "Breadcrumbs",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "CrashpadMetrics.pma",
+      "Default",
+      "Domain Actions",
+      "EADPData Component",
+      "Edge Data Protection Lists",
+      "Edge Entity Extraction",
+      "Edge Notifications",
+      "Edge Shopping"
+    ]
+  },
+  {
+    "path": "specs/108-editor-ui-remediation/browser-checks/.tmp-avatar-chrome-profile",
+    "kind": "browser-profile",
+    "files": 880,
+    "bytes": 187262142,
+    "largeFiles": [],
+    "children": [
+      "ActorSafetyLists",
+      "AmountExtractionHeuristicRegexes",
+      "CaptchaProviders",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "CrashpadMetrics.pma",
+      "Crowd Deny",
+      "Default",
+      "FileTypePolicies",
+      "GPUPersistentCache",
+      "GrShaderCache",
+      "Last Browser",
+      "Last Version",
+      "Local State"
+    ]
+  },
+  {
+    "path": "specs/108-editor-ui-remediation/browser-checks/.tmp-avatar-edge-profile",
+    "kind": "browser-profile",
+    "files": 1358,
+    "bytes": 189761346,
+    "largeFiles": [],
+    "children": [
+      "Ad Blocking",
+      "AutoLaunchProtocolsComponent",
+      "Autofill",
+      "Breadcrumbs",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "Default",
+      "Domain Actions",
+      "EADPData Component",
+      "Edge Data Protection Lists",
+      "Edge Entity Extraction",
+      "Edge Notifications",
+      "Edge Shopping",
+      "Edge Sidebar"
+    ]
+  },
+  {
+    "path": "specs/109-all-screen-ui-audit/browser-checks/.tmp-screens-chrome-profile",
+    "kind": "browser-profile",
+    "files": 1518,
+    "bytes": 268549292,
+    "largeFiles": [],
+    "children": [
+      "ActorSafetyLists",
+      "AmountExtractionHeuristicRegexes",
+      "CaptchaProviders",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "CrashpadMetrics.pma",
+      "Crowd Deny",
+      "Default",
+      "FileTypePolicies",
+      "GPUPersistentCache",
+      "GrShaderCache",
+      "Last Browser",
+      "Last Version",
+      "Local State"
+    ]
+  },
+  {
+    "path": "specs/109-all-screen-ui-audit/browser-checks/.tmp-screens-edge-profile",
+    "kind": "browser-profile",
+    "files": 1875,
+    "bytes": 253961031,
+    "largeFiles": [],
+    "children": [
+      "Ad Blocking",
+      "AutoLaunchProtocolsComponent",
+      "Autofill",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "CrashpadMetrics.pma",
+      "Default",
+      "Domain Actions",
+      "EADPData Component",
+      "Edge Data Protection Lists",
+      "Edge Entity Extraction",
+      "Edge Notifications",
+      "Edge Shopping",
+      "Edge Sidebar"
+    ]
+  },
+  {
+    "path": "specs/110-fe-be-restructure/browser-checks/.tmp-screens-chrome-profile",
+    "kind": "browser-profile",
+    "files": 781,
+    "bytes": 160547663,
+    "largeFiles": [],
+    "children": [
+      "ActorSafetyLists",
+      "AmountExtractionHeuristicRegexes",
+      "CaptchaProviders",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "CrashpadMetrics.pma",
+      "Crowd Deny",
+      "Default",
+      "FileTypePolicies",
+      "GPUPersistentCache",
+      "GrShaderCache",
+      "Last Version",
+      "Local State",
+      "MEIPreload"
+    ]
+  },
+  {
+    "path": "specs/110-fe-be-restructure/browser-checks/.tmp-screens-edge-profile",
+    "kind": "browser-profile",
+    "files": 1289,
+    "bytes": 178147916,
+    "largeFiles": [],
+    "children": [
+      "Ad Blocking",
+      "AutoLaunchProtocolsComponent",
+      "Autofill",
+      "Breadcrumbs",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "CrashpadMetrics.pma",
+      "Default",
+      "Domain Actions",
+      "EADPData Component",
+      "Edge Data Protection Lists",
+      "Edge Entity Extraction",
+      "Edge Notifications",
+      "Edge Shopping"
+    ]
+  },
+  {
+    "path": "tmp/cl60-browser",
+    "kind": "browser-profile",
+    "files": 1099,
+    "bytes": 161844285,
+    "largeFiles": [],
+    "children": [
+      "ActorSafetyLists",
+      "AmountExtractionHeuristicRegexes",
+      "CaptchaProviders",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "Crowd Deny",
+      "Default",
+      "FileTypePolicies",
+      "GPUPersistentCache",
+      "Last Browser",
+      "Last Version",
+      "Local State",
+      "MEIPreload",
+      "OnDeviceHeadSuggestModel"
+    ]
+  },
+  {
+    "path": "tmp/cover-browser-9417",
+    "kind": "browser-profile",
+    "files": 1010,
+    "bytes": 109484305,
+    "largeFiles": [],
+    "children": [
+      "ActorSafetyLists",
+      "AmountExtractionHeuristicRegexes",
+      "CaptchaProviders",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "Crowd Deny",
+      "Default",
+      "FileTypePolicies",
+      "GPUPersistentCache",
+      "Last Browser",
+      "Last Version",
+      "Local State",
+      "MEIPreload",
+      "OnDeviceHeadSuggestModel"
+    ]
+  },
+  {
+    "path": "tmp/cover-browser-9484",
+    "kind": "browser-profile",
+    "files": 995,
+    "bytes": 106446709,
+    "largeFiles": [],
+    "children": [
+      "ActorSafetyLists",
+      "AmountExtractionHeuristicRegexes",
+      "Breadcrumbs",
+      "CaptchaProviders",
+      "CertificateRevocation",
+      "Crashpad",
+      "CrashpadMetrics-active.pma",
+      "Crowd Deny",
+      "Default",
+      "FileTypePolicies",
+      "GPUPersistentCache",
+      "Last Browser",
+      "Last Version",
+      "Local State",
+      "MEIPreload"
+    ]
+  }
+]

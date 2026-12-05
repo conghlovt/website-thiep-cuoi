@@ -1,0 +1,39 @@
+{
+  "lcp": 1072,
+  "shifts": [
+    {
+      "value": 0.005325399122807017,
+      "time": 691.9000000003725,
+      "sources": [
+        {
+          "tag": "DIV",
+          "cl": "lovea-container lovea-header-inner",
+          "previous": {},
+          "next": {}
+        }
+      ]
+    },
+    {
+      "value": 0.00009857645429362881,
+      "time": 763.3000000007451,
+      "sources": [
+        {
+          "tag": "DIV",
+          "cl": "lovea-header-actions",
+          "previous": {},
+          "next": {}
+        },
+        {
+          "tag": "NAV",
+          "cl": "lovea-desktop-nav",
+          "previous": {},
+          "next": {}
+        }
+      ]
+    }
+  ],
+  "longTasks": [
+    54,
+    52
+  ]
+}

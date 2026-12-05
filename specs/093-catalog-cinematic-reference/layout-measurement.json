@@ -1,0 +1,125 @@
+[
+  {
+    "viewport": [
+      1728,
+      864
+    ],
+    "shifts": [
+      {
+        "value": 0.00021413738663598482,
+        "at": 568.8000000007451,
+        "sources": [
+          {
+            "node": "<div class=\"lovea-header-actions\"><a class=\"lovea-account\" href=\"/dang-nhap\" data-discover=\"true\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"21\" height=\"21\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" str",
+            "before": {
+              "x": 1191.375,
+              "y": 0,
+              "width": 394.03125,
+              "height": 97.1875,
+              "top": 0,
+              "right": 1585.40625,
+              "bottom": 97.1875,
+              "left": 1191.375
+            },
+            "after": {
+              "x": 1182.234375,
+              "y": 0,
+              "width": 403.171875,
+              "height": 97.1875,
+              "top": 0,
+              "right": 1585.40625,
+              "bottom": 97.1875,
+              "left": 1182.234375
+            }
+          },
+          {
+            "node": "<a class=\"is-active\" aria-current=\"page\" href=\"/mau-thiep\" data-discover=\"true\">Mẫu thiệp</a>",
+            "before": {
+              "x": 695.78125,
+              "y": 16,
+              "width": 118.078125,
+              "height": 46,
+              "top": 16,
+              "right": 813.859375,
+              "bottom": 62,
+              "left": 695.78125
+            },
+            "after": {
+              "x": 701.40625,
+              "y": 16,
+              "width": 119.296875,
+              "height": 46,
+              "top": 16,
+              "right": 820.703125,
+              "bottom": 62,
+              "left": 701.40625
+            }
+          },
+          {
+            "node": "<a href=\"/bang-gia\" data-discover=\"true\">Bảng giá</a>",
+            "before": {
+              "x": 826.859375,
+              "y": 17,
+              "width": 87.609375,
+              "height": 44,
+              "top": 17,
+              "right": 914.46875,
+              "bottom": 61,
+              "left": 826.859375
+            },
+            "after": {
+              "x": 833.703125,
+              "y": 17,
+              "width": 91.046875,
+              "height": 44,
+              "top": 17,
+              "right": 924.75,
+              "bottom": 61,
+              "left": 833.703125
+            }
+          },
+          {
+            "node": "<a href=\"/ho-tro\" data-discover=\"true\">Hỗ trợ</a>",
+            "before": {
+              "x": 927.46875,
+              "y": 17,
+              "width": 71.65625,
+              "height": 44,
+              "top": 17,
+              "right": 999.125,
+              "bottom": 61,
+              "left": 927.46875
+            },
+            "after": {
+              "x": 937.75,
+              "y": 17,
+              "width": 72.578125,
+              "height": 44,
+              "top": 17,
+              "right": 1010.328125,
+              "bottom": 61,
+              "left": 937.75
+            }
+          }
+        ]
+      }
+    ],
+    "lcp": 972
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "shifts": [],
+    "lcp": 652
+  },
+  {
+    "viewport": [
+      390,
+      1200
+    ],
+    "shifts": [],
+    "lcp": 584
+  }
+]

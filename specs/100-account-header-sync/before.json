@@ -1,0 +1,62 @@
+[
+  {
+    "route": "/ve-lovea",
+    "w": 390,
+    "height": 65,
+    "innerWidth": 350,
+    "brand": "27px",
+    "account": "none",
+    "create": "none",
+    "menu": "rgb(121, 12, 36)"
+  },
+  {
+    "route": "/dang-nhap",
+    "w": 390,
+    "height": 65,
+    "innerWidth": 358,
+    "brand": "28px",
+    "account": "none",
+    "create": "none",
+    "menu": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "route": "/dang-ky",
+    "w": 390,
+    "height": 65,
+    "innerWidth": 358,
+    "brand": "28px",
+    "account": "none",
+    "create": "none",
+    "menu": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "route": "/ve-lovea",
+    "w": 1440,
+    "height": 79,
+    "innerWidth": 1268.25,
+    "brand": "37px",
+    "account": "flex",
+    "create": "flex",
+    "menu": "rgb(121, 12, 36)"
+  },
+  {
+    "route": "/dang-nhap",
+    "w": 1440,
+    "height": 73,
+    "innerWidth": 1240,
+    "brand": "30px",
+    "account": "block",
+    "create": "flex",
+    "menu": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "route": "/dang-ky",
+    "w": 1440,
+    "height": 73,
+    "innerWidth": 1240,
+    "brand": "30px",
+    "account": "block",
+    "create": "flex",
+    "menu": "rgba(0, 0, 0, 0)"
+  }
+]

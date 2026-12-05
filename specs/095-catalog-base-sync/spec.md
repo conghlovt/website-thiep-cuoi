@@ -1,0 +1,3 @@
+#095 ? Catalog-first public refinement
+User priority: compact side menu/typography BEFORE public sync. Incumbent catalog is authority. Sidebar200/192px,desktop12px/36pxtarget; touch and narrow44px,phone13px. Header/nav13px,menu240px. Reuse real discovery, preserveURL/content/callbacks and all existing Home rail/invitationanimations. Extend exactcatalogcontrols andselectedwine states to Guide/Legal/MyPages and maintain publicshell only. No admin/editor/invitation change.
+Acceptance: rendered desktop/mobile,unchangedfilters/history,keyboardfocus/menuEscape,bodyoverflow0; actual selectedstateswine acrosspublicpages; build/lint/workspace/Graphify/docs.

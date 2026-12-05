@@ -1,6 +1,6 @@
 # Kế hoạch ảnh và video cụ thể cho Lovea
 
-**Đề xuất, chưa tạo/thay tài nguyên sản phẩm.** Đường dẫn bắt đầu `/images/` hoặc `/legacy/` bên dưới là URL hiện có trong `frontend/public`. Đường dẫn bắt đầu `/media/lovea/` là tên xuất bản đề nghị, hiện chưa có tệp; không gắn chúng vào nút phát cho đến khi được sản xuất và nghiệm thu.
+**Đã triển khai nhánh ảnh tĩnh cục bộ.** Hero ivory-stationery.webp và editor-cl122.jpg đã có trong public/media/lovea; manifest là nguồn trạng thái hiện tại. Video V01/V02 vẫn chưa sản xuất. Các bảng dưới giữ hồ sơ đề xuất ban đầu. Đường dẫn bắt đầu `/images/` hoặc `/legacy/` bên dưới là URL hiện có trong `frontend/public`. Đường dẫn bắt đầu `/media/lovea/` có thể là tên đề nghị; kiểm tra manifest trước khi dùng; không gắn chúng vào nút phát cho đến khi được sản xuất và nghiệm thu.
 
 ## A. Tài nguyên đã xem và lựa chọn
 

@@ -1,0 +1,771 @@
+{
+  "capture": "Native Chrome CDP screencast fallback; Impeccable motion-capture could not reach its page-rest gate. Actual compositor frames, paired viewport/actions. Arrival replays the actual CSS entrance after images/fonts decode, isolating it from navigation/loading.",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "reduced": false,
+  "focus": "lovea-about-story",
+  "activeAnimations": [],
+  "headerAnimations": [],
+  "phases": {
+    "arrival": [
+      {
+        "file": "arrival-000.jpg",
+        "timestamp": 1796369240.753267,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-001.jpg",
+        "timestamp": 1796369240.887564,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-002.jpg",
+        "timestamp": 1796369240.894132,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-003.jpg",
+        "timestamp": 1796369240.966458,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-004.jpg",
+        "timestamp": 1796369240.978591,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-005.jpg",
+        "timestamp": 1796369240.984663,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-006.jpg",
+        "timestamp": 1796369241.027137,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-007.jpg",
+        "timestamp": 1796369241.039298,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-008.jpg",
+        "timestamp": 1796369241.045452,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-009.jpg",
+        "timestamp": 1796369241.087826,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-010.jpg",
+        "timestamp": 1796369241.099981,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-011.jpg",
+        "timestamp": 1796369241.106066,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-012.jpg",
+        "timestamp": 1796369241.166829,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-013.jpg",
+        "timestamp": 1796369241.178896,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-014.jpg",
+        "timestamp": 1796369241.19103,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-015.jpg",
+        "timestamp": 1796369241.227437,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-016.jpg",
+        "timestamp": 1796369241.239598,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-017.jpg",
+        "timestamp": 1796369241.251739,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-018.jpg",
+        "timestamp": 1796369241.282081,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-019.jpg",
+        "timestamp": 1796369241.30029,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-020.jpg",
+        "timestamp": 1796369241.312424,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-021.jpg",
+        "timestamp": 1796369241.342774,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-022.jpg",
+        "timestamp": 1796369241.360988,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-023.jpg",
+        "timestamp": 1796369241.373128,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-024.jpg",
+        "timestamp": 1796369241.403474,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-025.jpg",
+        "timestamp": 1796369241.421709,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-026.jpg",
+        "timestamp": 1796369241.433823,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-027.jpg",
+        "timestamp": 1796369241.464179,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-028.jpg",
+        "timestamp": 1796369241.470229,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-029.jpg",
+        "timestamp": 1796369241.482352,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-030.jpg",
+        "timestamp": 1796369241.53093,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-031.jpg",
+        "timestamp": 1796369241.543077,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-032.jpg",
+        "timestamp": 1796369241.567383,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-033.jpg",
+        "timestamp": 1796369241.585586,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-034.jpg",
+        "timestamp": 1796369241.646286,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-035.jpg",
+        "timestamp": 1796369241.658442,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-036.jpg",
+        "timestamp": 1796369241.664486,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-037.jpg",
+        "timestamp": 1796369241.719093,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-038.jpg",
+        "timestamp": 1796369241.725204,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-039.jpg",
+        "timestamp": 1796369241.73738,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-040.jpg",
+        "timestamp": 1796369241.798093,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-041.jpg",
+        "timestamp": 1796369241.810208,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-042.jpg",
+        "timestamp": 1796369241.816248,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-043.jpg",
+        "timestamp": 1796369241.87094,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-044.jpg",
+        "timestamp": 1796369241.876911,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-045.jpg",
+        "timestamp": 1796369241.88906,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-046.jpg",
+        "timestamp": 1796369241.931543,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-047.jpg",
+        "timestamp": 1796369241.949757,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-048.jpg",
+        "timestamp": 1796369241.961877,
+        "scrollY": 0
+      },
+      {
+        "file": "arrival-049.jpg",
+        "timestamp": 1796369241.992272,
+        "scrollY": 0
+      }
+    ],
+    "anchor": [
+      {
+        "file": "anchor-000.jpg",
+        "timestamp": 1796369242.589937,
+        "scrollY": 0
+      },
+      {
+        "file": "anchor-001.jpg",
+        "timestamp": 1796369242.720641,
+        "scrollY": 0.306294709444046
+      },
+      {
+        "file": "anchor-002.jpg",
+        "timestamp": 1796369242.726661,
+        "scrollY": 1.245329737663269
+      },
+      {
+        "file": "anchor-003.jpg",
+        "timestamp": 1796369242.799515,
+        "scrollY": 163.5399932861328
+      },
+      {
+        "file": "anchor-004.jpg",
+        "timestamp": 1796369242.811626,
+        "scrollY": 225.40896606445312
+      },
+      {
+        "file": "anchor-005.jpg",
+        "timestamp": 1796369242.817761,
+        "scrollY": 251.0470733642578
+      },
+      {
+        "file": "anchor-006.jpg",
+        "timestamp": 1796369242.872361,
+        "scrollY": 375.9031982421875
+      },
+      {
+        "file": "anchor-007.jpg",
+        "timestamp": 1796369242.878439,
+        "scrollY": 383.8013000488281
+      },
+      {
+        "file": "anchor-008.jpg",
+        "timestamp": 1796369242.902721,
+        "scrollY": 397.653564453125
+      },
+      {
+        "file": "anchor-009.jpg",
+        "timestamp": 1796369242.920917,
+        "scrollY": 419.3829650878906
+      },
+      {
+        "file": "anchor-010.jpg",
+        "timestamp": 1796369242.933103,
+        "scrollY": 427.9748229980469
+      },
+      {
+        "file": "anchor-011.jpg",
+        "timestamp": 1796369242.963402,
+        "scrollY": 444.27569580078125
+      },
+      {
+        "file": "anchor-012.jpg",
+        "timestamp": 1796369242.969494,
+        "scrollY": 446.8201599121094
+      },
+      {
+        "file": "anchor-013.jpg",
+        "timestamp": 1796369242.981685,
+        "scrollY": 451.31463623046875
+      },
+      {
+        "file": "anchor-014.jpg",
+        "timestamp": 1796369243.030192,
+        "scrollY": 462.65533447265625
+      },
+      {
+        "file": "anchor-015.jpg",
+        "timestamp": 1796369243.042351,
+        "scrollY": 464.1355285644531
+      },
+      {
+        "file": "anchor-016.jpg",
+        "timestamp": 1796369243.054496,
+        "scrollY": 465.1560974121094
+      },
+      {
+        "file": "anchor-017.jpg",
+        "timestamp": 1796369243.084841,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-018.jpg",
+        "timestamp": 1796369243.09088,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-019.jpg",
+        "timestamp": 1796369243.103047,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-020.jpg",
+        "timestamp": 1796369243.121211,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-021.jpg",
+        "timestamp": 1796369243.145535,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-022.jpg",
+        "timestamp": 1796369243.15157,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-023.jpg",
+        "timestamp": 1796369243.163748,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-024.jpg",
+        "timestamp": 1796369243.194089,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-025.jpg",
+        "timestamp": 1796369243.206213,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-026.jpg",
+        "timestamp": 1796369243.212326,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-027.jpg",
+        "timestamp": 1796369243.266884,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-028.jpg",
+        "timestamp": 1796369243.272949,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-029.jpg",
+        "timestamp": 1796369243.285135,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-030.jpg",
+        "timestamp": 1796369243.315465,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-031.jpg",
+        "timestamp": 1796369243.327908,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-032.jpg",
+        "timestamp": 1796369243.333653,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-033.jpg",
+        "timestamp": 1796369243.394351,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-034.jpg",
+        "timestamp": 1796369243.406523,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-035.jpg",
+        "timestamp": 1796369243.418681,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-036.jpg",
+        "timestamp": 1796369243.455084,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-037.jpg",
+        "timestamp": 1796369243.46717,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-038.jpg",
+        "timestamp": 1796369243.479361,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-039.jpg",
+        "timestamp": 1796369243.509701,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-040.jpg",
+        "timestamp": 1796369243.51574,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-041.jpg",
+        "timestamp": 1796369243.533959,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-042.jpg",
+        "timestamp": 1796369243.57039,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-043.jpg",
+        "timestamp": 1796369243.582539,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-044.jpg",
+        "timestamp": 1796369243.594709,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-045.jpg",
+        "timestamp": 1796369243.65537,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-046.jpg",
+        "timestamp": 1796369243.643231,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-047.jpg",
+        "timestamp": 1796369243.661459,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-048.jpg",
+        "timestamp": 1796369243.703943,
+        "scrollY": 466
+      },
+      {
+        "file": "anchor-049.jpg",
+        "timestamp": 1796369243.716055,
+        "scrollY": 466
+      }
+    ],
+    "hover": [
+      {
+        "file": "hover-000.jpg",
+        "timestamp": 1796369245.279364,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-001.jpg",
+        "timestamp": 1796369245.409499,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-002.jpg",
+        "timestamp": 1796369245.415534,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-003.jpg",
+        "timestamp": 1796369245.482383,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-004.jpg",
+        "timestamp": 1796369245.49447,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-005.jpg",
+        "timestamp": 1796369245.500567,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-006.jpg",
+        "timestamp": 1796369245.555179,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-007.jpg",
+        "timestamp": 1796369245.561236,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-008.jpg",
+        "timestamp": 1796369245.573377,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-009.jpg",
+        "timestamp": 1796369245.615852,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-010.jpg",
+        "timestamp": 1796369245.621908,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-011.jpg",
+        "timestamp": 1796369245.634078,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-012.jpg",
+        "timestamp": 1796369245.676556,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-013.jpg",
+        "timestamp": 1796369245.682629,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-014.jpg",
+        "timestamp": 1796369245.694769,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-015.jpg",
+        "timestamp": 1796369245.743333,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-016.jpg",
+        "timestamp": 1796369245.755477,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-017.jpg",
+        "timestamp": 1796369245.767628,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-018.jpg",
+        "timestamp": 1796369245.785839,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-019.jpg",
+        "timestamp": 1796369245.816172,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-020.jpg",
+        "timestamp": 1796369245.828292,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-021.jpg",
+        "timestamp": 1796369245.834379,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-022.jpg",
+        "timestamp": 1796369245.876866,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-023.jpg",
+        "timestamp": 1796369245.889038,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-024.jpg",
+        "timestamp": 1796369245.901162,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-025.jpg",
+        "timestamp": 1796369246.059249,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-026.jpg",
+        "timestamp": 1796369246.065014,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-027.jpg",
+        "timestamp": 1796369246.077179,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-028.jpg",
+        "timestamp": 1796369246.119746,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-029.jpg",
+        "timestamp": 1796369246.125735,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-030.jpg",
+        "timestamp": 1796369246.137892,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-031.jpg",
+        "timestamp": 1796369246.18646,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-032.jpg",
+        "timestamp": 1796369246.198948,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-033.jpg",
+        "timestamp": 1796369246.21072,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-034.jpg",
+        "timestamp": 1796369246.241048,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-035.jpg",
+        "timestamp": 1796369246.247131,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-036.jpg",
+        "timestamp": 1796369246.259303,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-037.jpg",
+        "timestamp": 1796369246.301745,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-038.jpg",
+        "timestamp": 1796369246.307832,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-039.jpg",
+        "timestamp": 1796369246.319981,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-040.jpg",
+        "timestamp": 1796369246.362445,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-041.jpg",
+        "timestamp": 1796369246.380662,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-042.jpg",
+        "timestamp": 1796369246.392816,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-043.jpg",
+        "timestamp": 1796369246.423158,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-044.jpg",
+        "timestamp": 1796369246.429231,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-045.jpg",
+        "timestamp": 1796369246.441383,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-046.jpg",
+        "timestamp": 1796369246.483854,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-047.jpg",
+        "timestamp": 1796369246.489906,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-048.jpg",
+        "timestamp": 1796369246.502056,
+        "scrollY": 737
+      },
+      {
+        "file": "hover-049.jpg",
+        "timestamp": 1796369246.562793,
+        "scrollY": 737
+      }
+    ]
+  },
+  "limits": "Headless Chrome only; no physical-device FPS, production INP or cross-browser certification.",
+  "supplement": "supplement.json"
+}

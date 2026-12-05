@@ -1,6 +1,6 @@
 import json,pathlib
 from PIL import Image,ImageDraw,ImageFont
-b=pathlib.Path('specs/084-watermark-repair');gs=json.loads((b/'groups.json').read_text(encoding='utf8'));pub=pathlib.Path('THIEP_CUOI_ONL/frontend/public');rows=[]
+b=pathlib.Path('specs/084-watermark-repair');gs=json.loads((b/'groups.json').read_text(encoding='utf8'));pub=pathlib.Path('THIEP_CUOI_ONL/fe/web/public');rows=[]
 for g in gs:
  urls=[c['url'] for c in g['oldCleanCandidates'] if (pub/c['url'].lstrip('/')).exists()]
  urls += [c['url'] for c in g['candidates'] if c['url'] not in [v['url'] for v in g['views']] and (pub/c['url'].lstrip('/')).suffix!='.svg']

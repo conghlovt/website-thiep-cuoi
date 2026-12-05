@@ -1,0 +1,40 @@
+[
+  {
+    "file": "lovea-editor-review.html",
+    "status": 200,
+    "type": "text/html;charset=utf-8",
+    "bytes": 3935,
+    "identical": true
+  },
+  {
+    "file": "lovea-editor-desktop.png",
+    "status": 200,
+    "type": "image/png",
+    "bytes": 493693,
+    "identical": true
+  },
+  {
+    "file": "lovea-editor-mobile.png",
+    "status": 200,
+    "type": "image/png",
+    "bytes": 198762,
+    "identical": true
+  },
+  {
+    "file": "lovea-editor-mobile-tools.png",
+    "status": 200,
+    "type": "image/png",
+    "bytes": 80160,
+    "identical": true
+  },
+  {
+    "file": "lovea-editor-mobile-preview.png",
+    "status": 200,
+    "type": "image/png",
+    "bytes": 148401,
+    "identical": true
+  },
+  {
+    "demo": 200
+  }
+]

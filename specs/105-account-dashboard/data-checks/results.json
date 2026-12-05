@@ -1,0 +1,110 @@
+{
+  "checks": [
+    {
+      "name": "server-linked cache is not exposed without current-account ownership",
+      "passed": true
+    },
+    {
+      "name": "favorites require an explicit account",
+      "passed": true
+    },
+    {
+      "name": "favorite values are isolated by account",
+      "passed": true
+    },
+    {
+      "name": "favorite toggle persists removal",
+      "passed": true
+    },
+    {
+      "name": "favorite loader rejects unknown IDs and duplicates",
+      "passed": true
+    },
+    {
+      "name": "corrupt favorites do not break account UI",
+      "passed": true
+    },
+    {
+      "name": "favorite storage failure never claims success",
+      "passed": true
+    },
+    {
+      "name": "adapter deduplicates linked server and device records",
+      "passed": true
+    },
+    {
+      "name": "adapter preserves newer local names date and unpublished draft status",
+      "passed": true
+    },
+    {
+      "name": "device-only expired draft stays explicitly local",
+      "passed": true
+    },
+    {
+      "name": "malformed local records are omitted rather than crashing adapter",
+      "passed": true
+    },
+    {
+      "name": "authenticated backend DTO without owner or createdAt is normalized only in scoped endpoint adapter",
+      "passed": true
+    },
+    {
+      "name": "explicit foreign owner rows are discarded from authenticated response",
+      "passed": true
+    },
+    {
+      "name": "opening existing newer draft does not fetch or overwrite",
+      "passed": true
+    },
+    {
+      "name": "server restore requires an active account",
+      "passed": true
+    },
+    {
+      "name": "noncanvas server content is never opened with a guessed template",
+      "passed": true
+    },
+    {
+      "name": "malformed canvas settings are rejected without persistence",
+      "passed": true
+    },
+    {
+      "name": "old canvas restores only after exact paginated template UUID mapping",
+      "passed": true
+    },
+    {
+      "name": "restore collision preserves unrelated local page and creates a new ID",
+      "passed": true
+    },
+    {
+      "name": "new explicit template metadata restores without catalog network lookup",
+      "passed": true
+    },
+    {
+      "name": "unrecognized template never falls back to the first catalog card",
+      "passed": true
+    },
+    {
+      "name": "restoring actual backend shape tolerates omitted owner and creation timestamp",
+      "passed": true
+    },
+    {
+      "name": "account switch during restore prevents local writes",
+      "passed": true
+    },
+    {
+      "name": "public wish wrapper accepts only public response shape without requiring RSVP fields",
+      "passed": true
+    },
+    {
+      "name": "owner RSVP wrapper preserves private fields and abort signal",
+      "passed": true
+    },
+    {
+      "name": "invalid owner RSVP result is an error rather than an empty success",
+      "passed": true
+    }
+  ],
+  "allPassed": true,
+  "note": "Pure bundled production helpers, synthetic memory storage/fetch only; no real account or project localStorage mutation. Hook concurrency/session rendering remains for browser QA."
+}

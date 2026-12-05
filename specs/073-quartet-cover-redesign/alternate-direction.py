@@ -1,6 +1,6 @@
 ﻿from pathlib import Path
 import json
-root=Path('THIEP_CUOI_ONL/frontend');p=root/'src/features/invitation/quartetEntryProfiles.json';a=json.loads(p.read_text(encoding='utf8'))
+root=Path('THIEP_CUOI_ONL/fe/web');p=root/'src/features/invitation/quartetEntryProfiles.json';a=json.loads(p.read_text(encoding='utf8'))
 def l(k,t,b,s,c,font='serif'):return dict(key=k,text=t,box=b,size=s,color=c,font=font)
 for n in [122,129,135,153]:
  q=a['thiep-cuoi-'+str(n)];q.pop('ornament',None);q.pop('secondaryPhoto',None);bg='#FFF9EF';geom='';overlay='';color=q['accent'];q['buttonBorder']='0 solid transparent'
@@ -49,7 +49,7 @@ block='''    if (deliberateQuartet && ['bride', 'groom'].includes(layer.key) && 
 s=s.replace('const before = i * 100 / config.count;\n                  const after = 100 - (i + 1) * 100 / config.count;', '''const before = 'splitAt' in config && config.count === 2 ? (i === 0 ? 0 : config.splitAt) : i * 100 / config.count;
                   const after = 'splitAt' in config && config.count === 2 ? (i === 0 ? 100 - config.splitAt : 0) : 100 - (i + 1) * 100 / config.count;''')
 p.write_text(s,encoding='utf8')
-for p in [root/'src/services/fullTemplateCatalog.json',Path('THIEP_CUOI_ONL/backend/src/main/resources/data/fullTemplateCatalog.json')]:
+for p in [root/'src/services/fullTemplateCatalog.json',Path('THIEP_CUOI_ONL/be/src/main/resources/data/fullTemplateCatalog.json')]:
  c=json.loads(p.read_text(encoding='utf8'))
  for i in c:
   q=a.get(i['originalSlug'])

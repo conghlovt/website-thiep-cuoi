@@ -1,0 +1,1151 @@
+{
+  "sequences": [
+    {
+      "name": "normal",
+      "reduced": false,
+      "url": "http://localhost:5183/mau-thiep",
+      "viewport": [
+        1440,
+        900
+      ],
+      "directory": "motion\\normal",
+      "firstPaint": 1796358708304.1,
+      "actions": [
+        {
+          "type": "navigate",
+          "at": 1796358707963
+        },
+        {
+          "type": "pointer-to-art",
+          "at": 1796358710014
+        },
+        {
+          "type": "pointer-leave",
+          "at": 1796358710973
+        },
+        {
+          "type": "native-wheel",
+          "at": 1796358712455
+        }
+      ],
+      "states": [
+        {
+          "name": "settled entrance",
+          "at": 1796358709673,
+          "scrollY": 0,
+          "mode": "running",
+          "raf": "idle",
+          "layers": [
+            {
+              "name": "catalog-cinema-scene",
+              "x": "0px",
+              "y": "0px"
+            },
+            {
+              "name": "catalog-cinema-petal",
+              "x": "0px",
+              "y": "0px"
+            },
+            {
+              "name": "catalog-cinema-film",
+              "x": "0px",
+              "y": "0px"
+            }
+          ],
+          "search": {
+            "x": 109.71875,
+            "y": 382.0625,
+            "w": 561.59375,
+            "h": 66
+          },
+          "categories": {
+            "x": 109.71875,
+            "y": 520,
+            "w": 1205.546875,
+            "h": 94
+          },
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 1425,
+            "h": 81
+          },
+          "runningAnimations": 1
+        },
+        {
+          "name": "pointer depth",
+          "at": 1796358710619,
+          "scrollY": 0,
+          "mode": "running",
+          "raf": "idle",
+          "layers": [
+            {
+              "name": "catalog-cinema-scene",
+              "x": "5.031578947368421px",
+              "y": "-1.076923076923077px"
+            },
+            {
+              "name": "catalog-cinema-petal",
+              "x": "8.050526315789474px",
+              "y": "-1.7230769230769234px"
+            },
+            {
+              "name": "catalog-cinema-film",
+              "x": "2.5157894736842104px",
+              "y": "-0.5384615384615385px"
+            }
+          ],
+          "search": {
+            "x": 109.71875,
+            "y": 382.0625,
+            "w": 561.59375,
+            "h": 66
+          },
+          "categories": {
+            "x": 109.71875,
+            "y": 520,
+            "w": 1205.546875,
+            "h": 94
+          },
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 1425,
+            "h": 81
+          },
+          "runningAnimations": 1
+        },
+        {
+          "name": "pointer restored",
+          "at": 1796358712188,
+          "scrollY": 0,
+          "mode": "running",
+          "raf": "idle",
+          "layers": [
+            {
+              "name": "catalog-cinema-scene",
+              "x": "0px",
+              "y": "0px"
+            },
+            {
+              "name": "catalog-cinema-petal",
+              "x": "0px",
+              "y": "0px"
+            },
+            {
+              "name": "catalog-cinema-film",
+              "x": "0px",
+              "y": "0px"
+            }
+          ],
+          "search": {
+            "x": 109.71875,
+            "y": 382.0625,
+            "w": 561.59375,
+            "h": 66
+          },
+          "categories": {
+            "x": 109.71875,
+            "y": 520,
+            "w": 1205.546875,
+            "h": 94
+          },
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 1425,
+            "h": 81
+          },
+          "runningAnimations": 1
+        },
+        {
+          "name": "stationary idle dwell",
+          "at": 1796358712451,
+          "scrollY": 0,
+          "mode": "running",
+          "raf": "idle",
+          "layers": [
+            {
+              "name": "catalog-cinema-scene",
+              "x": "0px",
+              "y": "0px"
+            },
+            {
+              "name": "catalog-cinema-petal",
+              "x": "0px",
+              "y": "0px"
+            },
+            {
+              "name": "catalog-cinema-film",
+              "x": "0px",
+              "y": "0px"
+            }
+          ],
+          "search": {
+            "x": 109.71875,
+            "y": 382.0625,
+            "w": 561.59375,
+            "h": 66
+          },
+          "categories": {
+            "x": 109.71875,
+            "y": 520,
+            "w": 1205.546875,
+            "h": 94
+          },
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 1425,
+            "h": 81
+          },
+          "runningAnimations": 1
+        },
+        {
+          "name": "scrolled below hero",
+          "at": 1796358713180,
+          "scrollY": 680,
+          "mode": "paused",
+          "raf": "idle",
+          "layers": [
+            {
+              "name": "catalog-cinema-scene",
+              "x": "0px",
+              "y": "3.456px"
+            },
+            {
+              "name": "catalog-cinema-petal",
+              "x": "0px",
+              "y": "5.5296px"
+            },
+            {
+              "name": "catalog-cinema-film",
+              "x": "0px",
+              "y": "1.728px"
+            }
+          ],
+          "search": {
+            "x": 109.71875,
+            "y": -297.9375,
+            "w": 561.59375,
+            "h": 66
+          },
+          "categories": {
+            "x": 109.71875,
+            "y": -160,
+            "w": 1205.546875,
+            "h": 94
+          },
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 1425,
+            "h": 81
+          },
+          "runningAnimations": 0
+        }
+      ],
+      "frames": [
+        {
+          "file": "002.jpg",
+          "at": 1796358708332.832,
+          "relativeMs": 369.8
+        },
+        {
+          "file": "003.jpg",
+          "at": 1796358708366.164,
+          "relativeMs": 403.2
+        },
+        {
+          "file": "004.jpg",
+          "at": 1796358708399.496,
+          "relativeMs": 436.5
+        },
+        {
+          "file": "005.jpg",
+          "at": 1796358708432.828,
+          "relativeMs": 469.8
+        },
+        {
+          "file": "006.jpg",
+          "at": 1796358708466.1602,
+          "relativeMs": 503.2
+        },
+        {
+          "file": "007.jpg",
+          "at": 1796358708499.491,
+          "relativeMs": 536.5
+        },
+        {
+          "file": "008.jpg",
+          "at": 1796358708532.824,
+          "relativeMs": 569.8
+        },
+        {
+          "file": "009.jpg",
+          "at": 1796358708566.156,
+          "relativeMs": 603.2
+        },
+        {
+          "file": "010.jpg",
+          "at": 1796358708632.8198,
+          "relativeMs": 669.8
+        },
+        {
+          "file": "011.jpg",
+          "at": 1796358708666.152,
+          "relativeMs": 703.2
+        },
+        {
+          "file": "012.jpg",
+          "at": 1796358708716.1501,
+          "relativeMs": 753.2
+        },
+        {
+          "file": "013.jpg",
+          "at": 1796358708749.482,
+          "relativeMs": 786.5
+        },
+        {
+          "file": "014.jpg",
+          "at": 1796358708816.146,
+          "relativeMs": 853.1
+        },
+        {
+          "file": "015.jpg",
+          "at": 1796358708849.478,
+          "relativeMs": 886.5
+        },
+        {
+          "file": "016.jpg",
+          "at": 1796358708882.81,
+          "relativeMs": 919.8
+        },
+        {
+          "file": "017.jpg",
+          "at": 1796358708916.142,
+          "relativeMs": 953.1
+        },
+        {
+          "file": "018.jpg",
+          "at": 1796358708966.1401,
+          "relativeMs": 1003.1
+        },
+        {
+          "file": "019.jpg",
+          "at": 1796358709016.1382,
+          "relativeMs": 1053.1
+        },
+        {
+          "file": "020.jpg",
+          "at": 1796358709066.136,
+          "relativeMs": 1103.1
+        },
+        {
+          "file": "021.jpg",
+          "at": 1796358709116.134,
+          "relativeMs": 1153.1
+        },
+        {
+          "file": "022.jpg",
+          "at": 1796358709166.132,
+          "relativeMs": 1203.1
+        },
+        {
+          "file": "023.jpg",
+          "at": 1796358709199.463,
+          "relativeMs": 1236.5
+        },
+        {
+          "file": "024.jpg",
+          "at": 1796358709249.462,
+          "relativeMs": 1286.5
+        },
+        {
+          "file": "025.jpg",
+          "at": 1796358709282.794,
+          "relativeMs": 1319.8
+        },
+        {
+          "file": "026.jpg",
+          "at": 1796358709316.1262,
+          "relativeMs": 1353.1
+        },
+        {
+          "file": "027.jpg",
+          "at": 1796358709349.458,
+          "relativeMs": 1386.5
+        },
+        {
+          "file": "028.jpg",
+          "at": 1796358709382.79,
+          "relativeMs": 1419.8
+        },
+        {
+          "file": "029.jpg",
+          "at": 1796358709416.122,
+          "relativeMs": 1453.1
+        },
+        {
+          "file": "030.jpg",
+          "at": 1796358709449.4531,
+          "relativeMs": 1486.5
+        },
+        {
+          "file": "031.jpg",
+          "at": 1796358709482.786,
+          "relativeMs": 1519.8
+        },
+        {
+          "file": "032.jpg",
+          "at": 1796358709516.1182,
+          "relativeMs": 1553.1
+        },
+        {
+          "file": "033.jpg",
+          "at": 1796358709549.45,
+          "relativeMs": 1586.4
+        },
+        {
+          "file": "034.jpg",
+          "at": 1796358709582.782,
+          "relativeMs": 1619.8
+        },
+        {
+          "file": "035.jpg",
+          "at": 1796358709616.114,
+          "relativeMs": 1653.1
+        },
+        {
+          "file": "036.jpg",
+          "at": 1796358709649.446,
+          "relativeMs": 1686.4
+        },
+        {
+          "file": "037.jpg",
+          "at": 1796358709682.7778,
+          "relativeMs": 1719.8
+        },
+        {
+          "file": "038.jpg",
+          "at": 1796358709716.11,
+          "relativeMs": 1753.1
+        },
+        {
+          "file": "039.jpg",
+          "at": 1796358709749.4421,
+          "relativeMs": 1786.4
+        },
+        {
+          "file": "040.jpg",
+          "at": 1796358709782.774,
+          "relativeMs": 1819.8
+        },
+        {
+          "file": "entrance-settled.png",
+          "at": 1796358710008,
+          "label": "entrance-settled",
+          "relativeMs": 2045
+        },
+        {
+          "file": "042.jpg",
+          "at": 1796358709999.4321,
+          "relativeMs": 2036.4
+        },
+        {
+          "file": "043.jpg",
+          "at": 1796358710049.43,
+          "relativeMs": 2086.4
+        },
+        {
+          "file": "044.jpg",
+          "at": 1796358710082.762,
+          "relativeMs": 2119.8
+        },
+        {
+          "file": "045.jpg",
+          "at": 1796358710116.093,
+          "relativeMs": 2153.1
+        },
+        {
+          "file": "046.jpg",
+          "at": 1796358710166.0918,
+          "relativeMs": 2203.1
+        },
+        {
+          "file": "047.jpg",
+          "at": 1796358710199.424,
+          "relativeMs": 2236.4
+        },
+        {
+          "file": "048.jpg",
+          "at": 1796358710232.7559,
+          "relativeMs": 2269.8
+        },
+        {
+          "file": "049.jpg",
+          "at": 1796358710266.088,
+          "relativeMs": 2303.1
+        },
+        {
+          "file": "050.jpg",
+          "at": 1796358710299.4202,
+          "relativeMs": 2336.4
+        },
+        {
+          "file": "051.jpg",
+          "at": 1796358710332.752,
+          "relativeMs": 2369.8
+        },
+        {
+          "file": "052.jpg",
+          "at": 1796358710366.084,
+          "relativeMs": 2403.1
+        },
+        {
+          "file": "053.jpg",
+          "at": 1796358710399.415,
+          "relativeMs": 2436.4
+        },
+        {
+          "file": "054.jpg",
+          "at": 1796358710432.748,
+          "relativeMs": 2469.7
+        },
+        {
+          "file": "055.jpg",
+          "at": 1796358710466.0798,
+          "relativeMs": 2503.1
+        },
+        {
+          "file": "056.jpg",
+          "at": 1796358710499.412,
+          "relativeMs": 2536.4
+        },
+        {
+          "file": "057.jpg",
+          "at": 1796358710532.744,
+          "relativeMs": 2569.7
+        },
+        {
+          "file": "058.jpg",
+          "at": 1796358710566.076,
+          "relativeMs": 2603.1
+        },
+        {
+          "file": "059.jpg",
+          "at": 1796358710599.408,
+          "relativeMs": 2636.4
+        },
+        {
+          "file": "060.jpg",
+          "at": 1796358710632.74,
+          "relativeMs": 2669.7
+        },
+        {
+          "file": "061.jpg",
+          "at": 1796358710666.0718,
+          "relativeMs": 2703.1
+        },
+        {
+          "file": "062.jpg",
+          "at": 1796358710732.736,
+          "relativeMs": 2769.7
+        },
+        {
+          "file": "063.jpg",
+          "at": 1796358710699.404,
+          "relativeMs": 2736.4
+        },
+        {
+          "file": "064.jpg",
+          "at": 1796358710766.0679,
+          "relativeMs": 2803.1
+        },
+        {
+          "file": "pointer-settled.png",
+          "at": 1796358710968,
+          "label": "pointer-settled",
+          "relativeMs": 3005
+        },
+        {
+          "file": "066.jpg",
+          "at": 1796358710999.392,
+          "relativeMs": 3036.4
+        },
+        {
+          "file": "067.jpg",
+          "at": 1796358711032.7239,
+          "relativeMs": 3069.7
+        },
+        {
+          "file": "068.jpg",
+          "at": 1796358711066.056,
+          "relativeMs": 3103.1
+        },
+        {
+          "file": "069.jpg",
+          "at": 1796358711099.388,
+          "relativeMs": 3136.4
+        },
+        {
+          "file": "070.jpg",
+          "at": 1796358711132.72,
+          "relativeMs": 3169.7
+        },
+        {
+          "file": "071.jpg",
+          "at": 1796358711166.052,
+          "relativeMs": 3203.1
+        },
+        {
+          "file": "072.jpg",
+          "at": 1796358711199.384,
+          "relativeMs": 3236.4
+        },
+        {
+          "file": "073.jpg",
+          "at": 1796358711232.716,
+          "relativeMs": 3269.7
+        },
+        {
+          "file": "074.jpg",
+          "at": 1796358711266.0479,
+          "relativeMs": 3303
+        },
+        {
+          "file": "075.jpg",
+          "at": 1796358711299.3801,
+          "relativeMs": 3336.4
+        },
+        {
+          "file": "076.jpg",
+          "at": 1796358711332.712,
+          "relativeMs": 3369.7
+        },
+        {
+          "file": "077.jpg",
+          "at": 1796358711366.043,
+          "relativeMs": 3403
+        },
+        {
+          "file": "078.jpg",
+          "at": 1796358711399.376,
+          "relativeMs": 3436.4
+        },
+        {
+          "file": "079.jpg",
+          "at": 1796358711432.708,
+          "relativeMs": 3469.7
+        },
+        {
+          "file": "080.jpg",
+          "at": 1796358711466.0398,
+          "relativeMs": 3503
+        },
+        {
+          "file": "081.jpg",
+          "at": 1796358711499.372,
+          "relativeMs": 3536.4
+        },
+        {
+          "file": "082.jpg",
+          "at": 1796358711532.704,
+          "relativeMs": 3569.7
+        },
+        {
+          "file": "083.jpg",
+          "at": 1796358711566.036,
+          "relativeMs": 3603
+        },
+        {
+          "file": "084.jpg",
+          "at": 1796358711599.3682,
+          "relativeMs": 3636.4
+        },
+        {
+          "file": "085.jpg",
+          "at": 1796358711632.7,
+          "relativeMs": 3669.7
+        },
+        {
+          "file": "086.jpg",
+          "at": 1796358711666.032,
+          "relativeMs": 3703
+        },
+        {
+          "file": "087.jpg",
+          "at": 1796358711699.364,
+          "relativeMs": 3736.4
+        },
+        {
+          "file": "088.jpg",
+          "at": 1796358711732.696,
+          "relativeMs": 3769.7
+        },
+        {
+          "file": "089.jpg",
+          "at": 1796358711766.0278,
+          "relativeMs": 3803
+        },
+        {
+          "file": "090.jpg",
+          "at": 1796358711799.36,
+          "relativeMs": 3836.4
+        },
+        {
+          "file": "091.jpg",
+          "at": 1796358711832.692,
+          "relativeMs": 3869.7
+        },
+        {
+          "file": "092.jpg",
+          "at": 1796358711866.024,
+          "relativeMs": 3903
+        },
+        {
+          "file": "093.jpg",
+          "at": 1796358711899.356,
+          "relativeMs": 3936.4
+        },
+        {
+          "file": "094.jpg",
+          "at": 1796358711932.688,
+          "relativeMs": 3969.7
+        },
+        {
+          "file": "095.jpg",
+          "at": 1796358711966.02,
+          "relativeMs": 4003
+        },
+        {
+          "file": "096.jpg",
+          "at": 1796358711999.352,
+          "relativeMs": 4036.4
+        },
+        {
+          "file": "097.jpg",
+          "at": 1796358712032.684,
+          "relativeMs": 4069.7
+        },
+        {
+          "file": "098.jpg",
+          "at": 1796358712066.0159,
+          "relativeMs": 4103
+        },
+        {
+          "file": "099.jpg",
+          "at": 1796358712099.3481,
+          "relativeMs": 4136.3
+        },
+        {
+          "file": "100.jpg",
+          "at": 1796358712132.68,
+          "relativeMs": 4169.7
+        },
+        {
+          "file": "101.jpg",
+          "at": 1796358712166.012,
+          "relativeMs": 4203
+        },
+        {
+          "file": "102.jpg",
+          "at": 1796358712199.344,
+          "relativeMs": 4236.3
+        },
+        {
+          "file": "103.jpg",
+          "at": 1796358712232.676,
+          "relativeMs": 4269.7
+        },
+        {
+          "file": "104.jpg",
+          "at": 1796358712266.0078,
+          "relativeMs": 4303
+        },
+        {
+          "file": "105.jpg",
+          "at": 1796358712299.34,
+          "relativeMs": 4336.3
+        },
+        {
+          "file": "106.jpg",
+          "at": 1796358712332.672,
+          "relativeMs": 4369.7
+        },
+        {
+          "file": "107.jpg",
+          "at": 1796358712366.004,
+          "relativeMs": 4403
+        },
+        {
+          "file": "108.jpg",
+          "at": 1796358712399.3362,
+          "relativeMs": 4436.3
+        },
+        {
+          "file": "109.jpg",
+          "at": 1796358712432.668,
+          "relativeMs": 4469.7
+        },
+        {
+          "file": "110.jpg",
+          "at": 1796358712466,
+          "relativeMs": 4503
+        },
+        {
+          "file": "111.jpg",
+          "at": 1796358712499.332,
+          "relativeMs": 4536.3
+        },
+        {
+          "file": "112.jpg",
+          "at": 1796358712549.33,
+          "relativeMs": 4586.3
+        },
+        {
+          "file": "113.jpg",
+          "at": 1796358712582.662,
+          "relativeMs": 4619.7
+        },
+        {
+          "file": "114.jpg",
+          "at": 1796358712615.994,
+          "relativeMs": 4653
+        },
+        {
+          "file": "115.jpg",
+          "at": 1796358712649.3262,
+          "relativeMs": 4686.3
+        },
+        {
+          "file": "116.jpg",
+          "at": 1796358712682.658,
+          "relativeMs": 4719.7
+        },
+        {
+          "file": "117.jpg",
+          "at": 1796358713182.638,
+          "relativeMs": 5219.6
+        },
+        {
+          "file": "scroll-settled.png",
+          "at": 1796358713403,
+          "label": "scroll-settled",
+          "relativeMs": 5440
+        }
+      ]
+    },
+    {
+      "name": "reduced",
+      "reduced": true,
+      "url": "http://localhost:5183/mau-thiep",
+      "viewport": [
+        1440,
+        900
+      ],
+      "directory": "motion\\reduced",
+      "firstPaint": 1796358713682.3,
+      "actions": [
+        {
+          "type": "navigate",
+          "at": 1796358713459
+        },
+        {
+          "type": "pointer-to-art",
+          "at": 1796358715379
+        },
+        {
+          "type": "pointer-leave",
+          "at": 1796358716295
+        },
+        {
+          "type": "native-wheel",
+          "at": 1796358717768
+        }
+      ],
+      "states": [
+        {
+          "name": "settled entrance",
+          "at": 1796358715069,
+          "scrollY": 0,
+          "mode": "paused",
+          "raf": "idle",
+          "layers": [
+            {
+              "name": "catalog-cinema-scene",
+              "x": "0px",
+              "y": "0px"
+            },
+            {
+              "name": "catalog-cinema-petal",
+              "x": "0px",
+              "y": "0px"
+            },
+            {
+              "name": "catalog-cinema-film",
+              "x": "0px",
+              "y": "0px"
+            }
+          ],
+          "search": {
+            "x": 109.71875,
+            "y": 382.0625,
+            "w": 561.59375,
+            "h": 66
+          },
+          "categories": {
+            "x": 109.71875,
+            "y": 520,
+            "w": 1205.546875,
+            "h": 94
+          },
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 1425,
+            "h": 81
+          },
+          "runningAnimations": 0
+        },
+        {
+          "name": "pointer depth",
+          "at": 1796358715986,
+          "scrollY": 0,
+          "mode": "paused",
+          "raf": "idle",
+          "layers": [
+            {
+              "name": "catalog-cinema-scene",
+              "x": "0px",
+              "y": "0px"
+            },
+            {
+              "name": "catalog-cinema-petal",
+              "x": "0px",
+              "y": "0px"
+            },
+            {
+              "name": "catalog-cinema-film",
+              "x": "0px",
+              "y": "0px"
+            }
+          ],
+          "search": {
+            "x": 109.71875,
+            "y": 382.0625,
+            "w": 561.59375,
+            "h": 66
+          },
+          "categories": {
+            "x": 109.71875,
+            "y": 520,
+            "w": 1205.546875,
+            "h": 94
+          },
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 1425,
+            "h": 81
+          },
+          "runningAnimations": 0
+        },
+        {
+          "name": "pointer restored",
+          "at": 1796358717502,
+          "scrollY": 0,
+          "mode": "paused",
+          "raf": "idle",
+          "layers": [
+            {
+              "name": "catalog-cinema-scene",
+              "x": "0px",
+              "y": "0px"
+            },
+            {
+              "name": "catalog-cinema-petal",
+              "x": "0px",
+              "y": "0px"
+            },
+            {
+              "name": "catalog-cinema-film",
+              "x": "0px",
+              "y": "0px"
+            }
+          ],
+          "search": {
+            "x": 109.71875,
+            "y": 382.0625,
+            "w": 561.59375,
+            "h": 66
+          },
+          "categories": {
+            "x": 109.71875,
+            "y": 520,
+            "w": 1205.546875,
+            "h": 94
+          },
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 1425,
+            "h": 81
+          },
+          "runningAnimations": 0
+        },
+        {
+          "name": "stationary idle dwell",
+          "at": 1796358717767,
+          "scrollY": 0,
+          "mode": "paused",
+          "raf": "idle",
+          "layers": [
+            {
+              "name": "catalog-cinema-scene",
+              "x": "0px",
+              "y": "0px"
+            },
+            {
+              "name": "catalog-cinema-petal",
+              "x": "0px",
+              "y": "0px"
+            },
+            {
+              "name": "catalog-cinema-film",
+              "x": "0px",
+              "y": "0px"
+            }
+          ],
+          "search": {
+            "x": 109.71875,
+            "y": 382.0625,
+            "w": 561.59375,
+            "h": 66
+          },
+          "categories": {
+            "x": 109.71875,
+            "y": 520,
+            "w": 1205.546875,
+            "h": 94
+          },
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 1425,
+            "h": 81
+          },
+          "runningAnimations": 0
+        },
+        {
+          "name": "scrolled below hero",
+          "at": 1796358718477,
+          "scrollY": 680,
+          "mode": "paused",
+          "raf": "idle",
+          "layers": [
+            {
+              "name": "catalog-cinema-scene",
+              "x": "0px",
+              "y": "0px"
+            },
+            {
+              "name": "catalog-cinema-petal",
+              "x": "0px",
+              "y": "0px"
+            },
+            {
+              "name": "catalog-cinema-film",
+              "x": "0px",
+              "y": "0px"
+            }
+          ],
+          "search": {
+            "x": 109.71875,
+            "y": -297.9375,
+            "w": 561.59375,
+            "h": 66
+          },
+          "categories": {
+            "x": 109.71875,
+            "y": -160,
+            "w": 1205.546875,
+            "h": 94
+          },
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 1425,
+            "h": 81
+          },
+          "runningAnimations": 0
+        }
+      ],
+      "frames": [
+        {
+          "file": "001.jpg",
+          "at": 1796358713715.95,
+          "relativeMs": 256.9
+        },
+        {
+          "file": "002.jpg",
+          "at": 1796358713749.282,
+          "relativeMs": 290.3
+        },
+        {
+          "file": "003.jpg",
+          "at": 1796358714065.936,
+          "relativeMs": 606.9
+        },
+        {
+          "file": "004.jpg",
+          "at": 1796358714099.268,
+          "relativeMs": 640.3
+        },
+        {
+          "file": "005.jpg",
+          "at": 1796358715082.562,
+          "relativeMs": 1623.6
+        },
+        {
+          "file": "entrance-settled.png",
+          "at": 1796358715378,
+          "label": "entrance-settled",
+          "relativeMs": 1919
+        },
+        {
+          "file": "pointer-settled.png",
+          "at": 1796358716293,
+          "label": "pointer-settled",
+          "relativeMs": 2834
+        },
+        {
+          "file": "008.jpg",
+          "at": 1796358717799.1199,
+          "relativeMs": 4340.1
+        },
+        {
+          "file": "009.jpg",
+          "at": 1796358717832.4521,
+          "relativeMs": 4373.5
+        },
+        {
+          "file": "010.jpg",
+          "at": 1796358717932.447,
+          "relativeMs": 4473.4
+        },
+        {
+          "file": "scroll-settled.png",
+          "at": 1796358718681,
+          "label": "scroll-settled",
+          "relativeMs": 5222
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Native motion tool did not reach rest in either normal or reduced mode; the precise cause is unconfirmed. Paired evidence uses continuous CDP screencast.",
+    "Composited frames and local event timestamps, not a hardware FPS certification."
+  ],
+  "status": "passed"
+}

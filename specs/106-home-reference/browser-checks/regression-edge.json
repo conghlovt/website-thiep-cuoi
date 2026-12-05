@@ -1,0 +1,519 @@
+{
+  "engine": "edge",
+  "fixtureDisclosure": "Only final authenticated avatar case intercepts /api/v1/auth/me with QA-only user and initials; all public route/menu/logo checks use the actual app and API.",
+  "checks": [
+    {
+      "name": "shared header logo fits /ve-lovea 1440",
+      "passed": true,
+      "details": {
+        "route": "/ve-lovea",
+        "width": 1440,
+        "pageWidth": 1425,
+        "logoHref": "/",
+        "logoText": "Lovea\nLovea",
+        "logoRect": {
+          "left": 78.375,
+          "right": 213.359375,
+          "top": 17,
+          "bottom": 61,
+          "width": 134.984375,
+          "height": 44
+        },
+        "headerHeight": 79,
+        "noOverflow": true,
+        "logoFits": true,
+        "noHomeEntry": true
+      }
+    },
+    {
+      "name": "shared header logo fits /mau-thiep 1440",
+      "passed": true,
+      "details": {
+        "route": "/mau-thiep",
+        "width": 1440,
+        "pageWidth": 1425,
+        "logoHref": "/",
+        "logoText": "Lovea\nLovea",
+        "logoRect": {
+          "left": 78.375,
+          "right": 213.359375,
+          "top": 17,
+          "bottom": 61,
+          "width": 134.984375,
+          "height": 44
+        },
+        "headerHeight": 79,
+        "noOverflow": true,
+        "logoFits": true,
+        "noHomeEntry": true
+      }
+    },
+    {
+      "name": "shared header logo fits /bang-gia 1440",
+      "passed": true,
+      "details": {
+        "route": "/bang-gia",
+        "width": 1440,
+        "pageWidth": 1425,
+        "logoHref": "/",
+        "logoText": "Lovea\nLovea",
+        "logoRect": {
+          "left": 78.375,
+          "right": 213.359375,
+          "top": 17,
+          "bottom": 61,
+          "width": 134.984375,
+          "height": 44
+        },
+        "headerHeight": 79,
+        "noOverflow": true,
+        "logoFits": true,
+        "noHomeEntry": true
+      }
+    },
+    {
+      "name": "shared header logo fits /ho-tro 1440",
+      "passed": true,
+      "details": {
+        "route": "/ho-tro",
+        "width": 1440,
+        "pageWidth": 1425,
+        "logoHref": "/",
+        "logoText": "Lovea\nLovea",
+        "logoRect": {
+          "left": 78.375,
+          "right": 213.359375,
+          "top": 17,
+          "bottom": 61,
+          "width": 134.984375,
+          "height": 44
+        },
+        "headerHeight": 79,
+        "noOverflow": true,
+        "logoFits": true,
+        "noHomeEntry": true
+      }
+    },
+    {
+      "name": "shared header logo fits /dang-nhap 1440",
+      "passed": true,
+      "details": {
+        "route": "/dang-nhap",
+        "width": 1440,
+        "pageWidth": 1440,
+        "logoHref": "/",
+        "logoText": "Lovea",
+        "logoRect": {
+          "left": 80,
+          "right": 214.984375,
+          "top": 17,
+          "bottom": 61,
+          "width": 134.984375,
+          "height": 44
+        },
+        "headerHeight": 79,
+        "noOverflow": true,
+        "logoFits": true,
+        "noHomeEntry": true
+      }
+    },
+    {
+      "name": "shared header logo fits /ve-lovea 390",
+      "passed": true,
+      "details": {
+        "route": "/ve-lovea",
+        "width": 390,
+        "pageWidth": 390,
+        "logoHref": "/",
+        "logoText": "Lovea\nLovea",
+        "logoRect": {
+          "left": 20,
+          "right": 126.96875,
+          "top": 10,
+          "bottom": 54,
+          "width": 106.96875,
+          "height": 44
+        },
+        "headerHeight": 65,
+        "noOverflow": true,
+        "logoFits": true,
+        "noHomeEntry": true
+      }
+    },
+    {
+      "name": "shared header logo fits /mau-thiep 390",
+      "passed": true,
+      "details": {
+        "route": "/mau-thiep",
+        "width": 390,
+        "pageWidth": 390,
+        "logoHref": "/",
+        "logoText": "Lovea\nLovea",
+        "logoRect": {
+          "left": 20,
+          "right": 126.96875,
+          "top": 10,
+          "bottom": 54,
+          "width": 106.96875,
+          "height": 44
+        },
+        "headerHeight": 65,
+        "noOverflow": true,
+        "logoFits": true,
+        "noHomeEntry": true
+      }
+    },
+    {
+      "name": "shared header logo fits /bang-gia 390",
+      "passed": true,
+      "details": {
+        "route": "/bang-gia",
+        "width": 390,
+        "pageWidth": 390,
+        "logoHref": "/",
+        "logoText": "Lovea\nLovea",
+        "logoRect": {
+          "left": 20,
+          "right": 126.96875,
+          "top": 10,
+          "bottom": 54,
+          "width": 106.96875,
+          "height": 44
+        },
+        "headerHeight": 65,
+        "noOverflow": true,
+        "logoFits": true,
+        "noHomeEntry": true
+      }
+    },
+    {
+      "name": "shared header logo fits /ho-tro 390",
+      "passed": true,
+      "details": {
+        "route": "/ho-tro",
+        "width": 390,
+        "pageWidth": 390,
+        "logoHref": "/",
+        "logoText": "Lovea\nLovea",
+        "logoRect": {
+          "left": 20,
+          "right": 126.96875,
+          "top": 10,
+          "bottom": 54,
+          "width": 106.96875,
+          "height": 44
+        },
+        "headerHeight": 65,
+        "noOverflow": true,
+        "logoFits": true,
+        "noHomeEntry": true
+      }
+    },
+    {
+      "name": "shared header logo fits /dang-nhap 390",
+      "passed": true,
+      "details": {
+        "route": "/dang-nhap",
+        "width": 390,
+        "pageWidth": 390,
+        "logoHref": "/",
+        "logoText": "Lovea",
+        "logoRect": {
+          "left": 20,
+          "right": 126.96875,
+          "top": 10,
+          "bottom": 54,
+          "width": 106.96875,
+          "height": 44
+        },
+        "headerHeight": 65,
+        "noOverflow": true,
+        "logoFits": true,
+        "noHomeEntry": true
+      }
+    },
+    {
+      "name": "Home mobile menu opens with four public sections and no Home entry",
+      "passed": true,
+      "details": {
+        "expanded": true,
+        "links": [
+          {
+            "text": "Về Lovea",
+            "href": "/ve-lovea"
+          },
+          {
+            "text": "Mẫu thiệp",
+            "href": "/mau-thiep"
+          },
+          {
+            "text": "Bảng giá",
+            "href": "/bang-gia"
+          },
+          {
+            "text": "Hỗ trợ",
+            "href": "/ho-tro"
+          },
+          {
+            "text": "Đăng nhập",
+            "href": "/dang-nhap"
+          }
+        ],
+        "fits": true
+      }
+    },
+    {
+      "name": "Home mobile Escape closes menu and returns focus",
+      "passed": true
+    },
+    {
+      "name": "Home mobile menu navigates to About and closes",
+      "passed": true
+    },
+    {
+      "name": "About logo returns to Home top 390",
+      "passed": true
+    },
+    {
+      "name": "About logo returns to Home top 1440",
+      "passed": true
+    },
+    {
+      "name": "Authenticated Home avatar retains seven requested menu routes and Google refresh",
+      "passed": true,
+      "details": {
+        "links": [
+          [
+            "Tổng quan",
+            "/dashboard"
+          ],
+          [
+            "Thiệp của tôi",
+            "/dashboard/invitations"
+          ],
+          [
+            "Mẫu yêu thích",
+            "/dashboard/favorites"
+          ],
+          [
+            "Tạo thiệp mới",
+            "/mau-thiep"
+          ],
+          [
+            "Thông tin cá nhân",
+            "/dashboard/profile"
+          ],
+          [
+            "Gói dịch vụ của tôi",
+            "/dashboard/plans"
+          ],
+          [
+            "Hướng dẫn",
+            "/huong-dan"
+          ]
+        ],
+        "googleRefresh": "/oauth2/authorization/google",
+        "noExcluded": true,
+        "initials": true
+      }
+    },
+    {
+      "name": "Authenticated Home avatar Escape returns focus",
+      "passed": true
+    }
+  ],
+  "layouts": [
+    {
+      "route": "/ve-lovea",
+      "width": 1440,
+      "pageWidth": 1425,
+      "logoHref": "/",
+      "logoText": "Lovea\nLovea",
+      "logoRect": {
+        "left": 78.375,
+        "right": 213.359375,
+        "top": 17,
+        "bottom": 61,
+        "width": 134.984375,
+        "height": 44
+      },
+      "headerHeight": 79,
+      "noOverflow": true,
+      "logoFits": true,
+      "noHomeEntry": true
+    },
+    {
+      "route": "/mau-thiep",
+      "width": 1440,
+      "pageWidth": 1425,
+      "logoHref": "/",
+      "logoText": "Lovea\nLovea",
+      "logoRect": {
+        "left": 78.375,
+        "right": 213.359375,
+        "top": 17,
+        "bottom": 61,
+        "width": 134.984375,
+        "height": 44
+      },
+      "headerHeight": 79,
+      "noOverflow": true,
+      "logoFits": true,
+      "noHomeEntry": true
+    },
+    {
+      "route": "/bang-gia",
+      "width": 1440,
+      "pageWidth": 1425,
+      "logoHref": "/",
+      "logoText": "Lovea\nLovea",
+      "logoRect": {
+        "left": 78.375,
+        "right": 213.359375,
+        "top": 17,
+        "bottom": 61,
+        "width": 134.984375,
+        "height": 44
+      },
+      "headerHeight": 79,
+      "noOverflow": true,
+      "logoFits": true,
+      "noHomeEntry": true
+    },
+    {
+      "route": "/ho-tro",
+      "width": 1440,
+      "pageWidth": 1425,
+      "logoHref": "/",
+      "logoText": "Lovea\nLovea",
+      "logoRect": {
+        "left": 78.375,
+        "right": 213.359375,
+        "top": 17,
+        "bottom": 61,
+        "width": 134.984375,
+        "height": 44
+      },
+      "headerHeight": 79,
+      "noOverflow": true,
+      "logoFits": true,
+      "noHomeEntry": true
+    },
+    {
+      "route": "/dang-nhap",
+      "width": 1440,
+      "pageWidth": 1440,
+      "logoHref": "/",
+      "logoText": "Lovea",
+      "logoRect": {
+        "left": 80,
+        "right": 214.984375,
+        "top": 17,
+        "bottom": 61,
+        "width": 134.984375,
+        "height": 44
+      },
+      "headerHeight": 79,
+      "noOverflow": true,
+      "logoFits": true,
+      "noHomeEntry": true
+    },
+    {
+      "route": "/ve-lovea",
+      "width": 390,
+      "pageWidth": 390,
+      "logoHref": "/",
+      "logoText": "Lovea\nLovea",
+      "logoRect": {
+        "left": 20,
+        "right": 126.96875,
+        "top": 10,
+        "bottom": 54,
+        "width": 106.96875,
+        "height": 44
+      },
+      "headerHeight": 65,
+      "noOverflow": true,
+      "logoFits": true,
+      "noHomeEntry": true
+    },
+    {
+      "route": "/mau-thiep",
+      "width": 390,
+      "pageWidth": 390,
+      "logoHref": "/",
+      "logoText": "Lovea\nLovea",
+      "logoRect": {
+        "left": 20,
+        "right": 126.96875,
+        "top": 10,
+        "bottom": 54,
+        "width": 106.96875,
+        "height": 44
+      },
+      "headerHeight": 65,
+      "noOverflow": true,
+      "logoFits": true,
+      "noHomeEntry": true
+    },
+    {
+      "route": "/bang-gia",
+      "width": 390,
+      "pageWidth": 390,
+      "logoHref": "/",
+      "logoText": "Lovea\nLovea",
+      "logoRect": {
+        "left": 20,
+        "right": 126.96875,
+        "top": 10,
+        "bottom": 54,
+        "width": 106.96875,
+        "height": 44
+      },
+      "headerHeight": 65,
+      "noOverflow": true,
+      "logoFits": true,
+      "noHomeEntry": true
+    },
+    {
+      "route": "/ho-tro",
+      "width": 390,
+      "pageWidth": 390,
+      "logoHref": "/",
+      "logoText": "Lovea\nLovea",
+      "logoRect": {
+        "left": 20,
+        "right": 126.96875,
+        "top": 10,
+        "bottom": 54,
+        "width": 106.96875,
+        "height": 44
+      },
+      "headerHeight": 65,
+      "noOverflow": true,
+      "logoFits": true,
+      "noHomeEntry": true
+    },
+    {
+      "route": "/dang-nhap",
+      "width": 390,
+      "pageWidth": 390,
+      "logoHref": "/",
+      "logoText": "Lovea",
+      "logoRect": {
+        "left": 20,
+        "right": 126.96875,
+        "top": 10,
+        "bottom": 54,
+        "width": 106.96875,
+        "height": 44
+      },
+      "headerHeight": 65,
+      "noOverflow": true,
+      "logoFits": true,
+      "noHomeEntry": true
+    }
+  ],
+  "exceptions": [],
+  "allPassed": true
+}

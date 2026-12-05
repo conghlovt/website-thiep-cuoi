@@ -1,0 +1,1 @@
+﻿const fs=require('fs');let s=fs.readFileSync('tmp/capture-nine-originals.cjs','utf8').replaceAll('nine-originals','twelve-originals').replace('[149,151,131,132,137,146,130,142,152]','[46,38,36,57,11,4,14,31,18,37,32,33]');fs.writeFileSync('tmp/capture-twelve-originals.cjs',s);

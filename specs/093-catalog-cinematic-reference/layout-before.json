@@ -1,0 +1,30 @@
+{
+  "source": "CDP layout-shift observer before reserving catalog route height",
+  "rows": [
+    {
+      "viewport": [
+        1728,
+        864
+      ],
+      "lcpMs": 996,
+      "cls": 0.3900342183185472
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "lcpMs": 592,
+      "cls": 0.3915204678362573
+    },
+    {
+      "viewport": [
+        390,
+        1200
+      ],
+      "lcpMs": 608,
+      "cls": 0
+    }
+  ],
+  "dominantSource": "Footer first visible during lazy-route fallback, then displaced below catalog content"
+}

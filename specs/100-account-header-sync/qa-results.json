@@ -1,0 +1,446 @@
+{
+  "cases": [
+    {
+      "w": 320,
+      "route": "/ve-lovea",
+      "height": 65,
+      "innerWidth": 280,
+      "brand": "27px",
+      "navFont": "11px",
+      "accountDisplay": "none",
+      "accountHeight": 0,
+      "createDisplay": "none",
+      "createRadius": "999px",
+      "menuBackground": "rgb(121, 12, 36)",
+      "menuWidth": 44,
+      "alternate": false,
+      "clientWidth": 320,
+      "scrollWidth": 320,
+      "popup": {
+        "width": 240,
+        "font": "13px",
+        "targets": [
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "links": [
+          "/ve-lovea",
+          "/mau-thiep",
+          "/bang-gia",
+          "/ho-tro",
+          "/dang-nhap"
+        ]
+      },
+      "escapeFocus": true
+    },
+    {
+      "w": 320,
+      "route": "/dang-nhap",
+      "height": 65,
+      "innerWidth": 280,
+      "brand": "27px",
+      "navFont": "11px",
+      "accountDisplay": "none",
+      "accountHeight": 0,
+      "createDisplay": "none",
+      "createRadius": "999px",
+      "menuBackground": "rgb(121, 12, 36)",
+      "menuWidth": 44,
+      "alternate": false,
+      "clientWidth": 320,
+      "scrollWidth": 320,
+      "popup": {
+        "width": 240,
+        "font": "13px",
+        "targets": [
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "links": [
+          "/ve-lovea",
+          "/mau-thiep",
+          "/bang-gia",
+          "/ho-tro",
+          "/dang-nhap"
+        ]
+      },
+      "escapeFocus": true
+    },
+    {
+      "w": 320,
+      "route": "/dang-ky",
+      "height": 65,
+      "innerWidth": 280,
+      "brand": "27px",
+      "navFont": "11px",
+      "accountDisplay": "none",
+      "accountHeight": 0,
+      "createDisplay": "none",
+      "createRadius": "999px",
+      "menuBackground": "rgb(121, 12, 36)",
+      "menuWidth": 44,
+      "alternate": false,
+      "clientWidth": 320,
+      "scrollWidth": 320,
+      "popup": {
+        "width": 240,
+        "font": "13px",
+        "targets": [
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "links": [
+          "/ve-lovea",
+          "/mau-thiep",
+          "/bang-gia",
+          "/ho-tro",
+          "/dang-nhap"
+        ]
+      },
+      "escapeFocus": true
+    },
+    {
+      "w": 390,
+      "route": "/ve-lovea",
+      "height": 65,
+      "innerWidth": 350,
+      "brand": "27px",
+      "navFont": "11px",
+      "accountDisplay": "none",
+      "accountHeight": 0,
+      "createDisplay": "none",
+      "createRadius": "999px",
+      "menuBackground": "rgb(121, 12, 36)",
+      "menuWidth": 44,
+      "alternate": false,
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "popup": {
+        "width": 240,
+        "font": "13px",
+        "targets": [
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "links": [
+          "/ve-lovea",
+          "/mau-thiep",
+          "/bang-gia",
+          "/ho-tro",
+          "/dang-nhap"
+        ]
+      },
+      "escapeFocus": true
+    },
+    {
+      "w": 390,
+      "route": "/dang-nhap",
+      "height": 65,
+      "innerWidth": 350,
+      "brand": "27px",
+      "navFont": "11px",
+      "accountDisplay": "none",
+      "accountHeight": 0,
+      "createDisplay": "none",
+      "createRadius": "999px",
+      "menuBackground": "rgb(121, 12, 36)",
+      "menuWidth": 44,
+      "alternate": false,
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "popup": {
+        "width": 240,
+        "font": "13px",
+        "targets": [
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "links": [
+          "/ve-lovea",
+          "/mau-thiep",
+          "/bang-gia",
+          "/ho-tro",
+          "/dang-nhap"
+        ]
+      },
+      "escapeFocus": true
+    },
+    {
+      "w": 390,
+      "route": "/dang-ky",
+      "height": 65,
+      "innerWidth": 350,
+      "brand": "27px",
+      "navFont": "11px",
+      "accountDisplay": "none",
+      "accountHeight": 0,
+      "createDisplay": "none",
+      "createRadius": "999px",
+      "menuBackground": "rgb(121, 12, 36)",
+      "menuWidth": 44,
+      "alternate": false,
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "popup": {
+        "width": 240,
+        "font": "13px",
+        "targets": [
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "links": [
+          "/ve-lovea",
+          "/mau-thiep",
+          "/bang-gia",
+          "/ho-tro",
+          "/dang-nhap"
+        ]
+      },
+      "escapeFocus": true
+    },
+    {
+      "w": 820,
+      "route": "/ve-lovea",
+      "height": 65,
+      "innerWidth": 780,
+      "brand": "28px",
+      "navFont": "11px",
+      "accountDisplay": "flex",
+      "accountHeight": 44,
+      "createDisplay": "flex",
+      "createRadius": "999px",
+      "menuBackground": "rgb(121, 12, 36)",
+      "menuWidth": 44,
+      "alternate": false,
+      "clientWidth": 820,
+      "scrollWidth": 820,
+      "popup": {
+        "width": 240,
+        "font": "13px",
+        "targets": [
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "links": [
+          "/ve-lovea",
+          "/mau-thiep",
+          "/bang-gia",
+          "/ho-tro",
+          "/dang-nhap"
+        ]
+      },
+      "escapeFocus": true
+    },
+    {
+      "w": 820,
+      "route": "/dang-nhap",
+      "height": 65,
+      "innerWidth": 780,
+      "brand": "28px",
+      "navFont": "11px",
+      "accountDisplay": "flex",
+      "accountHeight": 44,
+      "createDisplay": "flex",
+      "createRadius": "999px",
+      "menuBackground": "rgb(121, 12, 36)",
+      "menuWidth": 44,
+      "alternate": false,
+      "clientWidth": 820,
+      "scrollWidth": 820,
+      "popup": {
+        "width": 240,
+        "font": "13px",
+        "targets": [
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "links": [
+          "/ve-lovea",
+          "/mau-thiep",
+          "/bang-gia",
+          "/ho-tro",
+          "/dang-nhap"
+        ]
+      },
+      "escapeFocus": true
+    },
+    {
+      "w": 820,
+      "route": "/dang-ky",
+      "height": 65,
+      "innerWidth": 780,
+      "brand": "28px",
+      "navFont": "11px",
+      "accountDisplay": "flex",
+      "accountHeight": 44,
+      "createDisplay": "flex",
+      "createRadius": "999px",
+      "menuBackground": "rgb(121, 12, 36)",
+      "menuWidth": 44,
+      "alternate": false,
+      "clientWidth": 820,
+      "scrollWidth": 820,
+      "popup": {
+        "width": 240,
+        "font": "13px",
+        "targets": [
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "links": [
+          "/ve-lovea",
+          "/mau-thiep",
+          "/bang-gia",
+          "/ho-tro",
+          "/dang-nhap"
+        ]
+      },
+      "escapeFocus": true
+    },
+    {
+      "w": 1024,
+      "route": "/ve-lovea",
+      "height": 61,
+      "innerWidth": 898,
+      "brand": "28px",
+      "navFont": "11px",
+      "accountDisplay": "flex",
+      "accountHeight": 32,
+      "createDisplay": "flex",
+      "createRadius": "999px",
+      "menuBackground": "rgb(121, 12, 36)",
+      "menuWidth": 0,
+      "alternate": false,
+      "clientWidth": 1009,
+      "scrollWidth": 1009
+    },
+    {
+      "w": 1024,
+      "route": "/dang-nhap",
+      "height": 61,
+      "innerWidth": 911.359375,
+      "brand": "28px",
+      "navFont": "11px",
+      "accountDisplay": "flex",
+      "accountHeight": 32,
+      "createDisplay": "flex",
+      "createRadius": "999px",
+      "menuBackground": "rgb(121, 12, 36)",
+      "menuWidth": 0,
+      "alternate": false,
+      "clientWidth": 1024,
+      "scrollWidth": 1024
+    },
+    {
+      "w": 1024,
+      "route": "/dang-ky",
+      "height": 61,
+      "innerWidth": 911.359375,
+      "brand": "28px",
+      "navFont": "11px",
+      "accountDisplay": "flex",
+      "accountHeight": 32,
+      "createDisplay": "flex",
+      "createRadius": "999px",
+      "menuBackground": "rgb(121, 12, 36)",
+      "menuWidth": 0,
+      "alternate": false,
+      "clientWidth": 1024,
+      "scrollWidth": 1024
+    },
+    {
+      "w": 1440,
+      "route": "/ve-lovea",
+      "height": 79,
+      "innerWidth": 1268.25,
+      "brand": "37px",
+      "navFont": "11px",
+      "accountDisplay": "flex",
+      "accountHeight": 32,
+      "createDisplay": "flex",
+      "createRadius": "999px",
+      "menuBackground": "rgb(121, 12, 36)",
+      "menuWidth": 0,
+      "alternate": false,
+      "clientWidth": 1425,
+      "scrollWidth": 1425
+    },
+    {
+      "w": 1440,
+      "route": "/dang-nhap",
+      "height": 79,
+      "innerWidth": 1280,
+      "brand": "37px",
+      "navFont": "11px",
+      "accountDisplay": "flex",
+      "accountHeight": 32,
+      "createDisplay": "flex",
+      "createRadius": "999px",
+      "menuBackground": "rgb(121, 12, 36)",
+      "menuWidth": 0,
+      "alternate": false,
+      "clientWidth": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "w": 1440,
+      "route": "/dang-ky",
+      "height": 79,
+      "innerWidth": 1280,
+      "brand": "37px",
+      "navFont": "11px",
+      "accountDisplay": "flex",
+      "accountHeight": 32,
+      "createDisplay": "flex",
+      "createRadius": "999px",
+      "menuBackground": "rgb(121, 12, 36)",
+      "menuWidth": 0,
+      "alternate": false,
+      "clientWidth": 1440,
+      "scrollWidth": 1440
+    }
+  ],
+  "checks": {
+    "same_geometry_320": true,
+    "same_popup_320": true,
+    "same_geometry_390": true,
+    "same_popup_390": true,
+    "same_geometry_820": true,
+    "same_popup_820": true,
+    "same_geometry_1024": true,
+    "same_geometry_1440": true,
+    "outsideClose": true,
+    "registrationStillAccessible": true,
+    "formStillPresent": true,
+    "reducedMenu": true
+  },
+  "exceptions": [],
+  "allPassed": true
+}

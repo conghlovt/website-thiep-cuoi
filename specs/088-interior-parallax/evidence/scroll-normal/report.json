@@ -1,0 +1,118 @@
+{
+  "method": "Nine controlled scroll-position samples at20px increments; final sample held250ms. Evidence of scroll-linked positions, not continuous FPS measurement.",
+  "reducedMotion": false,
+  "viewport": {
+    "width": 1000,
+    "height": 760
+  },
+  "rows": [
+    {
+      "frame": 0,
+      "scrollY": 947,
+      "stageTop": 250.375,
+      "offset": "-14.04px",
+      "layers": [
+        "0px -12.636px",
+        "0px 9.126px",
+        "0px -6.318px",
+        "0px 14.04px"
+      ]
+    },
+    {
+      "frame": 1,
+      "scrollY": 967,
+      "stageTop": 230.375,
+      "offset": "-12.04px",
+      "layers": [
+        "0px -10.836px",
+        "0px 7.826px",
+        "0px -5.418px",
+        "0px 12.04px"
+      ]
+    },
+    {
+      "frame": 2,
+      "scrollY": 987,
+      "stageTop": 210.375,
+      "offset": "-10.04px",
+      "layers": [
+        "0px -9.036px",
+        "0px 6.526px",
+        "0px -4.518px",
+        "0px 10.04px"
+      ]
+    },
+    {
+      "frame": 3,
+      "scrollY": 1007,
+      "stageTop": 190.375,
+      "offset": "-8.04px",
+      "layers": [
+        "0px -7.236px",
+        "0px 5.226px",
+        "0px -3.618px",
+        "0px 8.04px"
+      ]
+    },
+    {
+      "frame": 4,
+      "scrollY": 1027,
+      "stageTop": 170.375,
+      "offset": "-6.04px",
+      "layers": [
+        "0px -5.436px",
+        "0px 3.926px",
+        "0px -2.718px",
+        "0px 6.04px"
+      ]
+    },
+    {
+      "frame": 5,
+      "scrollY": 1047,
+      "stageTop": 150.375,
+      "offset": "-4.04px",
+      "layers": [
+        "0px -3.636px",
+        "0px 2.626px",
+        "0px -1.818px",
+        "0px 4.04px"
+      ]
+    },
+    {
+      "frame": 6,
+      "scrollY": 1067,
+      "stageTop": 130.375,
+      "offset": "-2.04px",
+      "layers": [
+        "0px -1.836px",
+        "0px 1.326px",
+        "0px -0.918px",
+        "0px 2.04px"
+      ]
+    },
+    {
+      "frame": 7,
+      "scrollY": 1087,
+      "stageTop": 110.375,
+      "offset": "-0.04px",
+      "layers": [
+        "0px -0.036px",
+        "0px 0.026px",
+        "0px -0.018px",
+        "0px 0.04px"
+      ]
+    },
+    {
+      "frame": 8,
+      "scrollY": 1087,
+      "stageTop": 110.375,
+      "offset": "-0.04px",
+      "layers": [
+        "0px -0.036px",
+        "0px 0.026px",
+        "0px -0.018px",
+        "0px 0.04px"
+      ]
+    }
+  ]
+}

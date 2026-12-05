@@ -1,0 +1,21 @@
+{
+  "checks": [
+    "Fly-by does not leave a frame",
+    "Actual hidden tab releases frame immediately",
+    "Filtering/unmount cannot retain active frame",
+    "404 keeps the poster and removes invalid browsing document",
+    "Information action still works after preview failure",
+    "A fresh interaction retries successfully",
+    "Live reduced-motion change stops forward travel",
+    "Manual stepping reaches the actual last section",
+    "No application JavaScript exceptions in edge cases"
+  ],
+  "bottomContent": {
+    "top": 7642,
+    "bottom": 7642,
+    "text": 1746,
+    "images": 2
+  },
+  "status": "passed",
+  "exceptions": []
+}

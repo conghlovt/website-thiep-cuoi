@@ -1,0 +1,11 @@
+{
+  "generator": "Real local application screenshot (Chrome CDP)",
+  "prompt": "Sourced asset: actual Lovea editor at /editor-template/thiep-cuoi-122, captured in isolated QA browser profile on port 9350 at 1600x1000. Native Lịch & sự kiện panel selected, then native Ruột thiệp (Đóng bìa) button activated to show the original clean CL122 cover. No user data/source changed; no explicit Save or Publish action; no image replacement, DOM masking, compositing, or synthetic interface. Screenshot retains actual original sample data, including 16/12/2025. WebP conversion only.",
+  "original": "specs/098-about-reference/assets/editor-real.png",
+  "dimensions": [
+    1600,
+    1000
+  ],
+  "sha256_original": "2b964e029327391b8e6310858a0a96fd88fb7eac28b182147ea710e5e46935c1",
+  "sha256_webp": "450ee33fd3b1fe00cae1481e1c39fc3f35bbd94a1159beff04c7dcabc538ce24"
+}

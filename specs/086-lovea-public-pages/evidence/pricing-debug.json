@@ -1,0 +1,41 @@
+{
+  "rows": [
+    {
+      "route": "bang-gia",
+      "width": 390,
+      "title": "Bảng giá linh hoạt cho mọi nhu cầu | Lovea",
+      "heading": "Bảng giá linh hoạt cho mọi nhu cầu",
+      "height": 5143,
+      "innerWidth": 390,
+      "visualWidth": 390,
+      "headerWidth": 390,
+      "menuRight": 374,
+      "overflow": false,
+      "nav": [
+        {
+          "text": "Về Lovea",
+          "href": "/ve-lovea",
+          "active": null
+        },
+        {
+          "text": "Mẫu thiệp",
+          "href": "/mau-thiep",
+          "active": null
+        },
+        {
+          "text": "Bảng giá",
+          "href": "/bang-gia",
+          "active": "page"
+        },
+        {
+          "text": "Hỗ trợ",
+          "href": "/ho-tro",
+          "active": null
+        }
+      ],
+      "broken": [],
+      "fonts": true
+    }
+  ],
+  "errors": []
+}

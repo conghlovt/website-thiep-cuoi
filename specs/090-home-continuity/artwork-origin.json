@@ -1,0 +1,16 @@
+[
+  {
+    "asset": "/images/covers/v5/CL122/photo.webp",
+    "origin": "Existing local photo shipped with CL122 at /images/covers/v5/CL122/photo.webp, used through loveaMediaManifest.ts. Reused with no new image generation or pixel changes in spec090.",
+    "decodedPixelSha256": "833def95997e90dbb1a021e6130c959244ca0ecfef17af713d36a0361548a7e9",
+    "sha256": "9c94d292b247cd1660bab5383b069f3df0c5476faab3af7b2701bbbfdbd51fa6",
+    "pixelsUnchanged": true
+  },
+  {
+    "asset": "/media/lovea/editor-cl122.jpg",
+    "origin": "Existing local real editor screenshot /media/lovea/editor-cl122.jpg, recorded in specs/085-lovea-introduction. Reused with no pixel changes in spec090.",
+    "decodedPixelSha256": "5fbf0804fc926ebd64d84c23419a7008ba180f4334c6fb2a1433340df6a67a8a",
+    "sha256": "0f2f41988cecb706d84af881b7eacaf3b1c56fcbd5f0525ec9e556344106c3b5",
+    "pixelsUnchanged": true
+  }
+]

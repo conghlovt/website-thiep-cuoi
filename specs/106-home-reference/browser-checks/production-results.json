@@ -1,0 +1,57 @@
+{
+  "origin": "http://127.0.0.1:5184",
+  "bundle": "vite production preview",
+  "fixture": false,
+  "checks": [
+    {
+      "name": "production13regions1440",
+      "passed": true
+    },
+    {
+      "name": "productionlayout1440",
+      "passed": true
+    },
+    {
+      "name": "productioncanonical1440",
+      "passed": true
+    },
+    {
+      "name": "productionFAQEnter1440",
+      "passed": true
+    },
+    {
+      "name": "productionFAQSpace1440",
+      "passed": true
+    },
+    {
+      "name": "productionnoFakePlayer1440",
+      "passed": true
+    },
+    {
+      "name": "production13regions390",
+      "passed": true
+    },
+    {
+      "name": "productionlayout390",
+      "passed": true
+    },
+    {
+      "name": "productioncanonical390",
+      "passed": true
+    },
+    {
+      "name": "productionFAQEnter390",
+      "passed": true
+    },
+    {
+      "name": "productionFAQSpace390",
+      "passed": true
+    },
+    {
+      "name": "productionnoFakePlayer390",
+      "passed": true
+    }
+  ],
+  "runtimeErrors": [],
+  "allPassed": true
+}

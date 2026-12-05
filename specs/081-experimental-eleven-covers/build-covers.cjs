@@ -1,5 +1,5 @@
 const fs=require('fs'),path=require('path');
-const root='THIEP_CUOI_ONL/frontend/public',out=root+'/images/covers/v5',profiles={};
+const root='THIEP_CUOI_ONL/fe/web/public',out=root+'/images/covers/v5',profiles={};
 const L=(key,text,box,size,color,font='serif')=>({key,text,box,size,color,font});
 const R=(x,y,w,h,c,stroke='none')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}" stroke="${stroke}" stroke-width="3"/>`;
 const P=(d,c,stroke='none')=>`<path d="${d}" fill="${c}" stroke="${stroke}" stroke-width="3"/>`;
@@ -43,4 +43,4 @@ for(const e of require('./inventory.json')){
  if(d.secondary!==undefined){const item=photos[d.secondary],file='secondary'+path.extname(item.path);fs.copyFileSync(root+item.path,dir+'/'+file);p.secondaryPhoto={url:'/images/covers/v5/'+e.code+'/'+file,box:[765,600,380,420],position:'center 25%'}}
  profiles[e.slug]=p;
 }
-fs.writeFileSync('THIEP_CUOI_ONL/frontend/src/features/invitation/experimentalEntryProfiles.json',JSON.stringify(profiles,null,2)+'\n');fs.writeFileSync('specs/081-experimental-eleven-covers/designs.json',JSON.stringify(c,null,2));console.log('Built',Object.keys(profiles).length,'experimental covers');
+fs.writeFileSync('THIEP_CUOI_ONL/fe/web/src/features/invitation/experimentalEntryProfiles.json',JSON.stringify(profiles,null,2)+'\n');fs.writeFileSync('specs/081-experimental-eleven-covers/designs.json',JSON.stringify(c,null,2));console.log('Built',Object.keys(profiles).length,'experimental covers');

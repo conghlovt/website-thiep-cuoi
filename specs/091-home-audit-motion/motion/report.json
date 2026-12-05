@@ -1,0 +1,442 @@
+{
+  "normal": {
+    "text": [
+      {
+        "enter": "running",
+        "translate": "-12px",
+        "scale": "none",
+        "clip": "none",
+        "opacity": "1",
+        "x": 80.5,
+        "y": 140.296875,
+        "width": 583.890625,
+        "height": 138.21875,
+        "animations": 1,
+        "managed": 1
+      },
+      {
+        "enter": "running",
+        "translate": "-0.639807px",
+        "scale": "none",
+        "clip": "none",
+        "opacity": "1",
+        "x": 91.86019134521484,
+        "y": 140.296875,
+        "width": 583.890625,
+        "height": 138.21875,
+        "animations": 1,
+        "managed": 1
+      },
+      {
+        "enter": "running",
+        "translate": "-0.0136105px",
+        "scale": "none",
+        "clip": "none",
+        "opacity": "1",
+        "x": 92.48638916015625,
+        "y": 140.296875,
+        "width": 583.890625,
+        "height": 138.21875,
+        "animations": 1,
+        "managed": 1
+      },
+      {
+        "enter": "done",
+        "translate": "none",
+        "scale": "none",
+        "clip": "none",
+        "opacity": "1",
+        "x": 92.5,
+        "y": 140.296875,
+        "width": 583.890625,
+        "height": 138.21875,
+        "animations": 0,
+        "managed": 0
+      }
+    ],
+    "image": [
+      {
+        "enter": "running",
+        "translate": "none",
+        "scale": "1.01261",
+        "clip": "inset(0px 0px 5.04232%)",
+        "opacity": "1",
+        "x": 87.88491821289062,
+        "y": 136.64688110351562,
+        "width": 741.448974609375,
+        "height": 463.3937683105469,
+        "animations": 1,
+        "managed": 2
+      },
+      {
+        "enter": "running",
+        "translate": "none",
+        "scale": "1.00107",
+        "clip": "inset(0px 0px 0.429137%)",
+        "opacity": "1",
+        "x": 92.10720825195312,
+        "y": 139.2857666015625,
+        "width": 733.00439453125,
+        "height": 458.115966796875,
+        "animations": 1,
+        "managed": 2
+      },
+      {
+        "enter": "running",
+        "translate": "none",
+        "scale": "1.00005",
+        "clip": "inset(0px 0px 0.0190842%)",
+        "opacity": "1",
+        "x": 92.4825439453125,
+        "y": 139.5203399658203,
+        "width": 732.253662109375,
+        "height": 457.6468505859375,
+        "animations": 1,
+        "managed": 2
+      },
+      {
+        "enter": "done",
+        "translate": "none",
+        "scale": "none",
+        "clip": "none",
+        "opacity": "1",
+        "x": 92.5,
+        "y": 139.53125,
+        "width": 732.21875,
+        "height": 457.625,
+        "animations": 0,
+        "managed": 0
+      }
+    ],
+    "cards": [
+      {
+        "enter": "running",
+        "translate": "0px 12.7525px",
+        "scale": "none",
+        "clip": "none",
+        "opacity": "1",
+        "x": 92.5,
+        "y": 152.31504821777344,
+        "width": 397.328125,
+        "height": 416.375,
+        "animations": 1,
+        "managed": 4
+      },
+      {
+        "enter": "running",
+        "translate": "0px 0.381782px",
+        "scale": "none",
+        "clip": "none",
+        "opacity": "1",
+        "x": 92.5,
+        "y": 139.94427490234375,
+        "width": 397.328125,
+        "height": 416.375,
+        "animations": 1,
+        "managed": 4
+      },
+      {
+        "enter": "running",
+        "translate": "0px 0.000455698px",
+        "scale": "none",
+        "clip": "none",
+        "opacity": "1",
+        "x": 92.5,
+        "y": 139.56295776367188,
+        "width": 397.328125,
+        "height": 416.3750305175781,
+        "animations": 1,
+        "managed": 4
+      },
+      {
+        "enter": "done",
+        "translate": "none",
+        "scale": "none",
+        "clip": "none",
+        "opacity": "1",
+        "x": 92.5,
+        "y": 139.5625,
+        "width": 397.328125,
+        "height": 416.375,
+        "animations": 0,
+        "managed": 0
+      }
+    ],
+    "button": [
+      {
+        "translate": "none",
+        "scale": "none",
+        "clip": "none",
+        "opacity": "1",
+        "x": 92.5,
+        "y": 510.328125,
+        "width": 215.4375,
+        "height": 48,
+        "animations": 0,
+        "managed": 0
+      },
+      {
+        "translate": "none",
+        "scale": "1",
+        "clip": "none",
+        "opacity": "1",
+        "x": 92.5,
+        "y": 510.328125,
+        "width": 215.4375,
+        "height": 48,
+        "animations": 1,
+        "managed": 0
+      },
+      {
+        "translate": "none",
+        "scale": "1",
+        "clip": "none",
+        "opacity": "1",
+        "x": 92.5,
+        "y": 510.328125,
+        "width": 215.4375,
+        "height": 48,
+        "animations": 0,
+        "managed": 0
+      },
+      {
+        "translate": "none",
+        "scale": "1",
+        "clip": "none",
+        "opacity": "1",
+        "x": 92.5,
+        "y": 510.328125,
+        "width": 215.4375,
+        "height": 48,
+        "animations": 0,
+        "managed": 0
+      }
+    ]
+  },
+  "reduced": {
+    "text": [
+      {
+        "enter": "done",
+        "translate": "none",
+        "scale": "none",
+        "clip": "none",
+        "opacity": "1",
+        "x": 92.5,
+        "y": 140.296875,
+        "width": 583.890625,
+        "height": 138.21875,
+        "animations": 0,
+        "managed": 0
+      },
+      {
+        "enter": "done",
+        "translate": "none",
+        "scale": "none",
+        "clip": "none",
+        "opacity": "1",
+        "x": 92.5,
+        "y": 140.296875,
+        "width": 583.890625,
+        "height": 138.21875,
+        "animations": 0,
+        "managed": 0
+      },
+      {
+        "enter": "done",
+        "translate": "none",
+        "scale": "none",
+        "clip": "none",
+        "opacity": "1",
+        "x": 92.5,
+        "y": 140.296875,
+        "width": 583.890625,
+        "height": 138.21875,
+        "animations": 0,
+        "managed": 0
+      },
+      {
+        "enter": "done",
+        "translate": "none",
+        "scale": "none",
+        "clip": "none",
+        "opacity": "1",
+        "x": 92.5,
+        "y": 140.296875,
+        "width": 583.890625,
+        "height": 138.21875,
+        "animations": 0,
+        "managed": 0
+      }
+    ],
+    "image": [
+      {
+        "enter": "done",
+        "translate": "none",
+        "scale": "none",
+        "clip": "none",
+        "opacity": "1",
+        "x": 92.5,
+        "y": 139.53125,
+        "width": 732.21875,
+        "height": 457.625,
+        "animations": 0,
+        "managed": 0
+      },
+      {
+        "enter": "done",
+        "translate": "none",
+        "scale": "none",
+        "clip": "none",
+        "opacity": "1",
+        "x": 92.5,
+        "y": 139.53125,
+        "width": 732.21875,
+        "height": 457.625,
+        "animations": 0,
+        "managed": 0
+      },
+      {
+        "enter": "done",
+        "translate": "none",
+        "scale": "none",
+        "clip": "none",
+        "opacity": "1",
+        "x": 92.5,
+        "y": 139.53125,
+        "width": 732.21875,
+        "height": 457.625,
+        "animations": 0,
+        "managed": 0
+      },
+      {
+        "enter": "done",
+        "translate": "none",
+        "scale": "none",
+        "clip": "none",
+        "opacity": "1",
+        "x": 92.5,
+        "y": 139.53125,
+        "width": 732.21875,
+        "height": 457.625,
+        "animations": 0,
+        "managed": 0
+      }
+    ],
+    "cards": [
+      {
+        "enter": "done",
+        "translate": "none",
+        "scale": "none",
+        "clip": "none",
+        "opacity": "1",
+        "x": 92.5,
+        "y": 139.5625,
+        "width": 397.328125,
+        "height": 416.375,
+        "animations": 0,
+        "managed": 0
+      },
+      {
+        "enter": "done",
+        "translate": "none",
+        "scale": "none",
+        "clip": "none",
+        "opacity": "1",
+        "x": 92.5,
+        "y": 139.5625,
+        "width": 397.328125,
+        "height": 416.375,
+        "animations": 0,
+        "managed": 0
+      },
+      {
+        "enter": "done",
+        "translate": "none",
+        "scale": "none",
+        "clip": "none",
+        "opacity": "1",
+        "x": 92.5,
+        "y": 139.5625,
+        "width": 397.328125,
+        "height": 416.375,
+        "animations": 0,
+        "managed": 0
+      },
+      {
+        "enter": "done",
+        "translate": "none",
+        "scale": "none",
+        "clip": "none",
+        "opacity": "1",
+        "x": 92.5,
+        "y": 139.5625,
+        "width": 397.328125,
+        "height": 416.375,
+        "animations": 0,
+        "managed": 0
+      }
+    ],
+    "button": [
+      {
+        "translate": "none",
+        "scale": "none",
+        "clip": "none",
+        "opacity": "1",
+        "x": 92.5,
+        "y": 510.328125,
+        "width": 215.4375,
+        "height": 48,
+        "animations": 0,
+        "managed": 0
+      },
+      {
+        "translate": "none",
+        "scale": "1",
+        "clip": "none",
+        "opacity": "1",
+        "x": 92.5,
+        "y": 510.328125,
+        "width": 215.4375,
+        "height": 48,
+        "animations": 1,
+        "managed": 0
+      },
+      {
+        "translate": "none",
+        "scale": "1",
+        "clip": "none",
+        "opacity": "1",
+        "x": 92.5,
+        "y": 510.328125,
+        "width": 215.4375,
+        "height": 48,
+        "animations": 0,
+        "managed": 0
+      },
+      {
+        "translate": "none",
+        "scale": "1",
+        "clip": "none",
+        "opacity": "1",
+        "x": 92.5,
+        "y": 510.328125,
+        "width": 215.4375,
+        "height": 48,
+        "animations": 0,
+        "managed": 0
+      }
+    ]
+  },
+  "checks": {
+    "onceOnly": true,
+    "visibleFallback": true,
+    "reducedInterrupt": true,
+    "focusInterrupt": true,
+    "offscreenFinish": true,
+    "unmountCleanup": true,
+    "stableHoverTargets": true,
+    "maxFour": true,
+    "textOpacityOne": true
+  },
+  "limits": "Chromium CDP discrete frames; no FPS or physical device claim."
+}

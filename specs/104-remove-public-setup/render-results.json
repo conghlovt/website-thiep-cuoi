@@ -1,0 +1,20 @@
+{
+  "renders": [
+    {
+      "width": 390,
+      "form": true,
+      "technicalGuide": false,
+      "google": true,
+      "header": true
+    },
+    {
+      "width": 1440,
+      "form": true,
+      "technicalGuide": false,
+      "google": true,
+      "header": true
+    }
+  ],
+  "errors": [],
+  "allPassed": true
+}

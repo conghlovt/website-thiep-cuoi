@@ -1,7 +1,7 @@
 import html,re,shutil
 from pathlib import Path
 source=Path('specs/082-remaining-wedding-covers')
-target=Path('THIEP_CUOI_ONL/frontend/public/reports/illustrated-nineteen')
+target=Path('THIEP_CUOI_ONL/fe/web/public/reports/illustrated-nineteen')
 target.mkdir(parents=True,exist_ok=True)
 for name in ['covers-overview.jpg','long-names-overview.jpg','opening-frames.jpg','gallery-CL47.jpg','gallery-CL126.jpg']:
     shutil.copy2(source/name,target/name)

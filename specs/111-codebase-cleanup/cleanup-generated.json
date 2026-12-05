@@ -1,0 +1,660 @@
+﻿[
+    {
+        "path":  ".tmp-cdp-probe",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  105007344,
+        "files":  1294
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/PIL/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  1396994,
+        "files":  97
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  3819,
+        "files":  3
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  59519,
+        "files":  7
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/build_env/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  35539,
+        "files":  6
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/cli/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  138886,
+        "files":  13
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/commands/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  174928,
+        "files":  19
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/distributions/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  17832,
+        "files":  5
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/exceptions/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  58748,
+        "files":  8
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/index/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  80164,
+        "files":  4
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/locations/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  33699,
+        "files":  4
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/metadata/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  62885,
+        "files":  5
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/metadata/importlib/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  25919,
+        "files":  4
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/models/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  62012,
+        "files":  13
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/network/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  89477,
+        "files":  8
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/operations/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  48923,
+        "files":  4
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/operations/build/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  15308,
+        "files":  6
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/operations/install/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  42636,
+        "files":  2
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/req/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  137475,
+        "files":  8
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/resolution/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  1353,
+        "files":  2
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/resolution/legacy/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  22845,
+        "files":  2
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/resolution/resolvelib/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  128636,
+        "files":  9
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/utils/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  176212,
+        "files":  26
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/vcs/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  74785,
+        "files":  6
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  4627,
+        "files":  1
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/cachecontrol/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  48528,
+        "files":  9
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/cachecontrol/caches/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  10202,
+        "files":  3
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/certifi/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  3045,
+        "files":  3
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/certifi/tests/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  1753,
+        "files":  2
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/distlib/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  176928,
+        "files":  5
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/distro/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  55044,
+        "files":  3
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/idna/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  175274,
+        "files":  10
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/msgpack/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  54761,
+        "files":  4
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/packaging/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  439701,
+        "files":  20
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/packaging/licenses/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  55644,
+        "files":  2
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/pkg_resources/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  161249,
+        "files":  1
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/platformdirs/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  175070,
+        "files":  12
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/pygments/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  141572,
+        "files":  15
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/pygments/filters/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  37917,
+        "files":  1
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/pygments/formatters/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  11122,
+        "files":  2
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/pygments/lexers/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  128819,
+        "files":  3
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/pygments/styles/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  6625,
+        "files":  2
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/pyproject_hooks/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  19940,
+        "files":  2
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/pyproject_hooks/_in_process/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  17510,
+        "files":  2
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/requests/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  242621,
+        "files":  19
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/resolvelib/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  26496,
+        "files":  4
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/resolvelib/resolvers/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  35693,
+        "files":  5
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/rich/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  1136480,
+        "files":  76
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/rich/_unicode_data/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  168077,
+        "files":  23
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/tomli/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  34566,
+        "files":  4
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/tomli_w/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  10678,
+        "files":  2
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/truststore/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  59025,
+        "files":  6
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/urllib3/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  246364,
+        "files":  12
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/urllib3/contrib/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  38519,
+        "files":  3
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/urllib3/contrib/emscripten/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  53781,
+        "files":  5
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/urllib3/http2/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  22391,
+        "files":  3
+    },
+    {
+        "path":  ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/urllib3/util/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  113904,
+        "files":  13
+    },
+    {
+        "path":  ".tmp-b47-qa/profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  328849972,
+        "files":  1396
+    },
+    {
+        "path":  ".tmp-batch36/catalog-chrome-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  284739316,
+        "files":  1341
+    },
+    {
+        "path":  ".tmp-batch36/b47-baseline/chrome-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  156003512,
+        "files":  1030
+    },
+    {
+        "path":  ".tmp-batch36/b47-final/chrome-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  315857391,
+        "files":  1341
+    },
+    {
+        "path":  ".tmp-batch36/completion-audit/chrome-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  397493532,
+        "files":  1492
+    },
+    {
+        "path":  ".tmp-batch36/completion-final/chrome-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  404453171,
+        "files":  1554
+    },
+    {
+        "path":  ".tmp-batch36/detail/profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  397604249,
+        "files":  1557
+    },
+    {
+        "path":  ".tmp-batch36/followup-baseline/chrome-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  402054127,
+        "files":  1527
+    },
+    {
+        "path":  ".tmp-batch36/followup-final/chrome-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  396799409,
+        "files":  1496
+    },
+    {
+        "path":  ".tmp-batch36/standalone/profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  209284213,
+        "files":  916
+    },
+    {
+        "path":  ".tmp-editor-ui-audit/.tmp-chrome-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  110448461,
+        "files":  511
+    },
+    {
+        "path":  ".tmp-followup-qa/profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  331744681,
+        "files":  1471
+    },
+    {
+        "path":  "artifacts/screenshots/.fullpage-chrome-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  50999421,
+        "files":  453
+    },
+    {
+        "path":  "scripts/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  43899,
+        "files":  7
+    },
+    {
+        "path":  "specs/094-public-motion-system/.chrome-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  290733382,
+        "files":  1864
+    },
+    {
+        "path":  "specs/094-public-motion-system/.edge-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  95439400,
+        "files":  1150
+    },
+    {
+        "path":  "specs/098-about-reference/assets/.editor-chrome-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  105266290,
+        "files":  610
+    },
+    {
+        "path":  "specs/099-account-social-auth/menu-evidence/.chrome-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  48662302,
+        "files":  484
+    },
+    {
+        "path":  "specs/101-google-oauth-activation/.tmp-chrome-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  39886338,
+        "files":  311
+    },
+    {
+        "path":  "specs/102-remove-facebook-auth/.tmp-chrome-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  47266044,
+        "files":  297
+    },
+    {
+        "path":  "specs/103-public-reference-menu/.tmp-chrome-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  95587507,
+        "files":  787
+    },
+    {
+        "path":  "specs/103-public-reference-menu/.tmp-edge-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  55863431,
+        "files":  502
+    },
+    {
+        "path":  "specs/105-account-dashboard/browser-checks/.tmp-chrome-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  88959742,
+        "files":  938
+    },
+    {
+        "path":  "specs/105-account-dashboard/browser-checks/.tmp-edge-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  83145433,
+        "files":  913
+    },
+    {
+        "path":  "specs/106-home-reference/browser-checks/.tmp-chrome-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  130267103,
+        "files":  737
+    },
+    {
+        "path":  "specs/106-home-reference/browser-checks/.tmp-edge-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  135989088,
+        "files":  1393
+    },
+    {
+        "path":  "specs/107-avatar-header-fit/browser-checks/.tmp-avatar-chrome-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  113987478,
+        "files":  627
+    },
+    {
+        "path":  "specs/107-avatar-header-fit/browser-checks/.tmp-avatar-edge-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  131161136,
+        "files":  1317
+    },
+    {
+        "path":  "specs/108-editor-ui-remediation/browser-checks/.tmp-avatar-chrome-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  187262142,
+        "files":  880
+    },
+    {
+        "path":  "specs/108-editor-ui-remediation/browser-checks/.tmp-avatar-edge-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  189761346,
+        "files":  1358
+    },
+    {
+        "path":  "specs/109-all-screen-ui-audit/browser-checks/.tmp-screens-chrome-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  268549292,
+        "files":  1518
+    },
+    {
+        "path":  "specs/109-all-screen-ui-audit/browser-checks/.tmp-screens-edge-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  253961031,
+        "files":  1875
+    },
+    {
+        "path":  "specs/110-fe-be-restructure/browser-checks/.tmp-screens-chrome-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  160547663,
+        "files":  781
+    },
+    {
+        "path":  "specs/110-fe-be-restructure/browser-checks/.tmp-screens-edge-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  178147916,
+        "files":  1289
+    },
+    {
+        "path":  "tmp/cl60-browser",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  161844285,
+        "files":  1099
+    },
+    {
+        "path":  "tmp/cover-browser-9417",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  109484305,
+        "files":  1010
+    },
+    {
+        "path":  "tmp/cover-browser-9484",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  106446709,
+        "files":  995
+    }
+]

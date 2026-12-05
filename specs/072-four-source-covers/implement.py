@@ -1,9 +1,9 @@
 ﻿from pathlib import Path
 import json,hashlib,shutil
-root=Path('THIEP_CUOI_ONL/frontend');out=Path('specs/072-four-source-covers');codes=[122,129,135,153]
+root=Path('THIEP_CUOI_ONL/fe/web');out=Path('specs/072-four-source-covers');codes=[122,129,135,153]
 protected=list((root/'public/legacy/cinelove/config').glob('*.json'))+list((root/'src/features/invitation').glob('*Profiles.json'))
 (out/'baseline-hashes.json').write_text(json.dumps({str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in protected},indent=2))
-for name,p in [('services',root/'src/services/fullTemplateCatalog.json'),('backend',Path('THIEP_CUOI_ONL/backend/src/main/resources/data/fullTemplateCatalog.json'))]:shutil.copyfile(p,out/(name+'-catalog-before.json'))
+for name,p in [('services',root/'src/services/fullTemplateCatalog.json'),('be',Path('THIEP_CUOI_ONL/be/src/main/resources/data/fullTemplateCatalog.json'))]:shutil.copyfile(p,out/(name+'-catalog-before.json'))
 rows=json.loads((out/'source-audit.json').read_text(encoding='utf8'))
 photos={129:'/legacy/cinelove/inpainted/a377ea61e46dbe025a80e52c.webp',135:'/legacy/cinelove/inpainted/267f87182f43e8d18f47920d.webp',153:'/legacy/cinelove/inpainted/31913845331dacefe2f89ef6.webp'}
 profiles={}
@@ -37,7 +37,7 @@ for n in codes:
 path=root/'src/features/invitation/weddingCoverV5.ts';s=path.read_text(encoding='utf8');s=s.replace("import heirloomProfiles from './heirloomEntryProfiles.json' with { type: 'json' };","import heirloomProfiles from './heirloomEntryProfiles.json' with { type: 'json' };\nimport quartetProfiles from './quartetEntryProfiles.json' with { type: 'json' };");s=s.replace('...signatureProfiles, ...heirloomProfiles };','...signatureProfiles, ...heirloomProfiles, ...quartetProfiles };')
 s=s.replace("    @container(max-width:280px)","    [data-v5-composition='quartet-129'] .v5-photo-wrap{border-radius:48% 48% 0 0}\n    [data-v5-composition='quartet-135'] :is([data-copy-key='bride'],[data-copy-key='groom'],[data-copy-key='ampersand']){justify-content:flex-start;text-align:left}\n    [data-v5-composition^='quartet-'] :is([data-copy-key='bride'],[data-copy-key='groom']){font-family:'Cover Serif',Georgia,serif!important;text-transform:none}\n    @container(max-width:280px)")
 path.write_text(s,encoding='utf8')
-for path in [root/'src/services/fullTemplateCatalog.json',Path('THIEP_CUOI_ONL/backend/src/main/resources/data/fullTemplateCatalog.json')]:
+for path in [root/'src/services/fullTemplateCatalog.json',Path('THIEP_CUOI_ONL/be/src/main/resources/data/fullTemplateCatalog.json')]:
  catalog=json.loads(path.read_text(encoding='utf8'))
  for item in catalog:
   p=profiles.get(item['originalSlug'])

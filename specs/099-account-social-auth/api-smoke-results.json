@@ -1,0 +1,18 @@
+{
+  "backend": "Real running Spring/PostgreSQL through Vite proxy",
+  "checks": {
+    "register": true,
+    "me": true,
+    "login": true,
+    "providers": true,
+    "missingHandoff": true,
+    "wrongOrigin": true,
+    "disabledStart": true
+  },
+  "allPassed": true,
+  "testUser": {
+    "id": "02f33389-06b8-4082-999c-1a64d079d1e0",
+    "email": "qa-auth099-90102a453ed6516b@example.test"
+  },
+  "note": "Ephemeral owned QA user; cleanup required. No provider consent attempted; no keys configured."
+}

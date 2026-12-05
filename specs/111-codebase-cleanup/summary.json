@@ -1,0 +1,119 @@
+{
+  "deletedSource": {
+    "files": 15,
+    "bytes": 86000
+  },
+  "oldGeneratedState": {
+    "directories": 94,
+    "files": 40659,
+    "bytes": 6976404581,
+    "failures": []
+  },
+  "dependencies": {
+    "retainedVersionsChanged": [],
+    "removedPackages": [
+      "node_modules/@hookform/resolvers",
+      "node_modules/@standard-schema/utils",
+      "node_modules/@tanstack/query-core",
+      "node_modules/@tanstack/react-query",
+      "node_modules/react-hook-form",
+      "node_modules/zod"
+    ]
+  },
+  "mainBundles": {
+    "cssBeforeBytes": 223896,
+    "cssAfterBytes": 222368,
+    "jsBeforeBytes": 340569,
+    "jsAfterBytes": 340569
+  },
+  "backendSourcesCompared": 91,
+  "changedBackendSources": [],
+  "preservation": {
+    "deletedSources": 15,
+    "sourceBytes": 86000,
+    "archiveVerified": true,
+    "integrityBaselineEqual": true
+  },
+  "optimization": {
+    "count": 13,
+    "allPassed": true,
+    "equivalentCases": 7080,
+    "lookup": {
+      "iterations": 30000,
+      "original": {
+        "ms": 565.9302000000001,
+        "checksum": 485411
+      },
+      "indexed": {
+        "ms": 23.39370000000008,
+        "checksum": 485411
+      }
+    },
+    "preview": {
+      "samplesPerVersion": 20,
+      "originalMedianMs": 31.7654,
+      "cachedMedianMs": 25.031699999999887,
+      "samples": {
+        "original": [
+          35.04899999999998,
+          32.32159999999999,
+          33.953500000000076,
+          31.64969999999994,
+          32.10089999999991,
+          35.75440000000003,
+          29.878999999999905,
+          31.907600000000002,
+          33.34519999999998,
+          29.898999999999887,
+          31.600800000000163,
+          29.4054000000001,
+          29.19939999999997,
+          29.935300000000097,
+          29.78229999999985,
+          33.14949999999999,
+          33.1536000000001,
+          31.88110000000006,
+          29.351599999999962,
+          29.27119999999968
+        ],
+        "cached": [
+          26.8112000000001,
+          25.168199999999842,
+          24.54230000000007,
+          25.394399999999905,
+          24.89519999999993,
+          25.190200000000004,
+          24.78340000000003,
+          24.27150000000006,
+          26.605399999999918,
+          24.584400000000187,
+          26.232500000000073,
+          28.239000000000033,
+          26.99389999999994,
+          26.669400000000223,
+          23.913900000000012,
+          23.416999999999916,
+          25.965899999999692,
+          23.74260000000004,
+          23.077299999999923,
+          23.280499999999847
+        ]
+      }
+    }
+  },
+  "browserChecks": {
+    "chrome": {
+      "interaction": 58,
+      "identity": 14
+    },
+    "edge": {
+      "interaction": 58,
+      "identity": 14
+    }
+  },
+  "render": {
+    "renderCases": 20,
+    "passed": true,
+    "metricsChanged": []
+  }
+}

@@ -1,6 +1,6 @@
 import pathlib,json,shutil,html
 from PIL import Image,ImageDraw
-out=pathlib.Path('specs/071-watermark-cleanup');pub=pathlib.Path('THIEP_CUOI_ONL/frontend/public/images/covers/batches/071-watermark-cleanup');pub.mkdir(parents=True,exist_ok=True)
+out=pathlib.Path('specs/071-watermark-cleanup');pub=pathlib.Path('THIEP_CUOI_ONL/fe/web/public/images/covers/batches/071-watermark-cleanup');pub.mkdir(parents=True,exist_ok=True)
 rows=json.loads((out/'installed.json').read_text());qa=json.loads((out/'render-verification.json').read_text()) if (out/'render-verification.json').exists() else [];inv=json.loads(pathlib.Path('specs/070-covered-watermark-audit/body-inventory.json').read_text());slugs={r['code']:r['slug'] for r in inv};codes=sorted({c for r in rows for c in r['codes']})
 cards=[]
 for r in rows:

@@ -1,8 +1,8 @@
 # Feature Specification: Trang giới thiệu Lovea
 
-**Feature Branch**: `feat/wedding-covers-guest-names-20261202` (nhánh hiện tại; chưa tạo/chuyển nhánh)
+**Feature Branch**: `feat/completed-covers-watermark-lovea-20261203` (nhánh hiện tại; chưa tạo/chuyển nhánh)
 **Created**: 2026-12-03
-**Status**: Đặc tả đề xuất — chỉ phân tích/tài liệu; chưa triển khai
+**Status**: Đã triển khai cục bộ; xem verification.md và tasks.md về giới hạn
 **Input**: Trang giới thiệu FE khi bấm logo Lovea, có các phần như ảnh người dùng cung cấp; phân tích bằng Spec Kit và Impeccable, đề xuất ảnh/video cụ thể, tạo DESIGN.md. Người dùng đã chọn “Phân tích, đặc tả và DESIGN.md trước”.
 
 ## User Scenarios & Testing *(mandatory)*

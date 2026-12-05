@@ -1,6 +1,6 @@
 ﻿import json,pathlib,io,base64,xml.etree.ElementTree as ET,urllib.parse,hashlib
 from PIL import Image,ImageDraw
-out=pathlib.Path('specs/070-covered-watermark-audit');pub=pathlib.Path('THIEP_CUOI_ONL/frontend/public');rows=json.loads((out/'rendered-inventory.json').read_text())+json.loads((out/'body-inventory.json').read_text());unique={}
+out=pathlib.Path('specs/070-covered-watermark-audit');pub=pathlib.Path('THIEP_CUOI_ONL/fe/web/public');rows=json.loads((out/'rendered-inventory.json').read_text())+json.loads((out/'body-inventory.json').read_text());unique={}
 for row in rows:
  for a in row.get('images',[]):
   url=a['url'];url=urllib.parse.urlsplit(url).path;key=url

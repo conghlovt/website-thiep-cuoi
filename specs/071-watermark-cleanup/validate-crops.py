@@ -1,5 +1,5 @@
 ﻿import pathlib,json,xml.etree.ElementTree as E
-out=pathlib.Path('specs/071-watermark-cleanup');b=pathlib.Path('THIEP_CUOI_ONL/frontend/public');r=json.loads((out/'url-replacements.json').read_text());n=0
+out=pathlib.Path('specs/071-watermark-cleanup');b=pathlib.Path('THIEP_CUOI_ONL/fe/web/public');r=json.loads((out/'url-replacements.json').read_text());n=0
 for old,new in r.items():
  assert (b/new.lstrip('/')).exists(),new
  if old.endswith('.svg'):

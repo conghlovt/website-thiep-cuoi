@@ -1,0 +1,55 @@
+{
+  "capturedAt": "2026-12-04T13:57:59.026Z",
+  "mode": "final",
+  "headline": "Mỗi tình yêu,một thước phimriêng.",
+  "before": {
+    "title": "Thiệp cưới online, kể câu chuyện của bạn | Lovea",
+    "rows": [
+      {
+        "x": -21.7218,
+        "play": "running",
+        "time": 566.6559999979975
+      },
+      {
+        "x": -17918.3,
+        "play": "running",
+        "time": 566.6559999979975
+      }
+    ],
+    "h1": "Mỗi tình yêu,một thước phimriêng."
+  },
+  "after": {
+    "title": "Thiệp cưới online, kể câu chuyện của bạn | Lovea",
+    "rows": [
+      {
+        "x": -47.2777,
+        "play": "running",
+        "time": 1233.3299999979977
+      },
+      {
+        "x": -17892.7,
+        "play": "running",
+        "time": 1233.3299999979977
+      }
+    ],
+    "h1": "Mỗi tình yêu,một thước phimriêng."
+  },
+  "frames": {
+    "sampleMs": 3000,
+    "frames": 181,
+    "p50": 16.699999999999818,
+    "p95": 16.700000000000728,
+    "max": 16.800000000000182,
+    "gapsOver50": 0
+  },
+  "delta": {
+    "TaskDuration": 0.40711,
+    "ScriptDuration": 0.005993,
+    "LayoutDuration": 0,
+    "RecalcStyleDuration": 0.023877,
+    "LayoutCount": 0,
+    "RecalcStyleCount": 181
+  },
+  "errors": [],
+  "limits": "Headless Chrome CDP with --disable-gpu; smoke metrics only, not physical-device GPU dropped-frame measurements. Initial GPU capture timeout resolved with software rendering; valid viewport JPEG is capture-smoke.jpg."
+}

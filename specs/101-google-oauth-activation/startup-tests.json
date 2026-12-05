@@ -1,0 +1,10 @@
+﻿{
+    "checks":  {
+                   "validWeb":  true,
+                   "validationDoesNotChangeEnvironment":  true,
+                   "malformedIsSafe":  true,
+                   "desktopRejected":  true,
+                   "partialRejected":  true
+               },
+    "allPassed":  true
+}

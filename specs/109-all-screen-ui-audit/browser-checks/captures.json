@@ -1,0 +1,42 @@
+{
+  "records": [
+    {
+      "route": "/",
+      "width": 1440,
+      "height": 4898,
+      "capturedHeight": 4898
+    },
+    {
+      "route": "/ve-lovea",
+      "width": 1440,
+      "height": 2055,
+      "capturedHeight": 2055
+    },
+    {
+      "route": "/bang-gia",
+      "width": 1440,
+      "height": 3036,
+      "capturedHeight": 3036
+    },
+    {
+      "route": "/ho-tro",
+      "width": 1440,
+      "height": 3220,
+      "capturedHeight": 3220
+    },
+    {
+      "route": "/huong-dan",
+      "width": 1440,
+      "height": 1809,
+      "capturedHeight": 1809
+    },
+    {
+      "route": "/phap-ly",
+      "width": 1440,
+      "height": 1351,
+      "capturedHeight": 1351
+    }
+  ],
+  "fontsReady": true,
+  "uncaught": 0
+}

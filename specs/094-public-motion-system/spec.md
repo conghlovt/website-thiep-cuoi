@@ -1,0 +1,3 @@
+#094 ? Stable motion and compact public UI
+Scope: fixHome opposite rows without changingcardvisuals/invitationanimations. Compactcatalogverticalsidebar/menu first; harmonize publicpalette/type/controls fromcatalog. Excludeadmin/editor/invitationcanvas.
+Acceptance: perrow CSSlineartranslate3d loop;400msmovementintent; stationarypassingcards inactive; only1preview; scrollcancelsintentandpreview+200mscooldown withoutpausingrows; resumeexactposition. Nativeverticaltouch/perrowhorizontal/tapvsswipe/cancel/reduced/pausebutton. Compactrealmetadata sidebar desktop/singlemobiledisclosure; preserveURL/history/search/count/reset. SharedpublicstylespreservepagecontentandAPI. Browsermatrix+beforeaftertrace+build/lint/workspace; discloseunavailablebrowser/hardwarecoverage.

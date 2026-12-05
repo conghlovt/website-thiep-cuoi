@@ -1,5 +1,5 @@
 const fs=require('fs'),path=require('path');
-const out='THIEP_CUOI_ONL/frontend/public/images/covers/v5',profiles={};
+const out='THIEP_CUOI_ONL/fe/web/public/images/covers/v5',profiles={};
 const entries=require('./inventory.json');
 const layer=(key,text,box,size,color='#252320',font='serif')=>({key,text,box,size,color,font});
 const svg=(body)=>`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600">${body}</svg>`;
@@ -18,7 +18,7 @@ const configs={
 };
 for(const e of entries){
  const c=configs[e.code],dir=path.join(out,e.code);fs.mkdirSync(dir,{recursive:true});const photos=require('./'+e.code+'-photos.json'),photo=photos[c.photo],ext=path.extname(photo.path),file='photo'+ext;
- fs.copyFileSync('THIEP_CUOI_ONL/frontend/public'+photo.path,path.join(dir,file));
+ fs.copyFileSync('THIEP_CUOI_ONL/fe/web/public'+photo.path,path.join(dir,file));
  let art=rect(0,0,1200,1600,c.bg),overlay='';
  if(c.art==='red-cut'){art+='<path d="M1090 0H1200V1140L1090 1070Z" fill="#811C27"/>'+line(90,392,1030,392,'#811C27');overlay='<path d="M1010 420L1130 455L1130 550Z" fill="#811C27"/>';}
  if(c.art==='bw-letter')art+=line(80,430,1120,430,'#8C8D87')+line(240,470,240,1120,'#8C8D87')+rect(280,450,840,690,'none','#8C8D87');
@@ -36,6 +36,6 @@ for(const e of entries){
  if(c.calendar)p.sourceCalendarNode=c.calendar;if(c.english)p.sourceEnglishDate=true;
  profiles[e.slug]=p;
 }
-fs.writeFileSync('THIEP_CUOI_ONL/frontend/src/features/invitation/folioEntryProfiles.json',JSON.stringify(profiles,null,2)+'\n');
+fs.writeFileSync('THIEP_CUOI_ONL/fe/web/src/features/invitation/folioEntryProfiles.json',JSON.stringify(profiles,null,2)+'\n');
 fs.writeFileSync('specs/080-nine-wedding-covers/designs.json',JSON.stringify(configs,null,2));
 console.log('Created',Object.keys(profiles).length,'cover profiles');

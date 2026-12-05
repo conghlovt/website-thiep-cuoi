@@ -1,0 +1,227 @@
+﻿[
+  {
+    "antipattern": "design-system-font-size",
+    "name": "Font size outside DESIGN.md",
+    "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
+    "severity": "advisory",
+    "category": "quality",
+    "file": "D:\\developer\\Website\\THIEP_CUOI_ONL\\frontend\\src\\components\\common\\card-preview\\card-preview.css",
+    "line": 14,
+    "snippet": "font-size: 12px is off the DESIGN.md type ramp",
+    "advisory": true,
+    "ignoreValue": "12px",
+    "importedBy": [
+      "CardInteriorRunner.tsx"
+    ]
+  },
+  {
+    "antipattern": "design-system-color",
+    "name": "Color outside DESIGN.md",
+    "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
+    "severity": "advisory",
+    "category": "quality",
+    "file": "D:\\developer\\Website\\THIEP_CUOI_ONL\\frontend\\src\\components\\common\\card-preview\\card-preview.css",
+    "line": 16,
+    "snippet": "Undocumented color #4e2330 is outside DESIGN.md colors",
+    "advisory": true,
+    "ignoreValue": "#4e2330",
+    "importedBy": [
+      "CardInteriorRunner.tsx"
+    ]
+  },
+  {
+    "antipattern": "design-system-font-size",
+    "name": "Font size outside DESIGN.md",
+    "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
+    "severity": "advisory",
+    "category": "quality",
+    "file": "D:\\developer\\Website\\THIEP_CUOI_ONL\\frontend\\src\\components\\common\\card-preview\\card-preview.css",
+    "line": 17,
+    "snippet": "font-size: 12px is off the DESIGN.md type ramp",
+    "advisory": true,
+    "ignoreValue": "12px",
+    "importedBy": [
+      "CardInteriorRunner.tsx"
+    ]
+  },
+  {
+    "antipattern": "design-system-color",
+    "name": "Color outside DESIGN.md",
+    "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
+    "severity": "advisory",
+    "category": "quality",
+    "file": "D:\\developer\\Website\\THIEP_CUOI_ONL\\frontend\\src\\components\\common\\card-preview\\card-preview.css",
+    "line": 19,
+    "snippet": "Undocumented color #4e2330 is outside DESIGN.md colors",
+    "advisory": true,
+    "ignoreValue": "#4e2330",
+    "importedBy": [
+      "CardInteriorRunner.tsx"
+    ]
+  },
+  {
+    "antipattern": "design-system-font-size",
+    "name": "Font size outside DESIGN.md",
+    "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
+    "severity": "advisory",
+    "category": "quality",
+    "file": "D:\\developer\\Website\\THIEP_CUOI_ONL\\frontend\\src\\components\\common\\card-preview\\card-preview.css",
+    "line": 19,
+    "snippet": "font-size: 11px is off the DESIGN.md type ramp",
+    "advisory": true,
+    "ignoreValue": "11px",
+    "importedBy": [
+      "CardInteriorRunner.tsx"
+    ]
+  },
+  {
+    "antipattern": "design-system-font-size",
+    "name": "Font size outside DESIGN.md",
+    "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
+    "severity": "advisory",
+    "category": "quality",
+    "file": "D:\\developer\\Website\\THIEP_CUOI_ONL\\frontend\\src\\components\\common\\card-preview\\card-preview.css",
+    "line": 20,
+    "snippet": "font-size: 12px is off the DESIGN.md type ramp",
+    "advisory": true,
+    "ignoreValue": "12px",
+    "importedBy": [
+      "CardInteriorRunner.tsx"
+    ]
+  },
+  {
+    "antipattern": "design-system-color",
+    "name": "Color outside DESIGN.md",
+    "description": "A literal color is outside the DESIGN.md palette and sidecar tonal ramps. This may be legitimate, but it should be an intentional design-system addition rather than drift.",
+    "severity": "advisory",
+    "category": "quality",
+    "file": "D:\\developer\\Website\\THIEP_CUOI_ONL\\frontend\\src\\components\\common\\card-preview\\card-preview.css",
+    "line": 27,
+    "snippet": "Undocumented color #bd7887 is outside DESIGN.md colors",
+    "advisory": true,
+    "ignoreValue": "#bd7887",
+    "importedBy": [
+      "CardInteriorRunner.tsx"
+    ]
+  },
+  {
+    "antipattern": "design-system-font-size",
+    "name": "Font size outside DESIGN.md",
+    "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
+    "severity": "advisory",
+    "category": "quality",
+    "file": "D:\\developer\\Website\\THIEP_CUOI_ONL\\frontend\\src\\components\\common\\TemplateCard.tsx",
+    "line": 60,
+    "snippet": "text-[…] class: 11px is off the DESIGN.md type ramp",
+    "advisory": true,
+    "ignoreValue": "11px"
+  },
+  {
+    "antipattern": "design-system-font-size",
+    "name": "Font size outside DESIGN.md",
+    "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
+    "severity": "advisory",
+    "category": "quality",
+    "file": "D:\\developer\\Website\\THIEP_CUOI_ONL\\frontend\\src\\components\\common\\TemplateCard.tsx",
+    "line": 64,
+    "snippet": "text-[…] class: 10px is off the DESIGN.md type ramp",
+    "advisory": true,
+    "ignoreValue": "10px"
+  },
+  {
+    "antipattern": "design-system-font-size",
+    "name": "Font size outside DESIGN.md",
+    "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
+    "severity": "advisory",
+    "category": "quality",
+    "file": "D:\\developer\\Website\\THIEP_CUOI_ONL\\frontend\\src\\components\\common\\TemplateCard.tsx",
+    "line": 68,
+    "snippet": "text-[…] class: 10px is off the DESIGN.md type ramp",
+    "advisory": true,
+    "ignoreValue": "10px"
+  },
+  {
+    "antipattern": "design-system-font-size",
+    "name": "Font size outside DESIGN.md",
+    "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
+    "severity": "advisory",
+    "category": "quality",
+    "file": "D:\\developer\\Website\\THIEP_CUOI_ONL\\frontend\\src\\components\\common\\TemplateCard.tsx",
+    "line": 72,
+    "snippet": "text-[…] class: 10px is off the DESIGN.md type ramp",
+    "advisory": true,
+    "ignoreValue": "10px"
+  },
+  {
+    "antipattern": "design-system-font-size",
+    "name": "Font size outside DESIGN.md",
+    "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
+    "severity": "advisory",
+    "category": "quality",
+    "file": "D:\\developer\\Website\\THIEP_CUOI_ONL\\frontend\\src\\components\\common\\TemplateCard.tsx",
+    "line": 78,
+    "snippet": "text-[…] class: 10px is off the DESIGN.md type ramp",
+    "advisory": true,
+    "ignoreValue": "10px"
+  },
+  {
+    "antipattern": "design-system-font-size",
+    "name": "Font size outside DESIGN.md",
+    "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
+    "severity": "advisory",
+    "category": "quality",
+    "file": "D:\\developer\\Website\\THIEP_CUOI_ONL\\frontend\\src\\components\\common\\TemplateCard.tsx",
+    "line": 86,
+    "snippet": "text-[…] class: 10px is off the DESIGN.md type ramp",
+    "advisory": true,
+    "ignoreValue": "10px"
+  },
+  {
+    "antipattern": "design-system-font-size",
+    "name": "Font size outside DESIGN.md",
+    "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
+    "severity": "advisory",
+    "category": "quality",
+    "file": "D:\\developer\\Website\\THIEP_CUOI_ONL\\frontend\\src\\components\\common\\TemplateCard.tsx",
+    "line": 90,
+    "snippet": "text-[…] class: 10px is off the DESIGN.md type ramp",
+    "advisory": true,
+    "ignoreValue": "10px"
+  },
+  {
+    "antipattern": "design-system-font-size",
+    "name": "Font size outside DESIGN.md",
+    "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
+    "severity": "advisory",
+    "category": "quality",
+    "file": "D:\\developer\\Website\\THIEP_CUOI_ONL\\frontend\\src\\components\\common\\TemplateCard.tsx",
+    "line": 115,
+    "snippet": "text-[…] class: 11px is off the DESIGN.md type ramp",
+    "advisory": true,
+    "ignoreValue": "11px"
+  },
+  {
+    "antipattern": "design-system-font-size",
+    "name": "Font size outside DESIGN.md",
+    "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
+    "severity": "advisory",
+    "category": "quality",
+    "file": "D:\\developer\\Website\\THIEP_CUOI_ONL\\frontend\\src\\components\\common\\TemplateCard.tsx",
+    "line": 124,
+    "snippet": "text-[…] class: 10px is off the DESIGN.md type ramp",
+    "advisory": true,
+    "ignoreValue": "10px"
+  },
+  {
+    "antipattern": "design-system-font-size",
+    "name": "Font size outside DESIGN.md",
+    "description": "A literal font-size is off the type ramp documented in DESIGN.md typography. Use a documented size step or update the design system if the new step is intentional.",
+    "severity": "advisory",
+    "category": "quality",
+    "file": "D:\\developer\\Website\\THIEP_CUOI_ONL\\frontend\\src\\components\\common\\TemplateCard.tsx",
+    "line": 131,
+    "snippet": "text-[…] class: 10px is off the DESIGN.md type ramp",
+    "advisory": true,
+    "ignoreValue": "10px"
+  }
+]

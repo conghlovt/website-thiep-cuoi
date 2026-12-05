@@ -1,0 +1,304 @@
+{
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "reduced": false,
+  "records": [
+    {
+      "observation": "control-before",
+      "file": "control-before.png",
+      "time": 2567.7999999998137,
+      "scrollY": 0,
+      "focus": "",
+      "reduced": false,
+      "header": {
+        "scrolled": "false",
+        "backing": "0",
+        "live": "0",
+        "top": "1"
+      },
+      "control": {
+        "x": 102.375,
+        "y": 393.125,
+        "w": 176.0625,
+        "h": 36.890625,
+        "color": "rgb(120, 4, 30)"
+      },
+      "card": {
+        "w": 302.0625,
+        "h": 269.984375,
+        "transform": "none"
+      },
+      "active": []
+    },
+    {
+      "action": "control pointerenter",
+      "time": 2569.899999999441
+    },
+    {
+      "observation": "control-active",
+      "file": "control-active.png",
+      "time": 2973.0999999996275,
+      "scrollY": 0,
+      "focus": "",
+      "reduced": false,
+      "header": {
+        "scrolled": "false",
+        "backing": "0",
+        "live": "0",
+        "top": "1"
+      },
+      "control": {
+        "x": 102.375,
+        "y": 393.125,
+        "w": 176.0625,
+        "h": 36.890625,
+        "color": "rgb(155, 18, 48)"
+      },
+      "card": {
+        "w": 302.0625,
+        "h": 269.984375,
+        "transform": "none"
+      },
+      "active": []
+    },
+    {
+      "observation": "control-active-settled",
+      "file": "control-active-settled.png",
+      "time": 4296.899999999441,
+      "scrollY": 0,
+      "focus": "",
+      "reduced": false,
+      "header": {
+        "scrolled": "false",
+        "backing": "0",
+        "live": "0",
+        "top": "1"
+      },
+      "control": {
+        "x": 102.375,
+        "y": 393.125,
+        "w": 176.0625,
+        "h": 36.890625,
+        "color": "rgb(155, 18, 48)"
+      },
+      "card": {
+        "w": 302.0625,
+        "h": 269.984375,
+        "transform": "none"
+      },
+      "active": []
+    },
+    {
+      "action": "control pointerleave",
+      "time": 4299.0999999996275
+    },
+    {
+      "observation": "control-exit-settled",
+      "file": "control-exit-settled.png",
+      "time": 6487.699999999255,
+      "scrollY": 0,
+      "focus": "",
+      "reduced": false,
+      "header": {
+        "scrolled": "false",
+        "backing": "0",
+        "live": "0",
+        "top": "1"
+      },
+      "control": {
+        "x": 102.375,
+        "y": 393.125,
+        "w": 176.0625,
+        "h": 36.890625,
+        "color": "rgb(120, 4, 30)"
+      },
+      "card": {
+        "w": 302.0625,
+        "h": 269.984375,
+        "transform": "none"
+      },
+      "active": []
+    },
+    {
+      "observation": "anchor-before",
+      "file": "anchor-before.png",
+      "time": 8221.399999999441,
+      "scrollY": 0,
+      "focus": "",
+      "reduced": false,
+      "header": {
+        "scrolled": "false",
+        "backing": "0",
+        "live": "0",
+        "top": "1"
+      },
+      "control": {
+        "x": 102.375,
+        "y": 393.125,
+        "w": 176.0625,
+        "h": 36.890625,
+        "color": "rgb(120, 4, 30)"
+      },
+      "card": {
+        "w": 302.0625,
+        "h": 269.984375,
+        "transform": "none"
+      },
+      "active": []
+    },
+    {
+      "action": "anchor click",
+      "time": 8222.5
+    },
+    {
+      "observation": "anchor-after-hold",
+      "file": "anchor-after-hold.png",
+      "time": 10395.599999999627,
+      "scrollY": 466,
+      "focus": "lovea-about-story",
+      "reduced": false,
+      "header": {
+        "scrolled": "true",
+        "backing": "1",
+        "live": "1",
+        "top": "0"
+      },
+      "control": {
+        "x": 102.375,
+        "y": -72.875,
+        "w": 176.0625,
+        "h": 36.890625,
+        "color": "rgb(120, 4, 30)"
+      },
+      "card": {
+        "w": 302.0625,
+        "h": 269.984375,
+        "transform": "none"
+      },
+      "active": []
+    },
+    {
+      "observation": "anchor-hold-end",
+      "file": "anchor-hold-end.png",
+      "time": 11397.399999999441,
+      "scrollY": 466,
+      "focus": "lovea-about-story",
+      "reduced": false,
+      "header": {
+        "scrolled": "true",
+        "backing": "1",
+        "live": "1",
+        "top": "0"
+      },
+      "control": {
+        "x": 102.375,
+        "y": -72.875,
+        "w": 176.0625,
+        "h": 36.890625,
+        "color": "rgb(120, 4, 30)"
+      },
+      "card": {
+        "w": 302.0625,
+        "h": 269.984375,
+        "transform": "none"
+      },
+      "active": []
+    },
+    {
+      "observation": "card-before",
+      "file": "card-before.png",
+      "time": 13456.699999999255,
+      "scrollY": 737,
+      "focus": "lovea-about-story",
+      "reduced": false,
+      "header": {
+        "scrolled": "true",
+        "backing": "1",
+        "live": "1",
+        "top": "0"
+      },
+      "control": {
+        "x": 102.375,
+        "y": -343.875,
+        "w": 176.0625,
+        "h": 36.890625,
+        "color": "rgb(120, 4, 30)"
+      },
+      "card": {
+        "w": 302.0625,
+        "h": 269.984375,
+        "transform": "none"
+      },
+      "active": []
+    },
+    {
+      "action": "card pointerenter",
+      "time": 13459.599999999627
+    },
+    {
+      "observation": "card-active-settled",
+      "file": "card-active-settled.png",
+      "time": 15479.5,
+      "scrollY": 737,
+      "focus": "lovea-about-story",
+      "reduced": false,
+      "header": {
+        "scrolled": "true",
+        "backing": "1",
+        "live": "1",
+        "top": "0"
+      },
+      "control": {
+        "x": 102.375,
+        "y": -343.875,
+        "w": 176.0625,
+        "h": 36.890625,
+        "color": "rgb(120, 4, 30)"
+      },
+      "card": {
+        "w": 302.0625,
+        "h": 269.984375,
+        "transform": "matrix(1, 0, 0, 1, 0, -4)"
+      },
+      "active": []
+    },
+    {
+      "action": "card pointerleave",
+      "time": 15480.699999999255
+    },
+    {
+      "observation": "card-exit-settled",
+      "file": "card-exit-settled.png",
+      "time": 17475,
+      "scrollY": 737,
+      "focus": "lovea-about-story",
+      "reduced": false,
+      "header": {
+        "scrolled": "true",
+        "backing": "1",
+        "live": "1",
+        "top": "0"
+      },
+      "control": {
+        "x": 102.375,
+        "y": -343.875,
+        "w": 176.0625,
+        "h": 36.890625,
+        "color": "rgb(120, 4, 30)"
+      },
+      "card": {
+        "w": 302.0625,
+        "h": 269.984375,
+        "transform": "none"
+      },
+      "active": []
+    },
+    {
+      "action": "observation endpoint",
+      "time": 17477.799999999814
+    }
+  ],
+  "note": "Bounded before/after holds supplement compositor frames. No changed screencast frame during reduced hover is expected; these endpoint snapshots bracket it. Native CSS entrance replay is isolated QA, not navigation timing."
+}

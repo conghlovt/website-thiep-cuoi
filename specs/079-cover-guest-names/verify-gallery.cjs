@@ -1,7 +1,7 @@
 const fs=require('fs');
 const {ensureChrome,CDP_PORT}=require('../../THIEP_CUOI_ONL/tests/layout-qa/chrome-harness');
 (async()=>{
- const catalog=require('../../THIEP_CUOI_ONL/frontend/src/services/fullTemplateCatalog.json'),changed=new Set(require('./changed-codes.json')),covers=require('./covers.json');
+ const catalog=require('../../THIEP_CUOI_ONL/fe/web/src/services/fullTemplateCatalog.json'),changed=new Set(require('./changed-codes.json')),covers=require('./covers.json');
  const entries=covers.filter(e=>changed.has(e.code));
  const links=await Promise.all(entries.map(async e=>{const t=catalog.find(t=>t.originalSlug===e.slug),r=await fetch('http://127.0.0.1:5173'+t.thumbnailUrl);const bytes=(await r.arrayBuffer()).byteLength;if(!r.ok||!r.headers.get('content-type')?.startsWith('image/')||bytes<2000)throw Error(e.code+' thumbnail failed');return {code:e.code,url:t.thumbnailUrl,status:r.status,bytes}}));
  const previews=await Promise.all(covers.map(async e=>{const url='http://127.0.0.1:5173/legacy/cinelove/cinelove.me/template/'+e.slug+'/preview.html';const r=await fetch(url,{method:'HEAD'});if(!r.ok)throw Error(e.code+' preview failed');return {code:e.code,status:r.status}}));

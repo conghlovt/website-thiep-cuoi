@@ -1,5 +1,5 @@
 const fs=require('fs'),path=require('path');
-const root='THIEP_CUOI_ONL/frontend/public',out=root+'/images/covers/v5',profiles={};
+const root='THIEP_CUOI_ONL/fe/web/public',out=root+'/images/covers/v5',profiles={};
 const R=(x,y,w,h,c,stroke='none')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}" stroke="${stroke}" stroke-width="3"/>`;
 const P=(d,c,stroke='none')=>`<path d="${d}" fill="${c}" stroke="${stroke}" stroke-width="3"/>`;
 const svg=body=>`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1600" width="1200" height="1600">${body}</svg>`;
@@ -65,5 +65,5 @@ for(const e of require('./inventory.json')){
  if(d.art==='leaves'){const o=sources[2];fs.copyFileSync(root+o.path,dir+'/leaves.png');p.ornament={url:'/images/covers/v5/'+e.code+'/leaves.png',box:[0,0,1200,860]};}
  profiles[e.slug]=p;
 }
-fs.writeFileSync('THIEP_CUOI_ONL/frontend/src/features/invitation/illustratedEntryProfiles.json',JSON.stringify(profiles,null,2)+'\n');
+fs.writeFileSync('THIEP_CUOI_ONL/fe/web/src/features/invitation/illustratedEntryProfiles.json',JSON.stringify(profiles,null,2)+'\n');
 fs.writeFileSync('specs/082-remaining-wedding-covers/designs.json',JSON.stringify(designs,null,2)+'\n');console.log('Built',Object.keys(profiles).length,'illustrated covers');

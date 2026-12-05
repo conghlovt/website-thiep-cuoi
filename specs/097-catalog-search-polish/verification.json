@@ -1,0 +1,183 @@
+{
+  "checks": [
+    "1728 form54/submit44",
+    "1728 no overflow",
+    "1728 input16",
+    "1440 form54/submit44",
+    "1440 no overflow",
+    "1440 input16",
+    "1280 form54/submit44",
+    "1280 no overflow",
+    "1280 input16",
+    "820 form54/submit44",
+    "820 no overflow",
+    "820 input16",
+    "820 touch44",
+    "390 form54/submit44",
+    "390 no overflow",
+    "390 input16",
+    "390 touch44",
+    "360 form54/submit44",
+    "360 no overflow",
+    "360 input16",
+    "360 touch44",
+    "Enter commits real query/result",
+    "Clear restores157 and focusesinput",
+    "Quickstyle realURL and paperselected",
+    "Quickstyle toggleoff",
+    "No browser exceptions"
+  ],
+  "viewports": [
+    {
+      "w": 1728,
+      "height": 54,
+      "submit": 44,
+      "quickheight": 36,
+      "font": "16px",
+      "overflow": false,
+      "quick": [
+        {
+          "height": 36,
+          "width": 108.328125,
+          "overflow": false
+        },
+        {
+          "height": 36,
+          "width": 72.890625,
+          "overflow": false
+        },
+        {
+          "height": 36,
+          "width": 97.09375,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "w": 1440,
+      "height": 54,
+      "submit": 44,
+      "quickheight": 36,
+      "font": "16px",
+      "overflow": false,
+      "quick": [
+        {
+          "height": 36,
+          "width": 108.328125,
+          "overflow": false
+        },
+        {
+          "height": 36,
+          "width": 72.890625,
+          "overflow": false
+        },
+        {
+          "height": 36,
+          "width": 97.09375,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "w": 1280,
+      "height": 54,
+      "submit": 44,
+      "quickheight": 36,
+      "font": "16px",
+      "overflow": false,
+      "quick": [
+        {
+          "height": 36,
+          "width": 108.328125,
+          "overflow": false
+        },
+        {
+          "height": 36,
+          "width": 72.890625,
+          "overflow": false
+        },
+        {
+          "height": 36,
+          "width": 97.09375,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "w": 820,
+      "height": 54,
+      "submit": 44,
+      "quickheight": 44,
+      "font": "16px",
+      "overflow": false,
+      "quick": [
+        {
+          "height": 44,
+          "width": 103.328125,
+          "overflow": false
+        },
+        {
+          "height": 44,
+          "width": 67.890625,
+          "overflow": false
+        },
+        {
+          "height": 44,
+          "width": 92.09375,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "height": 54,
+      "submit": 44,
+      "quickheight": 44,
+      "font": "16px",
+      "overflow": false,
+      "quick": [
+        {
+          "height": 44,
+          "width": 111.328125,
+          "overflow": false
+        },
+        {
+          "height": 44,
+          "width": 111.328125,
+          "overflow": false
+        },
+        {
+          "height": 44,
+          "width": 111.34375,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "w": 360,
+      "height": 54,
+      "submit": 44,
+      "quickheight": 44,
+      "font": "16px",
+      "overflow": false,
+      "quick": [
+        {
+          "height": 44,
+          "width": 101.328125,
+          "overflow": false
+        },
+        {
+          "height": 44,
+          "width": 101.328125,
+          "overflow": false
+        },
+        {
+          "height": 44,
+          "width": 101.34375,
+          "overflow": false
+        }
+      ]
+    }
+  ],
+  "status": "passed"
+}

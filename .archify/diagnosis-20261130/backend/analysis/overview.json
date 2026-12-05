@@ -1,0 +1,300 @@
+{
+  "verdict": "attention",
+  "counts": {
+    "findings": 3,
+    "error": 0,
+    "warning": 1,
+    "info": 2,
+    "accepted": 0,
+    "acceptedErrors": 0,
+    "offDiagram": null
+  },
+  "review": null,
+  "groups": [
+    {
+      "code": "complexity/function",
+      "severity": "warning",
+      "count": 1,
+      "ids": [
+        "COMP-b1eb6bd28ea9"
+      ]
+    },
+    {
+      "code": "coupling/concentration",
+      "severity": "info",
+      "count": 2,
+      "ids": [
+        "COUP-52156659c2cc",
+        "COUP-a90f419061c3"
+      ]
+    }
+  ],
+  "priorities": [
+    "COMP-b1eb6bd28ea9",
+    "COUP-52156659c2cc",
+    "COUP-a90f419061c3"
+  ],
+  "investigation": {
+    "leads": [
+      {
+        "id": "COMP-b1eb6bd28ea9",
+        "code": "complexity/function",
+        "severity": "warning",
+        "message": "WeddingInvitationService.saveDraft(UUID,UUID,SaveInvitationRequest) in src/main/java/vn/thiepcuoi/invitation/service/WeddingInvitationService.java has cyclomatic complexity 40 (69 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+        "where": "src/main/java/vn/thiepcuoi/invitation/service/WeddingInvitationService.java:129",
+        "symbol": "WeddingInvitationService.saveDraft(UUID,UUID,SaveInvitationRequest)",
+        "impact": {
+          "modules": 1,
+          "size": 40,
+          "fanIn": 3,
+          "files": 8
+        }
+      },
+      {
+        "id": "COUP-52156659c2cc",
+        "code": "coupling/concentration",
+        "severity": "info",
+        "message": "src/main/java/vn/thiepcuoi/common: 7 of the other 9 modules depend on it directly or through other modules (78%). It depends on no other module, the usual shape of a shared kernel: keep it small and stable.",
+        "where": "module src-main-java-vn-thiepcuoi-common",
+        "symbol": null,
+        "impact": {
+          "modules": 1,
+          "size": 0,
+          "fanIn": 7,
+          "files": 10
+        }
+      },
+      {
+        "id": "COUP-a90f419061c3",
+        "code": "coupling/concentration",
+        "severity": "info",
+        "message": "src/main/java/vn/thiepcuoi/user: 6 of the other 9 modules depend on it directly or through other modules (67%). It depends on no other module, the usual shape of a shared kernel: keep it small and stable.",
+        "where": "module src-main-java-vn-thiepcuoi-user",
+        "symbol": null,
+        "impact": {
+          "modules": 1,
+          "size": 0,
+          "fanIn": 2,
+          "files": 3
+        }
+      }
+    ],
+    "architecture": {
+      "modules": 10,
+      "edges": 13,
+      "hotspots": [
+        {
+          "id": "src-main-java-vn-thiepcuoi-invitation",
+          "path": "src/main/java/vn/thiepcuoi/invitation",
+          "files": 8,
+          "loc": 989,
+          "fanIn": 3,
+          "fanOut": 2,
+          "instability": 0.4,
+          "entry": [
+            "src/main/java/vn/thiepcuoi/invitation/repository/WeddingInvitationRepository.java",
+            "src/main/java/vn/thiepcuoi/invitation/entity/WeddingInvitationEntity.java",
+            "src/main/java/vn/thiepcuoi/invitation/controller/WeddingInvitationController.java"
+          ],
+          "readingWeight": 2967
+        },
+        {
+          "id": "src-main-java-vn-thiepcuoi-common",
+          "path": "src/main/java/vn/thiepcuoi/common",
+          "files": 10,
+          "loc": 370,
+          "fanIn": 7,
+          "fanOut": 0,
+          "instability": 0,
+          "entry": [
+            "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java",
+            "src/main/java/vn/thiepcuoi/common/exception/ResourceNotFoundException.java",
+            "src/main/java/vn/thiepcuoi/common/exception/BusinessException.java"
+          ],
+          "readingWeight": 1480
+        },
+        {
+          "id": "src-main-java-vn-thiepcuoi-template",
+          "path": "src/main/java/vn/thiepcuoi/template",
+          "files": 7,
+          "loc": 601,
+          "fanIn": 1,
+          "fanOut": 2,
+          "instability": 0.667,
+          "entry": [
+            "src/main/java/vn/thiepcuoi/template/entity/WeddingTemplateEntity.java",
+            "src/main/java/vn/thiepcuoi/template/repository/WeddingTemplateRepository.java",
+            "src/main/java/vn/thiepcuoi/template/config/TemplateDataInitializer.java"
+          ],
+          "readingWeight": 1202
+        },
+        {
+          "id": "src-main-java-vn-thiepcuoi-order",
+          "path": "src/main/java/vn/thiepcuoi/order",
+          "files": 8,
+          "loc": 452,
+          "fanIn": 0,
+          "fanOut": 2,
+          "instability": 1,
+          "entry": [
+            "src/main/java/vn/thiepcuoi/order/controller/OrderController.java",
+            "src/main/java/vn/thiepcuoi/order/controller/PricingPlanController.java",
+            "src/main/java/vn/thiepcuoi/order/dto/CreateOrderRequest.java"
+          ],
+          "readingWeight": 452
+        },
+        {
+          "id": "src-main-java-vn-thiepcuoi-user",
+          "path": "src/main/java/vn/thiepcuoi/user",
+          "files": 3,
+          "loc": 161,
+          "fanIn": 2,
+          "fanOut": 0,
+          "instability": 0,
+          "entry": [
+            "src/main/java/vn/thiepcuoi/user/dto/UserResponse.java",
+            "src/main/java/vn/thiepcuoi/user/entity/UserEntity.java",
+            "src/main/java/vn/thiepcuoi/user/repository/UserRepository.java"
+          ],
+          "readingWeight": 416.179
+        }
+      ],
+      "hotspotRanking": "Connected modules ordered by loc * (1 + log2(1 + fanIn)), then fanIn, fanOut and id. A bounded reading order, not inferred business importance, defect severity or refactoring advice.",
+      "strongestEdges": [
+        {
+          "from": "src-main-java-vn-thiepcuoi-auth",
+          "to": "src-main-java-vn-thiepcuoi-user",
+          "weight": 21,
+          "sample": "src/main/java/vn/thiepcuoi/auth/controller/AuthController.java:17"
+        },
+        {
+          "from": "src-main-java-vn-thiepcuoi-invitation",
+          "to": "src-main-java-vn-thiepcuoi-common",
+          "weight": 18,
+          "sample": "src/main/java/vn/thiepcuoi/invitation/controller/WeddingInvitationController.java:17"
+        },
+        {
+          "from": "src-main-java-vn-thiepcuoi-auth",
+          "to": "src-main-java-vn-thiepcuoi-common",
+          "weight": 13,
+          "sample": "src/main/java/vn/thiepcuoi/auth/controller/AuthController.java:16"
+        },
+        {
+          "from": "src-main-java-vn-thiepcuoi-order",
+          "to": "src-main-java-vn-thiepcuoi-common",
+          "weight": 12,
+          "sample": "src/main/java/vn/thiepcuoi/order/controller/OrderController.java:13"
+        },
+        {
+          "from": "src-main-java-vn-thiepcuoi-template",
+          "to": "src-main-java-vn-thiepcuoi-common",
+          "weight": 11,
+          "sample": "src/main/java/vn/thiepcuoi/template/controller/WeddingTemplateController.java:9"
+        }
+      ],
+      "structuralSignals": []
+    }
+  },
+  "findings": [
+    {
+      "id": "COMP-b1eb6bd28ea9",
+      "code": "complexity/function",
+      "severity": "warning",
+      "componentIds": [],
+      "moduleIds": [
+        "src-main-java-vn-thiepcuoi-invitation"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 40,
+        "fanIn": 3,
+        "files": 8
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COUP-52156659c2cc",
+      "code": "coupling/concentration",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "src-main-java-vn-thiepcuoi-common"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 0,
+        "fanIn": 7,
+        "files": 10
+      },
+      "relatedIds": [],
+      "status": "open"
+    },
+    {
+      "id": "COUP-a90f419061c3",
+      "code": "coupling/concentration",
+      "severity": "info",
+      "componentIds": [],
+      "moduleIds": [
+        "src-main-java-vn-thiepcuoi-user"
+      ],
+      "impact": {
+        "modules": 1,
+        "size": 0,
+        "fanIn": 2,
+        "files": 3
+      },
+      "relatedIds": [],
+      "status": "open"
+    }
+  ],
+  "coverage": {
+    "language": "java",
+    "adapter": "java-parser@3.0.1",
+    "files": {
+      "analyzed": 57,
+      "excludedByRole": 3,
+      "excludedRoles": [
+        "generated",
+        "test"
+      ],
+      "excludePatterns": [
+        "**/node_modules/**",
+        "**/dist/**",
+        "**/build/**",
+        "**/target/**/*.java",
+        "**/coverage/**",
+        "**/*.d.ts",
+        "**/venv/**",
+        "**/venv-*/**",
+        "**/.venv/**",
+        "**/site-packages/**",
+        "**/__pycache__/**",
+        "**/.pytest_cache/**",
+        "**/.git/**",
+        "**/_archive/**"
+      ],
+      "parseErrors": []
+    },
+    "otherLanguages": [],
+    "unresolved": {
+      "external": 332,
+      "outside": 0,
+      "unknown": 24,
+      "opaque": 0
+    },
+    "rules": {
+      "run": [
+        "coupling/import-cycle",
+        "coupling/cycle",
+        "coupling/hub",
+        "coupling/concentration",
+        "complexity/function"
+      ],
+      "suppressed": []
+    },
+    "unmappedModules": [],
+    "boundaries": null,
+    "duplicates": null
+  }
+}

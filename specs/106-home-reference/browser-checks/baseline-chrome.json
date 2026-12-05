@@ -1,0 +1,247 @@
+{
+  "mode": "baseline",
+  "engine": "chrome",
+  "checks": [
+    {
+      "name": "two rows move in opposite directions",
+      "passed": true,
+      "details": {
+        "a": [
+          {
+            "x": -14.3689,
+            "play": "running",
+            "time": 374.8409999987228,
+            "name": "lovea-wall-travel",
+            "direction": "normal",
+            "duration": "474s",
+            "active": 0
+          },
+          {
+            "x": -17925.6,
+            "play": "running",
+            "time": 374.8409999987228,
+            "name": "lovea-wall-travel",
+            "direction": "reverse",
+            "duration": "468s",
+            "active": 0
+          }
+        ],
+        "b": [
+          {
+            "x": -39.2913,
+            "play": "running",
+            "time": 1024.9909999987228,
+            "name": "lovea-wall-travel",
+            "direction": "normal",
+            "duration": "474s",
+            "active": 0
+          },
+          {
+            "x": -17900.7,
+            "play": "running",
+            "time": 1024.9909999987228,
+            "name": "lovea-wall-travel",
+            "direction": "reverse",
+            "duration": "468s",
+            "active": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "deliberate hover pauses only the interacted row",
+      "passed": true,
+      "details": {
+        "running": "true",
+        "paused": "false",
+        "scrollY": 1168,
+        "rows": [
+          {
+            "x": -56.2248,
+            "play": "paused",
+            "time": 1466.7329999987228,
+            "name": "lovea-wall-travel",
+            "direction": "normal",
+            "duration": "474s",
+            "active": 1
+          },
+          {
+            "x": -17878,
+            "play": "running",
+            "time": 1616.6409999987227,
+            "name": "lovea-wall-travel",
+            "direction": "reverse",
+            "duration": "468s",
+            "active": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "vertical wheel leaves horizontal animation running",
+      "passed": true,
+      "details": {
+        "before": {
+          "running": "true",
+          "paused": "false",
+          "scrollY": 1168,
+          "rows": [
+            {
+              "x": -56.2248,
+              "play": "paused",
+              "time": 1466.7329999987228,
+              "name": "lovea-wall-travel",
+              "direction": "normal",
+              "duration": "474s",
+              "active": 1
+            },
+            {
+              "x": -17877.7,
+              "play": "running",
+              "time": 1625.0409999987228,
+              "name": "lovea-wall-travel",
+              "direction": "reverse",
+              "duration": "468s",
+              "active": 0
+            }
+          ]
+        },
+        "after": {
+          "running": "true",
+          "paused": "false",
+          "scrollY": 1243,
+          "rows": [
+            {
+              "x": -72.8366,
+              "play": "running",
+              "time": 1900.0850000001183,
+              "name": "lovea-wall-travel",
+              "direction": "normal",
+              "duration": "474s",
+              "active": 0
+            },
+            {
+              "x": -17859.2,
+              "play": "running",
+              "time": 2108.3569999987226,
+              "name": "lovea-wall-travel",
+              "direction": "reverse",
+              "duration": "468s",
+              "active": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "stationary pointer does not restart chained previews after scrolling",
+      "passed": true,
+      "details": {
+        "running": "true",
+        "paused": "false",
+        "scrollY": 1274,
+        "rows": [
+          {
+            "x": -145.667,
+            "play": "running",
+            "time": 3800.013000000443,
+            "name": "lovea-wall-travel",
+            "direction": "normal",
+            "duration": "474s",
+            "active": 0
+          },
+          {
+            "x": -17778,
+            "play": "running",
+            "time": 4224.992999998723,
+            "name": "lovea-wall-travel",
+            "direction": "reverse",
+            "duration": "468s",
+            "active": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "scroll and pointer input keep original DOM and animation instances",
+      "passed": true
+    }
+  ],
+  "viewports": [],
+  "errors": [],
+  "badImages": [],
+  "badLinks": [],
+  "frozen": {
+    "THIEP_CUOI_ONL/frontend/src/components/common/InteriorHoverPreview.tsx": "b778f9358f047ad17f2dd24a534cd704724e9cdfb8258392f2189636b991f15d",
+    "THIEP_CUOI_ONL/frontend/src/components/common/ShowcaseVisual.tsx": "ad690b17df06079b97ba5a8eab09abbf7ab209ad61c46456f889a486a6223639",
+    "THIEP_CUOI_ONL/frontend/src/components/common/TemplateInteriorPoster.tsx": "ff31399819e7ee98421f9ae6a1908fb57797baf748a24866f466a4f1ea650bbb",
+    "THIEP_CUOI_ONL/frontend/src/components/common/card-preview/CardInteriorRunner.tsx": "964682d0b324596f8b8a69ebb70a234148f01855fdaaaeddda65ed0088a705b7",
+    "THIEP_CUOI_ONL/frontend/src/components/common/card-preview/CardPreviewControls.tsx": "491b5d97eb85256446b194cc876b9f17f6d615e711cefb92732d0ab967641e21",
+    "THIEP_CUOI_ONL/frontend/src/components/common/card-preview/CardStripPreview.tsx": "ad121d286261898806a95df337859eecaf0f8d935f7c903e4c2c895395240386",
+    "THIEP_CUOI_ONL/frontend/src/components/common/card-preview/card-preview.css": "3ab51fb3a9ba430cc4debd87687191ab8f8db2618e87d74b66d3f42e75d78066",
+    "THIEP_CUOI_ONL/frontend/src/components/common/card-preview/cardPreviewAssets.ts": "257b357d03130a5e8f664e6da313edbcd6b495268c7adc0bfb7813a1ea848abf",
+    "THIEP_CUOI_ONL/frontend/src/components/common/card-preview/cardPreviewCoordinator.ts": "143285d64049ca92fc2af4e5dfe47f6ec6b7752c109fca0e24a2ab4b881e7522",
+    "THIEP_CUOI_ONL/frontend/src/components/common/card-preview/interior-strips.json": "6c0a3a41dc5175764bb53aefcbf02e1da8028bc427a6079fe636de8b7c460cb2",
+    "THIEP_CUOI_ONL/frontend/src/components/common/card-preview/useCardPreview.ts": "eade4c05ec143f4364db3504b506c73aa0446bd67a0d361c05289e1d0250dba4",
+    "THIEP_CUOI_ONL/frontend/src/features/invitation/animations/animationEngine.ts": "0478596fa3071e8a25cd925784b7cf6e5ef91b69816a745333d4f839ee20b891",
+    "THIEP_CUOI_ONL/frontend/src/features/invitation/animations/animationKeyframes.ts": "91b73fc713222c86625d50390f4e99b425f0eda03d9286b95db0193ee516a6ca",
+    "THIEP_CUOI_ONL/frontend/src/features/invitation/animations/animationRegistry.ts": "12486ee00a6376b81f630def0273fb48a43510b6b9f8e387e47c846bf00d6594",
+    "THIEP_CUOI_ONL/frontend/src/features/invitation/animations/templateAnimationCatalog.json": "9a0472b0870f87d43e8a7ab2865f83b8801fca88c2b5ea51c85c8d67f41fe2a8",
+    "THIEP_CUOI_ONL/frontend/src/features/invitation/animations/transitionKey.ts": "883b5a040d70b842dd271db92f17d4dbf6d47f32683e775ac49282e7e524ba3d",
+    "THIEP_CUOI_ONL/frontend/src/features/marketing/LoveaCollections.tsx": "baba4d40253f6b1bd246ee7e94cada10ad5114e1156a1114169efd7d52ac60f8",
+    "THIEP_CUOI_ONL/frontend/src/features/marketing/useWallInteraction.ts": "bfe402cfa5a68cf24ac025bcc7b28c9e712ba466825a30dffd2a53d346ba1051",
+    "THIEP_CUOI_ONL/frontend/src/styles/lovea-template-rails.css": "fc16ab7e0a9b4c4c57f2a4f22b04e186521c5cebeea61d72377b7dc6011f4a3e"
+  },
+  "motionIdle": {
+    "a": {
+      "running": "true",
+      "paused": "false",
+      "scrollY": 1168,
+      "rows": [
+        {
+          "x": -14.3689,
+          "play": "running",
+          "time": 374.8409999987228,
+          "name": "lovea-wall-travel",
+          "direction": "normal",
+          "duration": "474s",
+          "active": 0
+        },
+        {
+          "x": -17925.6,
+          "play": "running",
+          "time": 374.8409999987228,
+          "name": "lovea-wall-travel",
+          "direction": "reverse",
+          "duration": "468s",
+          "active": 0
+        }
+      ]
+    },
+    "b": {
+      "running": "true",
+      "paused": "false",
+      "scrollY": 1168,
+      "rows": [
+        {
+          "x": -39.2913,
+          "play": "running",
+          "time": 1024.9909999987228,
+          "name": "lovea-wall-travel",
+          "direction": "normal",
+          "duration": "474s",
+          "active": 0
+        },
+        {
+          "x": -17900.7,
+          "play": "running",
+          "time": 1024.9909999987228,
+          "name": "lovea-wall-travel",
+          "direction": "reverse",
+          "duration": "468s",
+          "active": 0
+        }
+      ]
+    }
+  }
+}

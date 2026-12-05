@@ -11,7 +11,7 @@ for e in entries:
         if not path or path in seen:continue
         seen.add(path)
         try:
-            image=Image.open(Path('THIEP_CUOI_ONL/frontend/public')/path.lstrip('/'))
+            image=Image.open(Path('THIEP_CUOI_ONL/fe/web/public')/path.lstrip('/'))
             if min(image.size)<250:continue
             images.append((item,image.copy().convert('RGB')))
         except Exception:pass

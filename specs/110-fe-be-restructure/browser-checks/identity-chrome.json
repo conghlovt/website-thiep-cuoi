@@ -1,0 +1,65 @@
+{
+  "browser": "chrome",
+  "checks": [
+    {
+      "name": "Preview alias resolves correct template /preview/CL-122",
+      "passed": true
+    },
+    {
+      "name": "Preview alias resolves correct template /preview/CL122",
+      "passed": true
+    },
+    {
+      "name": "Preview alias resolves correct template /preview/c0122",
+      "passed": true
+    },
+    {
+      "name": "Preview alias resolves correct template /preview?template=CL-122",
+      "passed": true
+    },
+    {
+      "name": "Editor CL122 is actual CL122",
+      "passed": true
+    },
+    {
+      "name": "Published snapshot opens original CL122, not default CL42",
+      "passed": true
+    },
+    {
+      "name": "Database UUID resolves via exact public metadata",
+      "passed": true
+    },
+    {
+      "name": "SPA slug change hides previous wedding while loading",
+      "passed": true
+    },
+    {
+      "name": "Delayed current slug renders its resolved template",
+      "passed": true
+    },
+    {
+      "name": "Unknown UUID never renders another wedding",
+      "passed": true
+    },
+    {
+      "name": "Private template change keeps published template identity",
+      "passed": true
+    },
+    {
+      "name": "Legacy route /tao-thiep",
+      "passed": true
+    },
+    {
+      "name": "Legacy route /edit/qa109",
+      "passed": true
+    },
+    {
+      "name": "No uncaught runtime exceptions",
+      "passed": true,
+      "evidence": []
+    }
+  ],
+  "count": 14,
+  "allPassed": true,
+  "fixtureOnly": true
+}

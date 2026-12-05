@@ -5,7 +5,7 @@ const { spawn, execFileSync } = require('child_process');
 const { CDPClient } = require('./cdp-client.cjs');
 const inventory = require(process.env.QA_INVENTORY ? path.resolve(process.env.QA_INVENTORY) : './source-inventory.json');
 const workspace = path.resolve(__dirname, '../..');
-const frontend = path.join(workspace, 'THIEP_CUOI_ONL/frontend');
+const frontend = path.join(workspace, 'THIEP_CUOI_ONL/fe/web');
 if (process.env.QA_STAGE && !/^[a-z0-9-]+$/.test(process.env.QA_STAGE)) throw new Error('Invalid QA stage');
 const out = path.join(workspace, '.tmp-batch36', process.env.QA_STAGE || '');
 const profile = path.join(out, 'chrome-profile');

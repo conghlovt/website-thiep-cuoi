@@ -1,0 +1,780 @@
+[
+  {
+    "path": "THIEP_CUOI_ONL/fe/web/src/features/marketing/LoveaGuestExperience.tsx",
+    "kind": "unused-source",
+    "files": 1,
+    "bytes": 4627,
+    "sha256": "5c598f14c885e69bc326a39344797e981a381c3eb37e95adca179feded382456",
+    "reason": "No entrypoint reachability, importers or executable/tooling consumers; superseded implementation."
+  },
+  {
+    "path": "THIEP_CUOI_ONL/fe/web/src/features/marketing/LoveaProductProof.tsx",
+    "kind": "unused-source",
+    "files": 1,
+    "bytes": 8046,
+    "sha256": "31da1dbc394dea0dba362e37e93458ba06a2628f17d323302cc7446d40207c33",
+    "reason": "No entrypoint reachability, importers or executable/tooling consumers; superseded implementation."
+  },
+  {
+    "path": "THIEP_CUOI_ONL/fe/web/src/features/marketing/LoveaTrustAndHelp.tsx",
+    "kind": "unused-source",
+    "files": 1,
+    "bytes": 6336,
+    "sha256": "b5605f5a95a0425e5dc4fbfe551e9947653e978092c2e64c6608f41478fa3786",
+    "reason": "No entrypoint reachability, importers or executable/tooling consumers; superseded implementation."
+  },
+  {
+    "path": "THIEP_CUOI_ONL/fe/web/src/features/marketing/useCollectionParallax.ts",
+    "kind": "unused-source",
+    "files": 1,
+    "bytes": 2317,
+    "sha256": "5119d922c57b1b7a66ee1ebcc3fecbd233c152e99abe07621488efac40fba6dc",
+    "reason": "No entrypoint reachability, importers or executable/tooling consumers; superseded implementation."
+  },
+  {
+    "path": "THIEP_CUOI_ONL/fe/web/src/features/marketing/useHomeContinuity.ts",
+    "kind": "unused-source",
+    "files": 1,
+    "bytes": 2159,
+    "sha256": "c030df879201fa86edc5180ce11ccd85e4cef6e63637877173011c65bd99db4d",
+    "reason": "No entrypoint reachability, importers or executable/tooling consumers; superseded implementation."
+  },
+  {
+    "path": "THIEP_CUOI_ONL/fe/web/src/features/marketing/useHomeMotion.ts",
+    "kind": "unused-source",
+    "files": 1,
+    "bytes": 5109,
+    "sha256": "93b9c92e966d78b5796c84d58ae4163fdbaf0b17b9d3c03a6da787295b6090f1",
+    "reason": "No entrypoint reachability, importers or executable/tooling consumers; superseded implementation."
+  },
+  {
+    "path": "THIEP_CUOI_ONL/fe/web/src/pages/PricingPage.tsx",
+    "kind": "unused-source",
+    "files": 1,
+    "bytes": 10751,
+    "sha256": "3d4a34806194aa683e835f3280234da011e7f8145a415b8ad8a6ea0eaf2a261c",
+    "reason": "No entrypoint reachability, importers or executable/tooling consumers; superseded implementation."
+  },
+  {
+    "path": "THIEP_CUOI_ONL/fe/web/src/services/mediaService.ts",
+    "kind": "unused-source",
+    "files": 1,
+    "bytes": 454,
+    "sha256": "9d8947071bc709bafdf7000bd08adc9299749bd5389a7988d32a5a61b1e4a40c",
+    "reason": "No entrypoint reachability, importers or executable/tooling consumers; superseded implementation."
+  },
+  {
+    "path": "THIEP_CUOI_ONL/fe/web/src/services/orderService.ts",
+    "kind": "unused-source",
+    "files": 1,
+    "bytes": 1300,
+    "sha256": "b34350bd45aad9b772c994d55648169fe7c72dd96af20315fafff7d742704d57",
+    "reason": "No entrypoint reachability, importers or executable/tooling consumers; superseded implementation."
+  },
+  {
+    "path": "THIEP_CUOI_ONL/fe/web/src/styles/coverflow.css",
+    "kind": "unused-source",
+    "files": 1,
+    "bytes": 637,
+    "sha256": "a543022889ec761475c1e42e49d81e44f6daaeae283d51d30fe0e5c411c7b397",
+    "reason": "No entrypoint reachability, importers or executable/tooling consumers; superseded implementation."
+  },
+  {
+    "path": "THIEP_CUOI_ONL/fe/web/src/styles/lovea-cinema.css",
+    "kind": "unused-source",
+    "files": 1,
+    "bytes": 12025,
+    "sha256": "c1414131296911f56b0ecafdff3f6d1db3c516ecb1fcdb7d3b1ea765b4b444a9",
+    "reason": "No entrypoint reachability, importers or executable/tooling consumers; superseded implementation."
+  },
+  {
+    "path": "THIEP_CUOI_ONL/fe/web/src/styles/lovea-gallery.css",
+    "kind": "unused-source",
+    "files": 1,
+    "bytes": 5631,
+    "sha256": "ef64bcf197ed7998623a6564066b9fe8890f21df29258d782777626469b7046b",
+    "reason": "No entrypoint reachability, importers or executable/tooling consumers; superseded implementation."
+  },
+  {
+    "path": "THIEP_CUOI_ONL/fe/web/src/styles/lovea-home-continuation.css",
+    "kind": "unused-source",
+    "files": 1,
+    "bytes": 21536,
+    "sha256": "e3f180ac6e014d522e5791ecee1c101dba363fc01167db698c4a2bde88bc1264",
+    "reason": "No entrypoint reachability, importers or executable/tooling consumers; superseded implementation."
+  },
+  {
+    "path": "THIEP_CUOI_ONL/fe/web/src/styles/lovea-home-motion.css",
+    "kind": "unused-source",
+    "files": 1,
+    "bytes": 4058,
+    "sha256": "6738d971b7b89981e4002b9caf04a6b71bc6f4000543c9b6523550000357a8ae",
+    "reason": "No entrypoint reachability, importers or executable/tooling consumers; superseded implementation."
+  },
+  {
+    "path": "THIEP_CUOI_ONL/fe/web/src/styles/lovea-parallax.css",
+    "kind": "unused-source",
+    "files": 1,
+    "bytes": 1014,
+    "sha256": "f4255006806561a9726e902a4b9210b7db1cf33ff4c95094d063e52f7244200e",
+    "reason": "No entrypoint reachability, importers or executable/tooling consumers; superseded implementation."
+  },
+  {
+    "path": ".tmp-cdp-probe",
+    "kind": "browser-profile",
+    "files": 1294,
+    "bytes": 105007344,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/PIL/__pycache__",
+    "kind": "python-cache",
+    "files": 97,
+    "bytes": 1396994,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/__pycache__",
+    "kind": "python-cache",
+    "files": 3,
+    "bytes": 3819,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/__pycache__",
+    "kind": "python-cache",
+    "files": 7,
+    "bytes": 59519,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/build_env/__pycache__",
+    "kind": "python-cache",
+    "files": 6,
+    "bytes": 35539,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/cli/__pycache__",
+    "kind": "python-cache",
+    "files": 13,
+    "bytes": 138886,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/commands/__pycache__",
+    "kind": "python-cache",
+    "files": 19,
+    "bytes": 174928,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/distributions/__pycache__",
+    "kind": "python-cache",
+    "files": 5,
+    "bytes": 17832,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/exceptions/__pycache__",
+    "kind": "python-cache",
+    "files": 8,
+    "bytes": 58748,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/index/__pycache__",
+    "kind": "python-cache",
+    "files": 4,
+    "bytes": 80164,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/locations/__pycache__",
+    "kind": "python-cache",
+    "files": 4,
+    "bytes": 33699,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/metadata/__pycache__",
+    "kind": "python-cache",
+    "files": 5,
+    "bytes": 62885,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/metadata/importlib/__pycache__",
+    "kind": "python-cache",
+    "files": 4,
+    "bytes": 25919,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/models/__pycache__",
+    "kind": "python-cache",
+    "files": 13,
+    "bytes": 62012,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/network/__pycache__",
+    "kind": "python-cache",
+    "files": 8,
+    "bytes": 89477,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/operations/__pycache__",
+    "kind": "python-cache",
+    "files": 4,
+    "bytes": 48923,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/operations/build/__pycache__",
+    "kind": "python-cache",
+    "files": 6,
+    "bytes": 15308,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/operations/install/__pycache__",
+    "kind": "python-cache",
+    "files": 2,
+    "bytes": 42636,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/req/__pycache__",
+    "kind": "python-cache",
+    "files": 8,
+    "bytes": 137475,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/resolution/__pycache__",
+    "kind": "python-cache",
+    "files": 2,
+    "bytes": 1353,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/resolution/legacy/__pycache__",
+    "kind": "python-cache",
+    "files": 2,
+    "bytes": 22845,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/resolution/resolvelib/__pycache__",
+    "kind": "python-cache",
+    "files": 9,
+    "bytes": 128636,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/utils/__pycache__",
+    "kind": "python-cache",
+    "files": 26,
+    "bytes": 176212,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_internal/vcs/__pycache__",
+    "kind": "python-cache",
+    "files": 6,
+    "bytes": 74785,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/__pycache__",
+    "kind": "python-cache",
+    "files": 1,
+    "bytes": 4627,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/cachecontrol/__pycache__",
+    "kind": "python-cache",
+    "files": 9,
+    "bytes": 48528,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/cachecontrol/caches/__pycache__",
+    "kind": "python-cache",
+    "files": 3,
+    "bytes": 10202,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/certifi/__pycache__",
+    "kind": "python-cache",
+    "files": 3,
+    "bytes": 3045,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/certifi/tests/__pycache__",
+    "kind": "python-cache",
+    "files": 2,
+    "bytes": 1753,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/distlib/__pycache__",
+    "kind": "python-cache",
+    "files": 5,
+    "bytes": 176928,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/distro/__pycache__",
+    "kind": "python-cache",
+    "files": 3,
+    "bytes": 55044,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/idna/__pycache__",
+    "kind": "python-cache",
+    "files": 10,
+    "bytes": 175274,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/msgpack/__pycache__",
+    "kind": "python-cache",
+    "files": 4,
+    "bytes": 54761,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/packaging/__pycache__",
+    "kind": "python-cache",
+    "files": 20,
+    "bytes": 439701,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/packaging/licenses/__pycache__",
+    "kind": "python-cache",
+    "files": 2,
+    "bytes": 55644,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/pkg_resources/__pycache__",
+    "kind": "python-cache",
+    "files": 1,
+    "bytes": 161249,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/platformdirs/__pycache__",
+    "kind": "python-cache",
+    "files": 12,
+    "bytes": 175070,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/pygments/__pycache__",
+    "kind": "python-cache",
+    "files": 15,
+    "bytes": 141572,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/pygments/filters/__pycache__",
+    "kind": "python-cache",
+    "files": 1,
+    "bytes": 37917,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/pygments/formatters/__pycache__",
+    "kind": "python-cache",
+    "files": 2,
+    "bytes": 11122,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/pygments/lexers/__pycache__",
+    "kind": "python-cache",
+    "files": 3,
+    "bytes": 128819,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/pygments/styles/__pycache__",
+    "kind": "python-cache",
+    "files": 2,
+    "bytes": 6625,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/pyproject_hooks/__pycache__",
+    "kind": "python-cache",
+    "files": 2,
+    "bytes": 19940,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/pyproject_hooks/_in_process/__pycache__",
+    "kind": "python-cache",
+    "files": 2,
+    "bytes": 17510,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/requests/__pycache__",
+    "kind": "python-cache",
+    "files": 19,
+    "bytes": 242621,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/resolvelib/__pycache__",
+    "kind": "python-cache",
+    "files": 4,
+    "bytes": 26496,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/resolvelib/resolvers/__pycache__",
+    "kind": "python-cache",
+    "files": 5,
+    "bytes": 35693,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/rich/__pycache__",
+    "kind": "python-cache",
+    "files": 76,
+    "bytes": 1136480,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/rich/_unicode_data/__pycache__",
+    "kind": "python-cache",
+    "files": 23,
+    "bytes": 168077,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/tomli/__pycache__",
+    "kind": "python-cache",
+    "files": 4,
+    "bytes": 34566,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/tomli_w/__pycache__",
+    "kind": "python-cache",
+    "files": 2,
+    "bytes": 10678,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/truststore/__pycache__",
+    "kind": "python-cache",
+    "files": 6,
+    "bytes": 59025,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/urllib3/__pycache__",
+    "kind": "python-cache",
+    "files": 12,
+    "bytes": 246364,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/urllib3/contrib/__pycache__",
+    "kind": "python-cache",
+    "files": 3,
+    "bytes": 38519,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/urllib3/contrib/emscripten/__pycache__",
+    "kind": "python-cache",
+    "files": 5,
+    "bytes": 53781,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/urllib3/http2/__pycache__",
+    "kind": "python-cache",
+    "files": 3,
+    "bytes": 22391,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-audit-tools/python/Lib/site-packages/pip/_vendor/urllib3/util/__pycache__",
+    "kind": "python-cache",
+    "files": 13,
+    "bytes": 113904,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": ".tmp-b47-qa/profile",
+    "kind": "browser-profile",
+    "files": 1396,
+    "bytes": 328849972,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": ".tmp-batch36/catalog-chrome-profile",
+    "kind": "browser-profile",
+    "files": 1341,
+    "bytes": 284739316,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": ".tmp-batch36/b47-baseline/chrome-profile",
+    "kind": "browser-profile",
+    "files": 1030,
+    "bytes": 156003512,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": ".tmp-batch36/b47-final/chrome-profile",
+    "kind": "browser-profile",
+    "files": 1341,
+    "bytes": 315857391,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": ".tmp-batch36/completion-audit/chrome-profile",
+    "kind": "browser-profile",
+    "files": 1492,
+    "bytes": 397493532,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": ".tmp-batch36/completion-final/chrome-profile",
+    "kind": "browser-profile",
+    "files": 1554,
+    "bytes": 404453171,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": ".tmp-batch36/detail/profile",
+    "kind": "browser-profile",
+    "files": 1557,
+    "bytes": 397604249,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": ".tmp-batch36/followup-baseline/chrome-profile",
+    "kind": "browser-profile",
+    "files": 1527,
+    "bytes": 402054127,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": ".tmp-batch36/followup-final/chrome-profile",
+    "kind": "browser-profile",
+    "files": 1496,
+    "bytes": 396799409,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": ".tmp-batch36/standalone/profile",
+    "kind": "browser-profile",
+    "files": 916,
+    "bytes": 209284213,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": ".tmp-editor-ui-audit/.tmp-chrome-profile",
+    "kind": "browser-profile",
+    "files": 511,
+    "bytes": 110448461,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": ".tmp-followup-qa/profile",
+    "kind": "browser-profile",
+    "files": 1471,
+    "bytes": 331744681,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": "artifacts/screenshots/.fullpage-chrome-profile",
+    "kind": "browser-profile",
+    "files": 453,
+    "bytes": 50999421,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": "scripts/__pycache__",
+    "kind": "python-cache",
+    "files": 7,
+    "bytes": 43899,
+    "reason": "Reproducible Python bytecode"
+  },
+  {
+    "path": "specs/094-public-motion-system/.chrome-profile",
+    "kind": "browser-profile",
+    "files": 1864,
+    "bytes": 290733382,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": "specs/094-public-motion-system/.edge-profile",
+    "kind": "browser-profile",
+    "files": 1150,
+    "bytes": 95439400,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": "specs/098-about-reference/assets/.editor-chrome-profile",
+    "kind": "browser-profile",
+    "files": 610,
+    "bytes": 105266290,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": "specs/099-account-social-auth/menu-evidence/.chrome-profile",
+    "kind": "browser-profile",
+    "files": 484,
+    "bytes": 48662302,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": "specs/101-google-oauth-activation/.tmp-chrome-profile",
+    "kind": "browser-profile",
+    "files": 311,
+    "bytes": 39886338,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": "specs/102-remove-facebook-auth/.tmp-chrome-profile",
+    "kind": "browser-profile",
+    "files": 297,
+    "bytes": 47266044,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": "specs/103-public-reference-menu/.tmp-chrome-profile",
+    "kind": "browser-profile",
+    "files": 787,
+    "bytes": 95587507,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": "specs/103-public-reference-menu/.tmp-edge-profile",
+    "kind": "browser-profile",
+    "files": 502,
+    "bytes": 55863431,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": "specs/105-account-dashboard/browser-checks/.tmp-chrome-profile",
+    "kind": "browser-profile",
+    "files": 938,
+    "bytes": 88959742,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": "specs/105-account-dashboard/browser-checks/.tmp-edge-profile",
+    "kind": "browser-profile",
+    "files": 913,
+    "bytes": 83145433,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": "specs/106-home-reference/browser-checks/.tmp-chrome-profile",
+    "kind": "browser-profile",
+    "files": 737,
+    "bytes": 130267103,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": "specs/106-home-reference/browser-checks/.tmp-edge-profile",
+    "kind": "browser-profile",
+    "files": 1393,
+    "bytes": 135989088,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": "specs/107-avatar-header-fit/browser-checks/.tmp-avatar-chrome-profile",
+    "kind": "browser-profile",
+    "files": 627,
+    "bytes": 113987478,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": "specs/107-avatar-header-fit/browser-checks/.tmp-avatar-edge-profile",
+    "kind": "browser-profile",
+    "files": 1317,
+    "bytes": 131161136,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": "specs/108-editor-ui-remediation/browser-checks/.tmp-avatar-chrome-profile",
+    "kind": "browser-profile",
+    "files": 880,
+    "bytes": 187262142,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": "specs/108-editor-ui-remediation/browser-checks/.tmp-avatar-edge-profile",
+    "kind": "browser-profile",
+    "files": 1358,
+    "bytes": 189761346,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": "specs/109-all-screen-ui-audit/browser-checks/.tmp-screens-chrome-profile",
+    "kind": "browser-profile",
+    "files": 1518,
+    "bytes": 268549292,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": "specs/109-all-screen-ui-audit/browser-checks/.tmp-screens-edge-profile",
+    "kind": "browser-profile",
+    "files": 1875,
+    "bytes": 253961031,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": "specs/110-fe-be-restructure/browser-checks/.tmp-screens-chrome-profile",
+    "kind": "browser-profile",
+    "files": 781,
+    "bytes": 160547663,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": "specs/110-fe-be-restructure/browser-checks/.tmp-screens-edge-profile",
+    "kind": "browser-profile",
+    "files": 1289,
+    "bytes": 178147916,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": "tmp/cl60-browser",
+    "kind": "browser-profile",
+    "files": 1099,
+    "bytes": 161844285,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": "tmp/cover-browser-9417",
+    "kind": "browser-profile",
+    "files": 1010,
+    "bytes": 109484305,
+    "reason": "Reproducible isolated QA browser state"
+  },
+  {
+    "path": "tmp/cover-browser-9484",
+    "kind": "browser-profile",
+    "files": 995,
+    "bytes": 106446709,
+    "reason": "Reproducible isolated QA browser state"
+  }
+]

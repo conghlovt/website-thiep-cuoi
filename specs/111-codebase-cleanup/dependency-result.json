@@ -1,0 +1,11 @@
+{
+  "retainedVersionsChanged": [],
+  "removedPackages": [
+    "node_modules/@hookform/resolvers",
+    "node_modules/@standard-schema/utils",
+    "node_modules/@tanstack/query-core",
+    "node_modules/@tanstack/react-query",
+    "node_modules/react-hook-form",
+    "node_modules/zod"
+  ]
+}

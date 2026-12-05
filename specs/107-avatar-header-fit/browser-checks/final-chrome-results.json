@@ -1,0 +1,1426 @@
+{
+  "engine": "chrome",
+  "fixtureOnly": true,
+  "fixtureDisclosure": "Only isolated QA identity/token; all API requests intercepted. Google G is an existing raster used solely as a loaded-image fixture. Broken/null photo and long identity are synthetic; no real user or OAuth consent.",
+  "checks": [
+    {
+      "name": "home compact aligned trigger 320",
+      "passed": true,
+      "details": {
+        "surface": "home",
+        "width": 320,
+        "pageWidth": 320,
+        "trigger": {
+          "x": 204,
+          "y": 10,
+          "w": 44,
+          "h": 44
+        },
+        "avatar": {
+          "x": 211,
+          "y": 17,
+          "w": 30,
+          "h": 30
+        },
+        "reference": {
+          "x": 256,
+          "y": 10,
+          "w": 44,
+          "h": 44
+        },
+        "centerDelta": 0,
+        "photoLoaded": true,
+        "chevronVisible": false
+      }
+    },
+    {
+      "name": "home popup fits 320",
+      "passed": true,
+      "details": {
+        "left": 16,
+        "right": 304,
+        "top": 72,
+        "bottom": 639.59375,
+        "scrollWidth": 288,
+        "clientWidth": 288,
+        "links": 7
+      }
+    },
+    {
+      "name": "dashboard compact aligned trigger 320",
+      "passed": true,
+      "details": {
+        "surface": "dashboard",
+        "width": 320,
+        "pageWidth": 320,
+        "trigger": {
+          "x": 264,
+          "y": 12,
+          "w": 44,
+          "h": 44
+        },
+        "avatar": {
+          "x": 271,
+          "y": 19,
+          "w": 30,
+          "h": 30
+        },
+        "reference": {
+          "x": 141.15625,
+          "y": 12,
+          "w": 114.84375,
+          "h": 44
+        },
+        "centerDelta": 0,
+        "photoLoaded": true,
+        "chevronVisible": false
+      }
+    },
+    {
+      "name": "dashboard popup fits 320",
+      "passed": true,
+      "details": {
+        "left": 20,
+        "right": 308,
+        "top": 65,
+        "bottom": 632.59375,
+        "scrollWidth": 288,
+        "clientWidth": 288,
+        "links": 7
+      }
+    },
+    {
+      "name": "home compact aligned trigger 375",
+      "passed": true,
+      "details": {
+        "surface": "home",
+        "width": 375,
+        "pageWidth": 375,
+        "trigger": {
+          "x": 259,
+          "y": 10,
+          "w": 44,
+          "h": 44
+        },
+        "avatar": {
+          "x": 266,
+          "y": 17,
+          "w": 30,
+          "h": 30
+        },
+        "reference": {
+          "x": 311,
+          "y": 10,
+          "w": 44,
+          "h": 44
+        },
+        "centerDelta": 0,
+        "photoLoaded": true,
+        "chevronVisible": false
+      }
+    },
+    {
+      "name": "home popup fits 375",
+      "passed": true,
+      "details": {
+        "left": 55,
+        "right": 359,
+        "top": 72,
+        "bottom": 639.59375,
+        "scrollWidth": 304,
+        "clientWidth": 304,
+        "links": 7
+      }
+    },
+    {
+      "name": "dashboard compact aligned trigger 375",
+      "passed": true,
+      "details": {
+        "surface": "dashboard",
+        "width": 375,
+        "pageWidth": 375,
+        "trigger": {
+          "x": 315,
+          "y": 12,
+          "w": 44,
+          "h": 44
+        },
+        "avatar": {
+          "x": 322,
+          "y": 19,
+          "w": 30,
+          "h": 30
+        },
+        "reference": {
+          "x": 184.15625,
+          "y": 12,
+          "w": 122.84375,
+          "h": 44
+        },
+        "centerDelta": 0,
+        "photoLoaded": true,
+        "chevronVisible": false
+      }
+    },
+    {
+      "name": "dashboard popup fits 375",
+      "passed": true,
+      "details": {
+        "left": 55,
+        "right": 359,
+        "top": 65,
+        "bottom": 632.59375,
+        "scrollWidth": 304,
+        "clientWidth": 304,
+        "links": 7
+      }
+    },
+    {
+      "name": "home compact aligned trigger 390",
+      "passed": true,
+      "details": {
+        "surface": "home",
+        "width": 390,
+        "pageWidth": 390,
+        "trigger": {
+          "x": 274,
+          "y": 10,
+          "w": 44,
+          "h": 44
+        },
+        "avatar": {
+          "x": 281,
+          "y": 17,
+          "w": 30,
+          "h": 30
+        },
+        "reference": {
+          "x": 326,
+          "y": 10,
+          "w": 44,
+          "h": 44
+        },
+        "centerDelta": 0,
+        "photoLoaded": true,
+        "chevronVisible": false
+      }
+    },
+    {
+      "name": "home popup fits 390",
+      "passed": true,
+      "details": {
+        "left": 70,
+        "right": 374,
+        "top": 72,
+        "bottom": 639.59375,
+        "scrollWidth": 304,
+        "clientWidth": 304,
+        "links": 7
+      }
+    },
+    {
+      "name": "dashboard compact aligned trigger 390",
+      "passed": true,
+      "details": {
+        "surface": "dashboard",
+        "width": 390,
+        "pageWidth": 390,
+        "trigger": {
+          "x": 330,
+          "y": 12,
+          "w": 44,
+          "h": 44
+        },
+        "avatar": {
+          "x": 337,
+          "y": 19,
+          "w": 30,
+          "h": 30
+        },
+        "reference": {
+          "x": 199.15625,
+          "y": 12,
+          "w": 122.84375,
+          "h": 44
+        },
+        "centerDelta": 0,
+        "photoLoaded": true,
+        "chevronVisible": false
+      }
+    },
+    {
+      "name": "dashboard popup fits 390",
+      "passed": true,
+      "details": {
+        "left": 70,
+        "right": 374,
+        "top": 65,
+        "bottom": 632.59375,
+        "scrollWidth": 304,
+        "clientWidth": 304,
+        "links": 7
+      }
+    },
+    {
+      "name": "home compact aligned trigger 430",
+      "passed": true,
+      "details": {
+        "surface": "home",
+        "width": 430,
+        "pageWidth": 430,
+        "trigger": {
+          "x": 314,
+          "y": 10,
+          "w": 44,
+          "h": 44
+        },
+        "avatar": {
+          "x": 321,
+          "y": 17,
+          "w": 30,
+          "h": 30
+        },
+        "reference": {
+          "x": 366,
+          "y": 10,
+          "w": 44,
+          "h": 44
+        },
+        "centerDelta": 0,
+        "photoLoaded": true,
+        "chevronVisible": false
+      }
+    },
+    {
+      "name": "home popup fits 430",
+      "passed": true,
+      "details": {
+        "left": 110,
+        "right": 414,
+        "top": 72,
+        "bottom": 639.59375,
+        "scrollWidth": 304,
+        "clientWidth": 304,
+        "links": 7
+      }
+    },
+    {
+      "name": "dashboard compact aligned trigger 430",
+      "passed": true,
+      "details": {
+        "surface": "dashboard",
+        "width": 430,
+        "pageWidth": 430,
+        "trigger": {
+          "x": 370,
+          "y": 12,
+          "w": 44,
+          "h": 44
+        },
+        "avatar": {
+          "x": 377,
+          "y": 19,
+          "w": 30,
+          "h": 30
+        },
+        "reference": {
+          "x": 239.15625,
+          "y": 12,
+          "w": 122.84375,
+          "h": 44
+        },
+        "centerDelta": 0,
+        "photoLoaded": true,
+        "chevronVisible": false
+      }
+    },
+    {
+      "name": "dashboard popup fits 430",
+      "passed": true,
+      "details": {
+        "left": 110,
+        "right": 414,
+        "top": 65,
+        "bottom": 632.59375,
+        "scrollWidth": 304,
+        "clientWidth": 304,
+        "links": 7
+      }
+    },
+    {
+      "name": "home compact aligned trigger 768",
+      "passed": true,
+      "details": {
+        "surface": "home",
+        "width": 768,
+        "pageWidth": 768,
+        "trigger": {
+          "x": 485.703125,
+          "y": 10,
+          "w": 58,
+          "h": 44
+        },
+        "avatar": {
+          "x": 490.703125,
+          "y": 17,
+          "w": 30,
+          "h": 30
+        },
+        "reference": {
+          "x": 555.703125,
+          "y": 10,
+          "w": 136.296875,
+          "h": 44
+        },
+        "centerDelta": 0,
+        "photoLoaded": true,
+        "chevronVisible": true
+      }
+    },
+    {
+      "name": "home popup fits 768",
+      "passed": true,
+      "details": {
+        "left": 239.703125,
+        "right": 543.703125,
+        "top": 63,
+        "bottom": 630.59375,
+        "scrollWidth": 304,
+        "clientWidth": 304,
+        "links": 7
+      }
+    },
+    {
+      "name": "dashboard compact aligned trigger 768",
+      "passed": true,
+      "details": {
+        "surface": "dashboard",
+        "width": 768,
+        "pageWidth": 768,
+        "trigger": {
+          "x": 688,
+          "y": 13.5,
+          "w": 58,
+          "h": 44
+        },
+        "avatar": {
+          "x": 693,
+          "y": 20.5,
+          "w": 30,
+          "h": 30
+        },
+        "reference": {
+          "x": 505.15625,
+          "y": 13.5,
+          "w": 122.84375,
+          "h": 44
+        },
+        "centerDelta": 0,
+        "photoLoaded": true,
+        "chevronVisible": true
+      }
+    },
+    {
+      "name": "dashboard popup fits 768",
+      "passed": true,
+      "details": {
+        "left": 442,
+        "right": 746,
+        "top": 66.5,
+        "bottom": 634.09375,
+        "scrollWidth": 304,
+        "clientWidth": 304,
+        "links": 7
+      }
+    },
+    {
+      "name": "home compact aligned trigger 1024",
+      "passed": true,
+      "details": {
+        "surface": "home",
+        "width": 1024,
+        "pageWidth": 1009,
+        "trigger": {
+          "x": 761.421875,
+          "y": 8,
+          "w": 58,
+          "h": 44
+        },
+        "avatar": {
+          "x": 766.421875,
+          "y": 15,
+          "w": 30,
+          "h": 30
+        },
+        "reference": {
+          "x": 831.421875,
+          "y": 14,
+          "w": 122.078125,
+          "h": 32
+        },
+        "centerDelta": 0,
+        "photoLoaded": true,
+        "chevronVisible": true
+      }
+    },
+    {
+      "name": "home popup fits 1024",
+      "passed": true,
+      "details": {
+        "left": 515.421875,
+        "right": 819.421875,
+        "top": 61,
+        "bottom": 628.59375,
+        "scrollWidth": 304,
+        "clientWidth": 304,
+        "links": 7
+      }
+    },
+    {
+      "name": "dashboard compact aligned trigger 1024",
+      "passed": true,
+      "details": {
+        "surface": "dashboard",
+        "width": 1024,
+        "pageWidth": 1009,
+        "trigger": {
+          "x": 927,
+          "y": 18.5,
+          "w": 58,
+          "h": 44
+        },
+        "avatar": {
+          "x": 932,
+          "y": 25.5,
+          "w": 30,
+          "h": 30
+        },
+        "reference": {
+          "x": 744.15625,
+          "y": 18.5,
+          "w": 122.84375,
+          "h": 44
+        },
+        "centerDelta": 0,
+        "photoLoaded": true,
+        "chevronVisible": true
+      }
+    },
+    {
+      "name": "dashboard popup fits 1024",
+      "passed": true,
+      "details": {
+        "left": 681,
+        "right": 985,
+        "top": 71.5,
+        "bottom": 639.09375,
+        "scrollWidth": 304,
+        "clientWidth": 304,
+        "links": 7
+      }
+    },
+    {
+      "name": "home compact aligned trigger 1280",
+      "passed": true,
+      "details": {
+        "surface": "home",
+        "width": 1280,
+        "pageWidth": 1265,
+        "trigger": {
+          "x": 980.34375,
+          "y": 15.5,
+          "w": 58,
+          "h": 44
+        },
+        "avatar": {
+          "x": 985.34375,
+          "y": 22.5,
+          "w": 30,
+          "h": 30
+        },
+        "reference": {
+          "x": 1050.34375,
+          "y": 21.5,
+          "w": 145.078125,
+          "h": 32
+        },
+        "centerDelta": 0,
+        "photoLoaded": true,
+        "chevronVisible": true
+      }
+    },
+    {
+      "name": "home popup fits 1280",
+      "passed": true,
+      "details": {
+        "left": 734.34375,
+        "right": 1038.34375,
+        "top": 68.5,
+        "bottom": 636.09375,
+        "scrollWidth": 304,
+        "clientWidth": 304,
+        "links": 7
+      }
+    },
+    {
+      "name": "dashboard compact aligned trigger 1280",
+      "passed": true,
+      "details": {
+        "surface": "dashboard",
+        "width": 1280,
+        "pageWidth": 1265,
+        "trigger": {
+          "x": 1175,
+          "y": 18.5,
+          "w": 58,
+          "h": 44
+        },
+        "avatar": {
+          "x": 1180,
+          "y": 25.5,
+          "w": 30,
+          "h": 30
+        },
+        "reference": {
+          "x": 986.15625,
+          "y": 18.5,
+          "w": 122.84375,
+          "h": 44
+        },
+        "centerDelta": 0,
+        "photoLoaded": true,
+        "chevronVisible": true
+      }
+    },
+    {
+      "name": "dashboard popup fits 1280",
+      "passed": true,
+      "details": {
+        "left": 929,
+        "right": 1233,
+        "top": 71.5,
+        "bottom": 639.09375,
+        "scrollWidth": 304,
+        "clientWidth": 304,
+        "links": 7
+      }
+    },
+    {
+      "name": "home compact aligned trigger 1440",
+      "passed": true,
+      "details": {
+        "surface": "home",
+        "width": 1440,
+        "pageWidth": 1425,
+        "trigger": {
+          "x": 1131.546875,
+          "y": 17,
+          "w": 58,
+          "h": 44
+        },
+        "avatar": {
+          "x": 1136.546875,
+          "y": 24,
+          "w": 30,
+          "h": 30
+        },
+        "reference": {
+          "x": 1201.546875,
+          "y": 23,
+          "w": 145.078125,
+          "h": 32
+        },
+        "centerDelta": 0,
+        "photoLoaded": true,
+        "chevronVisible": true
+      }
+    },
+    {
+      "name": "home popup fits 1440",
+      "passed": true,
+      "details": {
+        "left": 885.546875,
+        "right": 1189.546875,
+        "top": 70,
+        "bottom": 637.59375,
+        "scrollWidth": 304,
+        "clientWidth": 304,
+        "links": 7
+      }
+    },
+    {
+      "name": "dashboard compact aligned trigger 1440",
+      "passed": true,
+      "details": {
+        "surface": "dashboard",
+        "width": 1440,
+        "pageWidth": 1425,
+        "trigger": {
+          "x": 1335,
+          "y": 18.5,
+          "w": 58,
+          "h": 44
+        },
+        "avatar": {
+          "x": 1340,
+          "y": 25.5,
+          "w": 30,
+          "h": 30
+        },
+        "reference": {
+          "x": 1146.15625,
+          "y": 18.5,
+          "w": 122.84375,
+          "h": 44
+        },
+        "centerDelta": 0,
+        "photoLoaded": true,
+        "chevronVisible": true
+      }
+    },
+    {
+      "name": "dashboard popup fits 1440",
+      "passed": true,
+      "details": {
+        "left": 1089,
+        "right": 1393,
+        "top": 71.5,
+        "bottom": 639.09375,
+        "scrollWidth": 304,
+        "clientWidth": 304,
+        "links": 7
+      }
+    },
+    {
+      "name": "home compact aligned trigger 1920",
+      "passed": true,
+      "details": {
+        "surface": "home",
+        "width": 1920,
+        "pageWidth": 1905,
+        "trigger": {
+          "x": 1377.421875,
+          "y": 17,
+          "w": 58,
+          "h": 44
+        },
+        "avatar": {
+          "x": 1382.421875,
+          "y": 24,
+          "w": 30,
+          "h": 30
+        },
+        "reference": {
+          "x": 1447.421875,
+          "y": 23,
+          "w": 145.078125,
+          "h": 32
+        },
+        "centerDelta": 0,
+        "photoLoaded": true,
+        "chevronVisible": true
+      }
+    },
+    {
+      "name": "home popup fits 1920",
+      "passed": true,
+      "details": {
+        "left": 1131.421875,
+        "right": 1435.421875,
+        "top": 70,
+        "bottom": 637.59375,
+        "scrollWidth": 304,
+        "clientWidth": 304,
+        "links": 7
+      }
+    },
+    {
+      "name": "dashboard compact aligned trigger 1920",
+      "passed": true,
+      "details": {
+        "surface": "dashboard",
+        "width": 1920,
+        "pageWidth": 1905,
+        "trigger": {
+          "x": 1807,
+          "y": 18.5,
+          "w": 58,
+          "h": 44
+        },
+        "avatar": {
+          "x": 1812,
+          "y": 25.5,
+          "w": 30,
+          "h": 30
+        },
+        "reference": {
+          "x": 1618.15625,
+          "y": 18.5,
+          "w": 122.84375,
+          "h": 44
+        },
+        "centerDelta": 0,
+        "photoLoaded": true,
+        "chevronVisible": true
+      }
+    },
+    {
+      "name": "dashboard popup fits 1920",
+      "passed": true,
+      "details": {
+        "left": 1561,
+        "right": 1865,
+        "top": 71.5,
+        "bottom": 639.09375,
+        "scrollWidth": 304,
+        "clientWidth": 304,
+        "links": 7
+      }
+    },
+    {
+      "name": "home short-screen popup fits 320x568",
+      "passed": true,
+      "details": {
+        "left": 16,
+        "right": 304,
+        "top": 72,
+        "bottom": 544,
+        "height": 568
+      }
+    },
+    {
+      "name": "home short-screen logout reachable 320x568",
+      "passed": true
+    },
+    {
+      "name": "dashboard short-screen popup fits 320x568",
+      "passed": true,
+      "details": {
+        "left": 20,
+        "right": 308,
+        "top": 65,
+        "bottom": 537,
+        "height": 568
+      }
+    },
+    {
+      "name": "dashboard short-screen logout reachable 320x568",
+      "passed": true
+    },
+    {
+      "name": "home short-screen popup fits 844x390",
+      "passed": true,
+      "details": {
+        "left": 315.703125,
+        "right": 619.703125,
+        "top": 63,
+        "bottom": 357,
+        "height": 390
+      }
+    },
+    {
+      "name": "home short-screen logout reachable 844x390",
+      "passed": true
+    },
+    {
+      "name": "dashboard short-screen popup fits 844x390",
+      "passed": true,
+      "details": {
+        "left": 518,
+        "right": 822,
+        "top": 66.5,
+        "bottom": 360.5,
+        "height": 390
+      }
+    },
+    {
+      "name": "dashboard short-screen logout reachable 844x390",
+      "passed": true
+    },
+    {
+      "name": "hero avatar uses light foreground and translucent surface",
+      "passed": true,
+      "details": {
+        "background": "rgba(255, 248, 239, 0.08)",
+        "color": "rgb(255, 248, 239)",
+        "border": "rgba(255, 248, 239, 0.4)"
+      }
+    },
+    {
+      "name": "native Tab reaches avatar with ivory hero focus",
+      "passed": true
+    },
+    {
+      "name": "native Enter opens unchanged seven-entry menu and Google refresh",
+      "passed": true,
+      "details": {
+        "links": [
+          [
+            "Tổng quan",
+            "/dashboard"
+          ],
+          [
+            "Thiệp của tôi",
+            "/dashboard/invitations"
+          ],
+          [
+            "Mẫu yêu thích",
+            "/dashboard/favorites"
+          ],
+          [
+            "Tạo thiệp mới",
+            "/mau-thiep"
+          ],
+          [
+            "Thông tin cá nhân",
+            "/dashboard/profile"
+          ],
+          [
+            "Gói dịch vụ của tôi",
+            "/dashboard/plans"
+          ],
+          [
+            "Hướng dẫn",
+            "/huong-dan"
+          ]
+        ],
+        "refresh": "/oauth2/authorization/google",
+        "excluded": true
+      }
+    },
+    {
+      "name": "popover Tab keeps visible Wine focus on paper",
+      "passed": true
+    },
+    {
+      "name": "native Escape returns focus to avatar",
+      "passed": true
+    },
+    {
+      "name": "native Space opens avatar menu",
+      "passed": true
+    },
+    {
+      "name": "outside pointer closes avatar menu",
+      "passed": true
+    },
+    {
+      "name": "scrolled header uses paper avatar and native Wine focus",
+      "passed": false,
+      "details": {
+        "background": "rgb(255, 248, 239)",
+        "color": "rgb(121, 12, 36)",
+        "outline": "rgb(121, 12, 36)",
+        "outlineStyle": "none",
+        "focused": false
+      }
+    },
+    {
+      "name": "reduced motion makes avatar and chevron transitions negligible",
+      "passed": true,
+      "details": [
+        {
+          "className": "account-menu-trigger",
+          "duration": "1e-05s"
+        },
+        {
+          "className": {},
+          "duration": "1e-05s"
+        }
+      ]
+    },
+    {
+      "name": "phone avatar opens and closes public nav",
+      "passed": true
+    },
+    {
+      "name": "phone public nav opens and closes avatar",
+      "passed": true
+    },
+    {
+      "name": "broken Google photo falls back inside 30px avatar",
+      "passed": true
+    },
+    {
+      "name": "long name and email wrap within phone popup",
+      "passed": true
+    },
+    {
+      "name": "missing photo preserves compact dashboard initials",
+      "passed": true
+    }
+  ],
+  "metrics": [
+    {
+      "surface": "home",
+      "width": 320,
+      "pageWidth": 320,
+      "trigger": {
+        "x": 204,
+        "y": 10,
+        "w": 44,
+        "h": 44
+      },
+      "avatar": {
+        "x": 211,
+        "y": 17,
+        "w": 30,
+        "h": 30
+      },
+      "reference": {
+        "x": 256,
+        "y": 10,
+        "w": 44,
+        "h": 44
+      },
+      "centerDelta": 0,
+      "photoLoaded": true,
+      "chevronVisible": false
+    },
+    {
+      "surface": "dashboard",
+      "width": 320,
+      "pageWidth": 320,
+      "trigger": {
+        "x": 264,
+        "y": 12,
+        "w": 44,
+        "h": 44
+      },
+      "avatar": {
+        "x": 271,
+        "y": 19,
+        "w": 30,
+        "h": 30
+      },
+      "reference": {
+        "x": 141.15625,
+        "y": 12,
+        "w": 114.84375,
+        "h": 44
+      },
+      "centerDelta": 0,
+      "photoLoaded": true,
+      "chevronVisible": false
+    },
+    {
+      "surface": "home",
+      "width": 375,
+      "pageWidth": 375,
+      "trigger": {
+        "x": 259,
+        "y": 10,
+        "w": 44,
+        "h": 44
+      },
+      "avatar": {
+        "x": 266,
+        "y": 17,
+        "w": 30,
+        "h": 30
+      },
+      "reference": {
+        "x": 311,
+        "y": 10,
+        "w": 44,
+        "h": 44
+      },
+      "centerDelta": 0,
+      "photoLoaded": true,
+      "chevronVisible": false
+    },
+    {
+      "surface": "dashboard",
+      "width": 375,
+      "pageWidth": 375,
+      "trigger": {
+        "x": 315,
+        "y": 12,
+        "w": 44,
+        "h": 44
+      },
+      "avatar": {
+        "x": 322,
+        "y": 19,
+        "w": 30,
+        "h": 30
+      },
+      "reference": {
+        "x": 184.15625,
+        "y": 12,
+        "w": 122.84375,
+        "h": 44
+      },
+      "centerDelta": 0,
+      "photoLoaded": true,
+      "chevronVisible": false
+    },
+    {
+      "surface": "home",
+      "width": 390,
+      "pageWidth": 390,
+      "trigger": {
+        "x": 274,
+        "y": 10,
+        "w": 44,
+        "h": 44
+      },
+      "avatar": {
+        "x": 281,
+        "y": 17,
+        "w": 30,
+        "h": 30
+      },
+      "reference": {
+        "x": 326,
+        "y": 10,
+        "w": 44,
+        "h": 44
+      },
+      "centerDelta": 0,
+      "photoLoaded": true,
+      "chevronVisible": false
+    },
+    {
+      "surface": "dashboard",
+      "width": 390,
+      "pageWidth": 390,
+      "trigger": {
+        "x": 330,
+        "y": 12,
+        "w": 44,
+        "h": 44
+      },
+      "avatar": {
+        "x": 337,
+        "y": 19,
+        "w": 30,
+        "h": 30
+      },
+      "reference": {
+        "x": 199.15625,
+        "y": 12,
+        "w": 122.84375,
+        "h": 44
+      },
+      "centerDelta": 0,
+      "photoLoaded": true,
+      "chevronVisible": false
+    },
+    {
+      "surface": "home",
+      "width": 430,
+      "pageWidth": 430,
+      "trigger": {
+        "x": 314,
+        "y": 10,
+        "w": 44,
+        "h": 44
+      },
+      "avatar": {
+        "x": 321,
+        "y": 17,
+        "w": 30,
+        "h": 30
+      },
+      "reference": {
+        "x": 366,
+        "y": 10,
+        "w": 44,
+        "h": 44
+      },
+      "centerDelta": 0,
+      "photoLoaded": true,
+      "chevronVisible": false
+    },
+    {
+      "surface": "dashboard",
+      "width": 430,
+      "pageWidth": 430,
+      "trigger": {
+        "x": 370,
+        "y": 12,
+        "w": 44,
+        "h": 44
+      },
+      "avatar": {
+        "x": 377,
+        "y": 19,
+        "w": 30,
+        "h": 30
+      },
+      "reference": {
+        "x": 239.15625,
+        "y": 12,
+        "w": 122.84375,
+        "h": 44
+      },
+      "centerDelta": 0,
+      "photoLoaded": true,
+      "chevronVisible": false
+    },
+    {
+      "surface": "home",
+      "width": 768,
+      "pageWidth": 768,
+      "trigger": {
+        "x": 485.703125,
+        "y": 10,
+        "w": 58,
+        "h": 44
+      },
+      "avatar": {
+        "x": 490.703125,
+        "y": 17,
+        "w": 30,
+        "h": 30
+      },
+      "reference": {
+        "x": 555.703125,
+        "y": 10,
+        "w": 136.296875,
+        "h": 44
+      },
+      "centerDelta": 0,
+      "photoLoaded": true,
+      "chevronVisible": true
+    },
+    {
+      "surface": "dashboard",
+      "width": 768,
+      "pageWidth": 768,
+      "trigger": {
+        "x": 688,
+        "y": 13.5,
+        "w": 58,
+        "h": 44
+      },
+      "avatar": {
+        "x": 693,
+        "y": 20.5,
+        "w": 30,
+        "h": 30
+      },
+      "reference": {
+        "x": 505.15625,
+        "y": 13.5,
+        "w": 122.84375,
+        "h": 44
+      },
+      "centerDelta": 0,
+      "photoLoaded": true,
+      "chevronVisible": true
+    },
+    {
+      "surface": "home",
+      "width": 1024,
+      "pageWidth": 1009,
+      "trigger": {
+        "x": 761.421875,
+        "y": 8,
+        "w": 58,
+        "h": 44
+      },
+      "avatar": {
+        "x": 766.421875,
+        "y": 15,
+        "w": 30,
+        "h": 30
+      },
+      "reference": {
+        "x": 831.421875,
+        "y": 14,
+        "w": 122.078125,
+        "h": 32
+      },
+      "centerDelta": 0,
+      "photoLoaded": true,
+      "chevronVisible": true
+    },
+    {
+      "surface": "dashboard",
+      "width": 1024,
+      "pageWidth": 1009,
+      "trigger": {
+        "x": 927,
+        "y": 18.5,
+        "w": 58,
+        "h": 44
+      },
+      "avatar": {
+        "x": 932,
+        "y": 25.5,
+        "w": 30,
+        "h": 30
+      },
+      "reference": {
+        "x": 744.15625,
+        "y": 18.5,
+        "w": 122.84375,
+        "h": 44
+      },
+      "centerDelta": 0,
+      "photoLoaded": true,
+      "chevronVisible": true
+    },
+    {
+      "surface": "home",
+      "width": 1280,
+      "pageWidth": 1265,
+      "trigger": {
+        "x": 980.34375,
+        "y": 15.5,
+        "w": 58,
+        "h": 44
+      },
+      "avatar": {
+        "x": 985.34375,
+        "y": 22.5,
+        "w": 30,
+        "h": 30
+      },
+      "reference": {
+        "x": 1050.34375,
+        "y": 21.5,
+        "w": 145.078125,
+        "h": 32
+      },
+      "centerDelta": 0,
+      "photoLoaded": true,
+      "chevronVisible": true
+    },
+    {
+      "surface": "dashboard",
+      "width": 1280,
+      "pageWidth": 1265,
+      "trigger": {
+        "x": 1175,
+        "y": 18.5,
+        "w": 58,
+        "h": 44
+      },
+      "avatar": {
+        "x": 1180,
+        "y": 25.5,
+        "w": 30,
+        "h": 30
+      },
+      "reference": {
+        "x": 986.15625,
+        "y": 18.5,
+        "w": 122.84375,
+        "h": 44
+      },
+      "centerDelta": 0,
+      "photoLoaded": true,
+      "chevronVisible": true
+    },
+    {
+      "surface": "home",
+      "width": 1440,
+      "pageWidth": 1425,
+      "trigger": {
+        "x": 1131.546875,
+        "y": 17,
+        "w": 58,
+        "h": 44
+      },
+      "avatar": {
+        "x": 1136.546875,
+        "y": 24,
+        "w": 30,
+        "h": 30
+      },
+      "reference": {
+        "x": 1201.546875,
+        "y": 23,
+        "w": 145.078125,
+        "h": 32
+      },
+      "centerDelta": 0,
+      "photoLoaded": true,
+      "chevronVisible": true
+    },
+    {
+      "surface": "dashboard",
+      "width": 1440,
+      "pageWidth": 1425,
+      "trigger": {
+        "x": 1335,
+        "y": 18.5,
+        "w": 58,
+        "h": 44
+      },
+      "avatar": {
+        "x": 1340,
+        "y": 25.5,
+        "w": 30,
+        "h": 30
+      },
+      "reference": {
+        "x": 1146.15625,
+        "y": 18.5,
+        "w": 122.84375,
+        "h": 44
+      },
+      "centerDelta": 0,
+      "photoLoaded": true,
+      "chevronVisible": true
+    },
+    {
+      "surface": "home",
+      "width": 1920,
+      "pageWidth": 1905,
+      "trigger": {
+        "x": 1377.421875,
+        "y": 17,
+        "w": 58,
+        "h": 44
+      },
+      "avatar": {
+        "x": 1382.421875,
+        "y": 24,
+        "w": 30,
+        "h": 30
+      },
+      "reference": {
+        "x": 1447.421875,
+        "y": 23,
+        "w": 145.078125,
+        "h": 32
+      },
+      "centerDelta": 0,
+      "photoLoaded": true,
+      "chevronVisible": true
+    },
+    {
+      "surface": "dashboard",
+      "width": 1920,
+      "pageWidth": 1905,
+      "trigger": {
+        "x": 1807,
+        "y": 18.5,
+        "w": 58,
+        "h": 44
+      },
+      "avatar": {
+        "x": 1812,
+        "y": 25.5,
+        "w": 30,
+        "h": 30
+      },
+      "reference": {
+        "x": 1618.15625,
+        "y": 18.5,
+        "w": 122.84375,
+        "h": 44
+      },
+      "centerDelta": 0,
+      "photoLoaded": true,
+      "chevronVisible": true
+    }
+  ],
+  "unexpectedApi": [],
+  "runtimeExceptions": [],
+  "allPassed": false
+}

@@ -1,0 +1,94 @@
+{
+  "renders": [
+    {
+      "route": "/ve-lovea",
+      "width": 390,
+      "matchesAbout": true,
+      "popup": true,
+      "reference": true,
+      "height": 64,
+      "nav": "11px",
+      "position": "static",
+      "brand": "27px"
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "matchesAbout": true,
+      "popup": true,
+      "reference": true,
+      "height": 64,
+      "nav": "11px",
+      "position": "static",
+      "brand": "27px"
+    },
+    {
+      "route": "/mau-thiep",
+      "width": 390,
+      "matchesAbout": true,
+      "popup": true,
+      "reference": true,
+      "height": 64,
+      "nav": "11px",
+      "position": "static",
+      "brand": "27px"
+    },
+    {
+      "route": "/dang-nhap",
+      "width": 390,
+      "matchesAbout": true,
+      "popup": true,
+      "reference": true,
+      "height": 64,
+      "nav": "11px",
+      "position": "static",
+      "brand": "27px"
+    },
+    {
+      "route": "/ve-lovea",
+      "width": 1440,
+      "matchesAbout": true,
+      "popup": true,
+      "reference": true,
+      "height": 78,
+      "nav": "11px",
+      "position": "static",
+      "brand": "37px"
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "matchesAbout": true,
+      "popup": true,
+      "reference": true,
+      "height": 78,
+      "nav": "11px",
+      "position": "static",
+      "brand": "37px"
+    },
+    {
+      "route": "/mau-thiep",
+      "width": 1440,
+      "matchesAbout": true,
+      "popup": true,
+      "reference": true,
+      "height": 78,
+      "nav": "11px",
+      "position": "static",
+      "brand": "37px"
+    },
+    {
+      "route": "/dang-nhap",
+      "width": 1440,
+      "matchesAbout": true,
+      "popup": true,
+      "reference": true,
+      "height": 78,
+      "nav": "11px",
+      "position": "static",
+      "brand": "37px"
+    }
+  ],
+  "errors": [],
+  "allPassed": true
+}

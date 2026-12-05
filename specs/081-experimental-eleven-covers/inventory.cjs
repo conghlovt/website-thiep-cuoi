@@ -1,5 +1,5 @@
 const fs=require('fs'),crypto=require('crypto');
-const root='THIEP_CUOI_ONL/frontend/',cat=require('../../'+root+'src/services/fullTemplateCatalog.json'),refs=require('../../'+root+'src/services/cineLoveTemplateReferences.json');
+const root='THIEP_CUOI_ONL/fe/web/',cat=require('../../'+root+'src/services/fullTemplateCatalog.json'),refs=require('../../'+root+'src/services/cineLoveTemplateReferences.json');
 const entries=[];fs.mkdirSync('specs/081-experimental-eleven-covers',{recursive:true});
 for(const n of [157,40,8,22,29,70,107,78,148,133,162]){
  const ref=Object.entries(refs).find(([,code])=>Number(code.replace(/\D/g,''))===n)[0],item=cat.find(t=>t.slug===ref),file=root+'public/legacy/cinelove/config/'+item.originalSlug+'.json',raw=fs.readFileSync(file),s=JSON.parse(raw);

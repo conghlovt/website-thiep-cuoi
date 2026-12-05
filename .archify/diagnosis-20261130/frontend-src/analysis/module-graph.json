@@ -1,0 +1,987 @@
+{
+  "schema_version": 1,
+  "repository": {
+    "revision": null,
+    "baseRevision": "5db3adde3ac7259cc5da67177266c5f4be85b80d",
+    "sourceKind": "working-tree",
+    "root": "THIEP_CUOI_ONL/frontend/src",
+    "url": "https://github.com/conghlovt/website-thiep-cuoi.git",
+    "language": "ts",
+    "adapter": "typescript@5.9.3",
+    "adapterRevision": 30,
+    "snapshotId": "d1602c810399f1d81d53e267f63a078996bcfbd5dc18d5d57cc92daab7df62b0"
+  },
+  "grouping": {
+    "depth": 2,
+    "packageBoundaries": true,
+    "groups": []
+  },
+  "excluded": {
+    "roles": [
+      "generated",
+      "test"
+    ],
+    "files": 0
+  },
+  "modules": [
+    {
+      "id": "app",
+      "label": "App.tsx",
+      "path": "",
+      "files": 1,
+      "loc": 7,
+      "fanIn": 1,
+      "fanOut": 1,
+      "instability": 0.5,
+      "entry": [
+        "App.tsx"
+      ]
+    },
+    {
+      "id": "app-router",
+      "label": "app/router",
+      "path": "app/router",
+      "files": 1,
+      "loc": 232,
+      "fanIn": 1,
+      "fanOut": 6,
+      "instability": 0.857,
+      "entry": [
+        "app/router/AppRouter.tsx"
+      ]
+    },
+    {
+      "id": "components-common",
+      "label": "components/common",
+      "path": "components/common",
+      "files": 5,
+      "loc": 819,
+      "fanIn": 2,
+      "fanOut": 3,
+      "instability": 0.6,
+      "entry": [
+        "components/common/InvitationDemoModal.tsx",
+        "components/common/TemplateCard.tsx",
+        "components/common/FloatingPreviewWishes.tsx"
+      ]
+    },
+    {
+      "id": "components-layout",
+      "label": "components/layout",
+      "path": "components/layout",
+      "files": 2,
+      "loc": 408,
+      "fanIn": 1,
+      "fanOut": 0,
+      "instability": 0,
+      "entry": [
+        "components/layout/Footer.tsx",
+        "components/layout/Header.tsx"
+      ]
+    },
+    {
+      "id": "features-cinelove-editor",
+      "label": "features/cinelove-editor",
+      "path": "features/cinelove-editor",
+      "files": 4,
+      "loc": 9372,
+      "fanIn": 3,
+      "fanOut": 4,
+      "instability": 0.571,
+      "entry": [
+        "features/cinelove-editor/cineLoveAutosave.ts",
+        "features/cinelove-editor/cineLoveCanvasBridge.ts",
+        "features/cinelove-editor/cineLoveTypes.ts"
+      ]
+    },
+    {
+      "id": "features-editor",
+      "label": "features/editor",
+      "path": "features/editor",
+      "files": 1,
+      "loc": 682,
+      "fanIn": 2,
+      "fanOut": 1,
+      "instability": 0.333,
+      "entry": [
+        "features/editor/editorConstants.ts"
+      ]
+    },
+    {
+      "id": "features-invitation",
+      "label": "features/invitation",
+      "path": "features/invitation",
+      "files": 25,
+      "loc": 14067,
+      "fanIn": 3,
+      "fanOut": 5,
+      "instability": 0.625,
+      "entry": [
+        "features/invitation/templateDomSync.ts",
+        "features/invitation/previewMessagesConfig.ts",
+        "features/invitation/CineLoveFeedPreview.tsx"
+      ]
+    },
+    {
+      "id": "hooks",
+      "label": "hooks",
+      "path": "hooks",
+      "files": 1,
+      "loc": 48,
+      "fanIn": 1,
+      "fanOut": 0,
+      "instability": 0,
+      "entry": [
+        "hooks/usePageMetadata.ts"
+      ]
+    },
+    {
+      "id": "main",
+      "label": "main.tsx",
+      "path": "",
+      "files": 1,
+      "loc": 10,
+      "fanIn": 0,
+      "fanOut": 1,
+      "instability": 1,
+      "entry": [
+        "main.tsx"
+      ]
+    },
+    {
+      "id": "pages",
+      "label": "pages",
+      "path": "pages",
+      "files": 8,
+      "loc": 4309,
+      "fanIn": 1,
+      "fanOut": 7,
+      "instability": 0.875,
+      "entry": [
+        "pages/GuidePage.tsx",
+        "pages/HomePage.tsx",
+        "pages/InvitationViewPage.tsx"
+      ]
+    },
+    {
+      "id": "services",
+      "label": "services",
+      "path": "services",
+      "files": 8,
+      "loc": 1210,
+      "fanIn": 4,
+      "fanOut": 1,
+      "instability": 0.2,
+      "entry": [
+        "services/catalogData.ts",
+        "services/catalogService.ts",
+        "services/invitationService.ts"
+      ]
+    },
+    {
+      "id": "types",
+      "label": "types",
+      "path": "types",
+      "files": 1,
+      "loc": 185,
+      "fanIn": 7,
+      "fanOut": 0,
+      "instability": 0,
+      "entry": [
+        "types/domain.ts"
+      ]
+    },
+    {
+      "id": "utils",
+      "label": "utils",
+      "path": "utils",
+      "files": 1,
+      "loc": 322,
+      "fanIn": 3,
+      "fanOut": 0,
+      "instability": 0,
+      "entry": [
+        "utils/qrCode.ts"
+      ]
+    }
+  ],
+  "fileModules": {
+    "App.tsx": "app",
+    "app/router/AppRouter.tsx": "app-router",
+    "components/common/FloatingPreviewWishes.tsx": "components-common",
+    "components/common/InvitationDemoModal.tsx": "components-common",
+    "components/common/TemplateCard.tsx": "components-common",
+    "components/common/TemplateCardLivePreview.tsx": "components-common",
+    "components/common/TemplatePreviewMessages.tsx": "components-common",
+    "components/layout/Footer.tsx": "components-layout",
+    "components/layout/Header.tsx": "components-layout",
+    "features/cinelove-editor/CineLoveEditorPage.tsx": "features-cinelove-editor",
+    "features/cinelove-editor/cineLoveAutosave.ts": "features-cinelove-editor",
+    "features/cinelove-editor/cineLoveCanvasBridge.ts": "features-cinelove-editor",
+    "features/cinelove-editor/cineLoveTypes.ts": "features-cinelove-editor",
+    "features/editor/editorConstants.ts": "features-editor",
+    "features/invitation/ChineseLuxuryInvitation.tsx": "features-invitation",
+    "features/invitation/CineLoveFeedPreview.tsx": "features-invitation",
+    "features/invitation/Ornaments.tsx": "features-invitation",
+    "features/invitation/animations/animationEngine.ts": "features-invitation",
+    "features/invitation/animations/animationKeyframes.ts": "features-invitation",
+    "features/invitation/animations/animationRegistry.ts": "features-invitation",
+    "features/invitation/animations/transitionKey.ts": "features-invitation",
+    "features/invitation/archivedTemplateRepairs.ts": "features-invitation",
+    "features/invitation/bespokeEntryCovers.ts": "features-invitation",
+    "features/invitation/demoFormGuard.ts": "features-invitation",
+    "features/invitation/demoWishes.ts": "features-invitation",
+    "features/invitation/fonts/templateFontLoader.ts": "features-invitation",
+    "features/invitation/fonts/templateFontRegistry.ts": "features-invitation",
+    "features/invitation/heroOpeningMotion.ts": "features-invitation",
+    "features/invitation/legacyTemplatePreparation.ts": "features-invitation",
+    "features/invitation/previewMessagesConfig.ts": "features-invitation",
+    "features/invitation/sourceOpening.ts": "features-invitation",
+    "features/invitation/sourceTemplateRuntime.ts": "features-invitation",
+    "features/invitation/sourceTemplateTypes.ts": "features-invitation",
+    "features/invitation/templateCleanImages.ts": "features-invitation",
+    "features/invitation/templateDomSync.ts": "features-invitation",
+    "features/invitation/templateEnvelopeDefaults.ts": "features-invitation",
+    "features/invitation/templateLayoutCorrections.ts": "features-invitation",
+    "features/invitation/useDemoWishes.ts": "features-invitation",
+    "features/invitation/weddingCoverV5.ts": "features-invitation",
+    "hooks/usePageMetadata.ts": "hooks",
+    "main.tsx": "main",
+    "pages/GuidePage.tsx": "pages",
+    "pages/HomePage.tsx": "pages",
+    "pages/InvitationViewPage.tsx": "pages",
+    "pages/LegalPage.tsx": "pages",
+    "pages/MyPagesPage.tsx": "pages",
+    "pages/PricingPage.tsx": "pages",
+    "pages/TemplateFeedPreviewPage.tsx": "pages",
+    "pages/TemplatesPage.tsx": "pages",
+    "services/apiClient.ts": "services",
+    "services/authService.ts": "services",
+    "services/catalogData.ts": "services",
+    "services/catalogService.ts": "services",
+    "services/invitationService.ts": "services",
+    "services/mediaService.ts": "services",
+    "services/orderService.ts": "services",
+    "services/rsvpService.ts": "services",
+    "types/domain.ts": "types",
+    "utils/qrCode.ts": "utils"
+  },
+  "edges": [
+    {
+      "from": "app",
+      "to": "app-router",
+      "weight": 1,
+      "kinds": {
+        "eager": 1,
+        "static": 1
+      },
+      "evidence": [
+        {
+          "file": "App.tsx",
+          "line": 1,
+          "to": "app/router/AppRouter.tsx"
+        }
+      ]
+    },
+    {
+      "from": "app-router",
+      "to": "components-common",
+      "weight": 1,
+      "kinds": {
+        "dynamic": 1,
+        "eager": 0,
+        "lazy": 1
+      },
+      "evidence": [
+        {
+          "file": "app/router/AppRouter.tsx",
+          "line": 9,
+          "to": "components/common/InvitationDemoModal.tsx",
+          "lazy": true,
+          "deferred": true
+        }
+      ]
+    },
+    {
+      "from": "app-router",
+      "to": "components-layout",
+      "weight": 2,
+      "kinds": {
+        "eager": 2,
+        "static": 2
+      },
+      "evidence": [
+        {
+          "file": "app/router/AppRouter.tsx",
+          "line": 3,
+          "to": "components/layout/Footer.tsx"
+        },
+        {
+          "file": "app/router/AppRouter.tsx",
+          "line": 4,
+          "to": "components/layout/Header.tsx"
+        }
+      ]
+    },
+    {
+      "from": "app-router",
+      "to": "features-cinelove-editor",
+      "weight": 1,
+      "kinds": {
+        "dynamic": 1,
+        "eager": 0,
+        "lazy": 1
+      },
+      "evidence": [
+        {
+          "file": "app/router/AppRouter.tsx",
+          "line": 36,
+          "to": "features/cinelove-editor/CineLoveEditorPage.tsx",
+          "lazy": true,
+          "deferred": true
+        }
+      ]
+    },
+    {
+      "from": "app-router",
+      "to": "pages",
+      "weight": 8,
+      "kinds": {
+        "dynamic": 7,
+        "eager": 1,
+        "lazy": 7,
+        "static": 1
+      },
+      "evidence": [
+        {
+          "file": "app/router/AppRouter.tsx",
+          "line": 5,
+          "to": "pages/HomePage.tsx"
+        },
+        {
+          "file": "app/router/AppRouter.tsx",
+          "line": 21,
+          "to": "pages/TemplatesPage.tsx",
+          "lazy": true,
+          "deferred": true
+        },
+        {
+          "file": "app/router/AppRouter.tsx",
+          "line": 24,
+          "to": "pages/PricingPage.tsx",
+          "lazy": true,
+          "deferred": true
+        },
+        {
+          "file": "app/router/AppRouter.tsx",
+          "line": 27,
+          "to": "pages/GuidePage.tsx",
+          "lazy": true,
+          "deferred": true
+        },
+        {
+          "file": "app/router/AppRouter.tsx",
+          "line": 30,
+          "to": "pages/LegalPage.tsx",
+          "lazy": true,
+          "deferred": true
+        }
+      ]
+    },
+    {
+      "from": "app-router",
+      "to": "services",
+      "weight": 1,
+      "kinds": {
+        "eager": 1,
+        "static": 1
+      },
+      "evidence": [
+        {
+          "file": "app/router/AppRouter.tsx",
+          "line": 6,
+          "to": "services/catalogData.ts"
+        }
+      ]
+    },
+    {
+      "from": "app-router",
+      "to": "types",
+      "weight": 1,
+      "kinds": {
+        "eager": 0,
+        "static": 1,
+        "typeOnly": 1
+      },
+      "evidence": [
+        {
+          "file": "app/router/AppRouter.tsx",
+          "line": 7,
+          "to": "types/domain.ts",
+          "typeOnly": true
+        }
+      ]
+    },
+    {
+      "from": "components-common",
+      "to": "features-invitation",
+      "weight": 9,
+      "kinds": {
+        "dynamic": 2,
+        "eager": 6,
+        "lazy": 2,
+        "static": 7,
+        "typeOnly": 1
+      },
+      "evidence": [
+        {
+          "file": "components/common/FloatingPreviewWishes.tsx",
+          "line": 2,
+          "to": "features/invitation/demoWishes.ts",
+          "typeOnly": true
+        },
+        {
+          "file": "components/common/FloatingPreviewWishes.tsx",
+          "line": 3,
+          "to": "features/invitation/previewMessagesConfig.ts"
+        },
+        {
+          "file": "components/common/InvitationDemoModal.tsx",
+          "line": 17,
+          "to": "features/invitation/CineLoveFeedPreview.tsx",
+          "lazy": true,
+          "deferred": true
+        },
+        {
+          "file": "components/common/TemplateCardLivePreview.tsx",
+          "line": 5,
+          "to": "features/invitation/demoFormGuard.ts"
+        },
+        {
+          "file": "components/common/TemplateCardLivePreview.tsx",
+          "line": 6,
+          "to": "features/invitation/previewMessagesConfig.ts"
+        }
+      ]
+    },
+    {
+      "from": "components-common",
+      "to": "types",
+      "weight": 3,
+      "kinds": {
+        "eager": 0,
+        "static": 3,
+        "typeOnly": 3
+      },
+      "evidence": [
+        {
+          "file": "components/common/InvitationDemoModal.tsx",
+          "line": 14,
+          "to": "types/domain.ts",
+          "typeOnly": true
+        },
+        {
+          "file": "components/common/TemplateCard.tsx",
+          "line": 3,
+          "to": "types/domain.ts",
+          "typeOnly": true
+        },
+        {
+          "file": "components/common/TemplateCardLivePreview.tsx",
+          "line": 3,
+          "to": "types/domain.ts",
+          "typeOnly": true
+        }
+      ]
+    },
+    {
+      "from": "components-common",
+      "to": "utils",
+      "weight": 1,
+      "kinds": {
+        "eager": 1,
+        "static": 1
+      },
+      "evidence": [
+        {
+          "file": "components/common/InvitationDemoModal.tsx",
+          "line": 16,
+          "to": "utils/qrCode.ts"
+        }
+      ]
+    },
+    {
+      "from": "features-cinelove-editor",
+      "to": "features-invitation",
+      "weight": 8,
+      "kinds": {
+        "eager": 8,
+        "static": 8
+      },
+      "evidence": [
+        {
+          "file": "features/cinelove-editor/CineLoveEditorPage.tsx",
+          "line": 60,
+          "to": "features/invitation/templateDomSync.ts"
+        },
+        {
+          "file": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+          "line": 1,
+          "to": "features/invitation/weddingCoverV5.ts"
+        },
+        {
+          "file": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+          "line": 2,
+          "to": "features/invitation/sourceOpening.ts"
+        },
+        {
+          "file": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+          "line": 3,
+          "to": "features/invitation/sourceTemplateRuntime.ts"
+        },
+        {
+          "file": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+          "line": 4,
+          "to": "features/invitation/bespokeEntryCovers.ts"
+        }
+      ]
+    },
+    {
+      "from": "features-cinelove-editor",
+      "to": "services",
+      "weight": 3,
+      "kinds": {
+        "eager": 3,
+        "static": 3
+      },
+      "evidence": [
+        {
+          "file": "features/cinelove-editor/CineLoveEditorPage.tsx",
+          "line": 70,
+          "to": "services/catalogData.ts"
+        },
+        {
+          "file": "features/cinelove-editor/cineLoveAutosave.ts",
+          "line": 1,
+          "to": "services/catalogData.ts"
+        },
+        {
+          "file": "features/cinelove-editor/cineLoveAutosave.ts",
+          "line": 2,
+          "to": "services/invitationService.ts"
+        }
+      ]
+    },
+    {
+      "from": "features-cinelove-editor",
+      "to": "types",
+      "weight": 2,
+      "kinds": {
+        "eager": 0,
+        "static": 2,
+        "typeOnly": 2
+      },
+      "evidence": [
+        {
+          "file": "features/cinelove-editor/CineLoveEditorPage.tsx",
+          "line": 71,
+          "to": "types/domain.ts",
+          "typeOnly": true
+        },
+        {
+          "file": "features/cinelove-editor/cineLoveAutosave.ts",
+          "line": 3,
+          "to": "types/domain.ts",
+          "typeOnly": true
+        }
+      ]
+    },
+    {
+      "from": "features-cinelove-editor",
+      "to": "utils",
+      "weight": 2,
+      "kinds": {
+        "eager": 2,
+        "static": 2
+      },
+      "evidence": [
+        {
+          "file": "features/cinelove-editor/CineLoveEditorPage.tsx",
+          "line": 72,
+          "to": "utils/qrCode.ts"
+        },
+        {
+          "file": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+          "line": 5,
+          "to": "utils/qrCode.ts"
+        }
+      ]
+    },
+    {
+      "from": "features-editor",
+      "to": "types",
+      "weight": 1,
+      "kinds": {
+        "eager": 0,
+        "static": 1,
+        "typeOnly": 1
+      },
+      "evidence": [
+        {
+          "file": "features/editor/editorConstants.ts",
+          "line": 1,
+          "to": "types/domain.ts",
+          "typeOnly": true
+        }
+      ]
+    },
+    {
+      "from": "features-invitation",
+      "to": "features-cinelove-editor",
+      "weight": 1,
+      "kinds": {
+        "dynamic": 1,
+        "eager": 0,
+        "lazy": 1
+      },
+      "evidence": [
+        {
+          "file": "features/invitation/CineLoveFeedPreview.tsx",
+          "line": 616,
+          "to": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+          "lazy": true,
+          "deferred": true
+        }
+      ]
+    },
+    {
+      "from": "features-invitation",
+      "to": "features-editor",
+      "weight": 1,
+      "kinds": {
+        "eager": 1,
+        "static": 1
+      },
+      "evidence": [
+        {
+          "file": "features/invitation/ChineseLuxuryInvitation.tsx",
+          "line": 3,
+          "to": "features/editor/editorConstants.ts"
+        }
+      ]
+    },
+    {
+      "from": "features-invitation",
+      "to": "services",
+      "weight": 1,
+      "kinds": {
+        "eager": 1,
+        "static": 1
+      },
+      "evidence": [
+        {
+          "file": "features/invitation/ChineseLuxuryInvitation.tsx",
+          "line": 4,
+          "to": "services/rsvpService.ts"
+        }
+      ]
+    },
+    {
+      "from": "features-invitation",
+      "to": "types",
+      "weight": 2,
+      "kinds": {
+        "eager": 0,
+        "static": 2,
+        "typeOnly": 2
+      },
+      "evidence": [
+        {
+          "file": "features/invitation/ChineseLuxuryInvitation.tsx",
+          "line": 5,
+          "to": "types/domain.ts",
+          "typeOnly": true
+        },
+        {
+          "file": "features/invitation/CineLoveFeedPreview.tsx",
+          "line": 2,
+          "to": "types/domain.ts",
+          "typeOnly": true
+        }
+      ]
+    },
+    {
+      "from": "features-invitation",
+      "to": "utils",
+      "weight": 1,
+      "kinds": {
+        "eager": 1,
+        "static": 1
+      },
+      "evidence": [
+        {
+          "file": "features/invitation/CineLoveFeedPreview.tsx",
+          "line": 20,
+          "to": "utils/qrCode.ts"
+        }
+      ]
+    },
+    {
+      "from": "main",
+      "to": "app",
+      "weight": 1,
+      "kinds": {
+        "eager": 1,
+        "static": 1
+      },
+      "evidence": [
+        {
+          "file": "main.tsx",
+          "line": 4,
+          "to": "App.tsx"
+        }
+      ]
+    },
+    {
+      "from": "pages",
+      "to": "components-common",
+      "weight": 1,
+      "kinds": {
+        "eager": 1,
+        "static": 1
+      },
+      "evidence": [
+        {
+          "file": "pages/TemplatesPage.tsx",
+          "line": 13,
+          "to": "components/common/TemplateCard.tsx"
+        }
+      ]
+    },
+    {
+      "from": "pages",
+      "to": "features-cinelove-editor",
+      "weight": 5,
+      "kinds": {
+        "eager": 3,
+        "static": 5,
+        "typeOnly": 2
+      },
+      "evidence": [
+        {
+          "file": "pages/InvitationViewPage.tsx",
+          "line": 3,
+          "to": "features/cinelove-editor/cineLoveAutosave.ts"
+        },
+        {
+          "file": "pages/InvitationViewPage.tsx",
+          "line": 4,
+          "to": "features/cinelove-editor/cineLoveTypes.ts",
+          "typeOnly": true
+        },
+        {
+          "file": "pages/InvitationViewPage.tsx",
+          "line": 5,
+          "to": "features/cinelove-editor/cineLoveCanvasBridge.ts"
+        },
+        {
+          "file": "pages/MyPagesPage.tsx",
+          "line": 14,
+          "to": "features/cinelove-editor/cineLoveAutosave.ts"
+        },
+        {
+          "file": "pages/MyPagesPage.tsx",
+          "line": 20,
+          "to": "features/cinelove-editor/cineLoveTypes.ts",
+          "typeOnly": true
+        }
+      ]
+    },
+    {
+      "from": "pages",
+      "to": "features-editor",
+      "weight": 1,
+      "kinds": {
+        "eager": 1,
+        "static": 1
+      },
+      "evidence": [
+        {
+          "file": "pages/InvitationViewPage.tsx",
+          "line": 11,
+          "to": "features/editor/editorConstants.ts"
+        }
+      ]
+    },
+    {
+      "from": "pages",
+      "to": "features-invitation",
+      "weight": 3,
+      "kinds": {
+        "eager": 3,
+        "static": 3
+      },
+      "evidence": [
+        {
+          "file": "pages/InvitationViewPage.tsx",
+          "line": 10,
+          "to": "features/invitation/ChineseLuxuryInvitation.tsx"
+        },
+        {
+          "file": "pages/InvitationViewPage.tsx",
+          "line": 12,
+          "to": "features/invitation/templateDomSync.ts"
+        },
+        {
+          "file": "pages/TemplateFeedPreviewPage.tsx",
+          "line": 4,
+          "to": "features/invitation/CineLoveFeedPreview.tsx"
+        }
+      ]
+    },
+    {
+      "from": "pages",
+      "to": "hooks",
+      "weight": 6,
+      "kinds": {
+        "eager": 6,
+        "static": 6
+      },
+      "evidence": [
+        {
+          "file": "pages/GuidePage.tsx",
+          "line": 4,
+          "to": "hooks/usePageMetadata.ts"
+        },
+        {
+          "file": "pages/HomePage.tsx",
+          "line": 20,
+          "to": "hooks/usePageMetadata.ts"
+        },
+        {
+          "file": "pages/LegalPage.tsx",
+          "line": 10,
+          "to": "hooks/usePageMetadata.ts"
+        },
+        {
+          "file": "pages/MyPagesPage.tsx",
+          "line": 21,
+          "to": "hooks/usePageMetadata.ts"
+        },
+        {
+          "file": "pages/PricingPage.tsx",
+          "line": 3,
+          "to": "hooks/usePageMetadata.ts"
+        }
+      ]
+    },
+    {
+      "from": "pages",
+      "to": "services",
+      "weight": 8,
+      "kinds": {
+        "eager": 8,
+        "static": 8
+      },
+      "evidence": [
+        {
+          "file": "pages/GuidePage.tsx",
+          "line": 5,
+          "to": "services/catalogService.ts"
+        },
+        {
+          "file": "pages/HomePage.tsx",
+          "line": 21,
+          "to": "services/catalogService.ts"
+        },
+        {
+          "file": "pages/InvitationViewPage.tsx",
+          "line": 19,
+          "to": "services/catalogData.ts"
+        },
+        {
+          "file": "pages/InvitationViewPage.tsx",
+          "line": 20,
+          "to": "services/invitationService.ts"
+        },
+        {
+          "file": "pages/PricingPage.tsx",
+          "line": 4,
+          "to": "services/catalogService.ts"
+        }
+      ]
+    },
+    {
+      "from": "pages",
+      "to": "types",
+      "weight": 5,
+      "kinds": {
+        "eager": 0,
+        "static": 5,
+        "typeOnly": 5
+      },
+      "evidence": [
+        {
+          "file": "pages/GuidePage.tsx",
+          "line": 6,
+          "to": "types/domain.ts",
+          "typeOnly": true
+        },
+        {
+          "file": "pages/HomePage.tsx",
+          "line": 26,
+          "to": "types/domain.ts",
+          "typeOnly": true
+        },
+        {
+          "file": "pages/PricingPage.tsx",
+          "line": 9,
+          "to": "types/domain.ts",
+          "typeOnly": true
+        },
+        {
+          "file": "pages/TemplateFeedPreviewPage.tsx",
+          "line": 5,
+          "to": "types/domain.ts",
+          "typeOnly": true
+        },
+        {
+          "file": "pages/TemplatesPage.tsx",
+          "line": 28,
+          "to": "types/domain.ts",
+          "typeOnly": true
+        }
+      ]
+    },
+    {
+      "from": "services",
+      "to": "types",
+      "weight": 2,
+      "kinds": {
+        "eager": 0,
+        "static": 2,
+        "typeOnly": 2
+      },
+      "evidence": [
+        {
+          "file": "services/catalogData.ts",
+          "line": 4,
+          "to": "types/domain.ts",
+          "typeOnly": true
+        },
+        {
+          "file": "services/catalogService.ts",
+          "line": 10,
+          "to": "types/domain.ts",
+          "typeOnly": true
+        }
+      ]
+    }
+  ],
+  "unresolved": {
+    "external": 48,
+    "outside": 0,
+    "unknown": 12,
+    "opaque": 0
+  }
+}

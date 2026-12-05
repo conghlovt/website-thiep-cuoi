@@ -1,0 +1,426 @@
+[
+  {
+    "code": "CL62",
+    "reduced": false,
+    "method": "mouse",
+    "before": {
+      "hidden": false,
+      "opening": null,
+      "guest": "Anh Minh & Chị Lan",
+      "pending": "true",
+      "scroll": [
+        0,
+        0,
+        0
+      ],
+      "button": {
+        "x": 195,
+        "y": 636.933349609375
+      }
+    },
+    "after": {
+      "hidden": true,
+      "pending": null,
+      "temporary": 0,
+      "inert": false,
+      "opacity": "1",
+      "filter": "none",
+      "focusInCover": false,
+      "qa": {
+        "started": 1061.699999988079,
+        "opened": 2103.5,
+        "earlyScroll": false,
+        "samples": [
+          {
+            "t": 1062.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1078.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1094.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1113.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1131.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1146.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1161.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1178.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1195.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1212.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1228.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1244.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1261.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1278.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1295.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1311.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1328.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1345.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1361.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1379.0999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1395.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1411.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1428.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1444.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1461.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1494.699999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1529.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1562.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1596.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1630.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1661.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1695.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1729.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1762.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1796.800000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1828,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1861.9000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1896.4000000059605,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1929.699999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1962.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1996.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2029.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2062.300000011921,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 2103.5,
+            "hidden": true,
+            "opacity": "1",
+            "filter": "none"
+          }
+        ]
+      }
+    },
+    "scrollAfter": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "code": "CL62",
+    "reduced": true,
+    "method": "mouse",
+    "before": {
+      "hidden": false,
+      "opening": null,
+      "guest": "Anh Minh & Chị Lan",
+      "pending": "true",
+      "scroll": [
+        0,
+        0,
+        0
+      ],
+      "button": {
+        "x": 195,
+        "y": 636.933349609375
+      }
+    },
+    "after": {
+      "hidden": true,
+      "pending": null,
+      "temporary": 0,
+      "inert": false,
+      "opacity": "1",
+      "filter": "none",
+      "focusInCover": false,
+      "qa": {
+        "started": 935.2999999821186,
+        "opened": 1134.2999999821186,
+        "earlyScroll": false,
+        "samples": [
+          {
+            "t": 935.6999999880791,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 945.1999999880791,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 961.5,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 978.3999999761581,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 995.7999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1012.3999999761581,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1028.199999988079,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1044.3999999761581,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1061.2999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1078.7999999821186,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1094.8999999761581,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1111.5999999940395,
+            "hidden": false,
+            "opacity": "1",
+            "filter": "none"
+          },
+          {
+            "t": 1134.2999999821186,
+            "hidden": true,
+            "opacity": "1",
+            "filter": "none"
+          }
+        ]
+      }
+    },
+    "scrollAfter": [
+      0,
+      0,
+      0
+    ]
+  }
+]

@@ -37,14 +37,14 @@ const expected = new Set(entries.map(e => e.slug));
   }
   result.demos = demos.length;
   for (const entry of entries) {
-    const raw = fs.readFileSync('THIEP_CUOI_ONL/frontend/public/legacy/cinelove/config/' + entry.slug + '.json');
+    const raw = fs.readFileSync('THIEP_CUOI_ONL/fe/web/public/legacy/cinelove/config/' + entry.slug + '.json');
     assert.equal(crypto.createHash('sha256').update(raw).digest('hex'), entry.sourceHash, entry.code + ' source changed');
   }
   const allowed = ['thumbnailUrl', 'showcaseUrl', 'hasEnvelope', 'openingEffectType', 'openingEffectLabel', 'demoUrl'];
   const strip = row => Object.fromEntries(Object.entries(row).filter(([key]) => !allowed.includes(key)));
-  for (const kind of ['frontend', 'backend']) {
+  for (const kind of ['fe/web', 'be']) {
     const before = read(base + kind + '-catalog-before.json');
-    const file = kind === 'frontend' ? 'frontend/src/services/' : 'backend/src/main/resources/data/';
+    const file = kind === 'fe/web' ? 'fe/web/src/services/' : 'be/src/main/resources/data/';
     const after = read('THIEP_CUOI_ONL/' + file + 'fullTemplateCatalog.json');
     assert.equal(after.length, before.length);
     let changed = 0;

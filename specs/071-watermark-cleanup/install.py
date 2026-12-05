@@ -1,5 +1,5 @@
 ﻿import json,pathlib,shutil,base64,xml.etree.ElementTree as ET,re
-b=pathlib.Path('THIEP_CUOI_ONL/frontend');out=pathlib.Path('specs/071-watermark-cleanup');folder=b/'public/images/covers/cleaned/batch071';folder.mkdir(parents=True,exist_ok=True)
+b=pathlib.Path('THIEP_CUOI_ONL/fe/web');out=pathlib.Path('specs/071-watermark-cleanup');folder=b/'public/images/covers/cleaned/batch071';folder.mkdir(parents=True,exist_ok=True)
 p=b/'src/features/invitation/cleanedTemplateAssets.json';mapping=json.loads(p.read_text(encoding='utf-8-sig'));before=json.loads((out/'cleanedTemplateAssets-before.json').read_text(encoding='utf-8-sig'));findings=json.loads(pathlib.Path('specs/070-covered-watermark-audit/findings.json').read_text());generated={r['id']:r['path'] for r in json.loads((out/'generated-results.json').read_text(encoding='utf-8-sig')) if r.get('path')};replacements={};installed=[];ET.register_namespace('','http://www.w3.org/2000/svg')
 # These pairs have the same full photograph, frame and pixel dimensions.
 for alias,master in [(857,103),(773,804)]:

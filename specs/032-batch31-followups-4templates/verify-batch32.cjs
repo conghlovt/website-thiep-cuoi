@@ -3,7 +3,7 @@ const path = require('node:path');
 const { spawn, execFileSync } = require('node:child_process');
 const { ensureChrome, stopChrome, CDP_PORT } = require('d:/developer/Website/THIEP_CUOI_ONL/tests/layout-qa/chrome-harness');
 
-const FRONTEND = 'D:/developer/Website/THIEP_CUOI_ONL/frontend';
+const FRONTEND = 'D:/developer/Website/THIEP_CUOI_ONL/fe/web';
 const PORT = 5191;
 const BASE = `http://127.0.0.1:${PORT}`;
 const OUT_DIR = path.join(__dirname, 'screenshots_final');

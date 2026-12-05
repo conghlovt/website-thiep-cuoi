@@ -19,7 +19,7 @@ for(const e of require('./inventory.json')){
  let shot=await send('Page.captureScreenshot',{format:'jpeg',quality:90});fs.writeFileSync(`specs/081-experimental-eleven-covers/${mode}/${e.code}.jpg`,Buffer.from(shot.data,'base64'));
  if(mode==='desktop'){
  const clip=await run(`(()=>{const r=document.querySelector('.v5-paper').getBoundingClientRect(),w=Math.max(r.width+20,(r.height+20)*1000/1470),h=w*1470/1000;return {x:r.x+r.width/2-w/2,y:Math.max(0,r.y+r.height/2-h/2),width:w,height:h,scale:1}})()`);
- shot=await send('Page.captureScreenshot',{format:'jpeg',quality:94,clip});fs.writeFileSync(`THIEP_CUOI_ONL/frontend/public/images/covers/v5/${e.code}/preview.jpg`,Buffer.from(shot.data,'base64'));
+ shot=await send('Page.captureScreenshot',{format:'jpeg',quality:94,clip});fs.writeFileSync(`THIEP_CUOI_ONL/fe/web/public/images/covers/v5/${e.code}/preview.jpg`,Buffer.from(shot.data,'base64'));
  }
  await run(`document.querySelector('[data-v5-cover]').dispatchEvent(new CustomEvent('v5:data',{detail:{guest:'Gia đình Anh Nguyễn Hoàng Minh và Chị Trần Thùy Dương'}}))`);
  const long=await run(measure);shot=await send('Page.captureScreenshot',{format:'jpeg',quality:88});fs.writeFileSync(`specs/081-experimental-eleven-covers/${mode}/${e.code}-long.jpg`,Buffer.from(shot.data,'base64'));

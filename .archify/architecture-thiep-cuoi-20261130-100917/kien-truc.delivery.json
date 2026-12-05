@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "112ddb8a-80af-4325-99c1-2eef32ea536c",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "D:\\developer\\Website\\.archify\\architecture-thiep-cuoi-20261130-100917\\candidate.json",
+  "output": "D:\\developer\\Website\\.archify\\architecture-thiep-cuoi-20261130-100917\\kien-truc.html",
+  "specification": {
+    "sha256": "e4dc1247419454664c67f99c19291b6a145a6bac1bc5f516a88b3524e65b2a1b",
+    "bytes": 7263
+  },
+  "artifact": {
+    "sha256": "4e42330f49727e44330681740c1b1dc0e5b04a05863fb3729ef136e8812b6854",
+    "bytes": 951970
+  }
+}

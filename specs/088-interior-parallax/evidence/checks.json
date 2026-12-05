@@ -1,0 +1,38 @@
+{
+  "posters": 157,
+  "sourceHashesUnchanged": true,
+  "homeInteriors": 4,
+  "catalogInteriors": 12,
+  "legacyPoster": true,
+  "normal": {
+    "before": [
+      "0px -3.996px",
+      "0px 2.886px",
+      "0px -1.998px",
+      "0px 4.44px"
+    ],
+    "after": [
+      "0px 14.688px",
+      "0px -10.608px",
+      "0px 7.344px",
+      "0px -16.32px"
+    ]
+  },
+  "reduced": {
+    "before": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ],
+    "after": [
+      "0px",
+      "0px",
+      "0px",
+      "0px"
+    ]
+  },
+  "selectedCardWithinStage": true,
+  "posterFailureNeverFallsBackToCover": true,
+  "demoStartsClosed": true
+}

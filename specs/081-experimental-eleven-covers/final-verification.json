@@ -1,0 +1,47 @@
+{
+  "renders": {
+    "mobile": {
+      "checked": 11,
+      "failures": 0
+    },
+    "narrow": {
+      "checked": 11,
+      "failures": 0
+    },
+    "desktop": {
+      "checked": 11,
+      "failures": 0
+    }
+  },
+  "interactions": 22,
+  "demos": 11,
+  "sourceUnchanged": true,
+  "catalogs": {
+    "frontend": {
+      "total": 157,
+      "changed": 11
+    },
+    "backend": {
+      "total": 157,
+      "changed": 11
+    }
+  },
+  "links": [
+    {
+      "url": "http://127.0.0.1:5173/reports/experimental-eleven/index.html",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:5173/reports/experimental-eleven/covers-overview.jpg",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:5173/reports/experimental-eleven/long-names-overview.jpg",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:5173/reports/experimental-eleven/opening-frames.jpg",
+      "status": 200
+    }
+  ]
+}

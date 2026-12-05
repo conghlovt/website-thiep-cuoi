@@ -8,7 +8,7 @@ const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 let browserProcess,serverProcess;
 const endpoint='http://127.0.0.1:9367';
 async function main(){
- const frontend=path.resolve(__dirname,'../../THIEP_CUOI_ONL/frontend');
+ const frontend=path.resolve(__dirname,'../../THIEP_CUOI_ONL/fe/web');
  serverProcess=spawn(process.execPath,[path.join(frontend,'node_modules/vite/bin/vite.js'),'preview','--host','127.0.0.1','--port','5219','--strictPort'],{cwd:frontend,stdio:'inherit',windowsHide:true});
  let serverReady=false;
  for(let i=0;i<120;i++){try{if((await fetch('http://127.0.0.1:5219')).ok){serverReady=true;break;}}catch{}await sleep(250);}

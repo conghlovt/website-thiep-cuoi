@@ -1,0 +1,376 @@
+{
+  "browser": "edge",
+  "checks": [
+    {
+      "name": "Support quick query RSVP",
+      "passed": true
+    },
+    {
+      "name": "Support quick query ảnh",
+      "passed": true
+    },
+    {
+      "name": "Support quick query khách mời",
+      "passed": true
+    },
+    {
+      "name": "Support mobile input16px",
+      "passed": true
+    },
+    {
+      "name": "Support reset clears input",
+      "passed": true
+    },
+    {
+      "name": "Support no-results is explained",
+      "passed": true
+    },
+    {
+      "name": "Guide selected content Bắt đầu nhanh",
+      "passed": true
+    },
+    {
+      "name": "Guide selected content Chỉnh sửa & Đa phương tiện",
+      "passed": true
+    },
+    {
+      "name": "Guide selected content Quản lý khách & RSVP",
+      "passed": true
+    },
+    {
+      "name": "Guide selected content Cẩm nang cưới",
+      "passed": true
+    },
+    {
+      "name": "Legal content terms",
+      "passed": true
+    },
+    {
+      "name": "Legal content privacy",
+      "passed": true
+    },
+    {
+      "name": "Legal content cookie",
+      "passed": true
+    },
+    {
+      "name": "Legal content refund",
+      "passed": true
+    },
+    {
+      "name": "Legal content ip",
+      "passed": true
+    },
+    {
+      "name": "Legal content contact",
+      "passed": true
+    },
+    {
+      "name": "Legal content unknown",
+      "passed": true
+    },
+    {
+      "name": "Lovea metadata /huong-dan",
+      "passed": true
+    },
+    {
+      "name": "Lovea metadata /phap-ly",
+      "passed": true
+    },
+    {
+      "name": "Lovea metadata /pages",
+      "passed": true
+    },
+    {
+      "name": "Lovea metadata /mau-thiep/cinelove",
+      "passed": true
+    },
+    {
+      "name": "Unknown route has recovery",
+      "passed": true
+    },
+    {
+      "name": "404 never displays wrong wedding",
+      "passed": true
+    },
+    {
+      "name": "Public network error has retry",
+      "passed": true
+    },
+    {
+      "name": "Public retry refreshes real state",
+      "passed": true
+    },
+    {
+      "name": "Login error keeps input and focuses feedback",
+      "passed": true
+    },
+    {
+      "name": "Register fields remain accessible",
+      "passed": true
+    },
+    {
+      "name": "Long account data fits mobile",
+      "passed": true
+    },
+    {
+      "name": "Avatar dropdown fits mobile",
+      "passed": true
+    },
+    {
+      "name": "Avatar Escape returns focus",
+      "passed": true
+    },
+    {
+      "name": "Dashboard API error is explained",
+      "passed": true
+    },
+    {
+      "name": "Dashboard retry works",
+      "passed": true
+    },
+    {
+      "name": "Info opens focused native dialog",
+      "passed": true
+    },
+    {
+      "name": "Inner wish form Escape preserves parent dialog",
+      "passed": true
+    },
+    {
+      "name": "Info keyboard stays inside dialog",
+      "passed": true
+    },
+    {
+      "name": "Info Escape restores originating card and scroll",
+      "passed": true
+    },
+    {
+      "name": "Info Demo uses same native surface",
+      "passed": true
+    },
+    {
+      "name": "Preview geometry stable 320x740",
+      "passed": true,
+      "evidence": {
+        "w": 320,
+        "doc": 320,
+        "frame": {
+          "x": 8,
+          "right": 256,
+          "y": 72,
+          "bottom": 732,
+          "height": 660
+        },
+        "toolbar": {
+          "h": 64,
+          "y": 0
+        },
+        "same": true
+      }
+    },
+    {
+      "name": "Preview geometry stable 390x844",
+      "passed": true,
+      "evidence": {
+        "w": 390,
+        "doc": 390,
+        "frame": {
+          "x": 8,
+          "right": 326,
+          "y": 72,
+          "bottom": 836,
+          "height": 764
+        },
+        "toolbar": {
+          "h": 64,
+          "y": 0
+        },
+        "same": true
+      }
+    },
+    {
+      "name": "Preview geometry stable 768x1024",
+      "passed": true,
+      "evidence": {
+        "w": 768,
+        "doc": 768,
+        "frame": {
+          "x": 91.203125,
+          "right": 536.640625,
+          "y": 80,
+          "bottom": 1008,
+          "height": 928
+        },
+        "toolbar": {
+          "h": 64,
+          "y": 0
+        },
+        "same": true
+      }
+    },
+    {
+      "name": "Preview geometry stable 1024x768",
+      "passed": true,
+      "evidence": {
+        "w": 1024,
+        "doc": 1024,
+        "frame": {
+          "x": 100.65625,
+          "right": 423.203125,
+          "y": 80,
+          "bottom": 752,
+          "height": 672
+        },
+        "toolbar": {
+          "h": 64,
+          "y": 0
+        },
+        "same": true
+      }
+    },
+    {
+      "name": "Preview geometry stable 1280x800",
+      "passed": true,
+      "evidence": {
+        "w": 1280,
+        "doc": 1280,
+        "frame": {
+          "x": 220.96875,
+          "right": 558.875,
+          "y": 80,
+          "bottom": 784,
+          "height": 704
+        },
+        "toolbar": {
+          "h": 64,
+          "y": 0
+        },
+        "same": true
+      }
+    },
+    {
+      "name": "Preview geometry stable 1440x1000",
+      "passed": true,
+      "evidence": {
+        "w": 1440,
+        "doc": 1440,
+        "frame": {
+          "x": 350.921875,
+          "right": 800.921875,
+          "y": 16,
+          "bottom": 984,
+          "height": 968
+        },
+        "toolbar": {
+          "h": 0,
+          "y": 0
+        },
+        "same": true
+      }
+    },
+    {
+      "name": "Preview geometry stable 1920x1080",
+      "passed": true,
+      "evidence": {
+        "w": 1920,
+        "doc": 1920,
+        "frame": {
+          "x": 590.921875,
+          "right": 1040.921875,
+          "y": 16,
+          "bottom": 1064,
+          "height": 1048
+        },
+        "toolbar": {
+          "h": 0,
+          "y": 0
+        },
+        "same": true
+      }
+    },
+    {
+      "name": "Preview geometry stable 844x390",
+      "passed": true,
+      "evidence": {
+        "w": 844,
+        "doc": 844,
+        "frame": {
+          "x": 273.875,
+          "right": 414.984375,
+          "y": 80,
+          "bottom": 374,
+          "height": 294
+        },
+        "toolbar": {
+          "h": 64,
+          "y": 0
+        },
+        "same": true
+      }
+    },
+    {
+      "name": "Mobile QR panel is usable and keeps iframe",
+      "passed": true
+    },
+    {
+      "name": "Nested panel closes without unlocking parent",
+      "passed": true
+    },
+    {
+      "name": "Open panel resize preserves iframe and parent lock",
+      "passed": true
+    },
+    {
+      "name": "Mobile panel restores after resize without losing document",
+      "passed": true
+    },
+    {
+      "name": "Copy rejection gives selectable canonical template URL",
+      "passed": true
+    },
+    {
+      "name": "Copy success reports actual canonical URL",
+      "passed": true
+    },
+    {
+      "name": "Demo wish submits no real data",
+      "passed": true
+    },
+    {
+      "name": "Reduced motion keeps visible preview",
+      "passed": true
+    },
+    {
+      "name": "Escape inside iframe returns to Info",
+      "passed": true
+    },
+    {
+      "name": "Closing whole flow restores body and originating card",
+      "passed": true
+    },
+    {
+      "name": "Standalone preview is not a false modal",
+      "passed": true
+    },
+    {
+      "name": "Direct preview has reliable return route",
+      "passed": true
+    },
+    {
+      "name": "No uncaught runtime exceptions",
+      "passed": true,
+      "evidence": []
+    }
+  ],
+  "count": 58,
+  "allPassed": true,
+  "writesBlocked": [
+    {
+      "method": "POST",
+      "path": "/api/v1/auth/login"
+    }
+  ],
+  "exceptions": [],
+  "limits": "Headless viewport and synthesized touch; no physical device/provider consent/database writes/publishing."
+}

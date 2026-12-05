@@ -1,0 +1,204 @@
+{
+  "checks": [
+    "Rapid verticalscroll keeps rows running0",
+    "Rapid verticalscroll keeps rows running1",
+    "Rapid verticalscroll keeps rows running2",
+    "Rapid verticalscroll keeps rows running3",
+    "Rapid verticalscroll keeps rows running4",
+    "Rapid verticalscroll keeps rows running5",
+    "Rapid verticalscroll keeps rows running6",
+    "Rapid verticalscroll keeps rows running7",
+    "Rapid verticalscroll keeps rows running8",
+    "Rapid verticalscroll keeps rows running9",
+    "Native verticalswipe scrolls page",
+    "Verticalswipe activates no preview",
+    "Native farend cannot reveal blank tail",
+    "Intentional tap activates one preview",
+    "Cancel clears active touch preview",
+    "Compactmenu width280px",
+    "Escape restores menubutton focus",
+    "Header fallback opaqueivory with wine foreground",
+    "Reduced singlecopy usable"
+  ],
+  "normal": [
+    {
+      "scrollY": 1082,
+      "rows": [
+        {
+          "play": "running",
+          "left": 0,
+          "limit": 16745
+        },
+        {
+          "play": "running",
+          "left": 0,
+          "limit": 16515
+        }
+      ],
+      "active": 0
+    },
+    {
+      "scrollY": 972,
+      "rows": [
+        {
+          "play": "running",
+          "left": 0,
+          "limit": 16745
+        },
+        {
+          "play": "running",
+          "left": 0,
+          "limit": 16515
+        }
+      ],
+      "active": 0
+    },
+    {
+      "scrollY": 1082,
+      "rows": [
+        {
+          "play": "running",
+          "left": 0,
+          "limit": 16745
+        },
+        {
+          "play": "running",
+          "left": 0,
+          "limit": 16515
+        }
+      ],
+      "active": 0
+    },
+    {
+      "scrollY": 972,
+      "rows": [
+        {
+          "play": "running",
+          "left": 0,
+          "limit": 16745
+        },
+        {
+          "play": "running",
+          "left": 0,
+          "limit": 16515
+        }
+      ],
+      "active": 0
+    },
+    {
+      "scrollY": 1082,
+      "rows": [
+        {
+          "play": "running",
+          "left": 0,
+          "limit": 16745
+        },
+        {
+          "play": "running",
+          "left": 0,
+          "limit": 16515
+        }
+      ],
+      "active": 0
+    },
+    {
+      "scrollY": 972,
+      "rows": [
+        {
+          "play": "running",
+          "left": 0,
+          "limit": 16745
+        },
+        {
+          "play": "running",
+          "left": 0,
+          "limit": 16515
+        }
+      ],
+      "active": 0
+    },
+    {
+      "scrollY": 1082,
+      "rows": [
+        {
+          "play": "running",
+          "left": 0,
+          "limit": 16745
+        },
+        {
+          "play": "running",
+          "left": 0,
+          "limit": 16515
+        }
+      ],
+      "active": 0
+    },
+    {
+      "scrollY": 972,
+      "rows": [
+        {
+          "play": "running",
+          "left": 0,
+          "limit": 16745
+        },
+        {
+          "play": "running",
+          "left": 0,
+          "limit": 16515
+        }
+      ],
+      "active": 0
+    },
+    {
+      "scrollY": 1082,
+      "rows": [
+        {
+          "play": "running",
+          "left": 0,
+          "limit": 16745
+        },
+        {
+          "play": "running",
+          "left": 0,
+          "limit": 16515
+        }
+      ],
+      "active": 0
+    },
+    {
+      "scrollY": 972,
+      "rows": [
+        {
+          "play": "running",
+          "left": 0,
+          "limit": 16745
+        },
+        {
+          "play": "running",
+          "left": 0,
+          "limit": 16515
+        }
+      ],
+      "active": 0
+    }
+  ],
+  "reduced": [
+    {
+      "scrollY": 1404,
+      "rows": [
+        {
+          "play": "running",
+          "left": 0,
+          "limit": 15331
+        },
+        {
+          "play": "running",
+          "left": 0,
+          "limit": 15132
+        }
+      ],
+      "active": 0
+    }
+  ],
+  "status": "passed"
+}

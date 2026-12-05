@@ -1,0 +1,35 @@
+{
+  "providers": [
+    {
+      "id": "google",
+      "enabled": true,
+      "authorizationUrl": "/oauth2/authorization/google"
+    },
+    {
+      "id": "facebook",
+      "enabled": false,
+      "authorizationUrl": null
+    }
+  ],
+  "redirect": {
+    "status": 302,
+    "googleHost": true,
+    "callback": true,
+    "codeFlow": true,
+    "statePresent": true,
+    "noncePresent": true,
+    "noSecretInUrl": true,
+    "httpOnlySession": true
+  },
+  "buttons": {
+    "googleEnabled": true,
+    "facebookDisabled": true
+  },
+  "googleLanding": {
+    "hostname": "accounts.google.com",
+    "badRedirect": false,
+    "invalidClient": false
+  },
+  "localRuntimeExceptions": [],
+  "configChecksPassed": true
+}

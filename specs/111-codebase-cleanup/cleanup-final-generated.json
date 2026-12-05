@@ -1,0 +1,51 @@
+﻿[
+    {
+        "path":  "specs/111-codebase-cleanup/browser-checks/.tmp-screens-chrome-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  188339597,
+        "files":  953
+    },
+    {
+        "path":  "specs/111-codebase-cleanup/browser-checks/.tmp-screens-edge-profile",
+        "kind":  "browser-profile",
+        "status":  "removed",
+        "bytes":  194643590,
+        "files":  1393
+    },
+    {
+        "path":  "specs/111-codebase-cleanup/.tmp-plugin-4lZWIp",
+        "kind":  "test-directory",
+        "status":  "removed",
+        "bytes":  130417,
+        "files":  1
+    },
+    {
+        "path":  "specs/111-codebase-cleanup/.tmp-plugin-QvlMeY",
+        "kind":  "test-directory",
+        "status":  "removed",
+        "bytes":  130417,
+        "files":  1
+    },
+    {
+        "path":  "specs/111-codebase-cleanup/.tmp-checks",
+        "kind":  "test-directory",
+        "status":  "removed",
+        "bytes":  2272462,
+        "files":  1
+    },
+    {
+        "path":  "specs/111-codebase-cleanup/.tmp-archived-sources.json",
+        "kind":  "test-file",
+        "status":  "removed",
+        "bytes":  136752,
+        "files":  1
+    },
+    {
+        "path":  "scripts/__pycache__",
+        "kind":  "python-cache",
+        "status":  "removed",
+        "bytes":  941,
+        "files":  1
+    }
+]

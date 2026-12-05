@@ -3,7 +3,7 @@ const path = require('node:path');
 const { spawn, execFileSync } = require('node:child_process');
 const { ensureChrome, stopChrome, CDP_PORT } = require('d:/developer/Website/THIEP_CUOI_ONL/tests/layout-qa/chrome-harness');
 
-const FRONTEND = 'D:/developer/Website/THIEP_CUOI_ONL/frontend';
+const FRONTEND = 'D:/developer/Website/THIEP_CUOI_ONL/fe/web';
 const PORT = 5196;
 const BASE = `http://127.0.0.1:${PORT}`;
 const OUT_DIR = 'C:/Users/ChienCong/.gemini/antigravity/brain/9c4b1b7b-f50c-47d2-8ece-65bd77d5427d/scratch/b33_final';

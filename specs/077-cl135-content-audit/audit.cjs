@@ -17,7 +17,7 @@ const {ensureChrome, CDP_PORT} = require('../../THIEP_CUOI_ONL/tests/layout-qa/c
   };
   await send('Page.enable');
   await send('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
-  const source = JSON.parse(fs.readFileSync('THIEP_CUOI_ONL/frontend/public/legacy/cinelove/config/thiep-cuoi-135.json','utf8'));
+  const source = JSON.parse(fs.readFileSync('THIEP_CUOI_ONL/fe/web/public/legacy/cinelove/config/thiep-cuoi-135.json','utf8'));
   const results=[];
   for(const width of [390,1440]) {
     await send('Emulation.setDeviceMetricsOverride',{width,height:width===390?844:900,mobile:width===390,deviceScaleFactor:1});

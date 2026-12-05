@@ -1,0 +1,28 @@
+{
+  "route": "/bang-gia",
+  "width": 1425,
+  "height": 3036,
+  "fonts": "loaded",
+  "tiles": [
+    {
+      "y": 0,
+      "actual": 0,
+      "file": "tiles-pricing/0.png"
+    },
+    {
+      "y": 1000,
+      "actual": 1000,
+      "file": "tiles-pricing/1000.png"
+    },
+    {
+      "y": 2000,
+      "actual": 2000,
+      "file": "tiles-pricing/2000.png"
+    },
+    {
+      "y": 3000,
+      "actual": 2036,
+      "file": "tiles-pricing/3000.png"
+    }
+  ]
+}

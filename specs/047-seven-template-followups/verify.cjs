@@ -1,7 +1,7 @@
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const {spawn,execFileSync}=require('node:child_process');
 const {CDPClient}=require('../036-batch36-24templates-convergence/cdp-client.cjs');
-const workspace=path.resolve(__dirname,'../..'),front=path.join(workspace,'THIEP_CUOI_ONL/frontend');
+const workspace=path.resolve(__dirname,'../..'),front=path.join(workspace,'THIEP_CUOI_ONL/fe/web');
 const out=path.join(workspace,'.tmp-b47-qa');fs.mkdirSync(out,{recursive:true});
 const inventory=require('./inventory.json').filter(item=>!process.env.QA_CODE||item.code===process.env.QA_CODE);
 const pause=ms=>new Promise(r=>setTimeout(r,ms));

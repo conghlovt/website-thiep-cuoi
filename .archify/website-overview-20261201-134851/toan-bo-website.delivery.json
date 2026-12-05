@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "768d8db4-28e9-450d-92f5-015f243bb94f",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "D:\\developer\\Website\\.archify\\website-overview-20261201-134851\\candidate.json",
+  "output": "D:\\developer\\Website\\.archify\\website-overview-20261201-134851\\toan-bo-website.html",
+  "specification": {
+    "sha256": "5b7deec15a7a9bf90097412ab8e8b0e759f5296a2c0ff62234653d027d8c254a",
+    "bytes": 15318
+  },
+  "artifact": {
+    "sha256": "5112d9b772d14c428eb4971e0317e547995a8e7496637d71500640fa8da1d1d0",
+    "bytes": 960060
+  }
+}

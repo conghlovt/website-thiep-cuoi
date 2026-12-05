@@ -1,0 +1,380 @@
+{
+  "sequences": [
+    {
+      "name": "normal",
+      "reduced": false,
+      "leave": false,
+      "frames": [
+        {
+          "file": "0.png",
+          "elapsed": 74,
+          "phase": "idle",
+          "position": null,
+          "instances": 0,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "1.png",
+          "elapsed": 190,
+          "phase": "active",
+          "position": 4.333401679992676,
+          "instances": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "2.png",
+          "elapsed": 284,
+          "phase": "active",
+          "position": 9.747917175292969,
+          "instances": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "3.png",
+          "elapsed": 368,
+          "phase": "active",
+          "position": 15.16892147064209,
+          "instances": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "4.png",
+          "elapsed": 451,
+          "phase": "active",
+          "position": 20.583436965942383,
+          "instances": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "5.png",
+          "elapsed": 535,
+          "phase": "active",
+          "position": 25.997915267944336,
+          "instances": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "6.png",
+          "elapsed": 601,
+          "phase": "active",
+          "position": 30.33342742919922,
+          "instances": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "7.png",
+          "elapsed": 883,
+          "phase": "active",
+          "position": 48.74803161621094,
+          "instances": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "8.png",
+          "elapsed": 1200,
+          "phase": "active",
+          "position": 69.33350372314453,
+          "instances": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        }
+      ]
+    },
+    {
+      "name": "reduced",
+      "reduced": true,
+      "leave": false,
+      "frames": [
+        {
+          "file": "0.png",
+          "elapsed": 84,
+          "phase": "idle",
+          "position": null,
+          "instances": 0,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "1.png",
+          "elapsed": 178,
+          "phase": "active",
+          "position": 0,
+          "instances": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "2.png",
+          "elapsed": 261,
+          "phase": "active",
+          "position": 0,
+          "instances": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "3.png",
+          "elapsed": 345,
+          "phase": "active",
+          "position": 0,
+          "instances": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "4.png",
+          "elapsed": 412,
+          "phase": "active",
+          "position": 0,
+          "instances": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "5.png",
+          "elapsed": 479,
+          "phase": "active",
+          "position": 0,
+          "instances": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "6.png",
+          "elapsed": 578,
+          "phase": "active",
+          "position": 0,
+          "instances": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "7.png",
+          "elapsed": 895,
+          "phase": "active",
+          "position": 0,
+          "instances": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "8.png",
+          "elapsed": 1196,
+          "phase": "idle",
+          "position": null,
+          "instances": 0,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        }
+      ]
+    },
+    {
+      "name": "return",
+      "reduced": false,
+      "leave": true,
+      "frames": [
+        {
+          "file": "0.png",
+          "elapsed": 146,
+          "phase": "active",
+          "position": 29.685504913330078,
+          "instances": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "1.png",
+          "elapsed": 321,
+          "phase": "returning",
+          "position": 0.019046783447265625,
+          "instances": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "2.png",
+          "elapsed": 473,
+          "phase": "idle",
+          "position": null,
+          "instances": 0,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "3.png",
+          "elapsed": 638,
+          "phase": "idle",
+          "position": null,
+          "instances": 0,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "4.png",
+          "elapsed": 793,
+          "phase": "idle",
+          "position": null,
+          "instances": 0,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "5.png",
+          "elapsed": 939,
+          "phase": "idle",
+          "position": null,
+          "instances": 0,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "6.png",
+          "elapsed": 1074,
+          "phase": "idle",
+          "position": null,
+          "instances": 0,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "7.png",
+          "elapsed": 1190,
+          "phase": "idle",
+          "position": null,
+          "instances": 0,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "8.png",
+          "elapsed": 1322,
+          "phase": "idle",
+          "position": null,
+          "instances": 0,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "CDP screenshots and timestamps, not a hardware FPS benchmark."
+  ],
+  "status": "passed"
+}

@@ -1,0 +1,63 @@
+{
+  "templates": 157,
+  "rows": 2,
+  "directions": [
+    "normal",
+    "reverse"
+  ],
+  "hoverScroll": {
+    "start": 264,
+    "end": 381
+  },
+  "hoverPausesRows": true,
+  "leaveDisposesFrame": true,
+  "pauseControl": true,
+  "reducedStatic": true,
+  "demoCoverClosed": true,
+  "keyboardEnterSpace": true,
+  "mobileActionBounds": true,
+  "renders": [
+    {
+      "route": "/",
+      "width": 1440,
+      "overflow": false,
+      "innerWidth": 1440,
+      "columns": null
+    },
+    {
+      "route": "/mau-thiep",
+      "width": 1440,
+      "overflow": false,
+      "innerWidth": 1440,
+      "columns": "191.656px 191.672px 191.672px 191.656px 191.672px 191.672px"
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "overflow": false,
+      "innerWidth": 390,
+      "columns": null
+    },
+    {
+      "route": "/mau-thiep",
+      "width": 390,
+      "overflow": false,
+      "innerWidth": 390,
+      "columns": "172px 172px"
+    },
+    {
+      "route": "/",
+      "width": 320,
+      "overflow": false,
+      "innerWidth": 320,
+      "columns": null
+    },
+    {
+      "route": "/mau-thiep",
+      "width": 320,
+      "overflow": false,
+      "innerWidth": 320,
+      "columns": "137px 137px"
+    }
+  ]
+}

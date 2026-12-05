@@ -1,0 +1,9 @@
+{
+  "providersGoogleOnly": true,
+  "googleRedirect": true,
+  "noSecretInRedirect": true,
+  "facebookStartRemoved": true,
+  "facebookCallbackRemoved": true,
+  "emailValidationEndpointAvailable": true,
+  "allPassed": true
+}

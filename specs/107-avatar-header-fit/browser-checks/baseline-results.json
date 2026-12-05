@@ -1,0 +1,892 @@
+{
+  "phase": "baseline",
+  "fixtureOnly": true,
+  "fixtureDisclosure": "Synthetic QA user, Google G image intercepted only as loaded-image fixture. No real identity, session, OAuth consent or data mutations.",
+  "metrics": [
+    {
+      "surface": "home",
+      "width": 390,
+      "pageWidth": 390,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 65,
+        "padding": "0px",
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "rgba(234, 206, 186, 0.2)"
+      },
+      "trigger": {
+        "x": 246,
+        "y": 8.203125,
+        "w": 72,
+        "h": 44,
+        "padding": "3px 8px 3px 4px",
+        "background": "rgb(255, 248, 239)",
+        "border": "rgb(217, 186, 166)"
+      },
+      "avatar": {
+        "x": 251,
+        "y": 12.203125,
+        "w": 36,
+        "h": 36,
+        "padding": "0px",
+        "background": "rgb(245, 232, 220)",
+        "border": "rgb(121, 12, 36)"
+      },
+      "cta": null,
+      "hamburger": {
+        "x": 326,
+        "y": 10,
+        "w": 44,
+        "h": 44,
+        "padding": "0px",
+        "background": "rgb(121, 12, 36)",
+        "border": "rgb(255, 248, 239)"
+      },
+      "imageLoaded": true
+    },
+    {
+      "surface": "dashboard",
+      "width": 390,
+      "pageWidth": 390,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 124,
+        "padding": "12px 16px",
+        "background": "rgb(255, 255, 255)",
+        "border": "rgb(48, 40, 38) rgb(48, 40, 38) rgb(232, 224, 217)"
+      },
+      "trigger": {
+        "x": 302,
+        "y": 12,
+        "w": 72,
+        "h": 44,
+        "padding": "3px 8px 3px 4px",
+        "background": "rgb(255, 248, 239)",
+        "border": "rgb(217, 186, 166)"
+      },
+      "avatar": {
+        "x": 307,
+        "y": 16,
+        "w": 36,
+        "h": 36,
+        "padding": "0px",
+        "background": "rgb(245, 232, 220)",
+        "border": "rgb(121, 12, 36)"
+      },
+      "cta": {
+        "x": 171.15625,
+        "y": 12.5,
+        "w": 122.84375,
+        "h": 44,
+        "padding": "9px 14px",
+        "background": "rgb(255, 249, 248)",
+        "border": "rgb(234, 213, 215)"
+      },
+      "hamburger": {
+        "x": 16,
+        "y": 12.5,
+        "w": 40,
+        "h": 44,
+        "padding": "8px",
+        "background": "rgb(255, 255, 255)",
+        "border": "rgb(232, 224, 217)"
+      },
+      "imageLoaded": true
+    },
+    {
+      "surface": "home",
+      "width": 768,
+      "pageWidth": 768,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 768,
+        "h": 65,
+        "padding": "0px",
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "rgba(234, 206, 186, 0.2)"
+      },
+      "trigger": {
+        "x": 471.703125,
+        "y": 8.203125,
+        "w": 72,
+        "h": 44,
+        "padding": "3px 8px 3px 4px",
+        "background": "rgb(255, 248, 239)",
+        "border": "rgb(217, 186, 166)"
+      },
+      "avatar": {
+        "x": 476.703125,
+        "y": 12.203125,
+        "w": 36,
+        "h": 36,
+        "padding": "0px",
+        "background": "rgb(245, 232, 220)",
+        "border": "rgb(121, 12, 36)"
+      },
+      "cta": {
+        "x": 555.703125,
+        "y": 10,
+        "w": 136.296875,
+        "h": 44,
+        "padding": "7px 13px",
+        "background": "rgb(120, 4, 30)",
+        "border": "rgba(0, 0, 0, 0)"
+      },
+      "hamburger": {
+        "x": 704,
+        "y": 10,
+        "w": 44,
+        "h": 44,
+        "padding": "0px",
+        "background": "rgb(121, 12, 36)",
+        "border": "rgb(255, 248, 239)"
+      },
+      "imageLoaded": true
+    },
+    {
+      "surface": "dashboard",
+      "width": 768,
+      "pageWidth": 768,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 768,
+        "h": 72,
+        "padding": "13px 22px",
+        "background": "rgb(255, 255, 255)",
+        "border": "rgb(48, 40, 38) rgb(48, 40, 38) rgb(232, 224, 217)"
+      },
+      "trigger": {
+        "x": 674,
+        "y": 13,
+        "w": 72,
+        "h": 44,
+        "padding": "3px 8px 3px 4px",
+        "background": "rgb(255, 248, 239)",
+        "border": "rgb(217, 186, 166)"
+      },
+      "avatar": {
+        "x": 679,
+        "y": 17,
+        "w": 36,
+        "h": 36,
+        "padding": "0px",
+        "background": "rgb(245, 232, 220)",
+        "border": "rgb(121, 12, 36)"
+      },
+      "cta": {
+        "x": 491.15625,
+        "y": 13.5,
+        "w": 122.84375,
+        "h": 44,
+        "padding": "9px 14px",
+        "background": "rgb(255, 249, 248)",
+        "border": "rgb(234, 213, 215)"
+      },
+      "hamburger": {
+        "x": 22,
+        "y": 13.5,
+        "w": 40,
+        "h": 44,
+        "padding": "8px",
+        "background": "rgb(255, 255, 255)",
+        "border": "rgb(232, 224, 217)"
+      },
+      "imageLoaded": true
+    },
+    {
+      "surface": "home",
+      "width": 1024,
+      "pageWidth": 1009,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 1009,
+        "h": 61,
+        "padding": "0px",
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "rgba(234, 206, 186, 0.2)"
+      },
+      "trigger": {
+        "x": 747.421875,
+        "y": 6.203125,
+        "w": 72,
+        "h": 44,
+        "padding": "3px 8px 3px 4px",
+        "background": "rgb(255, 248, 239)",
+        "border": "rgb(217, 186, 166)"
+      },
+      "avatar": {
+        "x": 752.421875,
+        "y": 10.203125,
+        "w": 36,
+        "h": 36,
+        "padding": "0px",
+        "background": "rgb(245, 232, 220)",
+        "border": "rgb(121, 12, 36)"
+      },
+      "cta": {
+        "x": 831.421875,
+        "y": 14,
+        "w": 122.078125,
+        "h": 32,
+        "padding": "7px 13px",
+        "background": "rgb(120, 4, 30)",
+        "border": "rgba(0, 0, 0, 0)"
+      },
+      "hamburger": null,
+      "imageLoaded": true
+    },
+    {
+      "surface": "dashboard",
+      "width": 1024,
+      "pageWidth": 1009,
+      "header": {
+        "x": 220,
+        "y": 0,
+        "w": 789,
+        "h": 82,
+        "padding": "15px 24px",
+        "background": "rgb(255, 255, 255)",
+        "border": "rgb(48, 40, 38) rgb(48, 40, 38) rgb(232, 224, 217)"
+      },
+      "trigger": {
+        "x": 913,
+        "y": 18,
+        "w": 72,
+        "h": 44,
+        "padding": "3px 8px 3px 4px",
+        "background": "rgb(255, 248, 239)",
+        "border": "rgb(217, 186, 166)"
+      },
+      "avatar": {
+        "x": 918,
+        "y": 22,
+        "w": 36,
+        "h": 36,
+        "padding": "0px",
+        "background": "rgb(245, 232, 220)",
+        "border": "rgb(121, 12, 36)"
+      },
+      "cta": {
+        "x": 730.15625,
+        "y": 18.5,
+        "w": 122.84375,
+        "h": 44,
+        "padding": "9px 14px",
+        "background": "rgb(255, 249, 248)",
+        "border": "rgb(234, 213, 215)"
+      },
+      "hamburger": null,
+      "imageLoaded": true
+    },
+    {
+      "surface": "home",
+      "width": 1440,
+      "pageWidth": 1425,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 1425,
+        "h": 79,
+        "padding": "0px",
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "rgba(234, 206, 186, 0.2)"
+      },
+      "trigger": {
+        "x": 1117.546875,
+        "y": 15.203125,
+        "w": 72,
+        "h": 44,
+        "padding": "3px 8px 3px 4px",
+        "background": "rgb(255, 248, 239)",
+        "border": "rgb(217, 186, 166)"
+      },
+      "avatar": {
+        "x": 1122.546875,
+        "y": 19.203125,
+        "w": 36,
+        "h": 36,
+        "padding": "0px",
+        "background": "rgb(245, 232, 220)",
+        "border": "rgb(121, 12, 36)"
+      },
+      "cta": {
+        "x": 1201.546875,
+        "y": 23,
+        "w": 145.078125,
+        "h": 32,
+        "padding": "7px 13px",
+        "background": "rgb(120, 4, 30)",
+        "border": "rgba(0, 0, 0, 0)"
+      },
+      "hamburger": null,
+      "imageLoaded": true
+    },
+    {
+      "surface": "dashboard",
+      "width": 1440,
+      "pageWidth": 1425,
+      "header": {
+        "x": 238,
+        "y": 0,
+        "w": 1187,
+        "h": 82,
+        "padding": "15px 32px",
+        "background": "rgb(255, 255, 255)",
+        "border": "rgb(48, 40, 38) rgb(48, 40, 38) rgb(232, 224, 217)"
+      },
+      "trigger": {
+        "x": 1321,
+        "y": 18,
+        "w": 72,
+        "h": 44,
+        "padding": "3px 8px 3px 4px",
+        "background": "rgb(255, 248, 239)",
+        "border": "rgb(217, 186, 166)"
+      },
+      "avatar": {
+        "x": 1326,
+        "y": 22,
+        "w": 36,
+        "h": 36,
+        "padding": "0px",
+        "background": "rgb(245, 232, 220)",
+        "border": "rgb(121, 12, 36)"
+      },
+      "cta": {
+        "x": 1132.15625,
+        "y": 18.5,
+        "w": 122.84375,
+        "h": 44,
+        "padding": "9px 14px",
+        "background": "rgb(255, 249, 248)",
+        "border": "rgb(234, 213, 215)"
+      },
+      "hamburger": null,
+      "imageLoaded": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "home avatar trigger fits 390",
+      "passed": true,
+      "details": {
+        "surface": "home",
+        "width": 390,
+        "pageWidth": 390,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 65,
+          "padding": "0px",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgba(234, 206, 186, 0.2)"
+        },
+        "trigger": {
+          "x": 246,
+          "y": 8.203125,
+          "w": 72,
+          "h": 44,
+          "padding": "3px 8px 3px 4px",
+          "background": "rgb(255, 248, 239)",
+          "border": "rgb(217, 186, 166)"
+        },
+        "avatar": {
+          "x": 251,
+          "y": 12.203125,
+          "w": 36,
+          "h": 36,
+          "padding": "0px",
+          "background": "rgb(245, 232, 220)",
+          "border": "rgb(121, 12, 36)"
+        },
+        "cta": null,
+        "hamburger": {
+          "x": 326,
+          "y": 10,
+          "w": 44,
+          "h": 44,
+          "padding": "0px",
+          "background": "rgb(121, 12, 36)",
+          "border": "rgb(255, 248, 239)"
+        },
+        "imageLoaded": true
+      }
+    },
+    {
+      "name": "home popup fits 390",
+      "passed": true,
+      "details": {
+        "left": 70,
+        "right": 374,
+        "top": 72,
+        "bottom": 639.59375,
+        "height": 567.59375,
+        "scrollHeight": 568,
+        "clientHeight": 568
+      }
+    },
+    {
+      "name": "dashboard avatar trigger fits 390",
+      "passed": true,
+      "details": {
+        "surface": "dashboard",
+        "width": 390,
+        "pageWidth": 390,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 124,
+          "padding": "12px 16px",
+          "background": "rgb(255, 255, 255)",
+          "border": "rgb(48, 40, 38) rgb(48, 40, 38) rgb(232, 224, 217)"
+        },
+        "trigger": {
+          "x": 302,
+          "y": 12,
+          "w": 72,
+          "h": 44,
+          "padding": "3px 8px 3px 4px",
+          "background": "rgb(255, 248, 239)",
+          "border": "rgb(217, 186, 166)"
+        },
+        "avatar": {
+          "x": 307,
+          "y": 16,
+          "w": 36,
+          "h": 36,
+          "padding": "0px",
+          "background": "rgb(245, 232, 220)",
+          "border": "rgb(121, 12, 36)"
+        },
+        "cta": {
+          "x": 171.15625,
+          "y": 12.5,
+          "w": 122.84375,
+          "h": 44,
+          "padding": "9px 14px",
+          "background": "rgb(255, 249, 248)",
+          "border": "rgb(234, 213, 215)"
+        },
+        "hamburger": {
+          "x": 16,
+          "y": 12.5,
+          "w": 40,
+          "h": 44,
+          "padding": "8px",
+          "background": "rgb(255, 255, 255)",
+          "border": "rgb(232, 224, 217)"
+        },
+        "imageLoaded": true
+      }
+    },
+    {
+      "name": "dashboard popup fits 390",
+      "passed": true,
+      "details": {
+        "left": 70,
+        "right": 374,
+        "top": 66,
+        "bottom": 633.59375,
+        "height": 567.59375,
+        "scrollHeight": 568,
+        "clientHeight": 568
+      }
+    },
+    {
+      "name": "home avatar trigger fits 768",
+      "passed": true,
+      "details": {
+        "surface": "home",
+        "width": 768,
+        "pageWidth": 768,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 768,
+          "h": 65,
+          "padding": "0px",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgba(234, 206, 186, 0.2)"
+        },
+        "trigger": {
+          "x": 471.703125,
+          "y": 8.203125,
+          "w": 72,
+          "h": 44,
+          "padding": "3px 8px 3px 4px",
+          "background": "rgb(255, 248, 239)",
+          "border": "rgb(217, 186, 166)"
+        },
+        "avatar": {
+          "x": 476.703125,
+          "y": 12.203125,
+          "w": 36,
+          "h": 36,
+          "padding": "0px",
+          "background": "rgb(245, 232, 220)",
+          "border": "rgb(121, 12, 36)"
+        },
+        "cta": {
+          "x": 555.703125,
+          "y": 10,
+          "w": 136.296875,
+          "h": 44,
+          "padding": "7px 13px",
+          "background": "rgb(120, 4, 30)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "hamburger": {
+          "x": 704,
+          "y": 10,
+          "w": 44,
+          "h": 44,
+          "padding": "0px",
+          "background": "rgb(121, 12, 36)",
+          "border": "rgb(255, 248, 239)"
+        },
+        "imageLoaded": true
+      }
+    },
+    {
+      "name": "home popup fits 768",
+      "passed": true,
+      "details": {
+        "left": 239.703125,
+        "right": 543.703125,
+        "top": 64.796875,
+        "bottom": 632.390625,
+        "height": 567.59375,
+        "scrollHeight": 568,
+        "clientHeight": 568
+      }
+    },
+    {
+      "name": "dashboard avatar trigger fits 768",
+      "passed": true,
+      "details": {
+        "surface": "dashboard",
+        "width": 768,
+        "pageWidth": 768,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 768,
+          "h": 72,
+          "padding": "13px 22px",
+          "background": "rgb(255, 255, 255)",
+          "border": "rgb(48, 40, 38) rgb(48, 40, 38) rgb(232, 224, 217)"
+        },
+        "trigger": {
+          "x": 674,
+          "y": 13,
+          "w": 72,
+          "h": 44,
+          "padding": "3px 8px 3px 4px",
+          "background": "rgb(255, 248, 239)",
+          "border": "rgb(217, 186, 166)"
+        },
+        "avatar": {
+          "x": 679,
+          "y": 17,
+          "w": 36,
+          "h": 36,
+          "padding": "0px",
+          "background": "rgb(245, 232, 220)",
+          "border": "rgb(121, 12, 36)"
+        },
+        "cta": {
+          "x": 491.15625,
+          "y": 13.5,
+          "w": 122.84375,
+          "h": 44,
+          "padding": "9px 14px",
+          "background": "rgb(255, 249, 248)",
+          "border": "rgb(234, 213, 215)"
+        },
+        "hamburger": {
+          "x": 22,
+          "y": 13.5,
+          "w": 40,
+          "h": 44,
+          "padding": "8px",
+          "background": "rgb(255, 255, 255)",
+          "border": "rgb(232, 224, 217)"
+        },
+        "imageLoaded": true
+      }
+    },
+    {
+      "name": "dashboard popup fits 768",
+      "passed": true,
+      "details": {
+        "left": 442,
+        "right": 746,
+        "top": 67,
+        "bottom": 634.59375,
+        "height": 567.59375,
+        "scrollHeight": 568,
+        "clientHeight": 568
+      }
+    },
+    {
+      "name": "home avatar trigger fits 1024",
+      "passed": true,
+      "details": {
+        "surface": "home",
+        "width": 1024,
+        "pageWidth": 1009,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 1009,
+          "h": 61,
+          "padding": "0px",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgba(234, 206, 186, 0.2)"
+        },
+        "trigger": {
+          "x": 747.421875,
+          "y": 6.203125,
+          "w": 72,
+          "h": 44,
+          "padding": "3px 8px 3px 4px",
+          "background": "rgb(255, 248, 239)",
+          "border": "rgb(217, 186, 166)"
+        },
+        "avatar": {
+          "x": 752.421875,
+          "y": 10.203125,
+          "w": 36,
+          "h": 36,
+          "padding": "0px",
+          "background": "rgb(245, 232, 220)",
+          "border": "rgb(121, 12, 36)"
+        },
+        "cta": {
+          "x": 831.421875,
+          "y": 14,
+          "w": 122.078125,
+          "h": 32,
+          "padding": "7px 13px",
+          "background": "rgb(120, 4, 30)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "hamburger": null,
+        "imageLoaded": true
+      }
+    },
+    {
+      "name": "home popup fits 1024",
+      "passed": true,
+      "details": {
+        "left": 515.421875,
+        "right": 819.421875,
+        "top": 62.796875,
+        "bottom": 630.390625,
+        "height": 567.59375,
+        "scrollHeight": 568,
+        "clientHeight": 568
+      }
+    },
+    {
+      "name": "dashboard avatar trigger fits 1024",
+      "passed": true,
+      "details": {
+        "surface": "dashboard",
+        "width": 1024,
+        "pageWidth": 1009,
+        "header": {
+          "x": 220,
+          "y": 0,
+          "w": 789,
+          "h": 82,
+          "padding": "15px 24px",
+          "background": "rgb(255, 255, 255)",
+          "border": "rgb(48, 40, 38) rgb(48, 40, 38) rgb(232, 224, 217)"
+        },
+        "trigger": {
+          "x": 913,
+          "y": 18,
+          "w": 72,
+          "h": 44,
+          "padding": "3px 8px 3px 4px",
+          "background": "rgb(255, 248, 239)",
+          "border": "rgb(217, 186, 166)"
+        },
+        "avatar": {
+          "x": 918,
+          "y": 22,
+          "w": 36,
+          "h": 36,
+          "padding": "0px",
+          "background": "rgb(245, 232, 220)",
+          "border": "rgb(121, 12, 36)"
+        },
+        "cta": {
+          "x": 730.15625,
+          "y": 18.5,
+          "w": 122.84375,
+          "h": 44,
+          "padding": "9px 14px",
+          "background": "rgb(255, 249, 248)",
+          "border": "rgb(234, 213, 215)"
+        },
+        "hamburger": null,
+        "imageLoaded": true
+      }
+    },
+    {
+      "name": "dashboard popup fits 1024",
+      "passed": true,
+      "details": {
+        "left": 681,
+        "right": 985,
+        "top": 72,
+        "bottom": 639.59375,
+        "height": 567.59375,
+        "scrollHeight": 568,
+        "clientHeight": 568
+      }
+    },
+    {
+      "name": "home avatar trigger fits 1440",
+      "passed": true,
+      "details": {
+        "surface": "home",
+        "width": 1440,
+        "pageWidth": 1425,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 1425,
+          "h": 79,
+          "padding": "0px",
+          "background": "rgba(0, 0, 0, 0)",
+          "border": "rgba(234, 206, 186, 0.2)"
+        },
+        "trigger": {
+          "x": 1117.546875,
+          "y": 15.203125,
+          "w": 72,
+          "h": 44,
+          "padding": "3px 8px 3px 4px",
+          "background": "rgb(255, 248, 239)",
+          "border": "rgb(217, 186, 166)"
+        },
+        "avatar": {
+          "x": 1122.546875,
+          "y": 19.203125,
+          "w": 36,
+          "h": 36,
+          "padding": "0px",
+          "background": "rgb(245, 232, 220)",
+          "border": "rgb(121, 12, 36)"
+        },
+        "cta": {
+          "x": 1201.546875,
+          "y": 23,
+          "w": 145.078125,
+          "h": 32,
+          "padding": "7px 13px",
+          "background": "rgb(120, 4, 30)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "hamburger": null,
+        "imageLoaded": true
+      }
+    },
+    {
+      "name": "home popup fits 1440",
+      "passed": true,
+      "details": {
+        "left": 885.546875,
+        "right": 1189.546875,
+        "top": 71.796875,
+        "bottom": 639.390625,
+        "height": 567.59375,
+        "scrollHeight": 568,
+        "clientHeight": 568
+      }
+    },
+    {
+      "name": "dashboard avatar trigger fits 1440",
+      "passed": true,
+      "details": {
+        "surface": "dashboard",
+        "width": 1440,
+        "pageWidth": 1425,
+        "header": {
+          "x": 238,
+          "y": 0,
+          "w": 1187,
+          "h": 82,
+          "padding": "15px 32px",
+          "background": "rgb(255, 255, 255)",
+          "border": "rgb(48, 40, 38) rgb(48, 40, 38) rgb(232, 224, 217)"
+        },
+        "trigger": {
+          "x": 1321,
+          "y": 18,
+          "w": 72,
+          "h": 44,
+          "padding": "3px 8px 3px 4px",
+          "background": "rgb(255, 248, 239)",
+          "border": "rgb(217, 186, 166)"
+        },
+        "avatar": {
+          "x": 1326,
+          "y": 22,
+          "w": 36,
+          "h": 36,
+          "padding": "0px",
+          "background": "rgb(245, 232, 220)",
+          "border": "rgb(121, 12, 36)"
+        },
+        "cta": {
+          "x": 1132.15625,
+          "y": 18.5,
+          "w": 122.84375,
+          "h": 44,
+          "padding": "9px 14px",
+          "background": "rgb(255, 249, 248)",
+          "border": "rgb(234, 213, 215)"
+        },
+        "hamburger": null,
+        "imageLoaded": true
+      }
+    },
+    {
+      "name": "dashboard popup fits 1440",
+      "passed": true,
+      "details": {
+        "left": 1089,
+        "right": 1393,
+        "top": 72,
+        "bottom": 639.59375,
+        "height": 567.59375,
+        "scrollHeight": 568,
+        "clientHeight": 568
+      }
+    },
+    {
+      "name": "public nav closes when avatar opens",
+      "passed": true
+    },
+    {
+      "name": "avatar closes when public nav opens",
+      "passed": true
+    }
+  ],
+  "unexpectedApi": [],
+  "runtimeExceptions": [],
+  "allPassed": true
+}

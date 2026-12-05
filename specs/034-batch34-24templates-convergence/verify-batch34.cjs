@@ -5,7 +5,7 @@ const path = require('path');
 const http = require('http');
 const { spawn, execFileSync } = require('child_process');
 
-const FRONTEND_DIR = 'D:/developer/Website/THIEP_CUOI_ONL/frontend';
+const FRONTEND_DIR = 'D:/developer/Website/THIEP_CUOI_ONL/fe/web';
 const CHROME_PATH = 'C:/Program Files/Google/Chrome/Application/chrome.exe';
 const PREVIEW_PORT = 5199;
 const CDP_PORT = 9344;

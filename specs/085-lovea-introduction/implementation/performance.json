@@ -1,0 +1,26 @@
+{
+  "conditions": "Chrome CDP; production preview localhost; 390x844; cache disabled; CPU 4x; no network throttling; three 7-second initial-viewport samples; not Lighthouse or field data",
+  "rows": [
+    {
+      "lcp": 1404,
+      "cls": 0.00027738925305128263,
+      "resources": 13,
+      "transferBytes": 2050769,
+      "overflow": false
+    },
+    {
+      "lcp": 696,
+      "cls": 0,
+      "resources": 12,
+      "transferBytes": 2050076,
+      "overflow": false
+    },
+    {
+      "lcp": 724,
+      "cls": 0,
+      "resources": 12,
+      "transferBytes": 2050075,
+      "overflow": false
+    }
+  ]
+}

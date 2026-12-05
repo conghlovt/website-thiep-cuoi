@@ -1,11 +1,11 @@
 ﻿from pathlib import Path
 import json,hashlib,shutil
-root=Path('THIEP_CUOI_ONL/frontend');out=Path('specs/075-cl135-love-letter');p=root/'src/features/invitation/quartetEntryProfiles.json';a=json.loads(p.read_text(encoding='utf8'));(out/'profiles-before.json').write_text(json.dumps(a,ensure_ascii=False,indent=2),encoding='utf8')
+root=Path('THIEP_CUOI_ONL/fe/web');out=Path('specs/075-cl135-love-letter');p=root/'src/features/invitation/quartetEntryProfiles.json';a=json.loads(p.read_text(encoding='utf8'));(out/'profiles-before.json').write_text(json.dumps(a,ensure_ascii=False,indent=2),encoding='utf8')
 protected=list((root/'public/legacy/cinelove/config').glob('*.json'))+[x for x in (root/'src/features/invitation').glob('*Profiles.json') if x.name!='quartetEntryProfiles.json']
 (out/'baseline-hashes.json').write_text(json.dumps({str(x):hashlib.sha256(x.read_bytes()).hexdigest() for x in protected},indent=2))
 for n in [122,129,153]:
  (out/('CL'+str(n)+'-assets-before.json')).write_text(json.dumps({str(x):hashlib.sha256(x.read_bytes()).hexdigest() for x in (root/'public/images/covers/v5'/('CL'+str(n))).iterdir()},indent=2))
-for name,path in [('frontend',root/'src/services/fullTemplateCatalog.json'),('backend',Path('THIEP_CUOI_ONL/backend/src/main/resources/data/fullTemplateCatalog.json'))]:shutil.copyfile(path,out/(name+'-catalog-before.json'))
+for name,path in [('fe/web',root/'src/services/fullTemplateCatalog.json'),('be',Path('THIEP_CUOI_ONL/be/src/main/resources/data/fullTemplateCatalog.json'))]:shutil.copyfile(path,out/(name+'-catalog-before.json'))
 q=a['thiep-cuoi-135'];q.update(photo_box_px=[130,570,940,670],photoPosition='center 75%',coverComposition='quartet-135-love-letter',backdrop='#E9DFD3',catalogOpeningLabel='Lật mở thư tình',printOpening={'kind':'sheet','origin':'50% 0%','transform':'perspective(1600px) rotateX(108deg) translateY(-12%)'})
 def l(k,t,b,s,c,font='serif'):return dict(key=k,text=t,box=b,size=s,color=c,font=font)
 q['text_layers']=[l('groom','Tuấn Trần',[150,110,900,150],115,'#872A31'),l('ampersand','&',[510,285,180,90],74,'#A7805C','italic'),l('bride','Nhật Hạ',[150,390,900,150],122,'#872A31'),l('date','20/05/2050',[180,1300,840,85],66,'#872A31'),l('button','Mở thiệp',[310,1450,580,110],65,'#FFF8EC','sans')]
@@ -17,7 +17,7 @@ d=root/'public/images/covers/v5/CL135';heart='M500 760C430 700 60 470 60 240C60 
 p=root/'src/features/invitation/weddingCoverV5.ts';s=p.read_text(encoding='utf8');needle='    @container(max-width:280px)';s=s.replace(needle,"""    [data-v5-composition='quartet-135-love-letter'] .v5-photo-wrap{background:transparent;mask:url('/images/covers/v5/CL135/heart-mask.svg') center/100% 100% no-repeat;-webkit-mask:url('/images/covers/v5/CL135/heart-mask.svg') center/100% 100% no-repeat}
     [data-v5-cover][data-v5-composition='quartet-135-love-letter'] .v5-open{border-radius:999px;background:#872A31;letter-spacing:.01em}
 """+needle);p.write_text(s,encoding='utf8')
-for path in [root/'src/services/fullTemplateCatalog.json',Path('THIEP_CUOI_ONL/backend/src/main/resources/data/fullTemplateCatalog.json')]:
+for path in [root/'src/services/fullTemplateCatalog.json',Path('THIEP_CUOI_ONL/be/src/main/resources/data/fullTemplateCatalog.json')]:
  c=json.loads(path.read_text(encoding='utf8'))
  for item in c:
   if item['originalSlug']=='thiep-cuoi-135':item['openingEffectLabel']=q['catalogOpeningLabel']

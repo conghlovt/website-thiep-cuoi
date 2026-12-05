@@ -1,0 +1,668 @@
+[
+  {
+    "n": 52,
+    "width": 360,
+    "reduced": false,
+    "assets": {
+      "photo": 1800,
+      "fonts": "loaded",
+      "bride": "Nguyễn Hải Yến"
+    },
+    "samples": [
+      {
+        "target": 60,
+        "t": 56,
+        "file": "CL52-360-normal-60ms.jpg"
+      },
+      {
+        "target": 180,
+        "t": 173,
+        "file": "CL52-360-normal-180ms.jpg"
+      },
+      {
+        "target": 350,
+        "t": 356,
+        "file": "CL52-360-normal-350ms.jpg"
+      },
+      {
+        "target": 560,
+        "t": 556,
+        "file": "CL52-360-normal-560ms.jpg"
+      },
+      {
+        "target": 800,
+        "t": 806,
+        "file": "CL52-360-normal-800ms.jpg"
+      },
+      {
+        "target": 980,
+        "t": 973,
+        "file": "CL52-360-normal-980ms.jpg"
+      },
+      {
+        "target": 1100,
+        "t": 1106,
+        "file": "CL52-360-normal-1100ms.jpg"
+      },
+      {
+        "target": 1200,
+        "t": 1206,
+        "file": "CL52-360-normal-1200ms.jpg"
+      },
+      {
+        "target": 1350,
+        "t": 1356,
+        "file": "CL52-360-normal-1350ms.jpg"
+      }
+    ],
+    "heroMax": 0,
+    "opened": true,
+    "eventTimes": [
+      1136
+    ],
+    "reopened": true
+  },
+  {
+    "n": 77,
+    "width": 360,
+    "reduced": false,
+    "assets": {
+      "photo": 1216,
+      "fonts": "loaded",
+      "bride": "Hải Anh"
+    },
+    "samples": [
+      {
+        "target": 60,
+        "t": 52,
+        "file": "CL77-360-normal-60ms.jpg"
+      },
+      {
+        "target": 180,
+        "t": 185,
+        "file": "CL77-360-normal-180ms.jpg"
+      },
+      {
+        "target": 350,
+        "t": 352,
+        "file": "CL77-360-normal-350ms.jpg"
+      },
+      {
+        "target": 560,
+        "t": 552,
+        "file": "CL77-360-normal-560ms.jpg"
+      },
+      {
+        "target": 800,
+        "t": 802,
+        "file": "CL77-360-normal-800ms.jpg"
+      },
+      {
+        "target": 980,
+        "t": 985,
+        "file": "CL77-360-normal-980ms.jpg"
+      },
+      {
+        "target": 1100,
+        "t": 1085,
+        "file": "CL77-360-normal-1100ms.jpg"
+      },
+      {
+        "target": 1200,
+        "t": 1085,
+        "file": "CL77-360-normal-1200ms.jpg"
+      },
+      {
+        "target": 1350,
+        "t": 1352,
+        "file": "CL77-360-normal-1350ms.jpg"
+      }
+    ],
+    "heroMax": 0,
+    "opened": true,
+    "eventTimes": [
+      1075
+    ],
+    "reopened": true
+  },
+  {
+    "n": 52,
+    "width": 360,
+    "reduced": true,
+    "assets": {
+      "photo": 1800,
+      "fonts": "loaded",
+      "bride": "Nguyễn Hải Yến"
+    },
+    "samples": [
+      {
+        "target": 30,
+        "t": 32,
+        "file": "CL52-360-reduced-30ms.jpg"
+      },
+      {
+        "target": 70,
+        "t": 66,
+        "file": "CL52-360-reduced-70ms.jpg"
+      },
+      {
+        "target": 110,
+        "t": 116,
+        "file": "CL52-360-reduced-110ms.jpg"
+      },
+      {
+        "target": 150,
+        "t": 149,
+        "file": "CL52-360-reduced-150ms.jpg"
+      },
+      {
+        "target": 190,
+        "t": 182,
+        "file": "CL52-360-reduced-190ms.jpg"
+      },
+      {
+        "target": 300,
+        "t": 299,
+        "file": "CL52-360-reduced-300ms.jpg"
+      }
+    ],
+    "heroMax": 0,
+    "opened": true,
+    "eventTimes": [
+      173
+    ],
+    "reopened": true
+  },
+  {
+    "n": 77,
+    "width": 360,
+    "reduced": true,
+    "assets": {
+      "photo": 1216,
+      "fonts": "loaded",
+      "bride": "Hải Anh"
+    },
+    "samples": [
+      {
+        "target": 30,
+        "t": 26,
+        "file": "CL77-360-reduced-30ms.jpg"
+      },
+      {
+        "target": 70,
+        "t": 76,
+        "file": "CL77-360-reduced-70ms.jpg"
+      },
+      {
+        "target": 110,
+        "t": 109,
+        "file": "CL77-360-reduced-110ms.jpg"
+      },
+      {
+        "target": 150,
+        "t": 143,
+        "file": "CL77-360-reduced-150ms.jpg"
+      },
+      {
+        "target": 190,
+        "t": 193,
+        "file": "CL77-360-reduced-190ms.jpg"
+      },
+      {
+        "target": 300,
+        "t": 193,
+        "file": "CL77-360-reduced-300ms.jpg"
+      }
+    ],
+    "heroMax": 0,
+    "opened": true,
+    "eventTimes": [
+      166
+    ],
+    "reopened": true
+  },
+  {
+    "n": 52,
+    "width": 390,
+    "reduced": false,
+    "assets": {
+      "photo": 1800,
+      "fonts": "loaded",
+      "bride": "Nguyễn Hải Yến"
+    },
+    "samples": [
+      {
+        "target": 60,
+        "t": 62,
+        "file": "CL52-390-normal-60ms.jpg"
+      },
+      {
+        "target": 180,
+        "t": 178,
+        "file": "CL52-390-normal-180ms.jpg"
+      },
+      {
+        "target": 350,
+        "t": 345,
+        "file": "CL52-390-normal-350ms.jpg"
+      },
+      {
+        "target": 560,
+        "t": 562,
+        "file": "CL52-390-normal-560ms.jpg"
+      },
+      {
+        "target": 800,
+        "t": 795,
+        "file": "CL52-390-normal-800ms.jpg"
+      },
+      {
+        "target": 980,
+        "t": 978,
+        "file": "CL52-390-normal-980ms.jpg"
+      },
+      {
+        "target": 1100,
+        "t": 1095,
+        "file": "CL52-390-normal-1100ms.jpg"
+      },
+      {
+        "target": 1200,
+        "t": 1195,
+        "file": "CL52-390-normal-1200ms.jpg"
+      },
+      {
+        "target": 1350,
+        "t": 1345,
+        "file": "CL52-390-normal-1350ms.jpg"
+      }
+    ],
+    "heroMax": 0,
+    "opened": true,
+    "eventTimes": [
+      1103
+    ],
+    "reopened": true
+  },
+  {
+    "n": 77,
+    "width": 390,
+    "reduced": false,
+    "assets": {
+      "photo": 1216,
+      "fonts": "loaded",
+      "bride": "Hải Anh"
+    },
+    "samples": [
+      {
+        "target": 60,
+        "t": 61,
+        "file": "CL77-390-normal-60ms.jpg"
+      },
+      {
+        "target": 180,
+        "t": 178,
+        "file": "CL77-390-normal-180ms.jpg"
+      },
+      {
+        "target": 350,
+        "t": 345,
+        "file": "CL77-390-normal-350ms.jpg"
+      },
+      {
+        "target": 560,
+        "t": 561,
+        "file": "CL77-390-normal-560ms.jpg"
+      },
+      {
+        "target": 800,
+        "t": 795,
+        "file": "CL77-390-normal-800ms.jpg"
+      },
+      {
+        "target": 980,
+        "t": 978,
+        "file": "CL77-390-normal-980ms.jpg"
+      },
+      {
+        "target": 1100,
+        "t": 1095,
+        "file": "CL77-390-normal-1100ms.jpg"
+      },
+      {
+        "target": 1200,
+        "t": 1128,
+        "file": "CL77-390-normal-1200ms.jpg"
+      },
+      {
+        "target": 1350,
+        "t": 1128,
+        "file": "CL77-390-normal-1350ms.jpg"
+      }
+    ],
+    "heroMax": 0,
+    "opened": true,
+    "eventTimes": [
+      1121
+    ],
+    "reopened": true
+  },
+  {
+    "n": 52,
+    "width": 390,
+    "reduced": true,
+    "assets": {
+      "photo": 1800,
+      "fonts": "loaded",
+      "bride": "Nguyễn Hải Yến"
+    },
+    "samples": [
+      {
+        "target": 30,
+        "t": 35,
+        "file": "CL52-390-reduced-30ms.jpg"
+      },
+      {
+        "target": 70,
+        "t": 68,
+        "file": "CL52-390-reduced-70ms.jpg"
+      },
+      {
+        "target": 110,
+        "t": 118,
+        "file": "CL52-390-reduced-110ms.jpg"
+      },
+      {
+        "target": 150,
+        "t": 151,
+        "file": "CL52-390-reduced-150ms.jpg"
+      },
+      {
+        "target": 190,
+        "t": 185,
+        "file": "CL52-390-reduced-190ms.jpg"
+      },
+      {
+        "target": 300,
+        "t": 301,
+        "file": "CL52-390-reduced-300ms.jpg"
+      }
+    ],
+    "heroMax": 0,
+    "opened": true,
+    "eventTimes": [
+      181
+    ],
+    "reopened": true
+  },
+  {
+    "n": 77,
+    "width": 390,
+    "reduced": true,
+    "assets": {
+      "photo": 1216,
+      "fonts": "loaded",
+      "bride": "Hải Anh"
+    },
+    "samples": [
+      {
+        "target": 30,
+        "t": 33,
+        "file": "CL77-390-reduced-30ms.jpg"
+      },
+      {
+        "target": 70,
+        "t": 66,
+        "file": "CL77-390-reduced-70ms.jpg"
+      },
+      {
+        "target": 110,
+        "t": 116,
+        "file": "CL77-390-reduced-110ms.jpg"
+      },
+      {
+        "target": 150,
+        "t": 150,
+        "file": "CL77-390-reduced-150ms.jpg"
+      },
+      {
+        "target": 190,
+        "t": 183,
+        "file": "CL77-390-reduced-190ms.jpg"
+      },
+      {
+        "target": 300,
+        "t": 183,
+        "file": "CL77-390-reduced-300ms.jpg"
+      }
+    ],
+    "heroMax": 0,
+    "opened": true,
+    "eventTimes": [
+      176
+    ],
+    "reopened": true
+  },
+  {
+    "n": 52,
+    "width": 1280,
+    "reduced": false,
+    "assets": {
+      "photo": 1800,
+      "fonts": "loaded",
+      "bride": "Nguyễn Hải Yến"
+    },
+    "samples": [
+      {
+        "target": 60,
+        "t": 55,
+        "file": "CL52-1280-normal-60ms.jpg"
+      },
+      {
+        "target": 180,
+        "t": 188,
+        "file": "CL52-1280-normal-180ms.jpg"
+      },
+      {
+        "target": 350,
+        "t": 355,
+        "file": "CL52-1280-normal-350ms.jpg"
+      },
+      {
+        "target": 560,
+        "t": 555,
+        "file": "CL52-1280-normal-560ms.jpg"
+      },
+      {
+        "target": 800,
+        "t": 805,
+        "file": "CL52-1280-normal-800ms.jpg"
+      },
+      {
+        "target": 980,
+        "t": 988,
+        "file": "CL52-1280-normal-980ms.jpg"
+      },
+      {
+        "target": 1100,
+        "t": 1105,
+        "file": "CL52-1280-normal-1100ms.jpg"
+      },
+      {
+        "target": 1200,
+        "t": 1205,
+        "file": "CL52-1280-normal-1200ms.jpg"
+      },
+      {
+        "target": 1350,
+        "t": 1355,
+        "file": "CL52-1280-normal-1350ms.jpg"
+      }
+    ],
+    "heroMax": 0,
+    "opened": true,
+    "eventTimes": [
+      1094
+    ],
+    "reopened": true
+  },
+  {
+    "n": 77,
+    "width": 1280,
+    "reduced": false,
+    "assets": {
+      "photo": 1216,
+      "fonts": "loaded",
+      "bride": "Hải Anh"
+    },
+    "samples": [
+      {
+        "target": 60,
+        "t": 61,
+        "file": "CL77-1280-normal-60ms.jpg"
+      },
+      {
+        "target": 180,
+        "t": 177,
+        "file": "CL77-1280-normal-180ms.jpg"
+      },
+      {
+        "target": 350,
+        "t": 344,
+        "file": "CL77-1280-normal-350ms.jpg"
+      },
+      {
+        "target": 560,
+        "t": 561,
+        "file": "CL77-1280-normal-560ms.jpg"
+      },
+      {
+        "target": 800,
+        "t": 794,
+        "file": "CL77-1280-normal-800ms.jpg"
+      },
+      {
+        "target": 980,
+        "t": 994,
+        "file": "CL77-1280-normal-980ms.jpg"
+      },
+      {
+        "target": 1100,
+        "t": 1111,
+        "file": "CL77-1280-normal-1100ms.jpg"
+      },
+      {
+        "target": 1200,
+        "t": 1127,
+        "file": "CL77-1280-normal-1200ms.jpg"
+      },
+      {
+        "target": 1350,
+        "t": 1127,
+        "file": "CL77-1280-normal-1350ms.jpg"
+      }
+    ],
+    "heroMax": 0,
+    "opened": true,
+    "eventTimes": [
+      1104
+    ],
+    "reopened": true
+  },
+  {
+    "n": 52,
+    "width": 1280,
+    "reduced": true,
+    "assets": {
+      "photo": 1800,
+      "fonts": "loaded",
+      "bride": "Nguyễn Hải Yến"
+    },
+    "samples": [
+      {
+        "target": 30,
+        "t": 33,
+        "file": "CL52-1280-reduced-30ms.jpg"
+      },
+      {
+        "target": 70,
+        "t": 66,
+        "file": "CL52-1280-reduced-70ms.jpg"
+      },
+      {
+        "target": 110,
+        "t": 116,
+        "file": "CL52-1280-reduced-110ms.jpg"
+      },
+      {
+        "target": 150,
+        "t": 149,
+        "file": "CL52-1280-reduced-150ms.jpg"
+      },
+      {
+        "target": 190,
+        "t": 183,
+        "file": "CL52-1280-reduced-190ms.jpg"
+      },
+      {
+        "target": 300,
+        "t": 299,
+        "file": "CL52-1280-reduced-300ms.jpg"
+      }
+    ],
+    "heroMax": 0,
+    "opened": true,
+    "eventTimes": [
+      172
+    ],
+    "reopened": true
+  },
+  {
+    "n": 77,
+    "width": 1280,
+    "reduced": true,
+    "assets": {
+      "photo": 1216,
+      "fonts": "loaded",
+      "bride": "Hải Anh"
+    },
+    "samples": [
+      {
+        "target": 30,
+        "t": 24,
+        "file": "CL77-1280-reduced-30ms.jpg"
+      },
+      {
+        "target": 70,
+        "t": 74,
+        "file": "CL77-1280-reduced-70ms.jpg"
+      },
+      {
+        "target": 110,
+        "t": 107,
+        "file": "CL77-1280-reduced-110ms.jpg"
+      },
+      {
+        "target": 150,
+        "t": 157,
+        "file": "CL77-1280-reduced-150ms.jpg"
+      },
+      {
+        "target": 190,
+        "t": 190,
+        "file": "CL77-1280-reduced-190ms.jpg"
+      },
+      {
+        "target": 300,
+        "t": 190,
+        "file": "CL77-1280-reduced-300ms.jpg"
+      }
+    ],
+    "heroMax": 0,
+    "opened": true,
+    "eventTimes": [
+      179
+    ],
+    "reopened": true
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "overflow": false,
+      "unnamed": [],
+      "small": [],
+      "h1": 1,
+      "inputLabel": true,
+      "gallery": 2
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "unnamed": [],
+      "small": [],
+      "h1": 1,
+      "inputLabel": true,
+      "gallery": 2
+    },
+    {
+      "width": 320,
+      "overflow": false,
+      "unnamed": [],
+      "small": [],
+      "h1": 1,
+      "inputLabel": true,
+      "gallery": 2
+    }
+  ],
+  "focus": {
+    "outline": "rgb(255, 246, 239)",
+    "width": "2px",
+    "style": "solid",
+    "background": "rgb(44, 16, 25)"
+  },
+  "reduced": {
+    "transitionDuration": "0.12s",
+    "property": "background-color, color, border-color"
+  }
+}

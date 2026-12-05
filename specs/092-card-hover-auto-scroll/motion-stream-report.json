@@ -1,0 +1,659 @@
+{
+  "sequences": [
+    {
+      "name": "normal",
+      "reduced": false,
+      "leaving": false,
+      "directory": "motion-stream\\normal",
+      "region": {
+        "x": 69,
+        "y": 332,
+        "width": 455,
+        "height": 335
+      },
+      "actions": [
+        {
+          "type": "hover",
+          "at": 1796354397452
+        }
+      ],
+      "events": [
+        {
+          "type": "phase",
+          "at": 1796354397461,
+          "phase": "active"
+        },
+        {
+          "type": "pointerenter",
+          "at": 1796354397461,
+          "target": "lovea-showcase-visual"
+        }
+      ],
+      "hold": {
+        "phase": "active",
+        "transform": "scale(0.384) translate3d(0px, -157.98px, 0px)"
+      },
+      "frames": [
+        {
+          "file": "000.jpg",
+          "at": 1796354397284.617,
+          "crop": "000-crop.png",
+          "relativeMs": -167.4
+        },
+        {
+          "file": "001.jpg",
+          "at": 1796354397471.939,
+          "crop": "001-crop.png",
+          "relativeMs": 19.9
+        },
+        {
+          "file": "002.jpg",
+          "at": 1796354397488.605,
+          "crop": "002-crop.png",
+          "relativeMs": 36.6
+        },
+        {
+          "file": "003.jpg",
+          "at": 1796354397505.271,
+          "crop": "003-crop.png",
+          "relativeMs": 53.3
+        },
+        {
+          "file": "004.jpg",
+          "at": 1796354397521.937,
+          "crop": "004-crop.png",
+          "relativeMs": 69.9
+        },
+        {
+          "file": "005.jpg",
+          "at": 1796354397538.603,
+          "crop": "005-crop.png",
+          "relativeMs": 86.6
+        },
+        {
+          "file": "006.jpg",
+          "at": 1796354397555.269,
+          "crop": "006-crop.png",
+          "relativeMs": 103.3
+        },
+        {
+          "file": "007.jpg",
+          "at": 1796354397571.935,
+          "crop": "007-crop.png",
+          "relativeMs": 119.9
+        },
+        {
+          "file": "008.jpg",
+          "at": 1796354397588.601,
+          "crop": "008-crop.png",
+          "relativeMs": 136.6
+        },
+        {
+          "file": "009.jpg",
+          "at": 1796354397605.267,
+          "crop": "009-crop.png",
+          "relativeMs": 153.3
+        },
+        {
+          "file": "010.jpg",
+          "at": 1796354397621.933,
+          "crop": "010-crop.png",
+          "relativeMs": 169.9
+        },
+        {
+          "file": "011.jpg",
+          "at": 1796354397638.5989,
+          "crop": "011-crop.png",
+          "relativeMs": 186.6
+        },
+        {
+          "file": "012.jpg",
+          "at": 1796354397655.2651,
+          "crop": "012-crop.png",
+          "relativeMs": 203.3
+        },
+        {
+          "file": "013.jpg",
+          "at": 1796354397671.931,
+          "crop": "013-crop.png",
+          "relativeMs": 219.9
+        },
+        {
+          "file": "014.jpg",
+          "at": 1796354397688.597,
+          "crop": "014-crop.png",
+          "relativeMs": 236.6
+        },
+        {
+          "file": "015.jpg",
+          "at": 1796354397705.263,
+          "crop": "015-crop.png",
+          "relativeMs": 253.3
+        },
+        {
+          "file": "016.jpg",
+          "at": 1796354397721.929,
+          "crop": "016-crop.png",
+          "relativeMs": 269.9
+        },
+        {
+          "file": "017.jpg",
+          "at": 1796354397738.595,
+          "crop": "017-crop.png",
+          "relativeMs": 286.6
+        },
+        {
+          "file": "018.jpg",
+          "at": 1796354397755.261,
+          "crop": "018-crop.png",
+          "relativeMs": 303.3
+        },
+        {
+          "file": "019.jpg",
+          "at": 1796354397771.927,
+          "crop": "019-crop.png",
+          "relativeMs": 319.9
+        },
+        {
+          "file": "020.jpg",
+          "at": 1796354397788.593,
+          "crop": "020-crop.png",
+          "relativeMs": 336.6
+        },
+        {
+          "file": "021.jpg",
+          "at": 1796354397805.259,
+          "crop": "021-crop.png",
+          "relativeMs": 353.3
+        },
+        {
+          "file": "022.jpg",
+          "at": 1796354397821.9248,
+          "crop": "022-crop.png",
+          "relativeMs": 369.9
+        },
+        {
+          "file": "023.jpg",
+          "at": 1796354397838.591,
+          "crop": "023-crop.png",
+          "relativeMs": 386.6
+        },
+        {
+          "file": "024.jpg",
+          "at": 1796354397855.257,
+          "crop": "024-crop.png",
+          "relativeMs": 403.3
+        },
+        {
+          "file": "025.jpg",
+          "at": 1796354397871.9229,
+          "crop": "025-crop.png",
+          "relativeMs": 419.9
+        },
+        {
+          "file": "026.jpg",
+          "at": 1796354397888.5889,
+          "crop": "026-crop.png",
+          "relativeMs": 436.6
+        },
+        {
+          "file": "027.jpg",
+          "at": 1796354397905.2551,
+          "crop": "027-crop.png",
+          "relativeMs": 453.3
+        },
+        {
+          "file": "028.jpg",
+          "at": 1796354397921.921,
+          "crop": "028-crop.png",
+          "relativeMs": 469.9
+        },
+        {
+          "file": "029.jpg",
+          "at": 1796354397938.587,
+          "crop": "029-crop.png",
+          "relativeMs": 486.6
+        },
+        {
+          "file": "030.jpg",
+          "at": 1796354397955.253,
+          "crop": "030-crop.png",
+          "relativeMs": 503.3
+        },
+        {
+          "file": "031.jpg",
+          "at": 1796354397971.919,
+          "crop": "031-crop.png",
+          "relativeMs": 519.9
+        },
+        {
+          "file": "032.jpg",
+          "at": 1796354397988.585,
+          "crop": "032-crop.png",
+          "relativeMs": 536.6
+        },
+        {
+          "file": "033.jpg",
+          "at": 1796354398005.251,
+          "crop": "033-crop.png",
+          "relativeMs": 553.3
+        },
+        {
+          "file": "034.jpg",
+          "at": 1796354398021.917,
+          "crop": "034-crop.png",
+          "relativeMs": 569.9
+        },
+        {
+          "file": "035.jpg",
+          "at": 1796354398038.583,
+          "crop": "035-crop.png",
+          "relativeMs": 586.6
+        },
+        {
+          "file": "036.jpg",
+          "at": 1796354398055.249,
+          "crop": "036-crop.png",
+          "relativeMs": 603.2
+        },
+        {
+          "file": "037.jpg",
+          "at": 1796354398071.9148,
+          "crop": "037-crop.png",
+          "relativeMs": 619.9
+        },
+        {
+          "file": "038.jpg",
+          "at": 1796354398088.581,
+          "crop": "038-crop.png",
+          "relativeMs": 636.6
+        },
+        {
+          "file": "039.jpg",
+          "at": 1796354398105.247,
+          "crop": "039-crop.png",
+          "relativeMs": 653.2
+        },
+        {
+          "file": "040.jpg",
+          "at": 1796354398121.9128,
+          "crop": "040-crop.png",
+          "relativeMs": 669.9
+        },
+        {
+          "file": "041.jpg",
+          "at": 1796354398138.5789,
+          "crop": "041-crop.png",
+          "relativeMs": 686.6
+        },
+        {
+          "file": "042.jpg",
+          "at": 1796354398155.245,
+          "crop": "042-crop.png",
+          "relativeMs": 703.2
+        },
+        {
+          "file": "043.jpg",
+          "at": 1796354398171.911,
+          "crop": "043-crop.png",
+          "relativeMs": 719.9
+        },
+        {
+          "file": "044.jpg",
+          "at": 1796354398188.577,
+          "crop": "044-crop.png",
+          "relativeMs": 736.6
+        },
+        {
+          "file": "045.jpg",
+          "at": 1796354398205.2432,
+          "crop": "045-crop.png",
+          "relativeMs": 753.2
+        },
+        {
+          "file": "046.jpg",
+          "at": 1796354398221.909,
+          "crop": "046-crop.png",
+          "relativeMs": 769.9
+        },
+        {
+          "file": "047.jpg",
+          "at": 1796354398238.575,
+          "crop": "047-crop.png",
+          "relativeMs": 786.6
+        },
+        {
+          "file": "048.jpg",
+          "at": 1796354398255.241,
+          "crop": "048-crop.png",
+          "relativeMs": 803.2
+        },
+        {
+          "file": "049.jpg",
+          "at": 1796354398271.907,
+          "crop": "049-crop.png",
+          "relativeMs": 819.9
+        },
+        {
+          "file": "050.jpg",
+          "at": 1796354398288.573,
+          "crop": "050-crop.png",
+          "relativeMs": 836.6
+        },
+        {
+          "file": "051.jpg",
+          "at": 1796354398305.239,
+          "crop": "051-crop.png",
+          "relativeMs": 853.2
+        },
+        {
+          "file": "052.jpg",
+          "at": 1796354398321.9048,
+          "crop": "052-crop.png",
+          "relativeMs": 869.9
+        },
+        {
+          "file": "053.jpg",
+          "at": 1796354398338.571,
+          "crop": "053-crop.png",
+          "relativeMs": 886.6
+        },
+        {
+          "file": "054.jpg",
+          "at": 1796354398355.237,
+          "crop": "054-crop.png",
+          "relativeMs": 903.2
+        },
+        {
+          "file": "055.jpg",
+          "at": 1796354398371.9028,
+          "crop": "055-crop.png",
+          "relativeMs": 919.9
+        },
+        {
+          "file": "056.jpg",
+          "at": 1796354398388.569,
+          "crop": "056-crop.png",
+          "relativeMs": 936.6
+        },
+        {
+          "file": "057.jpg",
+          "at": 1796354398405.235,
+          "crop": "057-crop.png",
+          "relativeMs": 953.2
+        }
+      ]
+    },
+    {
+      "name": "reduced",
+      "reduced": true,
+      "leaving": false,
+      "directory": "motion-stream\\reduced",
+      "region": {
+        "x": 69,
+        "y": 332,
+        "width": 455,
+        "height": 335
+      },
+      "actions": [
+        {
+          "type": "hover",
+          "at": 1796354399703
+        },
+        {
+          "type": "manual-step-pointer",
+          "at": 1796354400724
+        },
+        {
+          "type": "manual-step-down",
+          "at": 1796354400726
+        },
+        {
+          "type": "manual-step-up",
+          "at": 1796354400729
+        }
+      ],
+      "events": [
+        {
+          "type": "phase",
+          "at": 1796354399709,
+          "phase": "active"
+        },
+        {
+          "type": "pointerenter",
+          "at": 1796354399710,
+          "target": "lovea-showcase-visual"
+        },
+        {
+          "type": "focusin",
+          "at": 1796354400728,
+          "target": "card-preview-manual-step"
+        }
+      ],
+      "hold": {
+        "phase": "active",
+        "transform": "scale(0.384) translate3d(0px, 0px, 0px)"
+      },
+      "frames": [
+        {
+          "file": "000.jpg",
+          "at": 1796354399534.121,
+          "crop": "000-crop.png",
+          "relativeMs": -168.9
+        },
+        {
+          "file": "001.jpg",
+          "at": 1796354399721.8489,
+          "crop": "001-crop.png",
+          "relativeMs": 18.8
+        },
+        {
+          "file": "002.jpg",
+          "at": 1796354399755.1812,
+          "crop": "002-crop.png",
+          "relativeMs": 52.2
+        },
+        {
+          "file": "003.jpg",
+          "at": 1796354400671.811,
+          "crop": "003-crop.png",
+          "relativeMs": 968.8
+        },
+        {
+          "file": "hold.jpg",
+          "at": 1796354400723,
+          "crop": "hold-crop.png",
+          "relativeMs": 1020
+        },
+        {
+          "file": "005.jpg",
+          "at": 1796354400755.141,
+          "crop": "005-crop.png",
+          "relativeMs": 1052.1
+        }
+      ]
+    },
+    {
+      "name": "return",
+      "reduced": false,
+      "leaving": true,
+      "directory": "motion-stream\\return",
+      "region": {
+        "x": 69,
+        "y": 332,
+        "width": 455,
+        "height": 335
+      },
+      "actions": [
+        {
+          "type": "leave",
+          "at": 1796354402618
+        }
+      ],
+      "events": [
+        {
+          "type": "phase",
+          "at": 1796354402641,
+          "phase": "returning"
+        },
+        {
+          "type": "pointerleave",
+          "at": 1796354402641,
+          "target": "lovea-showcase-visual"
+        },
+        {
+          "type": "phase",
+          "at": 1796354402824,
+          "phase": "idle"
+        }
+      ],
+      "hold": {
+        "phase": "idle"
+      },
+      "frames": [
+        {
+          "file": "000.jpg",
+          "at": 1796354402471.739,
+          "crop": "000-crop.png",
+          "relativeMs": -146.3
+        },
+        {
+          "file": "001.jpg",
+          "at": 1796354402488.405,
+          "crop": "001-crop.png",
+          "relativeMs": -129.6
+        },
+        {
+          "file": "002.jpg",
+          "at": 1796354402505.071,
+          "crop": "002-crop.png",
+          "relativeMs": -112.9
+        },
+        {
+          "file": "003.jpg",
+          "at": 1796354402521.737,
+          "crop": "003-crop.png",
+          "relativeMs": -96.3
+        },
+        {
+          "file": "004.jpg",
+          "at": 1796354402538.403,
+          "crop": "004-crop.png",
+          "relativeMs": -79.6
+        },
+        {
+          "file": "005.jpg",
+          "at": 1796354402555.0688,
+          "crop": "005-crop.png",
+          "relativeMs": -62.9
+        },
+        {
+          "file": "006.jpg",
+          "at": 1796354402571.7349,
+          "crop": "006-crop.png",
+          "relativeMs": -46.3
+        },
+        {
+          "file": "007.jpg",
+          "at": 1796354402588.4011,
+          "crop": "007-crop.png",
+          "relativeMs": -29.6
+        },
+        {
+          "file": "008.jpg",
+          "at": 1796354402605.067,
+          "crop": "008-crop.png",
+          "relativeMs": -12.9
+        },
+        {
+          "file": "009.jpg",
+          "at": 1796354402621.733,
+          "crop": "009-crop.png",
+          "relativeMs": 3.7
+        },
+        {
+          "file": "010.jpg",
+          "at": 1796354402638.399,
+          "crop": "010-crop.png",
+          "relativeMs": 20.4
+        },
+        {
+          "file": "011.jpg",
+          "at": 1796354402655.065,
+          "crop": "011-crop.png",
+          "relativeMs": 37.1
+        },
+        {
+          "file": "012.jpg",
+          "at": 1796354402671.731,
+          "crop": "012-crop.png",
+          "relativeMs": 53.7
+        },
+        {
+          "file": "013.jpg",
+          "at": 1796354402688.397,
+          "crop": "013-crop.png",
+          "relativeMs": 70.4
+        },
+        {
+          "file": "014.jpg",
+          "at": 1796354402705.063,
+          "crop": "014-crop.png",
+          "relativeMs": 87.1
+        },
+        {
+          "file": "015.jpg",
+          "at": 1796354402721.729,
+          "crop": "015-crop.png",
+          "relativeMs": 103.7
+        },
+        {
+          "file": "016.jpg",
+          "at": 1796354402738.395,
+          "crop": "016-crop.png",
+          "relativeMs": 120.4
+        },
+        {
+          "file": "017.jpg",
+          "at": 1796354402755.0608,
+          "crop": "017-crop.png",
+          "relativeMs": 137.1
+        },
+        {
+          "file": "018.jpg",
+          "at": 1796354402771.727,
+          "crop": "018-crop.png",
+          "relativeMs": 153.7
+        },
+        {
+          "file": "019.jpg",
+          "at": 1796354402788.393,
+          "crop": "019-crop.png",
+          "relativeMs": 170.4
+        },
+        {
+          "file": "020.jpg",
+          "at": 1796354402805.0588,
+          "crop": "020-crop.png",
+          "relativeMs": 187.1
+        },
+        {
+          "file": "021.jpg",
+          "at": 1796354402821.7249,
+          "crop": "021-crop.png",
+          "relativeMs": 203.7
+        },
+        {
+          "file": "022.jpg",
+          "at": 1796354402855.057,
+          "crop": "022-crop.png",
+          "relativeMs": 237.1
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Composited screencast frames, not a hardware FPS certification."
+  ],
+  "status": "passed"
+}

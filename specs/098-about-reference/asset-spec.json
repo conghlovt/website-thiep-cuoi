@@ -1,0 +1,93 @@
+{
+  "viewport": {
+    "width": 1024,
+    "height": 1536
+  },
+  "reference": "User supplied inline About comp and explicit coordinates in brief.vi.md; no local raster available, no numeric comp-diff claimed",
+  "regions": [
+    {
+      "id": "hero-scene",
+      "type": "image",
+      "box": {
+        "x": 490,
+        "y": 60,
+        "width": 534,
+        "height": 330
+      },
+      "asset": "THIEP_CUOI_ONL/frontend/public/media/lovea/about-reference/hero-scene.webp",
+      "minimumSourceScale": 1.5
+    },
+    {
+      "id": "story-envelope",
+      "type": "image",
+      "box": {
+        "x": 60,
+        "y": 401,
+        "width": 293,
+        "height": 171
+      },
+      "asset": "THIEP_CUOI_ONL/frontend/public/media/lovea/about-reference/story-envelope.webp",
+      "minimumSourceScale": 1.5
+    },
+    {
+      "id": "audience-couple",
+      "type": "image",
+      "box": {
+        "x": 55,
+        "y": 812,
+        "width": 213,
+        "height": 107
+      },
+      "asset": "THIEP_CUOI_ONL/frontend/public/media/lovea/about-reference/audience-couple.webp",
+      "minimumSourceScale": 1.5
+    },
+    {
+      "id": "audience-studio",
+      "type": "image",
+      "box": {
+        "x": 289,
+        "y": 812,
+        "width": 213,
+        "height": 107
+      },
+      "asset": "THIEP_CUOI_ONL/frontend/public/media/lovea/about-reference/audience-studio.webp",
+      "minimumSourceScale": 1.5
+    },
+    {
+      "id": "audience-planner",
+      "type": "image",
+      "box": {
+        "x": 522,
+        "y": 812,
+        "width": 213,
+        "height": 107
+      },
+      "asset": "THIEP_CUOI_ONL/frontend/public/media/lovea/about-reference/audience-planner.webp",
+      "minimumSourceScale": 1.5
+    },
+    {
+      "id": "audience-creator",
+      "type": "image",
+      "box": {
+        "x": 756,
+        "y": 812,
+        "width": 213,
+        "height": 107
+      },
+      "asset": "THIEP_CUOI_ONL/frontend/public/media/lovea/about-reference/audience-creator.webp",
+      "minimumSourceScale": 1.5
+    },
+    {
+      "id": "editor-scene",
+      "type": "image",
+      "box": {
+        "x": 405,
+        "y": 1045,
+        "width": 619,
+        "height": 220
+      },
+      "asset": "THIEP_CUOI_ONL/frontend/public/media/lovea/about-reference/editor-scene.webp",
+      "minimumSourceScale": 1.5
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "paint": {
+    "coverDisplay": "none",
+    "secondFades": 0
+  },
+  "inner": [
+    {
+      "tag": "DIV",
+      "id": "",
+      "cls": "",
+      "node": "TdEjSiHpsi",
+      "op": "0",
+      "filter": "none",
+      "bdf": "none",
+      "bg": "rgba(0, 0, 0, 0)",
+      "pos": "static",
+      "z": "auto",
+      "r": [
+        355.828125,
+        533.75
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "cls": "",
+      "node": "Q6FGWWhlf6",
+      "op": "0",
+      "filter": "none",
+      "bdf": "none",
+      "bg": "rgba(0, 0, 0, 0)",
+      "pos": "static",
+      "z": "auto",
+      "r": [
+        331.375,
+        497.0625
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "cls": "",
+      "node": "BjI-puHojn",
+      "op": "0",
+      "filter": "none",
+      "bdf": "none",
+      "bg": "rgba(0, 0, 0, 0)",
+      "pos": "static",
+      "z": "auto",
+      "r": [
+        331.375,
+        497.0625
+      ]
+    }
+  ],
+  "outer": []
+}

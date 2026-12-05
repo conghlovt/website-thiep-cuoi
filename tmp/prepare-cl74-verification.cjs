@@ -1,0 +1,1 @@
+﻿const fs=require('fs');let s=fs.readFileSync('specs/068-twelve-source-matched-covers/verify.cjs','utf8').replaceAll('068-twelve-source-matched-covers','069-cl74-watermark').replace('for(const [slug,p] of entries)','for(const [slug,p] of entries.filter(([,p])=>p.code===\'CL74\'))');fs.writeFileSync('specs/069-cl74-watermark/verify.cjs',s);

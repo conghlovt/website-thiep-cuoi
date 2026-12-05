@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-import { createServer } from '../../THIEP_CUOI_ONL/frontend/node_modules/vite/dist/node/index.js';
-const root=path.resolve('THIEP_CUOI_ONL/frontend');
+import { createServer } from '../../THIEP_CUOI_ONL/fe/web/node_modules/vite/dist/node/index.js';
+const root=path.resolve('THIEP_CUOI_ONL/fe/web');
 const server=await createServer({root,configFile:false,server:{middlewareMode:true},logLevel:'error'});
 try{
  const {prepareCineLovePreviewHtml}=await server.ssrLoadModule('/src/features/invitation/legacyTemplatePreparation.ts');

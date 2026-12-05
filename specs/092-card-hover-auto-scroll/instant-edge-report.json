@@ -1,0 +1,16 @@
+{
+  "checks": [
+    "Rapid switching keeps a single preview",
+    "Hidden tab releases moving preview",
+    "Offscreen owner is released",
+    "Filtering removes preview",
+    "Image404 retains poster and usable information action",
+    "Details remain accessible after failure",
+    "Cold throttled image request retries and displays preview",
+    "Changing reduced motion immediately stops travel",
+    "No application exceptions in edge cases"
+  ],
+  "coldNetworkReadyMs": 606,
+  "status": "passed",
+  "exceptions": []
+}

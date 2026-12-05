@@ -1,6 +1,6 @@
 ﻿import json,pathlib,base64,io,xml.etree.ElementTree as ET
 from PIL import Image,ImageDraw,ImageOps
-root=pathlib.Path('THIEP_CUOI_ONL/frontend');d={}
+root=pathlib.Path('THIEP_CUOI_ONL/fe/web');d={}
 for name in ['weddingCoverV5Profiles','portraitEntryProfiles','editorialEntryProfiles','atelierEntryProfiles','signatureEntryProfiles','heirloomEntryProfiles']:d.update(json.loads((root/'src/features/invitation'/f'{name}.json').read_text(encoding='utf-8-sig')))
 items=[]
 for slug,p in sorted(d.items(),key=lambda x:int(''.join(filter(str.isdigit,x[1]['code'])))):

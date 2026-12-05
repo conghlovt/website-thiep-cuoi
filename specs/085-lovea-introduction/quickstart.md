@@ -1,13 +1,13 @@
-# Cách kiểm tra tài liệu và nghiệm thu về sau
+# Cách kiểm tra trang giới thiệu Lovea
 
-## Hiện tại — chỉ tài liệu
+## Hiện tại — UI cục bộ
 
 1. Đọc `spec.md` → `research.md` → `media-plan.md` → `../../THIEP_CUOI_ONL/frontend/DESIGN.md`.
-2. Xem ảnh trong `evidence/`, `current-render.json`: hiện trạng CineLove, không phải UI Lovea đã triển khai.
+2. Bản mới ở implementation/ và báo cáo verification.md. Xem ảnh trong `evidence/`, `current-render.json`: hiện trạng CineLove, không phải UI Lovea đã triển khai.
 3. Mở ảnh/demo theo media-plan, phân biệt available và tệp tương lai; chưa có video Lovea mới trong đợt này.
 4. Từ workspace root chạy `python specs/085-lovea-introduction/verify-docs.py` để kiểm tra đặc tả, token, nguồn tài nguyên và tệp liên quan.
 
-## Lần triển khai sau
+## Chạy và kiểm tra UI
 
 Từ `THIEP_CUOI_ONL/frontend`, chạy `npm run dev`, `npm run build`, `npm run lint`. Kiểm tra port thực; 127.0.0.1 chỉ mở trên máy chạy dự án, không phải hosting.
 

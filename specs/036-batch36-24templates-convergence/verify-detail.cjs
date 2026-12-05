@@ -3,7 +3,7 @@ const fs=require('fs'),path=require('path'),assert=require('assert/strict');
 const {spawn,execFileSync}=require('child_process');
 const {CDPClient}=require('./cdp-client.cjs');
 const inventory=require(process.env.QA_INVENTORY?path.resolve(process.env.QA_INVENTORY):'./source-inventory.json');
-const workspace=path.resolve(__dirname,'../..'),frontend=path.join(workspace,'THIEP_CUOI_ONL/frontend');
+const workspace=path.resolve(__dirname,'../..'),frontend=path.join(workspace,'THIEP_CUOI_ONL/fe/web');
 const out=path.join(workspace,'.tmp-batch36/detail');
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const base='http://127.0.0.1:5217',endpoint='http://127.0.0.1:9368';

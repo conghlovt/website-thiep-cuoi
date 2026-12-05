@@ -1,6 +1,6 @@
 import json,pathlib,shutil,html,hashlib
 from PIL import Image,ImageDraw,ImageFont
-b=pathlib.Path('specs/084-watermark-repair');old=pathlib.Path('specs/083-full-watermark-audit');pub=pathlib.Path('THIEP_CUOI_ONL/frontend/public');out=pub/'reports/watermark-repair';out.mkdir(parents=True,exist_ok=True)
+b=pathlib.Path('specs/084-watermark-repair');old=pathlib.Path('specs/083-full-watermark-audit');pub=pathlib.Path('THIEP_CUOI_ONL/fe/web/public');out=pub/'reports/watermark-repair';out.mkdir(parents=True,exist_ok=True)
 for name in ['before','after','renders']:(out/name).mkdir(exist_ok=True)
 load=lambda p:json.loads(p.read_text(encoding='utf8'))
 findings=load(old/'findings.json');installed=load(b/'installed.json');renders=load(b/'asset-renders.json');qa=load(b/'browser-checks.json');inventory=load(b/'inventory.json');previous={r['slug']:r for r in load(old/'inventory.json')};replacements=load(b/'replacements.json');ocr={r['digest']:r for r in map(json.loads,(b/'ocr-after.jsonl').read_text(encoding='utf8').splitlines())};after=load(b/'after-assets.json')
@@ -41,7 +41,7 @@ Build và lint đạt; lint còn cảnh báo sẵn có ngoài các file sửa. K
 
 Giới hạn: 3 ảnh nguồn CL13/CL17 trả 404 từ lượt rà trước, chưa có dữ liệu để đối chiếu. Chưa quét mọi frame video/GIF, mọi thiệp khách hàng đã lưu hoặc bản đang triển khai trên hosting. OCR có thể bỏ sót logo thuần hình/chữ quá mờ; không tuyên bố mọi file lưu trữ cũ đều sạch. Báo cáo trước/sau cố ý giữ ảnh có watermark làm chứng cứ.
 
-Ảnh AI được tạo bằng built-in image_gen; chỉ ghép vào vùng chữ trên nền ảnh gốc, các phần ngoài vùng vá được giữ nguyên. Prompt và đường dẫn nằm trong generated.json, generated-extra.json, generated-skirt.json; vùng vá và phương pháp nằm trong patches.json. Tài nguyên sản phẩm: frontend/public/images/covers/cleaned/batch084/. Ảnh trung gian không được dùng đã chuyển sang support-assets trong hồ sơ này.
+Ảnh AI được tạo bằng built-in image_gen; chỉ ghép vào vùng chữ trên nền ảnh gốc, các phần ngoài vùng vá được giữ nguyên. Prompt và đường dẫn nằm trong generated.json, generated-extra.json, generated-skirt.json; vùng vá và phương pháp nằm trong patches.json. Tài nguyên sản phẩm: fe/web/public/images/covers/cleaned/batch084/. Ảnh trung gian không được dùng đã chuyển sang support-assets trong hồ sơ này.
 
 Preview và báo cáo tại 127.0.0.1:5173 chỉ mở được trên máy chạy dự án khi Vite hoạt động.
 '''

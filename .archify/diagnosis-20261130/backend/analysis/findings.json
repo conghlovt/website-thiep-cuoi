@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "repository": {
+    "revision": null,
+    "baseRevision": "5db3adde3ac7259cc5da67177266c5f4be85b80d",
+    "sourceKind": "working-tree",
+    "root": "THIEP_CUOI_ONL/backend",
+    "url": "https://github.com/conghlovt/website-thiep-cuoi.git",
+    "language": "java",
+    "adapter": "java-parser@3.0.1",
+    "adapterRevision": 14,
+    "snapshotId": "0dcd5ba31d08394a1b04586767884ec310d04c257da73b54793c338e9ee349c1"
+  },
+  "rules": [
+    "coupling/import-cycle",
+    "coupling/cycle",
+    "coupling/hub",
+    "coupling/concentration",
+    "complexity/function"
+  ],
+  "summary": {
+    "errors": 0,
+    "warnings": 1,
+    "info": 2,
+    "suppressed": 0
+  },
+  "analysis": {
+    "analyzer": {
+      "name": "@archify/code-analysis",
+      "version": "0.1.0-dev.1"
+    },
+    "language": "java",
+    "adapter": "java-parser@3.0.1",
+    "adapterRevision": 14,
+    "configDigest": "6352ac7c60ad60d648d6bc7c05bf1960a6db7ad20370d972b422f9e8c9d446a2",
+    "ruleVersions": {
+      "complexity/function": 1,
+      "coupling/concentration": 1,
+      "coupling/cycle": 2,
+      "coupling/hub": 1,
+      "coupling/import-cycle": 3
+    },
+    "coverage": {
+      "files": 57,
+      "excludedRoles": [
+        "generated",
+        "test"
+      ],
+      "parseErrors": []
+    }
+  },
+  "diagnostics": [
+    {
+      "id": "COMP-b1eb6bd28ea9",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "WeddingInvitationService.saveDraft(UUID,UUID,SaveInvitationRequest) in src/main/java/vn/thiepcuoi/invitation/service/WeddingInvitationService.java has cyclomatic complexity 40 (69 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "src/main/java/vn/thiepcuoi/invitation/service/WeddingInvitationService.java",
+        "function": "WeddingInvitationService.saveDraft(UUID,UUID,SaveInvitationRequest)",
+        "line": 129,
+        "endLine": 197
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 40,
+        "nesting": 2,
+        "deepestLine": 135,
+        "length": 69
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/main/java/vn/thiepcuoi/invitation/service/WeddingInvitationService.java"
+        ],
+        "lines": [
+          129,
+          197
+        ],
+        "sha256": "1f8d1c8ccaa9228d019b09cc7b3ce9cf4f6b06169f2a825f42e49aab89dc1c3e"
+      }
+    },
+    {
+      "id": "COUP-52156659c2cc",
+      "code": "coupling/concentration",
+      "dimension": "coupling",
+      "severity": "info",
+      "confidence": 1,
+      "message": "src/main/java/vn/thiepcuoi/common: 7 of the other 9 modules depend on it directly or through other modules (78%). It depends on no other module, the usual shape of a shared kernel: keep it small and stable.",
+      "subject": {
+        "module": "src-main-java-vn-thiepcuoi-common"
+      },
+      "evidence": {
+        "reasons": [
+          "reach"
+        ],
+        "reach": {
+          "dependents": 7,
+          "direct": 7,
+          "dependencies": 0,
+          "modules": 9,
+          "share": 0.78,
+          "sample": [
+            "src-main-java-vn-thiepcuoi-auth",
+            "src-main-java-vn-thiepcuoi-guest",
+            "src-main-java-vn-thiepcuoi-invitation",
+            "src-main-java-vn-thiepcuoi-media",
+            "src-main-java-vn-thiepcuoi-order",
+            "src-main-java-vn-thiepcuoi-rsvp",
+            "src-main-java-vn-thiepcuoi-template"
+          ]
+        },
+        "threshold": {
+          "reachShare": 0.5,
+          "sizeShare": 0.4,
+          "minModules": 6
+        }
+      },
+      "supportedFixes": [
+        "keep what dependents use small and stable: every change to it has to be checked against all of them",
+        "check whether most dependents need everything in it; a part only one or two modules use can live next to them",
+        "if this concentration is intended (a shared kernel, one cohesive responsibility), accept the finding with that reason"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/main/java/vn/thiepcuoi/common/config/SecurityConfig.java",
+          "src/main/java/vn/thiepcuoi/common/config/WebConfig.java",
+          "src/main/java/vn/thiepcuoi/common/exception/BusinessException.java",
+          "src/main/java/vn/thiepcuoi/common/exception/BusinessValidationException.java",
+          "src/main/java/vn/thiepcuoi/common/exception/GlobalExceptionHandler.java",
+          "src/main/java/vn/thiepcuoi/common/exception/ResourceNotFoundException.java",
+          "src/main/java/vn/thiepcuoi/common/response/ApiResponse.java",
+          "src/main/java/vn/thiepcuoi/common/response/PagedResponse.java",
+          "src/main/java/vn/thiepcuoi/common/security/JwtAuthenticationFilter.java",
+          "src/main/java/vn/thiepcuoi/common/security/JwtService.java"
+        ],
+        "sha256": "56af45b752898566a650ae74c727958ae3dfd19eaf9f2d3daa102f97f7f21b3b"
+      }
+    },
+    {
+      "id": "COUP-a90f419061c3",
+      "code": "coupling/concentration",
+      "dimension": "coupling",
+      "severity": "info",
+      "confidence": 1,
+      "message": "src/main/java/vn/thiepcuoi/user: 6 of the other 9 modules depend on it directly or through other modules (67%). It depends on no other module, the usual shape of a shared kernel: keep it small and stable.",
+      "subject": {
+        "module": "src-main-java-vn-thiepcuoi-user"
+      },
+      "evidence": {
+        "reasons": [
+          "reach"
+        ],
+        "reach": {
+          "dependents": 6,
+          "direct": 2,
+          "dependencies": 0,
+          "modules": 9,
+          "share": 0.67,
+          "sample": [
+            "src-main-java-vn-thiepcuoi-auth",
+            "src-main-java-vn-thiepcuoi-guest",
+            "src-main-java-vn-thiepcuoi-invitation",
+            "src-main-java-vn-thiepcuoi-order",
+            "src-main-java-vn-thiepcuoi-rsvp",
+            "src-main-java-vn-thiepcuoi-template"
+          ]
+        },
+        "threshold": {
+          "reachShare": 0.5,
+          "sizeShare": 0.4,
+          "minModules": 6
+        }
+      },
+      "supportedFixes": [
+        "keep what dependents use small and stable: every change to it has to be checked against all of them",
+        "check whether most dependents need everything in it; a part only one or two modules use can live next to them",
+        "if this concentration is intended (a shared kernel, one cohesive responsibility), accept the finding with that reason"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "src/main/java/vn/thiepcuoi/user/dto/UserResponse.java",
+          "src/main/java/vn/thiepcuoi/user/entity/UserEntity.java",
+          "src/main/java/vn/thiepcuoi/user/repository/UserRepository.java"
+        ],
+        "sha256": "68cb62c89a33a5ef625583ea4e9c24d3beda4172dbcac18f91573f32caa638b2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "tool": "built-in image_gen",
+  "assets": [
+    {
+      "asset": "stationery-scene",
+      "transparent": true,
+      "reference": "User-supplied inline Lovea catalog image",
+      "prompt": "Create a production website raster asset, not a website screenshot. Use the attached Lovea design as a strict visual reference for ONLY the right-hand photorealistic wedding stationery composition. Isolate that composition on a truly transparent alpha background, landscape aspect about 1.6:1, very high resolution. Recreate the reference's generous ivory deckle-edge wedding photograph tilted clockwise about 7 degrees, showing an attractive Asian bride and groom looking at each other beneath outdoor white flowers and green trees, groom in ivory/beige suit, bride white wedding dress, natural warm sunlight. An open dark burgundy textured paper envelope wraps around the photograph's lower third, with realistic side folds; a champagne gold wax seal embossed with a thin double-heart sits at its front center. Behind photo at upper right is an ivory art-paper invitation, with NO writing on it. Baby's breath branches behind and along photo, red rose at right, a few soft white flowers in lower-right foreground, long flowing champagne satin ribbon wrapping around the envelope and sweeping left and right across its bottom edge. EXACT reference material quality and proportions: fine paper grain, satin folds, velvet burgundy, photoreal photographic shadows, warm diagonal upper-right light. Photograph center high enough that envelope NEVER covers faces. Entire right composition visible with a little transparent margin on all edges, no clipped flowers/ribbons. Keep transparent holes between flowers and ribbons, no floor or rectangular backdrop. No UI, no logo, no navigation, no headings, no buttons, no labels, no watermark, no letters. This is a single allowed composite illustration for the right of the hero; all website typography and interaction will be real HTML."
+    },
+    {
+      "asset": "velvet-backdrop",
+      "transparent": false,
+      "prompt": "Produce a high resolution ultra-wide 2:1 photoreal cinematic MATERIAL BACKDROP for a luxury romantic wedding stationery website. No user interface, no objects at center-right, no photographs, no people, no cards/envelopes, no flowers, NO TEXT OR LOGOS. Compose a sumptuous deep burgundy velvet curtain with deep natural pleats concentrated at upper-left/left edge and burgundy fabric draping along lower-left edge. Left half is richly shadowed wine/brown #260B10 to #490B15, calm and dark enough for readable ivory headline overlay. Background becomes warm taupe/champagne at upper-right with broad diffuse golden sunlight diagonally entering from top right across center, subtle realistic dust bokeh, never harsh rays. Across bottom fifth transition continuously into luminous soft champagne ivory silk folds and warm cream #FFF8EF, full-width ivory bottom edge so the web page below blends seamlessly. Keep middle-right clear: a separate transparent wedding stationery assembly will be overlaid there. Reference aesthetic: expensive fine-art wedding invitation editorial photographed with an 85mm lens in warm natural light, dark wine velvet left to radiant cream satin below and right. Realistic cloth weave, subtle cinematic depth, soft shadows. Not an abstract gradient, no geometric decorations, no digital neon, no borders."
+    },
+    {
+      "asset": "cinematic-filmstrip",
+      "transparent": true,
+      "prompt": "Generate a single isolated realistic 35mm photographic filmstrip decorative asset on a truly transparent alpha background. Wide landscape canvas about 3:1. Warm translucent champagne-brown photographic film, authentic square sprocket holes along both edges, four small actual wedding photographs within film frames: an Asian bride in white wedding gown and groom in beige suit beneath white outdoor wedding flowers. Photos warm romantic analog wedding-film photography, no text or logos on the film. The film strip sweeps in a shallow natural curve: its left end tilted down from upper-left, crosses the center and curls gently toward the lower-right. A small subtle satin-looking reflected warm highlight on the film, realistic paper-thin flexible material, soft shadow immediately under the film only, no ground plane, no opaque background. Fully show each sprocket edge and frame, generous transparent margin outside curve. This will sit partly offscreen at the bottom-left of a premium burgundy/champagne wedding website, behind category controls; no interface, no lettering, no watermark."
+    },
+    {
+      "asset": "rose-petal",
+      "transparent": true,
+      "prompt": "A single deep burgundy red rose petal, photoreal macro photograph, isolated on a genuinely transparent alpha background. One elegant naturally folded curved petal, narrow pointed tip at lower right, warm champagne sunlight catching a translucent red edge and soft velvety dark wine texture. Diagonally falling from upper left to lower right, as a floating foreground detail for a luxury wedding website. No stem, no full flower, no other objects, no ground, no lettering, no watermark. Close framing with modest transparent margin, square high resolution."
+    }
+  ],
+  "purpose": "Decorative illustrative assets; no template identity or content replacement"
+}

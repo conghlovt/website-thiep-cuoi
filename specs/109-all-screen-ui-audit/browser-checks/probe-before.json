@@ -1,0 +1,45 @@
+{
+  "mobileFields": [
+    {
+      "label": "Chỉnh sửa thiệp, RSVP, bản đồ…",
+      "font": "12px"
+    }
+  ],
+  "support": {
+    "input": "",
+    "queryText": "Bài viết hỗ trợ\n\n1 hướng dẫn cho “RSVP”\n\nXem tất cả hướng dẫn\nQuản lý khách & RSVP · 4 phút đọc\nTạo "
+  },
+  "guide": {
+    "chosen": "Cẩm nang cưới",
+    "article": "Bắt đầu nhanh\nThời gian thực hiện: ~3 phút\nHướng dẫn tạo thiệp cưới online đầu tiên chỉ trong 5 phút\n\nQuy trình 4 bước từ lúc chọn mẫu thiệp trong kho 188 mẫu đến khi xuất bản đườn"
+  },
+  "legal": {
+    "selected": 0,
+    "headings": [
+      "Sản phẩm",
+      "Về Lovea",
+      "Tài nguyên",
+      "Bắt đầu cùng Lovea"
+    ],
+    "title": "Điều khoản sử dụng & Chính sách quyền riêng tư | CineLove"
+  },
+  "unknown": {
+    "h1": "",
+    "main": "",
+    "title": "Lovea | Thiệp cưới online, kể câu chuyện của bạn"
+  },
+  "invitation": {
+    "iframe": "http://localhost:5183/legacy/cinelove/cinelove.me/template/thiep-cuoi-42/preview.html",
+    "body": ""
+  },
+  "feed": {
+    "closeVisible": 0,
+    "panelVisible": false,
+    "dialog": "false"
+  },
+  "modal": {
+    "dialogs": 0,
+    "active": "BODY",
+    "bodyOverflow": "visible"
+  }
+}

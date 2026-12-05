@@ -1,7 +1,7 @@
 import pathlib,json
 from PIL import Image,ImageOps
 import numpy as np
-b=pathlib.Path('specs/084-watermark-repair');pub=pathlib.Path('THIEP_CUOI_ONL/frontend/public');gs=json.loads((b/'groups.json').read_text(encoding='utf8'));targets=[g for g in gs if g['id'] in [12,15,17,18,19]]
+b=pathlib.Path('specs/084-watermark-repair');pub=pathlib.Path('THIEP_CUOI_ONL/fe/web/public');gs=json.loads((b/'groups.json').read_text(encoding='utf8'));targets=[g for g in gs if g['id'] in [12,15,17,18,19]]
 def feature(im):
  im=ImageOps.grayscale(im).resize((33,32));a=np.array(im);return (a[:,1:]>a[:,:-1]).flatten()
 pool=[]

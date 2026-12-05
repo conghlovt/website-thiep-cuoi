@@ -1,6 +1,6 @@
 ﻿import json,pathlib,math
 from PIL import Image,ImageOps,ImageDraw
-root=pathlib.Path('THIEP_CUOI_ONL/frontend');d={}
+root=pathlib.Path('THIEP_CUOI_ONL/fe/web');d={}
 for name in ['weddingCoverV5Profiles','portraitEntryProfiles','editorialEntryProfiles','atelierEntryProfiles','signatureEntryProfiles','heirloomEntryProfiles']:d.update(json.loads((root/'src/features/invitation'/f'{name}.json').read_text(encoding='utf-8-sig')))
 items=sorted(d.items(),key=lambda x:int(''.join(filter(str.isdigit,x[1]['code']))))
 for start in range(0,len(items),15):

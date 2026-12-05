@@ -5,7 +5,7 @@ const { spawn, execFileSync } = require('node:child_process');
 const { ensureChrome, stopChrome, CDP_PORT } = require('../../THIEP_CUOI_ONL/tests/layout-qa/chrome-harness');
 
 const ROOT = 'D:/developer/Website';
-const FRONTEND = path.join(ROOT, 'THIEP_CUOI_ONL/frontend');
+const FRONTEND = path.join(ROOT, 'THIEP_CUOI_ONL/fe/web');
 const PORT = 5175;
 const BASE = `http://127.0.0.1:${PORT}`;
 const OUT = __dirname;

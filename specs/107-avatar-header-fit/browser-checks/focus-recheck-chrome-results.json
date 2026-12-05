@@ -1,0 +1,25 @@
+{
+  "engine": "chrome",
+  "fixtureOnly": true,
+  "fixtureDisclosure": "Only isolated QA identity/token; all API requests intercepted. Google G is an existing raster used solely as a loaded-image fixture. Broken/null photo and long identity are synthetic; no real user or OAuth consent.",
+  "checks": [
+    {
+      "name": "scrolled header uses paper avatar and native Wine focus",
+      "passed": true,
+      "details": {
+        "background": "rgb(255, 248, 239)",
+        "color": "rgb(121, 12, 36)",
+        "outline": "rgb(121, 12, 36)",
+        "outlineStyle": "solid",
+        "focused": true,
+        "activeTag": "BUTTON",
+        "activeClass": "account-menu-trigger",
+        "scrollY": 700
+      }
+    }
+  ],
+  "metrics": [],
+  "unexpectedApi": [],
+  "runtimeExceptions": [],
+  "allPassed": true
+}

@@ -4,7 +4,7 @@ import shutil
 from pathlib import Path
 
 source = Path('specs/079-cover-guest-names')
-target = Path('THIEP_CUOI_ONL/frontend/public/reports/cover-guests')
+target = Path('THIEP_CUOI_ONL/fe/web/public/reports/cover-guests')
 target.mkdir(parents=True, exist_ok=True)
 for name in ['covers-overview.jpg', *[f'covers-overview-{i}.jpg' for i in range(1,5)], 'gallery-CL122.jpg', 'gallery-CL83.jpg']:
     shutil.copy2(source/name, target/name)

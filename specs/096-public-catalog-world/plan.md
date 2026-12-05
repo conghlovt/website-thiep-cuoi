@@ -1,0 +1,3 @@
+# Plan
+ExistingReact/TS/CSS. Graphify identifiesPublicHero,Header,publicdocumentroutes. ExtractPublicDocumentHero semanticwrapper; extendhasDarkHeroroutes andkeepisCatalogCTAseparate; removeRouteroldpt20 onceheroownsclearance. ScopedworldCSS mountswithpublicshell,nevereditor/admin/invitation. Accountretainsreadablepaperheader. Reusecleanexistingassetsfonts. Sourcecontract/nativedetails/URLs/APIunchanged.
+Checks:tsc/build/lint/workspace;realrendersdesktop/tablet/phone;keyboard/state/headerproof;marqueesmoke. Allassetprovenancein093sidecarsretained. Documentactualnewsharedstructure andlimits;Graphifyrefresh.

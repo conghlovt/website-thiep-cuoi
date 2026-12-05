@@ -1,0 +1,16 @@
+{
+  "files": 11339,
+  "bytes": 3269722702,
+  "missing": [],
+  "added": [
+    "frontend-admin/README.md",
+    "frontend/tooling/legacyTemplatesPlugin.ts"
+  ],
+  "changed": [
+    "backend/OAUTH_SETUP.md",
+    "frontend/DESIGN.md",
+    "frontend/PRODUCT.md",
+    "frontend/README.md",
+    "frontend/vite.config.ts"
+  ]
+}

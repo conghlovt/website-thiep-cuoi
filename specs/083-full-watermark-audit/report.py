@@ -1,6 +1,6 @@
 import json,pathlib,shutil,html,hashlib,collections
 from PIL import Image,ImageDraw,ImageFont
-b=pathlib.Path('specs/083-full-watermark-audit');pub=pathlib.Path('THIEP_CUOI_ONL/frontend/public');target=pub/'reports/watermark-audit';target.mkdir(parents=True,exist_ok=True);(target/'assets').mkdir(exist_ok=True);(target/'evidence').mkdir(exist_ok=True)
+b=pathlib.Path('specs/083-full-watermark-audit');pub=pathlib.Path('THIEP_CUOI_ONL/fe/web/public');target=pub/'reports/watermark-audit';target.mkdir(parents=True,exist_ok=True);(target/'assets').mkdir(exist_ok=True);(target/'evidence').mkdir(exist_ok=True)
 load=lambda p:json.loads(p.read_text(encoding='utf8'))
 entries=load(b/'entries.json');inventory=load(b/'inventory.json');assets=load(b/'assets.json');findings=load(b/'findings.json');verified=load(b/'verified.json');ocr={x['digest']:x for x in map(json.loads,(b/'ocr.jsonl').read_text(encoding='utf8').splitlines())};evidence=load(b/'evidence.json');remote=load(b/'remote-audit.json');video=load(b/'videos/review.json')
 for a in findings:

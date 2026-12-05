@@ -1,0 +1,27 @@
+{
+  "databaseMetadata": {
+    "avatarColumnPresent": true,
+    "v11Applied": true,
+    "userCount": 4,
+    "usersWithAvatar": 0,
+    "googleIdentityCount": 1,
+    "googleAccountsWithAvatar": 0
+  },
+  "sourceChecks": {
+    "meMapsStoredAvatar": true,
+    "googleProfileScopeConfigured": true,
+    "realSpringOidcUserInfoPicturePersistenceTestPassed": true,
+    "newGoogleCallbackObservedDuringInvestigation": false
+  },
+  "contractAdded": {
+    "googleLinked": "boolean; derived from identity repository, independent of avatar presence"
+  },
+  "backendTests": {
+    "tests": 57,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "mavenExitCode": 0
+  },
+  "serviceRestartedByThisAgent": false
+}

@@ -1,0 +1,1 @@
+﻿const fs=require('fs');fs.writeFileSync('specs/067-four-cover-repairs/capture-thumbnails.cjs',fs.readFileSync('specs/066-twelve-signature-covers/capture-thumbnails.cjs','utf8').replaceAll('066-twelve-signature-covers','067-four-cover-repairs'));

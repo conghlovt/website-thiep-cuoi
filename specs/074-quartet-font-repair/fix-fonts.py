@@ -2,7 +2,7 @@
 import urllib.request,re,io,json,unicodedata,hashlib
 from fontTools.ttLib import TTFont
 from fontTools import subset
-out=Path('specs/074-quartet-font-repair');root=Path('THIEP_CUOI_ONL/frontend')
+out=Path('specs/074-quartet-font-repair');root=Path('THIEP_CUOI_ONL/fe/web')
 (out/'renderer-before.txt').write_bytes((root/'src/features/invitation/weddingCoverV5.ts').read_bytes())
 css=urllib.request.urlopen('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;1,400&display=swap').read().decode()
 font_info=[]

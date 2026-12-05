@@ -9,7 +9,7 @@ async function main(){
  const ev=async expression=>{const r=await send('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(JSON.stringify(r.exceptionDetails));return r.result.value};
  const wait=async x=>{for(let i=0;i<180;i++){if(await ev(x))return;await pause(100)}throw Error('Timeout '+x)};
  const click=async selector=>{await ev(`document.querySelector(${JSON.stringify(selector)}).scrollIntoView({block:'center'})`);const p=await ev(`(()=>{const r=document.querySelector(${JSON.stringify(selector)}).getBoundingClientRect();return{x:r.left+r.width/2,y:r.top+r.height/2}})()`);await send('Input.dispatchMouseEvent',{type:'mousePressed',button:'left',clickCount:1,...p});await send('Input.dispatchMouseEvent',{type:'mouseReleased',button:'left',clickCount:1,...p})};
- const results=[];const catalog=JSON.parse(fs.readFileSync(path.join(__dirname,'../../THIEP_CUOI_ONL/frontend/src/services/fullTemplateCatalog.json'),'utf8'));
+ const results=[];const catalog=JSON.parse(fs.readFileSync(path.join(__dirname,'../../THIEP_CUOI_ONL/fe/web/src/services/fullTemplateCatalog.json'),'utf8'));
  try{
  await send('Page.enable');await send('Page.bringToFront');await send('Network.enable');await send('Network.setBlockedURLs',{urls:['https://*']});
  for(const width of [390,1280]){

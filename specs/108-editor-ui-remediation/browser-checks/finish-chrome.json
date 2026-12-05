@@ -1,0 +1,49 @@
+{
+  "browser": "chrome",
+  "checks": [
+    {
+      "name": "Named controls in Các lớp",
+      "passed": true
+    },
+    {
+      "name": "Named controls in Đổi mẫu",
+      "passed": true
+    },
+    {
+      "name": "Named controls in Khôi phục",
+      "passed": true
+    },
+    {
+      "name": "Keyboard opens named switch dialog",
+      "passed": true
+    },
+    {
+      "name": "Quota error visible inside switch dialog",
+      "passed": true
+    },
+    {
+      "name": "Failed switch preserves template and iframe",
+      "passed": true
+    },
+    {
+      "name": "Switch Escape restores keyboard trigger",
+      "passed": true
+    },
+    {
+      "name": "Chapter header uses paper, not dark wine",
+      "passed": true
+    },
+    {
+      "name": "No runtime exception in final pass",
+      "passed": true
+    }
+  ],
+  "colors": {
+    "background": "rgb(255, 248, 239)",
+    "foreground": "oklch(0.21 0.034 264.665)",
+    "placeholder": "rgb(115, 100, 94)"
+  },
+  "count": 9,
+  "allPassed": true,
+  "fixture": "Only local QA-profile edits; switch storage failure intercepted; no real server writes"
+}

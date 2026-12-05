@@ -1,0 +1,377 @@
+{
+  "sequences": [
+    {
+      "name": "normal",
+      "reduced": false,
+      "leave": false,
+      "frames": [
+        {
+          "file": "0.png",
+          "elapsed": 110,
+          "phase": "active",
+          "top": 656,
+          "frames": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "1.png",
+          "elapsed": 227,
+          "phase": "active",
+          "top": 671,
+          "frames": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "2.png",
+          "elapsed": 351,
+          "phase": "active",
+          "top": 688,
+          "frames": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "3.png",
+          "elapsed": 468,
+          "phase": "active",
+          "top": 703,
+          "frames": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "4.png",
+          "elapsed": 588,
+          "phase": "active",
+          "top": 718,
+          "frames": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "5.png",
+          "elapsed": 739,
+          "phase": "active",
+          "top": 736,
+          "frames": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "6.png",
+          "elapsed": 887,
+          "phase": "active",
+          "top": 753,
+          "frames": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "7.png",
+          "elapsed": 1019,
+          "phase": "active",
+          "top": 768,
+          "frames": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "8.png",
+          "elapsed": 1153,
+          "phase": "active",
+          "top": 784,
+          "frames": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        }
+      ]
+    },
+    {
+      "name": "reduced",
+      "reduced": true,
+      "leave": false,
+      "frames": [
+        {
+          "file": "0.png",
+          "elapsed": 127,
+          "phase": "active",
+          "top": 597,
+          "frames": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "1.png",
+          "elapsed": 258,
+          "phase": "active",
+          "top": 597,
+          "frames": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "2.png",
+          "elapsed": 391,
+          "phase": "active",
+          "top": 597,
+          "frames": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "3.png",
+          "elapsed": 500,
+          "phase": "active",
+          "top": 597,
+          "frames": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "4.png",
+          "elapsed": 621,
+          "phase": "active",
+          "top": 597,
+          "frames": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "5.png",
+          "elapsed": 752,
+          "phase": "active",
+          "top": 597,
+          "frames": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "6.png",
+          "elapsed": 888,
+          "phase": "active",
+          "top": 597,
+          "frames": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "7.png",
+          "elapsed": 999,
+          "phase": "active",
+          "top": 597,
+          "frames": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "8.png",
+          "elapsed": 1117,
+          "phase": "active",
+          "top": 597,
+          "frames": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        }
+      ]
+    },
+    {
+      "name": "return",
+      "reduced": false,
+      "leave": true,
+      "frames": [
+        {
+          "file": "0.png",
+          "elapsed": 149,
+          "phase": "active",
+          "top": 658,
+          "frames": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "1.png",
+          "elapsed": 334,
+          "phase": "returning",
+          "top": 597,
+          "frames": 1,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "2.png",
+          "elapsed": 507,
+          "phase": "idle",
+          "top": null,
+          "frames": 0,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "3.png",
+          "elapsed": 661,
+          "phase": "idle",
+          "top": null,
+          "frames": 0,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "4.png",
+          "elapsed": 808,
+          "phase": "idle",
+          "top": null,
+          "frames": 0,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "5.png",
+          "elapsed": 940,
+          "phase": "idle",
+          "top": null,
+          "frames": 0,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "6.png",
+          "elapsed": 1106,
+          "phase": "idle",
+          "top": null,
+          "frames": 0,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "7.png",
+          "elapsed": 1240,
+          "phase": "idle",
+          "top": null,
+          "frames": 0,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        },
+        {
+          "file": "8.png",
+          "elapsed": 1376,
+          "phase": "idle",
+          "top": null,
+          "frames": 0,
+          "rect": {
+            "x": 100,
+            "y": 356.21875,
+            "w": 191.65625,
+            "h": 287.484375
+          }
+        }
+      ]
+    }
+  ],
+  "status": "passed"
+}

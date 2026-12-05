@@ -1,0 +1,16 @@
+{
+  "checks": [
+    "/ scrolled header readable",
+    "/ve-lovea scrolled header readable",
+    "/bang-gia scrolled header readable",
+    "/ho-tro scrolled header readable",
+    "/huong-dan scrolled header readable",
+    "/phap-ly scrolled header readable",
+    "/pages scrolled header readable",
+    "/mau-thiep/cinelove scrolled header readable",
+    "Create CTA routes to catalog and closes menu",
+    "Home marquee keeps independent preview pause",
+    "Verticalscroll still releases both rows"
+  ],
+  "status": "passed"
+}

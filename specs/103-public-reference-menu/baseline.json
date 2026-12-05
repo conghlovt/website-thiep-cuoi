@@ -1,0 +1,134 @@
+[
+  {
+    "route": "/ve-lovea",
+    "width": 1440,
+    "reference": true,
+    "headerHeight": 78,
+    "innerWidth": 1268.25,
+    "brandSize": "37px",
+    "navSize": "11px",
+    "navDisplay": "flex",
+    "navPosition": "static"
+  },
+  {
+    "route": "/",
+    "width": 1440,
+    "reference": false,
+    "headerHeight": 72,
+    "innerWidth": 1205.546875,
+    "brandSize": "30px",
+    "navSize": "13px",
+    "navDisplay": "flex",
+    "navPosition": "fixed"
+  },
+  {
+    "route": "/mau-thiep",
+    "width": 1440,
+    "reference": false,
+    "headerHeight": 72,
+    "innerWidth": 1205.546875,
+    "brandSize": "30px",
+    "navSize": "13px",
+    "navDisplay": "flex",
+    "navPosition": "fixed"
+  },
+  {
+    "route": "/bang-gia",
+    "width": 1440,
+    "reference": false,
+    "headerHeight": 72,
+    "innerWidth": 1205.546875,
+    "brandSize": "30px",
+    "navSize": "13px",
+    "navDisplay": "flex",
+    "navPosition": "fixed"
+  },
+  {
+    "route": "/ho-tro",
+    "width": 1440,
+    "reference": false,
+    "headerHeight": 72,
+    "innerWidth": 1205.546875,
+    "brandSize": "30px",
+    "navSize": "13px",
+    "navDisplay": "flex",
+    "navPosition": "fixed"
+  },
+  {
+    "route": "/dang-nhap",
+    "width": 1440,
+    "reference": true,
+    "headerHeight": 78,
+    "innerWidth": 1280,
+    "brandSize": "37px",
+    "navSize": "11px",
+    "navDisplay": "flex",
+    "navPosition": "static"
+  },
+  {
+    "route": "/ve-lovea",
+    "width": 390,
+    "reference": true,
+    "headerHeight": 64,
+    "innerWidth": 350,
+    "brandSize": "27px",
+    "navSize": "11px",
+    "navDisplay": "none",
+    "navPosition": "static"
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "reference": false,
+    "headerHeight": 66,
+    "innerWidth": 350,
+    "brandSize": "28px",
+    "navSize": "13px",
+    "navDisplay": "none",
+    "navPosition": "fixed"
+  },
+  {
+    "route": "/mau-thiep",
+    "width": 390,
+    "reference": false,
+    "headerHeight": 66,
+    "innerWidth": 350,
+    "brandSize": "28px",
+    "navSize": "13px",
+    "navDisplay": "none",
+    "navPosition": "fixed"
+  },
+  {
+    "route": "/bang-gia",
+    "width": 390,
+    "reference": false,
+    "headerHeight": 66,
+    "innerWidth": 350,
+    "brandSize": "28px",
+    "navSize": "13px",
+    "navDisplay": "none",
+    "navPosition": "fixed"
+  },
+  {
+    "route": "/ho-tro",
+    "width": 390,
+    "reference": false,
+    "headerHeight": 66,
+    "innerWidth": 350,
+    "brandSize": "28px",
+    "navSize": "13px",
+    "navDisplay": "none",
+    "navPosition": "fixed"
+  },
+  {
+    "route": "/dang-nhap",
+    "width": 390,
+    "reference": true,
+    "headerHeight": 64,
+    "innerWidth": 350,
+    "brandSize": "27px",
+    "navSize": "11px",
+    "navDisplay": "none",
+    "navPosition": "static"
+  }
+]

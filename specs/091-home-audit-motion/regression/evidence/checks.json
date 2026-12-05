@@ -1,0 +1,272 @@
+{
+  "renders": [
+    {
+      "name": "guest",
+      "width": 1440,
+      "overflow": false,
+      "loaded": true,
+      "height": 814.234375
+    },
+    {
+      "name": "editor",
+      "width": 1440,
+      "overflow": false,
+      "loaded": true,
+      "height": 880.40625
+    },
+    {
+      "name": "features",
+      "width": 1440,
+      "overflow": false,
+      "loaded": true,
+      "height": 524
+    },
+    {
+      "name": "process",
+      "width": 1440,
+      "overflow": false,
+      "loaded": true,
+      "height": 592.8125
+    },
+    {
+      "name": "pricing",
+      "width": 1440,
+      "overflow": false,
+      "loaded": true,
+      "height": 720.1875
+    },
+    {
+      "name": "help",
+      "width": 1440,
+      "overflow": false,
+      "loaded": true,
+      "height": 1177.328125
+    },
+    {
+      "name": "closing",
+      "width": 1440,
+      "overflow": false,
+      "loaded": true,
+      "height": 460
+    },
+    {
+      "name": "guest",
+      "width": 900,
+      "overflow": false,
+      "loaded": true,
+      "height": 762
+    },
+    {
+      "name": "editor",
+      "width": 900,
+      "overflow": false,
+      "loaded": true,
+      "height": 814.765625
+    },
+    {
+      "name": "features",
+      "width": 900,
+      "overflow": false,
+      "loaded": true,
+      "height": 524
+    },
+    {
+      "name": "process",
+      "width": 900,
+      "overflow": false,
+      "loaded": true,
+      "height": 559.78125
+    },
+    {
+      "name": "pricing",
+      "width": 900,
+      "overflow": false,
+      "loaded": true,
+      "height": 702.78125
+    },
+    {
+      "name": "help",
+      "width": 900,
+      "overflow": false,
+      "loaded": true,
+      "height": 1580.15625
+    },
+    {
+      "name": "closing",
+      "width": 900,
+      "overflow": false,
+      "loaded": true,
+      "height": 460
+    },
+    {
+      "name": "guest",
+      "width": 390,
+      "overflow": false,
+      "loaded": true,
+      "height": 1265.28125
+    },
+    {
+      "name": "editor",
+      "width": 390,
+      "overflow": false,
+      "loaded": true,
+      "height": 1071.3125
+    },
+    {
+      "name": "features",
+      "width": 390,
+      "overflow": false,
+      "loaded": true,
+      "height": 733.5
+    },
+    {
+      "name": "process",
+      "width": 390,
+      "overflow": false,
+      "loaded": true,
+      "height": 602.5
+    },
+    {
+      "name": "pricing",
+      "width": 390,
+      "overflow": false,
+      "loaded": true,
+      "height": 1551.21875
+    },
+    {
+      "name": "help",
+      "width": 390,
+      "overflow": false,
+      "loaded": true,
+      "height": 2030.875
+    },
+    {
+      "name": "closing",
+      "width": 390,
+      "overflow": false,
+      "loaded": true,
+      "height": 764.1875
+    },
+    {
+      "name": "guest",
+      "width": 320,
+      "overflow": false,
+      "loaded": true,
+      "height": 1426.25
+    },
+    {
+      "name": "editor",
+      "width": 320,
+      "overflow": false,
+      "loaded": true,
+      "height": 1055.375
+    },
+    {
+      "name": "features",
+      "width": 320,
+      "overflow": false,
+      "loaded": true,
+      "height": 786.625
+    },
+    {
+      "name": "process",
+      "width": 320,
+      "overflow": false,
+      "loaded": true,
+      "height": 640.25
+    },
+    {
+      "name": "pricing",
+      "width": 320,
+      "overflow": false,
+      "loaded": true,
+      "height": 1588.96875
+    },
+    {
+      "name": "help",
+      "width": 320,
+      "overflow": false,
+      "loaded": true,
+      "height": 2119.484375
+    },
+    {
+      "name": "closing",
+      "width": 320,
+      "overflow": false,
+      "loaded": true,
+      "height": 806.65625
+    },
+    {
+      "name": "guest",
+      "width": 720,
+      "overflow": false,
+      "loaded": true,
+      "height": 1267.28125
+    },
+    {
+      "name": "editor",
+      "width": 720,
+      "overflow": false,
+      "loaded": true,
+      "height": 1182.71875
+    },
+    {
+      "name": "features",
+      "width": 720,
+      "overflow": false,
+      "loaded": true,
+      "height": 733.5
+    },
+    {
+      "name": "process",
+      "width": 720,
+      "overflow": false,
+      "loaded": true,
+      "height": 602.5
+    },
+    {
+      "name": "pricing",
+      "width": 720,
+      "overflow": false,
+      "loaded": true,
+      "height": 1548.828125
+    },
+    {
+      "name": "help",
+      "width": 720,
+      "overflow": false,
+      "loaded": true,
+      "height": 2533.15625
+    },
+    {
+      "name": "closing",
+      "width": 720,
+      "overflow": false,
+      "loaded": true,
+      "height": 703.328125
+    }
+  ],
+  "contrast": [
+    {
+      "selector": ".lovea-guest-support .lovea-button",
+      "ratio": 10.192355549394176
+    },
+    {
+      "selector": ".lovea-final-copy .lovea-button",
+      "ratio": 10.192355549394176
+    },
+    {
+      "selector": ".lovea-final-copy .lovea-button--outline",
+      "ratio": 16.465787546840854
+    }
+  ],
+  "uniqueTemplates": 157,
+  "longGuestLimit": 60,
+  "reset": true,
+  "processStates": 4,
+  "touchProcess": true,
+  "keyboardSpace": true,
+  "multipleFaqs": true,
+  "errors": [],
+  "limits": "Chromium desktop emulation; no physical soft keyboard, native200% browser zoom or Safari"
+}

@@ -1,0 +1,70 @@
+{
+  "checks": [
+    {
+      "name": "native FAQ opens with Enter 1440",
+      "passed": true
+    },
+    {
+      "name": "FAQ keyboard focus is visible 1440",
+      "passed": true
+    },
+    {
+      "name": "native FAQ closes with Space 1440",
+      "passed": true
+    },
+    {
+      "name": "editor link touch target 1440",
+      "passed": true
+    },
+    {
+      "name": "native FAQ opens with Enter 390",
+      "passed": true
+    },
+    {
+      "name": "FAQ keyboard focus is visible 390",
+      "passed": true
+    },
+    {
+      "name": "native FAQ closes with Space 390",
+      "passed": true
+    },
+    {
+      "name": "editor link touch target 390",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "poster1440": {
+    "poster": {
+      "top": 2517.0625,
+      "height": 258,
+      "bottom": 2775.0625
+    },
+    "copy": {
+      "top": 2517.0625,
+      "bottom": 2763.0625
+    },
+    "icon": {
+      "top": 2703.0625,
+      "bottom": 2745.0625
+    },
+    "touchHeight": 44
+  },
+  "poster390": {
+    "poster": {
+      "top": 5154.109375,
+      "height": 250,
+      "bottom": 5404.109375
+    },
+    "copy": {
+      "top": 5154.109375,
+      "bottom": 5404.109375
+    },
+    "icon": {
+      "top": 5344.109375,
+      "bottom": 5386.109375
+    },
+    "touchHeight": 44
+  },
+  "allPassed": true
+}

@@ -1,0 +1,20 @@
+{
+  "checks": [
+    "13 regions; Lovea title/OG; verified count; 3 prices; no video/iframe autoplay",
+    "Cinematic hero Space/Enter toggles actual cover/photo with announced state under reduced motion",
+    "Controlled guest-name illustration updates, escapes text, resets and does not persist the demo name",
+    "FAQ toggles with Space",
+    "Process steps support Space/Enter, repeat activation and correct contextual destination",
+    "Guide card opens the actual selected article",
+    "Logo Enter returns home and top on same route",
+    "Hero opens CL122; cover waits for real activation and finishes opening",
+    "Use-template action opens the actual CL122 editor; no publication performed",
+    "Mobile touch menu; Space opens; Escape closes/returns focus; standalone About route closes menu",
+    "Gallery touch control, ArrowRight, Home/End update selection and boundary controls under reduced motion",
+    "Real horizontal swipe selects one card; no autoplay; selected CL149 preview opens correct route",
+    "Blocked images use fallback; CTA remains usable; no horizontal overflow"
+  ],
+  "errors": [],
+  "reducedMotion": true,
+  "publicationPerformed": false
+}

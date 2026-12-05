@@ -1,5 +1,5 @@
 const fs=require('fs'),crypto=require('crypto');
-const root='THIEP_CUOI_ONL/frontend/',cat=require('../../'+root+'src/services/fullTemplateCatalog.json'),refs=require('../../'+root+'src/services/cineLoveTemplateReferences.json');
+const root='THIEP_CUOI_ONL/fe/web/',cat=require('../../'+root+'src/services/fullTemplateCatalog.json'),refs=require('../../'+root+'src/services/cineLoveTemplateReferences.json');
 const entries=[];fs.mkdirSync('specs/080-nine-wedding-covers',{recursive:true});
 for(const n of [7,109,6,66,72,95,64,94,45]){
  const ref=Object.entries(refs).find(([,code])=>Number(code.replace(/\D/g,''))===n)[0],item=cat.find(t=>t.slug===ref),file=root+'public/legacy/cinelove/config/'+item.originalSlug+'.json',raw=fs.readFileSync(file),s=JSON.parse(raw);

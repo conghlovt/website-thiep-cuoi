@@ -1,0 +1,4904 @@
+{
+  "schema_version": 1,
+  "repository": {
+    "revision": null,
+    "baseRevision": "5db3adde3ac7259cc5da67177266c5f4be85b80d",
+    "sourceKind": "working-tree",
+    "root": "THIEP_CUOI_ONL/frontend/src",
+    "url": "https://github.com/conghlovt/website-thiep-cuoi.git",
+    "language": "ts",
+    "adapter": "typescript@5.9.3",
+    "adapterRevision": 30,
+    "snapshotId": "d1602c810399f1d81d53e267f63a078996bcfbd5dc18d5d57cc92daab7df62b0"
+  },
+  "rules": [
+    "coupling/import-cycle",
+    "coupling/cycle",
+    "coupling/hub",
+    "coupling/concentration",
+    "coupling/internal-leak",
+    "complexity/function"
+  ],
+  "summary": {
+    "errors": 0,
+    "warnings": 49,
+    "info": 39,
+    "suppressed": 0
+  },
+  "analysis": {
+    "analyzer": {
+      "name": "@archify/code-analysis",
+      "version": "0.1.0-dev.1"
+    },
+    "language": "ts",
+    "adapter": "typescript@5.9.3",
+    "adapterRevision": 30,
+    "configDigest": "84c732a1362d2dc09714b5416b0a47b9ea8b8f9c6cfe5e33473d4b4868eb4aac",
+    "ruleVersions": {
+      "complexity/function": 1,
+      "coupling/concentration": 1,
+      "coupling/cycle": 2,
+      "coupling/hub": 1,
+      "coupling/import-cycle": 3,
+      "coupling/internal-leak": 1
+    },
+    "tsProjects": [
+      {
+        "config": null,
+        "optionsDigest": "9167281fd736d5b33fbf5d47ebaf96e43bc05c1e45b269faf80a3020c23a13fd",
+        "files": [
+          "App.tsx",
+          "app/router/AppRouter.tsx",
+          "components/common/FloatingPreviewWishes.tsx",
+          "components/common/InvitationDemoModal.tsx",
+          "components/common/TemplateCard.tsx",
+          "components/common/TemplateCardLivePreview.tsx",
+          "components/common/TemplatePreviewMessages.tsx",
+          "components/layout/Footer.tsx",
+          "components/layout/Header.tsx",
+          "features/cinelove-editor/CineLoveEditorPage.tsx",
+          "features/cinelove-editor/cineLoveAutosave.ts",
+          "features/cinelove-editor/cineLoveCanvasBridge.ts",
+          "features/cinelove-editor/cineLoveTypes.ts",
+          "features/editor/editorConstants.ts",
+          "features/invitation/ChineseLuxuryInvitation.tsx",
+          "features/invitation/CineLoveFeedPreview.tsx",
+          "features/invitation/Ornaments.tsx",
+          "features/invitation/animations/animationEngine.ts",
+          "features/invitation/animations/animationKeyframes.ts",
+          "features/invitation/animations/animationRegistry.ts",
+          "features/invitation/animations/transitionKey.ts",
+          "features/invitation/archivedTemplateRepairs.ts",
+          "features/invitation/bespokeEntryCovers.ts",
+          "features/invitation/demoFormGuard.ts",
+          "features/invitation/demoWishes.ts",
+          "features/invitation/fonts/templateFontLoader.ts",
+          "features/invitation/fonts/templateFontRegistry.ts",
+          "features/invitation/heroOpeningMotion.ts",
+          "features/invitation/legacyTemplatePreparation.ts",
+          "features/invitation/previewMessagesConfig.ts",
+          "features/invitation/sourceOpening.ts",
+          "features/invitation/sourceTemplateRuntime.ts",
+          "features/invitation/sourceTemplateTypes.ts",
+          "features/invitation/templateCleanImages.ts",
+          "features/invitation/templateDomSync.ts",
+          "features/invitation/templateEnvelopeDefaults.ts",
+          "features/invitation/templateLayoutCorrections.ts",
+          "features/invitation/useDemoWishes.ts",
+          "features/invitation/weddingCoverV5.ts",
+          "hooks/usePageMetadata.ts",
+          "main.tsx",
+          "pages/GuidePage.tsx",
+          "pages/HomePage.tsx",
+          "pages/InvitationViewPage.tsx",
+          "pages/LegalPage.tsx",
+          "pages/MyPagesPage.tsx",
+          "pages/PricingPage.tsx",
+          "pages/TemplateFeedPreviewPage.tsx",
+          "pages/TemplatesPage.tsx",
+          "services/apiClient.ts",
+          "services/authService.ts",
+          "services/catalogData.ts",
+          "services/catalogService.ts",
+          "services/invitationService.ts",
+          "services/mediaService.ts",
+          "services/orderService.ts",
+          "services/rsvpService.ts",
+          "types/domain.ts",
+          "utils/qrCode.ts"
+        ],
+        "members": [
+          "App.tsx",
+          "app/router/AppRouter.tsx",
+          "components/common/FloatingPreviewWishes.tsx",
+          "components/common/InvitationDemoModal.tsx",
+          "components/common/TemplateCard.tsx",
+          "components/common/TemplateCardLivePreview.tsx",
+          "components/common/TemplatePreviewMessages.tsx",
+          "components/layout/Footer.tsx",
+          "components/layout/Header.tsx",
+          "features/cinelove-editor/CineLoveEditorPage.tsx",
+          "features/cinelove-editor/cineLoveAutosave.ts",
+          "features/cinelove-editor/cineLoveCanvasBridge.ts",
+          "features/cinelove-editor/cineLoveTypes.ts",
+          "features/editor/editorConstants.ts",
+          "features/invitation/ChineseLuxuryInvitation.tsx",
+          "features/invitation/CineLoveFeedPreview.tsx",
+          "features/invitation/Ornaments.tsx",
+          "features/invitation/animations/animationEngine.ts",
+          "features/invitation/animations/animationKeyframes.ts",
+          "features/invitation/animations/animationRegistry.ts",
+          "features/invitation/animations/transitionKey.ts",
+          "features/invitation/archivedTemplateRepairs.ts",
+          "features/invitation/bespokeEntryCovers.ts",
+          "features/invitation/demoFormGuard.ts",
+          "features/invitation/demoWishes.ts",
+          "features/invitation/fonts/templateFontLoader.ts",
+          "features/invitation/fonts/templateFontRegistry.ts",
+          "features/invitation/heroOpeningMotion.ts",
+          "features/invitation/legacyTemplatePreparation.ts",
+          "features/invitation/previewMessagesConfig.ts",
+          "features/invitation/sourceOpening.ts",
+          "features/invitation/sourceTemplateRuntime.ts",
+          "features/invitation/sourceTemplateTypes.ts",
+          "features/invitation/templateCleanImages.ts",
+          "features/invitation/templateDomSync.ts",
+          "features/invitation/templateEnvelopeDefaults.ts",
+          "features/invitation/templateLayoutCorrections.ts",
+          "features/invitation/useDemoWishes.ts",
+          "features/invitation/weddingCoverV5.ts",
+          "hooks/usePageMetadata.ts",
+          "main.tsx",
+          "pages/GuidePage.tsx",
+          "pages/HomePage.tsx",
+          "pages/InvitationViewPage.tsx",
+          "pages/LegalPage.tsx",
+          "pages/MyPagesPage.tsx",
+          "pages/PricingPage.tsx",
+          "pages/TemplateFeedPreviewPage.tsx",
+          "pages/TemplatesPage.tsx",
+          "services/apiClient.ts",
+          "services/authService.ts",
+          "services/catalogData.ts",
+          "services/catalogService.ts",
+          "services/invitationService.ts",
+          "services/mediaService.ts",
+          "services/orderService.ts",
+          "services/rsvpService.ts",
+          "types/domain.ts",
+          "utils/qrCode.ts"
+        ],
+        "sdkIndex": 0,
+        "sdkVersion": "5.9.3"
+      }
+    ],
+    "tsSdks": [
+      {
+        "version": "5.9.3",
+        "source": "bundled",
+        "status": "fallback",
+        "packagePath": null
+      }
+    ],
+    "coverage": {
+      "files": 59,
+      "excludedRoles": [
+        "generated",
+        "test"
+      ],
+      "parseErrors": []
+    }
+  },
+  "diagnostics": [
+    {
+      "id": "COMP-88f2bbb19758",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "TemplateCard in components/common/TemplateCard.tsx has cyclomatic complexity 26 (197 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "components/common/TemplateCard.tsx",
+        "function": "TemplateCard",
+        "line": 13,
+        "endLine": 209
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 26,
+        "nesting": 1,
+        "deepestLine": 23,
+        "length": 197
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "components/common/TemplateCard.tsx"
+        ],
+        "lines": [
+          13,
+          209
+        ],
+        "sha256": "4cd86293808b24847038f604aa1ca37a3e8c8d2e466df5e9d55e9193af31dbac"
+      }
+    },
+    {
+      "id": "COMP-171a2c881810",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "TemplateCardLivePreview in components/common/TemplateCardLivePreview.tsx has cyclomatic complexity 22 (192 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "components/common/TemplateCardLivePreview.tsx",
+        "function": "TemplateCardLivePreview",
+        "line": 9,
+        "endLine": 200
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 22,
+        "nesting": 1,
+        "deepestLine": 152,
+        "length": 192
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "components/common/TemplateCardLivePreview.tsx"
+        ],
+        "lines": [
+          9,
+          200
+        ],
+        "sha256": "c71098b2c7357d756ed681f31e871372e563328268ac0ef417e0dedcf08efa31"
+      }
+    },
+    {
+      "id": "COMP-6e5e67f7915b",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "TemplateCardLivePreview.<locals>.initialize in components/common/TemplateCardLivePreview.tsx has cyclomatic complexity 16 (114 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "components/common/TemplateCardLivePreview.tsx",
+        "function": "TemplateCardLivePreview.<locals>.initialize",
+        "line": 33,
+        "endLine": 146
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 16,
+        "nesting": 2,
+        "deepestLine": 52,
+        "length": 114
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "components/common/TemplateCardLivePreview.tsx"
+        ],
+        "lines": [
+          33,
+          146
+        ],
+        "sha256": "988e01397c75563f8e6ef99c25afdb7b71e0ced7530d1e76a33b050922833f44"
+      }
+    },
+    {
+      "id": "COMP-492dc7f22a19",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "TemplatePreviewMessages in components/common/TemplatePreviewMessages.tsx has cyclomatic complexity 16 (64 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "components/common/TemplatePreviewMessages.tsx",
+        "function": "TemplatePreviewMessages",
+        "line": 8,
+        "endLine": 71
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 16,
+        "nesting": 1,
+        "deepestLine": 30,
+        "length": 64
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "components/common/TemplatePreviewMessages.tsx"
+        ],
+        "lines": [
+          8,
+          71
+        ],
+        "sha256": "7785c293ff9195c654a87f08e5f3b063d94f96eefc5987071c007bdded7a65da"
+      }
+    },
+    {
+      "id": "COMP-7ac460ecdec7",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "CineLoveEditorPage in features/cinelove-editor/CineLoveEditorPage.tsx has cyclomatic complexity 390 (5265 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/cinelove-editor/CineLoveEditorPage.tsx",
+        "function": "CineLoveEditorPage",
+        "line": 417,
+        "endLine": 5681
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 390,
+        "nesting": 3,
+        "deepestLine": 5442,
+        "length": 5265
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/cinelove-editor/CineLoveEditorPage.tsx"
+        ],
+        "lines": [
+          417,
+          5681
+        ],
+        "sha256": "1841a52bf73cd1d9a9f3a191ba33416233da0274139b1074da3161cb0752ff08"
+      }
+    },
+    {
+      "id": "COMP-d51d5efaccff",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "pruneExpiredBackups in features/cinelove-editor/cineLoveAutosave.ts has nesting depth 6 (27 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/cinelove-editor/cineLoveAutosave.ts",
+        "function": "pruneExpiredBackups",
+        "line": 244,
+        "endLine": 270
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 10,
+        "nesting": 6,
+        "deepestLine": 257,
+        "length": 27
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/cinelove-editor/cineLoveAutosave.ts"
+        ],
+        "lines": [
+          244,
+          270
+        ],
+        "sha256": "0017619dc03727d5981cce916c85145556467eded714e62a2fe16c3487f14f64"
+      }
+    },
+    {
+      "id": "COMP-261179960701",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "resolveCineLoveTemplate in features/cinelove-editor/cineLoveAutosave.ts has cyclomatic complexity 15 (26 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/cinelove-editor/cineLoveAutosave.ts",
+        "function": "resolveCineLoveTemplate",
+        "line": 30,
+        "endLine": 55
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 15,
+        "nesting": 2,
+        "deepestLine": 52,
+        "length": 26
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/cinelove-editor/cineLoveAutosave.ts"
+        ],
+        "lines": [
+          30,
+          55
+        ],
+        "sha256": "421ba8762d687c14edbd37611d021c3a52d4539c99a884069e3c8590387d6b8c"
+      }
+    },
+    {
+      "id": "COMP-5c829421da36",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "syncPageToServer in features/cinelove-editor/cineLoveAutosave.ts has cyclomatic complexity 15 (68 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/cinelove-editor/cineLoveAutosave.ts",
+        "function": "syncPageToServer",
+        "line": 335,
+        "endLine": 402
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 15,
+        "nesting": 2,
+        "deepestLine": 354,
+        "length": 68
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/cinelove-editor/cineLoveAutosave.ts"
+        ],
+        "lines": [
+          335,
+          402
+        ],
+        "sha256": "dbae8ff34f548bbbc45ea4b0714e454d8c0aa881564d8d2f5fff91474a208029"
+      }
+    },
+    {
+      "id": "COMP-e85c1f471ba9",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "applyDesignStateToCanvas in features/cinelove-editor/cineLoveCanvasBridge.ts has cyclomatic complexity 100 (281 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+        "function": "applyDesignStateToCanvas",
+        "line": 2369,
+        "endLine": 2649
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 100,
+        "nesting": 5,
+        "deepestLine": 2499,
+        "length": 281
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/cinelove-editor/cineLoveCanvasBridge.ts"
+        ],
+        "lines": [
+          2369,
+          2649
+        ],
+        "sha256": "30486641a8bb8d543744feae854276ea55d1f059c770a2bfb366e99dbef243a2"
+      }
+    },
+    {
+      "id": "COMP-2b506589ca43",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "bindCineLoveEditorEvents.<locals>.handleClick in features/cinelove-editor/cineLoveCanvasBridge.ts has cyclomatic complexity 21 (58 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+        "function": "bindCineLoveEditorEvents.<locals>.handleClick",
+        "line": 2829,
+        "endLine": 2886
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 21,
+        "nesting": 3,
+        "deepestLine": 2877,
+        "length": 58
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/cinelove-editor/cineLoveCanvasBridge.ts"
+        ],
+        "lines": [
+          2829,
+          2886
+        ],
+        "sha256": "077bdabb33c1cad0459efba5702e1faf2d227e50496844bbc2064665fa7ada66"
+      }
+    },
+    {
+      "id": "COMP-e9496715f115",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "buildGoogleCalendarUrl in features/cinelove-editor/cineLoveCanvasBridge.ts has cyclomatic complexity 16 (37 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+        "function": "buildGoogleCalendarUrl",
+        "line": 189,
+        "endLine": 225
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 16,
+        "nesting": 0,
+        "deepestLine": 189,
+        "length": 37
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/cinelove-editor/cineLoveCanvasBridge.ts"
+        ],
+        "lines": [
+          189,
+          225
+        ],
+        "sha256": "97917ab626e866496b4c49bb4bee574c921b51658d6330cd6e35de407406c36d"
+      }
+    },
+    {
+      "id": "COMP-d1b524067ad1",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "enrichNodesWithSemanticBindings in features/cinelove-editor/cineLoveCanvasBridge.ts has cyclomatic complexity 56 (153 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+        "function": "enrichNodesWithSemanticBindings",
+        "line": 1588,
+        "endLine": 1740
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 56,
+        "nesting": 4,
+        "deepestLine": 1721,
+        "length": 153
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/cinelove-editor/cineLoveCanvasBridge.ts"
+        ],
+        "lines": [
+          1588,
+          1740
+        ],
+        "sha256": "3b5db4d123ec6d40a094405f423112a0c6e717293ef7e9df5d2a184a29626006"
+      }
+    },
+    {
+      "id": "COMP-1351b9b05b5f",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "extractCalendarMetadata in features/cinelove-editor/cineLoveCanvasBridge.ts has cyclomatic complexity 19 (46 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+        "function": "extractCalendarMetadata",
+        "line": 685,
+        "endLine": 730
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 19,
+        "nesting": 3,
+        "deepestLine": 716,
+        "length": 46
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/cinelove-editor/cineLoveCanvasBridge.ts"
+        ],
+        "lines": [
+          685,
+          730
+        ],
+        "sha256": "c519ef188de7b274fa388f562a7d968d3b0888191cc428957835ad90208af7b1"
+      }
+    },
+    {
+      "id": "COMP-e4ec9c00b242",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "extractInitialSharedDataFromNodes in features/cinelove-editor/cineLoveCanvasBridge.ts has cyclomatic complexity 16 (51 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+        "function": "extractInitialSharedDataFromNodes",
+        "line": 1745,
+        "endLine": 1795
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 16,
+        "nesting": 2,
+        "deepestLine": 1777,
+        "length": 51
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/cinelove-editor/cineLoveCanvasBridge.ts"
+        ],
+        "lines": [
+          1745,
+          1795
+        ],
+        "sha256": "312767f921cae6f217b44afd6d9720a198506c7aa5e628d90bc67f9036e2989b"
+      }
+    },
+    {
+      "id": "COMP-170f68e12fbf",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "findBestNodeAtPoint in features/cinelove-editor/cineLoveCanvasBridge.ts has cyclomatic complexity 15 and nesting depth 5 (48 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+        "function": "findBestNodeAtPoint",
+        "line": 2722,
+        "endLine": 2769
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 15,
+        "nesting": 5,
+        "deepestLine": 2737,
+        "length": 48
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/cinelove-editor/cineLoveCanvasBridge.ts"
+        ],
+        "lines": [
+          2722,
+          2769
+        ],
+        "sha256": "c32e996744d6453dfa1e0e12c01c43cb1f5c6d081b97a077c7621947dae7cfa9"
+      }
+    },
+    {
+      "id": "COMP-be0358660281",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "formatBoundTextForNode in features/cinelove-editor/cineLoveCanvasBridge.ts has cyclomatic complexity 32 (117 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+        "function": "formatBoundTextForNode",
+        "line": 1801,
+        "endLine": 1917
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 32,
+        "nesting": 2,
+        "deepestLine": 1822,
+        "length": 117
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/cinelove-editor/cineLoveCanvasBridge.ts"
+        ],
+        "lines": [
+          1801,
+          1917
+        ],
+        "sha256": "08f927cf217435478dfad359a2741fd38176b899ed1b8945589474f7686e817a"
+      }
+    },
+    {
+      "id": "COMP-ea4a8403dab9",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "injectCineLoveEditorStyles in features/cinelove-editor/cineLoveCanvasBridge.ts has nesting depth 6 (455 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+        "function": "injectCineLoveEditorStyles",
+        "line": 976,
+        "endLine": 1430
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 24,
+        "nesting": 6,
+        "deepestLine": 1017,
+        "length": 455
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/cinelove-editor/cineLoveCanvasBridge.ts"
+        ],
+        "lines": [
+          976,
+          1430
+        ],
+        "sha256": "355a8def0e5cb20f3edfc7476c194bd6d72e838267a3740d805eaa27ed4f6918"
+      }
+    },
+    {
+      "id": "COMP-201e819f30dc",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "isLikelyAddressOrMapNode in features/cinelove-editor/cineLoveCanvasBridge.ts has cyclomatic complexity 24 (31 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+        "function": "isLikelyAddressOrMapNode",
+        "line": 356,
+        "endLine": 386
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 24,
+        "nesting": 1,
+        "deepestLine": 358,
+        "length": 31
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/cinelove-editor/cineLoveCanvasBridge.ts"
+        ],
+        "lines": [
+          356,
+          386
+        ],
+        "sha256": "be1521e8d56f1e82c54bc2a5225165a362f2a4eb5110570c41d991e143d13b3e"
+      }
+    },
+    {
+      "id": "COMP-88a62eba1393",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "openCineLoveGiftQrModal in features/cinelove-editor/cineLoveCanvasBridge.ts has cyclomatic complexity 25 (157 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+        "function": "openCineLoveGiftQrModal",
+        "line": 811,
+        "endLine": 967
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 25,
+        "nesting": 2,
+        "deepestLine": 944,
+        "length": 157
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/cinelove-editor/cineLoveCanvasBridge.ts"
+        ],
+        "lines": [
+          811,
+          967
+        ],
+        "sha256": "f65f8439e6fdd926a70c99f421b788cc68b04a79d62e45957ff7e88ffee9436b"
+      }
+    },
+    {
+      "id": "COMP-c1cd9b6b86b2",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "resolveTextVerticalOverlaps in features/cinelove-editor/cineLoveCanvasBridge.ts has cyclomatic complexity 44 (82 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+        "function": "resolveTextVerticalOverlaps",
+        "line": 599,
+        "endLine": 680
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 44,
+        "nesting": 4,
+        "deepestLine": 673,
+        "length": 82
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/cinelove-editor/cineLoveCanvasBridge.ts"
+        ],
+        "lines": [
+          599,
+          680
+        ],
+        "sha256": "61b56aa5d03205348e0ed89ecbdec0da221c524b5eba4741919ee500849ce9c2"
+      }
+    },
+    {
+      "id": "COMP-afb5e579960b",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "scanCineLoveNodes in features/cinelove-editor/cineLoveCanvasBridge.ts has cyclomatic complexity 69 (146 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+        "function": "scanCineLoveNodes",
+        "line": 1437,
+        "endLine": 1582
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 69,
+        "nesting": 3,
+        "deepestLine": 1495,
+        "length": 146
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/cinelove-editor/cineLoveCanvasBridge.ts"
+        ],
+        "lines": [
+          1437,
+          1582
+        ],
+        "sha256": "d627743b6c35aa916b7ff4bdfd28ebec8314c9fe4ddafd5411eabc6e3a442975"
+      }
+    },
+    {
+      "id": "COMP-6227f3180405",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "synchronizeSharedDataToOverrides in features/cinelove-editor/cineLoveCanvasBridge.ts has cyclomatic complexity 15 (74 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+        "function": "synchronizeSharedDataToOverrides",
+        "line": 1924,
+        "endLine": 1997
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 15,
+        "nesting": 3,
+        "deepestLine": 1985,
+        "length": 74
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/cinelove-editor/cineLoveCanvasBridge.ts"
+        ],
+        "lines": [
+          1924,
+          1997
+        ],
+        "sha256": "d17e856491522b7d7ad802d0404cfa03414ac79207247ce72c4c0628dd4b7a76"
+      }
+    },
+    {
+      "id": "COMP-027e052e65d9",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "updateCalendarElementDOM in features/cinelove-editor/cineLoveCanvasBridge.ts has cyclomatic complexity 17 (72 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+        "function": "updateCalendarElementDOM",
+        "line": 735,
+        "endLine": 806
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 17,
+        "nesting": 2,
+        "deepestLine": 774,
+        "length": 72
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/cinelove-editor/cineLoveCanvasBridge.ts"
+        ],
+        "lines": [
+          735,
+          806
+        ],
+        "sha256": "4e21561d478470e89968b11cce3713e286a501de33ee63c16582a14341410acb"
+      }
+    },
+    {
+      "id": "COMP-bdf26054f1d5",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "getTemplateEditorData in features/editor/editorConstants.ts has cyclomatic complexity 28 (60 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/editor/editorConstants.ts",
+        "function": "getTemplateEditorData",
+        "line": 622,
+        "endLine": 681
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 28,
+        "nesting": 4,
+        "deepestLine": 628,
+        "length": 60
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/editor/editorConstants.ts"
+        ],
+        "lines": [
+          622,
+          681
+        ],
+        "sha256": "989267dea26eebc402359a59080501bd732dcba2f2fe843a4b9e2d6e3f60d68d"
+      }
+    },
+    {
+      "id": "COMP-07bb6725741e",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "ChineseLuxuryInvitation in features/invitation/ChineseLuxuryInvitation.tsx has cyclomatic complexity 44 (217 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/ChineseLuxuryInvitation.tsx",
+        "function": "ChineseLuxuryInvitation",
+        "line": 178,
+        "endLine": 394
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 44,
+        "nesting": 1,
+        "deepestLine": 196,
+        "length": 217
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/ChineseLuxuryInvitation.tsx"
+        ],
+        "lines": [
+          178,
+          394
+        ],
+        "sha256": "787704f974f96edf01dc85d53c34dda8044fe224484be87576ba90f0cb20d123"
+      }
+    },
+    {
+      "id": "COMP-cbaa7c5b268a",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "Gallery in features/invitation/ChineseLuxuryInvitation.tsx has cyclomatic complexity 15 (105 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/ChineseLuxuryInvitation.tsx",
+        "function": "Gallery",
+        "line": 681,
+        "endLine": 785
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 15,
+        "nesting": 1,
+        "deepestLine": 686,
+        "length": 105
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/ChineseLuxuryInvitation.tsx"
+        ],
+        "lines": [
+          681,
+          785
+        ],
+        "sha256": "678feab46ce930251c2a2272c2cbdab1a5466db9cd675390679b9821368ea0ae"
+      }
+    },
+    {
+      "id": "COMP-3a3620f9673f",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "Rsvp in features/invitation/ChineseLuxuryInvitation.tsx has cyclomatic complexity 16 (124 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/ChineseLuxuryInvitation.tsx",
+        "function": "Rsvp",
+        "line": 937,
+        "endLine": 1060
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 16,
+        "nesting": 1,
+        "deepestLine": 950,
+        "length": 124
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/ChineseLuxuryInvitation.tsx"
+        ],
+        "lines": [
+          937,
+          1060
+        ],
+        "sha256": "6a9d645e9c35edf34453cc3b84cb735c8a83b2f86c3d138e7c240a0dcc7d7cef"
+      }
+    },
+    {
+      "id": "COMP-c4b3a0c95e2c",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "WeddingInfo in features/invitation/ChineseLuxuryInvitation.tsx has cyclomatic complexity 20 (121 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/ChineseLuxuryInvitation.tsx",
+        "function": "WeddingInfo",
+        "line": 558,
+        "endLine": 678
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 20,
+        "nesting": 0,
+        "deepestLine": 558,
+        "length": 121
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/ChineseLuxuryInvitation.tsx"
+        ],
+        "lines": [
+          558,
+          678
+        ],
+        "sha256": "203fc7eac70c33511bd640bfea9f9f072d05ebc629fbc797887691368b020ab1"
+      }
+    },
+    {
+      "id": "COMP-790678214ff0",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "CineLoveFeedPreview in features/invitation/CineLoveFeedPreview.tsx has cyclomatic complexity 59 (852 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/CineLoveFeedPreview.tsx",
+        "function": "CineLoveFeedPreview",
+        "line": 30,
+        "endLine": 881
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 59,
+        "nesting": 3,
+        "deepestLine": 181,
+        "length": 852
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/CineLoveFeedPreview.tsx"
+        ],
+        "lines": [
+          30,
+          881
+        ],
+        "sha256": "6ca277f130818def696701e772bfbf31e5431944388eb7e8013d9aaa00365800"
+      }
+    },
+    {
+      "id": "COMP-8ffe6c7ca32c",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "applyPerTemplateAnimations in features/invitation/animations/animationEngine.ts has cyclomatic complexity 15 (531 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/animations/animationEngine.ts",
+        "function": "applyPerTemplateAnimations",
+        "line": 129,
+        "endLine": 659
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 15,
+        "nesting": 1,
+        "deepestLine": 136,
+        "length": 531
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/animations/animationEngine.ts"
+        ],
+        "lines": [
+          129,
+          659
+        ],
+        "sha256": "71db141cd26e713dc6b1c8e046f89379a32843a390b954ada997a1c390424e72"
+      }
+    },
+    {
+      "id": "COMP-9ac1a64ad3d2",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "applyPerTemplateAnimations.<locals>.bindNodes in features/invitation/animations/animationEngine.ts has cyclomatic complexity 147 (261 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/animations/animationEngine.ts",
+        "function": "applyPerTemplateAnimations.<locals>.bindNodes",
+        "line": 188,
+        "endLine": 448
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 147,
+        "nesting": 3,
+        "deepestLine": 276,
+        "length": 261
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/animations/animationEngine.ts"
+        ],
+        "lines": [
+          188,
+          448
+        ],
+        "sha256": "379ee99c2f4017fa2023bcecf9b29c12f3775f3c54ae404842004914d94cd109"
+      }
+    },
+    {
+      "id": "COMP-92acecef5389",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "applyPerTemplateAnimations.<locals>.check in features/invitation/animations/animationEngine.ts has cyclomatic complexity 37 (69 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/animations/animationEngine.ts",
+        "function": "applyPerTemplateAnimations.<locals>.check",
+        "line": 450,
+        "endLine": 518
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 37,
+        "nesting": 2,
+        "deepestLine": 480,
+        "length": 69
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/animations/animationEngine.ts"
+        ],
+        "lines": [
+          450,
+          518
+        ],
+        "sha256": "c9c6894872368c798cdf42b84b7654510a0ebb5c4eb5206e31ea6faa071a6dc4"
+      }
+    },
+    {
+      "id": "COMP-19f3656a195e",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "applyPerTemplateAnimations.<locals>.replayHeroMotion in features/invitation/animations/animationEngine.ts has cyclomatic complexity 16 (32 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/animations/animationEngine.ts",
+        "function": "applyPerTemplateAnimations.<locals>.replayHeroMotion",
+        "line": 564,
+        "endLine": 595
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 16,
+        "nesting": 1,
+        "deepestLine": 565,
+        "length": 32
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/animations/animationEngine.ts"
+        ],
+        "lines": [
+          564,
+          595
+        ],
+        "sha256": "4a8a4841d5039ef3706fa4e1f9db04743afee28731bca8c05c9b88461c449597"
+      }
+    },
+    {
+      "id": "COMP-87f4f4928709",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "getInitialStyleForType in features/invitation/animations/animationEngine.ts has cyclomatic complexity 26 (54 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/animations/animationEngine.ts",
+        "function": "getInitialStyleForType",
+        "line": 39,
+        "endLine": 92
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 26,
+        "nesting": 1,
+        "deepestLine": 45,
+        "length": 54
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/animations/animationEngine.ts"
+        ],
+        "lines": [
+          39,
+          92
+        ],
+        "sha256": "98b38fc57a2e073aaed95c7fd9eb675258b97d35e6e7ae55423dd56fddf16a26"
+      }
+    },
+    {
+      "id": "COMP-f8198f9050c8",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "applyC42Presentation in features/invitation/archivedTemplateRepairs.ts has cyclomatic complexity 324 and nesting depth 6 (1768 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/archivedTemplateRepairs.ts",
+        "function": "applyC42Presentation",
+        "line": 1263,
+        "endLine": 3030
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 324,
+        "nesting": 6,
+        "deepestLine": 2904,
+        "length": 1768
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/archivedTemplateRepairs.ts"
+        ],
+        "lines": [
+          1263,
+          3030
+        ],
+        "sha256": "a779cc9cc70582c46caa6a4acec4395e3307e6befc89aee04a1a96524eab036a"
+      }
+    },
+    {
+      "id": "COMP-5ad7238e8ceb",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "applyC42Presentation.<locals>.alignCalendarDate in features/invitation/archivedTemplateRepairs.ts has cyclomatic complexity 19 (45 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/archivedTemplateRepairs.ts",
+        "function": "applyC42Presentation.<locals>.alignCalendarDate",
+        "line": 1930,
+        "endLine": 1974
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 19,
+        "nesting": 4,
+        "deepestLine": 1959,
+        "length": 45
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/archivedTemplateRepairs.ts"
+        ],
+        "lines": [
+          1930,
+          1974
+        ],
+        "sha256": "0d8a7271d2a51720d0e97da6f54af715d729b155e4197094cd59731a4e13e6fb"
+      }
+    },
+    {
+      "id": "COMP-a8e5935219d1",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "applyC42Presentation.<locals>.tuneNode in features/invitation/archivedTemplateRepairs.ts has cyclomatic complexity 23 (45 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/archivedTemplateRepairs.ts",
+        "function": "applyC42Presentation.<locals>.tuneNode",
+        "line": 1823,
+        "endLine": 1867
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 23,
+        "nesting": 3,
+        "deepestLine": 1862,
+        "length": 45
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/archivedTemplateRepairs.ts"
+        ],
+        "lines": [
+          1823,
+          1867
+        ],
+        "sha256": "0b95abd43958de39e01618eba69ba7aca4ffaec5e72f2e3ee8226cd19d5b4890"
+      }
+    },
+    {
+      "id": "COMP-a197fd1f102d",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "installArchivedInteractions in features/invitation/archivedTemplateRepairs.ts has cyclomatic complexity 241 (1258 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/archivedTemplateRepairs.ts",
+        "function": "installArchivedInteractions",
+        "line": 4,
+        "endLine": 1261
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 241,
+        "nesting": 4,
+        "deepestLine": 120,
+        "length": 1258
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/archivedTemplateRepairs.ts"
+        ],
+        "lines": [
+          4,
+          1261
+        ],
+        "sha256": "25eb6daac3b513cfbd56b12ad7361e0e59902a61aa27c071dcf6a6bc3fca7aeb"
+      }
+    },
+    {
+      "id": "COMP-678eb731d346",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "installArchivedInteractions.<locals>.extractCandidates in features/invitation/archivedTemplateRepairs.ts has cyclomatic complexity 28 (33 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/archivedTemplateRepairs.ts",
+        "function": "installArchivedInteractions.<locals>.extractCandidates",
+        "line": 286,
+        "endLine": 318
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 28,
+        "nesting": 2,
+        "deepestLine": 289,
+        "length": 33
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/archivedTemplateRepairs.ts"
+        ],
+        "lines": [
+          286,
+          318
+        ],
+        "sha256": "f934c177414eb1e720cf4f893b965351456a839c37867c378a6a5882205bc17b"
+      }
+    },
+    {
+      "id": "COMP-d6caf9339201",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "installArchivedInteractions.<locals>.inferMapAddress in features/invitation/archivedTemplateRepairs.ts has cyclomatic complexity 28 (50 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/archivedTemplateRepairs.ts",
+        "function": "installArchivedInteractions.<locals>.inferMapAddress",
+        "line": 319,
+        "endLine": 368
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 28,
+        "nesting": 3,
+        "deepestLine": 331,
+        "length": 50
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/archivedTemplateRepairs.ts"
+        ],
+        "lines": [
+          319,
+          368
+        ],
+        "sha256": "d34318c21f9474795d455308c550da6be6cf037864f7eb7760b4a09202b4a227"
+      }
+    },
+    {
+      "id": "COMP-f625573e22a2",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "installArchivedInteractions.<locals>.setActivePhoto in features/invitation/archivedTemplateRepairs.ts has cyclomatic complexity 21 (65 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/archivedTemplateRepairs.ts",
+        "function": "installArchivedInteractions.<locals>.setActivePhoto",
+        "line": 1012,
+        "endLine": 1076
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 21,
+        "nesting": 1,
+        "deepestLine": 1014,
+        "length": 65
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/archivedTemplateRepairs.ts"
+        ],
+        "lines": [
+          1012,
+          1076
+        ],
+        "sha256": "28dc120be0ca222172f2203581f05dbaa1d9eb63a983ec685b5cb396d6b380ad"
+      }
+    },
+    {
+      "id": "COMP-722b05490661",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "installBespokeEntryCover in features/invitation/bespokeEntryCovers.ts has cyclomatic complexity 28 (1055 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/bespokeEntryCovers.ts",
+        "function": "installBespokeEntryCover",
+        "line": 63,
+        "endLine": 1117
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 28,
+        "nesting": 3,
+        "deepestLine": 87,
+        "length": 1055
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/bespokeEntryCovers.ts"
+        ],
+        "lines": [
+          63,
+          1117
+        ],
+        "sha256": "fdae2f0ad95699b1df9d0204d1cb411bdc97e2ad97ef122fafbe0cff4862c1cb"
+      }
+    },
+    {
+      "id": "COMP-e6175e24f5d5",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "replayOpeningHero in features/invitation/heroOpeningMotion.ts has cyclomatic complexity 37 (54 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/heroOpeningMotion.ts",
+        "function": "replayOpeningHero",
+        "line": 2,
+        "endLine": 55
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 37,
+        "nesting": 1,
+        "deepestLine": 4,
+        "length": 54
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/heroOpeningMotion.ts"
+        ],
+        "lines": [
+          2,
+          55
+        ],
+        "sha256": "cc4285902ef3d748d28ba5cd5d0a8e36a424ac4d6eb38ed3850e0f84b623f994"
+      }
+    },
+    {
+      "id": "COMP-e9ee62ba581a",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "prepareCineLovePreviewHtml in features/invitation/legacyTemplatePreparation.ts has cyclomatic complexity 34 (556 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/legacyTemplatePreparation.ts",
+        "function": "prepareCineLovePreviewHtml",
+        "line": 13,
+        "endLine": 568
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 34,
+        "nesting": 3,
+        "deepestLine": 77,
+        "length": 556
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/legacyTemplatePreparation.ts"
+        ],
+        "lines": [
+          13,
+          568
+        ],
+        "sha256": "e19abe2c570e62314cec144a5d88ee79f7f3fc660f23f57c9a42c5f17f46a01e"
+      }
+    },
+    {
+      "id": "COMP-8860208fd56a",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "setSourceOpening in features/invitation/sourceOpening.ts has cyclomatic complexity 51 (158 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/sourceOpening.ts",
+        "function": "setSourceOpening",
+        "line": 110,
+        "endLine": 267
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 51,
+        "nesting": 2,
+        "deepestLine": 126,
+        "length": 158
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/sourceOpening.ts"
+        ],
+        "lines": [
+          110,
+          267
+        ],
+        "sha256": "cf2d3c3b2df10a0179fad91e85dc57d20d53105b984de6abbd8b035d0eee750b"
+      }
+    },
+    {
+      "id": "COMP-712d37e40f71",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "applySourceTemplate in features/invitation/sourceTemplateRuntime.ts has cyclomatic complexity 46 (88 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/sourceTemplateRuntime.ts",
+        "function": "applySourceTemplate",
+        "line": 96,
+        "endLine": 183
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 46,
+        "nesting": 4,
+        "deepestLine": 164,
+        "length": 88
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/sourceTemplateRuntime.ts"
+        ],
+        "lines": [
+          96,
+          183
+        ],
+        "sha256": "66f1d62ceb143c1a5e2a109af6866d31fb9564971f56cdd920db4578fb0609a2"
+      }
+    },
+    {
+      "id": "COMP-80a034bf313e",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "applySourceText in features/invitation/sourceTemplateRuntime.ts has cyclomatic complexity 17 (33 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/sourceTemplateRuntime.ts",
+        "function": "applySourceText",
+        "line": 46,
+        "endLine": 78
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 17,
+        "nesting": 3,
+        "deepestLine": 55,
+        "length": 33
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/sourceTemplateRuntime.ts"
+        ],
+        "lines": [
+          46,
+          78
+        ],
+        "sha256": "591829a211887a3a2a565a932b2f892f81c6b586e09d0c6091b8a8dbe2a5892f"
+      }
+    },
+    {
+      "id": "COMP-7e56c667805b",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "bindOpeningAndAutoScroll in features/invitation/templateDomSync.ts has cyclomatic complexity 17 (117 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/templateDomSync.ts",
+        "function": "bindOpeningAndAutoScroll",
+        "line": 662,
+        "endLine": 778
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 17,
+        "nesting": 3,
+        "deepestLine": 748,
+        "length": 117
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/templateDomSync.ts"
+        ],
+        "lines": [
+          662,
+          778
+        ],
+        "sha256": "a4a71e5b81b122316cd1dfb3ea3805eec73cc5773837dee5b8729544205260ec"
+      }
+    },
+    {
+      "id": "COMP-f8a951fc693d",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "bindOpeningAndAutoScroll.<locals>.captureHandler in features/invitation/templateDomSync.ts has cyclomatic complexity 17 (36 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/templateDomSync.ts",
+        "function": "bindOpeningAndAutoScroll.<locals>.captureHandler",
+        "line": 703,
+        "endLine": 738
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 17,
+        "nesting": 2,
+        "deepestLine": 707,
+        "length": 36
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/templateDomSync.ts"
+        ],
+        "lines": [
+          703,
+          738
+        ],
+        "sha256": "038f10fce9d8f88e8d26c23ec71d4a6d5774277071324f928d4c36a2f188eacd"
+      }
+    },
+    {
+      "id": "COMP-eadd80f8ef02",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "checkTemplateScrollReveals in features/invitation/templateDomSync.ts has cyclomatic complexity 16 (29 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/templateDomSync.ts",
+        "function": "checkTemplateScrollReveals",
+        "line": 1201,
+        "endLine": 1229
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 16,
+        "nesting": 1,
+        "deepestLine": 1202,
+        "length": 29
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/templateDomSync.ts"
+        ],
+        "lines": [
+          1201,
+          1229
+        ],
+        "sha256": "c76cf22d7da423792dad18a94c4e38b5b9a8d301eb77e9276a16149a55a3a87f"
+      }
+    },
+    {
+      "id": "COMP-80991cf74927",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "preventTextCollisions in features/invitation/templateDomSync.ts has cyclomatic complexity 53 (83 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/templateDomSync.ts",
+        "function": "preventTextCollisions",
+        "line": 453,
+        "endLine": 535
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 53,
+        "nesting": 4,
+        "deepestLine": 528,
+        "length": 83
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/templateDomSync.ts"
+        ],
+        "lines": [
+          453,
+          535
+        ],
+        "sha256": "a9b650fb83aa746107d817de583bd4664c4464a46cd7fe5b33ddad89504beba8"
+      }
+    },
+    {
+      "id": "COMP-b337abaf7914",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "scanAndPrepareRevealNodes in features/invitation/templateDomSync.ts has cyclomatic complexity 33 (113 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/templateDomSync.ts",
+        "function": "scanAndPrepareRevealNodes",
+        "line": 1084,
+        "endLine": 1196
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 33,
+        "nesting": 3,
+        "deepestLine": 1184,
+        "length": 113
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/templateDomSync.ts"
+        ],
+        "lines": [
+          1084,
+          1196
+        ],
+        "sha256": "b2da2a124b92075a8c7095fb0857c1d287e4be5d8109b23be77786b4db51472c"
+      }
+    },
+    {
+      "id": "COMP-99974010b822",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "setupCineLoveCinematicReveals in features/invitation/templateDomSync.ts has cyclomatic complexity 21 (119 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/templateDomSync.ts",
+        "function": "setupCineLoveCinematicReveals",
+        "line": 1235,
+        "endLine": 1353
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 21,
+        "nesting": 2,
+        "deepestLine": 1269,
+        "length": 119
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/templateDomSync.ts"
+        ],
+        "lines": [
+          1235,
+          1353
+        ],
+        "sha256": "c9c49909b0671deb46194113b97edc852477b556184092c85ca148c28f3d2088"
+      }
+    },
+    {
+      "id": "COMP-7d8fc822ce13",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "startMotionDemo in features/invitation/templateDomSync.ts has cyclomatic complexity 35 (202 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/templateDomSync.ts",
+        "function": "startMotionDemo",
+        "line": 819,
+        "endLine": 1020
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 35,
+        "nesting": 3,
+        "deepestLine": 848,
+        "length": 202
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/templateDomSync.ts"
+        ],
+        "lines": [
+          819,
+          1020
+        ],
+        "sha256": "a854ac422d5136f2664af0d675ad815a6b918adfbe3ac4f872c297c51f3e117f"
+      }
+    },
+    {
+      "id": "COMP-e82537a0c8ef",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "stripCineLoveTextNodes in features/invitation/templateDomSync.ts has cyclomatic complexity 15 (33 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/templateDomSync.ts",
+        "function": "stripCineLoveTextNodes",
+        "line": 39,
+        "endLine": 71
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 15,
+        "nesting": 3,
+        "deepestLine": 63,
+        "length": 33
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/templateDomSync.ts"
+        ],
+        "lines": [
+          39,
+          71
+        ],
+        "sha256": "f3951854211b00d12f3be7585da03f18a1d94d6ba57774eb3f2fdc5cffaf8c81"
+      }
+    },
+    {
+      "id": "COMP-fbe2974866c3",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "trimTemplateTrailingWhitespace in features/invitation/templateDomSync.ts has cyclomatic complexity 21 (62 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/templateDomSync.ts",
+        "function": "trimTemplateTrailingWhitespace",
+        "line": 382,
+        "endLine": 443
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 21,
+        "nesting": 3,
+        "deepestLine": 425,
+        "length": 62
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/templateDomSync.ts"
+        ],
+        "lines": [
+          382,
+          443
+        ],
+        "sha256": "1dea66242f705cef49f8a040ce29bf6824f19b2010a5d7b10e49d2a34674c88b"
+      }
+    },
+    {
+      "id": "COMP-ff5a4215e18f",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "applyTemplateLayoutCorrections in features/invitation/templateLayoutCorrections.ts has cyclomatic complexity 277 (2949 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/templateLayoutCorrections.ts",
+        "function": "applyTemplateLayoutCorrections",
+        "line": 4,
+        "endLine": 2952
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 277,
+        "nesting": 5,
+        "deepestLine": 907,
+        "length": 2949
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/templateLayoutCorrections.ts"
+        ],
+        "lines": [
+          4,
+          2952
+        ],
+        "sha256": "64bdcc3beee467351a6e795741a433daaaf2dfe8e5aa97b2c8c0123daef9f520"
+      }
+    },
+    {
+      "id": "COMP-f9e82da28919",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "applyTemplateLayoutCorrections.<locals>.applyDepthOrder in features/invitation/templateLayoutCorrections.ts has cyclomatic complexity 31 (40 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/templateLayoutCorrections.ts",
+        "function": "applyTemplateLayoutCorrections.<locals>.applyDepthOrder",
+        "line": 72,
+        "endLine": 111
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 31,
+        "nesting": 4,
+        "deepestLine": 92,
+        "length": 40
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/templateLayoutCorrections.ts"
+        ],
+        "lines": [
+          72,
+          111
+        ],
+        "sha256": "d5707b4cab2024470372968dd57dd521880a43c406e56c51f44331e9f31f08c6"
+      }
+    },
+    {
+      "id": "COMP-6dddc86ee095",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "applyTemplateLayoutCorrections.<locals>.calendarWeekdays in features/invitation/templateLayoutCorrections.ts has cyclomatic complexity 16 (111 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/templateLayoutCorrections.ts",
+        "function": "applyTemplateLayoutCorrections.<locals>.calendarWeekdays",
+        "line": 1135,
+        "endLine": 1245
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 16,
+        "nesting": 3,
+        "deepestLine": 1161,
+        "length": 111
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/templateLayoutCorrections.ts"
+        ],
+        "lines": [
+          1135,
+          1245
+        ],
+        "sha256": "8f51119bfa13dbe24f2efe9ff266754d170718d83225486f59895879df017d8c"
+      }
+    },
+    {
+      "id": "COMP-6f2bdd74e25f",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "applyTemplateLayoutCorrections.<locals>.repair in features/invitation/templateLayoutCorrections.ts has cyclomatic complexity 22 (50 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/templateLayoutCorrections.ts",
+        "function": "applyTemplateLayoutCorrections.<locals>.repair",
+        "line": 119,
+        "endLine": 168
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 22,
+        "nesting": 2,
+        "deepestLine": 137,
+        "length": 50
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/templateLayoutCorrections.ts"
+        ],
+        "lines": [
+          119,
+          168
+        ],
+        "sha256": "d73a6e74fe76bf4af7e3bc01dae52f654dc441ba914fd4fa995522074d972c8d"
+      }
+    },
+    {
+      "id": "COMP-04c73e2eddc3",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "applyTemplateLayoutCorrections.<locals>.specFor in features/invitation/templateLayoutCorrections.ts has cyclomatic complexity 20 (40 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/templateLayoutCorrections.ts",
+        "function": "applyTemplateLayoutCorrections.<locals>.specFor",
+        "line": 2850,
+        "endLine": 2889
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 20,
+        "nesting": 2,
+        "deepestLine": 2856,
+        "length": 40
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/templateLayoutCorrections.ts"
+        ],
+        "lines": [
+          2850,
+          2889
+        ],
+        "sha256": "6e0ea8daa6937cff39aa00983fe9b70ed91a434120abad1743a74e52cbaf3a2d"
+      }
+    },
+    {
+      "id": "COMP-0bf5b6fc02b5",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "installWeddingCoverV5 in features/invitation/weddingCoverV5.ts has cyclomatic complexity 87 (867 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/weddingCoverV5.ts",
+        "function": "installWeddingCoverV5",
+        "line": 10,
+        "endLine": 876
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 87,
+        "nesting": 2,
+        "deepestLine": 160,
+        "length": 867
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/weddingCoverV5.ts"
+        ],
+        "lines": [
+          10,
+          876
+        ],
+        "sha256": "ad050806577c5348ff92e1934b424543ac18a008fc5526cd555565e41f57545c"
+      }
+    },
+    {
+      "id": "COMP-1796ca733325",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "installWeddingCoverV5.<locals>.open in features/invitation/weddingCoverV5.ts has cyclomatic complexity 28 (337 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "features/invitation/weddingCoverV5.ts",
+        "function": "installWeddingCoverV5.<locals>.open",
+        "line": 399,
+        "endLine": 735
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 28,
+        "nesting": 3,
+        "deepestLine": 489,
+        "length": 337
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/weddingCoverV5.ts"
+        ],
+        "lines": [
+          399,
+          735
+        ],
+        "sha256": "585e14ff5005349c9dfb61b1d386e6c0ebe9f98bd745359a20756e43c1d2bc15"
+      }
+    },
+    {
+      "id": "COMP-d2f06cb4cc1c",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "HomePage in pages/HomePage.tsx has cyclomatic complexity 42 (1383 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "pages/HomePage.tsx",
+        "function": "HomePage",
+        "line": 590,
+        "endLine": 1972
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 42,
+        "nesting": 2,
+        "deepestLine": 827,
+        "length": 1383
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "pages/HomePage.tsx"
+        ],
+        "lines": [
+          590,
+          1972
+        ],
+        "sha256": "4df26391b043eb01028e3f4fa15a6d52dcfa80b44907c45db8c86f1b35596c41"
+      }
+    },
+    {
+      "id": "COMP-f17c0b0e5cdd",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "InvitationViewPage in pages/InvitationViewPage.tsx has cyclomatic complexity 51 (275 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "pages/InvitationViewPage.tsx",
+        "function": "InvitationViewPage",
+        "line": 80,
+        "endLine": 354
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 51,
+        "nesting": 2,
+        "deepestLine": 121,
+        "length": 275
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "pages/InvitationViewPage.tsx"
+        ],
+        "lines": [
+          80,
+          354
+        ],
+        "sha256": "29341091e9d8490c40a0a50f74f38c764533a634a95f1c829fc746442b2626e6"
+      }
+    },
+    {
+      "id": "COMP-22dd7e590e47",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "InvitationViewPage.<locals>.handleIframeLoad in pages/InvitationViewPage.tsx has cyclomatic complexity 36 (96 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "pages/InvitationViewPage.tsx",
+        "function": "InvitationViewPage.<locals>.handleIframeLoad",
+        "line": 174,
+        "endLine": 269
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 36,
+        "nesting": 4,
+        "deepestLine": 229,
+        "length": 96
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "pages/InvitationViewPage.tsx"
+        ],
+        "lines": [
+          174,
+          269
+        ],
+        "sha256": "0e437e5945ebdae24874265ed3fb881f559f945bfdc4cad4e17ea736646b7eba"
+      }
+    },
+    {
+      "id": "COMP-5eae29593031",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "mergeFromDto in pages/InvitationViewPage.tsx has cyclomatic complexity 26 (35 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "pages/InvitationViewPage.tsx",
+        "function": "mergeFromDto",
+        "line": 44,
+        "endLine": 78
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 26,
+        "nesting": 0,
+        "deepestLine": 44,
+        "length": 35
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "pages/InvitationViewPage.tsx"
+        ],
+        "lines": [
+          44,
+          78
+        ],
+        "sha256": "bd3356c61d23a9232079a9096682df2dfa649be7e5d9397b69fc4edae273092c"
+      }
+    },
+    {
+      "id": "COMP-98f00883d925",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "TemplateFeedPreviewPage in pages/TemplateFeedPreviewPage.tsx has cyclomatic complexity 19 (55 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "pages/TemplateFeedPreviewPage.tsx",
+        "function": "TemplateFeedPreviewPage",
+        "line": 7,
+        "endLine": 61
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 19,
+        "nesting": 1,
+        "deepestLine": 34,
+        "length": 55
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "pages/TemplateFeedPreviewPage.tsx"
+        ],
+        "lines": [
+          7,
+          61
+        ],
+        "sha256": "e53387c9da4ba48161f25e203ef5200e4c0580fb4ac3d87db76d2c22489d9828"
+      }
+    },
+    {
+      "id": "COMP-d0a96f994d1c",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "TemplateCollectionPage in pages/TemplatesPage.tsx has cyclomatic complexity 73 (929 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "pages/TemplatesPage.tsx",
+        "function": "TemplateCollectionPage",
+        "line": 136,
+        "endLine": 1064
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 73,
+        "nesting": 1,
+        "deepestLine": 181,
+        "length": 929
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "pages/TemplatesPage.tsx"
+        ],
+        "lines": [
+          136,
+          1064
+        ],
+        "sha256": "48899bd9b5e0aeb2824de9e0528e564d33ead793c11a9f0b6ac5f2913f9f183d"
+      }
+    },
+    {
+      "id": "COMP-7747d084d1dd",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "filterTemplates in services/catalogService.ts has cyclomatic complexity 32 (69 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "services/catalogService.ts",
+        "function": "filterTemplates",
+        "line": 65,
+        "endLine": 133
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 32,
+        "nesting": 1,
+        "deepestLine": 116,
+        "length": 69
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "services/catalogService.ts"
+        ],
+        "lines": [
+          65,
+          133
+        ],
+        "sha256": "2c2be0570be70faacd47092bcc823ae5aed9ec7f0abce62cce061ddff0b4f7e0"
+      }
+    },
+    {
+      "id": "COMP-759345f5e684",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "buildMatrix in utils/qrCode.ts has cyclomatic complexity 58 (164 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "utils/qrCode.ts",
+        "function": "buildMatrix",
+        "line": 128,
+        "endLine": 291
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 58,
+        "nesting": 5,
+        "deepestLine": 161,
+        "length": 164
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "utils/qrCode.ts"
+        ],
+        "lines": [
+          128,
+          291
+        ],
+        "sha256": "e8116a1392f5fa996468e640a23e9cfa4fbf86bb99039d93e97932d94cdfc787"
+      }
+    },
+    {
+      "id": "COMP-3ac8d6283945",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "buildMatrix.<locals>.drawFinder in utils/qrCode.ts has cyclomatic complexity 19 (11 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "utils/qrCode.ts",
+        "function": "buildMatrix.<locals>.drawFinder",
+        "line": 140,
+        "endLine": 150
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 19,
+        "nesting": 3,
+        "deepestLine": 144,
+        "length": 11
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "utils/qrCode.ts"
+        ],
+        "lines": [
+          140,
+          150
+        ],
+        "sha256": "ad1dda8a3858dd2cd7a52db0813f66b767bfc64ea9c2762c13de661de51851c7"
+      }
+    },
+    {
+      "id": "COUP-91b06bb4393b",
+      "code": "coupling/concentration",
+      "dimension": "coupling",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "features/cinelove-editor/CineLoveEditorPage.tsx is 5681 lines long (threshold 1500). A file this size is hard to review and to find things in; whether to split it depends on what it is responsible for.",
+      "subject": {
+        "file": "features/cinelove-editor/CineLoveEditorPage.tsx"
+      },
+      "evidence": {
+        "reasons": [
+          "file"
+        ],
+        "loc": 5681,
+        "module": "features-cinelove-editor",
+        "threshold": {
+          "fileLines": 1500
+        }
+      },
+      "supportedFixes": [
+        "look for groups of functions that are used together and by the same callers; each group can become its own file",
+        "if the file is one cohesive unit (a generated-like table, one long algorithm), accept the finding with that reason"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/cinelove-editor/CineLoveEditorPage.tsx"
+        ],
+        "sha256": "d2228adfed41a3fc01c2b6219107f717ead978ea93c1f233b0c34f2d866d0a92"
+      }
+    },
+    {
+      "id": "COUP-ebfbeb7da318",
+      "code": "coupling/concentration",
+      "dimension": "coupling",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "features/cinelove-editor/cineLoveCanvasBridge.ts is 2970 lines long (threshold 1500). A file this size is hard to review and to find things in; whether to split it depends on what it is responsible for.",
+      "subject": {
+        "file": "features/cinelove-editor/cineLoveCanvasBridge.ts"
+      },
+      "evidence": {
+        "reasons": [
+          "file"
+        ],
+        "loc": 2970,
+        "module": "features-cinelove-editor",
+        "threshold": {
+          "fileLines": 1500
+        }
+      },
+      "supportedFixes": [
+        "look for groups of functions that are used together and by the same callers; each group can become its own file",
+        "if the file is one cohesive unit (a generated-like table, one long algorithm), accept the finding with that reason"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/cinelove-editor/cineLoveCanvasBridge.ts"
+        ],
+        "sha256": "7310e9bbbb4c1152de7f5a2df5d7e5bb7ce2aff3e8dd6b27c683f2fc956e64af"
+      }
+    },
+    {
+      "id": "COUP-07a58c6b2549",
+      "code": "coupling/concentration",
+      "dimension": "coupling",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "features/invitation/archivedTemplateRepairs.ts is 3030 lines long (threshold 1500). A file this size is hard to review and to find things in; whether to split it depends on what it is responsible for.",
+      "subject": {
+        "file": "features/invitation/archivedTemplateRepairs.ts"
+      },
+      "evidence": {
+        "reasons": [
+          "file"
+        ],
+        "loc": 3030,
+        "module": "features-invitation",
+        "threshold": {
+          "fileLines": 1500
+        }
+      },
+      "supportedFixes": [
+        "look for groups of functions that are used together and by the same callers; each group can become its own file",
+        "if the file is one cohesive unit (a generated-like table, one long algorithm), accept the finding with that reason"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/archivedTemplateRepairs.ts"
+        ],
+        "sha256": "fb484b1303e78c774bf189b2deb6642ecc6a40d9326f848e2e4293400dd5ad88"
+      }
+    },
+    {
+      "id": "COUP-1663496c42d8",
+      "code": "coupling/concentration",
+      "dimension": "coupling",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "features/invitation/templateLayoutCorrections.ts is 2952 lines long (threshold 1500). A file this size is hard to review and to find things in; whether to split it depends on what it is responsible for.",
+      "subject": {
+        "file": "features/invitation/templateLayoutCorrections.ts"
+      },
+      "evidence": {
+        "reasons": [
+          "file"
+        ],
+        "loc": 2952,
+        "module": "features-invitation",
+        "threshold": {
+          "fileLines": 1500
+        }
+      },
+      "supportedFixes": [
+        "look for groups of functions that are used together and by the same callers; each group can become its own file",
+        "if the file is one cohesive unit (a generated-like table, one long algorithm), accept the finding with that reason"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/templateLayoutCorrections.ts"
+        ],
+        "sha256": "9fe2366e2bc46f47ab4c1899c8467adede3c3d700960ff115d96c3491c6d4993"
+      }
+    },
+    {
+      "id": "COUP-023507d3611f",
+      "code": "coupling/concentration",
+      "dimension": "coupling",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "pages/HomePage.tsx is 1972 lines long (threshold 1500). A file this size is hard to review and to find things in; whether to split it depends on what it is responsible for.",
+      "subject": {
+        "file": "pages/HomePage.tsx"
+      },
+      "evidence": {
+        "reasons": [
+          "file"
+        ],
+        "loc": 1972,
+        "module": "pages",
+        "threshold": {
+          "fileLines": 1500
+        }
+      },
+      "supportedFixes": [
+        "look for groups of functions that are used together and by the same callers; each group can become its own file",
+        "if the file is one cohesive unit (a generated-like table, one long algorithm), accept the finding with that reason"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "pages/HomePage.tsx"
+        ],
+        "sha256": "ba66e60e379a8c5f9386b338be52c6ff7879d3aeb0b92e5a46b90ad44701c975"
+      }
+    },
+    {
+      "id": "COUP-0f43567cfe8b",
+      "code": "coupling/concentration",
+      "dimension": "coupling",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "features/cinelove-editor: 6 of the other 12 modules depend on it directly or through other modules (50%). This is a static fact about where the project is concentrated, not proof that the module should be split.",
+      "subject": {
+        "module": "features-cinelove-editor"
+      },
+      "evidence": {
+        "reasons": [
+          "reach"
+        ],
+        "reach": {
+          "dependents": 6,
+          "direct": 3,
+          "dependencies": 4,
+          "modules": 12,
+          "share": 0.5,
+          "sample": [
+            "app",
+            "app-router",
+            "components-common",
+            "features-invitation",
+            "main",
+            "pages"
+          ]
+        },
+        "threshold": {
+          "reachShare": 0.5,
+          "sizeShare": 0.4,
+          "minModules": 6
+        }
+      },
+      "supportedFixes": [
+        "keep what dependents use small and stable: every change to it has to be checked against all of them",
+        "check whether most dependents need everything in it; a part only one or two modules use can live next to them",
+        "if this concentration is intended (a shared kernel, one cohesive responsibility), accept the finding with that reason"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/cinelove-editor/CineLoveEditorPage.tsx",
+          "features/cinelove-editor/cineLoveAutosave.ts",
+          "features/cinelove-editor/cineLoveCanvasBridge.ts",
+          "features/cinelove-editor/cineLoveTypes.ts"
+        ],
+        "sha256": "6b8242bc815825d0dac95e299123a41b606b8f99de25dbc14f9b9441ea73a99f"
+      }
+    },
+    {
+      "id": "COUP-07801a853dea",
+      "code": "coupling/concentration",
+      "dimension": "coupling",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "features/editor: 7 of the other 12 modules depend on it directly or through other modules (58%). This is a static fact about where the project is concentrated, not proof that the module should be split.",
+      "subject": {
+        "module": "features-editor"
+      },
+      "evidence": {
+        "reasons": [
+          "reach"
+        ],
+        "reach": {
+          "dependents": 7,
+          "direct": 2,
+          "dependencies": 1,
+          "modules": 12,
+          "share": 0.58,
+          "sample": [
+            "app",
+            "app-router",
+            "components-common",
+            "features-cinelove-editor",
+            "features-invitation",
+            "main",
+            "pages"
+          ]
+        },
+        "threshold": {
+          "reachShare": 0.5,
+          "sizeShare": 0.4,
+          "minModules": 6
+        }
+      },
+      "supportedFixes": [
+        "keep what dependents use small and stable: every change to it has to be checked against all of them",
+        "check whether most dependents need everything in it; a part only one or two modules use can live next to them",
+        "if this concentration is intended (a shared kernel, one cohesive responsibility), accept the finding with that reason"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/editor/editorConstants.ts"
+        ],
+        "sha256": "4e2b7498a0bf41bb53635a9e48a809e14d09837d541252347ccc25de82f3f65c"
+      }
+    },
+    {
+      "id": "COUP-9a8ca0c498bf",
+      "code": "coupling/concentration",
+      "dimension": "coupling",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "features/invitation: 6 of the other 12 modules depend on it directly or through other modules (50%); it holds 44% of the analyzed source lines (14067 of 31671, in 25 files). This is a static fact about where the project is concentrated, not proof that the module should be split.",
+      "subject": {
+        "module": "features-invitation"
+      },
+      "evidence": {
+        "reasons": [
+          "reach",
+          "size"
+        ],
+        "reach": {
+          "dependents": 6,
+          "direct": 3,
+          "dependencies": 5,
+          "modules": 12,
+          "share": 0.5,
+          "sample": [
+            "app",
+            "app-router",
+            "components-common",
+            "features-cinelove-editor",
+            "main",
+            "pages"
+          ]
+        },
+        "size": {
+          "loc": 14067,
+          "totalLoc": 31671,
+          "files": 25,
+          "share": 0.44
+        },
+        "threshold": {
+          "reachShare": 0.5,
+          "sizeShare": 0.4,
+          "minModules": 6
+        }
+      },
+      "supportedFixes": [
+        "keep what dependents use small and stable: every change to it has to be checked against all of them",
+        "check whether most dependents need everything in it; a part only one or two modules use can live next to them",
+        "list the reasons this module changes; parts that change for different reasons are candidates to separate",
+        "if this concentration is intended (a shared kernel, one cohesive responsibility), accept the finding with that reason"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/invitation/ChineseLuxuryInvitation.tsx",
+          "features/invitation/CineLoveFeedPreview.tsx",
+          "features/invitation/Ornaments.tsx",
+          "features/invitation/animations/animationEngine.ts",
+          "features/invitation/animations/animationKeyframes.ts",
+          "features/invitation/animations/animationRegistry.ts",
+          "features/invitation/animations/transitionKey.ts",
+          "features/invitation/archivedTemplateRepairs.ts",
+          "features/invitation/bespokeEntryCovers.ts",
+          "features/invitation/demoFormGuard.ts",
+          "features/invitation/demoWishes.ts",
+          "features/invitation/fonts/templateFontLoader.ts",
+          "features/invitation/fonts/templateFontRegistry.ts",
+          "features/invitation/heroOpeningMotion.ts",
+          "features/invitation/legacyTemplatePreparation.ts",
+          "features/invitation/previewMessagesConfig.ts",
+          "features/invitation/sourceOpening.ts",
+          "features/invitation/sourceTemplateRuntime.ts",
+          "features/invitation/sourceTemplateTypes.ts",
+          "features/invitation/templateCleanImages.ts",
+          "features/invitation/templateDomSync.ts",
+          "features/invitation/templateEnvelopeDefaults.ts",
+          "features/invitation/templateLayoutCorrections.ts",
+          "features/invitation/useDemoWishes.ts",
+          "features/invitation/weddingCoverV5.ts"
+        ],
+        "sha256": "d1e382c4ad22c099957ba033d9d90711159c6054133abd1b36853f31fa64941e"
+      }
+    },
+    {
+      "id": "COUP-2f50fb3d5bfb",
+      "code": "coupling/concentration",
+      "dimension": "coupling",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "services: 7 of the other 12 modules depend on it directly or through other modules (58%). This is a static fact about where the project is concentrated, not proof that the module should be split.",
+      "subject": {
+        "module": "services"
+      },
+      "evidence": {
+        "reasons": [
+          "reach"
+        ],
+        "reach": {
+          "dependents": 7,
+          "direct": 4,
+          "dependencies": 1,
+          "modules": 12,
+          "share": 0.58,
+          "sample": [
+            "app",
+            "app-router",
+            "components-common",
+            "features-cinelove-editor",
+            "features-invitation",
+            "main",
+            "pages"
+          ]
+        },
+        "threshold": {
+          "reachShare": 0.5,
+          "sizeShare": 0.4,
+          "minModules": 6
+        }
+      },
+      "supportedFixes": [
+        "keep what dependents use small and stable: every change to it has to be checked against all of them",
+        "check whether most dependents need everything in it; a part only one or two modules use can live next to them",
+        "if this concentration is intended (a shared kernel, one cohesive responsibility), accept the finding with that reason"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "services/apiClient.ts",
+          "services/authService.ts",
+          "services/catalogData.ts",
+          "services/catalogService.ts",
+          "services/invitationService.ts",
+          "services/mediaService.ts",
+          "services/orderService.ts",
+          "services/rsvpService.ts"
+        ],
+        "sha256": "d5c7b0dbaf9bb0d82ecdcdcacc1641327a64f87cbdf39225dafe53387dde2507"
+      }
+    },
+    {
+      "id": "COUP-2d97f2c21f5c",
+      "code": "coupling/concentration",
+      "dimension": "coupling",
+      "severity": "info",
+      "confidence": 1,
+      "message": "types: 9 of the other 12 modules depend on it directly or through other modules (75%). It depends on no other module, the usual shape of a shared kernel: keep it small and stable.",
+      "subject": {
+        "module": "types"
+      },
+      "evidence": {
+        "reasons": [
+          "reach"
+        ],
+        "reach": {
+          "dependents": 9,
+          "direct": 7,
+          "dependencies": 0,
+          "modules": 12,
+          "share": 0.75,
+          "sample": [
+            "app",
+            "app-router",
+            "components-common",
+            "features-cinelove-editor",
+            "features-editor",
+            "features-invitation",
+            "main",
+            "pages",
+            "services"
+          ]
+        },
+        "threshold": {
+          "reachShare": 0.5,
+          "sizeShare": 0.4,
+          "minModules": 6
+        }
+      },
+      "supportedFixes": [
+        "keep what dependents use small and stable: every change to it has to be checked against all of them",
+        "check whether most dependents need everything in it; a part only one or two modules use can live next to them",
+        "if this concentration is intended (a shared kernel, one cohesive responsibility), accept the finding with that reason"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "types/domain.ts"
+        ],
+        "sha256": "60b58250e76c37ba3893869d23b8e7715653013062f875d4d421fc11c28ec45e"
+      }
+    },
+    {
+      "id": "COUP-ae877a36a168",
+      "code": "coupling/concentration",
+      "dimension": "coupling",
+      "severity": "info",
+      "confidence": 1,
+      "message": "utils: 7 of the other 12 modules depend on it directly or through other modules (58%). It depends on no other module, the usual shape of a shared kernel: keep it small and stable.",
+      "subject": {
+        "module": "utils"
+      },
+      "evidence": {
+        "reasons": [
+          "reach"
+        ],
+        "reach": {
+          "dependents": 7,
+          "direct": 3,
+          "dependencies": 0,
+          "modules": 12,
+          "share": 0.58,
+          "sample": [
+            "app",
+            "app-router",
+            "components-common",
+            "features-cinelove-editor",
+            "features-invitation",
+            "main",
+            "pages"
+          ]
+        },
+        "threshold": {
+          "reachShare": 0.5,
+          "sizeShare": 0.4,
+          "minModules": 6
+        }
+      },
+      "supportedFixes": [
+        "keep what dependents use small and stable: every change to it has to be checked against all of them",
+        "check whether most dependents need everything in it; a part only one or two modules use can live next to them",
+        "if this concentration is intended (a shared kernel, one cohesive responsibility), accept the finding with that reason"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "utils/qrCode.ts"
+        ],
+        "sha256": "b06103344a38f3ead018e344f1babcabc6963b4a94eb278215ca81b5c7aa87b9"
+      }
+    },
+    {
+      "id": "COUP-78101c62c426",
+      "code": "coupling/cycle",
+      "dimension": "coupling",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "2 modules form a package-level dependency component containing deferred, conditional, or type-only edges: features/cinelove-editor → features/invitation → features/cinelove-editor. This grouping does not establish initialization behavior; it may also contain module-scope subcycles.",
+      "subject": {
+        "modules": [
+          "features-cinelove-editor",
+          "features-invitation"
+        ]
+      },
+      "evidence": {
+        "kind": "mixed",
+        "path": [
+          "features-cinelove-editor",
+          "features-invitation"
+        ],
+        "edges": [
+          {
+            "from": "features-cinelove-editor",
+            "to": "features-invitation",
+            "weight": 8,
+            "lazy": 0,
+            "deferred": false
+          },
+          {
+            "from": "features-invitation",
+            "to": "features-cinelove-editor",
+            "weight": 1,
+            "lazy": 1,
+            "deferred": true
+          }
+        ],
+        "closingLazyImports": [
+          {
+            "file": "features/invitation/CineLoveFeedPreview.tsx",
+            "line": 616,
+            "to": "features/cinelove-editor/cineLoveCanvasBridge.ts"
+          }
+        ],
+        "imports": [
+          {
+            "file": "features/cinelove-editor/CineLoveEditorPage.tsx",
+            "line": 60,
+            "to": "features/invitation/templateDomSync.ts"
+          },
+          {
+            "file": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+            "line": 1,
+            "to": "features/invitation/weddingCoverV5.ts"
+          },
+          {
+            "file": "features/invitation/CineLoveFeedPreview.tsx",
+            "line": 616,
+            "to": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+            "lazy": true,
+            "deferred": true
+          }
+        ],
+        "totalImports": 9,
+        "threshold": null
+      },
+      "supportedFixes": [
+        "move the shared piece both sides need into a new leaf module",
+        "invert one edge by passing the dependency in as a parameter",
+        "if one direction is a single import, check whether it is a convenience re-export that can be dropped"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "features/cinelove-editor/CineLoveEditorPage.tsx",
+          "features/cinelove-editor/cineLoveAutosave.ts",
+          "features/cinelove-editor/cineLoveCanvasBridge.ts",
+          "features/cinelove-editor/cineLoveTypes.ts",
+          "features/invitation/ChineseLuxuryInvitation.tsx",
+          "features/invitation/CineLoveFeedPreview.tsx",
+          "features/invitation/Ornaments.tsx",
+          "features/invitation/animations/animationEngine.ts",
+          "features/invitation/animations/animationKeyframes.ts",
+          "features/invitation/animations/animationRegistry.ts",
+          "features/invitation/animations/transitionKey.ts",
+          "features/invitation/archivedTemplateRepairs.ts",
+          "features/invitation/bespokeEntryCovers.ts",
+          "features/invitation/demoFormGuard.ts",
+          "features/invitation/demoWishes.ts",
+          "features/invitation/fonts/templateFontLoader.ts",
+          "features/invitation/fonts/templateFontRegistry.ts",
+          "features/invitation/heroOpeningMotion.ts",
+          "features/invitation/legacyTemplatePreparation.ts",
+          "features/invitation/previewMessagesConfig.ts",
+          "features/invitation/sourceOpening.ts",
+          "features/invitation/sourceTemplateRuntime.ts",
+          "features/invitation/sourceTemplateTypes.ts",
+          "features/invitation/templateCleanImages.ts",
+          "features/invitation/templateDomSync.ts",
+          "features/invitation/templateEnvelopeDefaults.ts",
+          "features/invitation/templateLayoutCorrections.ts",
+          "features/invitation/useDemoWishes.ts",
+          "features/invitation/weddingCoverV5.ts"
+        ],
+        "sha256": "81a2c4ccf1a98bb6d39974817cc17b1040bbc9b2cb5b9db5905376c74ecaa45a"
+      }
+    },
+    {
+      "id": "COUP-bcec74ae6a19",
+      "code": "coupling/internal-leak",
+      "dimension": "coupling",
+      "severity": "info",
+      "confidence": 1,
+      "message": "features/cinelove-editor has no entry file: 3 modules import 4 of its 4 files directly (7 imports).",
+      "subject": {
+        "module": "features-cinelove-editor"
+      },
+      "evidence": {
+        "entries": [],
+        "entrySource": "none",
+        "internalFiles": [
+          "features/cinelove-editor/CineLoveEditorPage.tsx",
+          "features/cinelove-editor/cineLoveAutosave.ts",
+          "features/cinelove-editor/cineLoveCanvasBridge.ts",
+          "features/cinelove-editor/cineLoveTypes.ts"
+        ],
+        "moduleFiles": 4,
+        "consumers": [
+          "app-router",
+          "features-invitation",
+          "pages"
+        ],
+        "viaEntry": 0,
+        "totalImports": 7,
+        "files": [
+          "app/router/AppRouter.tsx",
+          "features/invitation/CineLoveFeedPreview.tsx",
+          "pages/InvitationViewPage.tsx",
+          "pages/MyPagesPage.tsx"
+        ],
+        "imports": [
+          {
+            "file": "app/router/AppRouter.tsx",
+            "line": 36,
+            "to": "features/cinelove-editor/CineLoveEditorPage.tsx",
+            "lazy": true
+          },
+          {
+            "file": "features/invitation/CineLoveFeedPreview.tsx",
+            "line": 616,
+            "to": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+            "lazy": true
+          },
+          {
+            "file": "pages/InvitationViewPage.tsx",
+            "line": 3,
+            "to": "features/cinelove-editor/cineLoveAutosave.ts"
+          },
+          {
+            "file": "pages/InvitationViewPage.tsx",
+            "line": 4,
+            "to": "features/cinelove-editor/cineLoveTypes.ts",
+            "typeOnly": true
+          },
+          {
+            "file": "pages/InvitationViewPage.tsx",
+            "line": 5,
+            "to": "features/cinelove-editor/cineLoveCanvasBridge.ts"
+          },
+          {
+            "file": "pages/MyPagesPage.tsx",
+            "line": 14,
+            "to": "features/cinelove-editor/cineLoveAutosave.ts"
+          },
+          {
+            "file": "pages/MyPagesPage.tsx",
+            "line": 20,
+            "to": "features/cinelove-editor/cineLoveTypes.ts",
+            "typeOnly": true
+          }
+        ],
+        "threshold": {
+          "minFiles": 3
+        }
+      },
+      "supportedFixes": [
+        "add an entry file to features/cinelove-editor that re-exports what other modules use, and import from it",
+        "if deep imports are the project convention, set rules.coupling.internalLeak.entries or ignore the rule in the analysis config"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "app/router/AppRouter.tsx",
+          "features/cinelove-editor/CineLoveEditorPage.tsx",
+          "features/cinelove-editor/cineLoveAutosave.ts",
+          "features/cinelove-editor/cineLoveCanvasBridge.ts",
+          "features/cinelove-editor/cineLoveTypes.ts",
+          "features/invitation/CineLoveFeedPreview.tsx",
+          "pages/InvitationViewPage.tsx",
+          "pages/MyPagesPage.tsx"
+        ],
+        "sha256": "959ed83f387c61b8a9c28217bc74398778997c0d883b754ae1094b2a95a9a845"
+      }
+    },
+    {
+      "id": "COUP-e4b8b8002e28",
+      "code": "coupling/internal-leak",
+      "dimension": "coupling",
+      "severity": "info",
+      "confidence": 1,
+      "message": "features/invitation has no entry file: 3 modules import 13 of its 25 files directly (20 imports).",
+      "subject": {
+        "module": "features-invitation"
+      },
+      "evidence": {
+        "entries": [],
+        "entrySource": "none",
+        "internalFiles": [
+          "features/invitation/ChineseLuxuryInvitation.tsx",
+          "features/invitation/CineLoveFeedPreview.tsx",
+          "features/invitation/bespokeEntryCovers.ts",
+          "features/invitation/demoFormGuard.ts",
+          "features/invitation/demoWishes.ts",
+          "features/invitation/fonts/templateFontLoader.ts",
+          "features/invitation/previewMessagesConfig.ts",
+          "features/invitation/sourceOpening.ts",
+          "features/invitation/sourceTemplateRuntime.ts",
+          "features/invitation/templateCleanImages.ts",
+          "features/invitation/templateDomSync.ts",
+          "features/invitation/useDemoWishes.ts",
+          "features/invitation/weddingCoverV5.ts"
+        ],
+        "moduleFiles": 25,
+        "consumers": [
+          "components-common",
+          "features-cinelove-editor",
+          "pages"
+        ],
+        "viaEntry": 0,
+        "totalImports": 20,
+        "files": [
+          "components/common/FloatingPreviewWishes.tsx",
+          "components/common/InvitationDemoModal.tsx",
+          "components/common/TemplateCardLivePreview.tsx",
+          "components/common/TemplatePreviewMessages.tsx",
+          "features/cinelove-editor/CineLoveEditorPage.tsx",
+          "features/cinelove-editor/cineLoveCanvasBridge.ts",
+          "pages/InvitationViewPage.tsx",
+          "pages/TemplateFeedPreviewPage.tsx"
+        ],
+        "imports": [
+          {
+            "file": "components/common/FloatingPreviewWishes.tsx",
+            "line": 2,
+            "to": "features/invitation/demoWishes.ts",
+            "typeOnly": true
+          },
+          {
+            "file": "components/common/FloatingPreviewWishes.tsx",
+            "line": 3,
+            "to": "features/invitation/previewMessagesConfig.ts"
+          },
+          {
+            "file": "components/common/InvitationDemoModal.tsx",
+            "line": 17,
+            "to": "features/invitation/CineLoveFeedPreview.tsx",
+            "lazy": true
+          },
+          {
+            "file": "components/common/TemplateCardLivePreview.tsx",
+            "line": 5,
+            "to": "features/invitation/demoFormGuard.ts"
+          },
+          {
+            "file": "components/common/TemplateCardLivePreview.tsx",
+            "line": 6,
+            "to": "features/invitation/previewMessagesConfig.ts"
+          },
+          {
+            "file": "components/common/TemplateCardLivePreview.tsx",
+            "line": 36,
+            "to": "features/invitation/templateDomSync.ts",
+            "lazy": true
+          },
+          {
+            "file": "components/common/TemplatePreviewMessages.tsx",
+            "line": 3,
+            "to": "features/invitation/useDemoWishes.ts"
+          },
+          {
+            "file": "components/common/TemplatePreviewMessages.tsx",
+            "line": 4,
+            "to": "features/invitation/demoFormGuard.ts"
+          },
+          {
+            "file": "components/common/TemplatePreviewMessages.tsx",
+            "line": 6,
+            "to": "features/invitation/previewMessagesConfig.ts"
+          },
+          {
+            "file": "features/cinelove-editor/CineLoveEditorPage.tsx",
+            "line": 60,
+            "to": "features/invitation/templateDomSync.ts"
+          },
+          {
+            "file": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+            "line": 1,
+            "to": "features/invitation/weddingCoverV5.ts"
+          },
+          {
+            "file": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+            "line": 2,
+            "to": "features/invitation/sourceOpening.ts"
+          },
+          {
+            "file": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+            "line": 3,
+            "to": "features/invitation/sourceTemplateRuntime.ts"
+          },
+          {
+            "file": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+            "line": 4,
+            "to": "features/invitation/bespokeEntryCovers.ts"
+          },
+          {
+            "file": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+            "line": 6,
+            "to": "features/invitation/templateDomSync.ts"
+          },
+          {
+            "file": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+            "line": 15,
+            "to": "features/invitation/fonts/templateFontLoader.ts"
+          },
+          {
+            "file": "features/cinelove-editor/cineLoveCanvasBridge.ts",
+            "line": 16,
+            "to": "features/invitation/templateCleanImages.ts"
+          },
+          {
+            "file": "pages/InvitationViewPage.tsx",
+            "line": 10,
+            "to": "features/invitation/ChineseLuxuryInvitation.tsx"
+          },
+          {
+            "file": "pages/InvitationViewPage.tsx",
+            "line": 12,
+            "to": "features/invitation/templateDomSync.ts"
+          },
+          {
+            "file": "pages/TemplateFeedPreviewPage.tsx",
+            "line": 4,
+            "to": "features/invitation/CineLoveFeedPreview.tsx"
+          }
+        ],
+        "threshold": {
+          "minFiles": 3
+        }
+      },
+      "supportedFixes": [
+        "add an entry file to features/invitation that re-exports what other modules use, and import from it",
+        "if deep imports are the project convention, set rules.coupling.internalLeak.entries or ignore the rule in the analysis config"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "components/common/FloatingPreviewWishes.tsx",
+          "components/common/InvitationDemoModal.tsx",
+          "components/common/TemplateCardLivePreview.tsx",
+          "components/common/TemplatePreviewMessages.tsx",
+          "features/cinelove-editor/CineLoveEditorPage.tsx",
+          "features/cinelove-editor/cineLoveCanvasBridge.ts",
+          "features/invitation/ChineseLuxuryInvitation.tsx",
+          "features/invitation/CineLoveFeedPreview.tsx",
+          "features/invitation/bespokeEntryCovers.ts",
+          "features/invitation/demoFormGuard.ts",
+          "features/invitation/demoWishes.ts",
+          "features/invitation/fonts/templateFontLoader.ts",
+          "features/invitation/previewMessagesConfig.ts",
+          "features/invitation/sourceOpening.ts",
+          "features/invitation/sourceTemplateRuntime.ts",
+          "features/invitation/templateCleanImages.ts",
+          "features/invitation/templateDomSync.ts",
+          "features/invitation/useDemoWishes.ts",
+          "features/invitation/weddingCoverV5.ts",
+          "pages/InvitationViewPage.tsx",
+          "pages/TemplateFeedPreviewPage.tsx"
+        ],
+        "sha256": "a97f8fe5bd2ad2726377cd7f7188705c225e02f160397e69c3962e608c1c1411"
+      }
+    },
+    {
+      "id": "COUP-ac7f4672f397",
+      "code": "coupling/internal-leak",
+      "dimension": "coupling",
+      "severity": "info",
+      "confidence": 1,
+      "message": "pages has no entry file: 1 module imports 8 of its 8 files directly (8 imports).",
+      "subject": {
+        "module": "pages"
+      },
+      "evidence": {
+        "entries": [],
+        "entrySource": "none",
+        "internalFiles": [
+          "pages/GuidePage.tsx",
+          "pages/HomePage.tsx",
+          "pages/InvitationViewPage.tsx",
+          "pages/LegalPage.tsx",
+          "pages/MyPagesPage.tsx",
+          "pages/PricingPage.tsx",
+          "pages/TemplateFeedPreviewPage.tsx",
+          "pages/TemplatesPage.tsx"
+        ],
+        "moduleFiles": 8,
+        "consumers": [
+          "app-router"
+        ],
+        "viaEntry": 0,
+        "totalImports": 8,
+        "files": [
+          "app/router/AppRouter.tsx"
+        ],
+        "imports": [
+          {
+            "file": "app/router/AppRouter.tsx",
+            "line": 5,
+            "to": "pages/HomePage.tsx"
+          },
+          {
+            "file": "app/router/AppRouter.tsx",
+            "line": 21,
+            "to": "pages/TemplatesPage.tsx",
+            "lazy": true
+          },
+          {
+            "file": "app/router/AppRouter.tsx",
+            "line": 24,
+            "to": "pages/PricingPage.tsx",
+            "lazy": true
+          },
+          {
+            "file": "app/router/AppRouter.tsx",
+            "line": 27,
+            "to": "pages/GuidePage.tsx",
+            "lazy": true
+          },
+          {
+            "file": "app/router/AppRouter.tsx",
+            "line": 30,
+            "to": "pages/LegalPage.tsx",
+            "lazy": true
+          },
+          {
+            "file": "app/router/AppRouter.tsx",
+            "line": 33,
+            "to": "pages/InvitationViewPage.tsx",
+            "lazy": true
+          },
+          {
+            "file": "app/router/AppRouter.tsx",
+            "line": 41,
+            "to": "pages/MyPagesPage.tsx",
+            "lazy": true
+          },
+          {
+            "file": "app/router/AppRouter.tsx",
+            "line": 44,
+            "to": "pages/TemplateFeedPreviewPage.tsx",
+            "lazy": true
+          }
+        ],
+        "threshold": {
+          "minFiles": 3
+        }
+      },
+      "supportedFixes": [
+        "add an entry file to pages that re-exports what other modules use, and import from it",
+        "if deep imports are the project convention, set rules.coupling.internalLeak.entries or ignore the rule in the analysis config"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "app/router/AppRouter.tsx",
+          "pages/GuidePage.tsx",
+          "pages/HomePage.tsx",
+          "pages/InvitationViewPage.tsx",
+          "pages/LegalPage.tsx",
+          "pages/MyPagesPage.tsx",
+          "pages/PricingPage.tsx",
+          "pages/TemplateFeedPreviewPage.tsx",
+          "pages/TemplatesPage.tsx"
+        ],
+        "sha256": "738ad9ad54096e3c48cb472caf38e881919ffb5742ef843ff4dae35bc1d3b9d3"
+      }
+    },
+    {
+      "id": "COUP-33d2beafe95b",
+      "code": "coupling/internal-leak",
+      "dimension": "coupling",
+      "severity": "info",
+      "confidence": 1,
+      "message": "services has no entry file: 4 modules import 4 of its 8 files directly (13 imports).",
+      "subject": {
+        "module": "services"
+      },
+      "evidence": {
+        "entries": [],
+        "entrySource": "none",
+        "internalFiles": [
+          "services/catalogData.ts",
+          "services/catalogService.ts",
+          "services/invitationService.ts",
+          "services/rsvpService.ts"
+        ],
+        "moduleFiles": 8,
+        "consumers": [
+          "app-router",
+          "features-cinelove-editor",
+          "features-invitation",
+          "pages"
+        ],
+        "viaEntry": 0,
+        "totalImports": 13,
+        "files": [
+          "app/router/AppRouter.tsx",
+          "features/cinelove-editor/CineLoveEditorPage.tsx",
+          "features/cinelove-editor/cineLoveAutosave.ts",
+          "features/invitation/ChineseLuxuryInvitation.tsx",
+          "pages/GuidePage.tsx",
+          "pages/HomePage.tsx",
+          "pages/InvitationViewPage.tsx",
+          "pages/PricingPage.tsx",
+          "pages/TemplateFeedPreviewPage.tsx",
+          "pages/TemplatesPage.tsx"
+        ],
+        "imports": [
+          {
+            "file": "app/router/AppRouter.tsx",
+            "line": 6,
+            "to": "services/catalogData.ts"
+          },
+          {
+            "file": "features/cinelove-editor/CineLoveEditorPage.tsx",
+            "line": 70,
+            "to": "services/catalogData.ts"
+          },
+          {
+            "file": "features/cinelove-editor/cineLoveAutosave.ts",
+            "line": 1,
+            "to": "services/catalogData.ts"
+          },
+          {
+            "file": "features/cinelove-editor/cineLoveAutosave.ts",
+            "line": 2,
+            "to": "services/invitationService.ts"
+          },
+          {
+            "file": "features/invitation/ChineseLuxuryInvitation.tsx",
+            "line": 4,
+            "to": "services/rsvpService.ts"
+          },
+          {
+            "file": "pages/GuidePage.tsx",
+            "line": 5,
+            "to": "services/catalogService.ts"
+          },
+          {
+            "file": "pages/HomePage.tsx",
+            "line": 21,
+            "to": "services/catalogService.ts"
+          },
+          {
+            "file": "pages/InvitationViewPage.tsx",
+            "line": 19,
+            "to": "services/catalogData.ts"
+          },
+          {
+            "file": "pages/InvitationViewPage.tsx",
+            "line": 20,
+            "to": "services/invitationService.ts"
+          },
+          {
+            "file": "pages/PricingPage.tsx",
+            "line": 4,
+            "to": "services/catalogService.ts"
+          },
+          {
+            "file": "pages/TemplateFeedPreviewPage.tsx",
+            "line": 3,
+            "to": "services/catalogData.ts"
+          },
+          {
+            "file": "pages/TemplatesPage.tsx",
+            "line": 15,
+            "to": "services/catalogData.ts"
+          },
+          {
+            "file": "pages/TemplatesPage.tsx",
+            "line": 22,
+            "to": "services/catalogService.ts"
+          }
+        ],
+        "threshold": {
+          "minFiles": 3
+        }
+      },
+      "supportedFixes": [
+        "add an entry file to services that re-exports what other modules use, and import from it",
+        "if deep imports are the project convention, set rules.coupling.internalLeak.entries or ignore the rule in the analysis config"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "app/router/AppRouter.tsx",
+          "features/cinelove-editor/CineLoveEditorPage.tsx",
+          "features/cinelove-editor/cineLoveAutosave.ts",
+          "features/invitation/ChineseLuxuryInvitation.tsx",
+          "pages/GuidePage.tsx",
+          "pages/HomePage.tsx",
+          "pages/InvitationViewPage.tsx",
+          "pages/PricingPage.tsx",
+          "pages/TemplateFeedPreviewPage.tsx",
+          "pages/TemplatesPage.tsx",
+          "services/catalogData.ts",
+          "services/catalogService.ts",
+          "services/invitationService.ts",
+          "services/rsvpService.ts"
+        ],
+        "sha256": "d6663f453bccd047ca572b529089617a0794c508b39b85b97e6edb68e557f4d2"
+      }
+    }
+  ]
+}

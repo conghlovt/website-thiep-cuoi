@@ -1,0 +1,57 @@
+{
+  "motion": {
+    "normal": [
+      {
+        "offset": -560,
+        "transform": "matrix(0.998622, 0.0524784, -0.0524784, 0.998622, 24.0654, 13.5368)",
+        "x": 24.065384615384616,
+        "textOpacity": "1"
+      },
+      {
+        "offset": -340,
+        "transform": "matrix(0.999583, 0.0288694, -0.0288694, 0.999583, 13.2346, 7.44447)",
+        "x": 13.234615384615385,
+        "textOpacity": "1"
+      },
+      {
+        "offset": -120,
+        "transform": "matrix(0.999986, 0.00524435, -0.00524435, 0.999986, 2.40385, 1.35216)",
+        "x": 2.4038461538461533,
+        "textOpacity": "1"
+      },
+      {
+        "offset": 80,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "x": 0,
+        "textOpacity": "1"
+      }
+    ],
+    "reduced": [
+      {
+        "offset": -560,
+        "transform": "none",
+        "x": 0,
+        "textOpacity": "1"
+      },
+      {
+        "offset": -340,
+        "transform": "none",
+        "x": 0,
+        "textOpacity": "1"
+      },
+      {
+        "offset": -120,
+        "transform": "none",
+        "x": 0,
+        "textOpacity": "1"
+      },
+      {
+        "offset": 80,
+        "transform": "none",
+        "x": 0,
+        "textOpacity": "1"
+      }
+    ]
+  },
+  "limitations": "CDP scroll samples, not FPS or physical-device performance; 720px is a narrow layout equivalent to half a1440px viewport, not native browser zoom."
+}

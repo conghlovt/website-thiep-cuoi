@@ -1,0 +1,73 @@
+{
+  "schema": {
+    "v11Applied": true,
+    "avatarColumn": true
+  },
+  "checks": {
+    "registerAvatarNullable": true,
+    "loginAvatarNullable": true,
+    "meAvatarNullable": true,
+    "emailAccountGoogleLinkedFalse": true,
+    "ownInvitationListed": true,
+    "publicSubmissionsPreserved": true,
+    "ownerPrivateRead200": true,
+    "attendingCountExcludesDeclined": true,
+    "otherOwnerDenied404": true,
+    "anonymousPrivateReadDenied": true,
+    "publicWishesSafeFieldsOnly": true
+  },
+  "cleanup": {
+    "invitationDeletedByOwnerApi": true,
+    "usersDeleted": 2,
+    "usersRemaining": 0,
+    "invitationsRemaining": 0,
+    "responsesRemaining": 0,
+    "allRemoved": true
+  },
+  "contract": {
+    "userFields": [
+      "avatarUrl",
+      "createdAt",
+      "email",
+      "fullName",
+      "googleLinked",
+      "id",
+      "phoneNumber",
+      "planTier",
+      "role"
+    ],
+    "invitationFields": [
+      "allowSearchIndex",
+      "brideBirthOrder",
+      "brideFirst",
+      "brideName",
+      "brideParents",
+      "brideShortName",
+      "editorData",
+      "envelopeGreeting",
+      "groomBirthOrder",
+      "groomName",
+      "groomParents",
+      "groomShortName",
+      "id",
+      "invitationMessage",
+      "isPublished",
+      "lunarDateLabel",
+      "mapUrl",
+      "musicTrackId",
+      "musicUrl",
+      "primaryColor",
+      "secondaryColor",
+      "slug",
+      "storyContent",
+      "templateId",
+      "thankYouNote",
+      "updatedAt",
+      "venueAddress",
+      "venueName",
+      "viewCount",
+      "weddingDate"
+    ]
+  },
+  "allPassed": true
+}

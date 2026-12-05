@@ -1,0 +1,121 @@
+{
+  "count": 13,
+  "allPassed": true,
+  "equivalentCases": 7080,
+  "lookup": {
+    "iterations": 30000,
+    "original": {
+      "ms": 559.9037999999999,
+      "checksum": 485411
+    },
+    "indexed": {
+      "ms": 22.062599999999975,
+      "checksum": 485411
+    }
+  },
+  "preview": {
+    "samplesPerVersion": 20,
+    "originalMedianMs": 30.128799999999956,
+    "cachedMedianMs": 24.33770000000004,
+    "samples": {
+      "original": [
+        33.67879999999991,
+        30.96270000000004,
+        32.718200000000024,
+        30.968599999999924,
+        32.95060000000012,
+        33.44959999999992,
+        32.57050000000004,
+        32.731899999999996,
+        29.167799999999943,
+        28.951700000000073,
+        31.246500000000196,
+        28.79379999999992,
+        28.665199999999913,
+        28.835000000000036,
+        29.29489999999987,
+        32.010099999999966,
+        28.670799999999872,
+        28.378400000000056,
+        28.97629999999981,
+        28.27520000000004
+      ],
+      "cached": [
+        25.049800000000005,
+        26.32120000000009,
+        24.597499999999854,
+        24.297599999999875,
+        24.635200000000168,
+        33.50770000000011,
+        26.039400000000114,
+        24.022399999999834,
+        25.898999999999887,
+        24.377800000000207,
+        23.465499999999793,
+        23.413300000000163,
+        23.365900000000238,
+        24.127700000000004,
+        24.42529999999988,
+        23.646400000000085,
+        24.970600000000104,
+        23.870899999999892,
+        23.09960000000001,
+        22.996599999999944
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "Same version prepares once; source/config versions invalidate",
+      "passed": true
+    },
+    {
+      "name": "LRU evicts cold entries and retains actively reused entries",
+      "passed": true
+    },
+    {
+      "name": "UTF-8 text budget, version cost and oversized bypass are enforced",
+      "passed": true
+    },
+    {
+      "name": "Preparation failures are not cached or replaced with stale content",
+      "passed": true
+    },
+    {
+      "name": "Middleware cache preserves identical prepared HTML",
+      "passed": true
+    },
+    {
+      "name": "Raw HTML changes invalidate a previously prepared response",
+      "passed": true
+    },
+    {
+      "name": "Config content changes invalidate prepared source JSON",
+      "passed": true
+    },
+    {
+      "name": "Media availability changes invalidate cache without config edits",
+      "passed": true
+    },
+    {
+      "name": "Credentials and traversal guards still run with a warm cache",
+      "passed": true
+    },
+    {
+      "name": "Deleted template cannot be served from cached HTML",
+      "passed": true
+    },
+    {
+      "name": "Every real catalog alias/case/whitespace/code/source matches the original lookup",
+      "passed": true
+    },
+    {
+      "name": "Lookup benchmark consumes the same results",
+      "passed": true
+    },
+    {
+      "name": "Controlled middleware benchmark preserves exact prepared output",
+      "passed": true
+    }
+  ]
+}

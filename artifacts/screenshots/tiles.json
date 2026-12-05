@@ -1,0 +1,46 @@
+{
+  "width": 1440,
+  "height": 7679,
+  "tiles": [
+    {
+      "y": 0,
+      "actual": 0,
+      "file": "tiles/0.png"
+    },
+    {
+      "y": 1000,
+      "actual": 1000,
+      "file": "tiles/1000.png"
+    },
+    {
+      "y": 2000,
+      "actual": 2000,
+      "file": "tiles/2000.png"
+    },
+    {
+      "y": 3000,
+      "actual": 3000,
+      "file": "tiles/3000.png"
+    },
+    {
+      "y": 4000,
+      "actual": 4000,
+      "file": "tiles/4000.png"
+    },
+    {
+      "y": 5000,
+      "actual": 5000,
+      "file": "tiles/5000.png"
+    },
+    {
+      "y": 6000,
+      "actual": 6000,
+      "file": "tiles/6000.png"
+    },
+    {
+      "y": 7000,
+      "actual": 6679,
+      "file": "tiles/7000.png"
+    }
+  ]
+}
