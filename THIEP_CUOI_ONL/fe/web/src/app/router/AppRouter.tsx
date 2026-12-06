@@ -41,9 +41,9 @@ const LegalPage = lazy(() =>
 const InvitationViewPage = lazy(() =>
   import('../../pages/InvitationViewPage').then((m) => ({ default: m.InvitationViewPage }))
 );
-const CineLoveEditorPage = lazy(() =>
-  import('../../features/cinelove-editor/CineLoveEditorPage').then((m) => ({
-    default: m.CineLoveEditorPage,
+const LoveaEditorPage = lazy(() =>
+  import('../../features/lovea-editor/LoveaEditorPage').then((m) => ({
+    default: m.LoveaEditorPage,
   }))
 );
 const MyPagesPage = lazy(() =>
@@ -75,7 +75,7 @@ function CatalogTemplateRoute({ children }: { children: ReactNode }) {
     [template.id, template.slug, template.originalSlug, template.code, template.rawCode, template.referenceCode]
       .some(value => value?.toLowerCase() === raw || value?.toLowerCase() === normalized),
   );
-  return exists ? children : <Navigate to="/mau-thiep/cinelove" replace />;
+  return exists ? children : <Navigate to="/mau-thiep" replace />;
 }
 
 function AppContent() {
@@ -89,7 +89,7 @@ function AppContent() {
   const handleSelectTemplate = (template?: WeddingTemplate) => {
     const tpl =
       template ??
-      WEDDING_TEMPLATES.find((t) => t.source === 'CINELOVE') ??
+      WEDDING_TEMPLATES.find((t) => t.source === 'LOVEA') ??
       WEDDING_TEMPLATES[0];
     setPreviewTemplate(null);
     setAutoPlayDemoVideo(false);
@@ -129,13 +129,13 @@ function AppContent() {
           }
         />
 
-        {/* 2. Không gian chỉnh sửa trực tiếp chuẩn CineLove (Toàn màn hình 3 vùng) */}
+        {/* 2. Không gian chỉnh sửa trực tiếp chuẩn Lovea (Toàn màn hình 3 vùng) */}
         <Route
           path="/editor-template/:templateId"
           element={
             <CatalogTemplateRoute>
               <Suspense fallback={<RouteLoadingFallback />}>
-                <CineLoveEditorPage />
+                <LoveaEditorPage />
               </Suspense>
             </CatalogTemplateRoute>
           }
@@ -144,7 +144,7 @@ function AppContent() {
           path="/editor/:pageId"
           element={
             <Suspense fallback={<RouteLoadingFallback />}>
-              <CineLoveEditorPage />
+              <LoveaEditorPage />
             </Suspense>
           }
         />
@@ -153,7 +153,7 @@ function AppContent() {
         <Route path="/tao-thiep" element={<Navigate to="/mau-thiep" replace />} />
         <Route path="/edit/:slug" element={<Navigate to="/pages" replace />} />
 
-        {/* 3. Xem trước mẫu chuẩn CineLove Feed Layout (?layout=feed) */}
+        {/* 3. Xem trước mẫu chuẩn Lovea Feed Layout (?layout=feed) */}
         <Route
           path="/template/:slug/preview"
           element={

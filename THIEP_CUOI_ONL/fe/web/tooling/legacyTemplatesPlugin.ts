@@ -1,15 +1,16 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import type { Connect, Plugin } from 'vite'
-import { prepareCineLovePreviewHtml } from '../src/features/invitation/legacyTemplatePreparation.js'
+import { prepareLoveaPreviewHtml } from '../src/features/invitation/legacyTemplatePreparation.js'
 import type { SourceTemplate } from '../src/features/invitation/sourceTemplateTypes.js'
 import { PreparedTemplateCache } from './preparedTemplateCache.js'
+import { ARCHIVED_TEMPLATE_PREFIX, LOVEA_TEMPLATE_PREFIX, createLoveaDetailRedirect, resolveLoveaTemplatePath, withArchivedTemplateBase } from './templateUrlAliases.js'
 
 export function legacyTemplatesMiddlewarePlugin(projectRoot: string): Plugin {
   const preparedTemplates = new PreparedTemplateCache()
   const publicDir = path.resolve(projectRoot, 'public')
-  const cineloveRoot = path.join(publicDir, 'legacy', 'cinelove', 'cinelove.me')
-  const cineloveExternal = path.join(publicDir, 'legacy', 'cinelove', '_external')
+  const archivedRoot = path.join(publicDir, 'legacy', 'cinelove', 'cinelove.me')
+  const archivedExternal = path.join(publicDir, 'legacy', 'cinelove', '_external')
   const realPublicDir = fs.existsSync(publicDir) ? fs.realpathSync(publicDir) : publicDir
   const isInsideDirectory = (directory: string, filePath: string): boolean => {
     const relative = path.relative(directory, filePath)
@@ -95,14 +96,20 @@ export function legacyTemplatesMiddlewarePlugin(projectRoot: string): Plugin {
 
       let parsed: URL
       let pathname: string
+      let loveaAlias: string | undefined
       try {
         parsed = new URL(req.url, 'http://127.0.0.1:5183')
         pathname = decodeURIComponent(parsed.pathname)
+        // Inspect the unnormalized path too, so encoded/raw dot segments cannot
+        // leave the alias namespace before the archive containment check runs.
+        const requestedPath = req.url.startsWith('/') ? decodeURIComponent(req.url.split(/[?#]/)[0]) : pathname
+        loveaAlias = resolveLoveaTemplatePath(requestedPath) || resolveLoveaTemplatePath(pathname)
       } catch {
         res.statusCode = 400
         res.end('Invalid request path')
         return
       }
+      if (loveaAlias) pathname = loveaAlias
       // Retired internal setup guides must not fall back to the public SPA.
       if (pathname === '/screenshots/lovea-account-setup.html' || pathname === '/screenshots/lovea-oauth-setup.md') {
         res.statusCode = 410
@@ -114,6 +121,30 @@ export function legacyTemplatesMiddlewarePlugin(projectRoot: string): Plugin {
       if (isGoogleCredentialsPath(pathname) || !isInsideDirectory(publicDir, path.join(publicDir, pathname.replace(/^\/+/, '')))) {
         res.statusCode = 403
         res.end('Forbidden')
+        return
+      }
+
+      // Saved detail-page bookmarks lead to the branded prepared wedding, while
+      // the archived source file stays immutable and is never read as product UI.
+      const nativeDetail = !loveaAlias && pathname.startsWith(ARCHIVED_TEMPLATE_PREFIX)
+        ? pathname.slice(ARCHIVED_TEMPLATE_PREFIX.length) : undefined
+      if (nativeDetail && !nativeDetail.includes('/') && nativeDetail !== 'preview.html' && nativeDetail.endsWith('.html')) {
+        const slug = nativeDetail.slice(0, -5)
+        const preview = path.join(archivedRoot, 'template', slug, 'preview.html')
+        const unsafeCharacter = Array.from(slug).some(character => {
+          const code = character.charCodeAt(0)
+          return character === '\\' || code < 32 || code === 127
+        })
+        if (slug && slug !== '.' && slug !== '..' && !unsafeCharacter && isPublicFile(preview)) {
+          res.statusCode = 302
+          res.setHeader('Location', LOVEA_TEMPLATE_PREFIX + encodeURIComponent(slug) + '/preview.html' + parsed.search)
+          res.setHeader('Cache-Control', 'no-store')
+          res.end()
+        } else {
+          res.statusCode = 404
+          res.setHeader('Content-Type', 'text/plain; charset=utf-8')
+          res.end('Template not found')
+        }
         return
       }
 
@@ -140,7 +171,7 @@ export function legacyTemplatesMiddlewarePlugin(projectRoot: string): Plugin {
         if (isPublicFile(directFile)) return next()
       }
 
-        // Xử lý trang preview.html của CineLove: giữ nguyên 100% HTML/CSS SSR gốc,
+        // Prepare Lovea previews from the preserved source HTML/CSS,
         // loại bỏ Next.js hydration lỗi thiếu chunk và kích hoạt đầy đủ hiệu ứng mở màn, nhạc, cuộn trang & scroll-reveal
         if (pathname.startsWith('/legacy/cinelove/cinelove.me/template/') && pathname.endsWith('/preview.html')) {
           const filePath = path.join(publicDir, pathname.replace(/^\/+/, ''))
@@ -152,15 +183,31 @@ export function legacyTemplatesMiddlewarePlugin(projectRoot: string): Plugin {
             const stat = fs.statSync(filePath)
             const version = JSON.stringify([stat.mtimeMs, stat.size, source])
             const html = preparedTemplates.getOrCreate(slug, version, () =>
-              prepareCineLovePreviewHtml(fs.readFileSync(filePath, 'utf-8'), slug, source))
+              prepareLoveaPreviewHtml(fs.readFileSync(filePath, 'utf-8'), slug, source))
             res.statusCode = 200
             res.setHeader('Content-Type', 'text/html; charset=utf-8')
-            res.end(html)
+            res.end(loveaAlias ? withArchivedTemplateBase(html, slug) : html)
             return
           }
           res.statusCode = 404
           res.setHeader('Content-Type', 'text/plain; charset=utf-8')
           res.end('Template not found')
+          return
+        }
+
+        // Canonical relative assets share the source tree and the same realpath
+        // and credential checks. Missing files remain genuine 404 responses.
+        if (loveaAlias) {
+          const filePath = path.join(publicDir, pathname.replace(/^\/+/, ''))
+          if (isPublicFile(filePath)) {
+            res.statusCode = 200
+            res.setHeader('Content-Type', getMimeType(filePath))
+            fs.createReadStream(filePath).pipe(res)
+          } else {
+            res.statusCode = 404
+            res.setHeader('Content-Type', 'text/plain; charset=utf-8')
+            res.end('Template resource not found')
+          }
           return
         }
 
@@ -172,9 +219,9 @@ export function legacyTemplatesMiddlewarePlugin(projectRoot: string): Plugin {
           pathname.startsWith('/font/') ||
           pathname.startsWith('/_external/')
         ) {
-          // Ánh xạ 2 icon thanh công cụ dưới cùng của CineLove bị thiếu trong bản zip
+          // Preserve two toolbar icon aliases from the original archive.
           if (pathname === '/_next/static/media/gift-box.7c16c184.png') {
-            const giftFallback = path.join(cineloveExternal, 'assets.cinelove.me/gifts/thumb/biubiu.png')
+            const giftFallback = path.join(archivedExternal, 'assets.cinelove.me/gifts/thumb/biubiu.png')
             if (isPublicFile(giftFallback)) {
               res.statusCode = 200
               res.setHeader('Content-Type', 'image/png')
@@ -183,7 +230,7 @@ export function legacyTemplatesMiddlewarePlugin(projectRoot: string): Plugin {
             }
           }
           if (pathname === '/_next/static/media/like.b9cae076.png') {
-            const heartFallback = path.join(cineloveExternal, 'assets.cinelove.me/assets/plugins/calen_heart_1.png')
+            const heartFallback = path.join(archivedExternal, 'assets.cinelove.me/assets/plugins/calen_heart_1.png')
             if (isPublicFile(heartFallback)) {
               res.statusCode = 200
               res.setHeader('Content-Type', 'image/png')
@@ -197,16 +244,16 @@ export function legacyTemplatesMiddlewarePlugin(projectRoot: string): Plugin {
 
           if (pathname.startsWith('/_external/')) {
             const extRel = pathname.replace(/^\/_external\/+/, '')
-            candidates.push(path.join(cineloveExternal, extRel))
+            candidates.push(path.join(archivedExternal, extRel))
           } else {
-            candidates.push(path.join(cineloveRoot, relPath))
+            candidates.push(path.join(archivedRoot, relPath))
 
-            // CineLove lưu các file có query ?dpl=xxx thành .dpl_xxx.js hoặc .dpl_xxx.css
+            // The archive stores query ?dpl=xxx as .dpl_xxx.js or .dpl_xxx.css.
             const dpl = parsed.searchParams.get('dpl')
             if (dpl) {
               const ext = path.extname(relPath)
               const baseWithoutExt = relPath.slice(0, -ext.length)
-              candidates.push(path.join(cineloveRoot, `${baseWithoutExt}.dpl_${dpl}${ext}`))
+              candidates.push(path.join(archivedRoot, `${baseWithoutExt}.dpl_${dpl}${ext}`))
             }
           }
 
@@ -219,10 +266,10 @@ export function legacyTemplatesMiddlewarePlugin(projectRoot: string): Plugin {
             }
           }
 
-          // Nếu không tìm thấy trực tiếp nhưng thuộc _next/static của CineLove (có hậu tố .dpl_* bất kỳ)
+          // Resolve an archived _next/static resource with a stored .dpl_* suffix.
           if (pathname.startsWith('/_next/static/')) {
             const ext = path.extname(relPath)
-            const dir = path.join(cineloveRoot, path.dirname(relPath))
+            const dir = path.join(archivedRoot, path.dirname(relPath))
             const baseName = path.basename(relPath, ext)
             if (isPublicPath(dir) && fs.statSync(dir).isDirectory()) {
               const matched = fs
@@ -257,15 +304,23 @@ export function legacyTemplatesMiddlewarePlugin(projectRoot: string): Plugin {
     name: 'legacy-templates-middleware',
     writeBundle(options) {
       const outputDir = path.resolve(projectRoot, options.dir || 'dist')
-      const templateDir = path.join(cineloveRoot, 'template')
+      const templateDir = path.join(archivedRoot, 'template')
       if (isPublicPath(templateDir) && fs.statSync(templateDir).isDirectory()) {
         for (const entry of fs.readdirSync(templateDir, { withFileTypes: true })) {
           if (!entry.isDirectory()) continue
           const source = path.join(templateDir, entry.name, 'preview.html')
           if (!isPublicFile(source)) continue
           const destination = path.join(outputDir, 'legacy/cinelove/cinelove.me/template', entry.name, 'preview.html')
+          const canonicalDestination = path.join(outputDir, 'templates/lovea', entry.name, 'preview.html')
+          const canonicalDetail = path.join(outputDir, 'templates/lovea', entry.name + '.html')
+          const oldDetail = path.join(outputDir, 'legacy/cinelove/cinelove.me/template', entry.name + '.html')
+          const html = prepareLoveaPreviewHtml(fs.readFileSync(source, 'utf-8'), entry.name, readSourceTemplate(entry.name))
           fs.mkdirSync(path.dirname(destination), { recursive: true })
-          fs.writeFileSync(destination, prepareCineLovePreviewHtml(fs.readFileSync(source, 'utf-8'), entry.name, readSourceTemplate(entry.name)))
+          fs.writeFileSync(destination, html)
+          fs.mkdirSync(path.dirname(canonicalDestination), { recursive: true })
+          fs.writeFileSync(canonicalDestination, withArchivedTemplateBase(html, entry.name))
+          fs.writeFileSync(canonicalDetail, createLoveaDetailRedirect(entry.name))
+          fs.writeFileSync(oldDetail, createLoveaDetailRedirect(entry.name, true))
         }
       }
     },

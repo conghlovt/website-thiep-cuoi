@@ -36,7 +36,7 @@ function createBlankTemplate(): AdminTemplate {
     code: `CD-NEW-${Math.floor(10 + Math.random() * 89)}`,
     slug: 'mau-thiep-moi',
     name: 'Mẫu thiệp mới',
-    source: 'CHUNGDOI',
+    source: 'LOVEA',
     styleLabel: 'Lãng mạn & Thanh lịch',
     tier: 'BASIC',
     status: 'DRAFT',

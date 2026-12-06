@@ -49,7 +49,7 @@ export function TemplateCardLivePreview({ template, mode = 'card' }: {
       setLoadFailed(true);
       return;
     }
-    const revealCleanup = runtime.setupCineLoveCinematicReveals(doc, false, template.originalSlug, mode === 'card');
+    const revealCleanup = runtime.setupLoveaCinematicReveals(doc, false, template.originalSlug, mode === 'card');
     const root = runtime.getTemplateScrollRoot(doc);
     if (!root) { revealCleanup(); throw new Error('Missing preview scroll root'); }
     doc.querySelectorAll('audio,video').forEach(media => {

@@ -1,10 +1,10 @@
 import { rsvpService } from '../../services/rsvpService';
-import type { CineLovePageSettings } from '../cinelove-editor/cineLoveTypes';
+import type { LoveaPageSettings } from '../lovea-editor/loveaTypes';
 
 /** Connect recognized archived RSVP forms to the real invitation. No source
  * node/layout is replaced, and demo handlers never announce a fake success. */
 export function installPublishedEngagement(doc: Document, invitationId: string, guestToken: string | undefined,
-  settings: CineLovePageSettings, onOpen: (name?: string, message?: string, wishOnly?: boolean) => void): () => void {
+  settings: LoveaPageSettings, onOpen: (name?: string, message?: string, wishOnly?: boolean) => void): () => void {
   const pending = new WeakSet<HTMLFormElement>(), controller = new AbortController();
   let active = true;
   const hidden = new Map<HTMLElement, HTMLElement['hidden']>();

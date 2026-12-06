@@ -98,7 +98,7 @@ async function main() {
     await waitFor(`location.pathname === '/mau-thiep' && document.querySelector('[data-template-id]') !== null`);
     assert.equal(new Set(catalog.map(template => template.id)).size, 188);
     if (!production) {
-      const resolved = await evaluate(`(async()=>{const service=await import('/src/features/cinelove-editor/cineLoveAutosave.ts');const catalog=(await import('/src/services/catalogService.ts')).getAllTemplates();return catalog.filter(template=>service.resolveCineLoveTemplate(template.id).id!==template.id).map(template=>template.id)})()`);
+      const resolved = await evaluate(`(async()=>{const service=await import('/src/features/lovea-editor/loveaAutosave.ts');const catalog=(await import('/src/services/catalogService.ts')).getAllTemplates();return catalog.filter(template=>service.resolveLoveaTemplate(template.id).id!==template.id).map(template=>template.id)})()`);
       assert.deepEqual(resolved, [], 'Every exact template ID must preserve source and identity');
     }
     fs.writeFileSync(path.resolve(__dirname, `../../../specs/008-separate-template-collections/${production ? 'production' : 'development'}-browser.json`), JSON.stringify({ results, history: true, legacyStyleQuery: true, unknownRedirect: true, chungDoiRedirect: true }, null, 2));

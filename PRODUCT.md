@@ -12,7 +12,7 @@ delegated: React 19 + TypeScript + Vite 8 + Tailwind CSS v4 + React Router v7 + 
 
 ## Users
 
-Chủ sở hữu và người vận hành trực tiếp nền tảng thiệp cưới online **Chung Đôi × CineLove**, làm việc nhiều giờ mỗi ngày trên trình duyệt desktop (và kiểm tra nhanh trên điện thoại) để duyệt kho mẫu thiệp, đối soát chuyển khoản VietQR, xử lý lỗi xuất bản thiệp khách, chăm sóc khách hàng và theo dõi tài chính dự án.
+Chủ sở hữu và người vận hành trực tiếp nền tảng thiệp cưới online **Lovea**, làm việc nhiều giờ mỗi ngày trên trình duyệt desktop (và kiểm tra nhanh trên điện thoại) để duyệt kho mẫu thiệp, đối soát chuyển khoản VietQR, xử lý lỗi xuất bản thiệp khách, chăm sóc khách hàng và theo dõi tài chính dự án.
 
 ## Product Purpose
 
@@ -36,7 +36,7 @@ Khác với các bảng điều khiển quản trị chung chung, hệ thống t
 
 ## Brand Commitments
 
-- Thương hiệu quản trị: **Chung Đôi × CineLove Admin** (hệ sinh thái thiệp cưới & sự kiện online Việt Nam).
+- Thương hiệu quản trị: **Lovea Admin** (hệ sinh thái thiệp cưới & sự kiện online Việt Nam).
 - Thẩm mỹ do người dùng chỉ định: **Liquid Glass** ở chế độ **Frosted Daylight Pearl** mặc định kèm nút chuyển **Obsidian Dark Glass**.
 
 ## Evidence on Hand

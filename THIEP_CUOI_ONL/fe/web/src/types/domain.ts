@@ -10,7 +10,7 @@ export type TemplateStyleCategory =
 
 export type TemplatePlanTier = 'ALL' | 'FREE' | 'BASIC' | 'PREMIUM';
 
-export type TemplateSourceBrand = 'ALL' | 'CINELOVE';
+export type TemplateSourceBrand = 'ALL' | 'LOVEA';
 
 export type TemplateEventCategory = 'ALL' | 'WEDDING' | 'BIRTHDAY' | 'GRADUATION' | 'EVENT';
 

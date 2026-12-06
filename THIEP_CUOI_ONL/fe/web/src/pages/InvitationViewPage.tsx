@@ -1,13 +1,14 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useParams, useSearchParams } from 'react-router-dom';
-import type { CineLoveNodeOverride, CineLovePageSettings } from '../features/cinelove-editor/cineLoveTypes';
+import type { LoveaNodeOverride, LoveaPageSettings } from '../features/lovea-editor/loveaTypes';
+import { isLoveaCanvasEngine } from '../utils/loveaIdentity';
 import {
   applyDesignStateToCanvas,
-  injectCineLoveEditorStyles,
-  setupCineLoveCinematicReveals,
-  scanCineLoveNodes,
-  stopCineLoveSlowAutoScroll,
-} from '../features/cinelove-editor/cineLoveCanvasBridge';
+  injectLoveaEditorStyles,
+  setupLoveaCinematicReveals,
+  scanLoveaNodes,
+  stopLoveaSlowAutoScroll,
+} from '../features/lovea-editor/loveaCanvasBridge';
 import { ChineseLuxuryInvitation } from '../features/invitation/ChineseLuxuryInvitation';
 import { INITIAL_EDITOR_DATA, extractShortName, type InvitationEditorData } from '../features/editor/editorConstants';
 import {
@@ -24,9 +25,10 @@ import { ApiError } from '../services/apiClient';
 import { PublicRouteState } from '../components/common/PublicRouteState';
 import { findWeddingTemplate, resolvePublicTemplate } from '../services/templateIdentity';
 import { guestService } from '../services/guestService';
-import { applyEditorGuestGreeting } from '../features/cinelove-editor/editorGuestGreeting';
-import { disposeEditorCountdown } from '../features/cinelove-editor/editorCountdown';
+import { applyEditorGuestGreeting } from '../features/lovea-editor/editorGuestGreeting';
+import { disposeEditorCountdown } from '../features/lovea-editor/editorCountdown';
 import { PublicInvitationEngagement } from '../features/invitation/PublicInvitationEngagement';
+import { installInvitationSurround, resolveInvitationSurround } from '../features/invitation/invitationSurround';
 
 function safeParse(json?: string | null): Partial<InvitationEditorData> | null {
   if (!json) return null;
@@ -45,7 +47,7 @@ function publishedFormat(editorData?: string): 'canvas' | 'structured' | 'unsupp
   try {
     const value = JSON.parse(editorData);
     if (!value || typeof value !== 'object' || Array.isArray(value)) return 'unsupported';
-    if (value.engine === 'CINELOVE_CANVAS_V1') return readPublishedCanvas(editorData) ? 'canvas' : 'unsupported';
+    if (isLoveaCanvasEngine(value.engine)) return readPublishedCanvas(editorData) ? 'canvas' : 'unsupported';
     if (value.engine !== undefined) return 'unsupported';
     return ['groomFullName', 'brideFullName', 'groomShortName', 'brideShortName'].some(key => typeof value[key] === 'string') ? 'structured' : 'unsupported';
   } catch { return 'unsupported'; }
@@ -55,8 +57,8 @@ function readPublishedCanvas(editorData?: string) {
   if (!editorData) return null;
   try {
     const value = JSON.parse(editorData);
-    if (value?.engine !== 'CINELOVE_CANVAS_V1' || !value.settings || !value.designState) return null;
-    return { settings: value.settings as CineLovePageSettings, designState: value.designState as Record<string, CineLoveNodeOverride>, sourceTemplateId: typeof value.sourceTemplateId === 'string' ? value.sourceTemplateId : undefined, templateCode: typeof value.templateCode === 'string' ? value.templateCode : undefined };
+    if (!isLoveaCanvasEngine(value?.engine) || !value.settings || !value.designState) return null;
+    return { settings: value.settings as LoveaPageSettings, designState: value.designState as Record<string, LoveaNodeOverride>, sourceTemplateId: typeof value.sourceTemplateId === 'string' ? value.sourceTemplateId : undefined, templateCode: typeof value.templateCode === 'string' ? value.templateCode : undefined };
   } catch {
     return null;
   }
@@ -241,20 +243,26 @@ export function InvitationViewPage() {
       if (!doc) return;
       publicCleanup.current?.();
       const timers: number[] = [], disposers: (() => void)[] = [];
-      publicCleanup.current = () => { timers.forEach(window.clearTimeout); disposers.forEach(dispose => dispose()); stopMotionDemo(doc); stopCineLoveSlowAutoScroll(doc); disposeEditorCountdown(doc); };
+      publicCleanup.current = () => { timers.forEach(window.clearTimeout); disposers.forEach(dispose => dispose()); stopMotionDemo(doc); stopLoveaSlowAutoScroll(doc); disposeEditorCountdown(doc); };
       const later = (work: () => void, ms: number) => timers.push(window.setTimeout(() => { if (iframeRef.current?.contentDocument === doc) work(); }, ms));
       cleanTemplateWatermarks(doc);
+      const applySurround = () => disposers.push(installInvitationSurround(doc, resolveInvitationSurround({
+        doc,
+        templateSlug: template?.originalSlug,
+        templateColor: template?.colorCode,
+        templateAccent: template?.accentColor,
+      })));
 
       const remoteCanvas = readPublishedCanvas(dto?.editorData);
       if (remoteCanvas) {
         // Ưu tiên hiển thị bản Published (publishedDesignState) để tách biệt với các chỉnh sửa nháp chưa xuất bản
         const activeState = remoteCanvas.designState;
         const activeSettings = remoteCanvas.settings;
-        const sourceNodes = scanCineLoveNodes(doc);
+        const sourceNodes = scanLoveaNodes(doc);
         if (!sourceNodes.length) throw new Error('Source invitation did not load.');
 
         const applyPublished = () => {
-          injectCineLoveEditorStyles(
+          injectLoveaEditorStyles(
             doc,
             false,
             {
@@ -266,6 +274,7 @@ export function InvitationViewPage() {
           );
           applyDesignStateToCanvas(doc, activeState, activeSettings, false, sourceNodes);
           applyEditorGuestGreeting(doc, guestName || activeSettings.guestGreetingPlaceholder || 'Quý khách');
+          applySurround();
         };
         applyPublished();
 
@@ -294,7 +303,7 @@ export function InvitationViewPage() {
         later(() => {
           applyPublished();
           setReadyCanvasKey(canvasReadinessKey);
-          setupCineLoveCinematicReveals(doc, false, template?.slug || template?.id);
+          setupLoveaCinematicReveals(doc, false, template?.slug || template?.id);
           if (skipCover || activeSettings.openingEffect === 'direct') {
             triggerOpenEnvelope(doc);
             if (activeSettings.autoScroll || params.get('demo') === '1' || params.get('autoscroll') === '1' || params.get('play') === 'true') {
@@ -325,7 +334,8 @@ export function InvitationViewPage() {
             startMotionDemo(doc, { speed: 34, delayAfterOpenMs: 0 });
           }
         }));
-        setupCineLoveCinematicReveals(doc, false, template?.slug || template?.id);
+        setupLoveaCinematicReveals(doc, false, template?.slug || template?.id);
+        applySurround();
         setReadyCanvasKey(canvasReadinessKey);
         if (skipCover) {
           triggerOpenEnvelope(doc);

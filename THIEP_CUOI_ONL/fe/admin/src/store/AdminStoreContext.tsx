@@ -1,5 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { INITIAL_ADMIN_STORE } from '../data/seedData';
+import { ADMIN_STORAGE_KEY, ADMIN_THEME_KEY, loadAdminBrandState, loadAdminBrandTheme } from '../utils/adminBrand';
 import type {
   AdminOrder,
   AdminPlan,
@@ -11,8 +12,8 @@ import type {
   OperatingExpense,
 } from '../types/admin';
 
-const STORAGE_KEY = 'cdcl_admin_store_v1';
-const THEME_STORAGE_KEY = 'cdcl_admin_theme_v1';
+const STORAGE_KEY = ADMIN_STORAGE_KEY;
+const THEME_STORAGE_KEY = ADMIN_THEME_KEY;
 
 export type AdminTheme = 'light' | 'dark';
 
@@ -54,29 +55,13 @@ interface AdminStoreContextValue {
 const AdminStoreContext = createContext<AdminStoreContextValue | null>(null);
 
 function loadInitialState(): AdminStoreState {
-  try {
-    const raw = localStorage.getItem(STORAGE_KEY);
-    if (!raw) return structuredClone(INITIAL_ADMIN_STORE);
-    const parsed = JSON.parse(raw) as Partial<AdminStoreState>;
-    if (!parsed || !Array.isArray(parsed.templates) || !Array.isArray(parsed.orders)) {
-      return structuredClone(INITIAL_ADMIN_STORE);
-    }
-    return {
-      ...structuredClone(INITIAL_ADMIN_STORE),
-      ...parsed,
-    };
-  } catch {
-    return structuredClone(INITIAL_ADMIN_STORE);
-  }
+  try { return loadAdminBrandState(localStorage, INITIAL_ADMIN_STORE); }
+  catch { return structuredClone(INITIAL_ADMIN_STORE); }
 }
 
 function loadInitialTheme(): AdminTheme {
-  try {
-    const saved = localStorage.getItem(THEME_STORAGE_KEY);
-    return saved === 'dark' ? 'dark' : 'light';
-  } catch {
-    return 'light';
-  }
+  try { return loadAdminBrandTheme(localStorage); }
+  catch { return 'light'; }
 }
 
 export function AdminStoreProvider({ children }: { children: ReactNode }) {

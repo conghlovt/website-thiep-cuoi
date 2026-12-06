@@ -1,6 +1,7 @@
 import rawCatalogJson from './fullTemplateCatalog.json';
+import { isLoveaTemplateSource } from '../utils/loveaIdentity';
 import catalogImageUrls from './catalogImageUrls.json';
-import cineLoveReferences from './cineLoveTemplateReferences.json';
+import loveaReferences from './loveaTemplateReferences.json';
 import type {
   CustomerReview,
   FaqItem,
@@ -211,7 +212,7 @@ const rawItems = rawCatalogJson as RawCatalogItem[];
 const catalogImages: Record<string, string> = catalogImageUrls;
 
 export const WEDDING_TEMPLATES: WeddingTemplate[] = rawItems
-  .filter((item) => item.source === 'CINELOVE')
+  .filter((item) => isLoveaTemplateSource(item.source))
   .map((item, idx) => {
     const { styleCategory, styleLabel } = mapStyleCategory(item.style);
     const colorLabel = mapColorLabel(item.colorTag);
@@ -222,12 +223,12 @@ export const WEDDING_TEMPLATES: WeddingTemplate[] = rawItems
       id: item.id,
       code: normalizedCode,
       rawCode: item.code,
-      referenceCode: (cineLoveReferences as Record<string, string>)[item.id],
+      referenceCode: (loveaReferences as Record<string, string>)[item.id],
       slug: item.slug,
       originalSlug: item.originalSlug,
       name: item.name,
       description: item.description,
-      source: item.source,
+      source: 'LOVEA' as const,
       eventType: item.eventType,
       eventSubType: item.eventSubType,
       eventSubTypeLabel: item.eventSubTypeLabel,
@@ -260,7 +261,7 @@ export const WEDDING_TEMPLATES: WeddingTemplate[] = rawItems
     };
   });
 
-export const CINELOVE_TEMPLATES = WEDDING_TEMPLATES;
+export const LOVEA_TEMPLATES = WEDDING_TEMPLATES;
 
 export const PRICING_PLANS: PricingPlan[] = [
   {
@@ -357,7 +358,7 @@ export const PRICING_COMPARISON_ROWS: PricingFeatureComparisonRow[] = [
     premiumValue: '50.000 lượt',
   },
   {
-    featureName: 'Kho mẫu thiệp được sử dụng (188+ mẫu CineLove)',
+    featureName: 'Kho mẫu thiệp được sử dụng (188+ mẫu Lovea)',
     category: 'DESIGN',
     freeValue: 'Mẫu Miễn phí',
     basicValue: 'Miễn phí + Basic',
@@ -418,7 +419,7 @@ export const CUSTOMER_REVIEWS: CustomerReview[] = [
   {
     id: 'rev-1',
     customerName: 'Hương Phạm',
-    coupleNames: 'Hương Phạm (Khách hàng CineLove)',
+    coupleNames: 'Hương Phạm (Khách hàng Lovea)',
     source: 'Google',
     dateLabel: 'Đã xác thực',
     content:
@@ -428,7 +429,7 @@ export const CUSTOMER_REVIEWS: CustomerReview[] = [
   {
     id: 'rev-2',
     customerName: 'Lê Đức Trung',
-    coupleNames: 'Lê Đức Trung (Khách hàng CineLove)',
+    coupleNames: 'Lê Đức Trung (Khách hàng Lovea)',
     source: 'Google',
     dateLabel: 'Đã xác thực',
     content:
@@ -438,7 +439,7 @@ export const CUSTOMER_REVIEWS: CustomerReview[] = [
   {
     id: 'rev-3',
     customerName: 'Vũ Duyên',
-    coupleNames: 'Vũ Duyên (Khách hàng CineLove)',
+    coupleNames: 'Vũ Duyên (Khách hàng Lovea)',
     source: 'Facebook',
     dateLabel: 'Đã xác thực',
     content:
@@ -448,7 +449,7 @@ export const CUSTOMER_REVIEWS: CustomerReview[] = [
   {
     id: 'rev-4',
     customerName: 'Lý Hoàng Gia Thư',
-    coupleNames: 'Lý Hoàng Gia Thư (Khách hàng CineLove)',
+    coupleNames: 'Lý Hoàng Gia Thư (Khách hàng Lovea)',
     source: 'Facebook',
     dateLabel: 'Đã xác thực',
     content:
@@ -461,17 +462,17 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
   {
     id: 'guide-1',
     slug: 'tao-thiep-cuoi-dau-tien-trong-5-phut',
-    title: 'Hướng dẫn tạo thiệp cưới online đầu tiên chỉ trong 5 phút',
+    title: 'Hướng dẫn tạo thiệp cưới online đầu tiên với 4 bước',
     category: 'Bắt đầu nhanh',
     readTimeMinutes: 3,
     summary: 'Quy trình 4 bước từ lúc chọn mẫu thiệp đến khi xuất bản đường dẫn riêng.',
     steps: [
-      'Truy cập Thư viện Mẫu thiệp và bấm "Xem demo" để trải nghiệm hiệu ứng mở phong bì, cửa trượt hoặc photobooth ngay trên điện thoại.',
-      'Bấm "Tạo thiệp", nhập tên Cô dâu - Chú rể, thông tin phụ huynh hai bên và giờ tổ chức lễ cưới / tiệc cưới.',
-      'Tải lên ảnh bìa và album ảnh cưới, kiểm tra vùng cắt của ảnh trong từng khung.',
-      'Kiểm tra ở chế độ "Xem trước Mobile" và bấm "Xuất bản" để nhận link thiệp riêng cùng mã QR.',
+      'Mở Mẫu thiệp, chọn một mẫu và xem trước nội dung cùng hiệu ứng mở thiệp.',
+      'Dùng mẫu để mở trình chỉnh sửa. Điền tên cô dâu, chú rể, ngày giờ và địa điểm trong các mục tương ứng; đăng nhập để lưu bản nháp vào tài khoản.',
+      'Thay ảnh trong các khung của mẫu, sửa lời mời và kiểm tra lại vùng cắt ảnh, tên, ngày và thông tin buổi lễ.',
+      'Xem như khách mời trên các kích thước thiết bị, xử lý các mục cần kiểm tra rồi chọn Kiểm tra & xuất bản để lấy đường dẫn và mã QR.',
     ],
-    proTip: 'Bạn có thể tạo riêng 2 thiệp cho Nhà Trai và Nhà Gái chỉ bằng nút "Nhân bản thiệp" mà không cần nhập lại từ đầu.',
+    proTip: 'Theo dõi trạng thái lưu trên thiết bị và đồng bộ tài khoản. Bản xem trước giúp kiểm tra thiệp; khách chỉ mở được đường dẫn công khai sau khi bạn xuất bản.',
   },
   {
     id: 'guide-2',
@@ -479,44 +480,44 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     title: 'Đổi mẫu thiệp và kiểm tra lại thông tin đã nhập',
     category: 'Chỉnh sửa & Đa phương tiện',
     readTimeMinutes: 2,
-    summary: 'Lưu bản sao trước khi đổi mẫu và đối chiếu lại tên, ngày, ảnh trên bố cục mới.',
+    summary: 'Giữ thông tin chung, lưu bản sao trước khi đổi mẫu và kiểm tra lại chữ, ảnh trên bố cục mới.',
     steps: [
       'Trong trình chỉnh sửa, bật Chế độ nâng cao rồi mở mục "Đổi mẫu".',
       'Chọn mẫu bạn muốn thử và đọc thông tin trong cửa sổ xác nhận.',
-      'Hệ thống lưu bản sao trước khi đổi mẫu. Sau khi chuyển, kiểm tra lại tên, ngày cưới và ảnh trên thiệp.',
-      'Xem trước thiệp và bấm Xuất bản lại khi muốn cập nhật bản đang gửi cho khách.',
+      'Xác nhận Sao lưu & Đổi sang mẫu này. Thông tin chung được giữ lại; chữ chưa liên kết, ảnh thay riêng và bố cục tùy chỉnh không tự chuyển sang mẫu mới.',
+      'Kiểm tra lại tên, ngày, ảnh và từng phần của thiệp mới. Xem trước rồi xuất bản lại khi muốn cập nhật thiệp đang gửi cho khách; đường dẫn đã xuất bản được giữ cố định.',
     ],
-    proTip: 'Theo dõi trạng thái lưu trên thiết bị và đồng bộ máy chủ. Bạn có thể mở mục Khôi phục để xem các bản sao lưu còn được giữ.',
+    proTip: 'Có thể mở mục Khôi phục để xem các bản sao lưu còn được giữ trên thiết bị. Bản đã gửi cho khách vẫn là phiên bản xuất bản trước đó cho đến khi bạn xuất bản lại.',
   },
   {
     id: 'guide-3',
     slug: 'ca-nhan-hoa-ten-khach-moi-va-theo-doi-rsvp',
-    title: 'Tạo link cá nhân hóa tên khách mời hàng loạt & chốt số bàn qua RSVP',
+    title: 'Tạo link riêng cho khách mời và theo dõi RSVP',
     category: 'Quản lý khách & RSVP',
     readTimeMinutes: 4,
-    summary: 'Cách nhập danh sách khách mời từ Excel, tự động gắn vai vế trên phong bì và theo dõi ai đã mở thiệp.',
+    summary: 'Thêm từng khách, đặt xưng hô, sao chép link riêng và xem phản hồi xác nhận tham dự.',
     steps: [
-      'Mở mục "Quản lý khách mời" của thiệp cưới và thêm từng khách hoặc dán danh sách hàng loạt.',
-      'Chọn vai vế lời chào (Ví dụ: "Kính mời Bác", "Thân mời Anh/Chị", "Mời Bạn") để hiển thị trang trọng trên phong bì.',
-      'Sao chép đường dẫn riêng của từng khách để gửi qua Zalo hoặc Messenger kèm ảnh preview đẹp mắt.',
-      'Theo dõi trực tiếp số lượt khách mở xem thiệp, số người xác nhận tham dự (RSVP) và nhu cầu xe đưa đón / món chay.',
+      'Lưu bản nháp vào tài khoản rồi mở mục Khách mời trong trình chỉnh sửa.',
+      'Nhập tên, xưng hô và nhóm khách, sau đó chọn Thêm khách mời. Mỗi khách có một đường dẫn riêng dùng chung thiệp.',
+      'Xuất bản thiệp, sao chép link của từng khách và gửi qua ứng dụng bạn sử dụng. Mở thử link để kiểm tra lời chào trước khi gửi.',
+      'Mở Phản hồi & lời chúc trong editor hoặc Phản hồi tham dự trong tài khoản để lọc xác nhận, xem số người tham dự và các ghi chú đã gửi.',
     ],
-    proTip: 'Bạn có thể tạo "Link cộng tác thêm khách" gửi cho bố mẹ hai bên để phụ huynh tự điền danh sách khách mà không cần đăng nhập tài khoản.',
+    proTip: 'Xóa khách trong mục Khách mời sẽ thu hồi link riêng của khách đó. Thống kê RSVP ghi nhận phản hồi được gửi về; hiện chưa có thống kê xác định từng khách đã mở thiệp.',
   },
   {
     id: 'guide-4',
     slug: 'gan-ban-do-google-maps-va-hop-mung-cuoi-qr',
-    title: 'Gắn bản đồ chỉ đường Google Maps & thiết lập Hộp mừng cưới VietQR tinh tế',
+    title: 'Gắn Google Maps và thiết lập Hộp mừng cưới QR',
     category: 'Chỉnh sửa & Đa phương tiện',
     readTimeMinutes: 3,
-    summary: 'Giúp khách mời tìm đường đến sảnh tiệc dễ dàng và gửi quà mừng cưới thuận tiện, lịch sự.',
+    summary: 'Dán đường dẫn chỉ đường và cấu hình thông tin ngân hàng hoặc ảnh QR mừng cưới của hai bạn.',
     steps: [
-      'Tại phần Địa điểm tổ chức, dán link Google Maps hoặc tìm tên nhà hàng tiệc cưới để ghim tọa độ chính xác.',
-      'Bật tính năng "Hộp mừng cưới / Gửi quà từ xa" trong phần Tiện ích thiệp.',
-      'Chọn ngân hàng, nhập số tài khoản và tên chủ tài khoản của Cô dâu / Chú rể để hệ thống sinh mã VietQR chuẩn.',
-      'Khi khách mời mở thiệp trên điện thoại, họ có thể tải mã QR hoặc sao chép số tài khoản chỉ với 1 chạm.',
+      'Trong Lịch & địa điểm, điền địa chỉ và dán link Google Maps cho sự kiện. Mở thử đường dẫn để kiểm tra đúng địa điểm.',
+      'Mở Hộp quà QR và bật Hiển thị mừng cưới với khách mời nếu bạn muốn dùng tính năng này.',
+      'Điền ngân hàng, số tài khoản, chủ tài khoản để tạo VietQR khi ngân hàng được hỗ trợ, hoặc tải lên ảnh QR của bạn.',
+      'Kiểm tra QR và thông tin tài khoản, xác nhận thông tin mừng cưới, xem như khách mời rồi xuất bản để áp dụng.',
     ],
-    proTip: 'Thông tin ngân hàng chỉ hiển thị khi khách chủ động bấm vào biểu tượng "Gửi quà mừng", giữ trọn sự tinh tế cho tấm thiệp.',
+    proTip: 'Lovea hiển thị thông tin và mã QR mừng cưới. Khách thực hiện chuyển khoản trong ứng dụng ngân hàng của mình; Zalo và Messenger có thể dùng để gửi đường dẫn thiệp.',
   },
   {
     id: 'guide-5',
@@ -529,9 +530,9 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
       'Với người lớn tuổi và họ hàng: Ưu tiên ngôn từ lễ phép, nêu rõ tên phụ huynh hai bên và ngày giờ âm lịch.',
       'Với đồng nghiệp và đối tác: Ngắn gọn, lịch sự, nhấn mạnh thời gian đón khách và bản đồ chỉ đường.',
       'Với bạn bè thân thiết: Kết hợp câu chuyện tình yêu ngắn gọn, hình ảnh kỷ niệm và lời nhắn gửi lời chúc.',
-      'Với khách mời quốc tế: Bật chế độ Song Ngữ để hiển thị tiếng Việt và tiếng Anh song song trên cùng một thiệp.',
+      'Với khách mời quốc tế: Soạn lời mời bằng ngôn ngữ phù hợp trong khối chữ của mẫu và kiểm tra font, dấu, độ dài trước khi gửi.',
     ],
-    proTip: 'Trong trình chỉnh sửa của chúng tôi đã tích hợp sẵn 15+ mẫu câu lời mời chuẩn mực để bạn chọn chỉ với 1 cú nhấp chuột.',
+    proTip: 'Khi chọn một khối chữ, bạn có thể dùng các gợi ý lời mời có sẵn rồi sửa lại xưng hô và nội dung cho phù hợp với người nhận.',
   },
 ];
 

@@ -68,7 +68,7 @@ export function installArchivedInteractions(doc: Document): void {
     nodes?: Record<string, { type: { resolvedName: string }; props: Record<string, unknown> }>;
     media?: Record<string, string>;
   } = {};
-  try { source = JSON.parse(doc.getElementById('cinelove-source-template')?.textContent || '{}'); } catch { /* Older documents. */ }
+  try { source = JSON.parse((doc.getElementById('lovea-source-template') || doc.getElementById('cinelove-source-template'))?.textContent || '{}'); } catch { /* Older documents. */ }
   const nodesEntries = Object.entries(source.nodes || {});
   const sourceMedia = source.media || {};
   const resolveLocalShapeUrl = (imgKey: string): string => {
@@ -1198,9 +1198,9 @@ export function installArchivedInteractions(doc: Document): void {
       const isEditor = Boolean(
         doc.body?.classList.contains('cl-editor-mode') ||
         doc.getElementById('root-page-container')?.classList.contains('cl-editor-active') ||
-        doc.getElementById('cinelove-studio-editor-styles')
+        doc.getElementById('lovea-studio-editor-styles')
       );
-      if (isEditor || doc.getElementById('cinelove-gift-qr-modal') || doc.getElementById('cinelove-gift-qr-modal-overlay') || doc.querySelector('[data-cl-gift-modal]')) return;
+      if (isEditor || doc.getElementById('cinelove-gift-qr-modal') || doc.getElementById('lovea-gift-qr-modal-overlay') || doc.querySelector('[data-cl-gift-modal]')) return;
       const overlay = doc.createElement('div');
       overlay.dataset.clGiftModal = 'true';
       overlay.setAttribute('role', 'dialog');
@@ -1446,7 +1446,7 @@ export function applyC42Presentation(doc: Document, slug: string): void {
   // Apply body typography before the measured layout repairs below run.
   if (slug === 'thiep-cuoi-108' || slug === 'thiep-cuoi-89') {
     let definitions: Record<string, { type?: { resolvedName?: string }; props?: Record<string, unknown> }> = {};
-    try { definitions = JSON.parse(doc.getElementById('cinelove-source-template')?.textContent || '{}').nodes || {}; } catch { /* Older archive. */ }
+    try { definitions = JSON.parse((doc.getElementById('lovea-source-template') || doc.getElementById('cinelove-source-template'))?.textContent || '{}').nodes || {}; } catch { /* Older archive. */ }
     for (const [id, definition] of Object.entries(definitions)) {
       const props = definition.props || {};
       const bodyFont = slug === 'thiep-cuoi-108' ? /Loving Ambros/i : /Signora|Logate|Hastegi/i;
@@ -1603,7 +1603,7 @@ export function applyC42Presentation(doc: Document, slug: string): void {
             transition: opacity 0.35s ease, transform 0.35s ease;
           }
           .card-opening-container.o [data-cl-curtain-emblem],
-          .card-opening-container.cinelove-opening-dismissed [data-cl-curtain-emblem],
+          .card-opening-container.lovea-opening-dismissed [data-cl-curtain-emblem],
           html[data-cl-cover-open="true"] .card-opening-container [data-cl-curtain-emblem] {
             opacity: 0 !important;
             transform: scale(0.92) !important;
@@ -1876,7 +1876,7 @@ export function applyC42Presentation(doc: Document, slug: string): void {
 
   if (slug === 'thiep-cuoi-65') {
     let nodes: Record<string, { type?: { resolvedName?: string }; props?: Record<string, unknown> }> = {};
-    try { nodes = JSON.parse(doc.getElementById('cinelove-source-template')?.textContent || '{}').nodes || {}; } catch { /* Older archive. */ }
+    try { nodes = JSON.parse((doc.getElementById('lovea-source-template') || doc.getElementById('cinelove-source-template'))?.textContent || '{}').nodes || {}; } catch { /* Older archive. */ }
     for (const [id, node] of Object.entries(nodes)) {
       if (node.type?.resolvedName === 'TextBox' && node.props?.color === '#BAA86A') {
         tuneNode(id, { color: '#796124', textShadow: 'none' });
@@ -1895,7 +1895,7 @@ export function applyC42Presentation(doc: Document, slug: string): void {
     // Insert a reading interval after the collage. Moving the following group
     // from source coordinates keeps repeated preparation idempotent.
     let source: { nodes?: Record<string, { props?: Record<string, unknown> }>; canvas?: { height?: number } } = {};
-    try { source = JSON.parse(doc.getElementById('cinelove-source-template')?.textContent || '{}'); } catch { /* Older archive. */ }
+    try { source = JSON.parse((doc.getElementById('lovea-source-template') || doc.getElementById('cinelove-source-template'))?.textContent || '{}'); } catch { /* Older archive. */ }
     const following = Object.entries(source.nodes || {}).filter(([, node]) => Number(node.props?.top) >= 5220);
     const ids = ['_UUqTsPnsK', ...following.map(([id]) => id)];
     if (!ids.some(id => doc.querySelector(`[data-node-id="${id}"]`)?.closest('[data-cl-dirty]'))) {
@@ -1939,7 +1939,7 @@ export function applyC42Presentation(doc: Document, slug: string): void {
     const outer = doc.querySelector<HTMLElement>(`[data-node-id="${id}"]`);
     if (!outer || outer.hasAttribute('data-cl-dirty')) return;
     let nodes: Record<string, { type?: { resolvedName?: string }; props?: Record<string, unknown> }> = {};
-    try { nodes = JSON.parse(doc.getElementById('cinelove-source-template')?.textContent || '{}').nodes || {}; } catch { return; }
+    try { nodes = JSON.parse((doc.getElementById('lovea-source-template') || doc.getElementById('cinelove-source-template'))?.textContent || '{}').nodes || {}; } catch { return; }
     const countdown = Object.values(nodes).find(node => node.type?.resolvedName === 'PluginCountDown');
     const selected = String(countdown?.props?.selectedDate || '');
     const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(selected);

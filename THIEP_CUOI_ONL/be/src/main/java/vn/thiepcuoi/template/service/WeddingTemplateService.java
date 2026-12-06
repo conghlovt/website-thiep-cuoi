@@ -8,6 +8,7 @@ import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import vn.thiepcuoi.common.exception.ResourceNotFoundException;
 import vn.thiepcuoi.common.response.PagedResponse;
+import vn.thiepcuoi.template.TemplateBrand;
 import vn.thiepcuoi.template.dto.WeddingTemplateResponse;
 import vn.thiepcuoi.template.entity.WeddingTemplateEntity;
 import vn.thiepcuoi.template.mapper.WeddingTemplateMapper;
@@ -56,8 +57,9 @@ public class WeddingTemplateService {
             pattern = "%" + cleanKeyword.toLowerCase() + "%";
         }
 
+        String sourceFilter = normalizeFilter(source);
         Page<WeddingTemplateEntity> entityPage = templateRepository.searchTemplates(
-                normalizeFilter(source),
+                sourceFilter == null ? null : TemplateBrand.canonicalSource(sourceFilter),
                 normalizeFilter(eventType),
                 normalizeFilter(style),
                 normalizeFilter(tier),

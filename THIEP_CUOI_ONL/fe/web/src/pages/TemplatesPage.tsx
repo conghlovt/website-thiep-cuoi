@@ -713,7 +713,7 @@ function TemplateCollectionPage({
             </div>
           )}
 
-          {/* Chiều 1: Loại dịp chi tiết (chỉ hiện khi bộ có >1 loại dịp — CineLove: 9 dịp) */}
+          {/* Chiều 1: Loại dịp chi tiết (chỉ hiện khi bộ có >1 loại dịp — Lovea: 9 dịp) */}
           {collectionFacets.eventSubs.length > 1 && (
             <div className="space-y-1.5" data-filter-group="eventSub">
               <div className="text-[11px] font-semibold uppercase tracking-wider text-gray-400">
@@ -1070,8 +1070,8 @@ function TemplateCollectionPage({
 
 export function TemplatesPage(props: TemplatesPageProps) {
   const { collection: slug } = useParams();
-  if (slug && slug !== 'cinelove') {
+  if (slug && slug !== 'lovea') {
     return <Navigate to="/mau-thiep" replace />;
   }
-  return <TemplateCollectionPage key="CINELOVE" {...props} collection={TEMPLATE_COLLECTIONS[0]} />;
+  return <TemplateCollectionPage key="LOVEA" {...props} collection={TEMPLATE_COLLECTIONS[0]} />;
 }

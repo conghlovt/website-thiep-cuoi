@@ -5,8 +5,9 @@ import {
   PRICING_COMPARISON_ROWS,
   PRICING_PLANS,
   WEDDING_TEMPLATES,
-  CINELOVE_TEMPLATES,
+  LOVEA_TEMPLATES,
 } from './catalogData';
+import { sameLoveaTemplateSource } from '../utils/loveaIdentity';
 import type {
   CustomerReview,
   FaqItem,
@@ -28,7 +29,7 @@ import type {
 export type TemplateSortOption = 'DEFAULT' | 'POPULAR' | 'VIEWS' | 'NEWEST' | 'NAME' | 'CODE';
 
 export const TEMPLATE_COLLECTIONS = [
-  { source: 'CINELOVE', slug: 'cinelove', name: 'CineLove', templates: CINELOVE_TEMPLATES },
+  { source: 'LOVEA', slug: 'lovea', name: 'Lovea', templates: LOVEA_TEMPLATES },
 ] as const;
 export type TemplateCollection = (typeof TEMPLATE_COLLECTIONS)[number];
 
@@ -81,7 +82,7 @@ export function filterTemplates(params: TemplateFilterParams = {}): WeddingTempl
   const normalizedKeyword = keyword.trim().toLowerCase();
 
   const results = WEDDING_TEMPLATES.filter((tpl) => {
-    const matchSource = source === 'ALL' || tpl.source === source;
+    const matchSource = source === 'ALL' || sameLoveaTemplateSource(tpl.source, source);
     const matchEvent = eventType === 'ALL' || tpl.eventType === eventType;
     const matchEventSub = eventSubType === 'ALL' || tpl.eventSubType === eventSubType;
     const matchStyle = style === 'ALL' || tpl.styleCategory === style;
@@ -143,18 +144,18 @@ export function getAllTemplates(): WeddingTemplate[] {
 
 export function getFeaturedTemplates(): WeddingTemplate[] {
   return WEDDING_TEMPLATES.filter(
-    (t) => t.source === 'CINELOVE' && t.eventType === 'WEDDING'
+    (t) => t.source === 'LOVEA' && t.eventType === 'WEDDING'
   ).slice(0, 12);
 }
 
 export function getTemplateCounts() {
   const total = WEDDING_TEMPLATES.length;
-  const cinelove = WEDDING_TEMPLATES.filter((t) => t.source === 'CINELOVE').length;
+  const lovea = WEDDING_TEMPLATES.filter((t) => t.source === 'LOVEA').length;
   const wedding = WEDDING_TEMPLATES.filter((t) => t.eventType === 'WEDDING').length;
   const birthday = WEDDING_TEMPLATES.filter((t) => t.eventType === 'BIRTHDAY').length;
   const graduation = WEDDING_TEMPLATES.filter((t) => t.eventType === 'GRADUATION').length;
   const event = WEDDING_TEMPLATES.filter((t) => t.eventType === 'EVENT').length;
-  return { total, cinelove, wedding, birthday, graduation, event };
+  return { total, lovea, wedding, birthday, graduation, event };
 }
 
 export function getPricingPlans(): PricingPlan[] {

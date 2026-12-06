@@ -43,3 +43,6 @@ client_secret*.json
 **/uploads-private/
 THIEP_CUOI_ONL/be/.jwt-local-secret
 THIEP_CUOI_ONL/fe/web/.tmp-editor-v2-vite.mts
+
+# Spec Kit setup output is local scratch, not feature documentation.
+specs/**/.tmp-*-setup.json

@@ -662,12 +662,12 @@ export function getTemplateEditorData(template: WeddingTemplate): InvitationEdit
         ? 'KÍNH MỜI'
         : template.styleCategory === 'MODERN'
         ? 'INVITATION'
-        : template.source === 'CINELOVE'
+        : template.source === 'LOVEA'
         ? 'VÉ MỜI CÔNG CHIẾU'
         : 'THƯ MỜI',
     galleryImages: [sampleHero, ...DEFAULT_GALLERY_PHOTOS.slice(1)],
     musicTrackId:
-      template.source === 'CINELOVE'
+      template.source === 'LOVEA'
         ? 'romantic-002' // Beautiful In White
         : template.styleCategory === 'FLORAL' || template.styleCategory === 'ROMANTIC'
         ? 'romantic-015' // Một Đời

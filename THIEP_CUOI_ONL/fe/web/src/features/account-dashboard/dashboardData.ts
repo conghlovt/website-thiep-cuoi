@@ -1,8 +1,8 @@
 import { getStoredToken } from '../../services/apiClient';
 import { invitationService, type WeddingInvitationDto } from '../../services/invitationService';
-import { getCineLovePageById, loadAllCineLovePages, upsertCineLovePage } from '../cinelove-editor/cineLoveAutosave';
-import type { CineLovePageRecord, CineLovePageStatus } from '../cinelove-editor/cineLoveTypes';
-import { cloudInvitationRecord, readCanvas, statuses, templateFor } from '../cinelove-editor/editorCloudRecord';
+import { getLoveaPageById, loadAllLoveaPages, upsertLoveaPage } from '../lovea-editor/loveaAutosave';
+import type { LoveaPageRecord, LoveaPageStatus } from '../lovea-editor/loveaTypes';
+import { cloudInvitationRecord, readCanvas, statuses, templateFor } from '../lovea-editor/editorCloudRecord';
 
 export interface DashboardInvitation {
   key: string;
@@ -12,7 +12,7 @@ export interface DashboardInvitation {
   date: string | null;
   status: 'draft' | 'published' | 'expired';
   thumbnailUrl: string;
-  localPage?: CineLovePageRecord;
+  localPage?: LoveaPageRecord;
   server?: WeddingInvitationDto;
   publicUrl: string | null;
 }
@@ -32,11 +32,11 @@ function coupleName(groom?: string, bride?: string) {
   return [groom?.trim(), bride?.trim()].filter(Boolean).join(' & ');
 }
 
-function publicLink(status: CineLovePageStatus, slug?: string) {
+function publicLink(status: LoveaPageStatus, slug?: string) {
   return status === 'published' && slug?.trim() ? `/thiep/${encodeURIComponent(slug.trim())}` : null;
 }
 
-export function combineDashboardInvitations(serverInvitations: WeddingInvitationDto[], localPages: CineLovePageRecord[]): DashboardInvitation[] {
+export function combineDashboardInvitations(serverInvitations: WeddingInvitationDto[], localPages: LoveaPageRecord[]): DashboardInvitation[] {
   const validLocal = localPages.filter(page => plain(page) && text(page.pageId) && plain(page.settings) && text(page.settings.pageName) && text(page.settings.customSlug) && statuses.has(page.settings.status));
   const linkedIds = new Set<string>();
   const account: DashboardInvitation[] = serverInvitations.map(server => {
@@ -69,11 +69,11 @@ export function combineDashboardInvitations(serverInvitations: WeddingInvitation
 /** Explicitly restores only a recognized canvas/template and never overwrites an existing local draft. */
 export async function restoreDashboardInvitation(item: DashboardInvitation): Promise<string> {
   if (item.localPage) {
-    const current = getCineLovePageById(item.localPage.pageId);
+    const current = getLoveaPageById(item.localPage.pageId);
     if (current && (!item.server || current.backendId === item.server.id)) return `/editor/${encodeURIComponent(current.pageId)}`;
   }
   if (!item.server) throw new Error('Bản nháp này không còn trên thiết bị. Vui lòng tải lại danh sách thiệp.');
-  const existing = loadAllCineLovePages().find(page => page.backendId === item.server!.id);
+  const existing = loadAllLoveaPages().find(page => page.backendId === item.server!.id);
   if (existing) return `/editor/${encodeURIComponent(existing.pageId)}`;
   const token = getStoredToken();
   if (!token) throw new Error('Vui lòng đăng nhập lại để mở thiệp trong tài khoản.');
@@ -81,15 +81,15 @@ export async function restoreDashboardInvitation(item: DashboardInvitation): Pro
   if (getStoredToken() !== token || (server.userId != null && item.server.userId != null && server.userId !== item.server.userId)) throw new Error('Tài khoản đã thay đổi. Vui lòng mở lại danh sách thiệp.');
   const canvas = readCanvas(server.editorData);
   if (!canvas) throw new Error('Thiệp chưa có dữ liệu chỉnh sửa tương thích. Vui lòng mở trên thiết bị đã tạo thiệp.');
-  const latest = loadAllCineLovePages();
+  const latest = loadAllLoveaPages();
   const alreadyRestored = latest.find(page => page.backendId === server.id);
   if (alreadyRestored) return `/editor/${encodeURIComponent(alreadyRestored.pageId)}`;
   const pageId = latest.some(page => page.pageId === canvas.pageId) ? `cl_restore_${crypto.randomUUID()}` : canvas.pageId;
   const restored = await cloudInvitationRecord(server, pageId);
   if (getStoredToken() !== token) throw new Error('Tài khoản đã thay đổi. Vui lòng mở lại danh sách thiệp.');
-  const persisted = upsertCineLovePage(restored);
+  const persisted = upsertLoveaPage(restored);
   if (persisted.localPersistenceError) throw new Error(persisted.localPersistenceError);
-  const saved = getCineLovePageById(pageId);
+  const saved = getLoveaPageById(pageId);
   if (!saved || saved.backendId !== server.id) throw new Error('Chưa thể lưu bản chỉnh sửa trên thiết bị này. Vui lòng kiểm tra dung lượng trình duyệt và thử lại.');
   window.dispatchEvent(new Event('lovea-dashboard-drafts-change'));
   return `/editor/${encodeURIComponent(pageId)}`;

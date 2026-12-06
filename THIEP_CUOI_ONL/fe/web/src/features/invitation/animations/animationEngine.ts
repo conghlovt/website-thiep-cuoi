@@ -1,6 +1,6 @@
 /**
  * Shared Animation Engine (Per-Template Animation System)
- * Xử lý vòng đời chuyển động riêng biệt cho từng mẫu thiệp cưới CineLove.
+ * Xử lý vòng đời chuyển động riêng biệt cho từng mẫu thiệp cưới Lovea.
  */
 
 import { normalizeTemplateSlug, parseTransitionKey } from './transitionKey';
@@ -24,7 +24,7 @@ function hasClosedFullscreenCover(doc: Document): boolean {
   const win = doc.defaultView;
   const overlays = doc.querySelectorAll<HTMLElement>(FULLSCREEN_COVER_SELECTOR);
   for (const el of overlays) {
-    if (el.classList.contains('o') || el.classList.contains('cinelove-opening-dismissed')) continue;
+    if (el.classList.contains('o') || el.classList.contains('lovea-opening-dismissed') || el.classList.contains('cinelove-opening-dismissed')) continue;
     if (el.style.display === 'none' || el.style.opacity === '0') continue;
     const style = win?.getComputedStyle(el);
     if (style && (style.display === 'none' || style.visibility === 'hidden' || style.opacity === '0')) continue;

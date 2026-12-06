@@ -5,8 +5,8 @@ FE tổ chức theo tính năng, BE theo domain nghiệp vụ. Giữ các tầng
 | Cần review | Bắt đầu tại |
 |---|---|
 | Route/trang | `fe/web/src/app/router/AppRouter.tsx`, `fe/web/src/pages/` |
-| Editor | `fe/web/src/features/cinelove-editor/CineLoveEditorPage.tsx`, `cineLoveCanvasBridge.ts` |
-| Preview/cuộn/DOM | `fe/web/src/features/invitation/CineLoveFeedPreview.tsx`, `templateDomSync.ts` |
+| Editor | `fe/web/src/features/lovea-editor/LoveaEditorPage.tsx`, `loveaCanvasBridge.ts` |
+| Preview/cuộn/DOM | `fe/web/src/features/invitation/LoveaFeedPreview.tsx`, `templateDomSync.ts` |
 | Animation/font | `fe/web/src/features/invitation/animations/`, `fonts/` |
 | HTML dev/production | `fe/web/tooling/legacyTemplatesPlugin.ts`, `fe/web/src/features/invitation/legacyTemplatePreparation.ts`; cấu hình server ở `fe/web/vite.config.ts` |
 | Catalog/API client | `fe/web/src/services/`, `scripts/build-full-catalog.mjs` |

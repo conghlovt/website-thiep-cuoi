@@ -8,5 +8,5 @@ const weddingCount = getAllTemplates().filter(
 export function publicCatalogCopy(text: string) {
   return text
     .replace(/188\+?\s*mẫu/g, `${weddingCount} mẫu`)
-    .replace(/CineLove/g, "Lovea");
+    .replace(/Chung\s+Đôi\s*[×x&]\s*CineLove|ChungDoi|CineLove/gi, "Lovea");
 }

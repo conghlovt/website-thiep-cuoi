@@ -1,5 +1,5 @@
 /**
- * Template Helper Functions (CineLove)
+ * Template Helper Functions (Lovea)
  * Hỗ trợ làm sạch watermark, mở phong bì mượt mà và chạy video chuyển động tự động.
  * Đã loại bỏ hoàn toàn cơ chế can thiệp DOM / inline edit để đảm bảo 100% không bị lỗi trắng màn hình.
  */
@@ -8,7 +8,7 @@ import { applyPerTemplateAnimations, checkPerTemplateScrollReveals } from './ani
 import { ensureTemplateFonts, getTemplateFontState } from './fonts/templateFontLoader';
 import type { TemplateImageOverrides } from './templateCleanImages';
 import { applySourceTemplate, getSourceTemplate } from './sourceTemplateRuntime';
-import { CINELOVE_OPENING_TRIGGERS, dismissFullscreenOpeningImmediately, hasFullscreenOpeningOverlay, setSourceOpening, waitForSourceOpeningComplete } from './sourceOpening';
+import { LOVEA_OPENING_TRIGGERS, dismissFullscreenOpeningImmediately, hasFullscreenOpeningOverlay, setSourceOpening, waitForSourceOpeningComplete } from './sourceOpening';
 
 export { dismissFullscreenOpeningImmediately, hasFullscreenOpeningOverlay };
 
@@ -22,12 +22,16 @@ export function getTemplateImageOverrides(_doc: Document): TemplateImageOverride
 export function detectTemplateSlugFromDoc(doc: Document): string {
   try {
     const loc = doc.defaultView?.location?.href || '';
+    const canonical = loc.match(/\/templates\/lovea\/([a-z0-9-]+)(?:\/|[?#]|$)/i);
+    if (canonical) return canonical[1];
     const slugRe = /thiep-(?:cuoi|sinh-nhat|tat-nien|tot-nghiep|trung-thu|valentine|ky-yeu|tan-gia|bw)-[a-z0-9-]+|mau-den-trang|phong-bi-do/i;
     const match = loc.match(slugRe) || loc.match(/c\d+/i);
     if (match) return match[0];
 
     if (typeof window !== 'undefined') {
       const pathname = window.location.pathname;
+      const canonicalPage = pathname.match(/\/templates\/lovea\/([a-z0-9-]+)(?:\/|$)/i);
+      if (canonicalPage) return canonicalPage[1];
       const pMatch = pathname.match(slugRe) || pathname.match(/c\d+/i);
       if (pMatch) return pMatch[0];
     }
@@ -35,13 +39,14 @@ export function detectTemplateSlugFromDoc(doc: Document): string {
   return '';
 }
 
-/** Scrub any remaining visible CineLove / ZenLove brand/credit text in runtime DOM nodes. */
-export function stripCineLoveTextNodes(doc: Document): void {
+/** Remove archived provider credits before rendering a Lovea invitation. */
+export function stripLegacyBrandTextNodes(doc: Document): void {
   if (!doc || !doc.body || !doc.createTreeWalker) return;
   const walker = doc.createTreeWalker(doc.body, NodeFilter.SHOW_TEXT);
   let node: Node | null;
   const emptiedContainers = new Set<HTMLElement>();
   while ((node = walker.nextNode())) {
+    if (node.parentElement?.closest('[data-cl-dirty]')) continue;
     const parentTag = node.parentElement?.tagName;
     if (parentTag === 'SCRIPT' || parentTag === 'STYLE') continue;
     const raw = node.nodeValue || '';
@@ -71,12 +76,12 @@ export function stripCineLoveTextNodes(doc: Document): void {
 }
 
 /**
- * Ẩn toàn bộ watermark, thanh header/footer ngoài lề của trang gốc CineLove
+ * Ẩn toàn bộ watermark, thanh header/footer ngoài lề của trang mẫu lưu trữ
  */
 export function cleanTemplateWatermarks(doc: Document) {
   if (!doc || !doc.body) return;
   applySourceTemplate(doc);
-  stripCineLoveTextNodes(doc);
+  stripLegacyBrandTextNodes(doc);
   const fontsReady = ensureTemplateFonts(doc);
 
   if (!doc.getElementById('cd-kill-watermarks-style')) {
@@ -171,7 +176,7 @@ export function cleanTemplateWatermarks(doc: Document) {
         height: 0 !important;
       }
 
-      /* Chỉ khóa scroll ngoài nếu tài liệu có container cuộn nội bộ data-autoscroll-root (như CineLove) */
+      /* Chỉ khóa scroll ngoài nếu tài liệu có container cuộn nội bộ data-autoscroll-root (như Lovea) */
       html:has([data-autoscroll-root]),
       body:has([data-autoscroll-root]) {
         height: 100% !important;
@@ -230,7 +235,7 @@ export function cleanTemplateWatermarks(doc: Document) {
         overflow-x: hidden !important;
       }
 
-      /* 1. CineLove Transition Keys & Custom Reveal Effects */
+      /* 1. Lovea Transition Keys & Custom Reveal Effects */
       [data-transition-key],
       [data-cl-effect] {
         transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
@@ -350,7 +355,7 @@ export function cleanTemplateWatermarks(doc: Document) {
         word-break: keep-all !important;
       }
 
-      /* Đảm bảo khung 500px của CineLove luôn căn giữa */
+      /* Đảm bảo khung 500px của Lovea luôn căn giữa */
       #root-page-container {
         margin: 0 auto !important;
       }
@@ -386,7 +391,7 @@ export function trimTemplateTrailingWhitespace(doc: Document): void {
   const win = doc.defaultView;
   if (!rootContainer || !win) return;
 
-  applyCineLoveResponsiveScaling(doc);
+  applyLoveaResponsiveScaling(doc);
   const rootRect = rootContainer.getBoundingClientRect();
   const scale = rootRect.width / rootContainer.offsetWidth;
   if (!scale) return;
@@ -536,7 +541,7 @@ export function preventTextCollisions(doc: Document): void {
 
 // Giữ alias tương thích
 export const resolveAllTemplateCollisions = preventTextCollisions;
-export function applyCineLoveResponsiveScaling(doc: Document): void {
+export function applyLoveaResponsiveScaling(doc: Document): void {
   const root = doc.getElementById('root-page-container');
   const viewport = root?.parentElement;
   if (!root || !viewport) return;
@@ -554,7 +559,7 @@ export function applyCineLoveResponsiveScaling(doc: Document): void {
 }
 
 /**
- * Mở phong bì và kích hoạt lớp thiệp chính bên trong cho hệ thống mẫu CineLove
+ * Mở phong bì và kích hoạt lớp thiệp chính bên trong cho hệ thống mẫu Lovea
  */
 export function triggerOpenEnvelope(doc: Document, callbacks?: any) {
   if (!doc) return;
@@ -677,7 +682,7 @@ export function bindOpeningAndAutoScroll(
     return () => doc.removeEventListener('cl:cover-open', completed);
   }
   const triggerSelectors = [
-    CINELOVE_OPENING_TRIGGERS,
+    LOVEA_OPENING_TRIGGERS,
     '.envelope-cover-container',
     '.envelope-wrapper',
     '.envelope',
@@ -795,7 +800,7 @@ export function bindOpeningAndAutoScroll(
 export function getTemplateScrollRoot(doc: Document): HTMLElement {
   if (!doc) return (typeof document !== 'undefined' ? document.documentElement : null) as HTMLElement;
 
-  // 1. CineLove autoscroll container (chuẩn template CineLove feed)
+  // 1. Lovea autoscroll container (chuẩn template Lovea feed)
   const autoScroll = doc.querySelector<HTMLElement>('[data-autoscroll-root]');
   if (autoScroll) return autoScroll;
 
@@ -1029,7 +1034,7 @@ export function startMotionDemo(
 // =========================================================================
 // KIẾN TRÚC HIỆU ỨNG MEHAPPY (DISPLAY ANIMATION ENGINE)
 // Re-engineered từ https://465-6543-534.mehappy.info/
-// Bảo vệ tuyệt đối layout tuyệt đối của CineLove (Zero overflow & Zero collision)
+// Bảo vệ tuyệt đối layout tuyệt đối của Lovea (Zero overflow & Zero collision)
 // =========================================================================
 
 export type MeHappyEffect =
@@ -1239,7 +1244,7 @@ export function checkTemplateScrollReveals(doc: Document): void {
  * Thiết lập hệ thống Cinematic Scroll Reveal cho toàn bộ trang thiệp
  * Ưu tiên nạp cấu hình animation riêng của từng mẫu (Per-Template Animation System)
  */
-export function setupCineLoveCinematicReveals(
+export function setupLoveaCinematicReveals(
   doc: Document,
   isEditorMode = false,
   explicitTemplateSlug?: string,

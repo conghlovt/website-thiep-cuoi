@@ -1684,7 +1684,7 @@ export function installWeddingCoverV5(doc: Document, profile?: Profile): void {
     : readNode(profile.dateNode);
   if ('sourceCalendarNode' in profile) {
     try {
-      const source = JSON.parse(doc.getElementById('cinelove-source-template')?.textContent || '{}');
+      const source = JSON.parse((doc.getElementById('lovea-source-template') || doc.getElementById('cinelove-source-template'))?.textContent || '{}');
       rawSourceDate = source.nodes?.[profile.sourceCalendarNode]?.props?.selectedDate || rawSourceDate;
     } catch { /* Keep the source text when its embedded calendar is unavailable. */ }
   }

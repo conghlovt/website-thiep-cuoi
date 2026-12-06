@@ -42,7 +42,7 @@ export interface AdminTemplate {
   code: string;
   slug: string;
   name: string;
-  source: 'CHUNGDOI' | 'CINELOVE';
+  source: 'LOVEA';
   styleLabel: string;
   tier: PlanCode;
   status: TemplateStatus;

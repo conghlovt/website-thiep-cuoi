@@ -126,7 +126,7 @@ async function main() {
     }
     if (!process.env.REPAIR_PRODUCTION) {
       const compatibility = await evaluate(`(async()=>{
-        const bridge=await import('/src/features/cinelove-editor/cineLoveCanvasBridge.ts');
+        const bridge=await import('/src/features/lovea-editor/loveaCanvasBridge.ts');
         const repairs=await import('/src/features/invitation/archivedTemplateRepairs.ts');
         bridge.applyDesignStateToCanvas(fd,{'dgk-5_grgZ':{color:'#123456'},'6h36zPFUAd':{mapQuery:'Test venue, Hanoi'}},undefined,false);
         repairs.applyC42Presentation(fd,'thiep-cuoi-42');repairs.installArchivedInteractions(fd);

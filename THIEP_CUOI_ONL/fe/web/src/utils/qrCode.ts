@@ -293,7 +293,8 @@ function buildMatrix(version: number, codewords: Uint8Array): number[][] {
 const qrCache = new Map<string, string>();
 
 export function generateQrSvgDataUrl(value: string): string {
-  const input = (value || 'https://cinelove.me').trim();
+  const fallback = typeof window === 'undefined' ? 'Lovea' : window.location.origin;
+  const input = (value || fallback).trim();
   const cached = qrCache.get(input);
   if (cached) return cached;
 

@@ -82,7 +82,7 @@ print(f"Saved catalog to {output_json_path} with {len(catalog)} templates.")
 
 # Generate the report from extracted values without claiming browser verification.
 report_lines = [
-    "# CineLove animation extraction audit",
+    "# Lovea animation extraction audit",
     "",
     f"Templates: {len(catalog)}",
     "",

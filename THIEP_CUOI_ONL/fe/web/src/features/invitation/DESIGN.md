@@ -35,7 +35,7 @@ Operate mode cho thông tin mẫu và feed preview. Kế thừa Wine/Ivory và I
 
 ## Colors
 
-Wine cho nút chính/lựa chọn, Paper cho toolbar/panel, Muted cho metadata. Không dùng tên thương hiệu nguồn thay cho tên website trong browser title. Tên provider CineLove trong phân loại vẫn là dữ liệu hợp lệ.
+Wine cho nút chính/lựa chọn, Paper cho toolbar/panel, Muted cho metadata. Không dùng tên thương hiệu nguồn thay cho tên website trong browser title. Tên provider Lovea trong phân loại vẫn là dữ liệu hợp lệ.
 
 ## Typography
 

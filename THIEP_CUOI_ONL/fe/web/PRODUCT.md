@@ -1,10 +1,12 @@
 # Lovea — public frontend
 
-Phạm vi: website giới thiệu và trải nghiệm thiệp cưới trong ứng dụng `fe/web`; không áp dụng cho `fe/admin`. Ngày ghi nhận: 03/12/2026; cập nhật đường dẫn 05/12/2026. Tên Lovea do người dùng xác định cho trang giới thiệu; header, footer và trang giới thiệu hiện hiển thị Lovea trong bản chạy cục bộ.
+Lovea là thương hiệu thống nhất của website và trang quản trị theo yêu cầu chủ dự án ngày 06/12/2026. Tài liệu này mô tả website giới thiệu và trải nghiệm thiệp cưới trong ứng dụng `fe/web`; ngữ cảnh quản trị nằm tại PRODUCT.md ở gốc workspace.
 
 ## Platform
 
-Web, React + TypeScript + Vite, dùng thanh điều hướng và bộ định tuyến hiện có. Khách truy cập từ máy tính hoặc điện thoại, thường qua một đường dẫn chia sẻ.
+web
+
+React + TypeScript + Vite, dùng thanh điều hướng và bộ định tuyến hiện có. Khách truy cập từ máy tính hoặc điện thoại, thường qua một đường dẫn chia sẻ.
 
 ## Users
 
@@ -20,7 +22,7 @@ Giúp người dùng khám phá mẫu thiệp cưới, chỉnh sửa thiệp, xe
 - Kho đang có 157 mẫu cưới; số này phải lấy từ danh mục, không giữ cứng trong nội dung quảng cáo.
 - Giá cấu hình hiện tại: Free 0đ, Basic 199.000đ, Premium 299.000đ. Đây là dữ liệu cấu hình được đọc ngày 03/12/2026, không phải xác nhận giao dịch đang vận hành.
 - Các luồng lựa chọn mẫu, bản nháp, editor và preview đã có mã nguồn. Hiệu quả backend, số khách, số thiệp đã tạo và mức đánh giá chưa được kiểm chứng trong đợt này.
-- Tài nguyên/cấu trúc di sản dùng tên CineLove không phải là lý do tự đổi tên dữ liệu hay đường dẫn mẫu.
+- Mã nguồn, nhãn nguồn mẫu và đường dẫn demo hiện hành dùng Lovea. Identity mẫu/thiệp, tài nguyên gốc và alias di sản được giữ để dữ liệu đã lưu tiếp tục hoạt động.
 
 ## Brand Commitments
 
@@ -41,3 +43,6 @@ Spec105 bổ sung avatar Google/initials và khu vực tài khoản `/dashboard/
 ## Homepage reference106 — 04/12/2026
 
 Home triển khai13regiontheoảnhngườidùngvàprompt, logo/menuđượccângiữLovea; bộsưu tập haihànggiữnguyênDOM/engine/preview. Dùngposterảnhsạch vàlinkhướngdẫn/demo vìkhôngcóvideo; dùngcaseThiệpmẫu thayreviewchưaxácminh,157mẫu vàgiáthật0/199k/299k. Sựkiệnchưacómẫu ghiSắpra mắt. Khôngnewsletter/social/billinggiả; auth/account/editor/thiệp khôngđổinghiệpvụ.
+
+## Unified brand — 06/12/2026
+Lovea là thương hiệu duy nhất trên toàn website và quản trị theo yêu cầu chủ dự án. Namespace editor/nguồn mẫu mới dùng Lovea; adapter dữ liệu cũ và tài nguyên gốc giữ tương thích để bảo toàn thiệp đã tạo. Mã CL là identity ổn định, không đổi tên hoặc nhân bản mẫu.

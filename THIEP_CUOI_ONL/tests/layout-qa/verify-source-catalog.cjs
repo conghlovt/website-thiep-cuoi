@@ -50,7 +50,7 @@ async function main() {
       window.sourceHelpers = await import('/src/features/invitation/templateDomSync.ts');
       window.sourceRuntime = await import('/src/features/invitation/sourceTemplateRuntime.ts');
       window.sourceFonts = await import('/src/features/invitation/fonts/templateFontLoader.ts');
-      window.sourceBridge = await import('/src/features/cinelove-editor/cineLoveCanvasBridge.ts');
+      window.sourceBridge = await import('/src/features/lovea-editor/loveaCanvasBridge.ts');
       document.body.replaceChildren();
       const frame = document.createElement('iframe'); frame.id = 'source-catalog-frame';
       frame.style.cssText = 'width:500px;height:900px;border:0'; document.body.append(frame);
@@ -98,7 +98,7 @@ async function main() {
         await window.sourceFonts.ensureTemplateFonts(doc);
         const fontFailures = [...window.sourceFonts.getTemplateFontFailures(doc)];
         if (geometry.length) failures.push('source geometry '+geometry.join(','));
-        const cleanup=helper.setupCineLoveCinematicReveals(doc,false,source.slug);
+        const cleanup=helper.setupLoveaCinematicReveals(doc,false,source.slug);
         const canvas = doc.getElementById('root-page-container');
         if (Math.abs(canvas.offsetWidth - source.canvas.width) > .6) failures.push('source canvas width');
         for(const [id,node] of Object.entries(source.nodes)) {
@@ -133,7 +133,7 @@ async function main() {
           try {await image.decode();} catch {missingMedia.push(local);}
         }
         const bridge = window.sourceBridge;
-        const nodeMeta = bridge.scanCineLoveNodes(doc);
+        const nodeMeta = bridge.scanLoveaNodes(doc);
         const editableNode = nodeMeta.find(node => node.type === 'text');
         if (editableNode) {
           const design = {[editableNode.nodeId]: {nodeId:editableNode.nodeId,type:'text',text:'Saved source override',left:24}};
@@ -202,11 +202,11 @@ async function main() {
       await new Promise(resolve => { frame.onload = resolve; frame.srcdoc = html; });
       const doc = frame.contentDocument, helper = window.sourceHelpers;
       helper.cleanTemplateWatermarks(doc);
-      const canceled = helper.setupCineLoveCinematicReveals(doc,false,'thiep-cuoi-42');
+      const canceled = helper.setupLoveaCinematicReveals(doc,false,'thiep-cuoi-42');
       canceled();
       await new Promise(resolve => setTimeout(resolve,120));
       const cancelClean = doc.querySelectorAll('[data-cl-animation-bound]').length === 0;
-      const cleanup = helper.setupCineLoveCinematicReveals(doc,false,'thiep-cuoi-42');
+      const cleanup = helper.setupLoveaCinematicReveals(doc,false,'thiep-cuoi-42');
       for(let attempt=0; attempt<60; attempt++) {
         if(doc.querySelector('[data-cl-animation-bound]')) break;
         await new Promise(resolve => setTimeout(resolve,50));
@@ -231,7 +231,7 @@ async function main() {
       });
       const doc = frame.contentDocument, helper = window.sourceHelpers;
       helper.cleanTemplateWatermarks(doc);
-      const cleanup = helper.setupCineLoveCinematicReveals(doc,false,'mau-den-trang');
+      const cleanup = helper.setupLoveaCinematicReveals(doc,false,'mau-den-trang');
       const layers = [...doc.querySelectorAll('[data-source-continuous]')];
       const respected = layers.every(layer => doc.defaultView.getComputedStyle(layer).animationName === 'none');
       cleanup();

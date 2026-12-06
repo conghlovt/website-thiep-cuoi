@@ -1,4 +1,4 @@
-# Chung Đôi × CineLove Constitution
+# Lovea Constitution
 
 ## Core Principles
 
@@ -29,6 +29,8 @@ Build only what the active specification requires. Avoid unnecessary dependencie
 - Follow Spec Kit phases: Constitution → Specify → Plan → Tasks → Implement → Verify.
 - For UI/UX work, comply with Impeccable craft-floor rules, mechanical design detection (`impeccable detect`), visual viewport capture checks, finish review, and `DESIGN.md` documentation.
 
-**Version**: 1.0.1 | **Ratified**: 2026-12-02 | **Last Amended**: 2026-12-05
+**Version**: 1.0.2 | **Ratified**: 2026-12-02 | **Last Amended**: 2026-12-06
 
 Path-only amendment: customer FE → `fe/web`, admin FE → `fe/admin`, API → `be`; admin port reflects the existing 5184 configuration. Governing principles remain unchanged.
+
+Brand amendment: Lovea is the sole current product and administration brand. Existing architectural, data-preservation and quality principles are unchanged.

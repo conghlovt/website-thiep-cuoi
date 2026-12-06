@@ -40,7 +40,11 @@ public class InvitationVersions {
         if (editorData.length() > 16 * 1024 * 1024) throw new BusinessValidationException("Bản nháp quá lớn. Hãy tải ảnh vào thư viện trước khi lưu.");
         JsonNode document = parse(editorData);
         if (!document.isObject()) throw new BusinessValidationException("Dữ liệu chỉnh sửa phải là một tài liệu hợp lệ.");
-        if ("CINELOVE_CANVAS_V1".equals(document.path("engine").asText()) &&
+        boolean canvas = CanvasDocumentEngine.isSupported(document.path("engine").asText());
+        if (document.path("schemaVersion").asInt() >= 2 && !canvas) {
+            throw new BusinessValidationException("Bản nháp cần cấu trúc Editor V2. Hãy mở lại trình chỉnh sửa.");
+        }
+        if (canvas &&
                 (!document.path("settings").isObject() || !document.path("designState").isObject())) {
             throw new BusinessValidationException("Bản nháp thiếu cấu hình hoặc dữ liệu thiết kế.");
         }
@@ -94,7 +98,7 @@ public class InvitationVersions {
         if (entity.getEditorData() == null) return; // Legacy non-canvas invitations retain their existing data model.
         JsonNode doc = parse(entity.getEditorData());
         if(entity.getDocumentSchemaVersion()>=2) validateManifest(template, doc, entity, confirmWarnings);
-        if (!"CINELOVE_CANVAS_V1".equals(doc.path("engine").asText())) return;
+        if (!CanvasDocumentEngine.isSupported(doc.path("engine").asText())) return;
         JsonNode settings = doc.path("settings");
         for(String flag:java.util.List.of("rsvpEnabled","wishesEnabled","wishModeration"))if(settings.hasNonNull(flag)&&!settings.path(flag).isBoolean())throw new BusinessValidationException("Tùy chọn phản hồi chưa hợp lệ.");
         if(settings.path("wishesTitle").asText("").length()>150)throw new BusinessValidationException("Tiêu đề lời chúc tối đa 150 ký tự.");
@@ -129,11 +133,11 @@ public class InvitationVersions {
     }
 
     public boolean isCanvas(String editorData) {
-        return editorData!=null && "CINELOVE_CANVAS_V1".equals(parse(editorData).path("engine").asText());
+        return editorData!=null && CanvasDocumentEngine.isSupported(parse(editorData).path("engine").asText());
     }
 
     private void validateManifest(vn.thiepcuoi.template.entity.WeddingTemplateEntity template, JsonNode doc, WeddingInvitationEntity entity, boolean confirmWarnings) {
-        if(doc.path("schemaVersion").asInt()!=2 || !"CINELOVE_CANVAS_V1".equals(doc.path("engine").asText())) throw new BusinessValidationException("Bản nháp cần cấu trúc Editor V2. Hãy mở lại trình chỉnh sửa.");
+        if(doc.path("schemaVersion").asInt()!=2 || !CanvasDocumentEngine.isSupported(doc.path("engine").asText())) throw new BusinessValidationException("Bản nháp cần cấu trúc Editor V2. Hãy mở lại trình chỉnh sửa.");
         if(template.getEditorManifest()==null || template.getEditorManifestVersion()==null) throw new BusinessValidationException("Cấu trúc mẫu chưa sẵn sàng. Bản nháp được giữ nguyên.");
         var manifest=parse(template.getEditorManifest());
         if(!template.getEditorManifestVersion().equals(doc.path("manifestVersion").asText()) ||

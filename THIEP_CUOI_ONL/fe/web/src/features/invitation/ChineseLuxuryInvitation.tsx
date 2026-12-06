@@ -321,7 +321,7 @@ export function ChineseLuxuryInvitation({
       <div
         className="cl-root relative"
         data-style={template?.styleCategory || 'TRADITIONAL'}
-        data-source={template?.source || 'CINELOVE'}
+        data-source={template?.source || 'LOVEA'}
         style={themeStyles}
       >
         {trackUrl && <audio ref={audioRef} src={trackUrl} loop preload="none" />}

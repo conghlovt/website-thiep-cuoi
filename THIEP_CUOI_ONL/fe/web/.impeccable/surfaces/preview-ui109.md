@@ -1,8 +1,8 @@
 ---
 version: 1
 slug: preview-ui109
-primary_target: src/features/invitation/CineLoveFeedPreview.tsx
-related_targets: [src/components/common/InvitationDemoModal.tsx, src/components/common/ModalSurface.tsx, src/features/invitation/cineLoveFeedLayout.css, src/features/invitation/PreviewSidePanel.tsx, src/pages/TemplateFeedPreviewPage.tsx, src/pages/InvitationViewPage.tsx]
+primary_target: src/features/invitation/LoveaFeedPreview.tsx
+related_targets: [src/components/common/InvitationDemoModal.tsx, src/components/common/ModalSurface.tsx, src/features/invitation/loveaFeedLayout.css, src/features/invitation/PreviewSidePanel.tsx, src/pages/TemplateFeedPreviewPage.tsx, src/pages/InvitationViewPage.tsx]
 ---
 
 # Preview UI remediation109

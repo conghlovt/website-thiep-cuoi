@@ -2,15 +2,15 @@ import { useEffect, useRef, useState, type RefObject } from 'react';
 import { Check, MessageCircle, Share2, Users, X } from 'lucide-react';
 import { ModalSurface } from '../../components/common/ModalSurface';
 import { rsvpService, type PublicWishItem } from '../../services/rsvpService';
-import type { CineLovePageSettings } from '../cinelove-editor/cineLoveTypes';
-import { visibleWeddingEvents } from '../cinelove-editor/editorEvents';
+import type { LoveaPageSettings } from '../lovea-editor/loveaTypes';
+import { visibleWeddingEvents } from '../lovea-editor/editorEvents';
 import { waitForSourceOpeningComplete } from './sourceOpening';
 import { stopMotionDemo } from './templateDomSync';
 import { installPublishedEngagement } from './publishedEngagement';
 import './public-engagement.css';
 
 export function PublicInvitationEngagement({ settings, invitationId, guestToken, recipient, iframe, ready, demo = false }: {
-  settings: CineLovePageSettings; invitationId?: string; guestToken?: string; recipient?: string;
+  settings: LoveaPageSettings; invitationId?: string; guestToken?: string; recipient?: string;
   iframe: RefObject<HTMLIFrameElement | null>; ready: boolean; demo?: boolean;
 }) {
   const [mode, setMode] = useState<'rsvp' | 'wish' | null>(null), [visible, setVisible] = useState(false);

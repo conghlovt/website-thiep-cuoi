@@ -22,11 +22,22 @@ if (modes[0] === '--sync-catalog') {
 
 const retiredSlugs = new Set(JSON.parse(fs.readFileSync(path.join(rootDir, 'fe/web/src/services/retiredTemplateSlugs.json'), 'utf8')))
 
-const cineloveTemplatesDir = path.join(publicDir, 'legacy', 'cinelove', 'cinelove.me', 'template')
+// Physical imported assets retain their provenance; public catalog URLs use Lovea.
+const archivedTemplatesDir = path.join(publicDir, 'legacy', 'cinelove', 'cinelove.me', 'template')
+const archivedTemplatePrefix = '/legacy/cinelove/cinelove.me/template/'
+const loveaTemplatePrefix = '/templates/lovea/'
+const sourceAliases = new Set(['LOVEA', 'CINELOVE', 'CHUNGDOI'])
+const canonicalTemplateUrl = url => typeof url === 'string' && url.startsWith(archivedTemplatePrefix)
+  ? loveaTemplatePrefix + url.slice(archivedTemplatePrefix.length) : url
 
 // Replacement covers are the authority for catalog thumbnails and opening filters.
 function applyCoverCatalogUpdates(items) {
   items = items.filter(item => !retiredSlugs.has(item.originalSlug))
+  for (const item of items) {
+    if (sourceAliases.has(String(item.source).trim().toUpperCase())) item.source = 'LOVEA'
+    item.demoUrl = canonicalTemplateUrl(item.demoUrl)
+    item.detailUrl = canonicalTemplateUrl(item.detailUrl)
+  }
   const invitationDir = path.join(rootDir, 'fe/web', 'src', 'features', 'invitation')
   const profiles = Object.assign({}, ...['weddingCoverV5Profiles.json', 'portraitEntryProfiles.json', 'editorialEntryProfiles.json', 'folioEntryProfiles.json', 'experimentalEntryProfiles.json', 'illustratedEntryProfiles.json']
     .map(file => JSON.parse(fs.readFileSync(path.join(invitationDir, file), 'utf8'))))
@@ -55,7 +66,7 @@ function applyCoverCatalogUpdates(items) {
   }
   for (const item of items) {
     const profile = profiles[item.originalSlug]
-    if (!profile || item.source !== 'CINELOVE') continue
+    if (!profile || item.source !== 'LOVEA') continue
     const effect = profile.catalogOpeningType
       ? [profile.catalogOpeningType, profile.catalogOpeningLabel]
       : profile.coverDesign ? designEffects[profile.coverDesign] : effects[profile.effect]
@@ -161,19 +172,19 @@ const curatedById = new Map(fs.existsSync(frontendPath)
   ? readFrontendCatalog(rootDir).items.map(item => [item.id, item])
   : [])
 
-// Quét tất cả mẫu CineLove (188 mẫu)
-if (fs.existsSync(cineloveTemplatesDir)) {
-  const files = fs.readdirSync(cineloveTemplatesDir).filter((f) => f.endsWith('.html') && !retiredSlugs.has(f.replace(/\.html$/, '')))
+// Discover the imported template collection while retaining stable template IDs.
+if (fs.existsSync(archivedTemplatesDir)) {
+  const files = fs.readdirSync(archivedTemplatesDir).filter((f) => f.endsWith('.html') && !retiredSlugs.has(f.replace(/\.html$/, '')))
   // Sắp xếp tự nhiên để thiep-cuoi-165..1 hoặc theo thứ tự hợp lý
   files.sort((a, b) => a.localeCompare(b, 'vi', { numeric: true }))
 
   let clIndex = 1
   for (const file of files) {
     const slug = file.replace(/\.html$/, '')
-    const previewPath = path.join(cineloveTemplatesDir, slug, 'preview.html')
+    const previewPath = path.join(archivedTemplatesDir, slug, 'preview.html')
     if (!fs.existsSync(previewPath)) continue
 
-    const html = fs.readFileSync(path.join(cineloveTemplatesDir, file), 'utf8')
+    const html = fs.readFileSync(path.join(archivedTemplatesDir, file), 'utf8')
 
     let name = slug
     let code = `CL-${clIndex}`
@@ -252,7 +263,7 @@ if (fs.existsSync(cineloveTemplatesDir)) {
       slug: `cl-${slug}`,
       originalSlug: slug,
       name,
-      source: 'CINELOVE',
+      source: 'LOVEA',
       eventType,
       genreLabel,
       style,
@@ -263,9 +274,9 @@ if (fs.existsSync(cineloveTemplatesDir)) {
       colorTag,
       thumbnailUrl,
       showcaseUrl: thumbnailUrl,
-      demoUrl: `/legacy/cinelove/cinelove.me/template/${slug}/preview.html`,
-      detailUrl: `/legacy/cinelove/cinelove.me/template/${slug}.html`,
-      description: description || `Mẫu ${name} từ bộ sưu tập CineLove với hiệu ứng mở thiệp điện ảnh, nhạc nền và xác nhận tham dự.`,
+      demoUrl: `${loveaTemplatePrefix}${slug}/preview.html`,
+      detailUrl: `${loveaTemplatePrefix}${slug}.html`,
+      description: description || `Mẫu ${name} từ bộ sưu tập Lovea với hiệu ứng mở thiệp điện ảnh, nhạc nền và xác nhận tham dự.`,
       tags: tags.length > 0 ? tags.slice(0, 5) : ['Hiệu ứng mở màn', 'Nhạc nền', 'Bản đồ & RSVP'],
       viewsCount,
       likesCount,
@@ -291,7 +302,7 @@ catalog.sort((a, b) => {
 
 writeCatalogs(rootDir, applyCoverCatalogUpdates(catalog))
 
-const clCount = catalog.filter((t) => t.source === 'CINELOVE').length
+const loveaCount = catalog.filter((t) => t.source === 'LOVEA').length
 const weddingCount = catalog.filter((t) => t.eventType === 'WEDDING').length
-console.log(`Đã tạo danh mục đầy đủ cho frontend và backend: tổng ${catalog.length} mẫu (CineLove: ${clCount}, Thiệp cưới: ${weddingCount})`)
+console.log(`Đã tạo danh mục đầy đủ cho frontend và backend: tổng ${catalog.length} mẫu (Lovea: ${loveaCount}, Thiệp cưới: ${weddingCount})`)
 

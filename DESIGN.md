@@ -1,5 +1,5 @@
 ---
-name: "Chung Đôi × CineLove Admin (Liquid Glass)"
+name: "Lovea Admin (Liquid Glass)"
 description: "Information-first, calm optical Liquid Glass design system in Daylight Studio Pearl with Dark Glass toggle for the 19-route admin portal."
 colors:
   slate-primary: "#141b26"
@@ -90,13 +90,13 @@ components:
     padding: "8px 12px"
 ---
 
-# Design System: Chung Đôi × CineLove Admin (Liquid Glass)
+# Design System: Lovea Admin (Liquid Glass)
 
 ## Overview
 
 **Creative North Star: "The Quiet Optical Ledger"**
 
-Chung Đôi × CineLove Admin uses a restrained, information-first **Liquid Glass** system designed for calm daily operations. An atmospheric soft daylight light field (`#eef2f7` with subtle warm pearl & mist caustics) lets refractive translucent glass sheets (`blur(28px) saturate(180%)`) catch crisp top-and-left specular edges without noisy colors, framing high-contrast operational tables, tabular currency figures, and single-click triage actions.
+Lovea Admin uses a restrained, information-first **Liquid Glass** system designed for calm daily operations. An atmospheric soft daylight light field (`#eef2f7` with subtle warm pearl & mist caustics) lets refractive translucent glass sheets (`blur(28px) saturate(180%)`) catch crisp top-and-left specular edges without noisy colors, framing high-contrast operational tables, tabular currency figures, and single-click triage actions.
 
 The default **Daylight Studio Pearl** theme pairs with an instant **Dark Glass** toggle (`#0a0e16`), keeping 95% of every screen neutral ink and optical frosted glass so the eye goes straight to numbers, couple names, and status dots.
 

@@ -5,6 +5,7 @@ import { applyC42Presentation, installArchivedInteractions } from './archivedTem
 import { applyTemplateLayoutCorrections } from './templateLayoutCorrections';
 import { installBespokeEntryCover } from './bespokeEntryCovers';
 import { hasCollectionEntryCover, installCollectionEntryCover } from './collectionEntryCovers';
+import { brandLoveaTemplateDefaults } from './loveaTemplateBrand';
 
 const configurations = new WeakMap<Document, SourceTemplate | null>();
 const initialized = new WeakSet<Document>();
@@ -13,7 +14,7 @@ export function getSourceTemplate(doc: Document): SourceTemplate | null {
   if (configurations.has(doc)) return configurations.get(doc) || null;
   let template: SourceTemplate | null = null;
   try {
-    const source = doc.getElementById('cinelove-source-template')?.textContent;
+    const source = (doc.getElementById('lovea-source-template') || doc.getElementById('cinelove-source-template'))?.textContent;
     const parsed = source ? JSON.parse(source) : null;
     if (parsed?.schemaVersion === 1 && parsed.nodes?.ROOT && parsed.slug) template = parsed;
   } catch {
@@ -181,5 +182,6 @@ export function applySourceTemplate(doc: Document): void {
   if (hasCollectionEntryCover(source.slug)) installCollectionEntryCover(doc, source.slug, v5);
   else if (v5) installWeddingCoverV5(doc, v5);
   else installBespokeEntryCover(doc, source.slug);
+  brandLoveaTemplateDefaults(doc);
   installArchivedInteractions(doc);
 }

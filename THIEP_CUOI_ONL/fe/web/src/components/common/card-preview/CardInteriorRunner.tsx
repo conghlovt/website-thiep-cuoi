@@ -60,7 +60,7 @@ export function CardInteriorRunner({ template, active = true }: { template: Wedd
     const style = doc.createElement('style');
     style.textContent = '[data-v5-cover],.v5-replay,.audio-toggle{display:none!important}::-webkit-scrollbar{display:none!important}html{scrollbar-width:none!important}';
     doc.head.append(style);
-    const release = runtime.setupCineLoveCinematicReveals(doc, false, template.originalSlug, true);
+    const release = runtime.setupLoveaCinematicReveals(doc, false, template.originalSlug, true);
     const root = runtime.getTemplateScrollRoot(doc);
     root.dataset.interiorScrollRoot = 'true';
     root.style.setProperty('overflow-y', 'auto', 'important');

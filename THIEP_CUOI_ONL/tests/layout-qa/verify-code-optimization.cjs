@@ -44,7 +44,7 @@ async function main() {
       : `document.querySelectorAll('[role="article"]').length > 0`);
     const result = {};
     if (production) {
-      const heavy = url => /(?:templateDomSync|CineLoveFeedPreview|cineLoveCanvasBridge|animationRegistry)-[^/]+\.js/.test(url);
+      const heavy = url => /(?:templateDomSync|LoveaFeedPreview|loveaCanvasBridge|animationRegistry)-[^/]+\.js/.test(url);
       assert.deepEqual(requests.filter(heavy), [], 'Home must not request preview code');
       result.homeScriptRequests = requests.filter(url => /\/assets\/.*\.js/.test(url));
       await evaluate(`document.querySelector('article.group').click()`);
@@ -70,7 +70,7 @@ async function main() {
         }
         for (const source of ['ALL','CINELOVE'])
         for (const tier of ['ALL','FREE','PREMIUM'])
-        for (const keyword of ['', 'c42', 'CineLove', '  đỏ  ', 'song', 'missing-template'])
+        for (const keyword of ['', 'c42', 'Lovea', '  đỏ  ', 'song', 'missing-template'])
         for (const sortBy of ['DEFAULT','POPULAR','VIEWS','NEWEST','NAME']) {
           const q = keyword.trim().toLowerCase();
           const expected = all.filter(item => (source === 'ALL' || source === item.source) && (tier === 'ALL' || tier === item.tier) &&

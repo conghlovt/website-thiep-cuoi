@@ -120,7 +120,7 @@ export function installCollectionEntryCover(doc: Document, slug: string, binding
     if (groom && fields.has('groom')) fields.get('groom')!.textContent = groom;
     let date = bindings.dateNodes ? bindings.dateNodes.map(id => readNode(id).match(/\d+/)?.[0] || '').join('/') : readNode(bindings.dateNode);
     if (bindings.sourceCalendarNode) {
-      try { date = JSON.parse(doc.getElementById('cinelove-source-template')?.textContent || '{}').nodes?.[bindings.sourceCalendarNode]?.props?.selectedDate || date; } catch { /* Keep the invitation text. */ }
+      try { date = JSON.parse((doc.getElementById('lovea-source-template') || doc.getElementById('cinelove-source-template'))?.textContent || '{}').nodes?.[bindings.sourceCalendarNode]?.props?.selectedDate || date; } catch { /* Keep the invitation text. */ }
     }
     const iso = date.match(/\b(\d{4})-(\d{2})-(\d{2})/);
     const local = date.match(/\b\d{1,2}[./-]\d{1,2}[./-]\d{4}/);
@@ -193,7 +193,7 @@ export function installCollectionEntryCover(doc: Document, slug: string, binding
     opened = true;
     root.dataset.clCollectionOpened = 'false';
     doc.documentElement.dataset.clCoverOpen = 'true';
-    root.classList.remove('cinelove-opening-dismissed');
+    root.classList.remove('lovea-opening-dismissed', 'cinelove-opening-dismissed');
     root.style.setProperty('opacity', '1', 'important');
     root.style.setProperty('transition', 'none', 'important');
     root.style.setProperty('background', 'transparent');
@@ -255,7 +255,7 @@ export function installCollectionEntryCover(doc: Document, slug: string, binding
     opened = false;
     root.dataset.clCollectionOpened = 'false';
     doc.documentElement.dataset.clCoverOpen = 'false';
-    root.classList.remove('cinelove-opening-dismissed');
+    root.classList.remove('lovea-opening-dismissed', 'cinelove-opening-dismissed');
     resize.observe(stage);
     if (canvas && observer) observer.observe(canvas, { subtree: true, characterData: true, childList: true });
     root.style.removeProperty('opacity');

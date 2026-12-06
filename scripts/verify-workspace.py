@@ -10,6 +10,25 @@ from workspace_paths import resolve_recorded_path
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def catalog_demo_path(public_root, pathname):
+    """Resolve Lovea's public namespace to preserved source assets, within public/."""
+    decoded = unquote(pathname)
+    prefix = '/templates/lovea/'
+    if decoded.startswith(prefix):
+        relative = decoded[len(prefix):]
+        if ('\\' in relative or any(ord(character) < 32 or ord(character) == 127 for character in relative)
+                or any(segment in ('.', '..') for segment in relative.split('/'))):
+            return None
+        if '/' not in relative and relative != 'preview.html' and relative.endswith('.html') and len(relative) > 5:
+            slug = relative[:-5]
+            if slug in ('.', '..'):
+                return None
+            relative = slug + '/preview.html'
+        decoded = '/legacy/cinelove/cinelove.me/template/' + relative
+    target = (public_root / decoded.lstrip('/')).resolve()
+    return target if target.is_relative_to(public_root.resolve()) else None
+
+
 def file_digest(source):
     digest = hashlib.sha256()
     with source.open('rb') as handle:
@@ -77,8 +96,8 @@ def verify_workspace(root=ROOT, *, strict_history=False, path_resolver=resolve_r
         if url.scheme or url.netloc:
             failures.append(f'Unexpected external demo URL: {template["id"]}')
             continue
-        target = (app / 'fe/web/public' / unquote(url.path).lstrip('/')).resolve()
-        if not target.is_relative_to((app / 'fe/web/public').resolve()) or not target.is_file():
+        target = catalog_demo_path(app / 'fe/web/public', url.path)
+        if target is None or not target.is_file():
             failures.append(f'Missing/invalid catalog demo: {template["id"]}')
     retired_path = app / 'fe/web/src/services/retiredTemplateSlugs.json'
     retired = set(json.loads(retired_path.read_text(encoding='utf-8'))) if retired_path.exists() else set()

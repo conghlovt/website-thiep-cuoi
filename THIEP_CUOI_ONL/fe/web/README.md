@@ -6,7 +6,7 @@ React + TypeScript + Vite. Entry: src/main.tsx -> src/App.tsx -> src/app/router/
 |---|---|
 | src/app/router | Routes and lazy loading |
 | src/pages | Route-level screens |
-| src/features/cinelove-editor | Editor state and canvas bridge |
+| src/features/lovea-editor | Editor state and canvas bridge |
 | src/features/editor | Shared editor types, constants and controls |
 | src/features/invitation | Invitation rendering, iframe, animations and fonts |
 | src/components/common, layout | Shared UI and site layout |

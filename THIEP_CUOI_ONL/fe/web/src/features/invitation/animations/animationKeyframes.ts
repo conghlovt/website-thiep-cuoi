@@ -1,6 +1,6 @@
 /**
  * Continuous & Advanced CSS Keyframes for Wedding Invitation Templates
- * Chứa toàn bộ hiệu ứng chuyển động liên tục đã được audit thực tế từ CineLove.
+ * Chứa toàn bộ hiệu ứng chuyển động liên tục đã được audit thực tế từ Lovea.
  */
 
 export const CONTINUOUS_ANIMATION_CSS = `
@@ -136,10 +136,10 @@ const SOURCE_CONTINUOUS_CSS = `
 
 export function injectContinuousKeyframes(doc: Document): void {
   if (!doc || !doc.head) return;
-  if (doc.getElementById('cinelove-continuous-keyframes')) return;
+  if (doc.getElementById('lovea-continuous-keyframes')) return;
 
   const styleEl = doc.createElement('style');
-  styleEl.id = 'cinelove-continuous-keyframes';
+  styleEl.id = 'lovea-continuous-keyframes';
   const hasNativeMotion = doc.querySelector('[data-transition-key]') &&
     Array.from(doc.querySelectorAll('style')).some((style) =>
       /@keyframes\s+(?:heartFloat|mrotate|blessingRise)\s*\{/.test(style.textContent || '')

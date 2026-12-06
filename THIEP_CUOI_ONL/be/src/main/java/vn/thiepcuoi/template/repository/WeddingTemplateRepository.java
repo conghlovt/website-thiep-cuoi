@@ -19,7 +19,8 @@ public interface WeddingTemplateRepository extends JpaRepository<WeddingTemplate
 
     @Query("""
             SELECT t FROM WeddingTemplateEntity t
-            WHERE (:source IS NULL OR t.source = :source)
+            WHERE (:source IS NULL OR t.source = :source
+                   OR (:source = 'LOVEA' AND t.source IN ('CINELOVE', 'CHUNGDOI')))
               AND (:eventType IS NULL OR t.eventType = :eventType)
               AND (:style IS NULL OR t.styleCategory = :style)
               AND (:tier IS NULL OR t.tier = :tier)

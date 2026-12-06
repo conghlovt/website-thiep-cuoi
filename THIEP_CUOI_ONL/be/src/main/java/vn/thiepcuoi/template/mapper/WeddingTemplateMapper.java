@@ -1,6 +1,7 @@
 package vn.thiepcuoi.template.mapper;
 
 import org.springframework.stereotype.Component;
+import vn.thiepcuoi.template.TemplateBrand;
 import vn.thiepcuoi.template.dto.WeddingTemplateResponse;
 import vn.thiepcuoi.template.entity.WeddingTemplateEntity;
 
@@ -15,7 +16,7 @@ public class WeddingTemplateMapper {
                 entity.getOriginalSlug() != null ? entity.getOriginalSlug() : entity.getSlug(),
                 entity.getName(),
                 entity.getDescription(),
-                entity.getSource() != null ? entity.getSource() : "CINELOVE",
+                TemplateBrand.canonicalSource(entity.getSource()),
                 entity.getEventType() != null ? entity.getEventType() : "WEDDING",
                 entity.getStyleCategory(),
                 entity.getColorCode(),

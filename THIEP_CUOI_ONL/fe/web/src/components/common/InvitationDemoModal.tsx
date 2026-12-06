@@ -15,8 +15,8 @@ import {
 import type { WeddingTemplate } from '../../types/domain';
 import { TemplateCardLivePreview } from './TemplateCardLivePreview';
 import { generateQrSvgDataUrl } from '../../utils/qrCode';
-const CineLoveFeedPreview = lazy(() => import('../../features/invitation/CineLoveFeedPreview')
-  .then(module => ({ default: module.CineLoveFeedPreview })));
+const LoveaFeedPreview = lazy(() => import('../../features/invitation/LoveaFeedPreview')
+  .then(module => ({ default: module.LoveaFeedPreview })));
 
 interface InvitationDemoModalProps {
   template: WeddingTemplate | null;
@@ -60,16 +60,16 @@ export function InvitationDemoModal({
   onSelectTemplate,
 }: InvitationDemoModalProps) {
   // 'INFO' = Popup chi tiết mẫu thiệp
-  // 'DEMO' = Trải nghiệm xem trước chuẩn CineLove Feed Layout (?layout=feed)
+  // 'DEMO' = Trải nghiệm xem trước chuẩn Lovea Feed Layout (?layout=feed)
   const [viewStep, setViewStep] = useState<'INFO' | 'DEMO'>(initialPlayMotionDemo ? 'DEMO' : 'INFO');
   const [motionDemoTrigger, setMotionDemoTrigger] = useState(Boolean(initialPlayMotionDemo));
 
   if (!template) return null;
 
-  // VIEW 2: MÀN HÌNH DEMO TƯƠNG TÁC CHUẨN CINELOVE FEED LAYOUT (?layout=feed)
+  // VIEW 2: MÀN HÌNH DEMO TƯƠNG TÁC CHUẨN LOVEA FEED LAYOUT (?layout=feed)
   if (viewStep === 'DEMO') {
     return (
-      <ModalSurface name={`Xem trước mẫu ${template.name}`} focusKey={viewStep} onDismiss={() => setViewStep('INFO')} className="lovea-template-demo-modal"><Suspense fallback={<div role="status" className="fixed inset-0 z-50 grid place-items-center bg-white/95">Đang tải thiệp...</div>}><CineLoveFeedPreview
+      <ModalSurface name={`Xem trước mẫu ${template.name}`} focusKey={viewStep} onDismiss={() => setViewStep('INFO')} className="lovea-template-demo-modal"><Suspense fallback={<div role="status" className="fixed inset-0 z-50 grid place-items-center bg-white/95">Đang tải thiệp...</div>}><LoveaFeedPreview
         template={template}
         initialPlayMotionDemo={motionDemoTrigger}
         onClose={() => setViewStep('INFO')}

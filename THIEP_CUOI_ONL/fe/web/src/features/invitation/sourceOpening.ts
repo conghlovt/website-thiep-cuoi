@@ -1,6 +1,6 @@
 import { getSourceTemplate } from './sourceTemplateRuntime';
 
-export const CINELOVE_OPENING_TRIGGERS = [
+export const LOVEA_OPENING_TRIGGERS = [
   '.envelope-container', '.animated-envelope-component', '.envelope-seal', '.wax-seal',
   '.card-opening-overlay', '.card-opening-container', '.card-opening-panel',
   '.photobooth-opening', '.photobooth-opening__cta', '.photobooth-opening button',
@@ -116,7 +116,7 @@ export function dismissFullscreenOpeningImmediately(doc: Document): void {
   doc.documentElement.dataset.clSharedOpening = 'true';
   doc.documentElement.dataset.clCoverOpen = 'true';
   doc.querySelectorAll<HTMLElement>(OVERLAY_ALL_SELECTOR).forEach(overlay => {
-    overlay.classList.add('cinelove-opening-dismissed');
+    overlay.classList.add('lovea-opening-dismissed');
     overlay.dataset.clCoverOpen = 'true';
     overlay.style.setProperty('transition', 'none', 'important');
     overlay.style.setProperty('opacity', '0', 'important');
@@ -175,7 +175,7 @@ export function setSourceOpening(doc: Document, open: boolean): void {
       overlay.dataset.clCoverOpen = String(open);
       return;
     }
-    overlay.classList.remove('cinelove-opening-dismissed');
+    overlay.classList.remove('lovea-opening-dismissed', 'cinelove-opening-dismissed');
     overlay.style.removeProperty('display');
     if (overlay.hasAttribute('data-cl-entry-cover')) {
       const isBook = overlay.getAttribute('data-cl-entry-cover') === 'book';

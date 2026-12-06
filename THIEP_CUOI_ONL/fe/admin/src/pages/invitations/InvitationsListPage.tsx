@@ -7,6 +7,7 @@ import { formatNumber, formatShortDate, getInvitationStatusMeta } from '../../ut
 import { StatusBadge } from '../../components/ui/StatusBadge';
 import { EmptyState } from '../../components/ui/EmptyState';
 import { GlassSegmented } from '../../components/ui/GlassSegmented';
+import { publicInvitationUrl } from '../../utils/adminBrand';
 
 export function InvitationsListPage() {
   const { state, notify } = useAdminStore();
@@ -38,7 +39,7 @@ export function InvitationsListPage() {
   }, [query, state.customers, state.invitations, statusFilter]);
 
   const copyPublicUrl = (slug: string) => {
-    const fullUrl = `https://${state.settings.general.publicDomain}/${slug}`;
+    const fullUrl = publicInvitationUrl(state.settings.general.publicDomain, slug);
     navigator.clipboard?.writeText(fullUrl).catch(() => undefined);
     notify(`Đã sao chép đường dẫn /${slug}`, 'info');
   };

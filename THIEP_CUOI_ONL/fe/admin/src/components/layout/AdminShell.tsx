@@ -199,7 +199,7 @@ export function AdminShell({ children }: { children: ReactNode }) {
               color: 'var(--lg-ink)',
             }}
           >
-            C×C
+            <img src="/lovea-mark.svg" alt="" className="h-7 w-7" aria-hidden="true" />
           </div>
           <div className="min-w-0">
             <div className="truncate text-sm font-semibold" style={{ color: 'var(--lg-ink)' }}>
@@ -219,7 +219,7 @@ export function AdminShell({ children }: { children: ReactNode }) {
           <div className="font-medium truncate" style={{ color: 'var(--lg-ink-secondary)' }}>
             {state.settings.security.ownerName}
           </div>
-          <div className="truncate">{state.settings.security.ownerEmail}</div>
+          <div className="truncate">{state.settings.security.ownerEmail || 'Lovea Admin'}</div>
         </div>
         <div className="mt-2">
           {confirmReset ? (

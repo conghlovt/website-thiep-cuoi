@@ -1,3 +1,4 @@
+import { publicInvitationUrl } from '../../utils/adminBrand';
 import { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { AlertCircle, ArrowLeft, Copy, CheckCircle2, Wrench } from 'lucide-react';
@@ -46,7 +47,7 @@ export function InvitationDetailPage() {
   const template = state.templates.find((t) => t.id === invitation.templateId) || state.templates[0];
   const order = state.orders.find((o) => o.id === invitation.orderId);
 
-  const publicUrl = `https://${state.settings.general.publicDomain}/${invitation.slug}`;
+  const publicUrl = publicInvitationUrl(state.settings.general.publicDomain, invitation.slug);
   const { tone: statusTone, label: statusLabel } = getInvitationStatusMeta(invitation.status);
 
   return (

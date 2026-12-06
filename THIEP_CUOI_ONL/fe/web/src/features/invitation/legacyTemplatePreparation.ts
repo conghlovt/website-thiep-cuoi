@@ -10,8 +10,10 @@ import { applyTemplateLayoutCorrections } from './templateLayoutCorrections.js'
 import { installBespokeEntryCover } from './bespokeEntryCovers.js'
 import { hasCollectionEntryCover, installCollectionEntryCover } from './collectionEntryCovers.js'
 import { replayOpeningHero } from './heroOpeningMotion.js'
+import { brandLoveaPreviewHead } from './loveaPreviewMetadata.js'
+import { brandLoveaTemplateDefaults } from './loveaTemplateBrand.js'
 
-export function prepareCineLovePreviewHtml(html: string, templateSlug: string, source?: SourceTemplate): string {
+export function prepareLoveaPreviewHtml(html: string, templateSlug: string, source?: SourceTemplate): string {
   // Galleries and material interactions read media again after the initial HTML
   // rewrite. Give their serialized source the same reviewed URLs as the canvas.
   // Clone only the runtime media map; keep the archived source data untouched.
@@ -37,7 +39,7 @@ export function prepareCineLovePreviewHtml(html: string, templateSlug: string, s
   }
   const sourceFamilies = new Set(source?.fonts?.map(font => font.family.toLowerCase()) || [])
   const availableFonts = [...TEMPLATE_FONT_FACES.filter(font => !sourceFamilies.has(font.family.toLowerCase())), ...(source?.fonts || [])]
-  const fontStyles = '<style id="cinelove-source-fonts">' + availableFonts
+  const fontStyles = '<style id="lovea-source-fonts">' + availableFonts
     .filter((font) => html.includes(font.family))
     .map((font) => `@font-face{font-family:"${font.family}";src:url("${font.url}");font-weight:${font.weight};font-style:${font.style};font-display:swap;${font.unicodeRange ? `unicode-range:${font.unicodeRange};` : ''}}`)
     .join('') + '</style>'
@@ -59,7 +61,7 @@ export function prepareCineLovePreviewHtml(html: string, templateSlug: string, s
   }
   const sourceImageData = '<script type="application/json" id="template-restored-images">'
     + JSON.stringify(templateAssets).replace(/</g, '\\u003c') + '</script>'
-    + (source ? '<script type="application/json" id="cinelove-source-template">'
+    + (source ? '<script type="application/json" id="lovea-source-template">'
       + JSON.stringify(source).replace(/</g, '\\u003c') + '</script>' : '')
   // Sửa các URL mask-image bị lỗi cú pháp từ bản gốc (vd: url(https://assets.cinelove.me/url(https://h5cdn.hunbei.com/...)))
   html = html.replace(
@@ -146,6 +148,7 @@ export function prepareCineLovePreviewHtml(html: string, templateSlug: string, s
     scroll-behavior: auto;
     -webkit-overflow-scrolling: touch;
   }
+  .lovea-opening-dismissed,
   .cinelove-opening-dismissed {
     opacity: 0 !important;
     pointer-events: none !important;
@@ -181,7 +184,7 @@ export function prepareCineLovePreviewHtml(html: string, templateSlug: string, s
     }
   }, true);
 
-  function initCineLovePreview() {
+  function initLoveaPreview() {
     var scrollRoot = document.querySelector('[data-autoscroll-root]');
     var pageContainer = document.getElementById('root-page-container');
     var envelopeDefaults = ${JSON.stringify(envelopeDefaults)};
@@ -481,7 +484,7 @@ export function prepareCineLovePreviewHtml(html: string, templateSlug: string, s
         if (el.classList && el.classList.contains('card-opening-container')) {
           el.classList.add('o');
         }
-        el.classList.add('cinelove-opening-dismissed');
+        el.classList.add('lovea-opening-dismissed');
         setTimeout(function() {
           el.style.display = 'none';
         }, 1180);
@@ -554,7 +557,7 @@ export function prepareCineLovePreviewHtml(html: string, templateSlug: string, s
       }
     }
 
-    // Lắng nghe lệnh từ Editor cha (CineLoveEditor)
+    // Lắng nghe lệnh từ Editor cha (LoveaEditor)
     window.addEventListener('message', function(e) {
       if (!e || !e.data) return;
       if (e.data.type === 'START_MOTION_DEMO') {
@@ -569,9 +572,9 @@ export function prepareCineLovePreviewHtml(html: string, templateSlug: string, s
   }
 
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', initCineLovePreview);
+    document.addEventListener('DOMContentLoaded', initLoveaPreview);
   } else {
-    initCineLovePreview();
+    initLoveaPreview();
   }
 })();
 </script>`
@@ -581,5 +584,8 @@ export function prepareCineLovePreviewHtml(html: string, templateSlug: string, s
   const v5 = collection ? undefined : profile
   const coverScript = collection ? `<script>(${installCollectionEntryCover.toString()})(document,${JSON.stringify(templateSlug)},${JSON.stringify(profile)});</script>` : v5 ? `<script>(${installWeddingCoverV5.toString()})(document,${JSON.stringify(v5)});</script>` : ''
   const repairs = `<script>(${installArchivedInteractions.toString()})(document);(${applyC42Presentation.toString()})(document,${JSON.stringify(templateSlug)});(${applyTemplateLayoutCorrections.toString()})(document,${JSON.stringify(templateSlug)});${v5 ? '' : `(${installBespokeEntryCover.toString()})(document,${JSON.stringify(templateSlug)});`}(function(){var replay=${replayOpeningHero.toString()};var collectionActivated=false;function run(){if(!document.querySelector('[data-cl-animation-bound]'))replay(document);}document.addEventListener('cl:entry-cover-activate',function(){collectionActivated=true;run();});document.addEventListener('cl:cover-open',function(){if(!collectionActivated)run();});document.addEventListener('cl:cover-close',function(){collectionActivated=false;});if(!document.querySelector('.slr-root,.photobooth-opening,.opening-envelope-splash,.envelope-container,.animated-envelope-component,.card-opening-container,.canvas-sliding-door,.ip-opening-container,.animated-image-overlay,[data-cl-entry-cover]')){document.addEventListener('pointerdown',run,{once:true});function key(event){if(event.key==='Enter'||event.key===' '){run();document.removeEventListener('keydown',key);}}document.addEventListener('keydown',key);}})();</script>`
-  return html.replace('</body>', `${fontStyles}${sourceImageData}${coverScript}${enhancer}${repairs}</body>`)
+  const brandDefaults = `<script>(${brandLoveaTemplateDefaults.toString()})(document);</script>`
+  const prepared = html.replace('</body>', `${fontStyles}${sourceImageData}${coverScript}${brandDefaults}${enhancer}${repairs}</body>`)
+  const coverImage = profile?.code ? `/images/covers/v5/${profile.code}/preview.jpg` : undefined
+  return brandLoveaPreviewHead(prepared, templateSlug, coverImage)
 }

@@ -13,12 +13,12 @@ import {
   Trash2,
 } from 'lucide-react';
 import {
-  cloneCineLovePage,
-  deleteCineLovePage,
-  loadAllCineLovePages,
-  publishCineLovePage,
-} from '../features/cinelove-editor/cineLoveAutosave';
-import type { CineLovePageRecord } from '../features/cinelove-editor/cineLoveTypes';
+  cloneLoveaPage,
+  deleteLoveaPage,
+  loadAllLoveaPages,
+  publishLoveaPage,
+} from '../features/lovea-editor/loveaAutosave';
+import type { LoveaPageRecord } from '../features/lovea-editor/loveaTypes';
 import { usePageMetadata } from '../hooks/usePageMetadata';
 
 export function MyPagesPage() {
@@ -30,36 +30,36 @@ export function MyPagesPage() {
   });
 
   const navigate = useNavigate();
-  const [pages, setPages] = useState<CineLovePageRecord[]>(loadAllCineLovePages);
+  const [pages, setPages] = useState<LoveaPageRecord[]>(loadAllLoveaPages);
   const [filterStatus, setFilterStatus] = useState<'all' | 'draft' | 'published'>('all');
   const [publishError, setPublishError] = useState<string | null>(null);
 
   const refreshPages = () => {
-    setPages(loadAllCineLovePages());
+    setPages(loadAllLoveaPages());
   };
 
   const handleClone = (pageId: string) => {
-    const cloned = cloneCineLovePage(pageId);
+    const cloned = cloneLoveaPage(pageId);
     if (cloned) {
       refreshPages();
     }
   };
 
-  const handleDelete = (page: CineLovePageRecord) => {
+  const handleDelete = (page: LoveaPageRecord) => {
     if (
       window.confirm(
         `Bạn có chắc chắn muốn xóa trang thiệp "${page.settings.pageName}" không? Hành động này không thể hoàn tác.`
       )
     ) {
-      deleteCineLovePage(page.pageId);
+      deleteLoveaPage(page.pageId);
       refreshPages();
     }
   };
 
-  const handleQuickPublish = async (page: CineLovePageRecord) => {
+  const handleQuickPublish = async (page: LoveaPageRecord) => {
     setPublishError(null);
     try {
-      await publishCineLovePage(page);
+      await publishLoveaPage(page);
       refreshPages();
     } catch (error) {
       setPublishError(error instanceof Error ? error.message : 'Chưa xuất bản được. Bản nháp được giữ nguyên.');
@@ -146,7 +146,7 @@ export function MyPagesPage() {
               Bạn chưa có trang thiệp nào trong mục này
             </h2>
             <p className="mt-1 text-xs text-[#70564b]">
-              Hãy chọn một mẫu thiệp CineLove yêu thích để bắt đầu thiết kế thiệp cưới của riêng bạn.
+              Hãy chọn một mẫu thiệp Lovea yêu thích để bắt đầu thiết kế thiệp cưới của riêng bạn.
             </p>
             <Link
               to="/mau-thiep"

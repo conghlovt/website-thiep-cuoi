@@ -1,6 +1,6 @@
 /**
  * Wedding Invitation Animation Registry (Per-Template Animation System)
- * Lưu trữ và cung cấp cấu hình chuyển động nguyên bản của từng mẫu thiệp cưới CineLove.
+ * Lưu trữ và cung cấp cấu hình chuyển động nguyên bản của từng mẫu thiệp cưới Lovea.
  */
 
 import catalogData from './templateAnimationCatalog.json';

@@ -3,6 +3,7 @@ package vn.thiepcuoi.template.config;
 import tools.jackson.core.type.TypeReference;
 import tools.jackson.databind.JsonNode;
 import tools.jackson.databind.ObjectMapper;
+import vn.thiepcuoi.template.TemplateBrand;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.boot.CommandLineRunner;
@@ -66,7 +67,7 @@ public class TemplateDataInitializer implements CommandLineRunner {
                     e.setOriginalSlug(n.path("originalSlug").asText(""));
                     e.setName(n.path("name").asText(""));
                     e.setDescription(n.path("description").asText(""));
-                    e.setSource(n.path("source").asText("CINELOVE"));
+                    e.setSource(TemplateBrand.canonicalSource(n.path("source").asText()));
                     e.setEventType(n.path("eventType").asText("WEDDING"));
                     e.setStyleCategory(n.path("styleCategory").asText("MINIMALIST"));
                     e.setColorCode(n.path("colorCode").asText("#8b5e5e"));

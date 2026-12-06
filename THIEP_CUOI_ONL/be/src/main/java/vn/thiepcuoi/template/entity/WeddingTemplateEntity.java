@@ -6,6 +6,7 @@ import jakarta.persistence.Id;
 import jakarta.persistence.PrePersist;
 import jakarta.persistence.PreUpdate;
 import jakarta.persistence.Table;
+import vn.thiepcuoi.template.TemplateBrand;
 
 import java.time.Instant;
 import java.util.UUID;
@@ -91,9 +92,7 @@ public class WeddingTemplateEntity {
         if (this.id == null) {
             this.id = UUID.randomUUID();
         }
-        if (this.source == null) {
-            this.source = "CINELOVE";
-        }
+        this.source = TemplateBrand.canonicalSource(this.source);
         if (this.eventType == null) {
             this.eventType = "WEDDING";
         }

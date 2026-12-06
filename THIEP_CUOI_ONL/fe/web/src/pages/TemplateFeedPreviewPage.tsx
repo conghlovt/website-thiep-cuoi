@@ -2,7 +2,7 @@ import { useMemo } from 'react';
 import { useParams, useNavigate, useSearchParams } from 'react-router-dom';
 import { WEDDING_TEMPLATES } from '../services/catalogData';
 import { findWeddingTemplate } from '../services/templateIdentity';
-import { CineLoveFeedPreview } from '../features/invitation/CineLoveFeedPreview';
+import { LoveaFeedPreview } from '../features/invitation/LoveaFeedPreview';
 import type { WeddingTemplate } from '../types/domain';
 
 export function TemplateFeedPreviewPage() {
@@ -36,7 +36,7 @@ export function TemplateFeedPreviewPage() {
 
     if (found) return found;
 
-    // Default to thiep-cuoi-38 (CineLove flagship)
+    // Default to thiep-cuoi-38 (Lovea flagship)
     return (
       WEDDING_TEMPLATES.find(
         (t) => t.id === 'cl-thiep-cuoi-38' || t.originalSlug === 'thiep-cuoi-38'
@@ -53,7 +53,7 @@ export function TemplateFeedPreviewPage() {
   };
 
   return (
-    <CineLoveFeedPreview
+    <LoveaFeedPreview
       template={template}
       initialPlayMotionDemo={searchParams.get('play') === 'true'}
       onClose={handleClose}

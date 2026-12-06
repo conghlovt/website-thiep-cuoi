@@ -1,7 +1,8 @@
 import { useCallback, useEffect, useState } from 'react';
 import { invitationService } from '../../services/invitationService';
+import { LEGACY_EDITOR_PAGES_KEY } from '../../utils/loveaIdentity';
 import { rsvpService, type AccountRsvpResponse } from '../../services/rsvpService';
-import { loadAllCineLovePages } from '../cinelove-editor/cineLoveAutosave';
+import { loadAllLoveaPages } from '../lovea-editor/loveaAutosave';
 import { combineDashboardInvitations, normalizeDashboardOwnedInvitations, type DashboardInvitation } from './dashboardData';
 
 export interface DashboardResponse extends AccountRsvpResponse { invitationTitle: string }
@@ -26,7 +27,7 @@ export function useDashboardData(userId: string) {
     const load = async () => {
       await Promise.resolve();
       if (!active || !userId) return;
-      const local = loadAllCineLovePages();
+      const local = loadAllLoveaPages();
       setState({ ...empty(userId), invitations: combineDashboardInvitations([], local) });
       try {
         const received = await invitationService.getMyInvitations();
@@ -59,7 +60,9 @@ export function useDashboardData(userId: string) {
       }
     };
     void load();
-    const onStorage = (event: StorageEvent) => { if (event.key === 'cinelove_pages_v1' || event.key === null) refresh(); };
+    const onStorage = (event: StorageEvent) => {
+      if (event.key === null || event.key === LEGACY_EDITOR_PAGES_KEY || event.key === `lovea_editor_pages_v2:${userId}`) refresh();
+    };
     window.addEventListener('storage', onStorage);
     window.addEventListener('focus', refresh);
     window.addEventListener('lovea-dashboard-drafts-change', refresh);

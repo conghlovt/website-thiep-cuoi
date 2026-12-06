@@ -295,7 +295,7 @@
 }
 
 /* ==========================================================================
-   MULTI-THEME STYLING OVERRIDES (Floral, Minimalist, CineLove, Modern)
+   MULTI-THEME STYLING OVERRIDES (Floral, Minimalist, Lovea, Modern)
    ========================================================================== */
 
 /* 1. FLORAL THEME (Lãng mạn, Hoa cỏ, Pastel, Tông sáng) */
@@ -455,53 +455,53 @@
   color: #635f58 !important;
 }
 
-/* 3. CINELOVE THEME (Điện ảnh, Widescreen, Poster, Huyền bí) */
-.cl-root[data-source="CINELOVE"] {
+/* 3. LOVEA THEME (Điện ảnh, Widescreen, Poster, Huyền bí) */
+.cl-root[data-source="LOVEA"] {
   background: #08090c;
   color: #f3f4f6;
 }
-.cl-root[data-source="CINELOVE"] .cl-phone {
+.cl-root[data-source="LOVEA"] .cl-phone {
   background-color: #0e1117;
   background-image:
     radial-gradient(circle at 50% 10%, rgba(212, 175, 55, 0.14), transparent 60%),
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cpath d='M0 0h60v60H0z' fill='none'/%3E%3Ccircle cx='30' cy='30' r='1.5' fill='%23d4af37' fill-opacity='0.08'/%3E%3C/svg%3E");
   box-shadow: 0 0 70px rgba(0, 0, 0, 0.85);
 }
-.cl-root[data-source="CINELOVE"] .cl-card {
+.cl-root[data-source="LOVEA"] .cl-card {
   background: rgba(22, 27, 36, 0.88);
   border: 1px solid rgba(212, 175, 55, 0.4);
   box-shadow: 0 12px 35px rgba(0, 0, 0, 0.5);
   backdrop-blur: 8px;
 }
-.cl-root[data-source="CINELOVE"] .cl-card::before {
+.cl-root[data-source="LOVEA"] .cl-card::before {
   border-color: rgba(212, 175, 55, 0.18);
 }
-.cl-root[data-source="CINELOVE"] .cl-pill {
+.cl-root[data-source="LOVEA"] .cl-pill {
   background: rgba(212, 175, 55, 0.12);
   color: #e5c07b;
   border-color: #d4af37;
 }
-.cl-root[data-source="CINELOVE"] .cl-btn {
+.cl-root[data-source="LOVEA"] .cl-btn {
   background: linear-gradient(135deg, #d4af37, #997415);
   color: #0e1117;
   font-weight: 700;
   box-shadow: 0 6px 22px rgba(212, 175, 55, 0.35);
 }
-.cl-root[data-source="CINELOVE"] .cl-btn-ghost {
+.cl-root[data-source="LOVEA"] .cl-btn-ghost {
   background: transparent;
   color: #e5c07b;
   border-color: #d4af37;
 }
-.cl-root[data-source="CINELOVE"] .cl-input {
+.cl-root[data-source="LOVEA"] .cl-input {
   background: rgba(15, 18, 25, 0.9);
   border-color: rgba(212, 175, 55, 0.45);
   color: #f3f4f6;
 }
-.cl-root[data-source="CINELOVE"] .cl-count {
+.cl-root[data-source="LOVEA"] .cl-count {
   background: rgba(20, 24, 33, 0.9);
   border-color: rgba(212, 175, 55, 0.4);
 }
-.cl-root[data-source="CINELOVE"] .cl-gold-text {
+.cl-root[data-source="LOVEA"] .cl-gold-text {
   background: linear-gradient(180deg, #fff2cf 0%, #d4af37 60%, #997415 100%);
   -webkit-background-clip: text;
   background-clip: text;

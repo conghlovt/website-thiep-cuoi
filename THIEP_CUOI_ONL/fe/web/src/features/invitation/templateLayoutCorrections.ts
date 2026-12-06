@@ -93,7 +93,7 @@ export function applyTemplateLayoutCorrections(doc: Document, slug: string): voi
   };
   const applyDepthOrder = () => {
     if (!depthSlugs.includes(slug)) return;
-    const sourceElement = doc.getElementById('cinelove-source-template');
+    const sourceElement = (doc.getElementById('lovea-source-template') || doc.getElementById('cinelove-source-template'));
     let sourceNodes: Record<string, { type?: { resolvedName?: string }; props?: Record<string, unknown> }> = {};
     try { sourceNodes = JSON.parse(sourceElement?.textContent || '{}').nodes || {}; } catch { /* Older archive. */ }
     const entries = Object.entries(sourceNodes).flatMap(([id, sourceNode]) => {
@@ -148,7 +148,7 @@ export function applyTemplateLayoutCorrections(doc: Document, slug: string): voi
       const poem = clean('-YAP_cRDyj')?.querySelector<HTMLElement>('[contenteditable]');
       const poemShift = poem ? Math.max(0, Math.ceil(5574.73 + poem.scrollHeight + 28 - 5825.86)) : 0;
       let sourceNodes: Record<string, { props?: Record<string, unknown> }> = {};
-      try { sourceNodes = JSON.parse(doc.getElementById('cinelove-source-template')?.textContent || '{}').nodes || {}; } catch { /* Older archive. */ }
+      try { sourceNodes = JSON.parse((doc.getElementById('lovea-source-template') || doc.getElementById('cinelove-source-template'))?.textContent || '{}').nodes || {}; } catch { /* Older archive. */ }
       for (const [id, sourceNode] of Object.entries(sourceNodes)) {
         const originalTop = Number(sourceNode.props?.top);
         const baseTop = id === '2jfMxCTRue' ? 8390
@@ -747,7 +747,7 @@ export function applyTemplateLayoutCorrections(doc: Document, slug: string): voi
         const isEditor = Boolean(
           doc.body?.classList.contains('cl-editor-mode') ||
           doc.getElementById('root-page-container')?.classList.contains('cl-editor-active') ||
-          doc.getElementById('cinelove-studio-editor-styles')
+          doc.getElementById('lovea-studio-editor-styles')
         );
         if (isEditor || doc.getElementById('cinelove-gift-qr-modal') || doc.querySelector('[data-cl-gift-modal]')) return;
         const overlay = doc.createElement('div');
@@ -916,7 +916,7 @@ export function applyTemplateLayoutCorrections(doc: Document, slug: string): voi
     if (calendar) {
       let selectedDate = '';
       try {
-        const source = JSON.parse(doc.getElementById('cinelove-source-template')?.textContent || '{}');
+        const source = JSON.parse((doc.getElementById('lovea-source-template') || doc.getElementById('cinelove-source-template'))?.textContent || '{}');
         selectedDate = source.nodes?.[id]?.props?.selectedDate || '';
       } catch { /* No invented date when archived source data is missing. */ }
       const match = /^(\d{4})-(\d{2})-(\d{2})/.exec(selectedDate);
@@ -1310,7 +1310,7 @@ export function applyTemplateLayoutCorrections(doc: Document, slug: string): voi
     if (calendar && weeks && grid) {
       let selectedDate = '';
       try {
-        selectedDate = JSON.parse(doc.getElementById('cinelove-source-template')?.textContent || '{}').nodes?.ak0AanByZv?.props?.selectedDate || '';
+        selectedDate = JSON.parse((doc.getElementById('lovea-source-template') || doc.getElementById('cinelove-source-template'))?.textContent || '{}').nodes?.ak0AanByZv?.props?.selectedDate || '';
       } catch { /* Keep the archived calendar if its date cannot be read. */ }
       const date = /^(\d{4})-(\d{2})-\d{2}$/.exec(selectedDate);
       if (date) {
@@ -1421,7 +1421,7 @@ export function applyTemplateLayoutCorrections(doc: Document, slug: string): voi
       backdrop.style.setProperty('display', 'none', 'important');
     }
     style('cl97-gift-clear-backdrop', `
-      #cinelove-gift-qr-modal-overlay, [data-cl-gift-modal], .gift-wrap-backdrop {
+      #lovea-gift-qr-modal-overlay, [data-cl-gift-modal], .gift-wrap-backdrop {
         background: transparent !important;
         backdrop-filter: none !important;
         -webkit-backdrop-filter: none !important;
@@ -1527,7 +1527,7 @@ export function applyTemplateLayoutCorrections(doc: Document, slug: string): voi
   }
   if (slug === 'thiep-cuoi-91') {
     style('cl91-gift-clear-backdrop', `
-      #cinelove-gift-qr-modal-overlay, [data-cl-gift-modal], .gift-wrap-backdrop {
+      #lovea-gift-qr-modal-overlay, [data-cl-gift-modal], .gift-wrap-backdrop {
         background: transparent !important;
         backdrop-filter: none !important;
         -webkit-backdrop-filter: none !important;
@@ -2881,7 +2881,7 @@ export function applyTemplateLayoutCorrections(doc: Document, slug: string): voi
     text('9zus71OXK_', { top: '3420px', height: 'auto' });
     // Reserve the added caption interval rather than overlap the next quote.
     let definitions: Record<string, { props?: Record<string, unknown> }> = {};
-    try { definitions = JSON.parse(doc.getElementById('cinelove-source-template')?.textContent || '{}').nodes || {}; } catch { /* Older archive. */ }
+    try { definitions = JSON.parse((doc.getElementById('lovea-source-template') || doc.getElementById('cinelove-source-template'))?.textContent || '{}').nodes || {}; } catch { /* Older archive. */ }
     const shifted = new Set<HTMLElement>();
     for (const [id, definition] of Object.entries(definitions)) {
       if (Number(definition.props?.top) < 3440 || !Number.isFinite(Number(definition.props?.top))) continue;
