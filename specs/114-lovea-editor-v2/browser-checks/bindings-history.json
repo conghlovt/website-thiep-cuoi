@@ -1,0 +1,100 @@
+{
+  "checks": [
+    {
+      "name": "New document uses V2 schema",
+      "passed": true
+    },
+    {
+      "name": "Canvas edit updates shared form data",
+      "passed": true
+    },
+    {
+      "name": "Canvas edit records semantic provenance",
+      "passed": true
+    },
+    {
+      "name": "Ctrl+Z restores both common data and node overrides",
+      "passed": true,
+      "evidence": "Hà Nhi"
+    },
+    {
+      "name": "Ctrl+Shift+Z restores semantic edit",
+      "passed": true
+    },
+    {
+      "name": "Form edit updates bound canvas node",
+      "passed": true
+    },
+    {
+      "name": "Detached node remains independent of shared changes",
+      "passed": true
+    },
+    {
+      "name": "Detached body text cannot replace the shared bride name on the cover",
+      "passed": true
+    },
+    {
+      "name": "Re-association takes current shared value",
+      "passed": true
+    },
+    {
+      "name": "Vietnamese lunar date appears in the real UI",
+      "passed": true
+    },
+    {
+      "name": "Independent event date survives changing main date",
+      "passed": true
+    },
+    {
+      "name": "Template switch clears source node overrides",
+      "passed": true
+    },
+    {
+      "name": "Template switch retains business data",
+      "passed": true
+    },
+    {
+      "name": "Backup contains complete original template reference",
+      "passed": true
+    },
+    {
+      "name": "Reload opens the new actual source document",
+      "passed": true
+    },
+    {
+      "name": "New template BODY receives shared semantic data",
+      "passed": true
+    },
+    {
+      "name": "Backup restore opens original source and creates new draft revision",
+      "passed": true
+    },
+    {
+      "name": "Backup restore retains business and detached/relinked design",
+      "passed": true
+    },
+    {
+      "name": "Account change removes previous draft from the visible editor",
+      "passed": true
+    },
+    {
+      "name": "Guest draft is not adopted automatically",
+      "passed": true
+    },
+    {
+      "name": "Explicit adoption creates a private unlinked copy",
+      "passed": true
+    },
+    {
+      "name": "Guest original remains recoverable",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime error",
+      "passed": true,
+      "evidence": []
+    }
+  ],
+  "passed": 23,
+  "total": 23
+}

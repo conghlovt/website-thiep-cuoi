@@ -5,6 +5,7 @@ import org.springframework.transaction.annotation.Transactional;
 import vn.thiepcuoi.common.exception.BusinessValidationException;
 import vn.thiepcuoi.common.exception.ResourceNotFoundException;
 import vn.thiepcuoi.invitation.dto.CreateInvitationRequest;
+import vn.thiepcuoi.invitation.dto.PublishInvitationRequest;
 import vn.thiepcuoi.invitation.dto.InvitationResponse;
 import vn.thiepcuoi.invitation.dto.SaveInvitationRequest;
 import vn.thiepcuoi.invitation.entity.WeddingInvitationEntity;
@@ -24,15 +25,17 @@ public class WeddingInvitationService {
     private final WeddingInvitationRepository invitationRepository;
     private final WeddingInvitationMapper invitationMapper;
     private final WeddingTemplateRepository templateRepository;
+    private final InvitationVersions versions;
+    private final InvitationRevisionStore revisionStore;
 
-    public WeddingInvitationService(
-            WeddingInvitationRepository invitationRepository,
-            WeddingInvitationMapper invitationMapper,
-            WeddingTemplateRepository templateRepository
-    ) {
-        this.invitationRepository = invitationRepository;
-        this.invitationMapper = invitationMapper;
-        this.templateRepository = templateRepository;
+    @org.springframework.beans.factory.annotation.Autowired
+    public WeddingInvitationService(WeddingInvitationRepository invitations, WeddingInvitationMapper mapper,
+            WeddingTemplateRepository templates, InvitationVersions versions, InvitationRevisionStore revisionStore) {
+        this.invitationRepository = invitations;
+        this.invitationMapper = mapper;
+        this.templateRepository = templates;
+        this.versions = versions;
+        this.revisionStore = revisionStore;
     }
 
     public UUID resolveTemplateId(String rawTemplateId) {
@@ -62,7 +65,7 @@ public class WeddingInvitationService {
             return byOrig.get().getId();
         }
 
-        return templateRepository.findFirstByOrderByCreatedAtAscIdAsc().map(WeddingTemplateEntity::getId).orElse(null);
+        return null;
     }
 
     @Transactional
@@ -74,12 +77,14 @@ public class WeddingInvitationService {
             throw new ResourceNotFoundException("Thiệp cưới này đang ở chế độ nháp hoặc đã ẩn.");
         }
 
-        entity.setViewCount(entity.getViewCount() + 1);
-        return invitationMapper.toResponse(entity);
+        InvitationResponse response = versions.readPublic(entity);
+        invitationRepository.incrementViews(entity.getId());
+        return response;
     }
 
     @Transactional(readOnly = true)
     public InvitationResponse getInvitationById(UUID currentUserId, UUID invitationId) {
+        requireOwner(currentUserId);
         WeddingInvitationEntity entity = invitationRepository.findByIdAndUserId(invitationId, currentUserId)
                 .orElseThrow(() -> new ResourceNotFoundException("Không tìm thấy thiệp cưới hoặc bạn không có quyền truy cập"));
         return invitationMapper.toResponse(entity);
@@ -87,6 +92,7 @@ public class WeddingInvitationService {
 
     @Transactional(readOnly = true)
     public List<InvitationResponse> getUserInvitations(UUID currentUserId) {
+        requireOwner(currentUserId);
         return invitationRepository.findAllByUserIdOrderByUpdatedAtDesc(currentUserId).stream()
                 .map(invitationMapper::toResponse)
                 .toList();
@@ -94,12 +100,14 @@ public class WeddingInvitationService {
 
     @Transactional
     public InvitationResponse createInvitation(UUID currentUserId, CreateInvitationRequest request) {
+        requireOwner(currentUserId);
         String slug = generateUniqueSlug(request.slug());
 
         WeddingInvitationEntity entity = new WeddingInvitationEntity();
         entity.setUserId(currentUserId);
         UUID templateUuid = resolveTemplateId(request.templateId());
         if (templateUuid == null) {
+            if (request.templateId() != null && !request.templateId().isBlank()) throw new BusinessValidationException("Unknown template");
             templateUuid = templateRepository.findFirstByOrderByCreatedAtAscIdAsc().map(WeddingTemplateEntity::getId)
                     .orElseThrow(() -> new BusinessValidationException("Không tìm thấy mẫu thiệp hợp lệ"));
         }
@@ -123,30 +131,32 @@ public class WeddingInvitationService {
         entity.setActiveLocales("[\"vi\"]");
 
         WeddingInvitationEntity saved = invitationRepository.save(entity);
+        revisionStore.capture(saved,"created");
         return invitationMapper.toResponse(saved);
     }
 
     @Transactional
     public InvitationResponse saveDraft(UUID currentUserId, UUID invitationId, SaveInvitationRequest request) {
+        requireOwner(currentUserId);
         WeddingInvitationEntity entity;
         if (invitationId != null) {
             entity = invitationRepository.findByIdAndUserId(invitationId, currentUserId)
-                    .orElse(null);
-            if (entity == null) {
-                entity = new WeddingInvitationEntity();
-                entity.setId(invitationId);
-                entity.setUserId(currentUserId);
-            }
+                    .orElseThrow(() -> new ResourceNotFoundException("Không tìm thấy thiệp cưới hoặc bạn không có quyền truy cập"));
+            versions.checkRevision(entity, request.expectedRevision());
+            revisionStore.capture(entity,"before-edit");
         } else {
             entity = new WeddingInvitationEntity();
             entity.setUserId(currentUserId);
         }
+        versions.validateDraft(request.editorData());
+        if (versions.isCanvas(request.editorData()) && entity.getEditorData() == null) entity.setDocumentSchemaVersion(2);
+        versions.validateMediaOwnership(request.editorData(), currentUserId);
+        versions.validateUrl(request.mapUrl());
 
         if (request.templateId() != null && !request.templateId().isBlank()) {
             UUID templateUuid = resolveTemplateId(request.templateId());
-            if (templateUuid != null) {
-                entity.setTemplateId(templateUuid);
-            }
+            if (templateUuid == null) throw new BusinessValidationException("Không tìm thấy mẫu thiệp đã chọn.");
+            entity.setTemplateId(templateUuid);
         } else if (entity.getTemplateId() == null) {
             Optional<WeddingTemplateEntity> defaultTpl = templateRepository.findFirstByOrderByCreatedAtAscIdAsc();
             if (defaultTpl.isPresent()) {
@@ -154,6 +164,8 @@ public class WeddingInvitationService {
             }
         }
         if (request.slug() != null && !request.slug().isBlank()) {
+            if (!request.slug().matches("[a-z0-9]+(?:-[a-z0-9]+)*") || request.slug().length() > 150) throw new BusinessValidationException("Đường dẫn chỉ gồm chữ thường, số và dấu gạch nối.");
+            if (entity.getPublishedRevision() != null && !request.slug().equals(entity.getSlug())) throw new BusinessValidationException("Đường dẫn đã xuất bản được giữ cố định để bảo vệ link đã gửi khách.");
             if (!request.slug().equals(entity.getSlug()) && invitationRepository.existsBySlug(request.slug())) {
                 entity.setSlug(generateUniqueSlug(request.slug()));
             } else {
@@ -181,33 +193,49 @@ public class WeddingInvitationService {
         if (request.envelopeGreeting() != null) entity.setEnvelopeGreeting(request.envelopeGreeting());
         if (request.thankYouNote() != null) entity.setThankYouNote(request.thankYouNote());
         if (request.editorData() != null) entity.setEditorData(request.editorData());
-        if (request.isPublished() != null) entity.setPublished(request.isPublished());
+        entity.setDraftRevision(entity.getDraftRevision() + 1);
 
         if (entity.getPrimaryColor() == null) entity.setPrimaryColor("#8b5e5e");
         if (entity.getSecondaryColor() == null) entity.setSecondaryColor("#d8b7a6");
         if (entity.getInvitationMessage() == null) entity.setInvitationMessage("Trân trọng kính mời!");
-        if (entity.getWeddingDate() == null) entity.setWeddingDate(Instant.now());
-        if (entity.getGroomName() == null) entity.setGroomName("Chú rể");
-        if (entity.getBrideName() == null) entity.setBrideName("Cô dâu");
-        if (entity.getVenueName() == null) entity.setVenueName("Trung tâm tiệc cưới");
-        if (entity.getVenueAddress() == null) entity.setVenueAddress("TP. Hồ Chí Minh");
+        if (entity.getWeddingDate() == null) entity.setWeddingDate(Instant.EPOCH);
+        if (entity.getGroomName() == null) entity.setGroomName("");
+        if (entity.getBrideName() == null) entity.setBrideName("");
+        if (entity.getVenueName() == null) entity.setVenueName("");
+        if (entity.getVenueAddress() == null) entity.setVenueAddress("");
 
         WeddingInvitationEntity saved = invitationRepository.save(entity);
+        revisionStore.capture(saved,"saved");
         return invitationMapper.toResponse(saved);
     }
 
     @Transactional
-    public InvitationResponse publishInvitation(UUID currentUserId, UUID invitationId) {
+    public InvitationResponse publishInvitation(UUID currentUserId, UUID invitationId, PublishInvitationRequest request) {
+        requireOwner(currentUserId);
         WeddingInvitationEntity entity = invitationRepository.findByIdAndUserId(invitationId, currentUserId)
                 .orElseThrow(() -> new ResourceNotFoundException("Không tìm thấy thiệp cưới hoặc bạn không có quyền xuất bản"));
-
+        versions.checkRevision(entity, request.expectedRevision());
+        versions.validatePublish(entity, Boolean.TRUE.equals(request.confirmWarnings()));
         entity.setPublished(true);
-        WeddingInvitationEntity saved = invitationRepository.save(entity);
-        return invitationMapper.toResponse(saved);
+        entity.setPublishedRevision(entity.getDraftRevision());
+        entity.setPublishedAt(Instant.now());
+        entity.setPublishedSnapshot(versions.freeze(invitationMapper.toResponse(entity)));
+        return invitationMapper.toResponse(invitationRepository.save(entity));
+    }
+
+    @Transactional
+    public InvitationResponse unpublishInvitation(UUID currentUserId, UUID invitationId, PublishInvitationRequest request) {
+        requireOwner(currentUserId);
+        WeddingInvitationEntity entity = invitationRepository.findByIdAndUserId(invitationId, currentUserId)
+                .orElseThrow(() -> new ResourceNotFoundException("Không tìm thấy thiệp cưới"));
+        versions.checkRevision(entity, request.expectedRevision());
+        entity.setPublished(false);
+        return invitationMapper.toResponse(invitationRepository.save(entity));
     }
 
     @Transactional
     public void deleteInvitation(UUID currentUserId, UUID invitationId) {
+        requireOwner(currentUserId);
         WeddingInvitationEntity entity = invitationRepository.findByIdAndUserId(invitationId, currentUserId)
                 .orElseThrow(() -> new ResourceNotFoundException("Không tìm thấy thiệp cưới"));
         invitationRepository.delete(entity);
@@ -215,14 +243,55 @@ public class WeddingInvitationService {
 
     @Transactional
     public InvitationResponse switchTemplatePreservingData(UUID currentUserId, UUID invitationId, String newTemplateId) {
+        requireOwner(currentUserId);
         WeddingInvitationEntity entity = invitationRepository.findByIdAndUserId(invitationId, currentUserId)
                 .orElseThrow(() -> new ResourceNotFoundException("Không tìm thấy thiệp cưới hoặc bạn không có quyền chỉnh sửa"));
 
         UUID templateUuid = resolveTemplateId(newTemplateId);
-        if (templateUuid != null) {
-            entity.setTemplateId(templateUuid);
-        }
+        if (templateUuid == null) throw new BusinessValidationException("Không tìm thấy mẫu thiệp đã chọn.");
+        // Node IDs and geometry belong to the prior template. The editor must map a new document first.
+        if (entity.getEditorData() != null) throw new BusinessValidationException("Đổi mẫu trong trình chỉnh sửa để sao lưu và ánh xạ dữ liệu an toàn.");
+        revisionStore.capture(entity,"before-template");
+        entity.setTemplateId(templateUuid);
+        entity.setDraftRevision(entity.getDraftRevision() + 1);
+        revisionStore.capture(entity,"template");
         return invitationMapper.toResponse(entity);
+    }
+
+    @Transactional(readOnly=true)
+    public java.util.List<vn.thiepcuoi.invitation.dto.InvitationRevisionResponse> getRevisions(UUID owner, UUID invitationId) {
+        owned(owner,invitationId);
+        return revisionStore.list(owner,invitationId);
+    }
+
+    @Transactional(readOnly=true)
+    public vn.thiepcuoi.invitation.dto.InvitationDraftSnapshot getRevision(UUID owner, UUID invitationId, UUID revisionId) {
+        owned(owner,invitationId);
+        return revisionStore.read(owner,invitationId,revisionId);
+    }
+
+    @Transactional
+    public InvitationResponse restoreRevision(UUID owner, UUID invitationId, UUID revisionId, Long expectedRevision) {
+        var invitation=owned(owner,invitationId);
+        versions.checkRevision(invitation,expectedRevision);
+        var snapshot=revisionStore.read(owner,invitationId,revisionId);
+        if(snapshot.templateId()==null || !templateRepository.existsById(snapshot.templateId()))throw new BusinessValidationException("Mẫu gốc của bản sao chưa sẵn sàng. Bản nháp hiện tại được giữ nguyên.");
+        versions.validateDraft(snapshot.editorData());
+        versions.validateMediaOwnership(snapshot.editorData(),owner);
+        versions.validateUrl(snapshot.mapUrl());
+        revisionStore.capture(invitation,"before-restore");
+        snapshot.applyTo(invitation);
+        if(invitation.getPublishedRevision()==null && snapshot.slug()!=null && !snapshot.slug().equals(invitation.getSlug()))invitation.setSlug(generateUniqueSlug(snapshot.slug()));
+        invitation.setDraftRevision(invitation.getDraftRevision()+1);
+        var saved=invitationRepository.save(invitation);
+        revisionStore.capture(saved,"restored");
+        return invitationMapper.toResponse(saved);
+    }
+
+    private WeddingInvitationEntity owned(UUID owner, UUID invitationId) {
+        requireOwner(owner);
+        return invitationRepository.findByIdAndUserId(invitationId,owner)
+            .orElseThrow(()->new ResourceNotFoundException("Không tìm thấy thiệp cưới hoặc bạn không có quyền truy cập."));
     }
 
     private String generateUniqueSlug(String base) {
@@ -240,4 +309,8 @@ public class WeddingInvitationService {
         }
         return slug + "-" + counter;
     }
+    private static void requireOwner(UUID owner) {
+        if (owner == null) throw new org.springframework.security.authentication.InsufficientAuthenticationException("Vui lòng đăng nhập");
+    }
+
 }

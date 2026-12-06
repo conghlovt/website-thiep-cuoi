@@ -1,0 +1,3422 @@
+{
+  "startedAt": "2026-12-05T17:16:06.304Z",
+  "method": "Actual browser render at six states; automation asserts structure, data and motion metadata. Screenshots require visual review; unresolved semantics stay explicit.",
+  "templates": [
+    {
+      "templateId": "cl-thiep-cuoi-42",
+      "code": "C42",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 102,
+            "imageErrors": []
+          },
+          "shot": "C42-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [
+              "jEwFwxPy6x:origin",
+              "T_GUXbKvJQ:origin",
+              "gGIGEA6OsO:origin",
+              "qwGJp4zhBD:origin",
+              "kwkIyNdroq:origin",
+              "h3Pzqu3N04:origin",
+              "rP4afTQMIg:origin",
+              "Q0QXN8NnYV:origin",
+              "jJi9lL6Inm:origin",
+              "VcnezT8FF4:origin",
+              "HKFOtc7D8d:origin",
+              "yzG9SiFPMT:origin",
+              "nH7HtbJpq4:origin",
+              "tvLlRJXyQh:origin",
+              "papp_oyCWW:origin",
+              "t5yH0GPYHd:origin",
+              "kp-24SGAyV:origin",
+              "JBgwRLwkbL:origin",
+              "uCv5Voh3eD:origin",
+              "Fh53RbqNJ3:origin",
+              "fxn1f33Y3m:origin",
+              "PvD9attWk4:origin",
+              "lEdDtKu3Tk:origin",
+              "UT8sz-i1-g:origin",
+              "8B86R18A1v:origin",
+              "tc9S5S9lDs:origin",
+              "JFI-scVoG3:origin",
+              "VPUtL1W7Ce:origin",
+              "8lonBDS1Z_:origin",
+              "sMFaGlobqu:origin",
+              "vaCj1ozsWu:origin",
+              "CZJb7cjbFz:origin",
+              "dXcuNYw1ET:origin",
+              "e3zKsoJ7VU:origin",
+              "CKmU0S7mgD:origin",
+              "6h36zPFUAd:origin",
+              "Otl-x1ZRQq:origin",
+              "yAyLslnFSW:origin",
+              "1NjyOJEzF8:origin",
+              "-iH4xr2oh0:origin",
+              "9Vgg0FGheE:origin",
+              "mNWHJQG_w0:origin",
+              "DBdileGczB:origin",
+              "-i1VCh3Ex4:origin",
+              "eztPvUB2Go:origin",
+              "ihmsfgVT_l:origin",
+              "3RSuu6twqF:origin",
+              "qvUO2JM4jr:origin",
+              "HlLbTT9Ww8:origin",
+              "PnL5s18wvr:origin",
+              "vZU8Nf2sVC:origin",
+              "lUOWEjCBHN:origin",
+              "kETrJ2PD7r:origin",
+              "qnwLjq0A5W:origin",
+              "IV8x5F0yEr:origin",
+              "8dGQgvj_tv:origin",
+              "Z5yYxBQgzB:origin",
+              "xWGqZQdC7S:origin",
+              "Z_sqsL03TS:origin",
+              "Ajivx5NsVa:origin",
+              "O4qFTubpPD:origin",
+              "mcEtLlYWeJ:origin",
+              "t5Fpx8Gyk6:origin",
+              "pIGGOVGwNO:origin",
+              "PKNdPfREuu:origin",
+              "kEUw8at2wW:origin",
+              "E545CI_VBk:origin",
+              "tcVnxPPobN:origin",
+              "3TmdZATszZ:origin",
+              "niEXlWBSJN:origin",
+              "Cfkmv4gXU7:origin",
+              "dgk-5_grgZ:origin",
+              "CsM3wdp9hl:origin",
+              "WJTzNfnAT1:origin",
+              "vn8LzVP4iL:origin",
+              "4Q3-6-pwwI:origin",
+              "cYR1ro10__:origin",
+              "pr66tJKC64:origin",
+              "WM1IYthsws:origin",
+              "scGhyU0cqJ:origin",
+              "p-9xHaXykV:origin",
+              "suNBAEdY_U:origin",
+              "uaNarYt8ei:origin",
+              "uiLSuZJDYq:origin",
+              "wf0ZFQz_pJ:origin",
+              "L3AaCrZvGc:origin",
+              "THVokgiiTm:origin",
+              "SyDWduuu3Z:origin",
+              "bWTuaRnoUo:origin",
+              "EsRWJCC0XR:origin",
+              "BuirAho-zo:origin",
+              "hYiOVkWJ-6:origin",
+              "TcR5JELvVK:origin",
+              "iPjImtIlr4:origin",
+              "t0Ya66JrSt:origin",
+              "6RGJcFAx2z:origin",
+              "cgHAfHvqvH:origin",
+              "ePYKLOWK3M:origin",
+              "vbVsmkFNC_:origin",
+              "D5MLJCGR1T:origin",
+              "GfJ9YIErr3:origin",
+              "pZ80uzN0qd:origin"
+            ],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C42-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C42-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C42-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C42-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C42-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-44",
+      "code": "C44",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 73,
+            "imageErrors": []
+          },
+          "shot": "C44-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [
+              "tOyavd5ccU:origin",
+              "sDWBwnt-dP:origin",
+              "dlerpDjJNE:origin",
+              "DlZvF0QJ6C:origin",
+              "jYeSlbfrAb:origin",
+              "jHNKbtDtTs:origin",
+              "uNAvnXCWU6:origin",
+              "6q4meqWtlk:origin",
+              "IKV_5eV5cU:origin",
+              "MottbHWQBx:origin",
+              "W0gKt_GlzP:origin",
+              "THl0xT6-Qp:origin",
+              "fohGLycAR0:origin",
+              "pr7g5xbMas:origin",
+              "_ZIuLky9w2:origin",
+              "T4qkBV4KAh:origin",
+              "cJzuUYg2KP:origin",
+              "RYMiya0E69:origin",
+              "P-vF_AVi0V:origin",
+              "lixVBDlapO:origin",
+              "4Sx4Lrt0_J:origin",
+              "b_7Qk7ntdv:origin",
+              "3mgEOWXb4C:origin",
+              "n-6N5-5Iic:origin",
+              "wZ7B7VdrvA:origin",
+              "gSsCfJmwCE:origin",
+              "jvAtfq9BhA:origin",
+              "x_WT9sgzC_:origin",
+              "UAoLbVZLke:origin",
+              "iM6Ma3Nsom:origin",
+              "q5Iu9g7n6I:origin",
+              "YzEj0DBToR:origin",
+              "XBnKttnUJL:origin",
+              "jzHag6bw5U:origin",
+              "eW_7eNKjpC:origin",
+              "G2xdb1I9OK:origin",
+              "o9RdGziyb3:origin",
+              "Yp0_gCUv-_:origin",
+              "iw1bdgmYDv:origin",
+              "JIeFquTHig:origin",
+              "H4_d5h6SOa:origin",
+              "ZD8wMzWEbt:origin",
+              "BZ1HUhZG0j:origin",
+              "F47nCtOy_t:origin",
+              "d5LMAIvghz:origin",
+              "kwKijrnR8P:origin",
+              "6F5zcNKgaV:origin",
+              "9wTxaEY3wS:origin",
+              "OoQnofRl6O:origin",
+              "r6Qs5pmho0:origin",
+              "XIcYhA0pIw:origin",
+              "QjMDZnlcba:origin",
+              "31AgkNYPmA:origin",
+              "8258owyAi0:origin",
+              "GRSwXBjsbE:origin",
+              "Shsj0PYmFZ:origin",
+              "GvCpyUbOM6:origin",
+              "svSZKOd1zv:origin",
+              "DIA4WaYKRV:origin",
+              "DNfIMgdrnr:origin",
+              "Shzgv6Aq0w:origin",
+              "Ojepte4738:origin",
+              "S22rLxL4ql:origin",
+              "p6fDK1kCEZ:origin",
+              "AQH9Xp_9iF:origin",
+              "Jbo6px2iMv:origin",
+              "0oXL6Tdll-:origin",
+              "NzxigWsMXR:origin",
+              "UEIG04DUDa:origin",
+              "hONF6aOJQY:origin",
+              "uQobnFV6Tv:origin",
+              "UXbf4wWSUL:origin"
+            ],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C44-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C44-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C44-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C44-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C44-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-39",
+      "code": "C39",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 56,
+            "imageErrors": []
+          },
+          "shot": "C39-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [
+              "gtx1PNzpRD:origin",
+              "N9erNoaurs:origin",
+              "sGapmhP4N1:origin",
+              "hutwQ_lcja:origin",
+              "4iUUKV2OvO:origin",
+              "hZnlAU0o0f:origin",
+              "ufNxUrHqOO:origin",
+              "EsomhfHvfG:origin",
+              "84Piik2UZA:origin",
+              "0G6hq7DSdB:origin",
+              "EkHNu0qhxq:origin",
+              "eB7yG4DdPO:origin",
+              "Yg-FjcWuGT:origin",
+              "YLM3-mHX8D:origin",
+              "KxVjEeDitX:origin",
+              "1Fi6stSTEp:origin",
+              "geHPC96BmZ:origin",
+              "sfTc2MtwcT:origin",
+              "lC8eyxJUOk:origin",
+              "Vu-YdytY5O:origin",
+              "_Ua3xYRWgT:origin",
+              "Au4mXbSkGL:origin",
+              "Ri5ot6Iz3o:origin",
+              "zpeQ4dUHoX:origin",
+              "uDDwByCpO9:origin",
+              "PkcSU4zHst:origin",
+              "cuKlVlzyeS:origin",
+              "6yzbZEBvXW:origin",
+              "WLHExnQssD:origin",
+              "8dL4bvcz7B:origin",
+              "pnJuuV6lsM:origin",
+              "4JjGAZWdPb:origin",
+              "n5UeryTiVP:origin",
+              "80xpWx-p-O:origin",
+              "ScRTRAtlFy:origin",
+              "82xck_UfOM:origin",
+              "Kq2dPbLybf:origin",
+              "uPnD_uq47v:origin",
+              "toXzBgUiZo:origin",
+              "SUvKciC4nb:origin",
+              "4KeMu15Yzc:origin",
+              "BE2XS5UPiU:origin",
+              "oUNgsfx8qD:origin",
+              "4dhj7o7VWy:origin",
+              "X6CLTVNGIe:origin",
+              "QsRmZBYID2:origin",
+              "O-ISWyTHrV:origin",
+              "0wrFw_vzF8:origin",
+              "ijRSA1Wi_d:origin",
+              "uhfqb7EXWS:origin",
+              "Ha9gAIAdRi:origin",
+              "6r4Fb28AfA:origin",
+              "pGbZd92AqO:origin",
+              "J0sfhYN20F:origin",
+              "d8yGOjtlQs:origin",
+              "k2g_hYmXtN:origin"
+            ],
+            "unverifiedFields": []
+          },
+          "shot": "C39-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 4,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [],
+            "sourceUnchanged": true
+          },
+          "shot": "C39-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C39-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C39-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C39-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-47",
+      "code": "C47",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 78,
+            "imageErrors": []
+          },
+          "shot": "C47-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [
+              "TYc-FN2qLT:origin",
+              "3W_JLuREJ8:origin",
+              "SODnhj2DUf:origin",
+              "OqH_eITLxf:origin",
+              "qy4vTjWKb5:origin",
+              "vmkKYVicxS:origin",
+              "eJW1DNy0gL:origin",
+              "xCsIJbjD8M:origin",
+              "vnwy9HHTuK:origin",
+              "aZXGL2huI2:origin",
+              "s6_C8lOil3:origin",
+              "Ms3HVvc20J:origin",
+              "sCicOGHPsR:origin",
+              "Z3yRow5oJY:origin",
+              "o06UC0RYvH:origin",
+              "uQefaXj6Yk:origin",
+              "xEw3gBwLF9:origin",
+              "wst96vt6c6:origin",
+              "Cwh7NCugke:origin",
+              "vFfnp4lZos:origin",
+              "8-YQLkKTfi:origin",
+              "mlD0QDAQYC:origin",
+              "TmBAkGoMDz:origin",
+              "2vbfsqIXvs:origin",
+              "GbZjGcHket:origin",
+              "fY0fhmy99a:origin",
+              "JXDGz4cX9m:origin",
+              "CgRpDZ66qX:origin",
+              "hIOm5gzbRS:origin",
+              "t0X7EJkGaO:origin",
+              "YdS9XHN3GD:origin",
+              "Zx3akeOzzV:origin",
+              "4WfRT_ygLS:origin",
+              "RcxwvPS8UU:origin",
+              "y2E_gpsdqY:origin",
+              "-dE5-XiLTg:origin",
+              "WXUR7hz3JS:origin",
+              "p_HRSMXAgM:origin",
+              "p-CgYpZyGu:origin",
+              "ffhTLj2vsA:origin",
+              "Wh69FMmPd5:origin",
+              "-oDsT-4U9P:origin",
+              "htdC7YYpVX:origin",
+              "26cHb_nQyS:origin",
+              "etetaMfrSG:origin",
+              "5NZsaaghwv:origin",
+              "tpsQT2riiq:origin",
+              "ScsVAX_WGX:origin",
+              "8A6z2O4ZXB:origin",
+              "oubOrReWeS:origin",
+              "CkKt0QonCY:origin",
+              "3ppIbNjcrY:origin",
+              "drv8DF_MKc:origin",
+              "7DW_8VXbpC:origin",
+              "SMN8PbTXP_:origin",
+              "798a4DSTft:origin",
+              "5H1N5bi_Nu:origin",
+              "d-ZlFW6oWj:origin",
+              "USGEIEod33:origin",
+              "g_Yi2SbweK:origin",
+              "_hJy-aBPLo:origin",
+              "FjkY1Loh-Z:origin",
+              "iQQnyYK8s6:origin",
+              "ZGI33pftXJ:origin",
+              "HldP_6O9pu:origin",
+              "pCgA5G9AIm:origin",
+              "gacoCAH9cZ:origin",
+              "eySpWfz4T5:origin",
+              "EGsTL3iG6M:origin",
+              "xw9IMghgc8:origin",
+              "HsJRilncf4:origin",
+              "DsDl133k3I:origin",
+              "xFiKdlWhK2:origin",
+              "syHT-RQ4N7:origin",
+              "hZXCJ5aR_A:origin",
+              "WlWMl0zIK6:origin",
+              "oxv98vjB8M:origin",
+              "p8zgCD_utO:origin"
+            ],
+            "unverifiedFields": []
+          },
+          "shot": "C47-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 2,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [],
+            "sourceUnchanged": true
+          },
+          "shot": "C47-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C47-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": true,
+            "imageErrors": []
+          },
+          "shot": "C47-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": true,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C47-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-2",
+      "code": "C2",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 80,
+            "imageErrors": []
+          },
+          "shot": "C2-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [
+              "VOkwY8CwrX:origin",
+              "p_5BijVme-:origin",
+              "Hn71xiO_3f:origin",
+              "0HvJipB_I2:origin",
+              "8_Hm1R3U-7:origin",
+              "EqAsle3Atj:origin",
+              "xjpz8c91ml:origin",
+              "shHNZHWPKZ:origin",
+              "6tJI5g6w7X:origin",
+              "xWCwjB0bcC:origin",
+              "dIcL36Uhjb:origin",
+              "56VLaOplZK:origin",
+              "0GYCtLgdQn:origin",
+              "ze6NkkVjti:origin",
+              "TgIzUvsFMg:origin",
+              "68KlGToyME:origin",
+              "iEGVxvDr-K:origin",
+              "4vnGWRKJCL:origin",
+              "I3uEC0lltI:origin",
+              "Ogvj8fCVbI:origin",
+              "tKrUer3a3k:origin",
+              "AUcsClJ1bE:origin",
+              "htnCY6Ay8P:origin",
+              "lyas9w1eaF:origin",
+              "pn__7Hi3ZV:origin",
+              "I0mIBWg0xr:origin",
+              "9cd8UyBmuK:origin",
+              "Q9Gv4ubMAq:origin",
+              "YAoxbcQYLf:origin",
+              "t-ImStBK_l:origin",
+              "zDamDiTlHT:origin",
+              "AA4BkZu9ox:origin",
+              "OF3MBukjW6:origin",
+              "-MGpE2LcJA:origin",
+              "6idBoxTF5e:origin",
+              "aZ4FlK6yxQ:origin",
+              "u2mV6qK1bQ:origin",
+              "CFQCzqJ6G2:origin",
+              "DSA699KhxI:origin",
+              "ZZ-BO4mFEc:origin",
+              "hUtofhAtOR:origin",
+              "kTXzdxRWSi:origin",
+              "xSwmMIliYU:origin",
+              "Y-D-5RQXob:origin",
+              "nAP5ma0rnb:origin",
+              "Q3O_CijO6v:origin",
+              "vxUX1ygoQO:origin",
+              "Fdo97Hh-Ls:origin",
+              "zVShdSTOul:origin",
+              "uozqvxn5TG:origin",
+              "lLVttkpyCf:origin",
+              "h_IxGMML5I:origin",
+              "XwBWXbKXzF:origin",
+              "BeJqqGSZY1:origin",
+              "IjSN6gpxqD:origin",
+              "Ssj9y_tTWm:origin",
+              "3l_fTDOMDp:origin",
+              "t_9NomLv6h:origin",
+              "6Bl8Xny_DX:origin",
+              "lXcloMzp9O:origin",
+              "GCUL2lULLr:origin",
+              "FjQz5o0O0j:origin",
+              "5pGoBBGGjT:origin",
+              "Ok6EzCjw2k:origin",
+              "immPW4EEnU:origin",
+              "_3QG3aIVv8:origin",
+              "9TdaEgnFme:origin",
+              "rzA0OoKG1P:origin",
+              "yEJeKVjFdt:origin",
+              "QTyN3xTbor:origin",
+              "vqZ6IVuMYl:origin",
+              "8BmnYeSOiS:origin",
+              "5nChUoaR48:origin",
+              "5LRMjD9f8Q:origin",
+              "2QdoVtdn9b:origin",
+              "JrrEzHBC3c:origin",
+              "uktBgjURUL:origin",
+              "X9yjGloHKo:origin",
+              "W3GBplK8YF:origin",
+              "a77vdXA4WC:origin"
+            ],
+            "unverifiedFields": []
+          },
+          "shot": "C2-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 2,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [],
+            "sourceUnchanged": true
+          },
+          "shot": "C2-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C2-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C2-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": false,
+          "evidence": {
+            "error": "{\"exceptionId\":1,\"text\":\"Uncaught (in promise) Error: Chưa xác định được mẫu tương ứng trên máy chủ. Bản nháp chưa được đồng bộ.\",\"lineNumber\":476,\"columnNumber\":97,\"scriptId\":\"282\",\"stackTrace\":{\"callFrames\":[{\"functionName\":\"\",\"scriptId\":\"282\",\"url\":\"http://localhost:5185/src/features/cinelove-editor/cineLoveAutosave.ts\",\"lineNumber\":475,\"columnNumber\":96}]},\"exception\":{\"type\":\"object\",\"subtype\":\"error\",\"className\":\"Error\",\"description\":\"Error: Chưa xác định được mẫu tương ứng trên máy chủ. Bản nháp chưa được đồng bộ.\\n    at http://localhost:5185/src/features/cinelove-editor/cineLoveAutosave.ts:476:97\\n    at async queuedSave (http://localhost:5185/src/features/cinelove-editor/cineLoveAutosave.ts:332:10)\",\"objectId\":\"-788758587217186642.53.1\"}}"
+          }
+        }
+      ],
+      "unverifiedFields": [],
+      "runtimeErrors": [],
+      "error": "{\"exceptionId\":1,\"text\":\"Uncaught (in promise) Error: Chưa xác định được mẫu tương ứng trên máy chủ. Bản nháp chưa được đồng bộ.\",\"lineNumber\":476,\"columnNumber\":97,\"scriptId\":\"282\",\"stackTrace\":{\"callFrames\":[{\"functionName\":\"\",\"scriptId\":\"282\",\"url\":\"http://localhost:5185/src/features/cinelove-editor/cineLoveAutosave.ts\",\"lineNumber\":475,\"columnNumber\":96}]},\"exception\":{\"type\":\"object\",\"subtype\":\"error\",\"className\":\"Error\",\"description\":\"Error: Chưa xác định được mẫu tương ứng trên máy chủ. Bản nháp chưa được đồng bộ.\\n    at http://localhost:5185/src/features/cinelove-editor/cineLoveAutosave.ts:476:97\\n    at async queuedSave (http://localhost:5185/src/features/cinelove-editor/cineLoveAutosave.ts:332:10)\",\"objectId\":\"-788758587217186642.53.1\"}}",
+      "passed": false
+    },
+    {
+      "templateId": "cl-thiep-cuoi-46",
+      "code": "C46",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 81,
+            "imageErrors": []
+          },
+          "shot": "C46-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [
+              "Fp9fBIyX5r:origin",
+              "CAu5o1b3sG:origin",
+              "3G6YWNez3O:origin",
+              "zEucc0oVwv:origin",
+              "Bu2Cj3FLDC:origin",
+              "UNDBwfoZ9q:origin",
+              "ouY-3STznN:origin",
+              "XUI-Mv3JG1:origin",
+              "gkj9O8-v7j:origin",
+              "IiaejTjvId:origin",
+              "cGt4xFOjgu:origin",
+              "r6tMAqeHXe:origin",
+              "hs8R-woAED:origin",
+              "9gxUV9GoJC:origin",
+              "Wjs48I0L0f:origin",
+              "djsPVKYw6L:origin",
+              "lqys1KwDP2:origin",
+              "uBP5vxKsGc:origin",
+              "FToiG8Jp8_:origin",
+              "Mfku3HbDcr:origin",
+              "gn0hgVmVaD:origin",
+              "bAnNW2uNLr:origin",
+              "QiRHH71_Q0:origin",
+              "NW-s717Kpr:origin",
+              "CjkTfeR4dZ:origin",
+              "olFHd2OLT7:origin",
+              "G1BUFQfWiz:origin",
+              "MzE5UWxyKO:origin",
+              "uEFLMzEjSU:origin",
+              "nMdmbGyxTz:origin",
+              "rHGaHVFmq_:origin",
+              "VXxf_aNUnP:origin",
+              "to5Ehnowhz:origin",
+              "s9m4AgF7BW:origin",
+              "pBdCMjeIXN:origin",
+              "9AU_53rdki:origin",
+              "XPY6IoRQu9:origin",
+              "lXREUc2w82:origin",
+              "hXVarTM1Kz:origin",
+              "eq2LQ8n9PE:origin",
+              "UKF4OEf01A:origin",
+              "b_iUjycEZJ:origin",
+              "6jlFtSctDr:origin",
+              "btXbxzLV0G:origin",
+              "qkiY-A63ED:origin",
+              "Cl2wur6TE1:origin",
+              "rSyPUHsOKW:origin",
+              "lbU2J61wmo:origin",
+              "L33O9DJk-D:origin",
+              "DSWo1uR0t8:origin",
+              "_uGMQvV3li:origin",
+              "T5FEIgf-O0:origin",
+              "t1EyxhDgnE:origin",
+              "M0KHwuCBU4:origin",
+              "3SC9ftK8X7:origin",
+              "S2k-DRf8t2:origin",
+              "-d3slCBCGr:origin",
+              "pNN_xhaj4Z:origin",
+              "ZQrOOW5tIk:origin",
+              "Ly1iFKymHC:origin",
+              "SukqA63H75:origin",
+              "lfWj9WmGKb:origin",
+              "Zci4devYv-:origin",
+              "0EJMiEek-0:origin",
+              "5DxOBeHU9m:origin",
+              "3p58BZBygv:origin",
+              "vdfC6XE4o9:origin",
+              "7D4qmI9d1u:origin",
+              "lVC0bxW8Bq:origin",
+              "833jXhO2rl:origin",
+              "78rv3M3_ID:origin",
+              "itTEuQdX7r:origin",
+              "xS5uZJ9yBt:origin",
+              "C0Jpl2jbnA:origin",
+              "YV1_D_letr:origin",
+              "paSPjXKJnJ:origin",
+              "A9Uc5vIiI-:origin",
+              "fa9OGZN4ZZ:origin",
+              "Kty-fBWHSU:origin",
+              "3OO_79sfzW:origin",
+              "LyviUJQpZD:origin"
+            ],
+            "unverifiedFields": []
+          },
+          "shot": "C46-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 2,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [],
+            "sourceUnchanged": true
+          },
+          "shot": "C46-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C46-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": true,
+            "imageErrors": []
+          },
+          "shot": "C46-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": true,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C46-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-38",
+      "code": "C38",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 58,
+            "imageErrors": []
+          },
+          "shot": "C38-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [
+              "vLy2Q6iUKS:origin",
+              "G4fUmt9Xh1:origin",
+              "YBULaJGlZr:origin",
+              "ZTJtZS5U8G:origin",
+              "dFmJcjKJmB:origin",
+              "faLeB-COPI:origin",
+              "stNl29FMT9:origin",
+              "k8RPTN-rM8:origin",
+              "lTqq2-Gozq:origin",
+              "N_zZAA7g-b:origin",
+              "M5J0VEEq9V:origin",
+              "gvpTvjQU5A:origin",
+              "uzm1GuHXK5:origin",
+              "Lr4wSp9Hjg:origin",
+              "Sn2MVw2BS8:origin",
+              "YKa1CQxf4d:origin",
+              "7N1HtrG_om:origin",
+              "J9IWtpPrmB:origin",
+              "J4Z7Cdgw9F:origin",
+              "v9jXml_oWs:origin",
+              "tRRAwVjyAr:origin",
+              "hhhAtUkyrl:origin",
+              "pggC-h23Nc:origin",
+              "gWfqITRa0Q:origin",
+              "_UG66jNuEF:origin",
+              "huQO-koG3V:origin",
+              "uya9IM7a9n:origin",
+              "sZxr97tgGK:origin",
+              "dNlbbMWgUx:origin",
+              "6PHmWYKfGl:origin",
+              "SyhCoK8rel:origin",
+              "RIeq5qaPXH:origin",
+              "kwkEqi8GpQ:origin",
+              "lrGm3L5sEq:origin",
+              "gJtf6lHD0J:origin",
+              "KcPo8jKl8x:origin",
+              "XHluLVRII5:origin",
+              "SOq2frQJpF:origin",
+              "czjndzxze9:origin",
+              "zyG0hGEGct:origin",
+              "_jkP5bxbvh:origin",
+              "-r4aMd53wf:origin",
+              "UIqS3ETJOK:origin",
+              "nMsBfLpsE-:origin",
+              "UBTKP03SCr:origin",
+              "D1M_i_w5ie:origin",
+              "MmRv-Uitkm:origin",
+              "FF8ACQrzmi:origin",
+              "lSraZN3dfI:origin",
+              "d8jjU7swUX:origin",
+              "tAtV30qNJq:origin",
+              "MELtaDlVqM:origin",
+              "qByrr03Ufa:origin",
+              "z55eQuUVa-:origin",
+              "PBzWLVwhNW:origin",
+              "QgZrBfn9AO:origin",
+              "QAXT8hoZ82:origin",
+              "9ESTuvF0FH:origin"
+            ],
+            "unverifiedFields": []
+          },
+          "shot": "C38-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 2,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [],
+            "sourceUnchanged": true
+          },
+          "shot": "C38-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C38-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": true,
+            "imageErrors": []
+          },
+          "shot": "C38-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": true,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C38-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-157",
+      "code": "C157",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 45,
+            "imageErrors": []
+          },
+          "shot": "C157-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [
+              "De-VbDr9xX:origin",
+              "5LtZVx1W6A:origin",
+              "DMPCrKHzSD:origin",
+              "sF3v6tRvoy:origin",
+              "ti2_nLK_7_:origin",
+              "MJkWNs-Qof:origin",
+              "eEtD_Vq9AS:origin",
+              "XqR-clyUO8:origin",
+              "zYYLrYevcq:origin",
+              "tZZiT9Mcc7:origin",
+              "Gm5p-gCjo4:origin",
+              "VtDv6lN5Tg:origin",
+              "mNJPW3IBNC:origin",
+              "oYuFTX4sKM:origin",
+              "J9mRFFGq4u:origin",
+              "VkW9ekpSSU:origin",
+              "dYhSWUDpTR:origin",
+              "laCgNCZ1H2:origin",
+              "Mq6gvSZ2rZ:origin",
+              "7TgeuaebSD:origin",
+              "QOoLJI846x:origin",
+              "trivwgSbXq:origin",
+              "3jh78HhBqL:origin",
+              "92evzotFgr:origin",
+              "LlpFyT3Ahp:origin",
+              "tcBTVRj1Xw:origin",
+              "5zvbMLGAvz:origin",
+              "691Cmrc6_4:origin",
+              "14GMPkoYuM:origin",
+              "u82u0Z7R-e:origin",
+              "nLnaDtTcbd:origin",
+              "xVba1uFZBn:origin",
+              "zS2wHHsBje:origin",
+              "pxqwRKvtxv:origin",
+              "Zi3utx8S3S:origin",
+              "lDkwR-r8UP:origin",
+              "n7D5pEuXRQ:origin",
+              "UhJ7AqVKkB:origin",
+              "J5VbJEsxTv:origin",
+              "LCdIdeaU3t:origin",
+              "Q7ywfFHgky:origin",
+              "zw5U-ThGJm:origin"
+            ],
+            "unverifiedFields": []
+          },
+          "shot": "C157-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 2,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [],
+            "sourceUnchanged": true
+          },
+          "shot": "C157-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C157-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": true,
+            "imageErrors": []
+          },
+          "shot": "C157-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": true,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C157-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-163",
+      "code": "C163",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 21,
+            "imageErrors": []
+          },
+          "shot": "C163-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [
+              "OdtvwCDTI3:origin",
+              "aWffTrlmw4:origin",
+              "33r3OLrdMj:origin",
+              "PrBGVtQ-KI:origin",
+              "1_h3CAEAYk:origin",
+              "xxqaT32MUL:origin",
+              "XiY0WCiaos:origin",
+              "oyBJa9Eq_8:origin",
+              "LDRYTMfPVm:origin",
+              "LrbL9HZbv6:origin",
+              "wZ5Vxqq1VC:origin",
+              "Uq93oNZf95:origin",
+              "CYGztTXjPA:origin",
+              "pqe9BGzhW5:origin",
+              "IlQ767cLU6:origin",
+              "x5mG83L1Ua:origin",
+              "fE84EJ0lb8:origin",
+              "q1WunoSPqQ:origin",
+              "H8cSaaEGC_:origin",
+              "myXTBMgZd_:origin",
+              "iIjmdqO8c9:origin"
+            ],
+            "unverifiedFields": [
+              "brideName",
+              "groomName"
+            ]
+          },
+          "shot": "C163-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C163-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C163-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": true,
+            "imageErrors": []
+          },
+          "shot": "C163-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": true,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C163-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-36",
+      "code": "C36",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 77,
+            "imageErrors": []
+          },
+          "shot": "C36-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [
+              "s9EMz-gNMk:origin",
+              "TAcCf2XQ04:origin",
+              "GKKx5c5xh1:origin",
+              "7r-0Zf-eoE:origin",
+              "7laLm2uWDb:origin",
+              "Ml3W7qcDkh:origin",
+              "ydsZSP37vX:origin",
+              "IkXvYRGDBV:origin",
+              "zVDkeanFXj:origin",
+              "b9s3TMiXRU:origin",
+              "POfTLg8wpN:origin",
+              "pnpvOIJANp:origin",
+              "0JJeUFvDxi:origin",
+              "GBEUQKCVHn:origin",
+              "GqQD6ys-P6:origin",
+              "_XItrRvI5D:origin",
+              "PpJX7FodA8:origin",
+              "r8kGL1KpeK:origin",
+              "7nsNZUQKBc:origin",
+              "4ulkN_0Dhs:origin",
+              "0zLd6X21kr:origin",
+              "MtxKg-VyPN:origin",
+              "sA3dLkXKI3:origin",
+              "NAXiBn0C-4:origin",
+              "KY2lJyLaJ6:origin",
+              "Rk5c63naRv:origin",
+              "p5NMoPTQ0D:origin",
+              "tSj-eU7aEn:origin",
+              "8KUab-OzHm:origin",
+              "PBGRWIOeui:origin",
+              "5sp3EESy9f:origin",
+              "hCfMDvaOLp:origin",
+              "VL8hj3j2dS:origin",
+              "sa7mRNeNT-:origin",
+              "YLsOYrIpqG:origin",
+              "6Dh2ou6SAH:origin",
+              "MkerNwUdp-:origin",
+              "O-rDFMMhp1:origin",
+              "Pv4OTV6JVz:origin",
+              "3ZYpd5YPAU:origin",
+              "WlLpGog9It:origin",
+              "tHNLsVvSwi:origin",
+              "YJadFYma-A:origin",
+              "9ZijvZ0gKH:origin",
+              "yttcK1joFh:origin",
+              "DK-UGyjUCm:origin",
+              "liP1RwnTv4:origin",
+              "kX3cjXWL9a:origin",
+              "qRWOgSiDFS:origin",
+              "VU_TjRllQ1:origin",
+              "gvb63oeWqi:origin",
+              "6F2RjZikuS:origin",
+              "Eze4MLoJc2:origin",
+              "Wr5yO3BlWL:origin",
+              "u4qbBGaQb5:origin",
+              "RDU6A-EHKE:origin",
+              "l9Ka0Ub_LP:origin",
+              "yz0qA__Uuy:origin",
+              "YuiYG4w7iI:origin",
+              "o7pbOkKhff:origin",
+              "_cM6Fgh4Z1:origin",
+              "DGSw_u5rWg:origin",
+              "o6-krJiWUD:origin",
+              "8w6gJlOzJi:origin",
+              "Vag9-d6I7G:origin",
+              "xSj1KvW3jL:origin",
+              "M0b8b9jqUx:origin",
+              "T4rSCUZ2pR:origin",
+              "CzGJIUexrO:origin",
+              "HVo4HV6iLQ:origin",
+              "JmU2ieM2Vs:origin",
+              "IPFIiar1pt:origin",
+              "YMjUyf_ZYA:origin",
+              "6X20Ffp3EB:origin",
+              "lXIYBrkFMu:origin",
+              "x90DHmSB7i:origin",
+              "0R1ftDNQiJ:origin"
+            ],
+            "unverifiedFields": [
+              "brideName",
+              "groomName"
+            ]
+          },
+          "shot": "C36-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C36-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C36-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": true,
+            "imageErrors": []
+          },
+          "shot": "C36-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": true,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C36-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-48",
+      "code": "C48",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 91,
+            "imageErrors": []
+          },
+          "shot": "C48-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [
+              "CldFb6azfQ:origin",
+              "DieFumcUXm:origin",
+              "XvSCq9mnJA:origin",
+              "NXo_uTrFXa:origin",
+              "FlIA12U-JR:origin",
+              "cr7lopk2bC:origin",
+              "rsvOw_oKRb:origin",
+              "KGa_bGKNPL:origin",
+              "hkBC0wNsbm:origin",
+              "75kFsqOuyQ:origin",
+              "sHSRmmnhDe:origin",
+              "uaoSRch0Zt:origin",
+              "OvZuKQod5_:origin",
+              "0AGIWVlwUg:origin",
+              "CGyUmyvyP0:origin",
+              "bjdTaSNZcd:origin",
+              "6YknOcioVC:origin",
+              "ZJ2fiWLKI1:origin",
+              "4r4f0svS16:origin",
+              "kluwvOBss7:origin",
+              "_mOWXpefbu:origin",
+              "8R3cgDRX8l:origin",
+              "U4xRs-dubD:origin",
+              "KJjUPoouo_:origin",
+              "uT8CgFG2vg:origin",
+              "fKdPqo78UQ:origin",
+              "55OXnoIy7E:origin",
+              "JFycOGOdPs:origin",
+              "-0BXrJ-i6E:origin",
+              "E2uQfqvYbi:origin",
+              "TNE6oCylda:origin",
+              "0TKnaGVyt3:origin",
+              "MXcj3JAluy:origin",
+              "A2DFC-mipE:origin",
+              "YHgXT3G9nE:origin",
+              "e94YPkeIih:origin",
+              "2VIOF10uuz:origin",
+              "qjb33mWz-j:origin",
+              "7T-LQFz7Vd:origin",
+              "dbbbj-qj8W:origin",
+              "GAarz1mzC6:origin",
+              "3vnzV4GeBs:origin",
+              "saXhlEclel:origin",
+              "kIBpjpl7Vj:origin",
+              "Mv1w2ApCo_:origin",
+              "1ovwLQ3d9d:origin",
+              "xzaj6Pk0Mq:origin",
+              "in3mT6yPnO:origin",
+              "2SU-WkEcVh:origin",
+              "whjFoyxt5E:origin",
+              "WK9uKUZ1As:origin",
+              "LfuSNnRAUM:origin",
+              "hFNd3hNDnu:origin",
+              "6Jfv4msMCD:origin",
+              "5IfVC8bPD5:origin",
+              "3SDNwvXAti:origin",
+              "7CkZ4mfPwL:origin",
+              "Jcke5MC9Yc:origin",
+              "ez7z31cEa-:origin",
+              "4kNEMlNi-7:origin",
+              "8--71XY5lF:origin",
+              "dJlbBuRtY_:origin",
+              "2h19flJa_W:origin",
+              "mPhGx1ZUbY:origin",
+              "D6VgkShZ-f:origin",
+              "_tZfxuSKIL:origin",
+              "DyTaHXppxf:origin",
+              "ioWyFungy8:origin",
+              "IRfXJHcbHx:origin",
+              "fS50XkKgDV:origin",
+              "PAMLCJtm0Z:origin",
+              "7N4JIILxdc:origin",
+              "w9uZPZWx85:origin",
+              "A6pfP9GuDP:origin",
+              "8gsI0WZ8aK:origin",
+              "AqDjGXOA8c:origin",
+              "bfyDQi7WaX:origin",
+              "6YpQnb-vcN:origin",
+              "Q02Q_d6F22:origin",
+              "fCO5n-3ya9:origin",
+              "YbqrFIm5Y_:origin",
+              "xA-MizjZSf:origin",
+              "xpY8BPcCJh:origin",
+              "ooLXevlZxs:origin",
+              "fMCw0ueWKh:origin",
+              "0vNn1uvrUD:origin",
+              "kHcF84cKsQ:origin",
+              "EQG35y12Ft:origin",
+              "XRo1TV77S8:origin"
+            ],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C48-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C48-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C48-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C48-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C48-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-61",
+      "code": "C61",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 58,
+            "imageErrors": []
+          },
+          "shot": "C61-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [
+              "6qvHAZxn-o:origin",
+              "M2GEPx7YCe:origin",
+              "nRU4TaNmEj:origin",
+              "m9bzOLLpOh:origin",
+              "efLaRKxhGI:origin",
+              "UUomwiOcl_:origin",
+              "VS0tXpdV7g:origin",
+              "s86uqL7e52:origin",
+              "2BDLhUhU8Y:origin",
+              "AnxDdmu6ZQ:origin",
+              "J04DmpLT1I:origin",
+              "CCTN_1RYGx:origin",
+              "ym6_yeznnU:origin",
+              "9ycwd-o5P6:origin",
+              "NIcbGX9-Py:origin",
+              "OZQ1r2vluX:origin",
+              "QnHWfFUGU4:origin",
+              "EaZY8QUcZf:origin",
+              "W-OMOJDdeC:origin",
+              "xYo39j6aik:origin",
+              "fHygYzN2B6:origin",
+              "1sd_lb3STm:origin",
+              "bUxHXKlpKe:origin",
+              "30-QZ0uP51:origin",
+              "WWViR0yvA6:origin",
+              "34Zjy_o7WE:origin",
+              "ol0j8yaV3G:origin",
+              "x9-rb4w0qd:origin",
+              "KPwWtW17Fn:origin",
+              "H8N4vcsJ0a:origin",
+              "7zyL6Rl_LI:origin",
+              "D_YvEOEbGz:origin",
+              "QXwOlsdzLu:origin",
+              "vLOX5lIXbG:origin",
+              "5RmjyZN4p5:origin",
+              "74R8iWB_Nq:origin",
+              "SCWFT7obV4:origin",
+              "2Gzg3Imd0a:origin",
+              "D0vEqAfJ54:origin",
+              "Z4jCaUP1Jg:origin",
+              "qZ1Gwggvp9:origin",
+              "UbYfFADl1y:origin",
+              "Z1HHe8J0bf:origin",
+              "Tt_f_Gu3pN:origin",
+              "GyqdQMdnmf:origin",
+              "Zioanklswq:origin",
+              "R2KcogR9II:origin",
+              "FB1FaKNJ6p:origin",
+              "LynV_Ru-9Y:origin",
+              "EJPXmWU4w2:origin",
+              "SsE9F6RF-e:origin",
+              "IMrp044a-1:origin",
+              "rpLvGSdho4:origin",
+              "p5uVrO7YGJ:origin",
+              "T1RRZo8twv:origin",
+              "5VOfbrs440:origin",
+              "H9coLzfMMa:origin",
+              "UABiqg07KM:origin"
+            ],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C61-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C61-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C61-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C61-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": false,
+            "imageErrors": []
+          },
+          "shot": "C61-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-53",
+      "code": "C53",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 85,
+            "imageErrors": []
+          },
+          "shot": "C53-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [
+              "Wm-df63qyy:origin",
+              "BY-ZC2_Id-:origin",
+              "5Y2VXPUAlz:origin",
+              "0GfdxiZy7m:origin",
+              "Ox1tYJt0fN:origin",
+              "JVnhjKQ7HL:origin",
+              "5USxW0OtuD:origin",
+              "34RawkuCgc:origin",
+              "jfTvHtaUHD:origin",
+              "rKitvXQ5sd:origin",
+              "IvO88BYIye:origin",
+              "QiXEDdLSWE:origin",
+              "lbZOIKfHZq:origin",
+              "qBccOlJfI3:origin",
+              "57a3QsfGk0:origin",
+              "Sh0UFQXmWN:origin",
+              "CH_3FqA-4l:origin",
+              "j_0Se5cGjW:origin",
+              "S5tm98SukN:origin",
+              "coMLEWAy7C:origin",
+              "wPq8CXIHaV:origin",
+              "Tsb1Ap9yF-:origin",
+              "iKJRieibwa:origin",
+              "qCcHzv55bf:origin",
+              "F0MSQxbmGz:origin",
+              "aqhCuO7Vfg:origin",
+              "VHrywkYTIB:origin",
+              "fakQkXjJPT:origin",
+              "6VyuSkLamc:origin",
+              "xeReCQYzMn:origin",
+              "6J-kJxn26j:origin",
+              "LQzHZbX2az:origin",
+              "s8dAhNsI2t:origin",
+              "IXui4OLwgU:origin",
+              "XuRBooU7K2:origin",
+              "4OZaWIY3sF:origin",
+              "0M4ldrwWjd:origin",
+              "hQeOfUHFJI:origin",
+              "vyu4F4VnLp:origin",
+              "NM9Ij-J_wE:origin",
+              "n6baZIJAD2:origin",
+              "dUGUK7xvr6:origin",
+              "gtQhmGTuDR:origin",
+              "D3KUmsE0KK:origin",
+              "6yNDwskqUg:origin",
+              "0SyG1Lv-Eg:origin",
+              "X15X_d9-8F:origin",
+              "a9dS-cF1G5:origin",
+              "m497ECP2iz:origin",
+              "chUp3uW-dh:origin",
+              "v-s3azz0vW:origin",
+              "2Ub0HZ-edU:origin",
+              "5VW2Yfmhpb:origin",
+              "2anS-DeSbT:origin",
+              "MuqgY6qfbN:origin",
+              "OqPL6oBi_X:origin",
+              "qOeoG7fAFa:origin",
+              "zJkDrzuGVj:origin",
+              "YQLRL0mhw1:origin",
+              "lFTBmW0FBv:origin",
+              "9xjM2W8-zO:origin",
+              "R_RBcMFSYj:origin",
+              "5ckDnPDAT_:origin",
+              "JNlSMRNUJ8:origin",
+              "y0PVb2hh8m:origin",
+              "Sv46p3fH7q:origin",
+              "71lv3LKNLe:origin",
+              "0tpaZz7RL3:origin",
+              "PZfJX1VsoB:origin",
+              "JwGbgAw48Y:origin",
+              "MlNxvrC_KK:origin",
+              "2AbMo_SH5k:origin",
+              "6gQmlDjHi6:origin",
+              "zmt8voYX3m:origin",
+              "qb0z6n6_u5:origin",
+              "roZRKgqhBA:origin",
+              "Jm__lLTGhb:origin",
+              "KDGEO5g3Kn:origin",
+              "2kSJ2QP_hZ:origin",
+              "vEdryIe7bi:origin",
+              "s9r6DEKj9g:origin",
+              "vhGdAeq7sT:origin",
+              "MCj2teKa58:origin",
+              "BJ6t4bwHm_:origin",
+              "D79kej86oI:origin"
+            ],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C53-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C53-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C53-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C53-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C53-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-40",
+      "code": "C40",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 59,
+            "imageErrors": []
+          },
+          "shot": "C40-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [
+              "LYEY3fRgTx:origin",
+              "zowEKPvOsq:origin",
+              "uz-jPkDPa4:origin",
+              "65iRi3GBNO:origin",
+              "SVH-VX9Sed:origin",
+              "D3NIqLXsn6:origin",
+              "Tj3b-ZYfxK:origin",
+              "_H5EHXKYnG:origin",
+              "SPy4Ea9GTE:origin",
+              "HSnDYLaMu7:origin",
+              "lX-cO2SmLp:origin",
+              "YfKqwxPLa6:origin",
+              "L_laMRQYj2:origin",
+              "7uNIlJ3rHm:origin",
+              "60mVV4t3FQ:origin",
+              "ucVUfywkj6:origin",
+              "vnARzBI7aF:origin",
+              "0JHMAiTslT:origin",
+              "I3ad1jntjk:origin",
+              "-lLcKPw1EC:origin",
+              "fhLz3sFlBD:origin",
+              "3mO2JtHogN:origin",
+              "xdw8tGLHVA:origin",
+              "zPzev4AUEi:origin",
+              "UVyfXMg28_:origin",
+              "ne2f2s4LXb:origin",
+              "B0ZQDgg0Zu:origin",
+              "Md3ErhGfwK:origin",
+              "8Z__gdxxk2:origin",
+              "_CuckKBm8w:origin",
+              "Nt4PBLbE_h:origin",
+              "vpG0OJBa6T:origin",
+              "cpIjZRhAHN:origin",
+              "kDX4E2iJJx:origin",
+              "JS04_UZjK4:origin",
+              "FYfGPkq1n9:origin",
+              "K3K6Ana4CJ:origin",
+              "3HQgy7b8IQ:origin",
+              "uDcERQPtbA:origin",
+              "M7SjNOEh_p:origin",
+              "HXLJUvJDGv:origin",
+              "TnxF_9PN1_:origin",
+              "mOP4iycMXX:origin",
+              "XvqLPh9Nxf:origin",
+              "ke2t5UNM39:origin",
+              "U2w9mfSyim:origin",
+              "Rm8PS_MXix:origin",
+              "4Cj9ArUkOB:origin",
+              "4TYmBiLqYX:origin",
+              "DwTbNsk1Yd:origin",
+              "eoT8WFHEXl:origin",
+              "vKjRl54YQb:origin",
+              "yugJSEwjGD:origin",
+              "8qEAz7PnIE:origin",
+              "9A74CJDSxe:origin",
+              "CQJaaLS_kL:origin",
+              "WRVmV4wSba:origin",
+              "U0wkJ3DFiV:origin"
+            ],
+            "unverifiedFields": []
+          },
+          "shot": "C40-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 3,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [],
+            "sourceUnchanged": true
+          },
+          "shot": "C40-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C40-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": true,
+            "imageErrors": []
+          },
+          "shot": "C40-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": true,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C40-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-1",
+      "code": "C1",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 67,
+            "imageErrors": []
+          },
+          "shot": "C1-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [
+              "CS1OvejgF9:origin",
+              "tOyavd5ccU:origin",
+              "sDWBwnt-dP:origin",
+              "dlerpDjJNE:origin",
+              "DSIOvv8AxC:origin",
+              "kGv3KWv_fa:origin",
+              "C1KVhYepXI:origin",
+              "chf2jy7kSB:origin",
+              "pma1ZeQvku:origin",
+              "Dq5MAPUzkG:origin",
+              "HEcRyi0Nbg:origin",
+              "FKiYkgIFew:origin",
+              "lei9A9LbjY:origin",
+              "lixVBDlapO:origin",
+              "4Sx4Lrt0_J:origin",
+              "b_7Qk7ntdv:origin",
+              "3mgEOWXb4C:origin",
+              "n-6N5-5Iic:origin",
+              "P-vF_AVi0V:origin",
+              "wZ7B7VdrvA:origin",
+              "gSsCfJmwCE:origin",
+              "jvAtfq9BhA:origin",
+              "x_WT9sgzC_:origin",
+              "UAoLbVZLke:origin",
+              "iM6Ma3Nsom:origin",
+              "q5Iu9g7n6I:origin",
+              "YzEj0DBToR:origin",
+              "XBnKttnUJL:origin",
+              "jzHag6bw5U:origin",
+              "eW_7eNKjpC:origin",
+              "G2xdb1I9OK:origin",
+              "o9RdGziyb3:origin",
+              "Yp0_gCUv-_:origin",
+              "iw1bdgmYDv:origin",
+              "JIeFquTHig:origin",
+              "H4_d5h6SOa:origin",
+              "ZD8wMzWEbt:origin",
+              "BZ1HUhZG0j:origin",
+              "F47nCtOy_t:origin",
+              "d5LMAIvghz:origin",
+              "kwKijrnR8P:origin",
+              "6F5zcNKgaV:origin",
+              "9wTxaEY3wS:origin",
+              "OoQnofRl6O:origin",
+              "r6Qs5pmho0:origin",
+              "XIcYhA0pIw:origin",
+              "QjMDZnlcba:origin",
+              "31AgkNYPmA:origin",
+              "8258owyAi0:origin",
+              "GRSwXBjsbE:origin",
+              "Shsj0PYmFZ:origin",
+              "GvCpyUbOM6:origin",
+              "svSZKOd1zv:origin",
+              "DIA4WaYKRV:origin",
+              "DNfIMgdrnr:origin",
+              "Shzgv6Aq0w:origin",
+              "Ojepte4738:origin",
+              "S22rLxL4ql:origin",
+              "p6fDK1kCEZ:origin",
+              "AQH9Xp_9iF:origin",
+              "Jbo6px2iMv:origin",
+              "0oXL6Tdll-:origin",
+              "u5jrrLO65u:origin",
+              "cJq7HZ1tQF:origin",
+              "UEIG04DUDa:origin",
+              "uQobnFV6Tv:origin",
+              "UXbf4wWSUL:origin"
+            ],
+            "unverifiedFields": []
+          },
+          "shot": "C1-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 2,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [],
+            "sourceUnchanged": true
+          },
+          "shot": "C1-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C1-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C1-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": false,
+          "evidence": {
+            "error": "{\"exceptionId\":2,\"text\":\"Uncaught (in promise) Error: Chưa xác định được mẫu tương ứng trên máy chủ. Bản nháp chưa được đồng bộ.\",\"lineNumber\":476,\"columnNumber\":97,\"scriptId\":\"282\",\"stackTrace\":{\"callFrames\":[{\"functionName\":\"\",\"scriptId\":\"282\",\"url\":\"http://localhost:5185/src/features/cinelove-editor/cineLoveAutosave.ts\",\"lineNumber\":475,\"columnNumber\":96}]},\"exception\":{\"type\":\"object\",\"subtype\":\"error\",\"className\":\"Error\",\"description\":\"Error: Chưa xác định được mẫu tương ứng trên máy chủ. Bản nháp chưa được đồng bộ.\\n    at http://localhost:5185/src/features/cinelove-editor/cineLoveAutosave.ts:476:97\\n    at async queuedSave (http://localhost:5185/src/features/cinelove-editor/cineLoveAutosave.ts:332:10)\",\"objectId\":\"-788758587217186642.168.1\"}}"
+          }
+        }
+      ],
+      "unverifiedFields": [],
+      "runtimeErrors": [],
+      "error": "{\"exceptionId\":2,\"text\":\"Uncaught (in promise) Error: Chưa xác định được mẫu tương ứng trên máy chủ. Bản nháp chưa được đồng bộ.\",\"lineNumber\":476,\"columnNumber\":97,\"scriptId\":\"282\",\"stackTrace\":{\"callFrames\":[{\"functionName\":\"\",\"scriptId\":\"282\",\"url\":\"http://localhost:5185/src/features/cinelove-editor/cineLoveAutosave.ts\",\"lineNumber\":475,\"columnNumber\":96}]},\"exception\":{\"type\":\"object\",\"subtype\":\"error\",\"className\":\"Error\",\"description\":\"Error: Chưa xác định được mẫu tương ứng trên máy chủ. Bản nháp chưa được đồng bộ.\\n    at http://localhost:5185/src/features/cinelove-editor/cineLoveAutosave.ts:476:97\\n    at async queuedSave (http://localhost:5185/src/features/cinelove-editor/cineLoveAutosave.ts:332:10)\",\"objectId\":\"-788758587217186642.168.1\"}}",
+      "passed": false
+    },
+    {
+      "templateId": "cl-thiep-cuoi-19",
+      "code": "C19",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 47,
+            "imageErrors": []
+          },
+          "shot": "C19-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [
+              "YA396CBO4t:origin",
+              "U5sls-aenJ:origin",
+              "wtnH7DXKGg:origin",
+              "GokPebgRA2:origin",
+              "xKBdPsnTTU:origin",
+              "qs3wQxm3r1:origin",
+              "ruvwwoFu5_:origin",
+              "EegcIP0aP_:origin",
+              "2F60HSw5qe:origin",
+              "WT1j4HFLjC:origin",
+              "1RG-QYkzZ1:origin",
+              "qELNbUTWME:origin",
+              "hFJnaKqRsd:origin",
+              "DXLDrqYg0o:origin",
+              "iuEtfDxICT:origin",
+              "Ni9mAPbsQ1:origin",
+              "Aq0vdL21v9:origin",
+              "23C_rlH_M2:origin",
+              "F3RPlfzEm7:origin",
+              "0knfN-sBDi:origin",
+              "c8GF7LruME:origin",
+              "J1LWjWe1US:origin",
+              "ZPTW71nzRO:origin",
+              "M_9OEt7RyS:origin",
+              "MxSoWtW3_O:origin",
+              "k-VD-ckPH-:origin",
+              "U6VE1U6gG0:origin",
+              "Vv2l_5I_c7:origin",
+              "PlO22oXzQG:origin",
+              "zL2Bjwx1SW:origin",
+              "xb58LPNn32:origin",
+              "11_zaHnCbd:origin",
+              "y4zrtY8q20:origin",
+              "P5ELqf6Ggv:origin",
+              "2DFnRoHlKG:origin",
+              "eK7Nzc8qXL:origin",
+              "MutAS0GC_B:origin",
+              "SGtSrgeOL4:origin",
+              "toFCALKiAu:origin",
+              "4j-XaFHmkd:origin",
+              "uO3f32DbZR:origin",
+              "e-frNIAtUC:origin",
+              "PZeQ4y-D2J:origin",
+              "coSCgUW47N:origin",
+              "9q7nmO5myu:origin",
+              "v-s2RjiNSG:origin"
+            ],
+            "unverifiedFields": []
+          },
+          "shot": "C19-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 2,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [],
+            "sourceUnchanged": true
+          },
+          "shot": "C19-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C19-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": true,
+            "imageErrors": []
+          },
+          "shot": "C19-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": true,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C19-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-16",
+      "code": "C16",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 46,
+            "imageErrors": []
+          },
+          "shot": "C16-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [
+              "EPZyWcklmV:origin",
+              "uU70LFvJdF:origin",
+              "y87VfGErV2:origin",
+              "M0Hnlc5jre:origin",
+              "hsGGIZza5U:origin",
+              "MO0d4fLz6t:origin",
+              "ITuldJuI2j:origin",
+              "PymdiiqMQw:origin",
+              "fo8wuBm1nw:origin",
+              "W5W4byZAOz:origin",
+              "5JZHLqpWRG:origin",
+              "_EeYLvY_pU:origin",
+              "OioalHcnJP:origin",
+              "00xgexwxKq:origin",
+              "9bqnArGs71:origin",
+              "XSNB_L7U63:origin",
+              "9gNsps5MMM:origin",
+              "nikziCGy8D:origin",
+              "jLdKTB-I3K:origin",
+              "rnnVQr_JJZ:origin",
+              "kXWUGIfoln:origin",
+              "hTDFNhIVru:origin",
+              "R0vMEaQkTz:origin",
+              "Yk89nMwpLT:origin",
+              "IEHj-F9k7B:origin",
+              "J1lCCmOyBv:origin",
+              "CAuX6wZGAr:origin",
+              "lQjV2PqQ_u:origin",
+              "Ff72XECbLB:origin",
+              "R51gL8Hcsz:origin",
+              "TMRQXLze94:origin",
+              "G6izfcAgg3:origin",
+              "n3Tk1G2CfY:origin",
+              "jkl42LMCDB:origin",
+              "tqyGtOcMGR:origin",
+              "XUPI9ahZWA:origin",
+              "Ovu6Ds4iDs:origin",
+              "9dkK55KPId:origin",
+              "1lO8055qBE:origin",
+              "MXqMwNHbhI:origin",
+              "gVmfTk6roq:origin",
+              "sjPrvjPfmw:origin",
+              "9TpPzbW8iA:origin",
+              "sGIMHdxXzj:origin",
+              "iRtXcNxDmY:origin",
+              "J4Ln3rro1_:origin"
+            ],
+            "unverifiedFields": []
+          },
+          "shot": "C16-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 2,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [],
+            "sourceUnchanged": true
+          },
+          "shot": "C16-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C16-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C16-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C16-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-56",
+      "code": "C56",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 50,
+            "imageErrors": []
+          },
+          "shot": "C56-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [
+              "C9Z1NCcZHb:origin",
+              "m2ias-VGXk:origin",
+              "XvG9KqFBeK:origin",
+              "4Qy7t-T2Wo:origin",
+              "ye-e97jnL0:origin",
+              "ez4lA4uwGD:origin",
+              "vigF0HYehO:origin",
+              "h33FSwMUQp:origin",
+              "CNq-pJfjbN:origin",
+              "oSsQpBJjPX:origin",
+              "yS03Ri5Qr1:origin",
+              "nW4j2QCp38:origin",
+              "nMgZqW5r_p:origin",
+              "V_PqLRr6ev:origin",
+              "MYU-PJmrb0:origin",
+              "0GtG_Ca-Pj:origin",
+              "-y9Dccetwj:origin",
+              "J2TaKQ6tbW:origin",
+              "VcQfJyzr_f:origin",
+              "sV0a1_yGJO:origin",
+              "80jGxlJjDB:origin",
+              "JixPsMkLqw:origin",
+              "efTL-vA150:origin",
+              "gPzk6g5_na:origin",
+              "bDgNB-pttN:origin",
+              "eddBSX280J:origin",
+              "G_YIvwC1Pa:origin",
+              "g28ylIyUKT:origin",
+              "VtKg_8wxV1:origin",
+              "RbYhUBTK4k:origin",
+              "dtqQ_d8lZ1:origin",
+              "SnoQpUQTP-:origin",
+              "wXgGkGSxyH:origin",
+              "YoBblXFKFh:origin",
+              "6z22bsxr6M:origin",
+              "q16-ybnBdF:origin",
+              "XtMAxMhq6L:origin",
+              "CaRqYcoUSU:origin",
+              "QOoAusK17X:origin",
+              "dGxII7CBd2:origin",
+              "GRHEcWAUeY:origin",
+              "nebRUDJWsV:origin",
+              "clfj2hnMVS:origin",
+              "359EXdMD8o:origin",
+              "Nip_rQrgsl:origin",
+              "y3v9J9Z1nr:origin",
+              "bIeufgN9le:origin",
+              "6xvkzbJPTC:origin",
+              "RbNNpox1zm:origin",
+              "Cy2sQmfJw0:origin"
+            ],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C56-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C56-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C56-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C56-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C56-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-52",
+      "code": "C52",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 81,
+            "imageErrors": []
+          },
+          "shot": "C52-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [
+              "j-bi1SWHfO:origin",
+              "Wm-emk5hg4:origin",
+              "9NfE86Gppu:origin",
+              "6eQUVb9Bon:origin",
+              "4PNh5MMT08:origin",
+              "onw1tz4dey:origin",
+              "KNJurvNPgy:origin",
+              "0lcf3U0wVL:origin",
+              "6I6xm2QnOx:origin",
+              "-HUZtGGGYT:origin",
+              "KwH9CWEVFo:origin",
+              "IOd9VgH_tW:origin",
+              "qpjkaLHwrb:origin",
+              "s-4FGM7uIN:origin",
+              "9eWtC0Yn1r:origin",
+              "qaqscuC7NI:origin",
+              "vDcskVZlb-:origin",
+              "ps27hyXLf9:origin",
+              "blEEOW30vF:origin",
+              "cvrbRi79GA:origin",
+              "qmCUeM8qVi:origin",
+              "eBMvcNmPtU:origin",
+              "nyhD6URQ9t:origin",
+              "8vY2cUil6y:origin",
+              "m7EWY-FNSc:origin",
+              "-U07xo4UNY:origin",
+              "GSiNS3UWqJ:origin",
+              "7W1MWpepI8:origin",
+              "A6NFrQSLnU:origin",
+              "0lC7y2WcW4:origin",
+              "cBpH3lzfPD:origin",
+              "-LnetpDbDe:origin",
+              "ZSk-rsblnS:origin",
+              "5ARQLmMR_n:origin",
+              "Q1DCO0vbVy:origin",
+              "yVRgUm8GYf:origin",
+              "kBPhOl3Ll0:origin",
+              "MA0uriGnhO:origin",
+              "msA4Bjewx8:origin",
+              "5N2Vj_Jwif:origin",
+              "GRM4i8aSVk:origin",
+              "I0qv3SlDVc:origin",
+              "gq7YhbXuf-:origin",
+              "CYSBbs6EgY:origin",
+              "RKnKGJtDFG:origin",
+              "Ff6oUxxrRO:origin",
+              "_hwibdDgPL:origin",
+              "nW1hHMtCxY:origin",
+              "LTYoUTQUBJ:origin",
+              "XtrIRpJztl:origin",
+              "2Re5NhWAot:origin",
+              "DrlEs22HFq:origin",
+              "AgtIgSnhnm:origin",
+              "5BeVGoWjdQ:origin",
+              "z3HR51YJ-4:origin",
+              "Io-HIkBimi:origin",
+              "JJUcw2OC5n:origin",
+              "IrGHu8vxIw:origin",
+              "_kG6ML0nTu:origin",
+              "xfSezFsmwU:origin",
+              "LSULY7rqzz:origin",
+              "ebJERjA6oR:origin",
+              "b4bJkRPB8m:origin",
+              "IJ2I1gn3ap:origin",
+              "S318TDcrNL:origin",
+              "NVqHHDBXw7:origin",
+              "2UTmh42bP8:origin",
+              "YZ6BsIr5vQ:origin",
+              "jN7OJISS7y:origin",
+              "h5OtyfIBWQ:origin",
+              "NE6FNmifa7:origin",
+              "a-t0ua_mFF:origin",
+              "l5tN8CtHRG:origin",
+              "kun_YZRPvO:origin",
+              "24d3md66YW:origin",
+              "2J0wo4uJcH:origin",
+              "o5xEPAtt9f:origin",
+              "n0uvA17IoR:origin",
+              "LCpY6_QIBf:origin"
+            ],
+            "unverifiedFields": []
+          },
+          "shot": "C52-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 3,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [],
+            "sourceUnchanged": true
+          },
+          "shot": "C52-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C52-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C52-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C52-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-5",
+      "code": "C5",
+      "states": [
+        {
+          "name": "original",
+          "passed": false,
+          "evidence": {
+            "nodes": 54,
+            "imageErrors": []
+          },
+          "shot": "C5-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [
+              "Bgy14pParS:origin",
+              "gxCZXMNlsq:origin",
+              "tmSTTzid78:origin",
+              "iPrsY-C-LB:origin",
+              "BDwlSOt2JR:origin",
+              "SitPNP-OeK:origin",
+              "chUMQnpe27:origin",
+              "TZGPVBI1Ev:origin",
+              "4WTIvTs5Ea:origin",
+              "_qAVbvg6Qr:origin",
+              "8pe8bZ7eul:origin",
+              "t8LdIx3R2l:origin",
+              "qkpdc2XBmZ:origin",
+              "KaTfNTY66u:origin",
+              "cSrjTpuCZt:origin",
+              "Ok3IlinN9M:origin",
+              "KVIF9N-IRQ:origin",
+              "-eoq08AXG9:origin",
+              "wlK1xFFvo4:origin",
+              "jM3N3XAfju:origin",
+              "vs0sqJYJUT:origin",
+              "h_Gd9YuoJd:origin",
+              "QogpavGL_I:origin",
+              "npOIy2AsN8:origin",
+              "iCB_OkhAks:origin",
+              "GHNlrT9Sn8:origin",
+              "yfuSKPBmKn:origin",
+              "PZXehNDnTB:origin",
+              "KGFr0Z3TYb:origin",
+              "siW6b9koP7:origin",
+              "bITmedQsYe:origin",
+              "kCTq_HIb2w:origin",
+              "hLpuBs6Wuv:origin",
+              "_40QAABuzU:origin",
+              "Or2O4KdMwt:origin",
+              "s97GLrNHXS:origin",
+              "lmzvg3HXim:origin",
+              "2xikVEefdE:origin",
+              "Rekt5kD0gk:origin",
+              "_nIAUTkmdN:origin",
+              "b8rA3y1s77:origin",
+              "mDLDHiBG0g:origin",
+              "5f7cLGohKa:origin",
+              "NNzc25blWZ:origin",
+              "t6UV_tKBQX:origin",
+              "Ms1SrCrGry:origin",
+              "CUa3u8tTQd:origin",
+              "ZIS42RQzMO:origin",
+              "fYsxgIig6e:origin",
+              "01Hmyqi9m9:origin",
+              "Tw8uJYs43V:origin",
+              "scO2EBKEFE:origin",
+              "J62ZcIclO6:origin"
+            ],
+            "unverifiedFields": [
+              "brideName",
+              "groomName"
+            ]
+          },
+          "shot": "C5-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C5-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C5-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": true,
+            "imageErrors": []
+          },
+          "shot": "C5-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": true,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C5-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": false
+    },
+    {
+      "templateId": "cl-thiep-cuoi-23",
+      "code": "C23",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 49,
+            "imageErrors": []
+          },
+          "shot": "C23-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": []
+          },
+          "shot": "C23-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 2,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [],
+            "sourceUnchanged": true
+          },
+          "shot": "C23-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C23-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C23-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": false,
+          "evidence": {
+            "error": "{\"exceptionId\":3,\"text\":\"Uncaught (in promise) Error: Chưa xác định được mẫu tương ứng trên máy chủ. Bản nháp chưa được đồng bộ.\",\"lineNumber\":476,\"columnNumber\":97,\"scriptId\":\"282\",\"stackTrace\":{\"callFrames\":[{\"functionName\":\"\",\"scriptId\":\"282\",\"url\":\"http://localhost:5185/src/features/cinelove-editor/cineLoveAutosave.ts\",\"lineNumber\":475,\"columnNumber\":96}]},\"exception\":{\"type\":\"object\",\"subtype\":\"error\",\"className\":\"Error\",\"description\":\"Error: Chưa xác định được mẫu tương ứng trên máy chủ. Bản nháp chưa được đồng bộ.\\n    at http://localhost:5185/src/features/cinelove-editor/cineLoveAutosave.ts:476:97\\n    at async queuedSave (http://localhost:5185/src/features/cinelove-editor/cineLoveAutosave.ts:332:10)\",\"objectId\":\"-788758587217186642.239.1\"}}"
+          }
+        }
+      ],
+      "unverifiedFields": [],
+      "runtimeErrors": [],
+      "error": "{\"exceptionId\":3,\"text\":\"Uncaught (in promise) Error: Chưa xác định được mẫu tương ứng trên máy chủ. Bản nháp chưa được đồng bộ.\",\"lineNumber\":476,\"columnNumber\":97,\"scriptId\":\"282\",\"stackTrace\":{\"callFrames\":[{\"functionName\":\"\",\"scriptId\":\"282\",\"url\":\"http://localhost:5185/src/features/cinelove-editor/cineLoveAutosave.ts\",\"lineNumber\":475,\"columnNumber\":96}]},\"exception\":{\"type\":\"object\",\"subtype\":\"error\",\"className\":\"Error\",\"description\":\"Error: Chưa xác định được mẫu tương ứng trên máy chủ. Bản nháp chưa được đồng bộ.\\n    at http://localhost:5185/src/features/cinelove-editor/cineLoveAutosave.ts:476:97\\n    at async queuedSave (http://localhost:5185/src/features/cinelove-editor/cineLoveAutosave.ts:332:10)\",\"objectId\":\"-788758587217186642.239.1\"}}",
+      "passed": false
+    },
+    {
+      "templateId": "cl-thiep-cuoi-49",
+      "code": "C49",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 68,
+            "imageErrors": []
+          },
+          "shot": "C49-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [
+              "a62O4v1vpl:origin",
+              "uT1CpRsqeE:origin",
+              "tv8-VwPPtZ:origin",
+              "pwN1nUPR8q:origin",
+              "FmOWGsnuzJ:origin",
+              "24x5hWNmFp:origin",
+              "OHB3HNlOeI:origin",
+              "-r3kUmls-F:origin",
+              "rJfiOKSxDU:origin",
+              "EO6zEd8YzY:origin",
+              "_veUJ1r8GB:origin",
+              "1iULinjDbf:origin",
+              "J0WW4Bq8Oz:origin",
+              "sUuFRr37El:origin",
+              "bTRvob6W9b:origin",
+              "AAoKE7g9s4:origin",
+              "wFZB2ncMKZ:origin",
+              "1HoYtZO7qL:origin",
+              "-Yph4qa47i:origin",
+              "PN09HP_Nar:origin",
+              "04bWUxK5ll:origin",
+              "rpEQaBzhRK:origin",
+              "VZ0IkikmWU:origin",
+              "T3sd1amoX8:origin",
+              "OXKk5VwRXj:origin",
+              "nJDuAcyT4u:origin",
+              "L5FuiVvm17:origin",
+              "M1AuCCe4YT:origin",
+              "dbb6AvjYct:origin",
+              "cCLSvCCxXH:origin",
+              "IXQb_lhHPV:origin",
+              "tlu6BIplpm:origin",
+              "5lxmuZul-X:origin",
+              "C2V0H4WMat:origin",
+              "UNrB79JbTV:origin",
+              "fiQKh-LlPh:origin",
+              "ux0XHkdbGJ:origin",
+              "Hf_hPz8SUn:origin",
+              "KhohSjv7HC:origin",
+              "eiEl0fgSgY:origin",
+              "JBtsEdjAP6:origin",
+              "yaS-oesS21:origin",
+              "czRvzRt0-H:origin",
+              "gHtcCRZJXO:origin",
+              "QJdvk0wNRm:origin",
+              "o9fR6my5mw:origin",
+              "X_rE-S_jU6:origin",
+              "Vs5rxsEiDQ:origin",
+              "VWd3zLursB:origin",
+              "AsbzPkqYhe:origin",
+              "km6DYkGno5:origin",
+              "-Sbooa9Jki:origin",
+              "uJgYDgJj98:origin",
+              "ksUWOdfiuu:origin",
+              "2qfaTYXNNY:origin",
+              "J8wgp7rx0J:origin",
+              "mQbH9e5L-t:origin",
+              "QQV9UvLizq:origin",
+              "YhtnQiviB6:origin",
+              "JgLd1CAJ6q:origin",
+              "7KheTb4JXT:origin",
+              "shwf7b8GYd:origin",
+              "WWCIT_gpLv:origin",
+              "iMCXcV3kBR:origin",
+              "vJKvGEWwrq:origin",
+              "qwkhLu3RMK:origin"
+            ],
+            "unverifiedFields": [
+              "groomName"
+            ]
+          },
+          "shot": "C49-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 1,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "groomName"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C49-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C49-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": true,
+            "imageErrors": []
+          },
+          "shot": "C49-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": true,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C49-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "groomName"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-8",
+      "code": "C8",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 110,
+            "imageErrors": []
+          },
+          "shot": "C8-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [
+              "ZIoXf2eJ80:origin",
+              "69SoiAAFLy:origin",
+              "R5jXNlPlF6:origin",
+              "DuWKJKSQTx:origin",
+              "Cqv1_QvV7D:origin",
+              "hIS2V4kzDE:origin",
+              "26BGmKKuqT:origin",
+              "OuQw7y200w:origin",
+              "Cwl6ImkV1r:origin",
+              "bUYToWbfy2:origin",
+              "DdFKA0-GOR:origin",
+              "hnr_ZuSICm:origin",
+              "U2CE5KHApf:origin",
+              "32VoslXKUz:origin",
+              "nAVY9r0OiB:origin",
+              "QZmdSpKyFp:origin",
+              "vb3s-8ylLV:origin",
+              "56iHqRCL86:origin",
+              "7oDTQ-m3Qg:origin",
+              "PwD69IrkQk:origin",
+              "Tp7uMNlN2O:origin",
+              "a0OElb4x_U:origin",
+              "6E4okawFiZ:origin",
+              "XjjpmMhHZD:origin",
+              "rhyj-_IsAt:origin",
+              "lL3X1Q2txe:origin",
+              "BseMKTiCFL:origin",
+              "RMb6LXG7mb:origin",
+              "6rLV_fxOrz:origin",
+              "N-7OPjcA2C:origin",
+              "MgC7g4yyu8:origin",
+              "yvCmUn-ANX:origin",
+              "QWDKQJT-dp:origin",
+              "-lvSeXo4h5:origin",
+              "oluVqYzABr:origin",
+              "FRppO_ofLD:origin",
+              "U_MTzKX8dp:origin",
+              "wyM2S2Hvss:origin",
+              "8hbXVrGN7D:origin",
+              "dHJ23x9FZU:origin",
+              "MUPw6f4ryI:origin",
+              "GOVaU7Jf6X:origin",
+              "-qEWcdTd0g:origin",
+              "w-oE-q_ntx:origin",
+              "ebu-gToVPj:origin",
+              "nRE4U91Bn5:origin",
+              "gK21QKUJ3C:origin",
+              "xmgs3lI0TK:origin",
+              "YGfvYMIPRW:origin",
+              "bPGJ9VhfXe:origin",
+              "sc3fFtdavS:origin",
+              "27weY72PpA:origin",
+              "E0-0Lx1bYQ:origin",
+              "D7Ev1lY1r1:origin",
+              "n7a4BrhDxD:origin",
+              "ZhRdG4CJ0_:origin",
+              "XN1RV88I8Q:origin",
+              "Q61wl0UtRR:origin",
+              "iKunzI4Q2c:origin",
+              "lBKzON1eH_:origin",
+              "aSi3wdl-wC:origin",
+              "I0aojlm1rj:origin",
+              "7xmC8S2kbn:origin",
+              "BGTbCsf-MR:origin",
+              "VLja0-5_GR:origin",
+              "TOvrDn2AZC:origin",
+              "C4NSf323JC:origin",
+              "zgHpfkmlhd:origin",
+              "14JU42Fs9t:origin",
+              "d6mPxZyvz7:origin",
+              "Ht2I8C8NE8:origin",
+              "OnefSon2P1:origin",
+              "V5bukbilq4:origin",
+              "PRquVsbwx7:origin",
+              "zRoEe8eVyy:origin",
+              "OBBZooLkhV:origin",
+              "3F2lTRRguD:origin",
+              "E3z9vbyDlL:origin",
+              "1sdaDIwWwG:origin",
+              "fM12om4JsW:origin",
+              "wPi7E0uqdl:origin",
+              "CLdIf6FiFK:origin",
+              "7jGKn-_p1O:origin",
+              "UerU241p3u:origin",
+              "HsbW9bYJ6Y:origin",
+              "v9FPEGMGiz:origin",
+              "iZNxufkGd7:origin",
+              "lbimBsoD8x:origin",
+              "JdY-4pCT-H:origin",
+              "BnVd7H-G6S:origin",
+              "T0susAG5vS:origin",
+              "Dfcaigpj4c:origin",
+              "lNrSnqJ_Rt:origin",
+              "qrmj6sZdYG:origin",
+              "PM1v7WVHnv:origin",
+              "kLr0_17TXZ:origin",
+              "rCizU0iF6Y:origin",
+              "sZq9pnqnKT:origin",
+              "N7qv_ARBBE:origin",
+              "0yyUXM48xq:origin",
+              "C_QZtu64yC:origin"
+            ],
+            "unverifiedFields": []
+          },
+          "shot": "C8-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 4,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [],
+            "sourceUnchanged": true
+          },
+          "shot": "C8-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C8-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": true,
+            "imageErrors": []
+          },
+          "shot": "C8-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": true,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C8-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-tone-xanh",
+      "code": "C-XANH",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 79,
+            "imageErrors": []
+          },
+          "shot": "C-XANH-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [
+              "6ldHo7uBxZ:origin",
+              "WAN6le5Qkk:origin",
+              "9CVusJ8BE4:origin",
+              "Xb7WjJTVlB:origin",
+              "CSgt3WFzXM:origin",
+              "Kvb__OY_XT:origin",
+              "zGFJ9hO5ek:origin",
+              "ixOWKJxMuL:origin",
+              "I45jrpVNWt:origin",
+              "q952VkE9j9:origin",
+              "0P0U2FyRYd:origin",
+              "J-x77VqWBK:origin",
+              "7fAk72pars:origin",
+              "1Dmj1WjePt:origin",
+              "4_v2mVg0i8:origin",
+              "A47Xl5wHVU:origin",
+              "foAKbQe618:origin",
+              "s2TROmGvTZ:origin",
+              "NR01CE_2GZ:origin",
+              "mFp8ajs_Oh:origin",
+              "qcS87-Do5L:origin",
+              "Nrku0gaM2Q:origin",
+              "1bCkSPh4z5:origin",
+              "yv5aDVXWAa:origin",
+              "wzetx3qwh6:origin",
+              "-tSwnL-0Rm:origin",
+              "-UDfwrB-yk:origin",
+              "TTcLfWWrTb:origin",
+              "duskiNMwDa:origin",
+              "zu1ed8mR4T:origin",
+              "govV9mFVVs:origin",
+              "Yviha2HH5W:origin",
+              "9h5fUnHPIP:origin",
+              "CWzjBrG38L:origin",
+              "33urdgrFJj:origin",
+              "wflvQ8dqxP:origin",
+              "wFY0A2v21t:origin",
+              "B3kz5fV7F9:origin",
+              "YCmZYSdyqu:origin",
+              "9nTSNPxecH:origin",
+              "DQztrWYRQC:origin",
+              "9gA5iMWdN_:origin",
+              "8LayVZvcYZ:origin",
+              "AiQt9lrqvb:origin",
+              "YtyNGcCf2k:origin",
+              "mojIiSRSFf:origin",
+              "zuYmo2HyD4:origin",
+              "RZMGRq-I73:origin",
+              "mkcENq376Y:origin",
+              "TbIFlHCL_N:origin",
+              "hrEwMr28xa:origin",
+              "0yWjnLISpJ:origin",
+              "6ZA6fxL0vz:origin",
+              "arqsHHbFYE:origin",
+              "jxQm1dyBT6:origin",
+              "AyP4shLCmr:origin",
+              "QwXdUXe1Uz:origin",
+              "POGbvReE8e:origin",
+              "MZ-hJWYjqu:origin",
+              "B9ppBDCABX:origin",
+              "KCU6Nrj5tn:origin",
+              "fHI8Q1jn3d:origin",
+              "dvATzLhHr-:origin",
+              "hRu9vVkrn3:origin",
+              "NJAx5fumzT:origin",
+              "kod_9nTH9T:origin",
+              "Cl9WBoubRC:origin",
+              "lKVi-gHZ63:origin",
+              "flyTXf-5Er:origin",
+              "Co7ltoGVq5:origin",
+              "-_-nr53D2m:origin",
+              "uNxzTRt8kJ:origin",
+              "n4RlBtowlS:origin",
+              "xbpBIsExih:origin",
+              "PMEMlW1b-s:origin",
+              "frDcDHJAhY:origin",
+              "34a3nebGxN:origin",
+              "w57nOo6QiG:origin",
+              "1faKZVAG5n:origin"
+            ],
+            "unverifiedFields": [
+              "weddingDate"
+            ]
+          },
+          "shot": "C-XANH-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 2,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C-XANH-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C-XANH-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C-XANH-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C-XANH-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    }
+  ],
+  "catalogCount": 157,
+  "finishedAt": "2026-12-05T17:19:42.841Z",
+  "totalStates": 144,
+  "passedStates": 140
+}

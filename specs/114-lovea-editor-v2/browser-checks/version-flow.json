@@ -1,0 +1,66 @@
+{
+  "checks": [
+    {
+      "name": "New draft is account scoped and QR disabled",
+      "passed": true
+    },
+    {
+      "name": "Source preserved before editing",
+      "passed": true
+    },
+    {
+      "name": "Actual API draft carries latest content and CAS revision",
+      "passed": true,
+      "evidence": {
+        "revision": 1
+      }
+    },
+    {
+      "name": "Publication requires a deliberate review",
+      "passed": true
+    },
+    {
+      "name": "Published endpoint shows acknowledged version",
+      "passed": true
+    },
+    {
+      "name": "After publication saves send NEW private data",
+      "passed": true
+    },
+    {
+      "name": "Public snapshot stays frozen after draft edits",
+      "passed": true
+    },
+    {
+      "name": "Public render ignores browser private draft",
+      "passed": true
+    },
+    {
+      "name": "Cross-device restore loads latest server draft",
+      "passed": true
+    },
+    {
+      "name": "Cross-device restore keeps public snapshot distinct",
+      "passed": true
+    },
+    {
+      "name": "Conflict stays visible and local edit survives",
+      "passed": true
+    },
+    {
+      "name": "Conflict never overwrites server",
+      "passed": true
+    },
+    {
+      "name": "Another session cannot see account draft",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime exception",
+      "passed": true,
+      "evidence": []
+    }
+  ],
+  "passed": 14,
+  "total": 14
+}

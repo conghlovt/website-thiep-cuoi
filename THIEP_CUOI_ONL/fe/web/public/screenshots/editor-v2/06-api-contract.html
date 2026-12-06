@@ -1,0 +1,33 @@
+<!doctype html><html lang="vi"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>06-api-contract</title><style>body{margin:0;background:#fff8ef;color:#302826;font:16px/1.7 system-ui,sans-serif}main{max-width:1120px;margin:auto;padding:40px 24px 80px}h1,h2,h3{color:#790c24;line-height:1.25}h1{font-size:32px}h2{margin-top:40px}a{color:#790c24;text-underline-offset:4px}a:focus-visible{outline:2px solid #790c24;outline-offset:4px}p{max-width:80ch}code{font-size:.9em;background:#f0e5db;padding:2px 4px}.table-scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px;margin:20px 0}td,th{border:1px solid #d7c9c5;text-align:left;padding:9px;vertical-align:top}th{background:#f0e5db}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px}.gallery img{width:100%;height:auto;display:block}figure{margin:0}figcaption{font-size:13px}.overview{width:100%;height:auto}nav{display:flex;flex-wrap:wrap;gap:18px;padding-bottom:20px;border-bottom:1px solid #d7c9c5}pre{white-space:pre-wrap;overflow-wrap:anywhere}@media(max-width:600px){main{padding:24px 14px}h1{font-size:27px}}</style><main><nav><a href="../editor-v2-report.html">Báo cáo tổng hợp</a><a href="reports.zip">Tải17 tài liệu</a></nav><h1>API đã thay đổi</h1>
+<div class="table-scroll"><table><thead>
+<tr><th>API</th><th>Hợp đồng</th></tr>
+</thead><tbody>
+<tr><td>POST <code>/api/v1/invitations/drafts</code></td><td>JWT owner; tạo nháp với editorData, không tạo public</td></tr>
+<tr><td>PUT <code>/api/v1/invitations/{id}</code></td><td>Owner và expectedRevision; không upsert ID lạ, không xuất bản</td></tr>
+<tr><td>GET <code>/api/v1/invitations/{id}</code></td><td>Chỉ owner; nháp mới nhất và snapshot riêng</td></tr>
+<tr><td>POST <code>/{id}/publish</code></td><td>expectedRevision + confirmWarnings; kiểm tra, chụp snapshot nguyên tử</td></tr>
+<tr><td>POST <code>/{id}/unpublish</code></td><td>Owner/CAS; ẩn công khai, giữ dữ liệu</td></tr>
+<tr><td>GET <code>/public/{slug}</code></td><td>Chỉ snapshot công khai; không dùng localStorage hoặc draft fallback</td></tr>
+<tr><td>GET/POST/DELETE <code>/{id}/guests</code></td><td>Đã bổ sung kiểm tra owner trong service</td></tr>
+<tr><td>GET <code>/{id}/rsvp/public</code></td><td>Chỉ thiệp đang công khai; không trả logistics riêng</td></tr>
+<tr><td>POST <code>/api/v1/media/upload</code></td><td>JWT, multipart file/thumbnail; kiểm tra nội dung thật, owner và giới hạn</td></tr>
+<tr><td>GET <code>/api/v1/media</code></td><td>Thư viện owner, tìm kiếm/sắp xếp/phân trang; kind image/audio</td></tr>
+<tr><td>POST <code>/api/v1/media/resolve</code></td><td>Chỉ ảnh/tệp của owner; capability đọc ngắn hạn</td></tr>
+<tr><td>GET <code>/api/v1/media/{id}/content</code></td><td>Owner, capability hợp lệ hoặc reference trong snapshot đang công khai</td></tr>
+<tr><td>GET <code>/api/v1/media/{id}/original</code></td><td>Chỉ owner; không có URL public</td></tr>
+<tr><td>DELETE <code>/api/v1/media/{id}</code></td><td>Chặn khi còn reference; giữ tệp phục hồi khi ẩn khỏi thư viện</td></tr>
+</tbody></table></div>
+<p>401: thiếu/hết phiên;403: không đủ quyền/gói/tệp;404: không thuộc owner hoặc chưa public;409: revision cũ. JSON sai trả400. Route lịch sử tạo thiệp không phải Canvas vẫn giữ adapter cũ.</p>
+<div class="table-scroll"><table><thead>
+<tr><th>API bổ sung</th><th>Hợp đồng</th></tr>
+</thead><tbody>
+<tr><td>GET <code>/{id}/revisions</code>, <code>/{id}/revisions/{revisionId}</code></td><td>Chỉ owner; metadata hoặc snapshot đầy đủ của đúng thiệp</td></tr>
+<tr><td>POST <code>/{id}/revisions/{revisionId}/restore</code></td><td>expectedRevision; tạo revision nháp mới, giữ snapshot/slug công khai</td></tr>
+<tr><td>GET <code>/public/{slug}/guest/{token}</code></td><td>Thiệp đang public và token thuộc đúng thiệp; chỉ greeting/name/salutation</td></tr>
+<tr><td>POST <code>/{id}/rsvp</code></td><td>Cho phép khách không đăng nhập; không cho giả guestId, kiểm tra token/event/chính sách snapshot</td></tr>
+<tr><td>GET <code>/{id}/rsvp</code></td><td>Chỉ owner; phản hồi riêng, không dùng public listing để quản lý</td></tr>
+<tr><td>PATCH/DELETE <code>/{id}/rsvp/{responseId}/wish</code></td><td>Owner duyệt/ẩn/xóa nội dung lời chúc; giữ attendance</td></tr>
+</tbody></table></div>
+<p>Đọc phản hồi/dữ liệu riêng dùng <code>no-store</code>. Public wishes chỉ trả4 trường id/respondentName/wishMessage/createdAt của nội dung đã duyệt. Frontend hủy request khi đổi tài khoản/đóng preview; public API và source document có deadline20 giây cùng nút thử lại. Preview không gửi RSVP/lời chúc thật.</p>
+<p>Tra mẫu khi lưu ưu tiên exact source slug/identity. Endpoint phân trang thêm id làm tiêu chí phụ khi cùng featured/usageCount, tránh lặp/thiếu các mẫu đồng hạng. Kiểm tra runtime sau sửa: main157/157 ID duy nhất; QA158/158 (có thêm1 fixture QA).</p>
+<p>WeddingEvent bổ sung endTime/eventType/description/displayOrder/isVisible trong document JSON, không thêm cột. Publish kiểm tra thứ tự, kiểu hiển thị, mô tả tối đa2000 ký tự, thời gian qua đêm và DST. RSVP chỉ nhận sự kiện còn hiện trong snapshot đã xuất bản; thay đổi draft chưa tác động chính sách khách.</p></main></html>

@@ -1,0 +1,50 @@
+<!doctype html><html lang="vi"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>12-test-results</title><style>body{margin:0;background:#fff8ef;color:#302826;font:16px/1.7 system-ui,sans-serif}main{max-width:1120px;margin:auto;padding:40px 24px 80px}h1,h2,h3{color:#790c24;line-height:1.25}h1{font-size:32px}h2{margin-top:40px}a{color:#790c24;text-underline-offset:4px}a:focus-visible{outline:2px solid #790c24;outline-offset:4px}p{max-width:80ch}code{font-size:.9em;background:#f0e5db;padding:2px 4px}.table-scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px;margin:20px 0}td,th{border:1px solid #d7c9c5;text-align:left;padding:9px;vertical-align:top}th{background:#f0e5db}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px}.gallery img{width:100%;height:auto;display:block}figure{margin:0}figcaption{font-size:13px}.overview{width:100%;height:auto}nav{display:flex;flex-wrap:wrap;gap:18px;padding-bottom:20px;border-bottom:1px solid #d7c9c5}pre{white-space:pre-wrap;overflow-wrap:anywhere}@media(max-width:600px){main{padding:24px 14px}h1{font-size:27px}}</style><main><nav><a href="../editor-v2-report.html">Báo cáo tổng hợp</a><a href="reports.zip">Tải17 tài liệu</a></nav><h1>Kết quả kiểm thử Editor V2 —06/12/2026</h1>
+<p>Mã nguồn và API/database đang chạy <strong>cục bộ</strong>, chưa commit/push/deploy V2. Bảo toàn source mẫu và các thay đổi112/113 có sẵn. Kết quả là các phép kiểm tra đã thực thi, không phải cam kết mọi pixel/mọi thiết bị đều đạt.</p>
+<div class="table-scroll"><table><thead>
+<tr><th>Nhóm</th><th>Kết quả</th><th>Bằng chứng</th></tr>
+</thead><tbody>
+<tr><td>Backend/package, gồm PostgreSQL integration thật</td><td>109/109;0 failure/error/skipped;19 suites</td><td>backend-final-all.log; backend-test-results.json</td></tr>
+<tr><td>Web build cuối</td><td>Đạt</td><td>frontend-editor-v2-final.log</td></tr>
+<tr><td>Admin build</td><td>Đạt,8,82 giây</td><td>admin-final-build.log</td></tr>
+<tr><td>Web lint</td><td>0 lỗi;1 warning có sẵn tại ChineseLuxuryInvitation.tsx:309</td><td>frontend-editor-v2-lint.log</td></tr>
+<tr><td>git diff --check</td><td>Đạt</td><td>diff-check-final.log</td></tr>
+<tr><td>Workspace integrity</td><td>5 lỗi nền giống specs111, không phát sinh nhóm lỗi mới</td><td>workspace-integrity-final.log</td></tr>
+<tr><td>Catalog6 trạng thái</td><td>157 mẫu;942/942 phép kiểm tra cấu trúc/data/render</td><td>browser-checks/catalog-six-states-photographs.json</td></tr>
+<tr><td>Preview kiểm tra lại sau sửa ảnh bìa</td><td>157/157, giải mã ảnh và đổi guest thật</td><td>browser-checks/catalog-preview-recheck.json</td></tr>
+<tr><td>Manifest</td><td>157/157;9762 node;2035 unresolved/candidate</td><td>browser-checks/template-manifests.json</td></tr>
+<tr><td>Bảo toàn database public</td><td>8/8 đối chiếu khớp;4users/157templates/84invitations/0guests/1response</td><td>database-v16-preservation.json</td></tr>
+</tbody></table></div>
+<div class="table-scroll"><table><thead>
+<tr><th>Document/lịch/âm lịch/DST/history</th><th>54/54</th><th>browser-checks/document-invariants.json</th></tr>
+</thead><tbody>
+<tr><td>Draft/public/API/database</td><td>14/14</td><td>browser-checks/version-flow.json</td></tr>
+<tr><td>Canvas/binding/history</td><td>23/23</td><td>browser-checks/bindings-history.json</td></tr>
+<tr><td>Cloud restore</td><td>19/19</td><td>browser-checks/cloud-history-flow.json</td></tr>
+<tr><td>Hai tab thật</td><td>8/8</td><td>browser-checks/multitab-race-flow.json</td></tr>
+<tr><td>Offline/reconnect/401/quota</td><td>16/16</td><td>browser-checks/offline-queue-flow.json</td></tr>
+<tr><td>Guided/advanced</td><td>25/25</td><td>browser-checks/guided-flow.json</td></tr>
+<tr><td>Media owner/private/public</td><td>15/15</td><td>browser-checks/media-flow.json</td></tr>
+<tr><td>Drag/drop/QR/race</td><td>18/18</td><td>browser-checks/drop-qr-flow.json</td></tr>
+<tr><td>Native components</td><td>31/31</td><td>browser-checks/native-components-flow.json</td></tr>
+<tr><td>Native components — Edge</td><td>31/31</td><td>browser-checks/native-components-flow-edge.json</td></tr>
+<tr><td>Split dates</td><td>66/66</td><td>browser-checks/split-date-flow.json</td></tr>
+<tr><td>Motion/overflow/responsive/source forms</td><td>21/21</td><td>browser-checks/motion-forms-flow.json</td></tr>
+<tr><td>Guest personalization</td><td>15/15</td><td>browser-checks/guest-public-flow.json</td></tr>
+<tr><td>RSVP/wishes/moderation</td><td>21/21</td><td>browser-checks/engagement-flow.json</td></tr>
+<tr><td>Legacy/DTO/timeout</td><td>8/8</td><td>browser-checks/public-compatibility-flow.json</td></tr>
+<tr><td>Manual semantic binding</td><td>7/7</td><td>browser-checks/compatibility-bindings-flow.json</td></tr>
+<tr><td>Opening/autoscroll</td><td>17/17</td><td>browser-checks/opening-scroll-flow.json</td></tr>
+<tr><td>Audio/Base64 migration</td><td>10/10</td><td>browser-checks/audio-migration-flow.json</td></tr>
+<tr><td>Event details/reorder/hide/mobile</td><td>17/17</td><td>browser-checks/event-details-flow.json</td></tr>
+<tr><td>Public event policy/API</td><td>13/13</td><td>browser-checks/event-public-policy.json</td></tr>
+<tr><td>Ảnh bìa private trong Preview</td><td>12/12</td><td>browser-checks/cover-photo-preview.json</td></tr>
+<tr><td>Bìa published/Enter/Space/pointer</td><td>10/10</td><td>browser-checks/published-cover-photo.json</td></tr>
+<tr><td>Tên Việt dài/font thật</td><td>3/3</td><td>browser-checks/long-name-layout.json</td></tr>
+<tr><td>Link bàn giao và public routes</td><td>13/13</td><td>browser-checks/handoff-smoke.json</td></tr>
+</tbody></table></div>
+<p>Các lượt chạy Chrome/Edge riêng và kiểm tra lại không cộng thành tổng tính năng.17 event UI checks đã qua cả Chrome và Edge; responsive320/375/390/430/768/1024/1440/1920,390×520 đã render và thao tác. Tablet/mobile là emulation; chưa kiểm tra Safari/iOS/Android vật lý hoặc Firefox.</p>
+<p>Ảnh thay thế dùng một ảnh cưới nguồn thật1024×1536, upload owner qua API với thumbnail do trình duyệt tạo. Mỗi mẫu được mở nguồn/editor/thay tên và ngày/thay ảnh/Preview/publish thật vào schema QA riêng. Tất cả ảnh nguồn/Preview/public không ghi nhận imageErrors trong các phép đo. Source.nodes giữ nguyên, không đổi metadata motion/mask/clip. Ảnh sáu trạng thái chụp tại các vị trí cuộn khác nhau để thấy vùng đang sửa, không phải pixel diff cùng tọa độ.</p>
+<p>Rà ảnh phát hiện lỗi guest update reset ảnh bìa; đã sửa và kiểm tra lại157 Preview. Tám bìa không có photoNodes là thiết kế trang trí/ảnh tĩnh độc lập: kiểm tra giữ nguyên bìa khi đổi guest, không gán ảnh album lên họa tiết. Các báo cáo lỗi lần đầu và ảnh trước sửa vẫn được giữ riêng để đối chiếu.</p>
+<p>118 mẫu có đủ semantic cặp tên;39 mẫu cần manual binding. Thêm5 mẫu chỉ thiếu semantic ngày (C-XANH,C25,C102,C63,C128); tổng44 mẫu thiếu ít nhất một core field tự động. Đây là giới hạn compatibility được chỉ rõ trên UI/report; không gọi942 pass là mọi dòng chữ tự động đồng bộ. 26TC được ánh xạ trong11-test-cases.md; chi tiết từng mẫu trong13.</p>
+<p>Hiệu năng dùng6 lượt trước/sau có trace thật, xem15-performance-report.md. Còn16 long tasks trong kịch bản headless dev; không tuyên bố FPS/INP production hay không có mọi memory leak.</p>
+<p>Graphify cập nhật3120 nodes/8420 edges/146 communities, xuất graph.html; log graphify-final-handoff.log và graphify-final-handoff-export.log. Tài liệu và screenshot chỉ chứa fixture QA/public source; không đưa DB dump, JWT, OAuth secrets hoặc dữ liệu khách thật vào bundle.</p></main></html>

@@ -5,6 +5,7 @@ import org.springframework.transaction.annotation.Transactional;
 import vn.thiepcuoi.common.exception.ResourceNotFoundException;
 import vn.thiepcuoi.guest.dto.CreateGuestRequest;
 import vn.thiepcuoi.guest.dto.GuestResponse;
+import vn.thiepcuoi.guest.dto.PublicGuestResponse;
 import vn.thiepcuoi.guest.entity.GuestEntity;
 import vn.thiepcuoi.guest.repository.GuestRepository;
 import vn.thiepcuoi.invitation.repository.WeddingInvitationRepository;
@@ -25,10 +26,8 @@ public class GuestService {
     }
 
     @Transactional(readOnly = true)
-    public List<GuestResponse> getGuests(UUID invitationId) {
-        if (!invitationRepository.existsById(invitationId)) {
-            throw new ResourceNotFoundException("Thiệp cưới không tồn tại");
-        }
+    public List<GuestResponse> getGuests(UUID owner, UUID invitationId) {
+        requireOwnedInvitation(owner, invitationId);
         return guestRepository.findByInvitationIdOrderByCreatedAtAsc(invitationId)
                 .stream()
                 .map(GuestResponse::fromEntity)
@@ -36,10 +35,8 @@ public class GuestService {
     }
 
     @Transactional
-    public GuestResponse createGuest(UUID invitationId, CreateGuestRequest req) {
-        if (!invitationRepository.existsById(invitationId)) {
-            throw new ResourceNotFoundException("Thiệp cưới không tồn tại");
-        }
+    public GuestResponse createGuest(UUID owner, UUID invitationId, CreateGuestRequest req) {
+        requireOwnedInvitation(owner, invitationId);
         GuestEntity guest = new GuestEntity();
         guest.setInvitationId(invitationId);
         guest.setGuestName(req.guestName().trim());
@@ -51,8 +48,31 @@ public class GuestService {
     }
 
     @Transactional
-    public void deleteGuest(UUID invitationId, UUID guestId) {
+    public void deleteGuest(UUID owner, UUID invitationId, UUID guestId) {
+        requireOwnedInvitation(owner, invitationId);
         guestRepository.deleteByInvitationIdAndId(invitationId, guestId);
+    }
+
+    private void requireOwnedInvitation(UUID owner, UUID invitationId) {
+        if (owner == null) throw new org.springframework.security.authentication.InsufficientAuthenticationException("Vui lòng đăng nhập.");
+        invitationRepository.findByIdAndUserId(invitationId,owner)
+                .orElseThrow(() -> new ResourceNotFoundException("Không tìm thấy thiệp cưới."));
+    }
+
+    @Transactional(readOnly = true)
+    public PublicGuestResponse resolvePublicGuest(String slug, String token) {
+        GuestEntity guest = requirePublicGuest(slug, token);
+        return new PublicGuestResponse(guest.getGuestName(), guest.getSalutation(),
+            (guest.getSalutation() + " " + guest.getGuestName()).trim());
+    }
+
+    @Transactional(readOnly = true)
+    public GuestEntity requirePublicGuest(String slug, String token) {
+        if (token == null || !token.matches("[A-Za-z0-9_-]{16,80}")) throw new ResourceNotFoundException("Link khách mời không còn hợp lệ.");
+        var invitation = invitationRepository.findBySlug(slug)
+            .filter(value -> value.isPublished()).orElseThrow(() -> new ResourceNotFoundException("Không tìm thấy thiệp cưới."));
+        return guestRepository.findByInviteToken(token).filter(guest -> guest.getInvitationId().equals(invitation.getId()))
+            .orElseThrow(() -> new ResourceNotFoundException("Link khách mời không còn hợp lệ."));
     }
 }
 

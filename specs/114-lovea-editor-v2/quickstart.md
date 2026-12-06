@@ -1,0 +1,3 @@
+# Validation and local execution
+From THIEP_CUOI_ONL: npm run dev:web, npm run dev:be, npm run db:up (existing volume retained). FE5183, BE8093, PG15433. Backend tests: npm run test:be; FE build/lint in fe/web. Feature test commands and exact QA account/temporary schema handling are recorded with their results, never with tokens or secrets.
+Verify two distinct owners, draft save on deviceA and reopenB, publish, save a newer draft and read public from a clean unauthenticated session. Stale saves must409; unauthorized routes401/404 and must not create rows. Restore/switch/history retain template identity. Run browser tests at required viewports, then six-state reports for every active catalog code.

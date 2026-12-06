@@ -11,5 +11,6 @@ import java.util.UUID;
 public interface GuestResponseRepository extends JpaRepository<GuestResponseEntity, UUID> {
     List<GuestResponseEntity> findAllByInvitationIdOrderByCreatedAtDesc(UUID invitationId);
     long countByInvitationId(UUID invitationId);
+    java.util.Optional<GuestResponseEntity> findByIdAndInvitationId(UUID id, UUID invitationId);
 }
 

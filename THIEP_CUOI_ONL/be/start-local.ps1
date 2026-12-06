@@ -10,6 +10,7 @@ $ErrorActionPreference = 'Stop'
 $backendDirectory = $PSScriptRoot
 $workspaceDirectory = [IO.Path]::GetFullPath((Join-Path $backendDirectory '..\..'))
 $googleClient = $null
+$jwtSecretPath = Join-Path $backendDirectory '.jwt-local-secret'
 
 if (-not $GoogleCredentialsFile) {
     $googleCredentialCandidates = @(Get-ChildItem -LiteralPath $workspaceDirectory -Filter 'client_secret*.json' -File)
@@ -52,6 +53,7 @@ if ($ValidateOnly) {
 }
 
 $originalGoogleClientId = [Environment]::GetEnvironmentVariable('GOOGLE_CLIENT_ID', 'Process')
+$originalJwtSecret = [Environment]::GetEnvironmentVariable('JWT_SECRET', 'Process')
 $originalGoogleClientSecret = [Environment]::GetEnvironmentVariable('GOOGLE_CLIENT_SECRET', 'Process')
 $googleTransportLogNames = @(
     'LOGGING_LEVEL_ORG_SPRINGFRAMEWORK_WEB_CLIENT',
@@ -67,6 +69,25 @@ foreach ($googleTransportLogName in $googleTransportLogNames) {
 }
 $backendExitCode = 1
 try {
+    if ([string]::IsNullOrWhiteSpace($originalJwtSecret)) {
+        if (-not (Test-Path -LiteralPath $jwtSecretPath)) {
+            $randomBytes = New-Object byte[] 64
+            $random = [Security.Cryptography.RandomNumberGenerator]::Create()
+            try { $random.GetBytes($randomBytes) } finally { $random.Dispose() }
+            [IO.File]::WriteAllText($jwtSecretPath, [Convert]::ToBase64String($randomBytes), [Text.UTF8Encoding]::new($false))
+            if ($env:OS -eq 'Windows_NT') {
+                $access = Get-Acl -LiteralPath $jwtSecretPath
+                $access.SetAccessRuleProtection($true, $false)
+                $identity = [Security.Principal.WindowsIdentity]::GetCurrent().User
+                $access.AddAccessRule([Security.AccessControl.FileSystemAccessRule]::new($identity, 'FullControl', 'Allow'))
+                $access.AddAccessRule([Security.AccessControl.FileSystemAccessRule]::new([Security.Principal.SecurityIdentifier]::new('S-1-5-18'), 'FullControl', 'Allow'))
+                Set-Acl -LiteralPath $jwtSecretPath -AclObject $access
+            }
+        }
+        $localJwtSecret = [IO.File]::ReadAllText($jwtSecretPath).Trim()
+        if ($localJwtSecret.Length -lt 44) { throw 'The local JWT key is invalid. Restore its private backup or provide JWT_SECRET.' }
+        [Environment]::SetEnvironmentVariable('JWT_SECRET', $localJwtSecret, 'Process')
+    }
     # OAuth token requests can carry confidential form fields. Keep transport
     # logging below DEBUG without changing the rest of the application's logs.
     foreach ($googleTransportLogName in $googleTransportLogNames) {
@@ -91,6 +112,7 @@ try {
         Pop-Location
     }
 } finally {
+    [Environment]::SetEnvironmentVariable('JWT_SECRET', $originalJwtSecret, 'Process')
     [Environment]::SetEnvironmentVariable('GOOGLE_CLIENT_ID', $originalGoogleClientId, 'Process')
     [Environment]::SetEnvironmentVariable('GOOGLE_CLIENT_SECRET', $originalGoogleClientSecret, 'Process')
     foreach ($googleTransportLogName in $googleTransportLogNames) {

@@ -20,14 +20,14 @@ public record SubmitRsvpRequest(
         String respondentName,
 
         @NotBlank(message = "Vui lòng chọn trạng thái tham dự")
-        @Pattern(regexp = "^(ATTENDING|DECLINED)$", message = "Trạng thái tham dự không hợp lệ")
+        @Pattern(regexp = "^(ATTENDING|DECLINED|NONE)$", message = "Trạng thái tham dự không hợp lệ")
         String attendanceStatus,
 
-        @Min(value = 1, message = "Số người tham dự tối thiểu là 1")
+        @Min(value = 0, message = "Số người tham dự không được âm")
         @Max(value = 10, message = "Số người đi cùng tối đa là 10")
         int attendeeCount,
 
-        boolean needsShuttle,
+        Boolean needsShuttle,
 
         @Size(max = 255, message = "Ghi chú ăn chay / dị ứng tối đa 255 ký tự")
         String dietaryNote,
@@ -36,7 +36,11 @@ public record SubmitRsvpRequest(
         String wishMessage,
 
         @Size(max = 200, message = "Tên bài hát yêu cầu tối đa 200 ký tự")
-        String songRequest
+        String songRequest,
+        @Size(max = 80) String guestToken,
+        @Size(max = 80) String eventId,
+        Boolean wishOnly
 ) {
+    public SubmitRsvpRequest { wishOnly = Boolean.TRUE.equals(wishOnly); needsShuttle = Boolean.TRUE.equals(needsShuttle); }
 }
 

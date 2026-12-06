@@ -39,3 +39,7 @@ spec-kit/
 
 # Local Google OAuth downloads; never commit client credentials.
 client_secret*.json
+# Private editor media includes customer originals and must never enter Git.
+**/uploads-private/
+THIEP_CUOI_ONL/be/.jwt-local-secret
+THIEP_CUOI_ONL/fe/web/.tmp-editor-v2-vite.mts

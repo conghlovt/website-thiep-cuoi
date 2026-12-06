@@ -1,3 +1,5 @@
+import type { EditorNodeMotion } from './nodeMotionRuntime';
+
 export type CineLoveNodeType =
   | 'text'
   | 'photo'
@@ -7,13 +9,16 @@ export type CineLoveNodeType =
   | 'envelope'
   | 'rsvp'
   | 'countdown'
+  | 'video'
   | 'other';
 
 export type CineLoveFieldBinding =
+  | 'brideShortName' | 'groomShortName' | 'brideFatherName' | 'brideMotherName' | 'groomFatherName' | 'groomMotherName' | 'invitationText' | 'loveStory'
   | 'groomName'
   | 'brideName'
   | 'weddingDate'
   | 'dayOfWeek'
+  | 'lunarDate'
   | 'ceremonyTime'
   | 'receptionTime'
   | 'venueName'
@@ -36,12 +41,24 @@ export interface CineLoveEventItem {
   title: string;
   date: string; // YYYY-MM-DD
   time: string; // HH:mm
+  endTime?: string; // HH:mm; earlier than start means the following local day
+  eventType?: string;
+  description?: string;
+  displayOrder?: number;
+  isVisible?: boolean;
   venue: string;
   address?: string;
   mapUrl?: string;
+  syncWithMainDate?: boolean;
+  timezone?: string;
 }
 
 export interface CineLoveSharedData {
+  brideShortName?: string; groomShortName?: string;
+  brideFatherName?: string; brideMotherName?: string; groomFatherName?: string; groomMotherName?: string;
+  invitationText?: string; loveStory?: string;
+  /** Fields explicitly edited by the user; source extraction never marks them. */
+  personalizedFields?: CineLoveFieldBinding[];
   groomName: string;
   brideName: string;
   weddingDate: string; // YYYY-MM-DD (Nguồn dữ liệu duy nhất cho ngày cưới, thứ, lịch tháng, đếm ngược, nhắc lịch)
@@ -53,7 +70,8 @@ export interface CineLoveSharedData {
   syncDateEverywhere: boolean;
   syncCountdown: boolean;
   syncAddToCalendar: boolean;
-  activeEventId: 'ceremony' | 'reception';
+  activeEventId: string;
+  timezone?: string;
   events: CineLoveEventItem[];
 }
 
@@ -78,6 +96,9 @@ export interface CineLoveNodeMeta {
   height: number;
   /** Trường dữ liệu gốc mà phần tử này tự động liên kết (Binding Engine) */
   fieldBinding?: CineLoveFieldBinding;
+  suggestedFieldBinding?: CineLoveFieldBinding;
+  bindingOrigin?: 'reviewed' | 'structure' | 'candidate';
+  datePart?: 'day' | 'month' | 'year';
   /** Thứ tự slot ảnh (1 = Ảnh bìa, 2 = Ảnh 02, ...) cho thanh Image Slot Strip */
   photoSlotIndex?: number;
   /** Tên khu vực hiển thị trong thiệp (Bìa mở đầu / Thân thiệp / Album giữa / Cuối thiệp) */
@@ -101,11 +122,21 @@ export interface CineLoveNodeMeta {
   // Thuộc tính mặc định của Bản đồ / Địa chỉ (Map Component)
   defaultMapUrl?: string;
   defaultMapQuery?: string;
+  defaultCountdownDate?: string;
+  defaultCountdownTime?: string;
+  defaultVideoUrl?: string;
 }
 
 export interface CineLoveNodeOverride {
+  motion?: EditorNodeMotion;
+  bindingError?: 'invalid-date' | 'invalid-time';
+  countdownTargetIso?: string;
+  videoUrl?: string;
   nodeId: string;
   type: CineLoveNodeType;
+  /** undefined follows the manifest, null explicitly detaches this node. */
+  binding?: CineLoveFieldBinding | null;
+  eventId?: string;
   text?: string;
   color?: string;
   fontSize?: string;
@@ -141,6 +172,7 @@ export interface CineLoveBankAccount {
   accountNumber: string;
   accountHolder: string;
   qrImageUrl?: string;
+  transferNote?: string;
 }
 
 export type CineLovePageStatus = 'draft' | 'published' | 'expired';
@@ -162,7 +194,15 @@ export interface CineLovePageSettings {
   reduceMotionOnLowEnd?: boolean;
   /** Hiển thị nút Thêm vào lịch (Google Calendar / Apple Calendar .ics) trên thiệp */
   showAddToCalendarButton?: boolean;
+  countdownEnabled?: boolean;
+  rsvpEnabled?: boolean;
+  rsvpDeadline?: string;
+  wishesEnabled?: boolean;
+  wishesTitle?: string;
+  wishModeration?: boolean;
   qrBankAccounts: CineLoveBankAccount[];
+  giftEnabled?: boolean;
+  giftConfirmed?: boolean;
   guestGreetingPlaceholder: string;
   venueAddress?: string;
   mapUrl?: string;
@@ -171,8 +211,16 @@ export interface CineLovePageSettings {
 }
 
 export interface CineLovePageRecord {
+  /** Local writer identity only; never part of the published document. */
+  localWriterId?: string;
+  sourceDefaultsPending?: boolean;
+  schemaVersion?: 1 | 2;
+  manifestVersion?: string;
   pageId: string;
   backendId?: string;
+  ownerId?: string;
+  serverRevision?: number;
+  serverPublishedRevision?: number | null;
   sourceTemplateId: string;
   templateCode: string;
   templateName: string;
@@ -196,10 +244,17 @@ export interface CineLovePageRecord {
 }
 
 export interface CineLoveLocalBackupEntry {
+  schemaVersion?: 1 | 2;
+  manifestVersion?: string;
   backupId: string;
   pageId: string;
   sourceTemplateId: string;
   revision: number;
+  templateCode?: string;
+  templateName?: string;
+  demoUrl?: string;
+  thumbnailUrl?: string;
+  serverRevision?: number;
   designState: Record<string, CineLoveNodeOverride>;
   settings: CineLovePageSettings;
   savedAt: number;
@@ -220,11 +275,14 @@ export type CineLoveSaveFailureReason =
   | 'server'
   | 'invalid-response'
   | 'template-unavailable'
-  | 'storage';
+  | 'storage'
+  | 'conflict';
 
 export interface CineLoveSyncResult {
   syncedRevision: number;
   backendId?: string;
+  serverRevision?: number;
+  canonicalSlug?: string;
   savedToBackend: boolean;
   savedLocally: boolean;
   /** Attempt timestamp; use as a successful-save timestamp only after an acknowledgement. */

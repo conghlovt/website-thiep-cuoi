@@ -47,7 +47,7 @@ public class WeddingTemplateService {
         Pageable pageable = PageRequest.of(
                 safePage,
                 safeSize,
-                Sort.by(Sort.Direction.DESC, "isFeatured", "usageCount")
+                Sort.by(Sort.Direction.DESC, "isFeatured", "usageCount").and(Sort.by("id"))
         );
 
         String pattern = null;

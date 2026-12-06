@@ -1,0 +1,83 @@
+{
+  "passed": 19,
+  "total": 19,
+  "checks": [
+    {
+      "name": "A real published document starts with retained cloud history",
+      "passed": true
+    },
+    {
+      "name": "Actual form edits and Save create a second cloud draft",
+      "passed": true
+    },
+    {
+      "name": "Template change is retained as a complete cloud document",
+      "passed": true
+    },
+    {
+      "name": "Owner sees actual stored revision metadata",
+      "passed": true
+    },
+    {
+      "name": "Cloud history preview loads the original historical template",
+      "passed": true
+    },
+    {
+      "name": "Cloud preview does not alter the active draft",
+      "passed": true
+    },
+    {
+      "name": "Cloud history preview is sandboxed",
+      "passed": true
+    },
+    {
+      "name": "Recovery restores source, shared data, settings and full design",
+      "passed": true
+    },
+    {
+      "name": "Recovery creates a new server revision and acknowledged local revision",
+      "passed": true
+    },
+    {
+      "name": "Recovery preserves the exact published snapshot and public slug",
+      "passed": true
+    },
+    {
+      "name": "Recovery keeps a complete local checkpoint before replacing the draft",
+      "passed": true
+    },
+    {
+      "name": "A second device can save its own acknowledged revision",
+      "passed": true
+    },
+    {
+      "name": "Stale save keeps local content and offers a conflict comparison",
+      "passed": true
+    },
+    {
+      "name": "Comparison shows both actual local and remote data",
+      "passed": true
+    },
+    {
+      "name": "Conflict resolution loads actual server draft and revision",
+      "passed": true
+    },
+    {
+      "name": "Keep-copy creates a private independent copy with complete local work",
+      "passed": true
+    },
+    {
+      "name": "Conflict resolution never republishes the public invitation",
+      "passed": true
+    },
+    {
+      "name": "Cloud recovery UI fits the mobile sheet",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime error",
+      "passed": true,
+      "evidence": []
+    }
+  ]
+}

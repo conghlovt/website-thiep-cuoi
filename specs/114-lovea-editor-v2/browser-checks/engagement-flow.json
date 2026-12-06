@@ -1,0 +1,107 @@
+{
+  "passed": 21,
+  "total": 21,
+  "checks": [
+    {
+      "name": "Guest controls do not cover the original unopened invitation",
+      "passed": true
+    },
+    {
+      "name": "Controls appear only after the actual source cover finishes",
+      "passed": true
+    },
+    {
+      "name": "Opaque guest link prefills the actual recipient",
+      "passed": true
+    },
+    {
+      "name": "Anonymous actual form submission receives a server acknowledgement",
+      "passed": true
+    },
+    {
+      "name": "Token response is linked to the correct guest, event and zero declined attendees",
+      "passed": true,
+      "evidence": {
+        "id": "ec381d2e-5b11-40a3-aaa0-63d8516ca1e8",
+        "invitationId": "5f3568b0-f54d-4fa6-b8b4-7b73ad933d81",
+        "guestId": "647c0d68-cadb-4571-8bc8-d35959813bbc",
+        "respondentName": "Anh chị Gia đình thử nghiệm",
+        "attendanceStatus": "DECLINED",
+        "attendeeCount": 0,
+        "needsShuttle": false,
+        "dietaryNote": "Private note QA",
+        "wishMessage": "Chúc hai bạn hạnh phúc — cần duyệt",
+        "songRequest": null,
+        "createdAt": "2026-12-05T16:36:51.583026Z",
+        "eventId": "ceremony",
+        "responseKind": "RSVP",
+        "wishStatus": "PENDING"
+      }
+    },
+    {
+      "name": "Moderated wishes remain private until approved",
+      "passed": true
+    },
+    {
+      "name": "Anonymous private response enumeration is rejected",
+      "passed": true
+    },
+    {
+      "name": "Public callers cannot forge a guest ID without its opaque token",
+      "passed": true
+    },
+    {
+      "name": "Standalone wish is not counted as attendance",
+      "passed": true
+    },
+    {
+      "name": "Only approved content becomes public without private RSVP fields",
+      "passed": true
+    },
+    {
+      "name": "Hiding a wish removes it from the public list",
+      "passed": true
+    },
+    {
+      "name": "Deleting wish content preserves the RSVP and guest linkage",
+      "passed": true
+    },
+    {
+      "name": "Original source RSVP form submits through the real API without a fake demo success",
+      "passed": true
+    },
+    {
+      "name": "Published native form adapter is installed on the actual source",
+      "passed": true
+    },
+    {
+      "name": "Owner UI loads real responses and pending moderation",
+      "passed": true
+    },
+    {
+      "name": "Owner moderation UI persists its acknowledgement",
+      "passed": true
+    },
+    {
+      "name": "Owner response panel fits the mobile sheet",
+      "passed": true
+    },
+    {
+      "name": "Draft-only setting changes do not change the public RSVP policy",
+      "passed": true
+    },
+    {
+      "name": "Republished disabled RSVP is enforced by the server",
+      "passed": true
+    },
+    {
+      "name": "New preview utility form creates no real RSVP or wish rows",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime error",
+      "passed": true,
+      "evidence": []
+    }
+  ]
+}

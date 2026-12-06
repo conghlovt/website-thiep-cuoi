@@ -38,11 +38,13 @@ export function getStoredToken(): string | null {
 
 export function setStoredToken(token: string | null): void {
   try {
+    const previous = localStorage.getItem(TOKEN_KEY);
     if (token) {
       localStorage.setItem(TOKEN_KEY, token);
     } else {
       localStorage.removeItem(TOKEN_KEY);
     }
+    if (previous !== token && typeof window !== 'undefined') window.dispatchEvent(new Event('lovea-auth-change'));
   } catch {
     // Ignore storage errors in restricted contexts
   }

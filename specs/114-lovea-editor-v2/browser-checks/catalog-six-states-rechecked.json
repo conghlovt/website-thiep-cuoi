@@ -1,0 +1,2330 @@
+{
+  "startedAt": "2026-12-05T17:50:45.377Z",
+  "method": "Actual browser render at six states; automation asserts structure, data and motion metadata. Screenshots require visual review; unresolved semantics stay explicit.",
+  "templates": [
+    {
+      "templateId": "cl-thiep-cuoi-61",
+      "code": "C61",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 58,
+            "imageErrors": []
+          },
+          "shot": "C61-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C61-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C61-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C61-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C61-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C61-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-23",
+      "code": "C23",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 49,
+            "imageErrors": []
+          },
+          "shot": "C23-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": []
+          },
+          "shot": "C23-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 2,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [],
+            "sourceUnchanged": true
+          },
+          "shot": "C23-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C23-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C23-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C23-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-28",
+      "code": "C28",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 52,
+            "imageErrors": []
+          },
+          "shot": "C28-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": []
+          },
+          "shot": "C28-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 4,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [],
+            "sourceUnchanged": true
+          },
+          "shot": "C28-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C28-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C28-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C28-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-30",
+      "code": "C30",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 54,
+            "imageErrors": []
+          },
+          "shot": "C30-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": []
+          },
+          "shot": "C30-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 2,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [],
+            "sourceUnchanged": true
+          },
+          "shot": "C30-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C30-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C30-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C30-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-31",
+      "code": "C31",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 25,
+            "imageErrors": []
+          },
+          "shot": "C31-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": []
+          },
+          "shot": "C31-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 2,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [],
+            "sourceUnchanged": true
+          },
+          "shot": "C31-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C31-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": true,
+            "imageErrors": []
+          },
+          "shot": "C31-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": true,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C31-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-69",
+      "code": "C69",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 31,
+            "imageErrors": []
+          },
+          "shot": "C69-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C69-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C69-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C69-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C69-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C69-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-25",
+      "code": "C25",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 50,
+            "imageErrors": []
+          },
+          "shot": "C25-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": [
+              "weddingDate"
+            ]
+          },
+          "shot": "C25-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 2,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C25-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C25-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C25-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C25-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-73",
+      "code": "C73",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 68,
+            "imageErrors": []
+          },
+          "shot": "C73-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C73-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C73-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C73-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C73-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C73-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-63",
+      "code": "C63",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 90,
+            "imageErrors": []
+          },
+          "shot": "C63-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": [
+              "weddingDate"
+            ]
+          },
+          "shot": "C63-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 4,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C63-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C63-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C63-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C63-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-88",
+      "code": "C88",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 50,
+            "imageErrors": []
+          },
+          "shot": "C88-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C88-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C88-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C88-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C88-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C88-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-85",
+      "code": "C85",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 80,
+            "imageErrors": []
+          },
+          "shot": "C85-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C85-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C85-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C85-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C85-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C85-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-100",
+      "code": "C100",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 36,
+            "imageErrors": []
+          },
+          "shot": "C100-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C100-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C100-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C100-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C100-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C100-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-104",
+      "code": "C104",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 86,
+            "imageErrors": []
+          },
+          "shot": "C104-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C104-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C104-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C104-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C104-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C104-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-98",
+      "code": "C98",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 41,
+            "imageErrors": []
+          },
+          "shot": "C98-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C98-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C98-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C98-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C98-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C98-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-83",
+      "code": "C83",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 56,
+            "imageErrors": []
+          },
+          "shot": "C83-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C83-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C83-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C83-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C83-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C83-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-99",
+      "code": "C99",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 63,
+            "imageErrors": []
+          },
+          "shot": "C99-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C99-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C99-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C99-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C99-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C99-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-97",
+      "code": "C97",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 38,
+            "imageErrors": []
+          },
+          "shot": "C97-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C97-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C97-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C97-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C97-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C97-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-117",
+      "code": "C117",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 54,
+            "imageErrors": []
+          },
+          "shot": "C117-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C117-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C117-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C117-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C117-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C117-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-123",
+      "code": "C123",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 62,
+            "imageErrors": []
+          },
+          "shot": "C123-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C123-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C123-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C123-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C123-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C123-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-116",
+      "code": "C116",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 60,
+            "imageErrors": []
+          },
+          "shot": "C116-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C116-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C116-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C116-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C116-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C116-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-119",
+      "code": "C119",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 60,
+            "imageErrors": []
+          },
+          "shot": "C119-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C119-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C119-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C119-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C119-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C119-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-143",
+      "code": "C143",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 63,
+            "imageErrors": []
+          },
+          "shot": "C143-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C143-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C143-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C143-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C143-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C143-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-150",
+      "code": "C150",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 73,
+            "imageErrors": []
+          },
+          "shot": "C150-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C150-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C150-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C150-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C150-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C150-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-159",
+      "code": "C159",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 43,
+            "imageErrors": []
+          },
+          "shot": "C159-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C159-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C159-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C159-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C159-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C159-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-118",
+      "code": "C118",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 55,
+            "imageErrors": []
+          },
+          "shot": "C118-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C118-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C118-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C118-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C118-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C118-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-138",
+      "code": "C138",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 40,
+            "imageErrors": []
+          },
+          "shot": "C138-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C138-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C138-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C138-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C138-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C138-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-141",
+      "code": "C141",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 55,
+            "imageErrors": []
+          },
+          "shot": "C141-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C141-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C141-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C141-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C141-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C141-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-161",
+      "code": "C161",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 71,
+            "imageErrors": []
+          },
+          "shot": "C161-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C161-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C161-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C161-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "imageErrors": []
+          },
+          "shot": "C161-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "imageErrors": []
+          },
+          "shot": "C161-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    }
+  ],
+  "catalogCount": 157,
+  "finishedAt": "2026-12-05T17:54:58.727Z",
+  "totalStates": 168,
+  "passedStates": 168
+}

@@ -1,0 +1,44 @@
+﻿{
+    "scope":  "local public schema only",
+    "migrations":  [
+                       "V15",
+                       "V16"
+                   ],
+    "rowsPreserved":  84,
+    "comparisons":  [
+                        {
+                            "field":  "users",
+                            "unchanged":  true
+                        },
+                        {
+                            "field":  "templates",
+                            "unchanged":  true
+                        },
+                        {
+                            "field":  "invitations",
+                            "unchanged":  true
+                        },
+                        {
+                            "field":  "guests",
+                            "unchanged":  true
+                        },
+                        {
+                            "field":  "responses",
+                            "unchanged":  true
+                        },
+                        {
+                            "field":  "invitationData",
+                            "unchanged":  true
+                        },
+                        {
+                            "field":  "templateData",
+                            "unchanged":  true
+                        },
+                        {
+                            "field":  "guestData",
+                            "unchanged":  true
+                        }
+                    ],
+    "backup":  ".tmp-publish/db-before-editor-v2-v16-20261206.dump",
+    "productionDeployment":  false
+}

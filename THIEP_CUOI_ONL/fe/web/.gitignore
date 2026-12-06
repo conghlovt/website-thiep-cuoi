@@ -23,5 +23,5 @@ dist-ssr
 *.sln
 *.sw?
 
-# B? m?u thi?p g?c gi?i nén t? zip (tài nguyên l?n, tri?n khai qua Object Storage/CDN)
+# Extracted legacy template assets are deployed separately from source control.
 public/legacy/

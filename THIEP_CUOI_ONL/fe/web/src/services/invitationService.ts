@@ -34,6 +34,10 @@ export interface WeddingInvitationDto {
   activeLocales?: string;
   createdAt?: string;
   updatedAt: string;
+  draftRevision: number;
+  publishedRevision?: number | null;
+  publishedAt?: string;
+  publishedSnapshot?: string;
 }
 
 export interface CreateInvitationPayload {
@@ -55,6 +59,7 @@ export interface CreateInvitationPayload {
 }
 
 export interface SaveDraftPayload {
+  expectedRevision?: number;
   templateId?: string;
   slug?: string;
   groomName?: string;
@@ -80,9 +85,28 @@ export interface SaveDraftPayload {
   isPublished?: boolean;
 }
 
+export interface InvitationCloudRevision {
+  id: string; revision: number; reason: string; sizeBytes: number; capturedAt: string;
+}
+export interface InvitationDraftSnapshotDto {
+  templateId: string; slug?: string; editorData?: string; documentSchemaVersion: number;
+  groomName?: string; brideName?: string; weddingDate?: string;
+}
+
 export const invitationService = {
-  async getPublicInvitation(slug: string): Promise<WeddingInvitationDto> {
-    return requestApi<WeddingInvitationDto>(`/api/v1/invitations/public/${encodeURIComponent(slug)}`);
+  async getRevisions(id: string): Promise<InvitationCloudRevision[]> {
+    return requestApi(`/api/v1/invitations/${encodeURIComponent(id)}/revisions`);
+  },
+  async getRevision(id: string, revisionId: string): Promise<InvitationDraftSnapshotDto> {
+    return requestApi(`/api/v1/invitations/${encodeURIComponent(id)}/revisions/${encodeURIComponent(revisionId)}`);
+  },
+  async restoreRevision(id: string, revisionId: string, expectedRevision: number): Promise<WeddingInvitationDto> {
+    return requestApi(`/api/v1/invitations/${encodeURIComponent(id)}/revisions/${encodeURIComponent(revisionId)}/restore`, {
+      method: 'POST', body: JSON.stringify({ expectedRevision }),
+    });
+  },
+  async getPublicInvitation(slug: string, signal?: AbortSignal): Promise<WeddingInvitationDto> {
+    return requestApi<WeddingInvitationDto>(`/api/v1/invitations/public/${encodeURIComponent(slug)}`, { signal });
   },
 
   async getMyInvitations(): Promise<WeddingInvitationDto[]> {
@@ -102,18 +126,9 @@ export const invitationService = {
 
   async saveDraft(id: string | undefined | null, payload: SaveDraftPayload): Promise<WeddingInvitationDto> {
     if (!id || id === 'undefined' || id === '00000000-0000-0000-0000-000000000000') {
-      return requestApi<WeddingInvitationDto>('/api/v1/invitations', {
+      return requestApi<WeddingInvitationDto>('/api/v1/invitations/drafts', {
         method: 'POST',
-        body: JSON.stringify({
-          templateId: payload.templateId || 'cd-1',
-          groomName: payload.groomName || 'Chú Rể',
-          brideName: payload.brideName || 'Cô Dâu',
-          weddingDate: payload.weddingDate || new Date().toISOString(),
-          venueName: payload.venueName || 'Trung tâm tiệc cưới',
-          venueAddress: payload.venueAddress || 'Địa chỉ tiệc cưới',
-          invitationMessage: payload.envelopeGreeting || 'Trân trọng kính mời',
-          ...payload,
-        }),
+        body: JSON.stringify(payload),
       });
     }
     return requestApi<WeddingInvitationDto>(`/api/v1/invitations/${id}`, {
@@ -122,9 +137,16 @@ export const invitationService = {
     });
   },
 
-  async publishInvitation(id: string): Promise<WeddingInvitationDto> {
+  async publishInvitation(id: string, expectedRevision: number, confirmWarnings = false): Promise<WeddingInvitationDto> {
     return requestApi<WeddingInvitationDto>(`/api/v1/invitations/${id}/publish`, {
       method: 'POST',
+      body: JSON.stringify({ expectedRevision, confirmWarnings }),
+    });
+  },
+
+  async unpublishInvitation(id: string, expectedRevision: number): Promise<WeddingInvitationDto> {
+    return requestApi<WeddingInvitationDto>(`/api/v1/invitations/${id}/unpublish`, {
+      method: 'POST', body: JSON.stringify({ expectedRevision }),
     });
   },
 

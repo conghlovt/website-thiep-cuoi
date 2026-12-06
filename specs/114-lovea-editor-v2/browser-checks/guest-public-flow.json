@@ -1,0 +1,67 @@
+{
+  "checks": [
+    {
+      "name": "Owner creates a unique opaque guest token",
+      "passed": true
+    },
+    {
+      "name": "Public token resolves only recipient context",
+      "passed": true
+    },
+    {
+      "name": "A random token reveals nothing",
+      "passed": true
+    },
+    {
+      "name": "Token cannot be used with another invitation slug",
+      "passed": true
+    },
+    {
+      "name": "Generated guest URL contains no name or salutation",
+      "passed": true
+    },
+    {
+      "name": "Public route retains actual source even with mode=react",
+      "passed": true
+    },
+    {
+      "name": "Recipient is safely rendered on the original cover",
+      "passed": true
+    },
+    {
+      "name": "Published cover has the edited couple names",
+      "passed": true
+    },
+    {
+      "name": "Public query cannot automatically skip the cover",
+      "passed": true
+    },
+    {
+      "name": "Owner guest panel lists real backend recipients",
+      "passed": true
+    },
+    {
+      "name": "Unpublish changes server lifecycle only",
+      "passed": true
+    },
+    {
+      "name": "Hidden invitations revoke public guest access",
+      "passed": true
+    },
+    {
+      "name": "Deleting a recipient revokes its old token",
+      "passed": true
+    },
+    {
+      "name": "Direct editor URL restores latest owned cloud draft",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime error",
+      "passed": true,
+      "evidence": []
+    }
+  ],
+  "passed": 15,
+  "total": 15
+}

@@ -69,6 +69,17 @@ public class WeddingTemplateEntity {
     @Column(name = "code", length = 30)
     private String code;
 
+    @org.hibernate.annotations.JdbcTypeCode(org.hibernate.type.SqlTypes.JSON)
+    @Column(columnDefinition = "jsonb")
+    private String editorManifest;
+    @Column(length = 120)
+    private String editorManifestVersion;
+
+    public String getEditorManifest(){return editorManifest;}
+    public void setEditorManifest(String value){editorManifest=value;}
+    public String getEditorManifestVersion(){return editorManifestVersion;}
+    public void setEditorManifestVersion(String value){editorManifestVersion=value;}
+
     @Column(name = "created_at", nullable = false, updatable = false)
     private Instant createdAt;
 

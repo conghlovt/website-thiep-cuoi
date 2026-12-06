@@ -1,0 +1,46 @@
+{
+  "passed": 10,
+  "total": 10,
+  "checks": [
+    {
+      "name": "C5 published cover decodes the actual uploaded image before opening",
+      "passed": true
+    },
+    {
+      "name": "C5 remains closed without a visitor action",
+      "passed": true
+    },
+    {
+      "name": "C5 opens with Enter and shows ready content",
+      "passed": true
+    },
+    {
+      "name": "C8 published cover decodes the actual uploaded image before opening",
+      "passed": true
+    },
+    {
+      "name": "C8 remains closed without a visitor action",
+      "passed": true
+    },
+    {
+      "name": "C8 opens with Space and shows ready content",
+      "passed": true
+    },
+    {
+      "name": "C122 published cover decodes the actual uploaded image before opening",
+      "passed": true
+    },
+    {
+      "name": "C122 remains closed without a visitor action",
+      "passed": true
+    },
+    {
+      "name": "C122 opens with pointer and shows ready content",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime error",
+      "passed": true
+    }
+  ]
+}

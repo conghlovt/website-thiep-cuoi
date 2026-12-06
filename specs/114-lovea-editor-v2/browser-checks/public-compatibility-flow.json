@@ -1,0 +1,42 @@
+{
+  "checks": [
+    {
+      "name": "Recognized structured legacy records use their saved-data renderer, never a raw source demo",
+      "passed": true
+    },
+    {
+      "name": "Missing legacy photographs never insert unrelated sample photographs",
+      "passed": true
+    },
+    {
+      "name": "Pre-editor DTO-only records retain their actual couple and future date",
+      "passed": true
+    },
+    {
+      "name": "Unknown engines show an explicit safe state and no substitute content",
+      "passed": true
+    },
+    {
+      "name": "Unsupported documents are preserved byte-for-byte by public viewing",
+      "passed": true
+    },
+    {
+      "name": "Stalled public fetch terminates at the actual bounded deadline",
+      "passed": true,
+      "evidence": {
+        "elapsedMs": 20521
+      }
+    },
+    {
+      "name": "Retry recovers the correct retained legacy data without displaying another template",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime error",
+      "passed": true,
+      "evidence": []
+    }
+  ],
+  "passed": 8,
+  "total": 8
+}

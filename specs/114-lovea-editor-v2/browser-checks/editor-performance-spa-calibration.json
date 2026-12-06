@@ -1,0 +1,299 @@
+{
+  "startedAt": "2026-12-05T18:03:43.773Z",
+  "environment": {
+    "browser": "edge",
+    "headless": true,
+    "gpuDisabledByHarness": true,
+    "viewport": [
+      1440,
+      960
+    ],
+    "build": "Vite development, identical installed dependencies and original public assets"
+  },
+  "runs": [
+    {
+      "variant": "before",
+      "round": 0,
+      "editorReadyMs": 2890,
+      "trace": "before-0.json.gz",
+      "longTasks": 26,
+      "longTaskTimeMs": 6118.448999999999,
+      "longestTaskMs": 284.604,
+      "traceBytes": 32564881,
+      "frameSamples": 282,
+      "frameIntervalP50Ms": 16.699999999999818,
+      "frameIntervalP95Ms": 233.29999999999927,
+      "rafIntervalsOver50Ms": 25,
+      "inputToNextFrameP50Ms": 241.40000000596046,
+      "inputToNextFrameP95Ms": 285.40000000596046,
+      "layoutCount": 349,
+      "layoutTimeMs": 2427.595,
+      "styleCount": 659,
+      "styleTimeMs": 309.025,
+      "scriptTimeMs": 3574.1730000000002,
+      "domMutations": 2439,
+      "sourceIframeUnchanged": true,
+      "heapBytes": {
+        "initial": 20296264,
+        "edited": 22294472,
+        "unmounted": 15727100
+      },
+      "domBefore": {
+        "documents": 29,
+        "nodes": 4007,
+        "jsEventListeners": 865
+      },
+      "domEdited": {
+        "documents": 27,
+        "nodes": 3998,
+        "jsEventListeners": 865
+      },
+      "domAfterUnmount": {
+        "documents": 25,
+        "nodes": 557,
+        "jsEventListeners": 352
+      },
+      "leftover": {
+        "iframes": 0,
+        "playing": 0
+      }
+    },
+    {
+      "variant": "after",
+      "round": 1,
+      "editorReadyMs": 2786,
+      "trace": "after-1.json.gz",
+      "longTasks": 15,
+      "longTaskTimeMs": 2092.395,
+      "longestTaskMs": 168.888,
+      "traceBytes": 21730623,
+      "frameSamples": 273,
+      "frameIntervalP50Ms": 16.699999999999818,
+      "frameIntervalP95Ms": 100.09999999999945,
+      "rafIntervalsOver50Ms": 15,
+      "inputToNextFrameP50Ms": 117.79999999701977,
+      "inputToNextFrameP95Ms": 165.29999999701977,
+      "layoutCount": 150,
+      "layoutTimeMs": 35.333000000000034,
+      "styleCount": 450,
+      "styleTimeMs": 209.196,
+      "scriptTimeMs": 2230.4539999999997,
+      "domMutations": 790,
+      "sourceIframeUnchanged": true,
+      "heapBytes": {
+        "initial": 21589012,
+        "edited": 23644748,
+        "unmounted": 16532660
+      },
+      "domBefore": {
+        "documents": 28,
+        "nodes": 4054,
+        "jsEventListeners": 874
+      },
+      "domEdited": {
+        "documents": 28,
+        "nodes": 4056,
+        "jsEventListeners": 874
+      },
+      "domAfterUnmount": {
+        "documents": 25,
+        "nodes": 563,
+        "jsEventListeners": 352
+      },
+      "leftover": {
+        "iframes": 0,
+        "playing": 0
+      }
+    },
+    {
+      "variant": "after",
+      "round": 2,
+      "editorReadyMs": 2707,
+      "trace": "after-2.json.gz",
+      "longTasks": 17,
+      "longTaskTimeMs": 2475.794,
+      "longestTaskMs": 185.62,
+      "traceBytes": 22755634,
+      "frameSamples": 280,
+      "frameIntervalP50Ms": 16.699999999999818,
+      "frameIntervalP95Ms": 116.69999999999982,
+      "rafIntervalsOver50Ms": 17,
+      "inputToNextFrameP50Ms": 121.5,
+      "inputToNextFrameP95Ms": 178.5,
+      "layoutCount": 150,
+      "layoutTimeMs": 38.02899999999998,
+      "styleCount": 457,
+      "styleTimeMs": 223.90200000000002,
+      "scriptTimeMs": 2561.186,
+      "domMutations": 790,
+      "sourceIframeUnchanged": true,
+      "heapBytes": {
+        "initial": 21578132,
+        "edited": 22181308,
+        "unmounted": 16476788
+      },
+      "domBefore": {
+        "documents": 32,
+        "nodes": 4078,
+        "jsEventListeners": 874
+      },
+      "domEdited": {
+        "documents": 28,
+        "nodes": 4056,
+        "jsEventListeners": 874
+      },
+      "domAfterUnmount": {
+        "documents": 25,
+        "nodes": 563,
+        "jsEventListeners": 352
+      },
+      "leftover": {
+        "iframes": 0,
+        "playing": 0
+      }
+    },
+    {
+      "variant": "before",
+      "round": 3,
+      "editorReadyMs": 2594,
+      "trace": "before-3.json.gz",
+      "longTasks": 26,
+      "longTaskTimeMs": 5207.476999999999,
+      "longestTaskMs": 267.018,
+      "traceBytes": 29170149,
+      "frameSamples": 283,
+      "frameIntervalP50Ms": 16.699999999999818,
+      "frameIntervalP95Ms": 216.59999999999854,
+      "rafIntervalsOver50Ms": 25,
+      "inputToNextFrameP50Ms": 216.5,
+      "inputToNextFrameP95Ms": 253,
+      "layoutCount": 349,
+      "layoutTimeMs": 2146.0460000000003,
+      "styleCount": 659,
+      "styleTimeMs": 258.794,
+      "scriptTimeMs": 2847.3630000000003,
+      "domMutations": 2439,
+      "sourceIframeUnchanged": true,
+      "heapBytes": {
+        "initial": 20345184,
+        "edited": 22334432,
+        "unmounted": 15769588
+      },
+      "domBefore": {
+        "documents": 27,
+        "nodes": 3995,
+        "jsEventListeners": 865
+      },
+      "domEdited": {
+        "documents": 27,
+        "nodes": 3998,
+        "jsEventListeners": 865
+      },
+      "domAfterUnmount": {
+        "documents": 25,
+        "nodes": 557,
+        "jsEventListeners": 352
+      },
+      "leftover": {
+        "iframes": 0,
+        "playing": 0
+      }
+    },
+    {
+      "variant": "before",
+      "round": 4,
+      "editorReadyMs": 2573,
+      "trace": "before-4.json.gz",
+      "longTasks": 25,
+      "longTaskTimeMs": 5018.292,
+      "longestTaskMs": 258.774,
+      "traceBytes": 27686698,
+      "frameSamples": 272,
+      "frameIntervalP50Ms": 16.699999999999818,
+      "frameIntervalP95Ms": 200,
+      "rafIntervalsOver50Ms": 25,
+      "inputToNextFrameP50Ms": 213.29999999701977,
+      "inputToNextFrameP95Ms": 252.1000000089407,
+      "layoutCount": 349,
+      "layoutTimeMs": 2105.201,
+      "styleCount": 648,
+      "styleTimeMs": 265.13399999999996,
+      "scriptTimeMs": 2808.1430000000005,
+      "domMutations": 2439,
+      "sourceIframeUnchanged": true,
+      "heapBytes": {
+        "initial": 20302044,
+        "edited": 22324080,
+        "unmounted": 15755400
+      },
+      "domBefore": {
+        "documents": 29,
+        "nodes": 4007,
+        "jsEventListeners": 865
+      },
+      "domEdited": {
+        "documents": 27,
+        "nodes": 3998,
+        "jsEventListeners": 865
+      },
+      "domAfterUnmount": {
+        "documents": 25,
+        "nodes": 557,
+        "jsEventListeners": 352
+      },
+      "leftover": {
+        "iframes": 0,
+        "playing": 0
+      }
+    },
+    {
+      "variant": "after",
+      "round": 5,
+      "editorReadyMs": 2843,
+      "trace": "after-5.json.gz",
+      "longTasks": 15,
+      "longTaskTimeMs": 2098.9339999999997,
+      "longestTaskMs": 189.108,
+      "traceBytes": 23018816,
+      "frameSamples": 273,
+      "frameIntervalP50Ms": 16.699999999999818,
+      "frameIntervalP95Ms": 100,
+      "rafIntervalsOver50Ms": 15,
+      "inputToNextFrameP50Ms": 109.5,
+      "inputToNextFrameP95Ms": 154.6000000089407,
+      "layoutCount": 150,
+      "layoutTimeMs": 35.583000000000006,
+      "styleCount": 450,
+      "styleTimeMs": 223.32800000000003,
+      "scriptTimeMs": 2269.8959999999997,
+      "domMutations": 790,
+      "sourceIframeUnchanged": true,
+      "heapBytes": {
+        "initial": 21577840,
+        "edited": 24664028,
+        "unmounted": 17538196
+      },
+      "domBefore": {
+        "documents": 32,
+        "nodes": 4078,
+        "jsEventListeners": 874
+      },
+      "domEdited": {
+        "documents": 28,
+        "nodes": 4056,
+        "jsEventListeners": 874
+      },
+      "domAfterUnmount": {
+        "documents": 25,
+        "nodes": 563,
+        "jsEventListeners": 352
+      },
+      "leftover": {
+        "iframes": 0,
+        "playing": 0
+      }
+    }
+  ],
+  "baselineSourceBackupSha256": "285f77a69e5563e83e22c41bc1833ba7fc4a4ad60622125424b0e4e9ea845136",
+  "finishedAt": "2026-12-05T18:05:44.282Z"
+}

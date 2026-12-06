@@ -1,0 +1,2677 @@
+{
+  "engine": "edge",
+  "browserVersion": {
+    "protocolVersion": "1.3",
+    "product": "Edg/158.0.4370.45",
+    "revision": "@b68f961247905cbca598f78f879145c09aacc1cf",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+    "jsVersion": "15.8.13.4"
+  },
+  "route": "http://localhost:5183/editor-template/thiep-cuoi-122",
+  "passed": 127,
+  "total": 127,
+  "checks": [
+    {
+      "name": "No outer page overflow 320x740",
+      "passed": true,
+      "evidence": {
+        "w": 320,
+        "h": 740,
+        "cw": 320,
+        "ch": 740
+      }
+    },
+    {
+      "name": "Canvas fits 320x740",
+      "passed": true,
+      "evidence": {
+        "width": 320,
+        "height": 740,
+        "document": {
+          "w": 320,
+          "h": 740,
+          "cw": 320,
+          "ch": 740
+        },
+        "viewport": {
+          "x": 0,
+          "y": 189,
+          "w": 320,
+          "h": 437,
+          "right": 320,
+          "bottom": 626
+        },
+        "frame": {
+          "x": 20,
+          "y": 199,
+          "w": 280,
+          "h": 404.9937744140625,
+          "right": 300,
+          "bottom": 603.9937744140625
+        },
+        "actions": [
+          {
+            "name": "Nội dung",
+            "x": 10,
+            "y": 68.25,
+            "w": 56.796875,
+            "h": 50,
+            "right": 66.796875,
+            "bottom": 118.25
+          },
+          {
+            "name": "Thuộc tính",
+            "x": 70.796875,
+            "y": 62,
+            "w": 56.796875,
+            "h": 62.5,
+            "right": 127.59375,
+            "bottom": 124.5
+          },
+          {
+            "name": "Xem trước",
+            "x": 131.59375,
+            "y": 62,
+            "w": 56.796875,
+            "h": 62.5,
+            "right": 188.390625,
+            "bottom": 124.5
+          },
+          {
+            "name": "Lưu nháp",
+            "x": 192.390625,
+            "y": 62,
+            "w": 56.796875,
+            "h": 62.5,
+            "right": 249.1875,
+            "bottom": 124.5
+          },
+          {
+            "name": "Xuất bản",
+            "x": 253.1875,
+            "y": 68.25,
+            "w": 56.796875,
+            "h": 50,
+            "right": 309.984375,
+            "bottom": 118.25
+          }
+        ]
+      }
+    },
+    {
+      "name": "Toolbar fits 320x740",
+      "passed": true,
+      "evidence": [
+        {
+          "name": "Nội dung",
+          "x": 10,
+          "y": 68.25,
+          "w": 56.796875,
+          "h": 50,
+          "right": 66.796875,
+          "bottom": 118.25
+        },
+        {
+          "name": "Thuộc tính",
+          "x": 70.796875,
+          "y": 62,
+          "w": 56.796875,
+          "h": 62.5,
+          "right": 127.59375,
+          "bottom": 124.5
+        },
+        {
+          "name": "Xem trước",
+          "x": 131.59375,
+          "y": 62,
+          "w": 56.796875,
+          "h": 62.5,
+          "right": 188.390625,
+          "bottom": 124.5
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 192.390625,
+          "y": 62,
+          "w": 56.796875,
+          "h": 62.5,
+          "right": 249.1875,
+          "bottom": 124.5
+        },
+        {
+          "name": "Xuất bản",
+          "x": 253.1875,
+          "y": 68.25,
+          "w": 56.796875,
+          "h": 50,
+          "right": 309.984375,
+          "bottom": 118.25
+        }
+      ]
+    },
+    {
+      "name": "Stable invitation iframe: 320x740",
+      "passed": true
+    },
+    {
+      "name": "No outer page overflow 375x812",
+      "passed": true,
+      "evidence": {
+        "w": 375,
+        "h": 812,
+        "cw": 375,
+        "ch": 812
+      }
+    },
+    {
+      "name": "Canvas fits 375x812",
+      "passed": true,
+      "evidence": {
+        "width": 375,
+        "height": 812,
+        "document": {
+          "w": 375,
+          "h": 812,
+          "cw": 375,
+          "ch": 812
+        },
+        "viewport": {
+          "x": 0,
+          "y": 176.5,
+          "w": 375,
+          "h": 521.5,
+          "right": 375,
+          "bottom": 698
+        },
+        "frame": {
+          "x": 16,
+          "y": 186.5,
+          "w": 343,
+          "h": 497.4893798828125,
+          "right": 359,
+          "bottom": 683.9893798828125
+        },
+        "actions": [
+          {
+            "name": "Nội dung",
+            "x": 10,
+            "y": 62,
+            "w": 67.796875,
+            "h": 50,
+            "right": 77.796875,
+            "bottom": 112
+          },
+          {
+            "name": "Thuộc tính",
+            "x": 81.796875,
+            "y": 62,
+            "w": 67.796875,
+            "h": 50,
+            "right": 149.59375,
+            "bottom": 112
+          },
+          {
+            "name": "Xem trước",
+            "x": 153.59375,
+            "y": 62,
+            "w": 67.796875,
+            "h": 50,
+            "right": 221.390625,
+            "bottom": 112
+          },
+          {
+            "name": "Lưu nháp",
+            "x": 225.390625,
+            "y": 62,
+            "w": 67.796875,
+            "h": 50,
+            "right": 293.1875,
+            "bottom": 112
+          },
+          {
+            "name": "Xuất bản",
+            "x": 297.1875,
+            "y": 62,
+            "w": 67.8125,
+            "h": 50,
+            "right": 365,
+            "bottom": 112
+          }
+        ]
+      }
+    },
+    {
+      "name": "Toolbar fits 375x812",
+      "passed": true,
+      "evidence": [
+        {
+          "name": "Nội dung",
+          "x": 10,
+          "y": 62,
+          "w": 67.796875,
+          "h": 50,
+          "right": 77.796875,
+          "bottom": 112
+        },
+        {
+          "name": "Thuộc tính",
+          "x": 81.796875,
+          "y": 62,
+          "w": 67.796875,
+          "h": 50,
+          "right": 149.59375,
+          "bottom": 112
+        },
+        {
+          "name": "Xem trước",
+          "x": 153.59375,
+          "y": 62,
+          "w": 67.796875,
+          "h": 50,
+          "right": 221.390625,
+          "bottom": 112
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 225.390625,
+          "y": 62,
+          "w": 67.796875,
+          "h": 50,
+          "right": 293.1875,
+          "bottom": 112
+        },
+        {
+          "name": "Xuất bản",
+          "x": 297.1875,
+          "y": 62,
+          "w": 67.8125,
+          "h": 50,
+          "right": 365,
+          "bottom": 112
+        }
+      ]
+    },
+    {
+      "name": "Stable invitation iframe: 375x812",
+      "passed": true
+    },
+    {
+      "name": "No outer page overflow 390x844",
+      "passed": true,
+      "evidence": {
+        "w": 390,
+        "h": 844,
+        "cw": 390,
+        "ch": 844
+      }
+    },
+    {
+      "name": "Canvas fits 390x844",
+      "passed": true,
+      "evidence": {
+        "width": 390,
+        "height": 844,
+        "document": {
+          "w": 390,
+          "h": 844,
+          "cw": 390,
+          "ch": 844
+        },
+        "viewport": {
+          "x": 0,
+          "y": 176.5,
+          "w": 390,
+          "h": 553.5,
+          "right": 390,
+          "bottom": 730
+        },
+        "frame": {
+          "x": 16,
+          "y": 186.5,
+          "w": 358,
+          "h": 529.4932250976562,
+          "right": 374,
+          "bottom": 715.9932250976562
+        },
+        "actions": [
+          {
+            "name": "Nội dung",
+            "x": 10,
+            "y": 62,
+            "w": 70.796875,
+            "h": 50,
+            "right": 80.796875,
+            "bottom": 112
+          },
+          {
+            "name": "Thuộc tính",
+            "x": 84.796875,
+            "y": 62,
+            "w": 70.796875,
+            "h": 50,
+            "right": 155.59375,
+            "bottom": 112
+          },
+          {
+            "name": "Xem trước",
+            "x": 159.59375,
+            "y": 62,
+            "w": 70.796875,
+            "h": 50,
+            "right": 230.390625,
+            "bottom": 112
+          },
+          {
+            "name": "Lưu nháp",
+            "x": 234.390625,
+            "y": 62,
+            "w": 70.796875,
+            "h": 50,
+            "right": 305.1875,
+            "bottom": 112
+          },
+          {
+            "name": "Xuất bản",
+            "x": 309.1875,
+            "y": 62,
+            "w": 70.8125,
+            "h": 50,
+            "right": 380,
+            "bottom": 112
+          }
+        ]
+      }
+    },
+    {
+      "name": "Toolbar fits 390x844",
+      "passed": true,
+      "evidence": [
+        {
+          "name": "Nội dung",
+          "x": 10,
+          "y": 62,
+          "w": 70.796875,
+          "h": 50,
+          "right": 80.796875,
+          "bottom": 112
+        },
+        {
+          "name": "Thuộc tính",
+          "x": 84.796875,
+          "y": 62,
+          "w": 70.796875,
+          "h": 50,
+          "right": 155.59375,
+          "bottom": 112
+        },
+        {
+          "name": "Xem trước",
+          "x": 159.59375,
+          "y": 62,
+          "w": 70.796875,
+          "h": 50,
+          "right": 230.390625,
+          "bottom": 112
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 234.390625,
+          "y": 62,
+          "w": 70.796875,
+          "h": 50,
+          "right": 305.1875,
+          "bottom": 112
+        },
+        {
+          "name": "Xuất bản",
+          "x": 309.1875,
+          "y": 62,
+          "w": 70.8125,
+          "h": 50,
+          "right": 380,
+          "bottom": 112
+        }
+      ]
+    },
+    {
+      "name": "Stable invitation iframe: 390x844",
+      "passed": true
+    },
+    {
+      "name": "No outer page overflow 430x932",
+      "passed": true,
+      "evidence": {
+        "w": 430,
+        "h": 932,
+        "cw": 430,
+        "ch": 932
+      }
+    },
+    {
+      "name": "Canvas fits 430x932",
+      "passed": true,
+      "evidence": {
+        "width": 430,
+        "height": 932,
+        "document": {
+          "w": 430,
+          "h": 932,
+          "cw": 430,
+          "ch": 932
+        },
+        "viewport": {
+          "x": 0,
+          "y": 176.5,
+          "w": 430,
+          "h": 641.5,
+          "right": 430,
+          "bottom": 818
+        },
+        "frame": {
+          "x": 16,
+          "y": 186.5,
+          "w": 398,
+          "h": 617.4970092773438,
+          "right": 414,
+          "bottom": 803.9970092773438
+        },
+        "actions": [
+          {
+            "name": "Nội dung",
+            "x": 10,
+            "y": 62,
+            "w": 78.796875,
+            "h": 50,
+            "right": 88.796875,
+            "bottom": 112
+          },
+          {
+            "name": "Thuộc tính",
+            "x": 92.796875,
+            "y": 62,
+            "w": 78.796875,
+            "h": 50,
+            "right": 171.59375,
+            "bottom": 112
+          },
+          {
+            "name": "Xem trước",
+            "x": 175.59375,
+            "y": 62,
+            "w": 78.796875,
+            "h": 50,
+            "right": 254.390625,
+            "bottom": 112
+          },
+          {
+            "name": "Lưu nháp",
+            "x": 258.390625,
+            "y": 62,
+            "w": 78.796875,
+            "h": 50,
+            "right": 337.1875,
+            "bottom": 112
+          },
+          {
+            "name": "Xuất bản",
+            "x": 341.1875,
+            "y": 62,
+            "w": 78.8125,
+            "h": 50,
+            "right": 420,
+            "bottom": 112
+          }
+        ]
+      }
+    },
+    {
+      "name": "Toolbar fits 430x932",
+      "passed": true,
+      "evidence": [
+        {
+          "name": "Nội dung",
+          "x": 10,
+          "y": 62,
+          "w": 78.796875,
+          "h": 50,
+          "right": 88.796875,
+          "bottom": 112
+        },
+        {
+          "name": "Thuộc tính",
+          "x": 92.796875,
+          "y": 62,
+          "w": 78.796875,
+          "h": 50,
+          "right": 171.59375,
+          "bottom": 112
+        },
+        {
+          "name": "Xem trước",
+          "x": 175.59375,
+          "y": 62,
+          "w": 78.796875,
+          "h": 50,
+          "right": 254.390625,
+          "bottom": 112
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 258.390625,
+          "y": 62,
+          "w": 78.796875,
+          "h": 50,
+          "right": 337.1875,
+          "bottom": 112
+        },
+        {
+          "name": "Xuất bản",
+          "x": 341.1875,
+          "y": 62,
+          "w": 78.8125,
+          "h": 50,
+          "right": 420,
+          "bottom": 112
+        }
+      ]
+    },
+    {
+      "name": "Stable invitation iframe: 430x932",
+      "passed": true
+    },
+    {
+      "name": "No outer page overflow 768x1024",
+      "passed": true,
+      "evidence": {
+        "w": 768,
+        "h": 1024,
+        "cw": 768,
+        "ch": 1024
+      }
+    },
+    {
+      "name": "Canvas fits 768x1024",
+      "passed": true,
+      "evidence": {
+        "width": 768,
+        "height": 1024,
+        "document": {
+          "w": 768,
+          "h": 1024,
+          "cw": 768,
+          "ch": 1024
+        },
+        "viewport": {
+          "x": 0,
+          "y": 180,
+          "w": 768,
+          "h": 730,
+          "right": 768,
+          "bottom": 910
+        },
+        "frame": {
+          "x": 154,
+          "y": 192,
+          "w": 460,
+          "h": 701.98876953125,
+          "right": 614,
+          "bottom": 893.98876953125
+        },
+        "actions": [
+          {
+            "name": "Nội dung",
+            "x": 14,
+            "y": 62,
+            "w": 143.1875,
+            "h": 50,
+            "right": 157.1875,
+            "bottom": 112
+          },
+          {
+            "name": "Thuộc tính",
+            "x": 163.1875,
+            "y": 62,
+            "w": 143.203125,
+            "h": 50,
+            "right": 306.390625,
+            "bottom": 112
+          },
+          {
+            "name": "Xem trước",
+            "x": 312.390625,
+            "y": 62,
+            "w": 143.203125,
+            "h": 50,
+            "right": 455.59375,
+            "bottom": 112
+          },
+          {
+            "name": "Lưu nháp",
+            "x": 461.59375,
+            "y": 62,
+            "w": 143.203125,
+            "h": 50,
+            "right": 604.796875,
+            "bottom": 112
+          },
+          {
+            "name": "Xuất bản",
+            "x": 610.796875,
+            "y": 62,
+            "w": 143.1875,
+            "h": 50,
+            "right": 753.984375,
+            "bottom": 112
+          }
+        ]
+      }
+    },
+    {
+      "name": "Toolbar fits 768x1024",
+      "passed": true,
+      "evidence": [
+        {
+          "name": "Nội dung",
+          "x": 14,
+          "y": 62,
+          "w": 143.1875,
+          "h": 50,
+          "right": 157.1875,
+          "bottom": 112
+        },
+        {
+          "name": "Thuộc tính",
+          "x": 163.1875,
+          "y": 62,
+          "w": 143.203125,
+          "h": 50,
+          "right": 306.390625,
+          "bottom": 112
+        },
+        {
+          "name": "Xem trước",
+          "x": 312.390625,
+          "y": 62,
+          "w": 143.203125,
+          "h": 50,
+          "right": 455.59375,
+          "bottom": 112
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 461.59375,
+          "y": 62,
+          "w": 143.203125,
+          "h": 50,
+          "right": 604.796875,
+          "bottom": 112
+        },
+        {
+          "name": "Xuất bản",
+          "x": 610.796875,
+          "y": 62,
+          "w": 143.1875,
+          "h": 50,
+          "right": 753.984375,
+          "bottom": 112
+        }
+      ]
+    },
+    {
+      "name": "Stable invitation iframe: 768x1024",
+      "passed": true
+    },
+    {
+      "name": "No outer page overflow 1024x768",
+      "passed": true,
+      "evidence": {
+        "w": 1024,
+        "h": 768,
+        "cw": 1024,
+        "ch": 768
+      }
+    },
+    {
+      "name": "Canvas fits 1024x768",
+      "passed": true,
+      "evidence": {
+        "width": 1024,
+        "height": 768,
+        "document": {
+          "w": 1024,
+          "h": 768,
+          "cw": 1024,
+          "ch": 768
+        },
+        "viewport": {
+          "x": 0,
+          "y": 180,
+          "w": 1024,
+          "h": 474,
+          "right": 1024,
+          "bottom": 654
+        },
+        "frame": {
+          "x": 282,
+          "y": 192,
+          "w": 460,
+          "h": 445.998779296875,
+          "right": 742,
+          "bottom": 637.998779296875
+        },
+        "actions": [
+          {
+            "name": "Nội dung",
+            "x": 14,
+            "y": 62,
+            "w": 194.390625,
+            "h": 50,
+            "right": 208.390625,
+            "bottom": 112
+          },
+          {
+            "name": "Thuộc tính",
+            "x": 214.390625,
+            "y": 62,
+            "w": 194.40625,
+            "h": 50,
+            "right": 408.796875,
+            "bottom": 112
+          },
+          {
+            "name": "Xem trước",
+            "x": 414.796875,
+            "y": 62,
+            "w": 194.390625,
+            "h": 50,
+            "right": 609.1875,
+            "bottom": 112
+          },
+          {
+            "name": "Lưu nháp",
+            "x": 615.1875,
+            "y": 62,
+            "w": 194.40625,
+            "h": 50,
+            "right": 809.59375,
+            "bottom": 112
+          },
+          {
+            "name": "Xuất bản",
+            "x": 815.59375,
+            "y": 62,
+            "w": 194.390625,
+            "h": 50,
+            "right": 1009.984375,
+            "bottom": 112
+          }
+        ]
+      }
+    },
+    {
+      "name": "Toolbar fits 1024x768",
+      "passed": true,
+      "evidence": [
+        {
+          "name": "Nội dung",
+          "x": 14,
+          "y": 62,
+          "w": 194.390625,
+          "h": 50,
+          "right": 208.390625,
+          "bottom": 112
+        },
+        {
+          "name": "Thuộc tính",
+          "x": 214.390625,
+          "y": 62,
+          "w": 194.40625,
+          "h": 50,
+          "right": 408.796875,
+          "bottom": 112
+        },
+        {
+          "name": "Xem trước",
+          "x": 414.796875,
+          "y": 62,
+          "w": 194.390625,
+          "h": 50,
+          "right": 609.1875,
+          "bottom": 112
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 615.1875,
+          "y": 62,
+          "w": 194.40625,
+          "h": 50,
+          "right": 809.59375,
+          "bottom": 112
+        },
+        {
+          "name": "Xuất bản",
+          "x": 815.59375,
+          "y": 62,
+          "w": 194.390625,
+          "h": 50,
+          "right": 1009.984375,
+          "bottom": 112
+        }
+      ]
+    },
+    {
+      "name": "Stable invitation iframe: 1024x768",
+      "passed": true
+    },
+    {
+      "name": "No outer page overflow 1200x800",
+      "passed": true,
+      "evidence": {
+        "w": 1200,
+        "h": 800,
+        "cw": 1200,
+        "ch": 800
+      }
+    },
+    {
+      "name": "Canvas fits 1200x800",
+      "passed": true,
+      "evidence": {
+        "width": 1200,
+        "height": 800,
+        "document": {
+          "w": 1200,
+          "h": 800,
+          "cw": 1200,
+          "ch": 800
+        },
+        "viewport": {
+          "x": 344,
+          "y": 123.5,
+          "w": 556,
+          "h": 570.5,
+          "right": 900,
+          "bottom": 694
+        },
+        "frame": {
+          "x": 392,
+          "y": 135.5,
+          "w": 460,
+          "h": 542.4981079101562,
+          "right": 852,
+          "bottom": 677.9981079101562
+        },
+        "actions": [
+          {
+            "name": "Xem trước",
+            "x": 842.90625,
+            "y": 9.5,
+            "w": 112.4375,
+            "h": 44,
+            "right": 955.34375,
+            "bottom": 53.5
+          },
+          {
+            "name": "Lưu nháp",
+            "x": 962.34375,
+            "y": 9.5,
+            "w": 106.46875,
+            "h": 44,
+            "right": 1068.8125,
+            "bottom": 53.5
+          },
+          {
+            "name": "Xuất bản",
+            "x": 1075.8125,
+            "y": 9.5,
+            "w": 104.1875,
+            "h": 44,
+            "right": 1180,
+            "bottom": 53.5
+          }
+        ]
+      }
+    },
+    {
+      "name": "Toolbar fits 1200x800",
+      "passed": true,
+      "evidence": [
+        {
+          "name": "Xem trước",
+          "x": 842.90625,
+          "y": 9.5,
+          "w": 112.4375,
+          "h": 44,
+          "right": 955.34375,
+          "bottom": 53.5
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 962.34375,
+          "y": 9.5,
+          "w": 106.46875,
+          "h": 44,
+          "right": 1068.8125,
+          "bottom": 53.5
+        },
+        {
+          "name": "Xuất bản",
+          "x": 1075.8125,
+          "y": 9.5,
+          "w": 104.1875,
+          "h": 44,
+          "right": 1180,
+          "bottom": 53.5
+        }
+      ]
+    },
+    {
+      "name": "Stable invitation iframe: 1200x800",
+      "passed": true
+    },
+    {
+      "name": "No outer page overflow 1440x900",
+      "passed": true,
+      "evidence": {
+        "w": 1440,
+        "h": 900,
+        "cw": 1440,
+        "ch": 900
+      }
+    },
+    {
+      "name": "Canvas fits 1440x900",
+      "passed": true,
+      "evidence": {
+        "width": 1440,
+        "height": 900,
+        "document": {
+          "w": 1440,
+          "h": 900,
+          "cw": 1440,
+          "ch": 900
+        },
+        "viewport": {
+          "x": 364,
+          "y": 123.5,
+          "w": 776,
+          "h": 670.5,
+          "right": 1140,
+          "bottom": 794
+        },
+        "frame": {
+          "x": 522,
+          "y": 135.5,
+          "w": 460,
+          "h": 642.4906616210938,
+          "right": 982,
+          "bottom": 777.9906616210938
+        },
+        "actions": [
+          {
+            "name": "Xem trước",
+            "x": 1082.90625,
+            "y": 9.5,
+            "w": 112.4375,
+            "h": 44,
+            "right": 1195.34375,
+            "bottom": 53.5
+          },
+          {
+            "name": "Lưu nháp",
+            "x": 1202.34375,
+            "y": 9.5,
+            "w": 106.46875,
+            "h": 44,
+            "right": 1308.8125,
+            "bottom": 53.5
+          },
+          {
+            "name": "Xuất bản",
+            "x": 1315.8125,
+            "y": 9.5,
+            "w": 104.1875,
+            "h": 44,
+            "right": 1420,
+            "bottom": 53.5
+          }
+        ]
+      }
+    },
+    {
+      "name": "Toolbar fits 1440x900",
+      "passed": true,
+      "evidence": [
+        {
+          "name": "Xem trước",
+          "x": 1082.90625,
+          "y": 9.5,
+          "w": 112.4375,
+          "h": 44,
+          "right": 1195.34375,
+          "bottom": 53.5
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 1202.34375,
+          "y": 9.5,
+          "w": 106.46875,
+          "h": 44,
+          "right": 1308.8125,
+          "bottom": 53.5
+        },
+        {
+          "name": "Xuất bản",
+          "x": 1315.8125,
+          "y": 9.5,
+          "w": 104.1875,
+          "h": 44,
+          "right": 1420,
+          "bottom": 53.5
+        }
+      ]
+    },
+    {
+      "name": "Stable invitation iframe: 1440x900",
+      "passed": true
+    },
+    {
+      "name": "No outer page overflow 1920x1080",
+      "passed": true,
+      "evidence": {
+        "w": 1920,
+        "h": 1080,
+        "cw": 1920,
+        "ch": 1080
+      }
+    },
+    {
+      "name": "Canvas fits 1920x1080",
+      "passed": true,
+      "evidence": {
+        "width": 1920,
+        "height": 1080,
+        "document": {
+          "w": 1920,
+          "h": 1080,
+          "cw": 1920,
+          "ch": 1080
+        },
+        "viewport": {
+          "x": 364,
+          "y": 123.5,
+          "w": 1256,
+          "h": 850.5,
+          "right": 1620,
+          "bottom": 974
+        },
+        "frame": {
+          "x": 762,
+          "y": 135.5,
+          "w": 460,
+          "h": 822.494384765625,
+          "right": 1222,
+          "bottom": 957.994384765625
+        },
+        "actions": [
+          {
+            "name": "Xem trước",
+            "x": 1562.90625,
+            "y": 9.5,
+            "w": 112.4375,
+            "h": 44,
+            "right": 1675.34375,
+            "bottom": 53.5
+          },
+          {
+            "name": "Lưu nháp",
+            "x": 1682.34375,
+            "y": 9.5,
+            "w": 106.46875,
+            "h": 44,
+            "right": 1788.8125,
+            "bottom": 53.5
+          },
+          {
+            "name": "Xuất bản",
+            "x": 1795.8125,
+            "y": 9.5,
+            "w": 104.1875,
+            "h": 44,
+            "right": 1900,
+            "bottom": 53.5
+          }
+        ]
+      }
+    },
+    {
+      "name": "Toolbar fits 1920x1080",
+      "passed": true,
+      "evidence": [
+        {
+          "name": "Xem trước",
+          "x": 1562.90625,
+          "y": 9.5,
+          "w": 112.4375,
+          "h": 44,
+          "right": 1675.34375,
+          "bottom": 53.5
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 1682.34375,
+          "y": 9.5,
+          "w": 106.46875,
+          "h": 44,
+          "right": 1788.8125,
+          "bottom": 53.5
+        },
+        {
+          "name": "Xuất bản",
+          "x": 1795.8125,
+          "y": 9.5,
+          "w": 104.1875,
+          "h": 44,
+          "right": 1900,
+          "bottom": 53.5
+        }
+      ]
+    },
+    {
+      "name": "Stable invitation iframe: 1920x1080",
+      "passed": true
+    },
+    {
+      "name": "No outer page overflow 844x390",
+      "passed": true,
+      "evidence": {
+        "w": 844,
+        "h": 390,
+        "cw": 844,
+        "ch": 390
+      }
+    },
+    {
+      "name": "Canvas fits 844x390",
+      "passed": true,
+      "evidence": {
+        "width": 844,
+        "height": 390,
+        "document": {
+          "w": 844,
+          "h": 390,
+          "cw": 844,
+          "ch": 390
+        },
+        "viewport": {
+          "x": 0,
+          "y": 137.5,
+          "w": 844,
+          "h": 186.5,
+          "right": 844,
+          "bottom": 324
+        },
+        "frame": {
+          "x": 188,
+          "y": 143.5,
+          "w": 460,
+          "h": 822.494384765625,
+          "right": 648,
+          "bottom": 965.994384765625
+        },
+        "actions": [
+          {
+            "name": "Nội dung",
+            "x": 14,
+            "y": 62,
+            "w": 158.390625,
+            "h": 44,
+            "right": 172.390625,
+            "bottom": 106
+          },
+          {
+            "name": "Thuộc tính",
+            "x": 178.390625,
+            "y": 62,
+            "w": 158.40625,
+            "h": 44,
+            "right": 336.796875,
+            "bottom": 106
+          },
+          {
+            "name": "Xem trước",
+            "x": 342.796875,
+            "y": 62,
+            "w": 158.390625,
+            "h": 44,
+            "right": 501.1875,
+            "bottom": 106
+          },
+          {
+            "name": "Lưu nháp",
+            "x": 507.1875,
+            "y": 62,
+            "w": 158.40625,
+            "h": 44,
+            "right": 665.59375,
+            "bottom": 106
+          },
+          {
+            "name": "Xuất bản",
+            "x": 671.59375,
+            "y": 62,
+            "w": 158.390625,
+            "h": 44,
+            "right": 829.984375,
+            "bottom": 106
+          }
+        ]
+      }
+    },
+    {
+      "name": "Toolbar fits 844x390",
+      "passed": true,
+      "evidence": [
+        {
+          "name": "Nội dung",
+          "x": 14,
+          "y": 62,
+          "w": 158.390625,
+          "h": 44,
+          "right": 172.390625,
+          "bottom": 106
+        },
+        {
+          "name": "Thuộc tính",
+          "x": 178.390625,
+          "y": 62,
+          "w": 158.40625,
+          "h": 44,
+          "right": 336.796875,
+          "bottom": 106
+        },
+        {
+          "name": "Xem trước",
+          "x": 342.796875,
+          "y": 62,
+          "w": 158.390625,
+          "h": 44,
+          "right": 501.1875,
+          "bottom": 106
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 507.1875,
+          "y": 62,
+          "w": 158.40625,
+          "h": 44,
+          "right": 665.59375,
+          "bottom": 106
+        },
+        {
+          "name": "Xuất bản",
+          "x": 671.59375,
+          "y": 62,
+          "w": 158.390625,
+          "h": 44,
+          "right": 829.984375,
+          "bottom": 106
+        }
+      ]
+    },
+    {
+      "name": "Stable invitation iframe: 844x390",
+      "passed": true
+    },
+    {
+      "name": "Content sections start collapsed",
+      "passed": true
+    },
+    {
+      "name": "Checklist remains available but collapsed",
+      "passed": true
+    },
+    {
+      "name": "Photo tray starts collapsed",
+      "passed": true
+    },
+    {
+      "name": "Enter opens content section",
+      "passed": true
+    },
+    {
+      "name": "Space collapses content section",
+      "passed": true
+    },
+    {
+      "name": "All seven secondary canvas controls remain available",
+      "passed": true
+    },
+    {
+      "name": "Accessible names: canvas tools popover",
+      "passed": true,
+      "evidence": {
+        "controls": 29,
+        "missing": []
+      }
+    },
+    {
+      "name": "Open tools menu stays inside viewport after resize",
+      "passed": true
+    },
+    {
+      "name": "Escape returns focus from tools menu",
+      "passed": true
+    },
+    {
+      "name": "Stable invitation iframe: minimal disclosure",
+      "passed": true
+    },
+    {
+      "name": "Enter opens only content panel",
+      "passed": true,
+      "evidence": {
+        "ids": [
+          "editor-library-panel"
+        ],
+        "focusInside": true
+      }
+    },
+    {
+      "name": "Accessible names: content quick",
+      "passed": true,
+      "evidence": {
+        "controls": 11,
+        "missing": []
+      }
+    },
+    {
+      "name": "Compact touch targets: content quick",
+      "passed": true,
+      "evidence": {
+        "count": 95,
+        "small": []
+      }
+    },
+    {
+      "name": "Text field focus keeps editing panel open",
+      "passed": true,
+      "evidence": {
+        "ids": [
+          "editor-library-panel"
+        ],
+        "focusInside": true
+      }
+    },
+    {
+      "name": "Space on font shortcut opens inspector",
+      "passed": true,
+      "evidence": {
+        "ids": [
+          "editor-inspector-panel"
+        ],
+        "focusInside": true
+      }
+    },
+    {
+      "name": "Accessible names: selected text",
+      "passed": true,
+      "evidence": {
+        "controls": 27,
+        "missing": []
+      }
+    },
+    {
+      "name": "Compact touch targets: selected text",
+      "passed": true,
+      "evidence": {
+        "count": 24,
+        "small": []
+      }
+    },
+    {
+      "name": "Text color swatches are44px",
+      "passed": true,
+      "evidence": [
+        {
+          "w": 44,
+          "h": 44
+        },
+        {
+          "w": 44,
+          "h": 44
+        },
+        {
+          "w": 44,
+          "h": 44
+        },
+        {
+          "w": 44,
+          "h": 44
+        },
+        {
+          "w": 44,
+          "h": 44
+        },
+        {
+          "w": 44,
+          "h": 44
+        },
+        {
+          "w": 44,
+          "h": 44
+        },
+        {
+          "w": 44,
+          "h": 44
+        },
+        {
+          "w": 44,
+          "h": 44
+        },
+        {
+          "w": 44,
+          "h": 44
+        }
+      ]
+    },
+    {
+      "name": "Stable invitation iframe: text properties shortcut",
+      "passed": true
+    },
+    {
+      "name": "Space opens properties panel",
+      "passed": true,
+      "evidence": {
+        "ids": [
+          "editor-inspector-panel"
+        ],
+        "focusInside": true
+      }
+    },
+    {
+      "name": "Touch photo slot opens inspector",
+      "passed": true,
+      "evidence": {
+        "ids": [
+          "editor-inspector-panel"
+        ],
+        "focusInside": true
+      }
+    },
+    {
+      "name": "Accessible names: selected photo",
+      "passed": true,
+      "evidence": {
+        "controls": 24,
+        "missing": []
+      }
+    },
+    {
+      "name": "Compact touch targets: selected photo",
+      "passed": true,
+      "evidence": {
+        "count": 19,
+        "small": []
+      }
+    },
+    {
+      "name": "Touched photo is selected",
+      "passed": true
+    },
+    {
+      "name": "Stable invitation iframe: photo touch",
+      "passed": true
+    },
+    {
+      "name": "Touch opens content panel",
+      "passed": true,
+      "evidence": {
+        "ids": [
+          "editor-library-panel"
+        ],
+        "focusInside": true
+      }
+    },
+    {
+      "name": "Checklist Điền tên opens content",
+      "passed": true,
+      "evidence": {
+        "ids": [
+          "editor-library-panel"
+        ],
+        "focusInside": true
+      }
+    },
+    {
+      "name": "Checklist destination Điền tên",
+      "passed": true
+    },
+    {
+      "name": "Checklist Chọn ngày opens content",
+      "passed": true,
+      "evidence": {
+        "ids": [
+          "editor-library-panel"
+        ],
+        "focusInside": true
+      }
+    },
+    {
+      "name": "Checklist destination Chọn ngày",
+      "passed": true
+    },
+    {
+      "name": "Checklist Thêm địa điểm opens content",
+      "passed": true,
+      "evidence": {
+        "ids": [
+          "editor-library-panel"
+        ],
+        "focusInside": true
+      }
+    },
+    {
+      "name": "Checklist destination Thêm địa điểm",
+      "passed": true
+    },
+    {
+      "name": "Checklist Gắn link opens content",
+      "passed": true,
+      "evidence": {
+        "ids": [
+          "editor-library-panel"
+        ],
+        "focusInside": true
+      }
+    },
+    {
+      "name": "Checklist destination Gắn link",
+      "passed": true
+    },
+    {
+      "name": "Checklist Đổi ảnh opens content",
+      "passed": true,
+      "evidence": {
+        "ids": [
+          "editor-library-panel"
+        ],
+        "focusInside": true
+      }
+    },
+    {
+      "name": "Checklist destination Đổi ảnh",
+      "passed": true
+    },
+    {
+      "name": "Checklist Cài đặt QR opens content",
+      "passed": true,
+      "evidence": {
+        "ids": [
+          "editor-library-panel"
+        ],
+        "focusInside": true
+      }
+    },
+    {
+      "name": "Checklist destination Cài đặt QR",
+      "passed": true
+    },
+    {
+      "name": "Accessible names: tool 0",
+      "passed": true,
+      "evidence": {
+        "controls": 11,
+        "missing": []
+      }
+    },
+    {
+      "name": "Compact touch targets: tool 0",
+      "passed": true,
+      "evidence": {
+        "count": 95,
+        "small": []
+      }
+    },
+    {
+      "name": "No horizontal panel overflow tool 0",
+      "passed": true
+    },
+    {
+      "name": "Accessible names: tool 1",
+      "passed": true,
+      "evidence": {
+        "controls": 77,
+        "missing": []
+      }
+    },
+    {
+      "name": "Compact touch targets: tool 1",
+      "passed": true,
+      "evidence": {
+        "count": 42,
+        "small": []
+      }
+    },
+    {
+      "name": "No horizontal panel overflow tool 1",
+      "passed": true
+    },
+    {
+      "name": "Accessible names: tool 2",
+      "passed": true,
+      "evidence": {
+        "controls": 28,
+        "missing": []
+      }
+    },
+    {
+      "name": "Compact touch targets: tool 2",
+      "passed": true,
+      "evidence": {
+        "count": 11,
+        "small": []
+      }
+    },
+    {
+      "name": "No horizontal panel overflow tool 2",
+      "passed": true
+    },
+    {
+      "name": "Calendar time fields stack and are readable at320",
+      "passed": true,
+      "evidence": {
+        "a": {
+          "x": 101,
+          "y": 603.5,
+          "width": 178,
+          "height": 44,
+          "top": 603.5,
+          "right": 279,
+          "bottom": 647.5,
+          "left": 101
+        },
+        "b": {
+          "x": 101,
+          "y": 674,
+          "width": 178,
+          "height": 44,
+          "top": 674,
+          "right": 279,
+          "bottom": 718,
+          "left": 101
+        }
+      }
+    },
+    {
+      "name": "Accessible names: tool 3",
+      "passed": true,
+      "evidence": {
+        "controls": 68,
+        "missing": []
+      }
+    },
+    {
+      "name": "Compact touch targets: tool 3",
+      "passed": true,
+      "evidence": {
+        "count": 64,
+        "small": []
+      }
+    },
+    {
+      "name": "No horizontal panel overflow tool 3",
+      "passed": true
+    },
+    {
+      "name": "Accessible names: tool 4",
+      "passed": true,
+      "evidence": {
+        "controls": 16,
+        "missing": []
+      }
+    },
+    {
+      "name": "Compact touch targets: tool 4",
+      "passed": true,
+      "evidence": {
+        "count": 8,
+        "small": []
+      }
+    },
+    {
+      "name": "No horizontal panel overflow tool 4",
+      "passed": true
+    },
+    {
+      "name": "QR upload readable at320",
+      "passed": true,
+      "evidence": {
+        "img": {
+          "x": 150,
+          "y": 310.78125,
+          "width": 80,
+          "height": 80,
+          "top": 310.78125,
+          "right": 230,
+          "bottom": 390.78125,
+          "left": 150
+        },
+        "text": {
+          "x": 116,
+          "y": 402.78125,
+          "width": 148,
+          "height": 87,
+          "top": 402.78125,
+          "right": 264,
+          "bottom": 489.78125,
+          "left": 116
+        },
+        "label": {
+          "x": 116,
+          "y": 441.78125,
+          "width": 148,
+          "height": 48,
+          "top": 441.78125,
+          "right": 264,
+          "bottom": 489.78125,
+          "left": 116
+        }
+      }
+    },
+    {
+      "name": "Accessible names: advanced tool 5",
+      "passed": true,
+      "evidence": {
+        "controls": 182,
+        "missing": []
+      }
+    },
+    {
+      "name": "Compact touch targets: advanced tool 5",
+      "passed": true,
+      "evidence": {
+        "count": 181,
+        "small": []
+      }
+    },
+    {
+      "name": "Accessible names: advanced tool 6",
+      "passed": true,
+      "evidence": {
+        "controls": 167,
+        "missing": []
+      }
+    },
+    {
+      "name": "Compact touch targets: advanced tool 6",
+      "passed": true,
+      "evidence": {
+        "count": 167,
+        "small": []
+      }
+    },
+    {
+      "name": "Accessible names: advanced tool 7",
+      "passed": true,
+      "evidence": {
+        "controls": 10,
+        "missing": []
+      }
+    },
+    {
+      "name": "Compact touch targets: advanced tool 7",
+      "passed": true,
+      "evidence": {
+        "count": 10,
+        "small": []
+      }
+    },
+    {
+      "name": "Accessible names: settings",
+      "passed": true,
+      "evidence": {
+        "controls": 14,
+        "missing": []
+      }
+    },
+    {
+      "name": "Compact touch targets: settings",
+      "passed": true,
+      "evidence": {
+        "count": 11,
+        "small": []
+      }
+    },
+    {
+      "name": "All demo controls fit and can be hit 320x740",
+      "passed": true,
+      "evidence": {
+        "panel": {
+          "x": 10,
+          "y": 536,
+          "width": 300,
+          "height": 192,
+          "top": 536,
+          "right": 310,
+          "bottom": 728,
+          "left": 10
+        },
+        "viewport": {
+          "x": 0,
+          "y": 189,
+          "width": 320,
+          "height": 299,
+          "top": 189,
+          "right": 320,
+          "bottom": 488,
+          "left": 0
+        },
+        "buttons": [
+          {
+            "name": "Tắt tiếng",
+            "x": 254,
+            "y": 548,
+            "width": 44,
+            "height": 44,
+            "top": 548,
+            "right": 298,
+            "bottom": 592,
+            "left": 254,
+            "hit": true
+          },
+          {
+            "name": "Tạm dừng",
+            "x": 22,
+            "y": 616,
+            "width": 100.734375,
+            "height": 44,
+            "top": 616,
+            "right": 122.734375,
+            "bottom": 660,
+            "left": 22,
+            "hit": true
+          },
+          {
+            "name": "Phát lại từ đầu",
+            "x": 128.734375,
+            "y": 616,
+            "width": 80.421875,
+            "height": 44,
+            "top": 616,
+            "right": 209.15625,
+            "bottom": 660,
+            "left": 128.734375,
+            "hit": true
+          },
+          {
+            "name": "0.75x",
+            "x": 24,
+            "y": 670,
+            "width": 45.453125,
+            "height": 44,
+            "top": 670,
+            "right": 69.453125,
+            "bottom": 714,
+            "left": 24,
+            "hit": true
+          },
+          {
+            "name": "1x",
+            "x": 71.453125,
+            "y": 670,
+            "width": 44,
+            "height": 44,
+            "top": 670,
+            "right": 115.453125,
+            "bottom": 714,
+            "left": 71.453125,
+            "hit": true
+          },
+          {
+            "name": "1.5x",
+            "x": 117.453125,
+            "y": 670,
+            "width": 44,
+            "height": 44,
+            "top": 670,
+            "right": 161.453125,
+            "bottom": 714,
+            "left": 117.453125,
+            "hit": true
+          },
+          {
+            "name": "Dừng Demo",
+            "x": 209.390625,
+            "y": 670,
+            "width": 88.609375,
+            "height": 44,
+            "top": 670,
+            "right": 298,
+            "bottom": 714,
+            "left": 209.390625,
+            "hit": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Demo touch targets44px 320x740",
+      "passed": true,
+      "evidence": [
+        {
+          "name": "Tắt tiếng",
+          "x": 254,
+          "y": 548,
+          "width": 44,
+          "height": 44,
+          "top": 548,
+          "right": 298,
+          "bottom": 592,
+          "left": 254,
+          "hit": true
+        },
+        {
+          "name": "Tạm dừng",
+          "x": 22,
+          "y": 616,
+          "width": 100.734375,
+          "height": 44,
+          "top": 616,
+          "right": 122.734375,
+          "bottom": 660,
+          "left": 22,
+          "hit": true
+        },
+        {
+          "name": "Phát lại từ đầu",
+          "x": 128.734375,
+          "y": 616,
+          "width": 80.421875,
+          "height": 44,
+          "top": 616,
+          "right": 209.15625,
+          "bottom": 660,
+          "left": 128.734375,
+          "hit": true
+        },
+        {
+          "name": "0.75x",
+          "x": 24,
+          "y": 670,
+          "width": 45.453125,
+          "height": 44,
+          "top": 670,
+          "right": 69.453125,
+          "bottom": 714,
+          "left": 24,
+          "hit": true
+        },
+        {
+          "name": "1x",
+          "x": 71.453125,
+          "y": 670,
+          "width": 44,
+          "height": 44,
+          "top": 670,
+          "right": 115.453125,
+          "bottom": 714,
+          "left": 71.453125,
+          "hit": true
+        },
+        {
+          "name": "1.5x",
+          "x": 117.453125,
+          "y": 670,
+          "width": 44,
+          "height": 44,
+          "top": 670,
+          "right": 161.453125,
+          "bottom": 714,
+          "left": 117.453125,
+          "hit": true
+        },
+        {
+          "name": "Dừng Demo",
+          "x": 209.390625,
+          "y": 670,
+          "width": 88.609375,
+          "height": 44,
+          "top": 670,
+          "right": 298,
+          "bottom": 714,
+          "left": 209.390625,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "name": "Canvas remains usable during demo 320x740",
+      "passed": true,
+      "evidence": {
+        "x": 0,
+        "y": 189,
+        "width": 320,
+        "height": 299,
+        "top": 189,
+        "right": 320,
+        "bottom": 488,
+        "left": 0
+      }
+    },
+    {
+      "name": "Accessible names: inline demo 320x740",
+      "passed": true,
+      "evidence": {
+        "controls": 14,
+        "missing": []
+      }
+    },
+    {
+      "name": "Actual stop returns dock 320x740",
+      "passed": true
+    },
+    {
+      "name": "Stable invitation iframe: demo stopped 320x740",
+      "passed": true
+    },
+    {
+      "name": "All demo controls fit and can be hit 320x568",
+      "passed": true,
+      "evidence": {
+        "panel": {
+          "x": 10,
+          "y": 364,
+          "width": 300,
+          "height": 192,
+          "top": 364,
+          "right": 310,
+          "bottom": 556,
+          "left": 10
+        },
+        "viewport": {
+          "x": 0,
+          "y": 156,
+          "width": 320,
+          "height": 208,
+          "top": 156,
+          "right": 320,
+          "bottom": 364,
+          "left": 0
+        },
+        "buttons": [
+          {
+            "name": "Tắt tiếng",
+            "x": 254,
+            "y": 376,
+            "width": 44,
+            "height": 44,
+            "top": 376,
+            "right": 298,
+            "bottom": 420,
+            "left": 254,
+            "hit": true
+          },
+          {
+            "name": "Tạm dừng",
+            "x": 22,
+            "y": 444,
+            "width": 100.734375,
+            "height": 44,
+            "top": 444,
+            "right": 122.734375,
+            "bottom": 488,
+            "left": 22,
+            "hit": true
+          },
+          {
+            "name": "Phát lại từ đầu",
+            "x": 128.734375,
+            "y": 444,
+            "width": 80.421875,
+            "height": 44,
+            "top": 444,
+            "right": 209.15625,
+            "bottom": 488,
+            "left": 128.734375,
+            "hit": true
+          },
+          {
+            "name": "0.75x",
+            "x": 24,
+            "y": 498,
+            "width": 45.453125,
+            "height": 44,
+            "top": 498,
+            "right": 69.453125,
+            "bottom": 542,
+            "left": 24,
+            "hit": true
+          },
+          {
+            "name": "1x",
+            "x": 71.453125,
+            "y": 498,
+            "width": 44,
+            "height": 44,
+            "top": 498,
+            "right": 115.453125,
+            "bottom": 542,
+            "left": 71.453125,
+            "hit": true
+          },
+          {
+            "name": "1.5x",
+            "x": 117.453125,
+            "y": 498,
+            "width": 44,
+            "height": 44,
+            "top": 498,
+            "right": 161.453125,
+            "bottom": 542,
+            "left": 117.453125,
+            "hit": true
+          },
+          {
+            "name": "Dừng Demo",
+            "x": 209.390625,
+            "y": 498,
+            "width": 88.609375,
+            "height": 44,
+            "top": 498,
+            "right": 298,
+            "bottom": 542,
+            "left": 209.390625,
+            "hit": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Demo touch targets44px 320x568",
+      "passed": true,
+      "evidence": [
+        {
+          "name": "Tắt tiếng",
+          "x": 254,
+          "y": 376,
+          "width": 44,
+          "height": 44,
+          "top": 376,
+          "right": 298,
+          "bottom": 420,
+          "left": 254,
+          "hit": true
+        },
+        {
+          "name": "Tạm dừng",
+          "x": 22,
+          "y": 444,
+          "width": 100.734375,
+          "height": 44,
+          "top": 444,
+          "right": 122.734375,
+          "bottom": 488,
+          "left": 22,
+          "hit": true
+        },
+        {
+          "name": "Phát lại từ đầu",
+          "x": 128.734375,
+          "y": 444,
+          "width": 80.421875,
+          "height": 44,
+          "top": 444,
+          "right": 209.15625,
+          "bottom": 488,
+          "left": 128.734375,
+          "hit": true
+        },
+        {
+          "name": "0.75x",
+          "x": 24,
+          "y": 498,
+          "width": 45.453125,
+          "height": 44,
+          "top": 498,
+          "right": 69.453125,
+          "bottom": 542,
+          "left": 24,
+          "hit": true
+        },
+        {
+          "name": "1x",
+          "x": 71.453125,
+          "y": 498,
+          "width": 44,
+          "height": 44,
+          "top": 498,
+          "right": 115.453125,
+          "bottom": 542,
+          "left": 71.453125,
+          "hit": true
+        },
+        {
+          "name": "1.5x",
+          "x": 117.453125,
+          "y": 498,
+          "width": 44,
+          "height": 44,
+          "top": 498,
+          "right": 161.453125,
+          "bottom": 542,
+          "left": 117.453125,
+          "hit": true
+        },
+        {
+          "name": "Dừng Demo",
+          "x": 209.390625,
+          "y": 498,
+          "width": 88.609375,
+          "height": 44,
+          "top": 498,
+          "right": 298,
+          "bottom": 542,
+          "left": 209.390625,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "name": "Canvas remains usable during demo 320x568",
+      "passed": true,
+      "evidence": {
+        "x": 0,
+        "y": 156,
+        "width": 320,
+        "height": 208,
+        "top": 156,
+        "right": 320,
+        "bottom": 364,
+        "left": 0
+      }
+    },
+    {
+      "name": "Accessible names: inline demo 320x568",
+      "passed": true,
+      "evidence": {
+        "controls": 14,
+        "missing": []
+      }
+    },
+    {
+      "name": "Actual stop returns dock 320x568",
+      "passed": true
+    },
+    {
+      "name": "Stable invitation iframe: demo stopped 320x568",
+      "passed": true
+    },
+    {
+      "name": "All demo controls fit and can be hit 844x390",
+      "passed": true,
+      "evidence": {
+        "panel": {
+          "x": 10,
+          "y": 318,
+          "width": 824,
+          "height": 60,
+          "top": 318,
+          "right": 834,
+          "bottom": 378,
+          "left": 10
+        },
+        "viewport": {
+          "x": 0,
+          "y": 137.5,
+          "width": 844,
+          "height": 180.5,
+          "top": 137.5,
+          "right": 844,
+          "bottom": 318,
+          "left": 0
+        },
+        "buttons": [
+          {
+            "name": "Tắt tiếng",
+            "x": 16,
+            "y": 326,
+            "width": 44,
+            "height": 44,
+            "top": 326,
+            "right": 60,
+            "bottom": 370,
+            "left": 16,
+            "hit": true
+          },
+          {
+            "name": "Tạm dừng",
+            "x": 68,
+            "y": 326,
+            "width": 100.734375,
+            "height": 44,
+            "top": 326,
+            "right": 168.734375,
+            "bottom": 370,
+            "left": 68,
+            "hit": true
+          },
+          {
+            "name": "Phát lại từ đầu",
+            "x": 174.734375,
+            "y": 326,
+            "width": 80.421875,
+            "height": 44,
+            "top": 326,
+            "right": 255.15625,
+            "bottom": 370,
+            "left": 174.734375,
+            "hit": true
+          },
+          {
+            "name": "0.75x",
+            "x": 265.15625,
+            "y": 326,
+            "width": 45.453125,
+            "height": 44,
+            "top": 326,
+            "right": 310.609375,
+            "bottom": 370,
+            "left": 265.15625,
+            "hit": true
+          },
+          {
+            "name": "1x",
+            "x": 312.609375,
+            "y": 326,
+            "width": 44,
+            "height": 44,
+            "top": 326,
+            "right": 356.609375,
+            "bottom": 370,
+            "left": 312.609375,
+            "hit": true
+          },
+          {
+            "name": "1.5x",
+            "x": 358.609375,
+            "y": 326,
+            "width": 44,
+            "height": 44,
+            "top": 326,
+            "right": 402.609375,
+            "bottom": 370,
+            "left": 358.609375,
+            "hit": true
+          },
+          {
+            "name": "Dừng Demo",
+            "x": 412.609375,
+            "y": 326,
+            "width": 88.609375,
+            "height": 44,
+            "top": 326,
+            "right": 501.21875,
+            "bottom": 370,
+            "left": 412.609375,
+            "hit": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Demo touch targets44px 844x390",
+      "passed": true,
+      "evidence": [
+        {
+          "name": "Tắt tiếng",
+          "x": 16,
+          "y": 326,
+          "width": 44,
+          "height": 44,
+          "top": 326,
+          "right": 60,
+          "bottom": 370,
+          "left": 16,
+          "hit": true
+        },
+        {
+          "name": "Tạm dừng",
+          "x": 68,
+          "y": 326,
+          "width": 100.734375,
+          "height": 44,
+          "top": 326,
+          "right": 168.734375,
+          "bottom": 370,
+          "left": 68,
+          "hit": true
+        },
+        {
+          "name": "Phát lại từ đầu",
+          "x": 174.734375,
+          "y": 326,
+          "width": 80.421875,
+          "height": 44,
+          "top": 326,
+          "right": 255.15625,
+          "bottom": 370,
+          "left": 174.734375,
+          "hit": true
+        },
+        {
+          "name": "0.75x",
+          "x": 265.15625,
+          "y": 326,
+          "width": 45.453125,
+          "height": 44,
+          "top": 326,
+          "right": 310.609375,
+          "bottom": 370,
+          "left": 265.15625,
+          "hit": true
+        },
+        {
+          "name": "1x",
+          "x": 312.609375,
+          "y": 326,
+          "width": 44,
+          "height": 44,
+          "top": 326,
+          "right": 356.609375,
+          "bottom": 370,
+          "left": 312.609375,
+          "hit": true
+        },
+        {
+          "name": "1.5x",
+          "x": 358.609375,
+          "y": 326,
+          "width": 44,
+          "height": 44,
+          "top": 326,
+          "right": 402.609375,
+          "bottom": 370,
+          "left": 358.609375,
+          "hit": true
+        },
+        {
+          "name": "Dừng Demo",
+          "x": 412.609375,
+          "y": 326,
+          "width": 88.609375,
+          "height": 44,
+          "top": 326,
+          "right": 501.21875,
+          "bottom": 370,
+          "left": 412.609375,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "name": "Canvas remains usable during demo 844x390",
+      "passed": true,
+      "evidence": {
+        "x": 0,
+        "y": 137.5,
+        "width": 844,
+        "height": 180.5,
+        "top": 137.5,
+        "right": 844,
+        "bottom": 318,
+        "left": 0
+      }
+    },
+    {
+      "name": "Accessible names: inline demo 844x390",
+      "passed": true,
+      "evidence": {
+        "controls": 14,
+        "missing": []
+      }
+    },
+    {
+      "name": "Actual stop returns dock 844x390",
+      "passed": true
+    },
+    {
+      "name": "Stable invitation iframe: demo stopped 844x390",
+      "passed": true
+    },
+    {
+      "name": "Every dock action reachable at1200",
+      "passed": true,
+      "evidence": [
+        {
+          "name": "Mô phỏng cuộn mượt và phát nhạc như khách xem thực tế",
+          "left": 470.6875,
+          "right": 570.53125,
+          "hit": true
+        },
+        {
+          "name": "Công cụ xem thiệp",
+          "left": 573.53125,
+          "right": 650.296875,
+          "hit": true
+        },
+        {
+          "name": "Bấm để đổi nhanh: Cánh hoa đào -> Trái tim -> Ánh sao -> Tắt",
+          "left": 582.53125,
+          "right": 844.53125,
+          "hit": true
+        },
+        {
+          "name": "Nghe thử nhạc nền thiệp khi đang sửa",
+          "left": 582.53125,
+          "right": 844.53125,
+          "hit": true
+        },
+        {
+          "name": "Bật/Tắt chạy animation trực tiếp trên Canvas khi đang sửa",
+          "left": 582.53125,
+          "right": 844.53125,
+          "hit": true
+        },
+        {
+          "name": "Ruột thiệp (Đóng bìa)",
+          "left": 582.53125,
+          "right": 844.53125,
+          "hit": true
+        },
+        {
+          "name": "Xem & sửa Hộp quà mã QR Cô Dâu Chú Rể trên thiệp",
+          "left": 582.53125,
+          "right": 844.53125,
+          "hit": true
+        },
+        {
+          "name": "Cuộn lên đầu thiệp",
+          "left": 582.53125,
+          "right": 844.53125,
+          "hit": true
+        },
+        {
+          "name": "Cuộn xuống cuối thiệp",
+          "left": 582.53125,
+          "right": 844.53125,
+          "hit": true
+        },
+        {
+          "name": "Thu nhỏ",
+          "left": 653.296875,
+          "right": 685.296875,
+          "hit": true
+        },
+        {
+          "name": "Vừa khung làm việc",
+          "left": 689.296875,
+          "right": 737.296875,
+          "hit": true
+        },
+        {
+          "name": "Phóng to",
+          "left": 741.296875,
+          "right": 773.296875,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "name": "Real pointer zoom and fit work at1200",
+      "passed": true,
+      "evidence": {
+        "before": 460,
+        "smaller": 420,
+        "fitted": 460
+      }
+    },
+    {
+      "name": "Stable invitation iframe: desktop1200 zoom",
+      "passed": true
+    },
+    {
+      "name": "Reduced motion preserves controls without UI transitions",
+      "passed": true,
+      "evidence": {
+        "reduce": true,
+        "transition": "0s",
+        "scroll": "auto"
+      }
+    },
+    {
+      "name": "Long title does not overflow shell",
+      "passed": true
+    },
+    {
+      "name": "No uncaught browser exceptions",
+      "passed": true,
+      "evidence": []
+    }
+  ],
+  "screenshots": [
+    "responsive-workspace-320",
+    "responsive-workspace-390",
+    "responsive-workspace-768",
+    "responsive-workspace-1200",
+    "responsive-workspace-1440",
+    "responsive-minimal-desktop",
+    "responsive-text-inspector-390",
+    "responsive-photo-inspector-390",
+    "responsive-calendar-320",
+    "responsive-qr-320",
+    "responsive-advanced-tools-320",
+    "responsive-settings-320",
+    "responsive-demo-320x740",
+    "responsive-demo-320x568",
+    "responsive-demo-844x390",
+    "responsive-dock-1200",
+    "responsive-long-title-reduced-motion-320"
+  ],
+  "apiWritesIntercepted": [],
+  "limitations": [
+    "Chrome/Edge headless CDP, emulated viewport and synthesized keyboard/touch.",
+    "No physical device or Firefox/WebKit coverage.",
+    "All /api requests intercepted; no real account, database write or invitation publication."
+  ]
+}

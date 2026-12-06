@@ -14,7 +14,10 @@ public record GuestResponseDto(
         String dietaryNote,
         String wishMessage,
         String songRequest,
-        Instant createdAt
+        Instant createdAt,
+        String eventId,
+        String responseKind,
+        String wishStatus
 ) {
 }
 

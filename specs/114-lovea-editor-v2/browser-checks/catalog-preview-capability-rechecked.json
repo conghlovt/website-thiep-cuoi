@@ -1,0 +1,128 @@
+{
+  "startedAt": "2026-12-05T18:56:23.131Z",
+  "templates": [
+    {
+      "code": "C19",
+      "templateId": "cl-thiep-cuoi-19",
+      "evidence": {
+        "bodyPhotoDecoded": true,
+        "bodyMatchesAsset": true,
+        "coverPresent": true,
+        "photoLinked": false,
+        "coverMatchesAsset": true,
+        "coverDecoded": true,
+        "sourceUnchanged": true
+      },
+      "guestUpdatePreservesPhoto": true,
+      "passed": true
+    },
+    {
+      "code": "C60",
+      "templateId": "cl-thiep-cuoi-60",
+      "evidence": {
+        "bodyPhotoDecoded": true,
+        "bodyMatchesAsset": true,
+        "coverPresent": true,
+        "photoLinked": false,
+        "coverMatchesAsset": true,
+        "coverDecoded": true,
+        "sourceUnchanged": true
+      },
+      "guestUpdatePreservesPhoto": true,
+      "passed": true
+    },
+    {
+      "code": "C54",
+      "templateId": "cl-thiep-cuoi-54",
+      "evidence": {
+        "bodyPhotoDecoded": true,
+        "bodyMatchesAsset": true,
+        "coverPresent": true,
+        "photoLinked": false,
+        "coverMatchesAsset": true,
+        "coverDecoded": true,
+        "sourceUnchanged": true
+      },
+      "guestUpdatePreservesPhoto": true,
+      "passed": true
+    },
+    {
+      "code": "C29",
+      "templateId": "cl-thiep-cuoi-29",
+      "evidence": {
+        "bodyPhotoDecoded": true,
+        "bodyMatchesAsset": true,
+        "coverPresent": true,
+        "photoLinked": false,
+        "coverMatchesAsset": true,
+        "coverDecoded": true,
+        "sourceUnchanged": true
+      },
+      "guestUpdatePreservesPhoto": true,
+      "passed": true
+    },
+    {
+      "code": "C58",
+      "templateId": "cl-thiep-cuoi-58",
+      "evidence": {
+        "bodyPhotoDecoded": true,
+        "bodyMatchesAsset": true,
+        "coverPresent": true,
+        "photoLinked": false,
+        "coverMatchesAsset": true,
+        "coverDecoded": true,
+        "sourceUnchanged": true
+      },
+      "guestUpdatePreservesPhoto": true,
+      "passed": true
+    },
+    {
+      "code": "C62",
+      "templateId": "cl-thiep-cuoi-62",
+      "evidence": {
+        "bodyPhotoDecoded": true,
+        "bodyMatchesAsset": true,
+        "coverPresent": true,
+        "photoLinked": false,
+        "coverMatchesAsset": true,
+        "coverDecoded": true,
+        "sourceUnchanged": true
+      },
+      "guestUpdatePreservesPhoto": true,
+      "passed": true
+    },
+    {
+      "code": "C59",
+      "templateId": "cl-thiep-cuoi-59",
+      "evidence": {
+        "bodyPhotoDecoded": true,
+        "bodyMatchesAsset": true,
+        "coverPresent": true,
+        "photoLinked": false,
+        "coverMatchesAsset": true,
+        "coverDecoded": true,
+        "sourceUnchanged": true
+      },
+      "guestUpdatePreservesPhoto": true,
+      "passed": true
+    },
+    {
+      "code": "C133",
+      "templateId": "cl-thiep-cuoi-133",
+      "evidence": {
+        "bodyPhotoDecoded": true,
+        "bodyMatchesAsset": true,
+        "coverPresent": true,
+        "photoLinked": false,
+        "coverMatchesAsset": true,
+        "coverDecoded": true,
+        "sourceUnchanged": true
+      },
+      "guestUpdatePreservesPhoto": true,
+      "passed": true
+    }
+  ],
+  "finishedAt": "2026-12-05T18:56:56.264Z",
+  "passed": 8,
+  "total": 8
+}

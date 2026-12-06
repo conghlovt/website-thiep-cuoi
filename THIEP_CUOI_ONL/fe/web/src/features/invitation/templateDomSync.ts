@@ -8,7 +8,7 @@ import { applyPerTemplateAnimations, checkPerTemplateScrollReveals } from './ani
 import { ensureTemplateFonts, getTemplateFontState } from './fonts/templateFontLoader';
 import type { TemplateImageOverrides } from './templateCleanImages';
 import { applySourceTemplate, getSourceTemplate } from './sourceTemplateRuntime';
-import { CINELOVE_OPENING_TRIGGERS, dismissFullscreenOpeningImmediately, hasFullscreenOpeningOverlay, setSourceOpening } from './sourceOpening';
+import { CINELOVE_OPENING_TRIGGERS, dismissFullscreenOpeningImmediately, hasFullscreenOpeningOverlay, setSourceOpening, waitForSourceOpeningComplete } from './sourceOpening';
 
 export { dismissFullscreenOpeningImmediately, hasFullscreenOpeningOverlay };
 
@@ -601,6 +601,7 @@ export function restoreEnvelope(doc: Document) {
 
 let activeDemoAnimationId: number | null = null;
 let activeDemoDoc: Document | null = null;
+let activeDemoCleanup: (() => void) | null = null;
 let activeMotionSpeed = 42;
 
 export function setMotionDemoSpeed(newSpeed: number) {
@@ -635,11 +636,14 @@ export function setTemplateAudioMuted(doc: Document | null | undefined, muted: b
 }
 
 export function stopMotionDemo(doc?: Document) {
+  if (doc && activeDemoDoc && doc !== activeDemoDoc) return;
+  const targetDoc = doc || activeDemoDoc;
+  activeDemoCleanup?.();
+  activeDemoCleanup = null;
   if (activeDemoAnimationId !== null) {
     cancelAnimationFrame(activeDemoAnimationId);
     activeDemoAnimationId = null;
   }
-  const targetDoc = doc || activeDemoDoc;
   if (targetDoc) {
     targetDoc.documentElement.style.scrollBehavior = '';
   }
@@ -839,7 +843,7 @@ export function startMotionDemo(
     options.onProgress?.(percentage);
   };
 
-  stopMotionDemo(doc);
+  stopMotionDemo();
   activeMotionSpeed = options.speed || 56;
 
   if (options.autoOpenEnvelope !== false && doc.documentElement.dataset.clCoverOpen !== 'true') {
@@ -893,6 +897,8 @@ export function startMotionDemo(
   let frameCounter = 0;
 
   let isRunning = true;
+  let delayedStart: number | undefined;
+  let cancelOpeningWait = () => {};
   let lastTime = performance.now();
   const startTime = Date.now();
 
@@ -929,7 +935,10 @@ export function startMotionDemo(
   };
 
   const cleanup = () => {
+    if (!isRunning) return;
     isRunning = false;
+    cancelOpeningWait();
+    if (delayedStart !== undefined) window.clearTimeout(delayedStart);
     if (activeDemoAnimationId !== null) {
       cancelAnimationFrame(activeDemoAnimationId);
       activeDemoAnimationId = null;
@@ -940,6 +949,7 @@ export function startMotionDemo(
     initialRoot?.removeEventListener('wheel', handleUserScroll);
     initialRoot?.removeEventListener('touchstart', handleTouchStart);
     initialRoot?.removeEventListener('touchmove', handleUserScroll);
+    if (activeDemoDoc === doc) { activeDemoCleanup = null; activeDemoDoc = null; }
   };
 
   targetWin.addEventListener('wheel', handleUserScroll, { passive: true });
@@ -950,6 +960,7 @@ export function startMotionDemo(
   initialRoot?.addEventListener('touchmove', handleUserScroll, { passive: true });
 
   activeDemoDoc = doc;
+  activeDemoCleanup = cleanup;
 
   const step = (now: number) => {
     if (!isRunning) return;
@@ -997,28 +1008,20 @@ export function startMotionDemo(
     activeDemoAnimationId = requestAnimationFrame(step);
   };
 
-  // Tự động cuộn xuống luôn ngay lập tức khi mở thiệp (delay mặc định = 0ms)
+  // The delay starts after cover completion, never during the opening animation.
   const delay = options.delayAfterOpenMs ?? 0;
-  if (delay <= 0) {
-    if (isRunning) {
+  cancelOpeningWait = waitForSourceOpeningComplete(doc, () => {
+    const start = () => {
+      if (!isRunning) return;
       lastTime = performance.now();
       cachedMaxScroll = readMaxScroll();
+      currentScrollY = isInternalRoot ? initialRoot.scrollTop : (targetWin.scrollY || doc.documentElement.scrollTop || (doc.body ? doc.body.scrollTop : 0) || 0);
       checkTemplateScrollReveals(doc);
       activeDemoAnimationId = requestAnimationFrame(step);
-    }
-  } else {
-    window.setTimeout(() => {
-      if (isRunning) {
-        lastTime = performance.now();
-        cachedMaxScroll = readMaxScroll();
-        currentScrollY = isInternalRoot
-          ? initialRoot.scrollTop
-          : (targetWin.scrollY || doc.documentElement.scrollTop || (doc.body ? doc.body.scrollTop : 0) || 0);
-        checkTemplateScrollReveals(doc);
-        activeDemoAnimationId = requestAnimationFrame(step);
-      }
-    }, delay);
-  }
+    };
+    if (delay <= 0) start();
+    else delayedStart = window.setTimeout(start, delay);
+  });
 
   return cleanup;
 }

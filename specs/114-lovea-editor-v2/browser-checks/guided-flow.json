@@ -1,0 +1,107 @@
+{
+  "checks": [
+    {
+      "name": "Guided mode is the default and all seven steps are directly available",
+      "passed": true
+    },
+    {
+      "name": "Toolbar identifies Lovea and the actual template",
+      "passed": true
+    },
+    {
+      "name": "Cover step has actual opening and preview controls",
+      "passed": true
+    },
+    {
+      "name": "Switching to advanced keeps the same iframe and document revision",
+      "passed": true
+    },
+    {
+      "name": "Returning to Guided keeps the selected step and history unchanged",
+      "passed": true
+    },
+    {
+      "name": "Selected step resumes after a full reload",
+      "passed": true
+    },
+    {
+      "name": "Review provides real validation and latest draft preview",
+      "passed": true
+    },
+    {
+      "name": "Preview installs the sandbox guard",
+      "passed": true
+    },
+    {
+      "name": "Ordinary Preview waits for the viewer and never treats click event as Run Demo",
+      "passed": true
+    },
+    {
+      "name": "Preview uses actual 390px iframe viewport",
+      "passed": true
+    },
+    {
+      "name": "Preview uses actual 768px iframe viewport",
+      "passed": true
+    },
+    {
+      "name": "Preview uses actual 1200px iframe viewport",
+      "passed": true
+    },
+    {
+      "name": "Guest preview safely personalizes the original cover without changing the document",
+      "passed": true
+    },
+    {
+      "name": "Preview blocks actual form submissions",
+      "passed": true
+    },
+    {
+      "name": "Workspace fits viewport 320",
+      "passed": true
+    },
+    {
+      "name": "Guided content sheet fits 320",
+      "passed": true
+    },
+    {
+      "name": "Workspace fits viewport 390",
+      "passed": true
+    },
+    {
+      "name": "Guided content sheet fits 390",
+      "passed": true
+    },
+    {
+      "name": "Workspace fits viewport 768",
+      "passed": true
+    },
+    {
+      "name": "Guided content sheet fits 768",
+      "passed": true
+    },
+    {
+      "name": "Workspace fits viewport 1024",
+      "passed": true
+    },
+    {
+      "name": "Guided content sheet fits 1024",
+      "passed": true
+    },
+    {
+      "name": "Workspace fits viewport 1440",
+      "passed": true
+    },
+    {
+      "name": "Workspace navigation never changes invitation content",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime error",
+      "passed": true,
+      "evidence": []
+    }
+  ],
+  "passed": 25,
+  "total": 25
+}

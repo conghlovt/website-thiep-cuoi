@@ -50,7 +50,7 @@ class OwnerRsvpSecurityTest {
         @Bean GuestResponseRepository responses() { return mock(GuestResponseRepository.class); }
         @Bean WeddingInvitationRepository invitations() { return mock(WeddingInvitationRepository.class); }
         @Bean RsvpService rsvp(GuestResponseRepository responses, WeddingInvitationRepository invitations) {
-            return new RsvpService(responses, invitations);
+            return new RsvpService(responses, invitations, mock(vn.thiepcuoi.guest.repository.GuestRepository.class), new tools.jackson.databind.ObjectMapper());
         }
     }
 
@@ -65,6 +65,8 @@ class OwnerRsvpSecurityTest {
         when(jwt.validateToken("other-test-token")).thenReturn(true); when(jwt.extractUserId("other-test-token")).thenReturn(OTHER);
         var invitations = context.getBean(WeddingInvitationRepository.class);
         var invitation = new WeddingInvitationEntity(); invitation.setUserId(OWNER);
+        invitation.setPublished(true);
+        when(invitations.findById(INVITATION)).thenReturn(Optional.of(invitation));
         when(invitations.findByIdAndUserId(INVITATION, OWNER)).thenReturn(Optional.of(invitation));
         GuestResponseEntity response = new GuestResponseEntity(); response.setInvitationId(INVITATION); response.setGuestId(UUID.randomUUID());
         response.setRespondentName("Khách kiểm tra"); response.setAttendanceStatus("ATTENDING"); response.setAttendeeCount(3);
@@ -75,7 +77,7 @@ class OwnerRsvpSecurityTest {
     @AfterEach void close() { if (context != null) context.close(); }
 
     @Test void unauthenticatedPrivateReadIsDeniedBeforeLoadingAnyResponses() throws Exception {
-        assertEquals(403, mvc.perform(get("/api/v1/invitations/" + INVITATION + "/rsvp")).andReturn().getResponse().getStatus());
+        assertEquals(401, mvc.perform(get("/api/v1/invitations/" + INVITATION + "/rsvp")).andReturn().getResponse().getStatus());
         verifyNoInteractions(context.getBean(GuestResponseRepository.class), context.getBean(WeddingInvitationRepository.class));
     }
 
@@ -113,13 +115,36 @@ class OwnerRsvpSecurityTest {
         String json = """
                 {"invitationId":"%s","respondentName":"Khách kiểm tra","attendanceStatus":"ATTENDING","attendeeCount":2,"needsShuttle":false,"wishMessage":"Chúc mừng"}
                 """.formatted(INVITATION);
-        assertEquals(201, mvc.perform(post("/api/v1/guest-responses").contentType(MediaType.APPLICATION_JSON).content(json))
-                .andReturn().getResponse().getStatus());
+        var response=mvc.perform(post("/api/v1/guest-responses").contentType(MediaType.APPLICATION_JSON).content(json)).andReturn().getResponse();
+        assertEquals(201, response.getStatus(), response.getContentAsString());
         verify(context.getBean(WeddingInvitationRepository.class), never()).findByIdAndUserId(any(), any());
     }
 
     @Test void serviceAlsoRejectsMissingOwnerBeforeReadingResponses() {
         assertThrows(ResourceNotFoundException.class, () -> context.getBean(RsvpService.class).getResponsesByInvitation(null, INVITATION));
         verifyNoInteractions(context.getBean(GuestResponseRepository.class));
+    }
+    @Test void anonymousGuestsCanSubmitThroughTheInvitationRoute() throws Exception {
+        when(context.getBean(GuestResponseRepository.class).save(any())).thenAnswer(call -> call.getArgument(0));
+        var payload="""
+            {"invitationId":"%s","respondentName":"Guest route QA","attendanceStatus":"DECLINED","attendeeCount":0,"needsShuttle":false}
+            """.formatted(INVITATION);
+        var response=mvc.perform(post("/api/v1/invitations/"+INVITATION+"/rsvp").contentType(MediaType.APPLICATION_JSON).content(payload)).andReturn().getResponse();
+        assertEquals(201,response.getStatus(),response.getContentAsString());assertTrue(response.getContentAsString().contains("\"attendeeCount\":0"));
+    }
+    @Test void mismatchedPathAndBodyCannotSubmitToAnotherInvitation() throws Exception {
+        var payload="""
+            {"invitationId":"%s","respondentName":"Guest route QA","attendanceStatus":"ATTENDING","attendeeCount":1,"needsShuttle":false}
+            """.formatted(UUID.randomUUID());
+        assertEquals(400,mvc.perform(post("/api/v1/invitations/"+INVITATION+"/rsvp").contentType(MediaType.APPLICATION_JSON).content(payload)).andReturn().getResponse().getStatus());
+        verifyNoInteractions(context.getBean(GuestResponseRepository.class));
+    }
+    @Test void optionalShuttleAndWishFlagsCanBeOmittedByOlderClients() throws Exception {
+        when(context.getBean(GuestResponseRepository.class).save(any())).thenAnswer(call -> call.getArgument(0));
+        var payload="""
+            {"invitationId":"%s","respondentName":"Legacy guest QA","attendanceStatus":"ATTENDING","attendeeCount":1}
+            """.formatted(INVITATION);
+        var response=mvc.perform(post("/api/v1/invitations/"+INVITATION+"/rsvp").contentType(MediaType.APPLICATION_JSON).content(payload)).andReturn().getResponse();
+        assertEquals(201,response.getStatus(),response.getContentAsString());assertTrue(response.getContentAsString().contains("\"needsShuttle\":false"));
     }
 }

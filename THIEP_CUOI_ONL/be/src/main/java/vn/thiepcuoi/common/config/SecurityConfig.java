@@ -58,18 +58,34 @@ public class SecurityConfig {
                         // Public pricing plans
                         .requestMatchers(HttpMethod.GET, "/api/v1/pricing-plans/**").permitAll()
                         // Invitations & RSVP endpoints
+                        .requestMatchers(HttpMethod.POST, "/api/v1/invitations/*/rsvp").permitAll()
                         .requestMatchers(HttpMethod.GET, "/api/v1/invitations/*/rsvp").authenticated()
-                        .requestMatchers("/api/v1/invitations/**").permitAll()
+                        .requestMatchers(HttpMethod.GET, "/api/v1/invitations/public/*").permitAll()
+                        .requestMatchers(HttpMethod.GET, "/api/v1/invitations/public/*/guest/*").permitAll()
+                        .requestMatchers(HttpMethod.GET, "/api/v1/invitations/*/rsvp/public").permitAll()
+                        .requestMatchers("/api/v1/invitations/**").authenticated()
                         .requestMatchers("/api/v1/guest-responses/**").permitAll()
                         // Media uploads & static files
                         .requestMatchers("/uploads/**").permitAll()
-                        .requestMatchers(HttpMethod.POST, "/api/v1/media/**").permitAll()
+                        .requestMatchers(HttpMethod.GET, "/api/v1/media/*/content").permitAll()
+                        .requestMatchers("/api/v1/media/**").authenticated()
                         // Orders & payment
                         .requestMatchers("/api/v1/orders/**").permitAll()
                         // Swagger docs
                         .requestMatchers("/v3/api-docs/**", "/swagger-ui/**", "/swagger-ui.html").permitAll()
                         .anyRequest().authenticated()
                 )
+                .exceptionHandling(errors -> errors
+                        .authenticationEntryPoint((request, response, exception) -> {
+                            response.setStatus(401);
+                            response.setContentType("application/json;charset=UTF-8");
+                            response.getWriter().write("{\"success\":false,\"message\":\"Vui lòng đăng nhập\",\"data\":null}");
+                        })
+                        .accessDeniedHandler((request, response, exception) -> {
+                            response.setStatus(403);
+                            response.setContentType("application/json;charset=UTF-8");
+                            response.getWriter().write("{\"success\":false,\"message\":\"Bạn không có quyền truy cập\",\"data\":null}");
+                        }))
                 .addFilterBefore(jwtAuthenticationFilter, UsernamePasswordAuthenticationFilter.class);
 
         return http.build();

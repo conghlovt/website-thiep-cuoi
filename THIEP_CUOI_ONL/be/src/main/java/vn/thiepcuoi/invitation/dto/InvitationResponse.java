@@ -33,6 +33,11 @@ public record InvitationResponse(
         boolean isPublished,
         boolean allowSearchIndex,
         int viewCount,
-        Instant updatedAt
+        Instant updatedAt,
+        UUID userId,
+        long draftRevision,
+        Long publishedRevision,
+        Instant publishedAt,
+        String publishedSnapshot
 ) {
 }

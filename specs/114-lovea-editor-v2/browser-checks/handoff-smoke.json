@@ -1,0 +1,63 @@
+{
+  "passed": 13,
+  "total": 13,
+  "checks": [
+    {
+      "name": "Every handoff HTML/image/ZIP link returns HTTP200",
+      "passed": true,
+      "evidence": {
+        "links": 40,
+        "failures": []
+      }
+    },
+    {
+      "name": "All overview and twenty contact sheets decode in the browser",
+      "passed": true
+    },
+    {
+      "name": "Seventeen reports are linked from the review page",
+      "passed": true
+    },
+    {
+      "name": "Review page fits mobile",
+      "passed": true
+    },
+    {
+      "name": "Public route renders after editor changes: /",
+      "passed": true
+    },
+    {
+      "name": "Public route renders after editor changes: /ve-lovea",
+      "passed": true
+    },
+    {
+      "name": "Public route renders after editor changes: /mau-thiep",
+      "passed": true
+    },
+    {
+      "name": "Public route renders after editor changes: /bang-gia",
+      "passed": true
+    },
+    {
+      "name": "Public route renders after editor changes: /ho-tro",
+      "passed": true
+    },
+    {
+      "name": "Public route renders after editor changes: /dang-nhap",
+      "passed": true
+    },
+    {
+      "name": "Public route renders after editor changes: /dang-ky",
+      "passed": true
+    },
+    {
+      "name": "Direct main-port editor link loads the actual C122 source",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime error",
+      "passed": true,
+      "evidence": []
+    }
+  ]
+}

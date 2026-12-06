@@ -38,7 +38,12 @@ public class WeddingInvitationMapper {
                 entity.isPublished(),
                 entity.isAllowSearchIndex(),
                 entity.getViewCount(),
-                entity.getUpdatedAt()
+                entity.getUpdatedAt(),
+                entity.getUserId(),
+                entity.getDraftRevision(),
+                entity.getPublishedRevision(),
+                entity.getPublishedAt(),
+                entity.getPublishedSnapshot()
         );
     }
 }

@@ -26,7 +26,7 @@ export function DashboardEngagement({ view, responses, loading, error, onRetry }
   const [attendance, setAttendance] = useState('all');
   const [display, setDisplay] = useState({ scope: '', limit: 20 });
   const wishes = view === 'wishes';
-  const available = wishes ? responses.filter(item => item.wishMessage?.trim()) : responses;
+  const available = wishes ? responses.filter(item => item.wishMessage?.trim()) : responses.filter(item => item.responseKind !== 'WISH' && item.attendanceStatus !== 'NONE');
   const invitations = [...new Map(available.map(item => [item.invitationId, item.invitationTitle])).entries()];
   const filtered = available.filter(item => (invitation === 'all' || item.invitationId === invitation)
     && (attendance === 'all' || item.attendanceStatus === attendance));

@@ -1,0 +1,101 @@
+{
+  "passed": 18,
+  "total": 18,
+  "checks": [
+    {
+      "name": "Library provides an actual drag target state",
+      "passed": true
+    },
+    {
+      "name": "Drop uploads a real image into the private owner library",
+      "passed": true
+    },
+    {
+      "name": "Library drop does not silently replace a template photo",
+      "passed": true
+    },
+    {
+      "name": "New gift configuration contains no sample bank accounts",
+      "passed": true
+    },
+    {
+      "name": "Adding an account creates an empty unique owner-editable record",
+      "passed": true
+    },
+    {
+      "name": "QR upload stores a canonical private reference and renders using a renewed capability",
+      "passed": true
+    },
+    {
+      "name": "Owner can explicitly confirm filled bank details",
+      "passed": true
+    },
+    {
+      "name": "Editing transfer details clears prior confirmation",
+      "passed": true
+    },
+    {
+      "name": "Uploaded QR remains unchanged after editing its adjacent transfer note",
+      "passed": true
+    },
+    {
+      "name": "Generated Quick Link encodes transfer memo without creating a payment",
+      "passed": true
+    },
+    {
+      "name": "QR preview is visible inside the actual editor viewport",
+      "passed": true,
+      "evidence": {
+        "top": 235.9668729209131,
+        "bottom": 737.8987559772306,
+        "left": 549.6000272689328,
+        "right": 954.4000337662235,
+        "viewport": {
+          "x": 364,
+          "y": 123.5,
+          "width": 776,
+          "height": 730.5,
+          "top": 123.5,
+          "right": 1140,
+          "bottom": 854,
+          "left": 364
+        }
+      }
+    },
+    {
+      "name": "Clipboard rejection does not announce a fake successful copy",
+      "passed": true
+    },
+    {
+      "name": "Reload renews the private QR preview rather than showing a broken image",
+      "passed": true
+    },
+    {
+      "name": "Late QR upload cannot recreate an account the owner removed",
+      "passed": true
+    },
+    {
+      "name": "Disabling bottom tools cannot reveal the original unconfirmed gift box",
+      "passed": true,
+      "evidence": {
+        "count": 1,
+        "display": [
+          "none"
+        ]
+      }
+    },
+    {
+      "name": "Account switch during real thumbnail generation stops before any upload HTTP call",
+      "passed": true
+    },
+    {
+      "name": "The new account receives no files from the previous account upload",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime error",
+      "passed": true,
+      "evidence": []
+    }
+  ]
+}

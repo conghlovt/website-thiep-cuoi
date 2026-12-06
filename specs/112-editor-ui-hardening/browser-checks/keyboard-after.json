@@ -1,0 +1,25 @@
+{
+  "rows": [
+    {
+      "case": "font-enter",
+      "panel": "editor-inspector-panel",
+      "active": "<button type=\"button\" aria-label=\"Đóng thuộc tính và cài đặt\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewB"
+    },
+    {
+      "case": "inspector-escape",
+      "panel": null,
+      "active": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"editor-library-panel\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBo"
+    },
+    {
+      "case": "photo-space",
+      "panel": "editor-inspector-panel",
+      "type": true
+    },
+    {
+      "case": "layer-enter",
+      "panel": "editor-inspector-panel",
+      "active": "<button type=\"button\" aria-label=\"Đóng thuộc tính và cài đặt\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewB"
+    }
+  ],
+  "exceptions": []
+}

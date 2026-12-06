@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type CSSProperties, type FormEvent, type ReactNode } from 'react';
 import { CalendarDays, ChevronLeft, ChevronRight, Clock, Copy, Check, Heart, MapPin, Music2, Send, VolumeX, X } from 'lucide-react';
-import { WEDDING_MUSIC_TRACKS, DEFAULT_GALLERY_PHOTOS, buildVietQrUrl, type InvitationEditorData } from '../editor/editorConstants';
+import { WEDDING_MUSIC_TRACKS, buildVietQrUrl, type InvitationEditorData } from '../editor/editorConstants';
 import { rsvpService, type PublicWishItem } from '../../services/rsvpService';
 import type { WeddingTemplate } from '../../types/domain';
 import {
@@ -281,7 +281,7 @@ export function ChineseLuxuryInvitation({
     const list = data.showGallery ? data.galleryImages.filter(Boolean) : [];
     return list.length ? list : [data.heroPhoto, data.groomPhoto, data.bridePhoto].filter(Boolean);
   }, [data.showGallery, data.galleryImages, data.heroPhoto, data.groomPhoto, data.bridePhoto]);
-  const heroPhoto = data.heroPhoto || photos[0] || DEFAULT_GALLERY_PHOTOS[0];
+  const heroPhoto = data.heroPhoto || photos[0] || '';
 
   /* --- music --- */
   const trackUrl = musicUrl || WEDDING_MUSIC_TRACKS.find((t) => t.id === data.musicTrackId)?.url;
@@ -488,8 +488,8 @@ function Hero({ data, left, right, heroPhoto, dateDots, partyDate, lunar }: { da
 
 /* =================================================================== */
 function BrideAndGroomProfiles({ data, left, right }: { data: InvitationEditorData; left: Person; right: Person }) {
-  const groomImg = data.groomPhoto || DEFAULT_GALLERY_PHOTOS[1];
-  const brideImg = data.bridePhoto || DEFAULT_GALLERY_PHOTOS[2];
+  const groomImg = data.groomPhoto;
+  const brideImg = data.bridePhoto;
 
   const first = data.brideFirst
     ? { role: 'CÔ DÂU', order: data.brideBirthOrder, name: data.brideFullName, short: left.name, photo: brideImg, address: data.brideAddress }

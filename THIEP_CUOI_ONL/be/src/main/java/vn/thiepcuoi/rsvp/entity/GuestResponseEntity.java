@@ -45,6 +45,20 @@ public class GuestResponseEntity {
     @Column(name = "song_request", length = 200)
     private String songRequest;
 
+    @Column(name = "event_id", length = 80)
+    private String eventId;
+    @Column(name = "response_kind", nullable = false, length = 8)
+    private String responseKind = "RSVP";
+    @Column(name = "wish_status", nullable = false, length = 12)
+    private String wishStatus = "VISIBLE";
+
+    public String getEventId() { return eventId; }
+    public void setEventId(String value) { eventId=value; }
+    public String getResponseKind() { return responseKind; }
+    public void setResponseKind(String value) { responseKind=value; }
+    public String getWishStatus() { return wishStatus; }
+    public void setWishStatus(String value) { wishStatus=value; }
+
     @Column(name = "created_at", nullable = false, updatable = false)
     private Instant createdAt;
 

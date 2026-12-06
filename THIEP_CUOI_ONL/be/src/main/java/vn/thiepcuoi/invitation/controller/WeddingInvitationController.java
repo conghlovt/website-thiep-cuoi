@@ -18,6 +18,7 @@ import vn.thiepcuoi.common.response.ApiResponse;
 import vn.thiepcuoi.invitation.dto.CreateInvitationRequest;
 import vn.thiepcuoi.invitation.dto.InvitationResponse;
 import vn.thiepcuoi.invitation.dto.SaveInvitationRequest;
+import vn.thiepcuoi.invitation.dto.PublishInvitationRequest;
 import vn.thiepcuoi.invitation.service.WeddingInvitationService;
 
 import java.util.List;
@@ -53,7 +54,7 @@ public class WeddingInvitationController {
             @AuthenticationPrincipal UUID currentUserId,
             @PathVariable UUID id
     ) {
-        UUID effectiveUserId = currentUserId != null ? currentUserId : UUID.fromString("00000000-0000-0000-0000-000000000001");
+        UUID effectiveUserId = requireOwner(currentUserId);
         InvitationResponse response = invitationService.getInvitationById(effectiveUserId, id);
         return ResponseEntity.ok(ApiResponse.ok(response, "Lấy chi tiết thiệp cưới thành công"));
     }
@@ -63,7 +64,7 @@ public class WeddingInvitationController {
             @AuthenticationPrincipal UUID currentUserId,
             @Valid @RequestBody CreateInvitationRequest request
     ) {
-        UUID effectiveUserId = currentUserId != null ? currentUserId : UUID.fromString("00000000-0000-0000-0000-000000000001");
+        UUID effectiveUserId = requireOwner(currentUserId);
         InvitationResponse response = invitationService.createInvitation(effectiveUserId, request);
         return ResponseEntity.status(HttpStatus.CREATED)
                 .body(ApiResponse.ok(response, "Tạo thiệp cưới mới thành công"));
@@ -73,9 +74,9 @@ public class WeddingInvitationController {
     public ResponseEntity<ApiResponse<InvitationResponse>> saveDraft(
             @AuthenticationPrincipal UUID currentUserId,
             @PathVariable UUID id,
-            @RequestBody SaveInvitationRequest request
+            @Valid @RequestBody SaveInvitationRequest request
     ) {
-        UUID effectiveUserId = currentUserId != null ? currentUserId : UUID.fromString("00000000-0000-0000-0000-000000000001");
+        UUID effectiveUserId = requireOwner(currentUserId);
         InvitationResponse response = invitationService.saveDraft(effectiveUserId, id, request);
         return ResponseEntity.ok(ApiResponse.ok(response, "Lưu bản nháp thiệp cưới thành công"));
     }
@@ -83,10 +84,11 @@ public class WeddingInvitationController {
     @PostMapping("/{id}/publish")
     public ResponseEntity<ApiResponse<InvitationResponse>> publishInvitation(
             @AuthenticationPrincipal UUID currentUserId,
-            @PathVariable UUID id
+            @PathVariable UUID id,
+            @Valid @RequestBody PublishInvitationRequest request
     ) {
-        UUID effectiveUserId = currentUserId != null ? currentUserId : UUID.fromString("00000000-0000-0000-0000-000000000001");
-        InvitationResponse response = invitationService.publishInvitation(effectiveUserId, id);
+        UUID effectiveUserId = requireOwner(currentUserId);
+        InvitationResponse response = invitationService.publishInvitation(effectiveUserId, id, request);
         return ResponseEntity.ok(ApiResponse.ok(response, "Xuất bản thiệp cưới thành công"));
     }
 
@@ -96,7 +98,7 @@ public class WeddingInvitationController {
             @PathVariable UUID invitationId,
             @RequestParam String templateId
     ) {
-        UUID effectiveUserId = currentUserId != null ? currentUserId : UUID.fromString("00000000-0000-0000-0000-000000000001");
+        UUID effectiveUserId = requireOwner(currentUserId);
         InvitationResponse response = invitationService.switchTemplatePreservingData(
                 effectiveUserId, invitationId, templateId
         );
@@ -111,8 +113,48 @@ public class WeddingInvitationController {
             @AuthenticationPrincipal UUID currentUserId,
             @PathVariable UUID id
     ) {
-        UUID effectiveUserId = currentUserId != null ? currentUserId : UUID.fromString("00000000-0000-0000-0000-000000000001");
+        UUID effectiveUserId = requireOwner(currentUserId);
         invitationService.deleteInvitation(effectiveUserId, id);
         return ResponseEntity.ok(ApiResponse.ok(null, "Đã xóa thiệp cưới thành công"));
     }
+    @PostMapping("/drafts")
+    public ResponseEntity<ApiResponse<InvitationResponse>> createDraft(
+            @AuthenticationPrincipal UUID owner, @Valid @RequestBody SaveInvitationRequest request) {
+        return ResponseEntity.status(HttpStatus.CREATED).body(ApiResponse.ok(
+                invitationService.saveDraft(requireOwner(owner), null, request), "Đã tạo bản nháp"));
+    }
+
+    @PostMapping("/{id}/unpublish")
+    public ResponseEntity<ApiResponse<InvitationResponse>> unpublish(
+            @AuthenticationPrincipal UUID owner, @PathVariable UUID id,
+            @Valid @RequestBody PublishInvitationRequest request) {
+        return ResponseEntity.ok(ApiResponse.ok(invitationService.unpublishInvitation(requireOwner(owner), id, request), "Đã ngừng xuất bản"));
+    }
+
+    private static UUID requireOwner(UUID owner) {
+        if (owner == null) throw new org.springframework.security.authentication.InsufficientAuthenticationException("Vui lòng đăng nhập");
+        return owner;
+    }
+
+    @GetMapping("/{id}/revisions")
+    public ResponseEntity<ApiResponse<List<vn.thiepcuoi.invitation.dto.InvitationRevisionResponse>>> revisions(
+            @AuthenticationPrincipal UUID owner,@PathVariable UUID id) {
+        return ResponseEntity.ok().cacheControl(org.springframework.http.CacheControl.noStore())
+            .body(ApiResponse.ok(invitationService.getRevisions(requireOwner(owner),id),"Lịch sử bản nháp"));
+    }
+
+    @GetMapping("/{id}/revisions/{revisionId}")
+    public ResponseEntity<ApiResponse<vn.thiepcuoi.invitation.dto.InvitationDraftSnapshot>> revision(
+            @AuthenticationPrincipal UUID owner,@PathVariable UUID id,@PathVariable UUID revisionId) {
+        return ResponseEntity.ok().cacheControl(org.springframework.http.CacheControl.noStore())
+            .body(ApiResponse.ok(invitationService.getRevision(requireOwner(owner),id,revisionId),"Bản sao khôi phục"));
+    }
+
+    @PostMapping("/{id}/revisions/{revisionId}/restore")
+    public ResponseEntity<ApiResponse<InvitationResponse>> restoreRevision(
+            @AuthenticationPrincipal UUID owner,@PathVariable UUID id,@PathVariable UUID revisionId,
+            @Valid @RequestBody PublishInvitationRequest request) {
+        return ResponseEntity.ok(ApiResponse.ok(invitationService.restoreRevision(requireOwner(owner),id,revisionId,request.expectedRevision()),"Đã khôi phục thành bản nháp mới"));
+    }
+
 }

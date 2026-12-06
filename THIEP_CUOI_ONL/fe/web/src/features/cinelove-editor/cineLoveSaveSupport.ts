@@ -1,4 +1,4 @@
-import { requestApi } from '../../services/apiClient';
+import { ApiError, requestApi } from '../../services/apiClient';
 import { WEDDING_TEMPLATES } from '../../services/catalogData';
 import type { CineLovePageRecord } from './cineLoveTypes';
 
@@ -27,9 +27,23 @@ export async function resolveSaveTemplateId(page: CineLovePageRecord): Promise<s
   const key = `${local.id}:${local.code}`;
   const cached = templateIds.get(key);
   if (cached) return cached;
+  // Resolve the exact source without depending on a changing popularity list.
+  // In particular, archived reference codes are not unique catalog identities.
+  try {
+    const exact = await requestApi<Record<string, unknown>>(`/api/v1/templates/${encodeURIComponent(local.slug)}`);
+    if (isBackendIdentifier(exact?.id) && exact.source === local.source && exact.eventType === 'WEDDING'
+      && normal(exact.originalSlug) === normal(local.originalSlug)) {
+      templateIds.set(key, exact.id);
+      return exact.id;
+    }
+  } catch (error) {
+    if (!(error instanceof ApiError && error.status === 404)) throw error;
+  }
   const wantedSlugs = new Set([local.slug, local.originalSlug].map(normal).filter(Boolean));
   const wantedCodes = new Set([local.rawCode, local.referenceCode, local.code].map(code).filter(Boolean));
-  const matches = new Set<string>();
+  const slugMatches = new Set<string>();
+  const primaryCodeMatches = new Set<string>();
+  const aliasMatches = new Set<string>();
   for (let index = 0; index < 20; index += 1) {
     const result = await requestApi<{ items: unknown[]; totalPages: number }>(`/api/v1/templates?eventType=WEDDING&size=50&page=${index}`);
     if (!Array.isArray(result?.items) || !Number.isSafeInteger(result.totalPages) || result.totalPages < 0 || result.totalPages > 20) throw new SaveTemplateUnavailableError();
@@ -39,10 +53,15 @@ export async function resolveSaveTemplateId(page: CineLovePageRecord): Promise<s
       if (!isBackendIdentifier(candidate.id) || candidate.source !== local.source || candidate.eventType !== 'WEDDING') continue;
       const slugMatch = [candidate.slug, candidate.originalSlug].some(value => wantedSlugs.has(normal(value)));
       const codeMatch = wantedCodes.has(code(candidate.code));
-      if (slugMatch || codeMatch) matches.add(candidate.id);
+      if (slugMatch) slugMatches.add(candidate.id);
+      if (code(candidate.code) && code(candidate.code) === code(local.code)) primaryCodeMatches.add(candidate.id);
+      if (codeMatch) aliasMatches.add(candidate.id);
     }
     if (index + 1 >= result.totalPages) break;
   }
+  // Source slug is authoritative. Some archived aliases overlap another
+  // template's canonical code; they must not make an exact identity ambiguous.
+  const matches = slugMatches.size ? slugMatches : primaryCodeMatches.size ? primaryCodeMatches : aliasMatches;
   if (matches.size !== 1) throw new SaveTemplateUnavailableError();
   const id = [...matches][0];
   templateIds.set(key, id);

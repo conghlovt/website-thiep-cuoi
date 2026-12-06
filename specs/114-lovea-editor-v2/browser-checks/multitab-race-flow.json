@@ -1,0 +1,43 @@
+{
+  "checks": [
+    {
+      "name": "Two real tabs load the same acknowledged draft",
+      "passed": true
+    },
+    {
+      "name": "First tab actually saves a newer server revision",
+      "passed": true
+    },
+    {
+      "name": "Other tab keeps its own visible draft before a deliberate comparison",
+      "passed": true
+    },
+    {
+      "name": "Stale tab cannot borrow another tab CAS acknowledgement and overwrite its cloud content",
+      "passed": true,
+      "evidence": {
+        "revisionBefore": 2,
+        "revisionAfter": 2
+      }
+    },
+    {
+      "name": "Stale tab presents the real conflict comparison UI",
+      "passed": true
+    },
+    {
+      "name": "Conflicting local text stays visible for recovery",
+      "passed": true
+    },
+    {
+      "name": "Recovery backups retain the other local branch",
+      "passed": true
+    },
+    {
+      "name": "No first-tab runtime exception",
+      "passed": true,
+      "evidence": []
+    }
+  ],
+  "passed": 8,
+  "total": 8
+}

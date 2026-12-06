@@ -1,8 +1,41 @@
-import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useLayoutEffect, useId, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
+import { equalDesignState, expandDateBindings, sharedPatchBindings } from './editorBindings';
+import { EditorMediaLibrary } from './EditorMediaLibrary';
+import { editorMediaIds, hydrateEditorMedia, migrateBase64Media, resolveEditorImageUrl, uploadEditorMedia } from './editorMedia';
+import { EditorEventsPanel } from './EditorEventsPanel';
+import { EditorEventBinding } from './EditorEventBinding';
+import { useEditorWorkspace, type EditorTool } from './useEditorWorkspace';
+import { EditorGuidedNavigation } from './EditorGuidedNavigation';
+import { EditorGuidedPanels } from './EditorGuidedPanels';
+import { EditorGuestsPanel } from './EditorGuestsPanel';
+import { EditorCoupleFields } from './EditorCoupleFields';
+import { EXTENDED_COUPLE_FIELDS } from './editorFieldCatalog';
+import { loadEditorRoute } from './editorRoute';
+import type { EditorValidationIssue } from './editorValidation';
+import { readEditorTextOverflow } from './editorTextOverflow';
+import { EditorNodeMotion } from './EditorNodeMotion';
+import { EditorNativeCountdown, EditorNativeVideo } from './EditorNativeMediaControls';
+import { EditorCloudHistory } from './EditorCloudHistory';
+import { EditorCloudConflict } from './EditorCloudConflict';
+import { EditorEngagementPanel } from './EditorEngagementPanel';
+import { PublicInvitationEngagement } from '../invitation/PublicInvitationEngagement';
+import { EditorPreviewViewport } from './EditorPreviewViewport';
+import { applyEditorGuestGreeting } from './editorGuestGreeting';
+import { replayEditorNodeMotion } from './nodeMotionRuntime';
+import { disposeEditorCountdown } from './editorCountdown';
+import { installDemoFormGuard } from '../invitation/demoFormGuard';
+import { synchronizeEventDates, weddingCalendarEvent, weddingLunarLabel } from './editorEvents';
+import { useEditorAccountScope } from './useEditorAccountScope';
+import { useEditorTemplateManifest } from './useEditorTemplateManifest';
+import { useEditorDocument } from './useEditorDocument';
 import { EditorToolbar } from './EditorToolbar';
 import { EditorPanel } from './EditorPanel';
 import { EditorModal } from './EditorModal';
+import { adoptGuestEditorCopy, hasGuestEditorPage, hasLegacyEditorPage, recoverLegacyEditorCopy } from './editorRecovery';
+import { editorOwnerScope } from './editorStorage';
+import { EditorPublishReview } from './EditorPublishReview';
+import { EditorToast } from './EditorToast';
 import { useEditorViewport } from './useEditorViewport';
 import './editor-workspace.css';
 import {
@@ -27,6 +60,7 @@ import {
   FolderKanban,
   Gift,
   Heart,
+  Trash2,
   History,
   Image as ImageIcon,
   Layers,
@@ -44,12 +78,13 @@ import {
   RefreshCw,
   RotateCcw,
   Search,
-  Share2,
   Sliders,
   Smartphone,
+  Tablet,
   Sparkles,
   Type,
   Upload,
+  Users,
   Volume2,
   VolumeX,
   Wand2,
@@ -73,10 +108,11 @@ import { generateQrSvgDataUrl } from '../../utils/qrCode';
 import {
   AUTOSAVE_INTERVAL_MS,
   createDefaultSharedData,
-  createOrGetDraftFromTemplate,
   getCineLovePageById,
   getLocalBackupsForPage,
   publishCineLovePage,
+  unpublishCineLovePage,
+  restoreCineLoveBackup,
   syncPageToServer,
   switchCineLovePageTemplate,
   upsertCineLovePage,
@@ -91,6 +127,7 @@ import {
   downloadWeddingIcsFile,
   extractInitialSharedDataFromNodes,
   getBankQrImageUrl,
+  getNodeElements,
   highlightSelectedNodeOnCanvas,
   injectCineLoveEditorStyles,
   isLikelyAddressOrMapNode,
@@ -99,6 +136,8 @@ import {
   scrollCanvasPosition,
   scrollCanvasToNode,
   synchronizeSharedDataToOverrides,
+  stopCineLoveSlowAutoScroll,
+  sharedDataFromNodeEdit,
   toggleCineLoveEnvelope,
 } from './cineLoveCanvasBridge';
 import type {
@@ -114,16 +153,7 @@ import type {
   CineLoveSharedData,
 } from './cineLoveTypes';
 
-type LeftToolTab =
-  | 'quick'
-  | 'photos'
-  | 'calendar_events'
-  | 'audio'
-  | 'qrgift'
-  | 'text'
-  | 'layers'
-  | 'templates'
-  | 'backups';
+type LeftToolTab = EditorTool;
 type RightInspectorTab = 'node' | 'page';
 type StudioTheme = 'warm' | 'light' | 'dark';
 
@@ -420,13 +450,30 @@ function carryPublishedSnapshot(page: CineLovePageRecord, stored?: CineLovePageR
 }
 
 export function CineLoveEditorPage() {
+  const accountScope = useEditorAccountScope();
+  return <CineLoveEditorWorkspace key={accountScope} accountScope={accountScope} />;
+}
+
+function CineLoveEditorWorkspace({ accountScope }: { accountScope: string }) {
+  const previewToolsId = useId();
   const { templateId, pageId } = useParams<{ templateId?: string; pageId?: string }>();
   const navigate = useNavigate();
 
-  const [page, setPage] = useState<CineLovePageRecord | null>(null);
+  const [routeError, setRouteError] = useState<string | null>(null);
+  const [recovering, setRecovering] = useState(false);
+  const [migratingMedia, setMigratingMedia] = useState(false);
+  const [photoUploadMessage, setPhotoUploadMessage] = useState<string | null>(null);
+  const [, refreshMediaDisplay] = useState(0);
+  const [photoUploadPending, setPhotoUploadPending] = useState(false);
+  const photoUploadRequestsRef = useRef(new Map<string, symbol>());
+  const { page, setPage, undo, redo, canUndo, canRedo, protectedMediaUrls } = useEditorDocument();
+  const ownerMismatch = !!page?.ownerId && page.ownerId !== accountScope;
+  const templateManifest = useEditorTemplateManifest(page, setPage);
+  const historyRestoreRef = useRef<string | null>(null);
   const [nodes, setNodes] = useState<CineLoveNodeMeta[]>([]);
   const [selectedNodeId, setSelectedNodeId] = useState<string | null>(null);
-  const [leftTab, setLeftTab] = useState<LeftToolTab>('quick');
+  const workspace = useEditorWorkspace(page?.pageId);
+  const { tool: leftTab, setTool: setLeftTab, advanced: isAdvancedMode, setAdvanced: setIsAdvancedMode } = workspace;
   const [rightTab, setRightTab] = useState<RightInspectorTab>('node');
   const [layerFilter, setLayerFilter] = useState<'all' | 'text' | 'photo'>('all');
   const [searchQuery, setSearchQuery] = useState<string>('');
@@ -442,15 +489,17 @@ export function CineLoveEditorPage() {
   const [isEnvelopeOpen, setIsEnvelopeOpen] = useState<boolean>(true);
   const [isSaving, setIsSaving] = useState<boolean>(false);
   const [saveError, setSaveError] = useState<string | null>(null);
+  const [cloudConflict, setCloudConflict] = useState(false);
   const [backups, setBackups] = useState<CineLoveLocalBackupEntry[]>([]);
-  const [historyStack, setHistoryStack] = useState<Record<string, CineLoveNodeOverride>[]>([]);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
 
   // Modals & Alerts
   const [showPreviewModal, setShowPreviewModal] = useState<boolean>(false);
+  const [previewSnapshot, setPreviewSnapshot] = useState<CineLovePageRecord | null>(null);
+  const previewPage = previewSnapshot || page;
   const [previewSessionId, setPreviewSessionId] = useState<number>(1);
-  const [previewDevice, setPreviewDevice] = useState<'mobile' | 'desktop'>('mobile');
-  const [isAdvancedMode, setIsAdvancedMode] = useState<boolean>(false);
+  const [previewDevice, setPreviewDevice] = useState<'mobile' | 'tablet' | 'desktop'>('mobile');
+  const [previewGuestName, setPreviewGuestName] = useState('');
   const [isAnimationPlaying, setIsAnimationPlaying] = useState<boolean>(true);
   const [hoveredSlotNodeId, setHoveredSlotNodeId] = useState<string | null>(null);
 
@@ -462,27 +511,54 @@ export function CineLoveEditorPage() {
   const [isCanvasAudioMuted, setIsCanvasAudioMuted] = useState<boolean>(false);
 
   // Video Demo trong Modal Xem trước (Preview Modal)
-  const [isPreviewMotionDemoPlaying, setIsPreviewMotionDemoPlaying] = useState<boolean>(true);
+  const [isPreviewMotionDemoPlaying, setIsPreviewMotionDemoPlaying] = useState<boolean>(false);
   const [previewMotionProgress, setPreviewMotionProgress] = useState<number>(0);
   const [previewMotionSpeed, setPreviewMotionSpeed] = useState<number>(1);
   const [isPreviewMuted, setIsPreviewMuted] = useState<boolean>(false);
+  const [showPublishReview, setShowPublishReview] = useState(false);
+  const [canvasReviewIssues, setCanvasReviewIssues] = useState<EditorValidationIssue[]>([]);
   const [showPublishModal, setShowPublishModal] = useState<boolean>(false);
   const [pendingSwitchTemplate, setPendingSwitchTemplate] = useState<WeddingTemplate | null>(null);
-  const [keepTextOnSwitch, setKeepTextOnSwitch] = useState<boolean>(true);
   const [multiTabConflict, setMultiTabConflict] = useState<boolean>(false);
   const [slugChangeWarning, setSlugChangeWarning] = useState<boolean>(false);
   const [copiedLink, setCopiedLink] = useState<boolean>(false);
   const [isPreviewLoading, setIsPreviewLoading] = useState<boolean>(true);
   const [isEditorCanvasReady, setIsEditorCanvasReady] = useState<boolean>(false);
+  const [canvasLoadAttempt, setCanvasLoadAttempt] = useState(0);
+  const [canvasLoadError, setCanvasLoadError] = useState<string | null>(null);
+  const [canvasLoadSlow, setCanvasLoadSlow] = useState(false);
+  const [previewLoadError, setPreviewLoadError] = useState<string | null>(null);
+  const [previewLoadSlow, setPreviewLoadSlow] = useState(false);
+  const canvasSourceKey = `${page?.pageId || ''}:${page?.sourceTemplateId || ''}`;
+  const previewRequestKey = `${canvasSourceKey}:${previewSessionId}:${showPreviewModal}`;
+  const [loadRequestKeys, setLoadRequestKeys] = useState({ canvas: canvasSourceKey, preview: previewRequestKey });
+
+  // Adjust only document loading state before children commit a different source.
+  // Ordinary edits and viewport changes keep both keys and the iframe document.
+  if (loadRequestKeys.canvas !== canvasSourceKey || loadRequestKeys.preview !== previewRequestKey) {
+    setLoadRequestKeys({ canvas: canvasSourceKey, preview: previewRequestKey });
+    if (loadRequestKeys.canvas !== canvasSourceKey) {
+      setIsEditorCanvasReady(false);
+      setCanvasLoadError(null);
+      setCanvasLoadSlow(false);
+    }
+    if (loadRequestKeys.preview !== previewRequestKey && showPreviewModal) {
+      setIsPreviewLoading(true);
+      setPreviewLoadError(null);
+      setPreviewLoadSlow(false);
+    }
+  }
   const [previewingAudioKey, setPreviewingAudioKey] = useState<string | null>(null);
   const [audioCategoryFilter, setAudioCategoryFilter] = useState<
     'all' | 'vietnam' | 'intl' | 'joyful' | 'classical'
   >('all');
+  const [audioQuery, setAudioQuery] = useState('');
 
   const filteredAudioTracks = useMemo(() => {
-    if (audioCategoryFilter === 'all') return AUDIO_TRACKS;
-    return AUDIO_TRACKS.filter((t) => t.category === audioCategoryFilter);
-  }, [audioCategoryFilter]);
+    const normalize = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').toLowerCase();
+    const query = normalize(audioQuery.trim());
+    return AUDIO_TRACKS.filter(track => (audioCategoryFilter === 'all' || track.category === audioCategoryFilter) && (!query || normalize(track.title).includes(query)));
+  }, [audioCategoryFilter, audioQuery]);
   const [inlineEditBox, setInlineEditBox] = useState<{
     nodeId: string;
     top: number;
@@ -497,9 +573,11 @@ export function CineLoveEditorPage() {
   const pageRef = useRef<CineLovePageRecord | null>(null);
   const nodesRef = useRef<CineLoveNodeMeta[]>([]);
   const unbindCanvasEventsRef = useRef<(() => void) | null>(null);
+  const canvasSandboxCleanup = useRef<(() => void) | null>(null);
+  const previewSandboxCleanup = useRef<(() => void) | null>(null);
   const canvasTimersRef = useRef<number[]>([]);
+  const previewLoadTimersRef = useRef<number[]>([]);
   const backupDebounceRef = useRef<number | null>(null);
-  const lastUndoPushTimeRef = useRef<number>(0);
   const [tabId] = useState(() => `tab_${Math.random().toString(36).substring(2, 8)}`);
   const tabInstanceId = useRef<string>(tabId);
   const broadcastRef = useRef<BroadcastChannel | null>(null);
@@ -508,6 +586,46 @@ export function CineLoveEditorPage() {
   const triggerToast = useCallback((msg: string) => {
     setToastMessage(msg);
   }, []);
+
+  const retryCanvasLoad = useCallback(() => {
+    canvasTimersRef.current.forEach(window.clearTimeout);
+    canvasTimersRef.current = [];
+    setCanvasLoadError(null);
+    setCanvasLoadSlow(false);
+    setIsEditorCanvasReady(false);
+    setCanvasLoadAttempt(attempt => attempt + 1);
+  }, []);
+
+  const retryPreviewLoad = useCallback(() => {
+    previewLoadTimersRef.current.forEach(window.clearTimeout);
+    previewLoadTimersRef.current = [];
+    setPreviewLoadError(null);
+    setPreviewLoadSlow(false);
+    setIsPreviewLoading(true);
+    setPreviewSessionId(session => session + 1);
+  }, []);
+
+  useEffect(() => {
+    if (!page?.pageId || isEditorCanvasReady || canvasLoadError) return;
+    const slow = window.setTimeout(() => setCanvasLoadSlow(true), 8000);
+    const failed = window.setTimeout(() => setCanvasLoadError('Mẫu thiệp chưa tải xong. Kiểm tra kết nối rồi thử tải lại; bản nháp của bạn vẫn được giữ nguyên.'), 20000);
+    return () => { window.clearTimeout(slow); window.clearTimeout(failed); };
+  }, [page?.pageId, page?.sourceTemplateId, canvasLoadAttempt, isEditorCanvasReady, canvasLoadError]);
+
+  useLayoutEffect(() => {
+    return () => {
+      previewSandboxCleanup.current?.(); previewSandboxCleanup.current = null;
+      previewLoadTimersRef.current.forEach(window.clearTimeout);
+      previewLoadTimersRef.current = [];
+    };
+  }, [showPreviewModal, previewSessionId, page?.pageId, page?.sourceTemplateId]);
+
+  useEffect(() => {
+    if (!showPreviewModal || !isPreviewLoading || previewLoadError) return;
+    const slow = window.setTimeout(() => setPreviewLoadSlow(true), 8000);
+    const failed = window.setTimeout(() => setPreviewLoadError('Bản xem trước chưa tải xong. Kiểm tra kết nối rồi thử lại, hoặc đóng để tiếp tục chỉnh sửa.'), 20000);
+    return () => { window.clearTimeout(slow); window.clearTimeout(failed); };
+  }, [showPreviewModal, previewSessionId, isPreviewLoading, previewLoadError]);
 
   const handleTogglePreviewAudio = useCallback(
     (track: AudioTrackItem) => {
@@ -551,9 +669,13 @@ export function CineLoveEditorPage() {
 
   // Dọn dẹp toàn bộ sự kiện DOM iframe & bộ đếm hẹn giờ khi rời trang (Chống rò rỉ bộ nhớ - Memory Leak Fix)
   useEffect(() => {
+    const photoRequests = photoUploadRequestsRef.current;
     return () => {
       unbindCanvasEventsRef.current?.();
+      pageRef.current = null;
+      photoRequests.clear();
       unbindCanvasEventsRef.current = null;
+      canvasSandboxCleanup.current?.(); canvasSandboxCleanup.current = null;
       canvasTimersRef.current.forEach((id) => window.clearTimeout(id));
       canvasTimersRef.current = [];
       if (backupDebounceRef.current) {
@@ -566,43 +688,46 @@ export function CineLoveEditorPage() {
     };
   }, []);
 
+  const mediaDesign = page?.designState, mediaAudio = page?.settings.audioUrl, mediaAccounts = page?.settings.qrBankAccounts;
+  const ownedMediaIds = useMemo(() => editorMediaIds(mediaDesign || {}, [mediaAudio, ...(mediaAccounts?.map(account => account.qrImageUrl) || [])]).join(','), [mediaDesign, mediaAudio, mediaAccounts]);
+  useEffect(() => {
+    if (!ownedMediaIds) return;
+    const controller = new AbortController();
+    const hydrate = () => hydrateEditorMedia(ownedMediaIds.split(','), controller.signal).then(() => {
+      if (controller.signal.aborted) return;
+      const current = pageRef.current, doc = iframeRef.current?.contentDocument;
+      if (current && doc) applyDesignStateToCanvas(doc, current.designState, current.settings, true, nodesRef.current);
+      refreshMediaDisplay(value => value + 1);
+    }).catch(error => { if (!controller.signal.aborted) setSaveError(error instanceof Error ? error.message : 'Chưa tải được ảnh riêng.'); });
+    void hydrate();
+    const timer = window.setInterval(() => { void hydrate(); }, 12 * 60 * 1000);
+    return () => { controller.abort(); window.clearInterval(timer); };
+  }, [ownedMediaIds, page?.pageId]);
+
   // 1. Khởi tạo hoặc nạp dữ liệu Page theo Route (/editor-template/:templateId hoặc /editor/:pageId)
   useEffect(() => {
-    if (templateId) {
-      const draft = createOrGetDraftFromTemplate(templateId);
-      setPage(draft);
-      setBackups(getLocalBackupsForPage(draft.pageId));
-      navigate(`/editor/${draft.pageId}`, { replace: true });
-      return;
-    }
-
-    if (pageId) {
-      const existing = getCineLovePageById(pageId);
-      if (existing) {
-        setPage(existing);
-        setBackups(getLocalBackupsForPage(existing.pageId));
-      } else {
-        const fallback = createOrGetDraftFromTemplate(pageId);
-        setPage(fallback);
-        setBackups(getLocalBackupsForPage(fallback.pageId));
-      }
-    }
-  }, [templateId, pageId, navigate]);
+    let active = true;
+    loadEditorRoute(templateId, pageId).then(draft => {
+      if (!active) return;
+      setRouteError(null); setPage(draft); setBackups(getLocalBackupsForPage(draft.pageId));
+      if (templateId || pageId !== draft.pageId) navigate(`/editor/${draft.pageId}`, { replace: true });
+    }).catch(error => { if (active) { setPage(null); setRouteError(error instanceof Error ? error.message : 'Chưa tải được bản nháp.'); } });
+    return () => { active = false; };
+  }, [templateId, pageId, accountScope, navigate, setPage]);
 
   // 2. Phát hiện xung đột đa tab (Multi-tab conflict warning - Khắc phục rủi ro P2)
   useEffect(() => {
     if (!page?.pageId) return;
     let channel: BroadcastChannel | null = null;
     try {
-      channel = new BroadcastChannel('cinelove_editor_sync');
+      channel = new BroadcastChannel(`lovea_editor_sync:${editorOwnerScope()}`);
       broadcastRef.current = channel;
       channel.onmessage = (event) => {
         const msg = event.data;
         if (
           msg &&
           msg.pageId === page.pageId &&
-          msg.senderTabId !== tabInstanceId.current &&
-          msg.revision > (pageRef.current?.localRevision ?? 0)
+          msg.senderTabId !== tabInstanceId.current
         ) {
           setMultiTabConflict(true);
         }
@@ -668,31 +793,55 @@ export function CineLoveEditorPage() {
 
   // 3. Hàm cập nhật Override của 1 Node trên Canvas
   const updateNodeOverride = useCallback(
-    (nodeId: string, patch: Partial<CineLoveNodeOverride>, pushUndo = true) => {
+    (nodeId: string, patch: Partial<CineLoveNodeOverride>, _pushUndo = true) => {
       setPage((prev) => {
         if (!prev) return prev;
-        const nowMs = Date.now();
-        if (pushUndo && nowMs - lastUndoPushTimeRef.current > 700) {
-          lastUndoPushTimeRef.current = nowMs;
-          setHistoryStack((h) => [...h.slice(-19), prev.designState]);
-        }
         const meta = nodesRef.current.find((n) => n.nodeId === nodeId);
         const currentOverride: CineLoveNodeOverride = prev.designState[nodeId] || {
           nodeId,
           type: meta?.type || 'text',
         };
+        if (Object.entries(patch).every(([key, value]) => currentOverride[key as keyof CineLoveNodeOverride] === value)) return prev;
         const nextOverride: CineLoveNodeOverride = {
           ...currentOverride,
           ...patch,
         };
-        const nextDesignState = {
-          ...prev.designState,
-          [nodeId]: nextOverride,
-        };
+        let nextDesignState = { ...prev.designState, [nodeId]: nextOverride };
+        let settings = prev.settings;
+        if (patch.text !== undefined || Object.prototype.hasOwnProperty.call(patch, 'binding') || Object.prototype.hasOwnProperty.call(patch, 'eventId')) {
+          let shared = prev.settings.sharedData || createDefaultSharedData();
+          if (patch.binding && (shared[patch.binding as keyof CineLoveSharedData] === '' || shared[patch.binding as keyof CineLoveSharedData] === undefined)) {
+            const sourceText = currentOverride.text ?? meta?.defaultText;
+            const initial = sourceText !== undefined ? sharedDataFromNodeEdit(nodesRef.current, nodeId, { ...nextOverride, text: sourceText }, shared) : null;
+            if (initial) { shared = { ...shared, ...initial }; settings = { ...prev.settings, sharedData: shared }; }
+          }
+          if (patch.binding && EXTENDED_COUPLE_FIELDS.some(([field]) => field === patch.binding) && shared[patch.binding as keyof CineLoveSharedData] === undefined) {
+            shared = { ...shared, [patch.binding]: currentOverride.text ?? meta?.defaultText ?? '' };
+            settings = { ...prev.settings, sharedData: shared };
+          }
+          const semantic = patch.text !== undefined ? sharedDataFromNodeEdit(nodesRef.current, nodeId, nextOverride, shared) : null;
+          const binding = nextOverride.binding === undefined ? meta?.fieldBinding : nextOverride.binding;
+          if (Object.prototype.hasOwnProperty.call(patch, 'binding')) nextOverride.bindingError = undefined;
+          if (patch.text !== undefined) nextOverride.bindingError = !semantic && binding === 'weddingDate' ? 'invalid-date'
+            : !semantic && (binding === 'ceremonyTime' || binding === 'receptionTime') ? 'invalid-time' : undefined;
+          if (semantic) {
+            const eventOnly = semantic.events && !Object.prototype.hasOwnProperty.call(semantic, 'weddingDate');
+            const fields = eventOnly
+              ? expandDateBindings(['weddingDate', 'ceremonyTime', 'receptionTime', 'venueName', 'venueAddress', 'map'])
+              : sharedPatchBindings(semantic);
+            const nextShared = { ...shared, ...semantic, personalizedFields: [...new Set([...(shared.personalizedFields || []), ...(eventOnly ? [] : fields)])] };
+            settings = { ...prev.settings, sharedData: nextShared };
+            nextDesignState = synchronizeSharedDataToOverrides(eventOnly ? nodesRef.current.filter(node => nextDesignState[node.nodeId]?.eventId === nextOverride.eventId || node.type==='countdown') : nodesRef.current, nextDesignState, nextShared, fields);
+          } else if (patch.binding || Object.prototype.hasOwnProperty.call(patch, 'eventId')) {
+            const binding = nextOverride.binding === undefined ? meta?.fieldBinding : nextOverride.binding;
+            if (binding && meta) nextDesignState = synchronizeSharedDataToOverrides([meta], nextDesignState, shared, [binding]);
+          }
+        }
         const nextPage: CineLovePageRecord = {
           ...prev,
           localRevision: prev.localRevision + 1,
           designState: nextDesignState,
+          settings,
           updatedAt: new Date().toISOString(),
           lastBackupAt: new Date().toISOString(),
         };
@@ -715,24 +864,27 @@ export function CineLoveEditorPage() {
         return nextPage;
       });
     },
-    [notifyOtherTabs, scheduleLocalBackup]
+    [notifyOtherTabs, scheduleLocalBackup, setPage]
   );
 
   // 4. Hàm cập nhật Page Settings
   const updatePageSettings = useCallback(
     (patch: Partial<CineLovePageSettings>) => {
+      if (patch.audioKey !== undefined || patch.audioUrl !== undefined) { audioPlayerRef.current?.pause(); setPreviewingAudioKey(null); }
       setPage((prev) => {
         if (!prev) return prev;
         if (
           patch.customSlug !== undefined &&
           patch.customSlug !== prev.settings.customSlug &&
-          prev.settings.status === 'published'
+          prev.serverPublishedRevision != null
         ) {
           setSlugChangeWarning(true);
+          return prev;
         }
         const nextSettings: CineLovePageSettings = {
           ...prev.settings,
-          ...patch,
+          ...patch, status: prev.settings.status,
+          ...(patch.qrBankAccounts ? { giftConfirmed: false } : {}),
         };
         const nextPage: CineLovePageRecord = {
           ...prev,
@@ -769,7 +921,7 @@ export function CineLoveEditorPage() {
         return nextPage;
       });
     },
-    [isAnimationPlaying, notifyOtherTabs, scheduleLocalBackup]
+    [isAnimationPlaying, notifyOtherTabs, scheduleLocalBackup, setPage]
   );
 
   // 4B. Hàm cập nhật Dữ liệu chung (Single Source of Truth) & chạy Binding Engine đồng bộ toàn thiệp
@@ -782,45 +934,24 @@ export function CineLoveEditorPage() {
       setPage((prev) => {
         if (!prev) return prev;
         const currentShared = prev.settings.sharedData || createDefaultSharedData();
+        const personalizedFields = new Set(currentShared.personalizedFields || []);
+        const changedBindings = sharedPatchBindings(patch);
+        for (const field of changedBindings) personalizedFields.add(field);
         const nextShared: CineLoveSharedData = {
           ...currentShared,
           ...patch,
+          personalizedFields: [...personalizedFields],
         };
 
         // Nếu đổi ngày cưới chính, đồng bộ luôn ngày trong danh sách sự kiện Lễ/Tiệc
         if (patch.weddingDate && nextShared.events?.length) {
-          nextShared.events = nextShared.events.map((ev) => ({
-            ...ev,
-            date: patch.weddingDate || ev.date,
-          }));
+          nextShared.events = synchronizeEventDates(nextShared.events, patch.weddingDate);
         }
-        if (patch.ceremonyTime && nextShared.events?.length) {
-          nextShared.events = nextShared.events.map((ev) =>
-            ev.id === 'ceremony' ? { ...ev, time: patch.ceremonyTime || ev.time } : ev
-          );
-        }
-        if (patch.receptionTime && nextShared.events?.length) {
-          nextShared.events = nextShared.events.map((ev) =>
-            ev.id === 'reception' ? { ...ev, time: patch.receptionTime || ev.time } : ev
-          );
-        }
-        if ((patch.venueName || patch.venueAddress) && nextShared.events?.length) {
-          nextShared.events = nextShared.events.map((ev) =>
-            ev.id === 'reception'
-              ? {
-                  ...ev,
-                  venue: nextShared.venueName,
-                  address: nextShared.venueAddress,
-                }
-              : ev
-          );
-        }
-
         const nextDesignState = synchronizeSharedDataToOverrides(
-          nodesRef.current,
+          patch.events ? nodesRef.current.filter(node => prev.designState[node.nodeId]?.eventId || node.type==='countdown') : nodesRef.current,
           prev.designState,
           nextShared,
-          fieldsToSync
+          patch.events ? expandDateBindings(['weddingDate', 'ceremonyTime', 'receptionTime', 'venueName', 'venueAddress', 'map']) : [...new Set([...(fieldsToSync || []), ...changedBindings])]
         );
 
         const nextSettings: CineLovePageSettings = {
@@ -830,7 +961,7 @@ export function CineLoveEditorPage() {
             /^,\s*|,\s*$/g,
             ''
           ),
-          mapUrl: nextShared.mapUrl || prev.settings.mapUrl,
+          mapUrl: nextShared.mapUrl,
         };
 
         const nextPage: CineLovePageRecord = {
@@ -863,7 +994,7 @@ export function CineLoveEditorPage() {
         return nextPage;
       });
     },
-    [notifyOtherTabs, scheduleLocalBackup, triggerToast]
+    [notifyOtherTabs, scheduleLocalBackup, triggerToast, setPage]
   );
 
   // 5. Thực thi đồng bộ lên máy chủ với khóa `snapshotRevision` chuẩn P0
@@ -876,11 +1007,14 @@ export function CineLoveEditorPage() {
 
       try {
         const result = await syncPageToServer(snapshot);
+        setCloudConflict(result.failureReason === 'conflict');
         setPage((latest) => {
           if (!latest || latest.pageId !== snapshot.pageId) return latest;
           const updated: CineLovePageRecord = carryPublishedSnapshot({
             ...latest,
             backendId: result.backendId || latest.backendId,
+            serverRevision: result.serverRevision ?? latest.serverRevision,
+            settings: result.canonicalSlug && latest.settings.customSlug === snapshot.settings.customSlug ? { ...latest.settings, customSlug: result.canonicalSlug } : latest.settings,
             syncedRevision: result.savedToBackend ? Math.max(latest.syncedRevision, result.syncedRevision) : latest.syncedRevision,
             lastSavedAt: result.savedLocally || result.savedToBackend ? result.savedAt : latest.lastSavedAt,
           }, getCineLovePageById(snapshot.pageId));
@@ -891,7 +1025,7 @@ export function CineLoveEditorPage() {
         });
         if (!result.savedLocally) {
           setSaveError(result.savedToBackend ? 'Máy chủ đã nhận bản lưu, nhưng thiết bị chưa lưu được nháp cục bộ.' : result.errorMessage || 'Chưa lưu được thiệp. Nội dung hiện tại vẫn đang mở trong trình chỉnh sửa.');
-        } else if (result.failureReason && !['offline', 'unauthorized'].includes(result.failureReason)) {
+        } else if (result.failureReason && result.failureReason !== 'offline') {
           setSaveError(result.errorMessage || 'Đã lưu trên thiết bị; máy chủ chưa nhận được bản đồng bộ.');
         }
         if (showNotification) {
@@ -903,7 +1037,7 @@ export function CineLoveEditorPage() {
         setIsSaving(false);
       }
     },
-    [triggerToast]
+    [triggerToast, setPage]
   );
 
   // 6. Chu kỳ Autosave 30 giây tự động
@@ -919,18 +1053,28 @@ export function CineLoveEditorPage() {
 
   // 7. Khi Iframe mẫu CineLove tải xong -> Dọn dẹp listener cũ, bơm CSS, quét danh sách Node, gắn sự kiện mới
   const handleCanvasLoad = useCallback(() => {
-    const doc = iframeRef.current?.contentDocument;
+    let loadedDoc: Document | null = null;
+    try { loadedDoc = iframeRef.current?.contentDocument || null; } catch { /* The error state keeps recovery in the editor shell. */ }
     const current = pageRef.current;
-    if (!doc || !current) return;
+    if (!current) return;
+    if (!loadedDoc?.body) {
+      setIsEditorCanvasReady(false);
+      setCanvasLoadError('Không tải được mẫu thiệp. Kiểm tra kết nối rồi thử lại; bản nháp của bạn vẫn được giữ nguyên.');
+      return;
+    }
+    const doc = loadedDoc;
 
     // Hủy sự kiện và timer của lần tải trước (nếu có) để tránh nhân đôi listener
     unbindCanvasEventsRef.current?.();
+    canvasSandboxCleanup.current?.();
+    const sandbox = installDemoFormGuard(doc);
+    canvasSandboxCleanup.current = () => { sandbox(); disposeEditorCountdown(doc); };
     canvasTimersRef.current.forEach((id) => window.clearTimeout(id));
     canvasTimersRef.current = [];
 
     const setupCanvas = () => {
       const latestPage = pageRef.current;
-      if (!latestPage) return;
+      if (!latestPage || iframeRef.current?.contentDocument !== doc) return;
       injectCineLoveEditorStyles(
         doc,
         true,
@@ -943,40 +1087,46 @@ export function CineLoveEditorPage() {
       );
       toggleCineLoveEnvelope(doc, isEnvelopeOpen);
       const scanned = scanCineLoveNodes(doc);
+      if (!scanned.length) return;
       setNodes(scanned);
       nodesRef.current = scanned;
 
       // Nếu thiệp vừa khởi tạo (chưa chỉnh sửa gì), tự động rút trích dữ liệu mẫu ban đầu vào sharedData
       if (
-        latestPage.localRevision <= 1 &&
-        Object.keys(latestPage.designState || {}).length === 0
+        (latestPage.sourceDefaultsPending === true || (latestPage.sourceDefaultsPending === undefined && !latestPage.settings.sharedData?.brideName && !latestPage.settings.sharedData?.groomName && !latestPage.settings.sharedData?.personalizedFields?.length)) &&
+        latestPage.localRevision <= 1 && Object.keys(latestPage.designState || {}).length === 0
       ) {
         const initialShared = extractInitialSharedDataFromNodes(
           scanned,
           latestPage.settings.sharedData || createDefaultSharedData()
         );
-        if (
+        if (latestPage.sourceDefaultsPending === true ||
           initialShared.groomName !== latestPage.settings.sharedData?.groomName ||
           initialShared.brideName !== latestPage.settings.sharedData?.brideName ||
           initialShared.weddingDate !== latestPage.settings.sharedData?.weddingDate
         ) {
-          setPage((p) =>
-            p
-              ? {
-                  ...p,
-                  settings: {
-                    ...p.settings,
-                    sharedData: initialShared,
-                  },
-                }
-              : p
-          );
+          setPage(current => current ? upsertCineLovePage({ ...current, sourceDefaultsPending: false,
+            settings: { ...current.settings, sharedData: initialShared },
+          }) : current);
         }
       }
 
+      const projectionFields = expandDateBindings(latestPage.settings.sharedData?.personalizedFields || []);
+      let projected = latestPage.settings.sharedData && projectionFields.length
+        ? synchronizeSharedDataToOverrides(scanned, latestPage.designState, latestPage.settings.sharedData, projectionFields)
+        : latestPage.designState;
+      if (latestPage.settings.sharedData) {
+        const linkedEvents = scanned.filter(node => projected[node.nodeId]?.eventId || node.type==='countdown' && (projected[node.nodeId]?.countdownTargetIso!==undefined || latestPage.settings.sharedData?.events.length));
+        if (linkedEvents.length) projected = synchronizeSharedDataToOverrides(linkedEvents, projected, latestPage.settings.sharedData,
+          expandDateBindings(['weddingDate', 'ceremonyTime', 'receptionTime', 'venueName', 'venueAddress', 'map']));
+      }
+      if (!equalDesignState(projected, latestPage.designState)) {
+        setPage(current => current && current.pageId === latestPage.pageId && current.sourceTemplateId === latestPage.sourceTemplateId
+          ? upsertCineLovePage({ ...current, designState: projected }) : current);
+      }
       applyDesignStateToCanvas(
         doc,
-        latestPage.designState,
+        projected,
         latestPage.settings,
         true,
         scanned,
@@ -986,6 +1136,8 @@ export function CineLoveEditorPage() {
         }
       );
       setIsEditorCanvasReady(true);
+      setCanvasLoadError(null);
+      setCanvasLoadSlow(false);
 
       setSelectedNodeId((prevSelected) => {
         const nextSelected =
@@ -1001,6 +1153,14 @@ export function CineLoveEditorPage() {
     canvasTimersRef.current = [timer1, timer2];
 
     unbindCanvasEventsRef.current = bindCineLoveEditorEvents(doc, {
+      canEditText: nodeId => {
+        const override = pageRef.current?.designState[nodeId];
+        const binding = override?.binding === undefined ? nodesRef.current.find(node => node.nodeId === nodeId)?.fieldBinding : override.binding;
+        if (binding === 'dayOfWeek' || binding === 'lunarDate') {
+          triggerToast('Thứ và âm lịch được tính từ ngày lễ. Chọn Chữ riêng trong thuộc tính nếu muốn tách liên kết.'); return false;
+        }
+        return true;
+      },
       onSelectNode: (nodeId) => {
         setSelectedNodeId(nodeId);
         setRightTab('node');
@@ -1019,24 +1179,25 @@ export function CineLoveEditorPage() {
           width: anchorRect.width,
           height: anchorRect.height,
         });
-        window.setTimeout(() => {
-          inlineInputRef.current?.focus();
-          inlineInputRef.current?.select();
-        }, 30);
+
       },
+      onInlineEditEscape: () => setInlineEditBox(null),
       onCalendarDayClick: (nodeId, clickedDay) => {
         const latestPage = pageRef.current;
         const shared = latestPage?.settings.sharedData || createDefaultSharedData();
         const calMeta = nodesRef.current.find((n) => n.nodeId === nodeId);
         const curOv = latestPage?.designState[nodeId];
-        const m = curOv?.calendarMonth ?? calMeta?.defaultCalendarMonth ?? 5;
-        const y = curOv?.calendarYear ?? calMeta?.defaultCalendarYear ?? 2026;
+        const m = curOv?.calendarMonth ?? calMeta?.defaultCalendarMonth;
+        const y = curOv?.calendarYear ?? calMeta?.defaultCalendarYear;
+        if (!m || !y) { triggerToast('Chưa đọc được tháng và năm gốc. Hãy chọn ngày trong Lịch & địa điểm.'); return; }
         const nextDateIso = `${y}-${String(m).padStart(2, '0')}-${String(clickedDay).padStart(
           2,
           '0'
         )}`;
 
-        if (shared.syncDateEverywhere !== false) {
+        if (curOv?.eventId) {
+          updateSharedData({ events: shared.events.map(event => event.id === curOv.eventId ? { ...event, date: nextDateIso, syncWithMainDate: false } : event) });
+        } else if (shared.syncDateEverywhere !== false && curOv?.binding !== null) {
           const derived = deriveWeddingDateFields(nextDateIso, shared.ceremonyTime);
           updateSharedData(
             { weddingDate: nextDateIso },
@@ -1065,7 +1226,7 @@ export function CineLoveEditorPage() {
         triggerToast('✉️ Đã mở phong bì — Bạn có thể chạm vào bất kỳ chữ/ảnh nào để sửa');
       },
     });
-  }, [isAnimationPlaying, isEnvelopeOpen, triggerToast, updateNodeOverride, updateSharedData]);
+  }, [isAnimationPlaying, isEnvelopeOpen, triggerToast, updateNodeOverride, updateSharedData, setPage, setLeftTab]);
 
   useEffect(() => {
     const doc = iframeRef.current?.contentDocument;
@@ -1099,6 +1260,22 @@ export function CineLoveEditorPage() {
       scrollCanvasToNode(doc, nodeId);
     }
   }, []);
+
+  const handleOpenNodeInspector = useCallback((nodeId: string) => {
+    handleSelectAndFocusNode(nodeId);
+    if (compact) setActivePanel('inspector');
+  }, [compact, handleSelectAndFocusNode]);
+
+  const handleOpenLibrary = (tab: LeftToolTab) => {
+    setLeftTab(tab);
+    if (compact) setActivePanel('library');
+  };
+  const handleLocateValidation = (target: EditorValidationIssue['target'], nodeId?: string) => {
+    setShowPublishReview(false);
+    if (nodeId) { handleSelectAndFocusNode(nodeId); if (compact) setActivePanel('inspector'); }
+    else if (target === 'settings') { setRightTab('page'); if (compact) setActivePanel('inspector'); }
+    else handleOpenLibrary(target);
+  };
 
   const handleToggleEnvelope = () => {
     const nextOpen = !isEnvelopeOpen;
@@ -1268,7 +1445,7 @@ export function CineLoveEditorPage() {
       triggerOpenEnvelope(doc);
       startMotionDemo(doc, {
         speed: previewMotionSpeed * 34,
-        delayAfterOpenMs: 250,
+        delayAfterOpenMs: 0,
         playAudio: !isPreviewMuted,
         onProgress: (pct) => setPreviewMotionProgress(pct),
         onStop: () => setIsPreviewMotionDemoPlaying(false),
@@ -1290,28 +1467,44 @@ export function CineLoveEditorPage() {
     }
   }, [isPreviewMuted]);
 
-  const handleUndo = () => {
-    if (historyStack.length === 0 || !page) return;
-    const previousState = historyStack[historyStack.length - 1];
-    setHistoryStack((h) => h.slice(0, -1));
-    const nextPage: CineLovePageRecord = {
-      ...page,
-      localRevision: page.localRevision + 1,
-      designState: previousState,
-      updatedAt: new Date().toISOString(),
-    };
-    setPage(nextPage);
-    upsertCineLovePage(nextPage);
+  const handleUndo = useCallback(() => {
+    historyRestoreRef.current = pageRef.current?.sourceTemplateId || null;
+    undo();
+  }, [undo]);
+  const handleRedo = useCallback(() => {
+    historyRestoreRef.current = pageRef.current?.sourceTemplateId || null;
+    redo();
+  }, [redo]);
+
+  useEffect(() => {
+    if (!page || !historyRestoreRef.current) return;
+    const previousSource = historyRestoreRef.current;
+    historyRestoreRef.current = null;
+    upsertCineLovePage(page);
+    scheduleLocalBackup(page);
+    notifyOtherTabs(page);
     const doc = iframeRef.current?.contentDocument;
-    if (doc) {
-      applyDesignStateToCanvas(doc, previousState, nextPage.settings, true, nodesRef.current);
-    }
-    triggerToast('Đã hoàn tác thao tác vừa rồi');
-  };
+    if (doc && previousSource === page.sourceTemplateId) applyDesignStateToCanvas(doc, page.designState, page.settings, true, nodesRef.current);
+    else setSelectedNodeId(null);
+  }, [page, notifyOtherTabs, scheduleLocalBackup]);
+
+  useEffect(() => {
+    const shortcut = (event: KeyboardEvent) => {
+      if (!(event.ctrlKey || event.metaKey) || event.altKey) return;
+      if (document.querySelector('dialog[open]')) return;
+      const key = event.key.toLowerCase();
+      if (key === 's') { event.preventDefault(); void handleManualOrAutoSave(true); }
+      else if (key === 'z') { event.preventDefault(); if (event.shiftKey) handleRedo(); else handleUndo(); }
+      else if (key === 'y') { event.preventDefault(); handleRedo(); }
+    };
+    const doc = iframeRef.current?.contentDocument;
+    document.addEventListener('keydown', shortcut, true);
+    doc?.addEventListener('keydown', shortcut, true);
+    return () => { document.removeEventListener('keydown', shortcut, true); doc?.removeEventListener('keydown', shortcut, true); };
+  }, [handleUndo, handleRedo, handleManualOrAutoSave, isEditorCanvasReady]);
 
   const handleResetNode = (nodeId: string) => {
     if (!page) return;
-    setHistoryStack((h) => [...h.slice(-19), page.designState]);
     const nextDesign = { ...page.designState };
     delete nextDesign[nodeId];
     const nextPage: CineLovePageRecord = {
@@ -1331,26 +1524,19 @@ export function CineLoveEditorPage() {
 
   const handleRestoreBackup = (entry: CineLoveLocalBackupEntry) => {
     if (!page) return;
-    const restored: CineLovePageRecord = {
-      ...page,
-      localRevision: page.localRevision + 1,
-      designState: JSON.parse(JSON.stringify(entry.designState)),
-      settings: JSON.parse(JSON.stringify(entry.settings)),
-      updatedAt: new Date().toISOString(),
-    };
-    setPage(restored);
-    upsertCineLovePage(restored);
-    const doc = iframeRef.current?.contentDocument;
-    if (doc) {
-      applyDesignStateToCanvas(doc, restored.designState, restored.settings, true);
-    }
-    triggerToast(`Đã khôi phục phiên bản Revision #${entry.revision}`);
+    try {
+      const restored = restoreCineLoveBackup(page, entry);
+      setPage(restored);
+      const doc = iframeRef.current?.contentDocument;
+      if (doc && restored.sourceTemplateId === page.sourceTemplateId) applyDesignStateToCanvas(doc, restored.designState, restored.settings, true);
+      triggerToast(`Đã khôi phục phiên bản #${entry.revision}`);
+    } catch (error) { setSaveError(error instanceof Error ? error.message : 'Chưa khôi phục được bản sao lưu.'); }
   };
 
   const handleConfirmSwitchTemplate = () => {
     if (!page || !pendingSwitchTemplate) return;
     try {
-    const updated = switchCineLovePageTemplate(page, pendingSwitchTemplate, keepTextOnSwitch);
+    const updated = switchCineLovePageTemplate(page, pendingSwitchTemplate, true);
     setPage(updated);
     setBackups(getLocalBackupsForPage(updated.pageId));
     setPendingSwitchTemplate(null);
@@ -1362,17 +1548,46 @@ export function CineLoveEditorPage() {
     }
   };
 
-  const handlePublish = async () => {
+  const handlePublish = () => {
+    setCanvasReviewIssues(page ? readEditorTextOverflow(iframeRef.current?.contentDocument, page) : []);
+    setShowPublishReview(true);
+  };
+  const openDraftPreview = (playDemo = false, snapshot: CineLovePageRecord | null = null) => {
+    setPreviewSnapshot(snapshot);
+    audioPlayerRef.current?.pause(); setPreviewingAudioKey(null);
+    const canvas = iframeRef.current?.contentDocument;
+    if (canvas) { stopMotionDemo(canvas); stopCineLoveSlowAutoScroll(canvas); setTemplateAudioMuted(canvas, true); }
+    setIsCanvasMotionDemoPlaying(false); setIsCanvasAudioPlaying(false);
+    setActivePanel(null);
+    setIsPreviewMotionDemoPlaying(playDemo === true); setIsPreviewLoading(true);
+    setPreviewSessionId(value => value + 1); setShowPreviewModal(true);
+  };
+
+  const handleUnpublish = async () => {
+    if (!page || isSaving) return;
+    setIsSaving(true); setSaveError(null);
+    try {
+      const hidden = await unpublishCineLovePage(page);
+      setPage(current => current?.pageId === hidden.pageId ? { ...current,
+        serverRevision: hidden.serverRevision, serverPublishedRevision: hidden.serverPublishedRevision,
+        settings: { ...current.settings, status: hidden.settings.status } } : current);
+      triggerToast('Đã tạm ẩn link công khai. Bản nháp và phiên bản đã xuất bản được giữ nguyên.');
+    } catch (error) { setSaveError(error instanceof Error ? error.message : 'Chưa tạm ẩn được thiệp.'); }
+    finally { setIsSaving(false); }
+  };
+
+  const handleConfirmPublish = async () => {
     if (!page) return;
     setIsSaving(true);
     setSaveError(null);
     try {
-      const published = await publishCineLovePage(page);
+      const published = await publishCineLovePage(page, true);
       setPage(latest => {
         if (!latest || latest.pageId !== published.pageId) return latest;
         const draft = latest.localRevision > published.localRevision ? latest : published;
-        return carryPublishedSnapshot({ ...draft, backendId: published.backendId, syncedRevision: Math.max(draft.syncedRevision, published.syncedRevision), settings: { ...draft.settings, status: 'published' } }, published);
+        return carryPublishedSnapshot({ ...draft, backendId: published.backendId, serverRevision: published.serverRevision, serverPublishedRevision: published.serverPublishedRevision, syncedRevision: Math.max(draft.syncedRevision, published.syncedRevision), settings: { ...draft.settings, status: 'published' } }, published);
       });
+      setShowPublishReview(false);
       setShowPublishModal(true);
       if (published.localPersistenceError) setSaveError(published.localPersistenceError);
       triggerToast('Đã xuất bản phiên bản thiệp vừa xác nhận.');
@@ -1384,43 +1599,50 @@ export function CineLoveEditorPage() {
     }
   };
 
-  const handlePhotoFileUpload = (nodeId: string, e: React.ChangeEvent<HTMLInputElement>) => {
-    const file = e.target.files?.[0];
-    if (!file) return;
-    if (!file.type.startsWith('image/')) {
-      triggerToast('Vui lòng chọn tệp hình ảnh hợp lệ (JPG, PNG, WEBP)');
-      return;
-    }
-    const reader = new FileReader();
-    reader.onload = () => {
-      if (typeof reader.result === 'string') {
-        updateNodeOverride(nodeId, { type: 'photo', imageUrl: reader.result });
-        triggerToast('Đã thay ảnh cưới mới thành công!');
+  const handlePhotoFileUpload = async (nodeId: string, event: React.ChangeEvent<HTMLInputElement>) => {
+    const file = event.target.files?.[0]; event.target.value = '';
+    const source = pageRef.current;
+    if (!file || !source) return;
+    const request = Symbol(nodeId);
+    photoUploadRequestsRef.current.set(nodeId, request);
+    setPhotoUploadPending(true); setPhotoUploadMessage(null);
+    try {
+      const asset = await uploadEditorMedia(file);
+      if (!asset.contentType.startsWith('image/')) throw new Error('Tệp đã tải không phải ảnh. Khung ảnh hiện tại được giữ nguyên.');
+      const current = pageRef.current;
+      if (photoUploadRequestsRef.current.get(nodeId) !== request) return;
+      if (current?.pageId !== source.pageId || current.sourceTemplateId !== source.sourceTemplateId) {
+        triggerToast('Ảnh đã có trong thư viện. Mẫu đang mở đã đổi nên chưa thay ảnh.'); return;
       }
-    };
-    reader.onerror = () => {
-      triggerToast('Không thể đọc tệp ảnh, đã giữ nguyên ảnh cũ.');
-    };
-    reader.readAsDataURL(file);
+      updateNodeOverride(nodeId, { type: 'photo', imageUrl: asset.url });
+      triggerToast('Đã tải ảnh vào thư viện và thay ảnh trong khung gốc.');
+    } catch (error) {
+      if (photoUploadRequestsRef.current.get(nodeId) !== request) return;
+      const message = error instanceof Error ? error.message : 'Chưa tải được ảnh. Ảnh cũ được giữ nguyên.';
+      setPhotoUploadMessage(message); triggerToast(message);
+    } finally {
+      if (photoUploadRequestsRef.current.get(nodeId) === request) photoUploadRequestsRef.current.delete(nodeId);
+      setPhotoUploadPending(photoUploadRequestsRef.current.size > 0);
+    }
   };
 
-  const handleBankQrFileUpload = (accIdx: number, e: React.ChangeEvent<HTMLInputElement>) => {
+  const handleBankQrFileUpload = async (accIdx: number, e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
-    if (!file || !page) return;
-    if (!file.type.startsWith('image/')) {
-      triggerToast('Vui lòng chọn tệp ảnh mã QR hợp lệ (JPG, PNG, WEBP)');
-      return;
-    }
-    const reader = new FileReader();
-    reader.onload = () => {
-      if (typeof reader.result === 'string') {
-        const list = [...page.settings.qrBankAccounts];
-        list[accIdx] = { ...list[accIdx], qrImageUrl: reader.result };
-        updatePageSettings({ qrBankAccounts: list });
-        triggerToast('Đã tải lên ảnh mã QR thành công!');
-      }
-    };
-    reader.readAsDataURL(file);
+    e.target.value = '';
+    const source = pageRef.current, bank = source?.settings.qrBankAccounts[accIdx];
+    if (!file || !source || !bank) return;
+    const key = `bank:${bank.id}`, request = Symbol(key);
+    photoUploadRequestsRef.current.set(key, request);
+    try {
+      const asset = await uploadEditorMedia(file);
+      if (!asset.contentType.startsWith('image/')) throw new Error('Mã QR cần là tệp ảnh.');
+      const current = pageRef.current;
+      if (photoUploadRequestsRef.current.get(key) !== request || current?.pageId !== source.pageId || current.ownerId !== source.ownerId) return;
+      if (!current.settings.qrBankAccounts.some(account => account.id === bank.id)) return;
+      updatePageSettings({ qrBankAccounts: current.settings.qrBankAccounts.map(account => account.id === bank.id ? { ...account, qrImageUrl: asset.url } : account) });
+      triggerToast('Đã lưu ảnh QR vào thư viện riêng. Hãy kiểm tra và xác nhận lại tài khoản.');
+    } catch (error) { triggerToast(error instanceof Error ? error.message : 'Chưa tải được mã QR. Ảnh cũ được giữ nguyên.'); }
+    finally { if (photoUploadRequestsRef.current.get(key) === request) photoUploadRequestsRef.current.delete(key); }
   };
 
   const handleOpenGiftModalOnCanvas = useCallback(() => {
@@ -1510,7 +1732,7 @@ export function CineLoveEditorPage() {
       });
     }
     return list;
-  }, [nodes, layerFilter, searchQuery, page?.designState]);
+  }, [nodes, layerFilter, searchQuery, page]);
 
   const customizedCount = useMemo(
     () => Object.keys(page?.designState || {}).length,
@@ -1522,6 +1744,23 @@ export function CineLoveEditorPage() {
     () => WEDDING_TEMPLATES.filter(template => template.source === collectionSource),
     [collectionSource]
   );
+
+  if (ownerMismatch || (!page && routeError)) return <main className="editor-route-recovery">
+    <h1>Chưa mở được bản nháp</h1><p role="alert">{routeError}</p>
+    {pageId && hasLegacyEditorPage(pageId) && <><p>Có dữ liệu từ phiên bản cũ trên thiết bị. Bạn có thể khôi phục thành bản sao riêng sau khi xác minh quyền sở hữu. Thiệp đã xuất bản giữ nguyên.</p>
+      <button type="button" disabled={recovering} onClick={async () => {
+        setRecovering(true);
+        try { const copy = await recoverLegacyEditorCopy(pageId); navigate(`/editor/${copy.pageId}`, { replace: true }); }
+        catch (error) { setRouteError(error instanceof Error ? error.message : 'Chưa khôi phục được bản nháp.'); }
+        finally { setRecovering(false); }
+      }}>{recovering ? 'Đang xác minh…' : 'Khôi phục thành bản sao'}</button></>}
+    {pageId && accountScope !== 'guest' && hasGuestEditorPage(pageId) && <><p>Có bản nháp khách trên thiết bị. Chỉ chuyển vào tài khoản khi bạn chọn tiếp tục bên dưới.</p>
+      <button type="button" onClick={() => {
+        try { const copy = adoptGuestEditorCopy(pageId); navigate(`/editor/${copy.pageId}`, { replace: true }); }
+        catch (error) { setRouteError(error instanceof Error ? error.message : 'Chưa chuyển được bản nháp.'); }
+      }}>Tạo bản sao trong tài khoản này</button></>}
+    <Link to="/pages">Mở danh sách thiệp của tôi</Link>
+  </main>;
 
   if (!page) {
     return (
@@ -1552,22 +1791,18 @@ export function CineLoveEditorPage() {
     : 100;
 
   return (
-    <div ref={rootRef} className="cinelove-editor-workspace flex h-screen w-screen flex-col overflow-hidden bg-white text-gray-900" data-compact={compact}>
+    <div ref={rootRef} className="cinelove-editor-workspace flex h-screen w-full flex-col overflow-hidden bg-white text-gray-900" data-compact={compact}>
       {/* ===================================================================== */}
       {/* THÔNG BÁO VI TƯƠNG TÁC (DELIGHT TOAST - KHỐI 4 WHIMSY INJECTOR)       */}
       {/* ===================================================================== */}
-      {toastMessage && (
-        <div className="fixed bottom-6 left-1/2 z-50 flex -translate-x-1/2 items-center gap-2 rounded-full bg-gray-900/95 px-4 py-2 text-xs font-semibold text-white shadow-xl backdrop-blur-md animate-in fade-in slide-in-from-bottom-2 duration-200">
-          <Sparkles className="h-3.5 w-3.5 text-rose-400" />
-          <span>{toastMessage}</span>
-        </div>
-      )}
+      {toastMessage && <EditorToast message={toastMessage} />}
 
       {/* ===================================================================== */}
       {/* 1. THANH CÔNG CỤ TRÊN CÙNG (TOP STUDIO HEADER)                        */}
       {/* ===================================================================== */}
       <EditorToolbar toolbarRef={toolbarRef} title={page.settings.pageName} customizedCount={customizedCount}
         onTitleChange={value => updatePageSettings({ pageName: value })}
+        templateCode={page.templateCode} advanced={isAdvancedMode} onMode={() => setIsAdvancedMode(!isAdvancedMode)}
         compact={compact} activePanel={activePanel}
         onPanel={panel => setActivePanel(current => current === panel ? null : panel)}
         saving={isSaving} error={!!saveError} status={<>
@@ -1604,14 +1839,21 @@ export function CineLoveEditorPage() {
 
 
         </>}
-        onUndo={handleUndo} canUndo={historyStack.length > 0}
+        onUndo={handleUndo} canUndo={canUndo} onRedo={handleRedo} canRedo={canRedo}
         theme={studioTheme} onTheme={setStudioTheme}
         onSave={() => { void handleManualOrAutoSave(true); }} onPublish={() => { void handlePublish(); }}
-        onPreview={() => { setIsPreviewMotionDemoPlaying(false); setIsPreviewLoading(true); setPreviewSessionId(v => v + 1); setShowPreviewModal(true); }}
-        onDemo={() => { setIsPreviewMotionDemoPlaying(true); setIsPreviewLoading(true); setPreviewSessionId(v => v + 1); setShowPreviewModal(true); }}
+        onPreview={() => openDraftPreview()}
+        onDemo={() => openDraftPreview(true)}
       />
 
       {/* Banner cảnh báo đa tab (P2 Multi-tab conflict warning) */}
+      {!isAdvancedMode && <EditorGuidedNavigation step={workspace.step} compact={compact}
+        onStep={step => workspace.setStep(step)} onEdit={() => setActivePanel('library')} />}
+      {cloudConflict && <EditorCloudConflict page={page} getCurrent={() => pageRef.current} onResolved={(record, copy) => {
+        setPage(record); setCloudConflict(false); setSaveError(null); setBackups(getLocalBackupsForPage(record.pageId));
+        triggerToast(copy ? 'Đã giữ bản đang sửa thành bản sao riêng và tải bản máy chủ.' : 'Đã sao lưu và tải bản máy chủ.');
+      }} />}
+      {templateManifest?.error && <div className="editor-manifest-notice" role="status">{templateManifest.error}</div>}
       {multiTabConflict && (
         <div className="z-20 flex items-center justify-between bg-amber-500 px-4 py-2 text-xs font-semibold text-white shadow-xs">
           <div className="flex items-center gap-2">
@@ -1624,6 +1866,16 @@ export function CineLoveEditorPage() {
             <button
               type="button"
               onClick={() => {
+                const current = pageRef.current;
+                if (current && !writeLocalBackup(current, 'recovery')) {
+                  setSaveError('Chưa sao lưu được nội dung hiện tại. Hãy giữ tab này mở và kiểm tra bộ nhớ thiết bị.');
+                  return;
+                }
+                if (current?.backendId) {
+                  setCloudConflict(true);
+                  setMultiTabConflict(false);
+                  return;
+                }
                 const fresh = getCineLovePageById(page.pageId);
                 if (fresh) {
                   setPage(fresh);
@@ -1634,7 +1886,7 @@ export function CineLoveEditorPage() {
               }}
               className="rounded-lg bg-white px-2.5 py-1 text-amber-800 hover:bg-amber-50"
             >
-              Tải bản mới nhất
+              Đối chiếu bản mới
             </button>
             <button
               type="button"
@@ -1655,7 +1907,7 @@ export function CineLoveEditorPage() {
         {/* VÙNG 1: THANH CÔNG CỤ BÊN TRÁI (5 MỤC CHÍNH + CHẾ ĐỘ NÂNG CAO)       */}
         {/* ----------------------------------------------------------------- */}
         <EditorPanel id="editor-library-panel" title="Nội dung thiệp" side="left" compact={compact} open={activePanel === 'library'} onDismiss={() => setActivePanel(null)} className="editor-library-panel flex h-full shrink-0 border-r border-gray-200 bg-white">
-          <div className="editor-library-shell">
+          <div className="editor-library-shell" data-mode={isAdvancedMode ? 'advanced' : 'guided'}>
           {/* Cột Icon 5 mục mặc định: Thông tin · Ảnh · Lịch & sự kiện · Âm nhạc · Tiện ích */}
           <div className="editor-library-rail flex w-[76px] flex-col items-center justify-between border-r border-gray-100 bg-[#fcfafa] py-3 px-1.5" role="group" aria-label="Công cụ chỉnh thiệp">
             <div className="flex w-full flex-col items-center gap-1">
@@ -1671,6 +1923,8 @@ export function CineLoveEditorPage() {
                   },
                   { id: 'audio' as const, icon: Music, label: 'Âm nhạc', badge: '' },
                   { id: 'qrgift' as const, icon: Gift, label: 'Tiện ích', badge: '' },
+                  { id: 'guests' as const, icon: Users, label: 'Khách mời', badge: '' },
+                  { id: 'engagement' as const, icon: Heart, label: 'Phản hồi', badge: '' },
                   ...(isAdvancedMode
                     ? [
                         { id: 'layers' as const, icon: Layers, label: 'Các lớp', badge: 'Pro' },
@@ -1694,11 +1948,6 @@ export function CineLoveEditorPage() {
                         : 'text-gray-500 hover:bg-gray-100/80 hover:text-gray-900'
                     }`}
                   >
-                    {item.badge ? (
-                      <span className="rounded-full bg-[#e11d48] px-1.5 py-0.2 text-[8px] font-bold text-white">
-                        {item.badge}
-                      </span>
-                    ) : null}
                     <IconComp className="h-4 w-4" />
                     <span className="leading-tight text-center">{item.label}</span>
                   </button>
@@ -1709,6 +1958,7 @@ export function CineLoveEditorPage() {
             {/* Nút bật/tắt Chế độ chỉnh sửa nâng cao */}
             <button
               type="button"
+              aria-pressed={isAdvancedMode}
               onClick={() => {
                 const next = !isAdvancedMode;
                 setIsAdvancedMode(next);
@@ -1730,13 +1980,19 @@ export function CineLoveEditorPage() {
             >
               <Sliders className="h-3.5 w-3.5" />
               <span className="text-center leading-tight">
-                {isAdvancedMode ? 'Nâng cao: BẬT' : 'Chế độ nâng cao'}
+                {isAdvancedMode ? 'Nâng cao: Bật' : 'Nâng cao'}
               </span>
             </button>
           </div>
 
           {/* Ngăn kéo nội dung bên trái (Rộng 320px - rộng rãi, dễ đọc, dễ thao tác) */}
           <div className="editor-library-content flex w-[320px] flex-col overflow-hidden bg-white">
+            {leftTab === 'guests' && <EditorGuestsPanel key={`${accountScope}:${page.backendId || page.pageId}`} page={page} onSave={() => { void handleManualOrAutoSave(true); }} />}
+            {leftTab === 'engagement' && <div className="h-full overflow-y-auto p-3.5"><EditorEngagementPanel key={`${accountScope}:${page.backendId || page.pageId}`} page={page} onChange={updatePageSettings} onPreview={() => openDraftPreview()} /></div>}
+            <EditorGuidedPanels tool={leftTab} page={page} semanticFields={templateManifest?.manifest?.semanticFields} saving={isSaving} onSettings={updatePageSettings}
+              onTool={setLeftTab} onPreview={() => openDraftPreview()} onCover={handleToggleEnvelope}
+              onPublish={() => { setActivePanel(null); handlePublish(); }}
+              onLocate={handleLocateValidation} />
             {/* Thanh tìm kiếm chung cho các tab nội dung (Thông tin / Sửa chữ / Các lớp) */}
             {(leftTab === 'quick' || leftTab === 'text' || leftTab === 'layers') && (
               <div className="border-b border-gray-100 bg-rose-50/30 p-3">
@@ -1747,14 +2003,15 @@ export function CineLoveEditorPage() {
                     aria-label="Tìm nhanh chữ trên thiệp"
                     value={searchQuery}
                     onChange={(e) => setSearchQuery(e.target.value)}
-                    placeholder="Tìm nhanh chữ trên thiệp (VD: tên, ngày, địa chỉ...)"
+                    placeholder="Tìm nội dung thiệp…"
                     className="w-full rounded-xl border border-gray-200 bg-white py-1.5 pr-7 pl-8 text-xs text-gray-800 placeholder:text-gray-400 focus:border-[#e11d48] focus:outline-none"
                   />
                   {searchQuery && (
                     <button
                       type="button"
+                      aria-label="Xóa từ khóa tìm chữ trên thiệp"
                       onClick={() => setSearchQuery('')}
-                      className="absolute top-1/2 right-2 -translate-y-1/2 text-gray-400 hover:text-gray-700"
+                      className="editor-search-clear absolute top-1/2 right-2 -translate-y-1/2 text-gray-400 hover:text-gray-700"
                     >
                       <X className="h-3.5 w-3.5" />
                     </button>
@@ -1794,7 +2051,7 @@ export function CineLoveEditorPage() {
                     return (
                       <>
                         {/* KHỐI 1: CHỌN NGÀY CƯỚI GỐC & TỰ ĐỘNG SUY RA THỨ / THÁNG */}
-                        <div className="rounded-2xl border-2 border-rose-200 bg-gradient-to-br from-rose-50/80 via-white to-rose-50/40 p-3 shadow-2xs space-y-2.5">
+                        <div className="editor-shared-fields space-y-3">
                           <div className="flex items-center justify-between">
                             <span className="text-xs font-extrabold text-[#e11d48]">
                               1. Ngày cưới chính (Trường gốc)
@@ -1848,6 +2105,7 @@ export function CineLoveEditorPage() {
                                 Lịch: Thg {derived.month}/{derived.year} (Khoanh {derived.day})
                               </span>
                             </div>
+                            <p className="mt-2 text-xs leading-relaxed text-gray-600">{weddingLunarLabel(shared.weddingDate) ? `Âm lịch Việt Nam: ${weddingLunarLabel(shared.weddingDate)}` : shared.weddingDate ? 'Âm lịch chưa hỗ trợ ngày này. Ngày dương trên thiệp được giữ nguyên.' : 'Chọn ngày để xem âm lịch Việt Nam.'}</p>
                             <p className="text-[10px] text-gray-500">
                               ✓ Không cho sửa nhầm thứ độc lập với ngày, đảm bảo 100% khớp lịch.
                             </p>
@@ -1860,7 +2118,7 @@ export function CineLoveEditorPage() {
                             2. Khung giờ đón khách & Khai tiệc
                           </span>
 
-                          <div className="grid grid-cols-2 gap-2">
+                          <div className="editor-event-times grid grid-cols-2 gap-2">
                             <div>
                               <label htmlFor="editor-ceremony-time" className="block text-[10px] font-bold text-gray-600">
                                 ⏰ Giờ đón khách / Lễ
@@ -1997,12 +2255,12 @@ export function CineLoveEditorPage() {
                           </label>
 
                           <label className="flex cursor-pointer items-center justify-between text-xs font-semibold text-gray-700">
-                            <span>Đồng bộ đếm ngược (Countdown)</span>
+                            <span>Hiện tiện ích đếm ngược</span>
                             <input
                               type="checkbox"
-                              checked={shared.syncCountdown !== false}
+                              checked={page.settings.countdownEnabled === true}
                               onChange={(e) =>
-                                updateSharedData({ syncCountdown: e.target.checked })
+                                updatePageSettings({ countdownEnabled: e.target.checked })
                               }
                               className="h-4 w-4 accent-[#e11d48]"
                             />
@@ -2023,6 +2281,8 @@ export function CineLoveEditorPage() {
                           </label>
                         </div>
 
+                        <EditorEventsPanel shared={shared} onChange={patch => updateSharedData(patch)} />
+                        {nodes.filter(node => node.type === 'countdown').map(node => <EditorNativeCountdown key={node.nodeId} node={node} shared={shared} onChange={updateSharedData} onOpenEvents={() => document.querySelector('.editor-events-panel')?.scrollIntoView({ block: 'nearest' })} />)}
                         {/* KHỐI 5: HÀNH ĐỘNG THỬ NGHIỆM TIỆN ÍCH LỊCH (ADD TO CALENDAR & ICS) */}
                         <div className="space-y-2">
                           <span className="text-[11px] font-bold text-gray-700">
@@ -2033,20 +2293,21 @@ export function CineLoveEditorPage() {
                               type="button"
                               onClick={() => {
                                 const url = buildGoogleCalendarUrl(shared);
+                                if (!url) { triggerToast('Cần ngày và giờ hợp lệ cho sự kiện đã chọn.'); return; }
                                 window.open(url, '_blank', 'noopener,noreferrer');
                                 triggerToast('Đã mở liên kết Google Calendar tạo sự kiện cưới');
                               }}
                               className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-gray-300 bg-white py-2 text-[11px] font-bold text-gray-700 shadow-2xs hover:border-[#e11d48] hover:text-[#e11d48]"
                             >
                               <ExternalLink className="h-3.5 w-3.5 text-[#e11d48]" />
-                              <span>Google Calendar</span>
+                              <span>{weddingCalendarEvent(shared) ? 'Google Calendar' : 'Cần ngày và giờ lễ'}</span>
                             </button>
 
                             <button
                               type="button"
                               onClick={() => {
-                                downloadWeddingIcsFile(shared);
-                                triggerToast('Đã tải xuống tệp wedding-invite.ics cho Apple/Outlook');
+                                if (downloadWeddingIcsFile(shared)) triggerToast('Đã tải tệp lịch cho sự kiện đã chọn.');
+                                else triggerToast('Cần ngày và giờ hợp lệ cho sự kiện đã chọn.');
                               }}
                               className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-gray-300 bg-white py-2 text-[11px] font-bold text-gray-700 shadow-2xs hover:border-[#e11d48] hover:text-[#e11d48]"
                             >
@@ -2082,14 +2343,14 @@ export function CineLoveEditorPage() {
                 <div className="border-b border-gray-100 px-3.5 py-2.5">
                   <div className="flex items-center justify-between">
                     <h2 className="text-xs font-extrabold uppercase tracking-wider text-[#e11d48]">
-                      ✨ Thông tin & Điền nội dung nhanh
+                      Nội dung thiệp
                     </h2>
                     <span className="rounded-full bg-rose-50 px-2 py-0.5 text-[10px] font-semibold text-[#e11d48]">
                       {nodes.filter((n) => n.type === 'text' || n.type === 'photo').length} mục
                     </span>
                   </div>
                   <p className="mt-0.5 text-[11px] text-gray-500">
-                    Nhập 1 lần — Tự động đồng bộ tên & ngày giờ trên toàn bộ thiệp
+                    Chỉnh thông tin chung hoặc mở từng phần bên dưới.
                   </p>
                 </div>
 
@@ -2102,25 +2363,23 @@ export function CineLoveEditorPage() {
                       shared.ceremonyTime
                     );
                     return (
-                      <div className="rounded-2xl border-2 border-rose-200 bg-gradient-to-br from-rose-50/80 via-white to-rose-50/40 p-3 shadow-2xs space-y-2.5">
+                      <div className="editor-shared-fields space-y-3">
                         <div className="flex items-center justify-between">
-                          <span className="inline-flex items-center gap-1.5 text-[11px] font-extrabold text-[#e11d48]">
-                            <Heart className="h-3.5 w-3.5 fill-current" />
-                            <span>Đồng bộ thông tin gốc toàn thiệp</span>
-                          </span>
-                          <span className="rounded-full bg-emerald-50 px-2 py-0.5 text-[9px] font-bold text-emerald-700">
-                            1 giá trị → Nhiều vị trí
-                          </span>
+                          <h3>Thông tin chung</h3>
                         </div>
+                        {templateManifest?.manifest && !(['brideName', 'groomName'] as const).every(field =>
+                          templateManifest.manifest!.semanticFields.includes(field) || Object.values(page.designState).some(node => node.binding === field)) &&
+                          <p className="text-xs leading-relaxed text-[#70504b]" role="status">Mẫu này có ô tên chưa liên kết. Chọn đúng ô chữ trên thiệp, rồi gắn nguồn Cô dâu hoặc Chú rể trong bảng Mục đang chọn trước khi đổi tên hàng loạt.</p>}
 
                         <div className="grid grid-cols-2 gap-2">
                           <div>
                             <label htmlFor="editor-groom-name" className="block text-[10px] font-bold text-gray-600">
-                              🤵 Tên Chú Rể
+                              Chú rể
                             </label>
                             <input
                               type="text"
                               id="editor-groom-name"
+                              maxLength={120}
                               aria-label="Tên chú rể"
                               value={shared.groomName}
                               onChange={(e) =>
@@ -2135,11 +2394,12 @@ export function CineLoveEditorPage() {
                           </div>
                           <div>
                             <label htmlFor="editor-bride-name" className="block text-[10px] font-bold text-gray-600">
-                              👰 Tên Cô Dâu
+                              Cô dâu
                             </label>
                             <input
                               type="text"
                               id="editor-bride-name"
+                              maxLength={120}
                               aria-label="Tên cô dâu"
                               value={shared.brideName}
                               onChange={(e) =>
@@ -2172,6 +2432,9 @@ export function CineLoveEditorPage() {
                       </div>
                     );
                   })()}
+                  <EditorCoupleFields shared={page.settings.sharedData || createDefaultSharedData()}
+                    bindings={new Set(nodes.flatMap(node => page.designState[node.nodeId]?.binding === null ? [] : page.designState[node.nodeId]?.binding || node.fieldBinding || []))}
+                    onChange={updateSharedData} />
                   {storyChapters.length === 0 ? (
                     <div className="rounded-2xl border border-dashed border-gray-200 p-6 text-center">
                       <p className="text-xs font-semibold text-gray-600">
@@ -2187,14 +2450,12 @@ export function CineLoveEditorPage() {
                     </div>
                   ) : null}
                   {storyChapters.map((chapter) => (
-                    <div
-                      key={chapter.id}
-                      className="overflow-hidden rounded-2xl border border-gray-200/90 bg-white shadow-2xs"
-                    >
-                      <div className="border-b border-gray-100 bg-gradient-to-r from-rose-50/70 to-white px-3 py-2">
-                        <h3 className="text-xs font-bold text-gray-900">{chapter.title}</h3>
-                        <p className="text-[10px] text-gray-500">{chapter.subtitle}</p>
-                      </div>
+                    <details key={chapter.id} className="editor-content-section" open={Boolean(searchQuery.trim())}>
+                      <summary className="editor-section-summary">
+                        <span><span className="editor-section-title">{chapter.title.replace(/^\d+\.\s*/, '')}</span><span className="editor-section-description">{chapter.subtitle}</span></span>
+                        <span className="editor-section-count">{chapter.items.length}</span>
+                        <ChevronDown size={16} aria-hidden="true" />
+                      </summary>
 
                       <div className="divide-y divide-gray-100 p-2.5 space-y-2.5">
                         {chapter.items.map((node) => {
@@ -2235,8 +2496,9 @@ export function CineLoveEditorPage() {
                                   </span>
                                   <button
                                     type="button"
-                                    onClick={() => handleSelectAndFocusNode(node.nodeId)}
-                                    className="font-semibold text-[#e11d48] hover:underline"
+                                    aria-label={`Đổi phông và màu chữ: ${node.label}`}
+                                    onClick={() => handleOpenNodeInspector(node.nodeId)}
+                                    className="editor-node-action font-semibold text-[#e11d48] hover:underline"
                                   >
                                     Đổi phông/màu →
                                   </button>
@@ -2310,10 +2572,16 @@ export function CineLoveEditorPage() {
                                 }`}
                               >
                                 <div className="flex items-center justify-between">
-                                  <span className="inline-flex items-center gap-1.5 text-xs font-bold text-gray-900">
+                                  <button
+                                    type="button"
+                                    aria-label={`Chỉnh bản đồ: ${node.label}`}
+                                    aria-pressed={isSelected}
+                                    onClick={(e) => { e.stopPropagation(); handleOpenNodeInspector(node.nodeId); }}
+                                    className="inline-flex min-w-0 items-center gap-1.5 text-left text-xs font-bold text-gray-900"
+                                  >
                                     <MapPin className="h-4 w-4 text-[#e11d48]" />
                                     <span>Bản đồ đám cưới (Google Maps)</span>
-                                  </span>
+                                  </button>
                                   <a
                                     href={openUrl}
                                     target="_blank"
@@ -2384,9 +2652,19 @@ export function CineLoveEditorPage() {
                                     </p>
                                   </div>
                                 </div>
-                                <span className="rounded-lg bg-white px-2.5 py-1 text-[11px] font-bold text-[#e11d48] shadow-2xs">
+                                <button
+                                  type="button"
+                                  aria-label={`Xem và sửa mã QR: ${node.label}`}
+                                  aria-pressed={isSelected}
+                                  onClick={(e) => {
+                                    e.stopPropagation();
+                                    handleOpenNodeInspector(node.nodeId);
+                                    handleOpenGiftModalOnCanvas();
+                                  }}
+                                  className="shrink-0 rounded-lg bg-white px-2.5 py-1 text-[11px] font-bold text-[#e11d48] shadow-2xs"
+                                >
                                   Xem & Sửa QR →
-                                </span>
+                                </button>
                               </div>
                             );
                           }
@@ -2424,9 +2702,15 @@ export function CineLoveEditorPage() {
                                     </p>
                                   </div>
                                 </div>
-                                <span className="rounded-lg bg-white px-2.5 py-1 text-[11px] font-bold text-[#e11d48] shadow-2xs">
+                                <button
+                                  type="button"
+                                  aria-label={`Đổi ngày trên lịch: ${node.label}`}
+                                  aria-pressed={isSelected}
+                                  onClick={(e) => { e.stopPropagation(); handleOpenNodeInspector(node.nodeId); }}
+                                  className="shrink-0 rounded-lg bg-white px-2.5 py-1 text-[11px] font-bold text-[#e11d48] shadow-2xs"
+                                >
                                   Đổi ngày →
-                                </span>
+                                </button>
                               </div>
                             );
                           }
@@ -2448,7 +2732,7 @@ export function CineLoveEditorPage() {
                               <div className="relative h-14 w-14 shrink-0 overflow-hidden rounded-xl border border-gray-200 bg-gray-100">
                                 {currentImg ? (
                                   <img
-                                    src={currentImg}
+                                    src={resolveEditorImageUrl(currentImg)}
                                     alt={node.label}
                                     className="h-full w-full object-cover"
                                   />
@@ -2480,7 +2764,7 @@ export function CineLoveEditorPage() {
                                       type="file"
                                       accept="image/*"
                                       aria-label={`Đổi ảnh: ${node.label}`}
-                                      onChange={(e) => handlePhotoFileUpload(node.nodeId, e)}
+                                      disabled={photoUploadPending} onChange={(e) => { void handlePhotoFileUpload(node.nodeId, e); }}
                                       className="sr-only"
                                     />
                                   </label>
@@ -2488,7 +2772,7 @@ export function CineLoveEditorPage() {
                                     type="button"
                                     onClick={(e) => {
                                       e.stopPropagation();
-                                      handleSelectAndFocusNode(node.nodeId);
+                                      handleOpenNodeInspector(node.nodeId);
                                     }}
                                     className="rounded-lg border border-gray-200 bg-white px-2 py-1 text-[10px] font-semibold text-gray-600 hover:bg-gray-100"
                                   >
@@ -2500,7 +2784,7 @@ export function CineLoveEditorPage() {
                           );
                         })}
                       </div>
-                    </div>
+                    </details>
                   ))}
                 </div>
               </div>
@@ -2541,7 +2825,7 @@ export function CineLoveEditorPage() {
                             <span>Mục chữ #{index + 1}</span>
                             <button
                               type="button"
-                              onClick={() => handleSelectAndFocusNode(node.nodeId)}
+                              onClick={() => handleOpenNodeInspector(node.nodeId)}
                               className="text-[#e11d48] hover:underline"
                             >
                               Chọn phông & màu →
@@ -2581,6 +2865,31 @@ export function CineLoveEditorPage() {
                   </p>
                 </div>
                 <div className="flex-1 space-y-3 overflow-y-auto p-3">
+                  {nodes.filter(node => node.type === 'video').map(node => <EditorNativeVideo key={node.nodeId} node={node} override={page.designState[node.nodeId]} onChange={patch => updateNodeOverride(node.nodeId, { type: 'video', ...patch })} />)}
+                  {photoUploadPending && <p role="status" className="editor-media-hint">Đang tải ảnh vào thư viện… Ảnh hiện tại được giữ đến khi tải xong.</p>}
+                  {photoUploadMessage && <p role="alert" className="editor-media-error">{photoUploadMessage}</p>}
+                  <EditorMediaLibrary protectedUrls={protectedMediaUrls} onUse={asset => {
+                    if (selectedNodeMeta?.type !== 'photo') { triggerToast('Chọn một vị trí ảnh trên thiệp trước khi dùng ảnh này.'); return; }
+                    updateNodeOverride(selectedNodeMeta.nodeId, { type: 'photo', imageUrl: asset.url });
+                  }} />
+                  {Object.values(page.designState).some(node => node.imageUrl?.startsWith('data:image/')) &&
+                    <button type="button" className="editor-media-more" disabled={migratingMedia} onClick={async () => {
+                      if (!writeLocalBackup(page, 'manual')) { triggerToast('Chưa tạo được sao lưu nên chưa chuyển ảnh.'); return; }
+                      setMigratingMedia(true);
+                      try {
+                        const original = page.designState;
+                        const migrated = await migrateBase64Media(original);
+                        setPage(current => {
+                          if (!current || current.pageId !== page.pageId) return current;
+                          const designState = { ...current.designState };
+                          for (const [id, node] of Object.entries(migrated)) if (current.designState[id]?.imageUrl === original[id]?.imageUrl) designState[id] = { ...current.designState[id], imageUrl: node.imageUrl };
+                          const next = { ...current, designState, localRevision: current.localRevision + 1 };
+                          upsertCineLovePage(next); return next;
+                        });
+                        triggerToast('Đã chuyển ảnh vào thư viện. Bản sao lưu vẫn giữ dữ liệu cũ.');
+                      } catch (error) { triggerToast(error instanceof Error ? error.message : 'Chưa chuyển ảnh. Bản nháp cũ được giữ nguyên.'); }
+                      finally { setMigratingMedia(false); }
+                    }}>{migratingMedia ? 'Đang chuyển ảnh…' : 'Chuyển ảnh nhúng vào thư viện'}</button>}
                   {nodes
                     .filter((n) => n.type === 'photo')
                     .map((node, idx) => {
@@ -2598,19 +2907,25 @@ export function CineLoveEditorPage() {
                           }`}
                         >
                           <div className="flex items-center gap-3">
-                            <div className="h-16 w-16 shrink-0 overflow-hidden rounded-xl border border-gray-200 bg-gray-100">
+                            <button
+                              type="button"
+                              aria-label={`Chỉnh khung ảnh cưới ${idx + 1}: ${node.label}`}
+                              aria-pressed={selectedNodeId === node.nodeId}
+                              onClick={(e) => { e.stopPropagation(); handleOpenNodeInspector(node.nodeId); }}
+                              className="h-16 w-16 shrink-0 overflow-hidden rounded-xl border border-gray-200 bg-gray-100"
+                            >
                               {currentImg ? (
                                 <img
-                                  src={currentImg}
+                                  src={resolveEditorImageUrl(currentImg)}
                                   alt={`Ảnh ${idx + 1}`}
                                   className="h-full w-full object-cover"
                                 />
                               ) : (
-                                <div className="flex h-full w-full items-center justify-center text-gray-400">
+                                <span className="flex h-full w-full items-center justify-center text-gray-400">
                                   <ImageIcon className="h-5 w-5" />
-                                </div>
+                                </span>
                               )}
-                            </div>
+                            </button>
                             <div className="min-w-0 flex-1">
                               <div className="flex items-center justify-between">
                                 <p className="text-xs font-bold text-gray-800">
@@ -2640,7 +2955,7 @@ export function CineLoveEditorPage() {
                                     type="file"
                                     accept="image/*"
                                     aria-label={`Chọn ảnh mới: ${node.label}`}
-                                    onChange={(e) => handlePhotoFileUpload(node.nodeId, e)}
+                                    disabled={photoUploadPending} onChange={(e) => { void handlePhotoFileUpload(node.nodeId, e); }}
                                     className="sr-only"
                                   />
                                 </label>
@@ -2658,14 +2973,14 @@ export function CineLoveEditorPage() {
             {/* TAB 4: NHẠC NỀN & HIỆU ỨNG CÁNH HOA RƠI                          */}
             {/* =============================================================== */}
             {leftTab === 'audio' && (
-              <div className="flex h-full flex-col overflow-y-auto p-3.5 space-y-4">
+              <div className="editor-audio-panel flex h-full flex-col overflow-y-auto p-3.5 space-y-4">
                 <div>
                   <div className="flex items-center justify-between">
                     <h2 className="text-xs font-bold uppercase tracking-wider text-gray-800">
-                      🎵 Kho 24+ Bản Nhạc Cưới Tuyển Chọn
+                      Nhạc nền cho thiệp
                     </h2>
                     <span className="rounded-full bg-rose-100 px-2 py-0.5 text-[10px] font-bold text-[#e11d48]">
-                      24 bài
+                      {AUDIO_TRACKS.length} bài
                     </span>
                   </div>
                   <p className="mt-0.5 text-[11px] text-gray-500">
@@ -2673,20 +2988,28 @@ export function CineLoveEditorPage() {
                   </p>
                 </div>
 
+                <nav className="editor-utility-links" aria-label="Tiện ích thiệp"><button type="button" onClick={() => setLeftTab('qrgift')}>Mừng cưới</button><button type="button" onClick={() => setLeftTab('guests')}>Khách mời</button><button type="button" onClick={() => setLeftTab('engagement')}>RSVP & lời chúc</button><button type="button" onClick={() => setLeftTab('calendar_events')}>Lịch & đếm ngược</button></nav>
+                <button type="button" className="editor-media-more" onClick={() => updatePageSettings({ audioKey: 'template-default', audioTitle: 'Theo mẫu gốc', audioUrl: '' })}>Dùng nhạc theo mẫu gốc</button>
+                <EditorMediaLibrary kind="audio" protectedUrls={new Set([...protectedMediaUrls, page.settings.audioUrl])} onUse={asset => {
+                  updatePageSettings({ audioKey: `uploaded-${asset.id}`, audioTitle: asset.fileName, audioUrl: asset.url });
+                  triggerToast('Đã chọn tệp nhạc của bạn.');
+                }} />
                 {/* Phân loại thể loại nhạc */}
+                <label className="editor-audio-search">Tìm bài hát<input type="search" value={audioQuery} onChange={event => setAudioQuery(event.target.value)} placeholder="Nhập tên bài hát" /></label>
                 <div className="flex flex-wrap gap-1.5">
                   {(
                     [
                       { id: 'all', label: 'Tất cả' },
-                      { id: 'vietnam', label: '🇻🇳 Nhạc Việt' },
-                      { id: 'intl', label: '🌍 Quốc tế' },
-                      { id: 'joyful', label: '🎉 Vui tươi' },
-                      { id: 'classical', label: '🎻 Lễ đường' },
+                      { id: 'vietnam', label: 'Nhạc Việt' },
+                      { id: 'intl', label: 'Quốc tế' },
+                      { id: 'joyful', label: 'Vui tươi' },
+                      { id: 'classical', label: 'Lễ đường' },
                     ] as const
                   ).map((cat) => (
                     <button
                       key={cat.id}
                       type="button"
+                      aria-pressed={audioCategoryFilter === cat.id}
                       onClick={() => setAudioCategoryFilter(cat.id)}
                       className={`rounded-full px-2.5 py-1 text-[11px] font-semibold transition ${
                         audioCategoryFilter === cat.id
@@ -2713,6 +3036,7 @@ export function CineLoveEditorPage() {
                   </div>
 
                   <div className="space-y-1.5 max-h-[380px] overflow-y-auto pr-1">
+                    {!filteredAudioTracks.length && <p className="editor-media-hint">Không tìm thấy bài hát phù hợp. <button type="button" className="editor-media-more" onClick={() => { setAudioQuery(''); setAudioCategoryFilter('all'); }}>Xóa bộ lọc nhạc</button></p>}
                     {filteredAudioTracks.map((track) => {
                       const selected = page.settings.audioKey === track.key;
                       const isPlaying = previewingAudioKey === track.key;
@@ -2728,6 +3052,8 @@ export function CineLoveEditorPage() {
                           {/* Nút nghe thử Play/Pause */}
                           <button
                             type="button"
+                            aria-label={`${isPlaying ? 'Dừng nghe thử' : 'Nghe thử'}: ${track.title}`}
+                            aria-pressed={isPlaying}
                             onClick={() => handleTogglePreviewAudio(track)}
                             className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full transition ${
                               isPlaying
@@ -2759,6 +3085,8 @@ export function CineLoveEditorPage() {
                           {/* Nút Chọn bài hát */}
                           <button
                             type="button"
+                            aria-label={`Chọn nhạc: ${track.title}`}
+                            aria-pressed={selected}
                             onClick={() => {
                               updatePageSettings({
                                 audioKey: track.key,
@@ -2803,6 +3131,7 @@ export function CineLoveEditorPage() {
                       <button
                         key={eff.id}
                         type="button"
+                        aria-pressed={page.settings.snowflakeEffect === eff.id}
                         onClick={() => updatePageSettings({ snowflakeEffect: eff.id })}
                         className={`rounded-xl border px-3 py-2.5 text-xs font-semibold transition ${
                           page.settings.snowflakeEffect === eff.id
@@ -2903,6 +3232,12 @@ export function CineLoveEditorPage() {
                   </button>
                 </div>
 
+                <div className="editor-gift-safety">
+                  <label><input type="checkbox" checked={page.settings.giftEnabled === true} onChange={event => updatePageSettings({ giftEnabled: event.target.checked })} />Hiển thị mừng cưới với khách mời</label>
+                  <p>Mặc định tắt. Chỉ bật sau khi thêm tài khoản của bạn.</p>
+                  <label><input type="checkbox" checked={page.settings.giftConfirmed === true} onChange={event => updatePageSettings({ giftConfirmed: event.target.checked })} />Tôi đã kiểm tra tên ngân hàng, chủ tài khoản và số tài khoản.</label>
+                </div>
+                <div className="editor-native-actions">{(['groom', 'bride'] as const).filter(role => !page.settings.qrBankAccounts.some(account => account.role === role)).map(role => <button key={role} type="button" onClick={() => updatePageSettings({ qrBankAccounts: [...page.settings.qrBankAccounts, { id: crypto.randomUUID(), role, bankName: '', accountHolder: '', accountNumber: '' }] })}>Thêm tài khoản {role === 'groom' ? 'chú rể' : 'cô dâu'}</button>)}</div>
                 {page.settings.qrBankAccounts.map((acc, idx) => {
                   const previewQrUrl = getBankQrImageUrl(acc);
                   return (
@@ -2914,6 +3249,7 @@ export function CineLoveEditorPage() {
                         <span className="inline-block rounded-full bg-[#e11d48] px-3 py-0.5 text-[11px] font-bold text-white">
                           {acc.role === 'groom' ? '🤵 Nhà Trai / Chú Rể' : '👰 Nhà Gái / Cô Dâu'}
                         </span>
+                        <button type="button" className="editor-remove-bank" aria-label={`Xóa tài khoản ${acc.role === 'groom' ? 'chú rể' : 'cô dâu'}`} onClick={() => updatePageSettings({ qrBankAccounts: page.settings.qrBankAccounts.filter(bank => bank.id !== acc.id) })}><Trash2 size={16} /></button>
                         {acc.qrImageUrl && (
                           <button
                             type="button"
@@ -2930,12 +3266,12 @@ export function CineLoveEditorPage() {
                         )}
                       </div>
 
-                      <div className="flex items-center gap-3 rounded-xl border border-gray-200 bg-white p-2.5">
-                        <img
-                          src={previewQrUrl}
+                      <div className="editor-bank-qr-preview flex items-center gap-3 rounded-xl border border-gray-200 bg-white p-2.5">
+                        {previewQrUrl ? <img
+                          src={resolveEditorImageUrl(previewQrUrl)}
                           alt={acc.accountHolder}
                           className="h-20 w-20 shrink-0 rounded-lg border border-gray-100 object-contain"
-                        />
+                        /> : <span className="editor-bank-placeholder">Chưa có QR</span>}
                         <div className="min-w-0 flex-1 space-y-1.5">
                           <p className="text-[11px] font-bold text-gray-800">
                             {acc.qrImageUrl ? 'Ảnh QR tải lên từ máy' : 'Mã VietQR tự động theo STK'}
@@ -3005,6 +3341,10 @@ export function CineLoveEditorPage() {
                           className="mt-1 w-full rounded-xl border border-gray-200 bg-white px-3 py-1.5 text-xs font-semibold uppercase"
                         />
                       </div>
+                      <label className="editor-native-control">Nội dung chuyển khoản
+                        <input aria-label={`Nội dung chuyển khoản ${idx + 1}`} maxLength={25} value={acc.transferNote || ''} onChange={event => updatePageSettings({ qrBankAccounts: page.settings.qrBankAccounts.map(bank => bank.id === acc.id ? { ...bank, transferNote: event.target.value } : bank) })} />
+                        <span className="editor-media-hint">Tối đa 25 ký tự. Mã QR tải lên được giữ nguyên; nội dung này được hiển thị bên cạnh mã.</span>
+                      </label>
                     </div>
                   );
                 })}
@@ -3089,6 +3429,7 @@ export function CineLoveEditorPage() {
                       <button
                         key={f.id}
                         type="button"
+                        aria-pressed={layerFilter === f.id}
                         onClick={() => setLayerFilter(f.id)}
                         className={`rounded-lg py-1 transition ${
                           layerFilter === f.id
@@ -3115,14 +3456,19 @@ export function CineLoveEditorPage() {
                     return (
                       <div
                         key={node.nodeId}
-                        onClick={() => handleSelectAndFocusNode(node.nodeId)}
-                        className={`flex cursor-pointer items-center justify-between gap-2 rounded-xl border px-3 py-2 text-xs transition ${
+                        className={`flex items-center justify-between gap-2 rounded-xl border px-3 py-2 text-xs transition ${
                           isSelected
                             ? 'border-[#e11d48] bg-rose-50/70 text-[#e11d48] font-bold'
                             : 'border-gray-100 bg-gray-50/60 text-gray-700 hover:border-gray-200 hover:bg-gray-100/70'
                         }`}
                       >
-                        <div className="flex min-w-0 items-center gap-2">
+                        <button
+                          type="button"
+                          aria-label={`Chỉnh thành phần: ${displayLabel}`}
+                          aria-pressed={isSelected}
+                          onClick={() => handleOpenNodeInspector(node.nodeId)}
+                          className="flex min-w-0 flex-1 items-center gap-2 text-left"
+                        >
                           <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-white text-gray-500 shadow-2xs">
                             {node.type === 'text' ? (
                               <Type className="h-3.5 w-3.5 text-rose-500" />
@@ -3132,21 +3478,23 @@ export function CineLoveEditorPage() {
                               <Mail className="h-3.5 w-3.5 text-amber-500" />
                             )}
                           </span>
-                          <div className="min-w-0">
-                            <p className="truncate">{displayLabel}</p>
-                            <p className="text-[10px] text-gray-400">Vị trí dọc: {node.top}px</p>
-                          </div>
-                        </div>
+                          <span className="min-w-0">
+                            <span className="block truncate">{displayLabel}</span>
+                            <span className="block text-[10px] text-gray-400">Vị trí dọc: {node.top}px</span>
+                          </span>
+                        </button>
 
                         <button
                           type="button"
+                          aria-label={`${isHidden ? 'Hiện' : 'Ẩn'} thành phần: ${displayLabel}`}
+                          aria-pressed={isHidden}
                           onClick={(e) => {
                             e.stopPropagation();
                             updateNodeOverride(node.nodeId, { hidden: !isHidden });
                             triggerToast(isHidden ? 'Đã hiện lại mục này' : 'Đã ẩn mục này trên thiệp');
                           }}
                           title={isHidden ? 'Hiện mục này' : 'Ẩn mục này'}
-                          className="rounded-lg p-1 text-gray-400 hover:bg-white hover:text-gray-700"
+                          className="editor-layer-visibility rounded-lg p-1 text-gray-400 hover:bg-white hover:text-gray-700"
                         >
                           {isHidden ? (
                             <EyeOff className="h-3.5 w-3.5 text-red-500" />
@@ -3175,6 +3523,10 @@ export function CineLoveEditorPage() {
                   </p>
                 </div>
                 <div className="flex-1 space-y-2.5 overflow-y-auto p-3">
+                  <EditorCloudHistory page={page} getCurrent={() => pageRef.current} onApply={(record, message) => {
+                    setPage(record); setSaveError(null); setCloudConflict(false); setSelectedNodeId(null); setBackups(getLocalBackupsForPage(record.pageId)); triggerToast(message);
+                  }} onPreview={record => openDraftPreview(false, record)} />
+                  <h3 className="text-sm font-semibold">Sao lưu trên thiết bị</h3>
                   {backups.length === 0 ? (
                     <p className="py-8 text-center text-xs text-gray-400">
                       Chưa có điểm sao lưu nào.
@@ -3196,6 +3548,11 @@ export function CineLoveEditorPage() {
                         <p className="mt-1 text-[11px] text-gray-500">
                           Lưu lúc: {new Date(bk.savedAt).toLocaleTimeString('vi-VN')} · Tự xóa sau 7 ngày
                         </p>
+                        <button type="button" className="editor-media-more" onClick={() => {
+                          const template = WEDDING_TEMPLATES.find(item => item.id === bk.sourceTemplateId);
+                          if (!template) { triggerToast('Chưa tìm thấy mẫu gốc của bản sao lưu.'); return; }
+                          openDraftPreview(false, { ...page, sourceTemplateId: template.id, templateCode: template.code, demoUrl: template.demoUrl, settings: bk.settings, designState: bk.designState });
+                        }}>Xem trước bản sao lưu</button>
                         <button
                           type="button"
                           onClick={() => handleRestoreBackup(bk)}
@@ -3231,6 +3588,16 @@ export function CineLoveEditorPage() {
           {/* Khung Canvas 500px chuẩn kiến trúc CineLove */}
           <div ref={viewportRef} className="editor-canvas-scroll flex w-full flex-1 items-start justify-center overflow-y-auto py-3">
             <div className="editor-canvas-placement" style={{ width: 500 * canvasScale, height: canvasHeight * canvasScale }}>
+            {!isEditorCanvasReady && (
+              <div className="editor-load-state absolute inset-0 z-20 flex flex-col items-center justify-center bg-white p-5 text-center text-gray-800">
+                {canvasLoadError ? <AlertTriangle size={28} aria-hidden="true" /> : <RefreshCw size={28} aria-hidden="true" className="animate-spin" />}
+                <p role={canvasLoadError ? 'alert' : 'status'} aria-live={canvasLoadError ? 'assertive' : 'polite'} className="mt-3 text-sm font-semibold">
+                  {canvasLoadError || (canvasLoadSlow ? 'Mẫu thiệp đang tải lâu hơn bình thường.' : 'Đang chuẩn bị mẫu thiệp…')}
+                </p>
+                {!canvasLoadError && <p className="mt-1 text-xs">Đang tải bố cục và nội dung thiệp.</p>}
+                {(canvasLoadError || canvasLoadSlow) && <button type="button" className="mt-4 rounded-lg border px-4 py-2 text-sm font-semibold" onClick={retryCanvasLoad}>Thử tải lại mẫu thiệp</button>}
+              </div>
+            )}
             <div
               style={{
                 width: '500px',
@@ -3240,27 +3607,20 @@ export function CineLoveEditorPage() {
               }}
               className="editor-canvas-frame relative overflow-hidden rounded-[26px] border-[5px] border-gray-900 bg-white shadow-[0_24px_65px_rgba(0,0,0,0.22)] transition-transform duration-150"
             >
-              {!isEditorCanvasReady && (
-                <div className="absolute inset-0 z-10 flex flex-col items-center justify-center bg-gray-50/95 backdrop-blur-xs">
-                  <div className="relative mb-3 flex items-center justify-center">
-                    <div className="h-10 w-10 animate-spin rounded-full border-2 border-rose-200 border-t-[#e11d48]" />
-                    <Heart className="absolute h-4 w-4 text-[#e11d48] animate-pulse" />
-                  </div>
-                  <p className="text-xs font-semibold text-gray-700">Đang chuẩn bị mẫu thiệp...</p>
-                  <p className="mt-0.5 text-[10px] text-gray-400">Đồng bộ nội dung & hình ảnh chất lượng cao</p>
-                </div>
-              )}
               <iframe
                 ref={iframeRef}
-                key={`${page.pageId}-${page.sourceTemplateId}`}
+                key={`${page.pageId}-${page.sourceTemplateId}-${canvasLoadAttempt}`}
                 src={page.demoUrl}
                 title={`Canvas chỉnh sửa ${page.settings.pageName}`}
+                tabIndex={isEditorCanvasReady ? 0 : -1}
+                aria-hidden={!isEditorCanvasReady}
                 style={{
                   opacity: isEditorCanvasReady ? 1 : 0,
                   transition: 'opacity 0.25s ease',
                 }}
                 className="h-full w-full border-0 bg-white"
                 onLoad={handleCanvasLoad}
+                onError={() => setCanvasLoadError('Không tải được mẫu thiệp. Kiểm tra kết nối rồi thử lại; bản nháp của bạn vẫn được giữ nguyên.')}
               />
 
               {/* Hộp sửa chữ nhanh ngay trên giao diện khi người dùng Nhấp đúp (Double-Click Inline Editor) */}
@@ -3360,6 +3720,8 @@ export function CineLoveEditorPage() {
 
           {/* DẢI ẢNH THUMBNAIL SLOT NẰM DƯỚI CANVAS ([Ảnh bìa] [Ảnh 02] [Ảnh 03]...) */}
           {nodes.filter((n) => n.type === 'photo').length > 0 && (
+            <details className="editor-photo-tray">
+              <summary>Vị trí ảnh <span>{nodes.filter(n => n.type === 'photo').length}</span><ChevronDown size={15} aria-hidden="true" /></summary>
             <div className="editor-photo-slots z-10 mb-2 flex max-w-[500px] w-full items-center gap-2 overflow-x-auto rounded-2xl border border-black/10 bg-white/95 px-3 py-1.5 shadow-sm backdrop-blur-md" role="group" aria-label="Chọn vị trí ảnh trên thiệp">
               <span className="shrink-0 text-[10px] font-extrabold uppercase tracking-wider text-gray-500">
                 Vị trí ảnh:
@@ -3385,8 +3747,7 @@ export function CineLoveEditorPage() {
                         onMouseEnter={() => setHoveredSlotNodeId(photoNode.nodeId)}
                         onMouseLeave={() => setHoveredSlotNodeId(null)}
                         onClick={() => {
-                          handleSelectAndFocusNode(photoNode.nodeId);
-                          setRightTab('node');
+                          handleOpenNodeInspector(photoNode.nodeId);
                         }}
                         className={`group relative flex shrink-0 cursor-pointer items-center gap-1.5 rounded-xl border p-1 transition ${
                           isSelected
@@ -3426,11 +3787,12 @@ export function CineLoveEditorPage() {
                   })}
               </div>
           </div>
+            </details>
           )}
 
           {/* Thanh điều khiển nổi dưới chân Canvas (Floating Dock - Khối 4 UI Designer) */}
           {isCanvasMotionDemoPlaying ? (
-            <div className="z-10 mb-3 flex w-full max-w-xl flex-col gap-2 rounded-2xl border border-white/20 bg-black/90 p-3 shadow-2xl backdrop-blur-xl text-white animate-in fade-in duration-200">
+            <div className="editor-canvas-demo z-10 mb-3 flex w-full max-w-xl flex-col gap-2 rounded-2xl border border-white/20 bg-black/90 p-3 shadow-2xl backdrop-blur-xl text-white animate-in fade-in duration-200">
               <div className="flex items-center justify-between text-xs">
                 <div className="flex items-center gap-2">
                   <span className="relative flex h-2.5 w-2.5">
@@ -3468,7 +3830,7 @@ export function CineLoveEditorPage() {
                 />
               </div>
 
-              <div className="flex items-center justify-between gap-2 pt-0.5">
+              <div className="editor-demo-actions flex items-center justify-between gap-2 pt-0.5">
                 <div className="flex items-center gap-1.5">
                   <button
                     type="button"
@@ -3494,6 +3856,7 @@ export function CineLoveEditorPage() {
                     <button
                       key={spd}
                       type="button"
+                      aria-pressed={canvasMotionDemoSpeed === spd}
                       onClick={() => handleChangeCanvasMotionSpeed(spd)}
                       className={`rounded-lg px-2 py-0.5 font-semibold transition ${
                         canvasMotionDemoSpeed === spd
@@ -3535,6 +3898,17 @@ export function CineLoveEditorPage() {
 
               <div className="h-4 w-[1px] bg-gray-200" />
 
+              <button type="button" className="editor-canvas-tools-trigger" popoverTarget={previewToolsId} aria-label="Công cụ xem thiệp" title="Công cụ xem thiệp"><Sliders size={17} aria-hidden="true" /><span>Thêm</span></button>
+              <div id={previewToolsId} popover="auto" className="editor-tools-popover" aria-label="Công cụ xem thiệp" onToggle={event => {
+                if (event.newState !== 'open') return;
+                const trigger = event.currentTarget.parentElement?.querySelector('.editor-canvas-tools-trigger');
+                if (!trigger) return;
+                const bounds = trigger.getBoundingClientRect();
+                Object.assign(event.currentTarget.style, { left: `clamp(12px, ${bounds.left}px, calc(100vw - 292px))`, right: 'auto', bottom: `${window.innerHeight - bounds.top + 8}px`, maxHeight: `min(${Math.max(120, bounds.top - 24)}px, calc(100dvh - ${window.innerHeight - bounds.top + 32}px))` });
+              }} onClick={event => {
+                if ((event.target as Element).closest('button') && event.currentTarget.matches(':popover-open')) event.currentTarget.hidePopover();
+              }}>
+                <h3>Công cụ xem thiệp</h3>
               {/* Nút đổi nhanh hiệu ứng hạt rơi */}
               <button
                 type="button"
@@ -3574,7 +3948,7 @@ export function CineLoveEditorPage() {
                     isCanvasAudioPlaying ? 'text-[#e11d48] animate-bounce' : 'text-gray-500'
                   }`}
                 />
-                <span className="hidden sm:inline">
+                <span className="editor-tool-label">
                   {isCanvasAudioPlaying ? 'Đang phát nhạc' : 'Nhạc nền'}
                 </span>
               </button>
@@ -3649,7 +4023,7 @@ export function CineLoveEditorPage() {
                 title="Xem & sửa Hộp quà mã QR Cô Dâu Chú Rể trên thiệp"
               >
                 <Gift className="h-3.5 w-3.5" />
-                <span className="hidden sm:inline">Hộp quà QR</span>
+                <span className="editor-tool-label">Hộp quà QR</span>
               </button>
 
               <div className="h-4 w-[1px] bg-gray-200" />
@@ -3665,6 +4039,7 @@ export function CineLoveEditorPage() {
                 title="Cuộn lên đầu thiệp"
               >
                 <ArrowUpToLine className="h-3.5 w-3.5" />
+                <span>Lên đầu thiệp</span>
               </button>
               <button
                 type="button"
@@ -3676,9 +4051,12 @@ export function CineLoveEditorPage() {
                 title="Cuộn xuống cuối thiệp"
               >
                 <ArrowDownToLine className="h-3.5 w-3.5" />
+                <span>Xuống cuối thiệp</span>
               </button>
 
               <div className="h-4 w-[1px] bg-gray-200" />
+
+              </div>
 
               {/* Thu phóng */}
               <div className="flex items-center gap-1">
@@ -3696,7 +4074,7 @@ export function CineLoveEditorPage() {
                   className="editor-canvas-fit w-11 text-center font-bold text-gray-800 hover:text-[#e11d48]"
                   title="Vừa khung làm việc"
                 >
-                  Vừa khung · {Math.round(canvasScale * 100)}%
+                  {Math.round(canvasScale * 100)}%
                 </button>
                 <button
                   type="button"
@@ -3746,18 +4124,8 @@ export function CineLoveEditorPage() {
           <div className="flex-1 overflow-y-auto p-4">
             {rightTab === 'node' ? (
               !selectedNodeMeta ? (
-                <div className="space-y-4">
-                  <div className="rounded-2xl border border-rose-200 bg-gradient-to-br from-rose-50 via-white to-rose-50/50 p-3.5 shadow-2xs">
-                    <div className="flex items-center gap-2">
-                      <Sparkles className="h-4 w-4 text-[#e11d48]" />
-                      <h3 className="text-xs font-extrabold uppercase tracking-wider text-[#e11d48]">
-                        Kiểm tra trước khi xuất bản
-                      </h3>
-                    </div>
-                    <p className="mt-1 text-[11px] leading-relaxed text-gray-600">
-                      Chạm vào một mục bất kỳ trên thiệp để sửa trực tiếp, hoặc hoàn thiện các thông tin quan trọng dưới đây:
-                    </p>
-                  </div>
+                <div className="editor-inspector-empty">
+                  <div className="editor-selection-prompt"><Sliders size={24} aria-hidden="true" /><h3>Chọn một chi tiết để chỉnh sửa</h3><p>Chạm vào chữ hoặc ảnh trên thiệp. Các tùy chỉnh phù hợp sẽ xuất hiện tại đây.</p></div>
 
                   {(() => {
                     const shared = page.settings.sharedData || createDefaultSharedData();
@@ -3781,7 +4149,7 @@ export function CineLoveEditorPage() {
                           ? `${shared.groomName} & ${shared.brideName}`
                           : 'Chưa điền tên cô dâu / chú rể',
                         completed: hasNames,
-                        action: () => setLeftTab('quick'),
+                        action: () => handleOpenLibrary('quick'),
                         actionLabel: 'Điền tên',
                       },
                       {
@@ -3790,7 +4158,7 @@ export function CineLoveEditorPage() {
                           ? `${shared.weddingDate} (${shared.ceremonyTime || '10:30'})`
                           : 'Chưa chọn ngày cưới',
                         completed: hasDate,
-                        action: () => setLeftTab('calendar_events'),
+                        action: () => handleOpenLibrary('calendar_events'),
                         actionLabel: 'Chọn ngày',
                       },
                       {
@@ -3799,28 +4167,28 @@ export function CineLoveEditorPage() {
                           ? shared.venueName || shared.venueAddress
                           : 'Chưa nhập địa chỉ tiệc',
                         completed: hasVenue,
-                        action: () => setLeftTab('calendar_events'),
+                        action: () => handleOpenLibrary('calendar_events'),
                         actionLabel: 'Thêm địa điểm',
                       },
                       {
                         title: 'Bản đồ Google Maps',
                         desc: hasMap ? 'Đã gắn link chỉ đường' : 'Chưa có link bản đồ',
                         completed: hasMap,
-                        action: () => setLeftTab('calendar_events'),
+                        action: () => handleOpenLibrary('calendar_events'),
                         actionLabel: 'Gắn link',
                       },
                       {
                         title: 'Ảnh cưới trên thiệp',
-                        desc: hasCover ? 'Đã thay ảnh bìa cưới' : 'Đang dùng ảnh mẫu của thiệp',
+                        desc: firstPhoto && page.designState[firstPhoto.nodeId]?.imageUrl ? 'Đã chọn ảnh của bạn' : 'Đang dùng ảnh mẫu của thiệp',
                         completed: hasCover,
-                        action: () => setLeftTab('photos'),
+                        action: () => handleOpenLibrary('photos'),
                         actionLabel: 'Đổi ảnh',
                       },
                       {
                         title: 'Hộp mừng cưới QR',
                         desc: hasQr ? 'Đã có thông tin STK/QR' : 'Chưa nhập STK mừng cưới',
                         completed: hasQr,
-                        action: () => setLeftTab('qrgift'),
+                        action: () => handleOpenLibrary('qrgift'),
                         actionLabel: 'Cài đặt QR',
                       },
                     ];
@@ -3828,30 +4196,14 @@ export function CineLoveEditorPage() {
                     const completedCount = checklist.filter((c) => c.completed).length;
 
                     return (
-                      <div className="space-y-3">
-                        <div className="flex items-center justify-between text-xs font-bold text-gray-700">
-                          <span>Các mục đã có thông tin</span>
-                          <span className="text-[#e11d48]">
-                            {completedCount}/{checklist.length} mục
-                          </span>
-                        </div>
-                        <p className="text-xs leading-relaxed text-gray-600">Các mục này đã có dữ liệu, chưa phải xác nhận nội dung chính xác. Hãy đối chiếu tên, ngày lễ và địa điểm với bản xem trước trước khi xuất bản.</p>
-                        <div className="h-1.5 w-full overflow-hidden rounded-full bg-gray-100">
-                          <div
-                            style={{ width: `${(completedCount / checklist.length) * 100}%` }}
-                            className="h-full bg-gradient-to-r from-[#e11d48] to-[#ff007a] transition-all duration-300"
-                          />
-                        </div>
-
-                        <div className="space-y-2 pt-1">
+                      <details className="editor-readiness">
+                        <summary><span>Kiểm tra trước khi xuất bản</span><span>{completedCount}/{checklist.length}</span><ChevronDown size={16} aria-hidden="true" /></summary>
+                        <p>Đã có dữ liệu chưa có nghĩa là chính xác. Hãy đối chiếu với bản xem trước.</p>
+                        <div className="editor-checklist">
                           {checklist.map((item, i) => (
                             <div
                               key={i}
-                              className={`flex items-center justify-between rounded-xl border p-2.5 transition ${
-                                item.completed
-                                  ? 'border-emerald-100 bg-emerald-50/40'
-                                  : 'border-amber-100 bg-amber-50/40'
-                              }`}
+                              className="editor-checklist-row"
                             >
                               <div className="flex items-center gap-2 min-w-0 pr-2">
                                 {item.completed ? (
@@ -3879,49 +4231,12 @@ export function CineLoveEditorPage() {
                           ))}
                         </div>
 
-                        <div className="pt-2 space-y-2">
-                          <button
-                            type="button"
-                            onClick={handlePublish}
-                            disabled={isSaving}
-                            className="flex w-full items-center justify-center gap-1.5 rounded-2xl bg-gradient-to-r from-[#e11d48] to-[#ff007a] py-3 text-xs font-bold text-white shadow-md transition hover:brightness-105"
-                          >
-                            <Share2 className="h-4 w-4" />
-                            <span>Xuất bản & Lấy đường dẫn chia sẻ</span>
-                          </button>
-                          <button
-                            type="button"
-                            onClick={() => {
-                              setIsPreviewMotionDemoPlaying(true);
-                              setIsPreviewLoading(true);
-                              setPreviewSessionId((s) => s + 1);
-                              setShowPreviewModal(true);
-                            }}
-                            className="flex w-full items-center justify-center gap-1.5 rounded-2xl bg-gradient-to-r from-rose-500 via-pink-500 to-amber-500 py-2.5 text-xs font-bold text-white shadow-sm transition hover:opacity-95 active:scale-98"
-                          >
-                            <Play className="h-3.5 w-3.5 fill-current" />
-                            <span>🎬 Xem Video Demo (Chuyển động & Nhạc)</span>
-                          </button>
-                          <button
-                            type="button"
-                            onClick={() => {
-                              setIsPreviewMotionDemoPlaying(false);
-                              setIsPreviewLoading(true);
-                              setPreviewSessionId((s) => s + 1);
-                              setShowPreviewModal(true);
-                            }}
-                            className="flex w-full items-center justify-center gap-1 rounded-2xl border border-gray-300 bg-white py-2.5 text-xs font-bold text-gray-700 transition hover:bg-gray-50"
-                          >
-                            <Eye className="h-3.5 w-3.5 text-[#e11d48]" />
-                            <span>Xem trước giao diện như khách mời</span>
-                          </button>
-                        </div>
-                      </div>
+                      </details>
                     );
                   })()}
                 </div>
               ) : (
-                <div className="space-y-4">
+                <div className="editor-property-fields space-y-4">
                   {/* Tiêu đề thân thiện của mục đang chọn */}
                   <div className="flex items-center justify-between rounded-2xl border border-rose-100 bg-rose-50/40 px-3.5 py-2.5">
                     <div>
@@ -3973,10 +4288,17 @@ export function CineLoveEditorPage() {
                   {/* ========================================================= */}
                   {/* A. BẢNG ĐIỀU KHIỂN DÀNH CHO DÒNG CHỮ (TEXT INSPECTOR)     */}
                   {/* ========================================================= */}
+                  <EditorEventBinding node={selectedNodeMeta} override={selectedOverride} shared={page.settings.sharedData}
+                    onChange={patch => updateNodeOverride(selectedNodeMeta.nodeId, patch)} />
+                  {isAdvancedMode && <EditorNodeMotion motion={selectedOverride?.motion}
+                    onChange={motion => updateNodeOverride(selectedNodeMeta.nodeId, { motion })}
+                    onReplay={() => { const doc = iframeRef.current?.contentDocument; const element = doc && getNodeElements(doc, selectedNodeMeta.nodeId).outerEl; if (element) replayEditorNodeMotion(element); }} />}
+                  {selectedNodeMeta.type === 'countdown' && <EditorNativeCountdown node={selectedNodeMeta} shared={page.settings.sharedData || createDefaultSharedData()} onChange={updateSharedData} onOpenEvents={() => setLeftTab('calendar_events')} />}
+                  {selectedNodeMeta.type === 'video' && <EditorNativeVideo key={selectedNodeMeta.nodeId} node={selectedNodeMeta} override={selectedOverride} onChange={patch => updateNodeOverride(selectedNodeMeta.nodeId, { type: 'video', ...patch })} />}
                   {selectedNodeMeta.type === 'text' && (
                     <>
                       {/* Huy hiệu hiển thị liên kết tự động đồng bộ (Binding Engine Status) */}
-                      {selectedNodeMeta.fieldBinding && (
+                      {selectedNodeMeta.fieldBinding && selectedOverride?.binding !== null && (
                         <div className="flex items-center justify-between rounded-xl border border-blue-200 bg-blue-50/70 p-2.5 text-xs">
                           <div className="flex items-center gap-1.5 font-bold text-blue-800">
                             <Sparkles className="h-3.5 w-3.5 text-blue-600" />
@@ -4011,21 +4333,34 @@ export function CineLoveEditorPage() {
                                   : 'calendar_events'
                               )
                             }
-                            className="text-[10px] font-bold text-[#e11d48] hover:underline"
+                            className="editor-node-action text-[10px] font-bold text-[#e11d48] hover:underline"
                           >
                             Đổi tại nguồn →
                           </button>
                         </div>
                       )}
 
+                      <label className="editor-binding-control">Liên kết nội dung
+                        <select value={selectedOverride?.binding === null ? '' : selectedOverride?.binding || selectedNodeMeta.fieldBinding || ''}
+                          onChange={event => updateNodeOverride(selectedNodeMeta.nodeId, { binding: (event.target.value || null) as CineLoveFieldBinding | null })}>
+                          <option value="">Chữ riêng · không đồng bộ</option>
+                          <option value="brideName">Tên cô dâu</option><option value="groomName">Tên chú rể</option>
+                          <option value="weddingDate">Ngày cưới</option><option value="dayOfWeek">Thứ trong tuần</option><option value="lunarDate">Âm lịch Việt Nam</option>
+                          <option value="ceremonyTime">Giờ lễ</option><option value="receptionTime">Giờ tiệc</option>
+                          <option value="venueName">Tên địa điểm</option><option value="venueAddress">Địa chỉ</option>
+                          {EXTENDED_COUPLE_FIELDS.map(([key, label]) => <option key={key} value={key}>{label}</option>)}
+                        </select>
+                        <span>Chọn chữ riêng để tách mục này. Liên kết lại sẽ dùng dữ liệu chung.</span>
+                      </label>
                       {/* 1. Ô nhập nội dung văn bản + Gợi ý lời chúc 1 chạm */}
                       <div>
-                        <div className="flex items-center justify-between">
+                        <div className="editor-field-heading flex items-center justify-between">
                           <label className="block text-xs font-bold text-gray-800">
                             Nội dung chữ trên thiệp
                           </label>
                           <button
                             type="button"
+                            aria-expanded={showSuggestions}
                             onClick={() => setShowSuggestions((s) => !s)}
                             className="inline-flex items-center gap-1 text-[11px] font-semibold text-[#e11d48] hover:underline"
                           >
@@ -4037,6 +4372,7 @@ export function CineLoveEditorPage() {
                         <textarea
                           rows={3}
                           aria-label={`Nội dung chữ trên thiệp: ${selectedNodeMeta.label}`}
+                          readOnly={['dayOfWeek', 'lunarDate'].includes(selectedOverride?.binding === null ? '' : selectedOverride?.binding || selectedNodeMeta.fieldBinding || '')}
                           value={
                             selectedOverride?.text !== undefined
                               ? selectedOverride.text
@@ -4053,6 +4389,8 @@ export function CineLoveEditorPage() {
                         />
 
                         {/* Ngăn gợi ý câu chúc lãng mạn (Khối 4 Visual Storyteller) */}
+                        {selectedOverride?.bindingError && <p role="alert" className="editor-media-error mt-2 text-xs">{selectedOverride.bindingError === 'invalid-date' ? 'Ngày chưa hợp lệ. Dùng ngày/tháng/năm hoặc sửa trong Lịch & địa điểm.' : 'Giờ chưa hợp lệ. Dùng HH:mm, ví dụ 18:30.'} Nội dung đang gõ được giữ trong bản nháp.</p>}
+                        {['dayOfWeek', 'lunarDate'].includes(selectedOverride?.binding === null ? '' : selectedOverride?.binding || selectedNodeMeta.fieldBinding || '') && <p className="mt-2 text-xs text-gray-600">Tự tính từ ngày lễ. Chọn Chữ riêng để chỉnh độc lập.</p>}
                         {showSuggestions && (
                           <div className="mt-2 space-y-1.5 rounded-2xl border border-rose-100 bg-rose-50/40 p-2.5">
                             <p className="text-[10px] font-bold uppercase text-[#e11d48]">
@@ -4146,7 +4484,7 @@ export function CineLoveEditorPage() {
                             type="range"
                             aria-label="Cỡ chữ, đơn vị pixel"
                             min={8}
-                            max={96}
+                            max={120}
                             value={parseInt(
                               selectedOverride?.fontSize ||
                                 selectedNodeMeta.defaultFontSize ||
@@ -4207,6 +4545,8 @@ export function CineLoveEditorPage() {
                                 <button
                                   key={item.align}
                                   type="button"
+                                  aria-label={item.title}
+                                  aria-pressed={currentAlign === item.align}
                                   title={item.title}
                                   onClick={() =>
                                     updateNodeOverride(selectedNodeMeta.nodeId, {
@@ -4234,6 +4574,7 @@ export function CineLoveEditorPage() {
                           <div className="mt-1 grid grid-cols-2 gap-1 rounded-xl border border-gray-200 bg-gray-50 p-1 text-xs font-semibold">
                             <button
                               type="button"
+                              aria-pressed={(selectedOverride?.fontWeight || selectedNodeMeta.defaultFontWeight) !== '700'}
                               onClick={() =>
                                 updateNodeOverride(selectedNodeMeta.nodeId, {
                                   type: 'text',
@@ -4251,6 +4592,7 @@ export function CineLoveEditorPage() {
                             </button>
                             <button
                               type="button"
+                              aria-pressed={(selectedOverride?.fontWeight || selectedNodeMeta.defaultFontWeight) === '700'}
                               onClick={() =>
                                 updateNodeOverride(selectedNodeMeta.nodeId, {
                                   type: 'text',
@@ -4302,6 +4644,8 @@ export function CineLoveEditorPage() {
                               <button
                                 key={c.hex}
                                 type="button"
+                                aria-label={`Màu chữ ${c.name}`}
+                                aria-pressed={(selectedOverride?.color || selectedNodeMeta.defaultColor || '#1f2937').toLowerCase() === c.hex.toLowerCase()}
                                 title={c.name}
                                 onClick={() =>
                                   updateNodeOverride(selectedNodeMeta.nodeId, {
@@ -4310,7 +4654,7 @@ export function CineLoveEditorPage() {
                                   })
                                 }
                                 style={{ backgroundColor: c.hex }}
-                                className="h-6 w-6 rounded-full border border-gray-300 shadow-2xs transition hover:scale-115"
+                                className="editor-color-swatch h-6 w-6 rounded-full border border-gray-300 shadow-2xs transition hover:scale-115"
                               />
                             ))}
                           </div>
@@ -4553,7 +4897,7 @@ export function CineLoveEditorPage() {
                           type="file"
                           accept="image/*"
                           aria-label={`Tải ảnh cưới: ${selectedNodeMeta.label}`}
-                          onChange={(e) => handlePhotoFileUpload(selectedNodeMeta.nodeId, e)}
+                          disabled={photoUploadPending} onChange={(e) => { void handlePhotoFileUpload(selectedNodeMeta.nodeId, e); }}
                           className="sr-only"
                         />
                       </label>
@@ -4581,6 +4925,7 @@ export function CineLoveEditorPage() {
                               <button
                                 key={item.pos}
                                 type="button"
+                                aria-pressed={active}
                                 onClick={() =>
                                   updateNodeOverride(selectedNodeMeta.nodeId, {
                                     type: 'photo',
@@ -4886,6 +5231,8 @@ export function CineLoveEditorPage() {
                                   <button
                                     key={d}
                                     type="button"
+                                    aria-label={`Ngày ${d}, tháng ${activeMonth}, năm ${activeYear}`}
+                                    aria-pressed={isHeart}
                                     onClick={(e) => toggleDaySelection(d, e.shiftKey)}
                                     className={`flex h-9 w-full flex-col items-center justify-center rounded-xl border text-xs font-bold transition ${
                                       isHeart
@@ -4928,6 +5275,8 @@ export function CineLoveEditorPage() {
                                   <button
                                     key={c.hex}
                                     type="button"
+                                    aria-label={`Màu chữ số trên lịch ${c.name}`}
+                                    aria-pressed={(selectedOverride?.color || selectedNodeMeta.defaultColor || '#000000').toLowerCase() === c.hex.toLowerCase()}
                                     title={c.name}
                                     onClick={() =>
                                       updateNodeOverride(selectedNodeMeta.nodeId, {
@@ -4936,7 +5285,7 @@ export function CineLoveEditorPage() {
                                       })
                                     }
                                     style={{ backgroundColor: c.hex }}
-                                    className="h-5 w-5 rounded-full border border-gray-300 shadow-2xs transition hover:scale-110"
+                                    className="editor-color-swatch h-5 w-5 rounded-full border border-gray-300 shadow-2xs transition hover:scale-110"
                                   />
                                 ))}
                               </div>
@@ -5093,7 +5442,8 @@ export function CineLoveEditorPage() {
                     <input
                       type="text"
                       id="editor-page-slug"
-                      value={page.settings.customSlug}
+                    value={page.settings.customSlug}
+                    readOnly={page.serverPublishedRevision != null}
                       onChange={(e) =>
                         updatePageSettings({
                           customSlug: e.target.value
@@ -5106,30 +5456,21 @@ export function CineLoveEditorPage() {
                   </div>
                   {slugChangeWarning && (
                     <p className="mt-1.5 rounded-xl bg-amber-50 p-2.5 text-[11px] font-medium text-amber-800">
-                      ⚠️ Lưu ý: Đổi đường dẫn sau khi đã xuất bản sẽ làm các link/QR cũ đã gửi cho khách trước đó không còn truy cập được.
+                      Đường dẫn đã xuất bản được giữ cố định để bảo toàn link và QR đã gửi.
                     </p>
                   )}
                 </div>
 
                 <div>
-                  <label htmlFor="editor-page-status" className="block text-xs font-bold text-gray-800">
+                  <p className="block text-xs font-bold text-gray-800">
                     Trạng thái hiển thị
-                  </label>
-                  <select
-                    id="editor-page-status"
-                    value={page.settings.status}
-                    disabled={isSaving}
-                    onChange={(e) => {
-                      if (e.target.value === 'published') void handlePublish();
-                      else updatePageSettings({ status: e.target.value as CineLovePageSettings['status'] });
-                    }}
-                    className="mt-1 w-full rounded-xl border border-gray-200 bg-white px-3 py-2 text-xs font-semibold"
-                  >
-                    <option value="draft">Bản nháp (Chỉ mình tôi chỉnh sửa)</option>
-                    <option value="published">Đã xuất bản (Sẵn sàng đón khách)</option>
-                    <option value="expired">Tạm khóa (Ngừng hiển thị)</option>
-                  </select>
-                  <p className="mt-1 text-xs text-gray-600">Xuất bản chỉ hoàn tất khi máy chủ xác nhận. Nếu lưu lỗi, thiệp vẫn được giữ ở bản nháp.</p>
+                  </p>
+                  <p className="mt-2 text-sm" id="editor-page-status">{page.settings.status === 'published' ? 'Link công khai đang hoạt động' : page.settings.status === 'expired' ? 'Link công khai đang tạm ẩn' : 'Bản nháp riêng tư'}</p>
+                  <button type="button" className="editor-media-more" disabled={isSaving}
+                    onClick={() => page.settings.status === 'published' ? void handleUnpublish() : handlePublish()}>
+                    {page.settings.status === 'published' ? 'Tạm ẩn link công khai' : page.settings.status === 'expired' ? 'Kiểm tra và xuất bản lại' : 'Kiểm tra và xuất bản'}
+                  </button>
+                  <p className="mt-1 text-xs text-gray-600">Trạng thái chỉ đổi sau xác nhận của máy chủ. Thay đổi bản nháp chưa xuất bản không làm đổi nội dung khách đang xem.</p>
                 </div>
 
                 <div>
@@ -5139,6 +5480,7 @@ export function CineLoveEditorPage() {
                   <div className="mt-1 grid grid-cols-2 gap-2">
                     <button
                       type="button"
+                      aria-pressed={page.settings.openingEffect === 'envelope'}
                       onClick={() => updatePageSettings({ openingEffect: 'envelope' })}
                       className={`rounded-xl border py-2.5 text-xs font-semibold transition ${
                         page.settings.openingEffect === 'envelope'
@@ -5150,6 +5492,7 @@ export function CineLoveEditorPage() {
                     </button>
                     <button
                       type="button"
+                      aria-pressed={page.settings.openingEffect === 'direct'}
                       onClick={() => updatePageSettings({ openingEffect: 'direct' })}
                       className={`rounded-xl border py-2.5 text-xs font-semibold transition ${
                         page.settings.openingEffect === 'direct'
@@ -5178,6 +5521,7 @@ export function CineLoveEditorPage() {
                       <button
                         key={eff.id}
                         type="button"
+                        aria-pressed={page.settings.snowflakeEffect === eff.id}
                         onClick={() => updatePageSettings({ snowflakeEffect: eff.id })}
                         className={`rounded-xl border px-3 py-2 text-xs font-semibold transition ${
                           page.settings.snowflakeEffect === eff.id
@@ -5217,12 +5561,7 @@ export function CineLoveEditorPage() {
                 <div className="pt-1">
                   <button
                     type="button"
-                    onClick={() => {
-                      setIsPreviewMotionDemoPlaying(true);
-                      setIsPreviewLoading(true);
-                      setPreviewSessionId((s) => s + 1);
-                      setShowPreviewModal(true);
-                    }}
+                    onClick={() => openDraftPreview(true)}
                     className="flex w-full items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-rose-500 via-pink-500 to-amber-500 py-2.5 text-xs font-bold text-white shadow-sm transition hover:opacity-95 active:scale-98"
                   >
                     <Play className="h-4 w-4 fill-current" />
@@ -5237,7 +5576,7 @@ export function CineLoveEditorPage() {
                   <p className="text-gray-600">Phiên bản đã đồng bộ: #{page.syncedRevision}</p>
                   <p className="text-gray-600">
                     Phiên bản công khai:{' '}
-                    {page.publishedRevision ? `#${page.publishedRevision}` : 'Chưa xuất bản'}
+                    {page.publishedRevision != null ? `#${page.publishedRevision}` : 'Chưa xuất bản'}
                   </p>
                 </div>
 
@@ -5257,18 +5596,18 @@ export function CineLoveEditorPage() {
       {/* ===================================================================== */}
       {/* MODAL 1: XEM TRƯỚC (PREVIEW) KÈM CHUYỂN ĐỔI THIẾT BỊ & TÁI KHỞI ĐỘNG  */}
       {/* ===================================================================== */}
-      {showPreviewModal && (
+      {showPreviewModal && previewPage && (
         <EditorModal name="Xem trước thiệp" onDismiss={() => setShowPreviewModal(false)} className="editor-preview-modal">
           <div className="editor-preview-toolbar flex items-center justify-between border-b border-white/15 bg-black/60 px-5 py-3 text-white">
             <div className="flex items-center gap-3">
-              <span className="text-sm font-bold">{page.settings.pageName}</span>
+              <span className="text-sm font-bold">{previewPage.settings.pageName}</span>
               {hasUnsavedChanges ? (
                 <span className="rounded-full bg-amber-500/90 px-3 py-0.5 text-xs font-semibold text-white">
-                  Bản nháp trên thiết bị (Rev #{page.localRevision})
+                  Bản nháp trên thiết bị (Rev #{previewPage.localRevision})
                 </span>
               ) : (
                 <span className="rounded-full bg-emerald-600/90 px-3 py-0.5 text-xs font-semibold text-white">
-                  Bản xem trước đã đồng bộ (Rev #{page.syncedRevision})
+                  Bản xem trước đã đồng bộ (Rev #{previewPage.syncedRevision})
                 </span>
               )}
             </div>
@@ -5278,6 +5617,7 @@ export function CineLoveEditorPage() {
               <div className="flex items-center rounded-full bg-white/10 p-0.5 text-xs">
                 <button
                   type="button"
+                  aria-pressed={previewDevice === 'mobile'}
                   onClick={() => setPreviewDevice('mobile')}
                   className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 font-semibold transition ${
                     previewDevice === 'mobile' ? 'bg-white text-gray-900 shadow-xs' : 'text-gray-300'
@@ -5288,6 +5628,15 @@ export function CineLoveEditorPage() {
                 </button>
                 <button
                   type="button"
+                  aria-pressed={previewDevice === 'tablet'}
+                  onClick={() => setPreviewDevice('tablet')}
+                  className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 font-semibold transition ${previewDevice === 'tablet' ? 'bg-white text-gray-900 shadow-xs' : 'text-gray-300'}`}
+                >
+                  <Tablet className="h-3.5 w-3.5" /><span>Tablet</span>
+                </button>
+                <button
+                  type="button"
+                  aria-pressed={previewDevice === 'desktop'}
                   onClick={() => setPreviewDevice('desktop')}
                   className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 font-semibold transition ${
                     previewDevice === 'desktop' ? 'bg-white text-gray-900 shadow-xs' : 'text-gray-300'
@@ -5334,14 +5683,14 @@ export function CineLoveEditorPage() {
               </button>
 
               <a
-                href={`/template/${templateId || page.templateCode || 'thiep-cuoi-39'}/preview?layout=feed`}
+                href={`/template/${templateId || previewPage.templateCode || 'thiep-cuoi-39'}/preview?layout=feed`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 rounded-full bg-[#e8436a] px-3.5 py-1.5 text-xs font-semibold text-white shadow-xs hover:bg-[#d6345b] transition"
-                title="Xem giao diện chuẩn CineLove Feed Preview (?layout=feed)"
+                title="Mở mẫu gốc trong tab mới; các chỉnh sửa của bạn nằm trong bản xem trước này"
               >
                 <ExternalLink className="h-3.5 w-3.5" />
-                <span>Feed Preview</span>
+                <span>Xem mẫu gốc</span>
               </a>
 
               <button
@@ -5359,62 +5708,87 @@ export function CineLoveEditorPage() {
             </div>
           </div>
 
+          <div className="editor-preview-recipient"><label>Khách xem thử<input value={previewGuestName} placeholder={previewPage.settings.guestGreetingPlaceholder || 'Quý khách'} onChange={event => {
+            setPreviewGuestName(event.target.value);
+            const doc = previewIframeRef.current?.contentDocument;
+            if (doc) applyEditorGuestGreeting(doc, event.target.value || previewPage.settings.guestGreetingPlaceholder || 'Quý khách');
+          }} /></label><span>Lời chúc & RSVP chỉ xem thử</span></div>
           <div className="editor-preview-stage flex flex-1 items-center justify-center overflow-hidden p-4">
-            <div
-              style={{
-                width: previewDevice === 'mobile' ? '420px' : '880px',
-                height: 'calc(100vh - 120px)',
-              }}
-              className="editor-preview-frame relative overflow-hidden rounded-[26px] border-4 border-zinc-700 bg-white shadow-2xl transition-all duration-300"
-            >
+            <EditorPreviewViewport width={previewDevice === 'mobile' ? 390 : previewDevice === 'tablet' ? 768 : 1200}>
               {isPreviewLoading && (
-                <div className="absolute inset-0 z-20 flex flex-col items-center justify-center bg-zinc-950/90 text-white backdrop-blur-xs">
-                  <div className="relative mb-3 flex items-center justify-center">
-                    <div className="h-10 w-10 animate-spin rounded-full border-2 border-rose-400/30 border-t-[#e11d48]" />
-                    <Heart className="absolute h-4 w-4 text-[#e11d48] animate-ping" />
-                  </div>
-                  <p className="font-serif text-sm text-rose-100">Đang chuẩn bị thiệp cưới của hai bạn...</p>
-                  <p className="mt-1 text-[11px] text-zinc-400">Đồng bộ hình ảnh & nhạc nền chất lượng cao</p>
+                <div className="editor-load-state editor-preview-load-state absolute inset-0 z-20 flex flex-col items-center justify-center bg-white p-5 text-center text-gray-800">
+                  {previewLoadError ? <AlertTriangle size={28} aria-hidden="true" /> : <RefreshCw size={28} aria-hidden="true" className="animate-spin" />}
+                  <p role={previewLoadError ? 'alert' : 'status'} aria-live={previewLoadError ? 'assertive' : 'polite'} className="mt-3 text-sm font-semibold">
+                    {previewLoadError || (previewLoadSlow ? 'Bản xem trước đang tải lâu hơn bình thường.' : 'Đang chuẩn bị bản xem trước…')}
+                  </p>
+                  {!previewLoadError && <p className="mt-1 text-xs">Bố cục và nội dung chỉnh sửa sẽ được áp dụng khi tải xong.</p>}
+                  {(previewLoadError || previewLoadSlow) && <button type="button" className="mt-4 rounded-lg border px-4 py-2 text-sm font-semibold" onClick={retryPreviewLoad}>Thử tải lại bản xem trước</button>}
                 </div>
               )}
               <iframe
                 ref={previewIframeRef}
-                key={`preview-${previewSessionId}-${page.pageId}`}
-                src={page.demoUrl}
+                key={`preview-${previewSessionId}-${previewPage.pageId}`}
+                src={previewPage.demoUrl}
                 title="Xem trước thiệp"
+                tabIndex={isPreviewLoading ? -1 : 0}
+                aria-hidden={isPreviewLoading}
                 style={{
                   opacity: isPreviewLoading ? 0 : 1,
                   transition: 'opacity 0.25s ease',
                 }}
                 className="h-full w-full border-0"
-                onLoad={() => {
-                  const doc = previewIframeRef.current?.contentDocument;
-                  if (doc) {
+                onLoad={async event => {
+                  const loadedFrame = event.currentTarget;
+                  if (loadedFrame !== previewIframeRef.current) return;
+                  previewLoadTimersRef.current.forEach(window.clearTimeout);
+                  previewLoadTimersRef.current = [];
+                  let loadedDoc: Document | null = null;
+                  try { loadedDoc = loadedFrame.contentDocument; } catch { /* Keep error recovery outside the iframe. */ }
+                  if (!loadedDoc?.body) {
+                    setPreviewLoadError('Không tải được bản xem trước. Kiểm tra kết nối rồi thử lại, hoặc đóng để tiếp tục chỉnh sửa.');
+                    return;
+                  }
+                  const doc = loadedDoc;
+                  try {
+                    previewSandboxCleanup.current?.();
+                    const sandbox = installDemoFormGuard(doc);
+                    const controller = new AbortController();
+                    previewSandboxCleanup.current = () => { controller.abort(); sandbox(); disposeEditorCountdown(doc); stopMotionDemo(doc); stopCineLoveSlowAutoScroll(doc); setTemplateAudioMuted(doc, true); };
+                    await hydrateEditorMedia(editorMediaIds(previewPage.designState, [previewPage.settings.audioUrl, ...previewPage.settings.qrBankAccounts.map(account => account.qrImageUrl)]), controller.signal);
+                    if (controller.signal.aborted || previewIframeRef.current?.contentDocument !== doc) return;
                     injectCineLoveEditorStyles(
                       doc,
                       false,
                       {
                         isAnimationPaused: false,
-                        animationPreset: page.settings.animationPreset,
-                        reduceMotionOnLowEnd: page.settings.reduceMotionOnLowEnd,
+                        animationPreset: previewPage.settings.animationPreset,
+                        reduceMotionOnLowEnd: previewPage.settings.reduceMotionOnLowEnd,
                       },
-                      page.designState
+                      previewPage.designState
                     );
                     applyDesignStateToCanvas(
                       doc,
-                      page.designState,
-                      page.settings,
+                      previewPage.designState,
+                      previewPage.settings,
                       false,
-                      nodesRef.current
+                      scanCineLoveNodes(doc)
                     );
+                    applyEditorGuestGreeting(doc, previewGuestName || previewPage.settings.guestGreetingPlaceholder || 'Quý khách');
                     cleanTemplateWatermarks(doc);
-                    window.setTimeout(() => {
+                    const prepared = window.setTimeout(() => {
+                      if (previewIframeRef.current?.contentDocument !== doc) return;
+                      if (!scanCineLoveNodes(doc).length) {
+                        setPreviewLoadError('Bản xem trước chưa có nội dung thiệp. Hãy thử tải lại, hoặc đóng để tiếp tục chỉnh sửa.');
+                        return;
+                      }
+                      setPreviewLoadError(null);
+                      setPreviewLoadSlow(false);
                       setIsPreviewLoading(false);
                       if (isPreviewMotionDemoPlaying) {
                         triggerOpenEnvelope(doc);
                         startMotionDemo(doc, {
                           speed: previewMotionSpeed * 34,
-                          delayAfterOpenMs: 250,
+                          delayAfterOpenMs: 0,
                           playAudio: !isPreviewMuted,
                           onProgress: (pct) => setPreviewMotionProgress(pct),
                           onStop: () => setIsPreviewMotionDemoPlaying(false),
@@ -5422,21 +5796,22 @@ export function CineLoveEditorPage() {
                       } else {
                         // Gắn bộ lắng nghe mở thiệp: khi người dùng chạm mở thiệp thì tự động cuộn xuống luôn!
                         bindOpeningAndAutoScroll(doc, () => {
-                          setIsPreviewMotionDemoPlaying(true);
                           triggerOpenEnvelope(doc);
+                          if (!previewPage.settings.autoScroll) return;
+                          setIsPreviewMotionDemoPlaying(true);
                           startMotionDemo(doc, {
                             speed: previewMotionSpeed * 34,
-                            delayAfterOpenMs: 250,
+                            delayAfterOpenMs: 0,
                             playAudio: !isPreviewMuted,
                             onProgress: (pct) => setPreviewMotionProgress(pct),
                             onStop: () => setIsPreviewMotionDemoPlaying(false),
                           });
                         });
-                        if (page.settings.openingEffect === 'direct') {
+                        if (previewPage.settings.openingEffect === 'direct' && previewPage.settings.autoScroll) {
                           triggerOpenEnvelope(doc);
                           startMotionDemo(doc, {
                             speed: previewMotionSpeed * 34,
-                            delayAfterOpenMs: 250,
+                            delayAfterOpenMs: 0,
                             playAudio: !isPreviewMuted,
                             onProgress: (pct) => setPreviewMotionProgress(pct),
                             onStop: () => setIsPreviewMotionDemoPlaying(false),
@@ -5444,12 +5819,18 @@ export function CineLoveEditorPage() {
                         }
                       }
                     }, 350);
+                    previewLoadTimersRef.current.push(prepared);
+                  } catch {
+                    if (previewIframeRef.current?.contentDocument !== doc) return;
+                    setPreviewLoadError('Chưa chuẩn bị được bản xem trước. Hãy thử lại, hoặc đóng để tiếp tục chỉnh sửa.');
                   }
                 }}
+                onError={() => setPreviewLoadError('Không tải được bản xem trước. Kiểm tra kết nối rồi thử lại, hoặc đóng để tiếp tục chỉnh sửa.')}
               />
-            </div>
+            </EditorPreviewViewport>
           </div>
 
+          <PublicInvitationEngagement key={`guest-tools-${previewSessionId}`} settings={previewPage.settings} iframe={previewIframeRef} ready={!isPreviewLoading} demo recipient={previewGuestName} />
           {/* THANH ĐIỀU KHIỂN VIDEO DEMO CHUYỂN ĐỘNG & TIẾN TRÌNH THỰC TẾ (HUD) */}
           {isPreviewMotionDemoPlaying && (
             <div className="pointer-events-none fixed inset-x-0 bottom-4 z-50 flex justify-center px-4">
@@ -5493,7 +5874,7 @@ export function CineLoveEditorPage() {
                 </div>
 
                 {/* Dòng 3: Nút điều khiển Play/Pause, Replay, Tốc độ và Dừng */}
-                <div className="flex items-center justify-between gap-2 pt-0.5">
+                <div className="editor-demo-actions flex items-center justify-between gap-2 pt-0.5">
                   <div className="flex items-center gap-1.5">
                     <button
                       type="button"
@@ -5520,6 +5901,8 @@ export function CineLoveEditorPage() {
                       <button
                         key={spd}
                         type="button"
+                        aria-label={`Tốc độ xem trước ${spd} lần`}
+                        aria-pressed={previewMotionSpeed === spd}
                         onClick={() => handleChangePreviewSpeed(spd)}
                         className={`rounded-lg px-2 py-0.5 font-semibold transition ${
                           previewMotionSpeed === spd
@@ -5567,17 +5950,9 @@ export function CineLoveEditorPage() {
               <strong>tự động lưu một bản sao lưu của thiệp hiện tại</strong> vào mục{' '}
               <em>Khôi phục</em> trước khi chuyển mẫu.
             </p>
-            <label className="mt-3 flex cursor-pointer items-center gap-2 rounded-xl border border-gray-200 bg-gray-50 p-3 text-xs font-medium text-gray-800">
-              <input
-                type="checkbox"
-                checked={keepTextOnSwitch}
-                onChange={(e) => setKeepTextOnSwitch(e.target.checked)}
-                className="h-4 w-4 accent-[#e11d48]"
-              />
-              <span>Giữ nguyên tên thiệp, nhạc nền & thông tin mừng cưới QR</span>
-            </label>
+            <p className="mt-3 text-xs leading-relaxed text-gray-600">Thông tin chung, tên thiệp, nhạc và tài khoản mừng cưới được giữ lại. Mẫu mới dùng bố cục riêng; chữ chưa liên kết và bố cục cũ vẫn có trong bản sao lưu.</p>
             {saveError && <p role="alert" className="mt-3 rounded-lg bg-red-50 p-3 text-sm text-red-800">{saveError}</p>}
-            <div className="mt-5 flex justify-end gap-2">
+            <div className="editor-dialog-actions mt-5 flex justify-end gap-2">
               <button
                 type="button"
                 onClick={() => setPendingSwitchTemplate(null)}
@@ -5600,6 +5975,10 @@ export function CineLoveEditorPage() {
       {/* ===================================================================== */}
       {/* MODAL 3: XUẤT BẢN & CHIA SẺ LINK / QR CODE (/thiep/:slug)             */}
       {/* ===================================================================== */}
+      {showPublishReview && <EditorPublishReview page={page} canvasIssues={canvasReviewIssues} semanticFields={templateManifest?.manifest?.semanticFields} saving={isSaving}
+        onDismiss={() => { if (!isSaving) setShowPublishReview(false); }}
+        onLocate={handleLocateValidation}
+        onPublish={() => { void handleConfirmPublish(); }} />}
       {showPublishModal && (
         <EditorModal name="Chia sẻ thiệp đã xuất bản" onDismiss={() => setShowPublishModal(false)} className="editor-publish-modal">
           <div className="w-full max-w-md rounded-3xl bg-white p-6 shadow-2xl">
@@ -5611,7 +5990,7 @@ export function CineLoveEditorPage() {
               <button
                 type="button"
                 aria-label="Đóng chia sẻ thiệp" onClick={() => setShowPublishModal(false)}
-                className="rounded-full p-1 text-gray-400 hover:bg-gray-100 hover:text-gray-700"
+                className="editor-dialog-close rounded-full p-1 text-gray-400 hover:bg-gray-100 hover:text-gray-700"
               >
                 <X className="h-4 w-4" />
               </button>
@@ -5641,11 +6020,16 @@ export function CineLoveEditorPage() {
               />
               <button
                 type="button"
-                onClick={() => {
-                  navigator.clipboard.writeText(publicUrl);
-                  setCopiedLink(true);
-                  triggerToast('Đã sao chép đường dẫn thiệp cưới!');
-                  setTimeout(() => setCopiedLink(false), 2000);
+                onClick={async () => {
+                  try {
+                    await navigator.clipboard.writeText(publicUrl);
+                    setCopiedLink(true);
+                    triggerToast('Đã sao chép đường dẫn thiệp cưới!');
+                    setTimeout(() => setCopiedLink(false), 2000);
+                  } catch {
+                    setCopiedLink(false);
+                    triggerToast('Chưa sao chép được. Hãy chọn đường dẫn và sao chép thủ công.');
+                  }
                 }}
                 className="inline-flex items-center gap-1 rounded-lg bg-[#e11d48] px-3 py-1.5 text-xs font-semibold text-white hover:bg-rose-700"
               >
@@ -5654,7 +6038,7 @@ export function CineLoveEditorPage() {
               </button>
             </div>
 
-            <div className="mt-4 flex gap-2">
+            <div className="editor-dialog-actions mt-4 flex gap-2">
               <Link
                 to={`/thiep/${publishedSlug}`}
                 target="_blank"

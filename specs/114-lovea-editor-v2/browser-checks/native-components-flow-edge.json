@@ -1,0 +1,204 @@
+{
+  "passed": 31,
+  "total": 31,
+  "checks": [
+    {
+      "name": "C7 recognizes the existing countdown and exact source date",
+      "passed": true,
+      "evidence": {
+        "countdown": "FTU0wNomev",
+        "sourceDate": "2025-05-27T13:33:11.000Z",
+        "sourceTime": "2025-03-27T13:33:11.208Z"
+      }
+    },
+    {
+      "name": "C7 native countdown uses the selected independent international event",
+      "passed": true,
+      "evidence": {
+        "target": "2028-06-10T16:00:00.000Z",
+        "style": "color:#fff;background-color:#000;width:100%;height:100%;font-size:16px;font-family:\"ShowcaseSans\";--spacing:20px",
+        "dirty": false,
+        "values": [
+          "552",
+          "23",
+          "54",
+          "41"
+        ]
+      }
+    },
+    {
+      "name": "C7 semantic countdown sync preserves source styling",
+      "passed": true
+    },
+    {
+      "name": "C7 Google, ICS, native and optional countdown have the same instant",
+      "passed": true
+    },
+    {
+      "name": "C7 invalid countdown remains editable and is flagged for publication",
+      "passed": true
+    },
+    {
+      "name": "C7 undo restores original native countdown target and style",
+      "passed": true
+    },
+    {
+      "name": "C58 recognizes the actual source video",
+      "passed": true,
+      "evidence": {
+        "video": "Mjx2yKblsv",
+        "videoUrl": "/legacy/cinelove/_external/assets.cinelove.me/assets/video-bg/wedding-arch-seaside.mp4"
+      }
+    },
+    {
+      "name": "C58 replaces video within the original playback structure",
+      "passed": true
+    },
+    {
+      "name": "C58 ordinary reapply does not reload or restart video",
+      "passed": true,
+      "evidence": 0.5
+    },
+    {
+      "name": "C58 resetting video restores exact original URL",
+      "passed": true
+    },
+    {
+      "name": "C59 recognizes the existing countdown and exact source date",
+      "passed": true,
+      "evidence": {
+        "countdown": "B8TxKOWXp6",
+        "video": "N6dht4i-Ma",
+        "sourceDate": "2026-05-24",
+        "sourceTime": "11:30",
+        "videoUrl": "/legacy/cinelove/_external/assets.cinelove.me/assets/video-bg/rose-floral-frame.mp4"
+      }
+    },
+    {
+      "name": "C59 native countdown uses the selected independent international event",
+      "passed": true,
+      "evidence": {
+        "target": "2028-06-10T16:00:00.000Z",
+        "style": "color:#611010;background-color:#ffffff;width:100%;height:100%;font-size:24px;font-family:\"Times New Roman\";--spacing:20px",
+        "dirty": false,
+        "values": [
+          "552",
+          "23",
+          "54",
+          "35"
+        ]
+      }
+    },
+    {
+      "name": "C59 semantic countdown sync preserves source styling",
+      "passed": true
+    },
+    {
+      "name": "C59 Google, ICS, native and optional countdown have the same instant",
+      "passed": true
+    },
+    {
+      "name": "C59 invalid countdown remains editable and is flagged for publication",
+      "passed": true
+    },
+    {
+      "name": "C59 undo restores original native countdown target and style",
+      "passed": true
+    },
+    {
+      "name": "C59 recognizes the actual source video",
+      "passed": true,
+      "evidence": {
+        "countdown": "B8TxKOWXp6",
+        "video": "N6dht4i-Ma",
+        "sourceDate": "2026-05-24",
+        "sourceTime": "11:30",
+        "videoUrl": "/legacy/cinelove/_external/assets.cinelove.me/assets/video-bg/rose-floral-frame.mp4"
+      }
+    },
+    {
+      "name": "C59 replaces video within the original playback structure",
+      "passed": true
+    },
+    {
+      "name": "C59 ordinary reapply does not reload or restart video",
+      "passed": true,
+      "evidence": 0.5
+    },
+    {
+      "name": "C59 resetting video restores exact original URL",
+      "passed": true
+    },
+    {
+      "name": "C62 recognizes the existing countdown and exact source date",
+      "passed": true,
+      "evidence": {
+        "countdown": "4KCzdDSzQ9",
+        "video": "IG6FZppuJj",
+        "sourceDate": "2026-05-24",
+        "sourceTime": "10:19",
+        "videoUrl": "/legacy/cinelove/_external/assets.cinelove.me/assets/video-bg/daynight.mp4"
+      }
+    },
+    {
+      "name": "C62 native countdown uses the selected independent international event",
+      "passed": true,
+      "evidence": {
+        "target": "2028-06-10T16:00:00.000Z",
+        "style": "color:#ffffff;background-color:#6f4777;width:100%;height:100%;font-size:14px;font-family:Arial;--spacing:20px",
+        "dirty": false,
+        "values": [
+          "552",
+          "23",
+          "54",
+          "33"
+        ]
+      }
+    },
+    {
+      "name": "C62 semantic countdown sync preserves source styling",
+      "passed": true
+    },
+    {
+      "name": "C62 Google, ICS, native and optional countdown have the same instant",
+      "passed": true
+    },
+    {
+      "name": "C62 invalid countdown remains editable and is flagged for publication",
+      "passed": true
+    },
+    {
+      "name": "C62 undo restores original native countdown target and style",
+      "passed": true
+    },
+    {
+      "name": "C62 recognizes the actual source video",
+      "passed": true,
+      "evidence": {
+        "countdown": "4KCzdDSzQ9",
+        "video": "IG6FZppuJj",
+        "sourceDate": "2026-05-24",
+        "sourceTime": "10:19",
+        "videoUrl": "/legacy/cinelove/_external/assets.cinelove.me/assets/video-bg/daynight.mp4"
+      }
+    },
+    {
+      "name": "C62 replaces video within the original playback structure",
+      "passed": true
+    },
+    {
+      "name": "C62 ordinary reapply does not reload or restart video",
+      "passed": true,
+      "evidence": 0.5
+    },
+    {
+      "name": "C62 resetting video restores exact original URL",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime error",
+      "passed": true,
+      "evidence": []
+    }
+  ]
+}

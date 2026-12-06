@@ -1,0 +1,299 @@
+{
+  "startedAt": "2026-12-05T18:06:04.388Z",
+  "environment": {
+    "browser": "edge",
+    "headless": true,
+    "gpuDisabledByHarness": true,
+    "viewport": [
+      1440,
+      960
+    ],
+    "build": "Vite development, identical installed dependencies and original public assets"
+  },
+  "runs": [
+    {
+      "variant": "before",
+      "round": 0,
+      "editorReadyMs": 2515,
+      "trace": "before-0.json.gz",
+      "longTasks": 26,
+      "longTaskTimeMs": 5200.873,
+      "longestTaskMs": 277.482,
+      "traceBytes": 28855475,
+      "frameSamples": 275,
+      "frameIntervalP50Ms": 16.69999999999891,
+      "frameIntervalP95Ms": 200,
+      "rafIntervalsOver50Ms": 25,
+      "inputToNextFrameP50Ms": 209.3999999910593,
+      "inputToNextFrameP95Ms": 247.8999999910593,
+      "layoutCount": 349,
+      "layoutTimeMs": 2160.3210000000004,
+      "styleCount": 653,
+      "styleTimeMs": 271.137,
+      "scriptTimeMs": 2933.8119999999994,
+      "domMutations": 2439,
+      "sourceIframeUnchanged": true,
+      "heapBytes": {
+        "initial": 20309712,
+        "edited": 22298008,
+        "unmounted": 15746676
+      },
+      "domBefore": {
+        "documents": 29,
+        "nodes": 4007,
+        "jsEventListeners": 865
+      },
+      "domEdited": {
+        "documents": 27,
+        "nodes": 3998,
+        "jsEventListeners": 865
+      },
+      "domAfterUnmount": {
+        "documents": 25,
+        "nodes": 557,
+        "jsEventListeners": 352
+      },
+      "leftover": {
+        "iframes": 0,
+        "playing": 0
+      }
+    },
+    {
+      "variant": "after",
+      "round": 1,
+      "editorReadyMs": 2704,
+      "trace": "after-1.json.gz",
+      "longTasks": 15,
+      "longTaskTimeMs": 2088.459,
+      "longestTaskMs": 181.872,
+      "traceBytes": 21877544,
+      "frameSamples": 277,
+      "frameIntervalP50Ms": 16.699999999999818,
+      "frameIntervalP95Ms": 99.89999999999964,
+      "rafIntervalsOver50Ms": 15,
+      "inputToNextFrameP50Ms": 111.5,
+      "inputToNextFrameP95Ms": 162.6000000089407,
+      "layoutCount": 150,
+      "layoutTimeMs": 33.26700000000002,
+      "styleCount": 454,
+      "styleTimeMs": 204.836,
+      "scriptTimeMs": 2211.566,
+      "domMutations": 790,
+      "sourceIframeUnchanged": true,
+      "heapBytes": {
+        "initial": 21593576,
+        "edited": 23640568,
+        "unmounted": 16493192
+      },
+      "domBefore": {
+        "documents": 28,
+        "nodes": 4054,
+        "jsEventListeners": 874
+      },
+      "domEdited": {
+        "documents": 28,
+        "nodes": 4056,
+        "jsEventListeners": 874
+      },
+      "domAfterUnmount": {
+        "documents": 25,
+        "nodes": 563,
+        "jsEventListeners": 352
+      },
+      "leftover": {
+        "iframes": 0,
+        "playing": 0
+      }
+    },
+    {
+      "variant": "after",
+      "round": 2,
+      "editorReadyMs": 2715,
+      "trace": "after-2.json.gz",
+      "longTasks": 17,
+      "longTaskTimeMs": 2385.405,
+      "longestTaskMs": 176.825,
+      "traceBytes": 22365832,
+      "frameSamples": 277,
+      "frameIntervalP50Ms": 16.699999999999818,
+      "frameIntervalP95Ms": 100.10000000000036,
+      "rafIntervalsOver50Ms": 17,
+      "inputToNextFrameP50Ms": 115.20000000298023,
+      "inputToNextFrameP95Ms": 169.29999999701977,
+      "layoutCount": 150,
+      "layoutTimeMs": 34.22500000000001,
+      "styleCount": 454,
+      "styleTimeMs": 217.152,
+      "scriptTimeMs": 2472.487,
+      "domMutations": 790,
+      "sourceIframeUnchanged": true,
+      "heapBytes": {
+        "initial": 21572856,
+        "edited": 22897380,
+        "unmounted": 16495204
+      },
+      "domBefore": {
+        "documents": 32,
+        "nodes": 4078,
+        "jsEventListeners": 874
+      },
+      "domEdited": {
+        "documents": 28,
+        "nodes": 4056,
+        "jsEventListeners": 874
+      },
+      "domAfterUnmount": {
+        "documents": 25,
+        "nodes": 563,
+        "jsEventListeners": 352
+      },
+      "leftover": {
+        "iframes": 0,
+        "playing": 0
+      }
+    },
+    {
+      "variant": "before",
+      "round": 3,
+      "editorReadyMs": 2573,
+      "trace": "before-3.json.gz",
+      "longTasks": 25,
+      "longTaskTimeMs": 4850.184999999999,
+      "longestTaskMs": 277.971,
+      "traceBytes": 27089777,
+      "frameSamples": 273,
+      "frameIntervalP50Ms": 16.699999999999818,
+      "frameIntervalP95Ms": 200,
+      "rafIntervalsOver50Ms": 25,
+      "inputToNextFrameP50Ms": 211.69999998807907,
+      "inputToNextFrameP95Ms": 247.09999999403954,
+      "layoutCount": 349,
+      "layoutTimeMs": 2045.9880000000003,
+      "styleCount": 650,
+      "styleTimeMs": 268.997,
+      "scriptTimeMs": 2688.7499999999995,
+      "domMutations": 2439,
+      "sourceIframeUnchanged": true,
+      "heapBytes": {
+        "initial": 20320792,
+        "edited": 20914416,
+        "unmounted": 15763496
+      },
+      "domBefore": {
+        "documents": 29,
+        "nodes": 4007,
+        "jsEventListeners": 865
+      },
+      "domEdited": {
+        "documents": 27,
+        "nodes": 3998,
+        "jsEventListeners": 865
+      },
+      "domAfterUnmount": {
+        "documents": 25,
+        "nodes": 557,
+        "jsEventListeners": 352
+      },
+      "leftover": {
+        "iframes": 0,
+        "playing": 0
+      }
+    },
+    {
+      "variant": "before",
+      "round": 4,
+      "editorReadyMs": 2531,
+      "trace": "before-4.json.gz",
+      "longTasks": 25,
+      "longTaskTimeMs": 4880.769,
+      "longestTaskMs": 264.121,
+      "traceBytes": 27422867,
+      "frameSamples": 274,
+      "frameIntervalP50Ms": 16.699999999999818,
+      "frameIntervalP95Ms": 200,
+      "rafIntervalsOver50Ms": 25,
+      "inputToNextFrameP50Ms": 211,
+      "inputToNextFrameP95Ms": 236,
+      "layoutCount": 349,
+      "layoutTimeMs": 2060.377,
+      "styleCount": 652,
+      "styleTimeMs": 282.933,
+      "scriptTimeMs": 2713.0640000000003,
+      "domMutations": 2439,
+      "sourceIframeUnchanged": true,
+      "heapBytes": {
+        "initial": 20313156,
+        "edited": 20910540,
+        "unmounted": 15757680
+      },
+      "domBefore": {
+        "documents": 29,
+        "nodes": 4007,
+        "jsEventListeners": 865
+      },
+      "domEdited": {
+        "documents": 27,
+        "nodes": 3998,
+        "jsEventListeners": 865
+      },
+      "domAfterUnmount": {
+        "documents": 25,
+        "nodes": 557,
+        "jsEventListeners": 352
+      },
+      "leftover": {
+        "iframes": 0,
+        "playing": 0
+      }
+    },
+    {
+      "variant": "after",
+      "round": 5,
+      "editorReadyMs": 2766,
+      "trace": "after-5.json.gz",
+      "longTasks": 16,
+      "longTaskTimeMs": 2248.7049999999995,
+      "longestTaskMs": 172.777,
+      "traceBytes": 22325969,
+      "frameSamples": 279,
+      "frameIntervalP50Ms": 16.699999999999818,
+      "frameIntervalP95Ms": 100,
+      "rafIntervalsOver50Ms": 16,
+      "inputToNextFrameP50Ms": 113.1000000089407,
+      "inputToNextFrameP95Ms": 168.30000001192093,
+      "layoutCount": 150,
+      "layoutTimeMs": 34.854,
+      "styleCount": 456,
+      "styleTimeMs": 208.553,
+      "scriptTimeMs": 2366.91,
+      "domMutations": 790,
+      "sourceIframeUnchanged": true,
+      "heapBytes": {
+        "initial": 21589388,
+        "edited": 23641456,
+        "unmounted": 16529736
+      },
+      "domBefore": {
+        "documents": 32,
+        "nodes": 4078,
+        "jsEventListeners": 874
+      },
+      "domEdited": {
+        "documents": 28,
+        "nodes": 4056,
+        "jsEventListeners": 874
+      },
+      "domAfterUnmount": {
+        "documents": 25,
+        "nodes": 563,
+        "jsEventListeners": 352
+      },
+      "leftover": {
+        "iframes": 0,
+        "playing": 0
+      }
+    }
+  ],
+  "baselineSourceBackupSha256": "285f77a69e5563e83e22c41bc1833ba7fc4a4ad60622125424b0e4e9ea845136",
+  "finishedAt": "2026-12-05T18:08:02.113Z"
+}

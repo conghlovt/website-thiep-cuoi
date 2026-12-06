@@ -1,0 +1,890 @@
+{
+  "checks": [
+    {
+      "name": "C122: controller waits without opening by itself",
+      "passed": true
+    },
+    {
+      "name": "C122: no scrolling while cover is visible",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "C122: scrolling begins after cover completion",
+      "passed": true
+    },
+    {
+      "name": "C122: stopping cancels every pending scroll controller",
+      "passed": true
+    },
+    {
+      "name": "C122: stopped wait never restarts after a later opening",
+      "passed": true
+    },
+    {
+      "name": "C66: controller waits without opening by itself",
+      "passed": true
+    },
+    {
+      "name": "C66: no scrolling while cover is visible",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "C66: scrolling begins after cover completion",
+      "passed": true
+    },
+    {
+      "name": "C66: stopping cancels every pending scroll controller",
+      "passed": true
+    },
+    {
+      "name": "C66: stopped wait never restarts after a later opening",
+      "passed": true
+    },
+    {
+      "name": "C7: controller waits without opening by itself",
+      "passed": true
+    },
+    {
+      "name": "C7: no scrolling while cover is visible",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "C7: scrolling begins after cover completion",
+      "passed": true
+    },
+    {
+      "name": "C7: stopping cancels every pending scroll controller",
+      "passed": true
+    },
+    {
+      "name": "C7: stopped wait never restarts after a later opening",
+      "passed": true
+    },
+    {
+      "name": "Reduced-motion keyboard opening completes and moves focus into content",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime exception",
+      "passed": true,
+      "evidence": []
+    }
+  ],
+  "passed": 17,
+  "total": 17,
+  "samples": [
+    {
+      "code": "C122",
+      "series": [
+        {
+          "t": 2965.300000011921,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2996,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3025.5,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3055.300000011921,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3100.9000000059605,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3119.1000000089407,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3147,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3175.5,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3204.9000000059605,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3235.4000000059605,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3265.300000011921,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3295.4000000059605,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3326.7000000029802,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3355.5,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3385.2000000029802,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3415.9000000059605,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3445.300000011921,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3475.5,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3505.1000000089407,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3535.2000000029802,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3565.2000000029802,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3595.9000000059605,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3625.6000000089407,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3654.7000000029802,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3684.7000000029802,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3715.2000000029802,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3747.1000000089407,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3775.4000000059605,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3805.5,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3835.2000000029802,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3865.7000000029802,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3894.7000000029802,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3925.4000000059605,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3955.300000011921,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3985.1000000089407,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 4015.6000000089407,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 4045.2000000029802,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 4074.9000000059605,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 4105.20000000298,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 4155.600000008941,
+          "y": 1,
+          "pending": false
+        },
+        {
+          "t": 4165.800000011921,
+          "y": 2,
+          "pending": false
+        },
+        {
+          "t": 4195.4000000059605,
+          "y": 3,
+          "pending": false
+        },
+        {
+          "t": 4225.20000000298,
+          "y": 5,
+          "pending": false
+        },
+        {
+          "t": 4254.800000011921,
+          "y": 7,
+          "pending": false
+        },
+        {
+          "t": 4285.300000011921,
+          "y": 8,
+          "pending": false
+        },
+        {
+          "t": 4315.600000008941,
+          "y": 10,
+          "pending": false
+        },
+        {
+          "t": 4345.70000000298,
+          "y": 11,
+          "pending": false
+        },
+        {
+          "t": 4375.70000000298,
+          "y": 13,
+          "pending": false
+        },
+        {
+          "t": 4405.100000008941,
+          "y": 15,
+          "pending": false
+        },
+        {
+          "t": 4434.800000011921,
+          "y": 17,
+          "pending": false
+        },
+        {
+          "t": 4464.800000011921,
+          "y": 19,
+          "pending": false
+        },
+        {
+          "t": 4495.300000011921,
+          "y": 20,
+          "pending": false
+        },
+        {
+          "t": 4525,
+          "y": 21,
+          "pending": false
+        }
+      ]
+    },
+    {
+      "code": "C66",
+      "series": [
+        {
+          "t": 2122.699999988079,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2152.3999999910593,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2183,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2212.7999999970198,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2247.3999999910593,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2272.3999999910593,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2303.8999999910593,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2334.7999999970198,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2363.199999988079,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2392.5,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2423,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2453.7999999970198,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2483.3999999910593,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2513.2999999970198,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2543,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2572.3999999910593,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2603.199999988079,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2632.3999999910593,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2665.5,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2693.199999988079,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2722.5999999940395,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2753.2999999970198,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2782.7999999970198,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2813.0999999940395,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2843.699999988079,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2872.8999999910593,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2903,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2933.3999999910593,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2965,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2993.199999988079,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3023.3999999910593,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3053.199999988079,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3082.699999988079,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3114.3999999910593,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3143.0999999940395,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3173.0999999940395,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3202.7999999970198,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3232.5,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3263.2999999970198,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3293.0999999940395,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3323,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3353,
+          "y": 1,
+          "pending": false
+        },
+        {
+          "t": 3382.5999999940395,
+          "y": 3,
+          "pending": false
+        },
+        {
+          "t": 3412.699999988079,
+          "y": 4,
+          "pending": false
+        },
+        {
+          "t": 3442.3999999910593,
+          "y": 6,
+          "pending": false
+        },
+        {
+          "t": 3473.199999988079,
+          "y": 7,
+          "pending": false
+        },
+        {
+          "t": 3503.3999999910593,
+          "y": 9,
+          "pending": false
+        },
+        {
+          "t": 3533.7999999970198,
+          "y": 11,
+          "pending": false
+        },
+        {
+          "t": 3562.8999999910593,
+          "y": 12,
+          "pending": false
+        },
+        {
+          "t": 3593,
+          "y": 14,
+          "pending": false
+        },
+        {
+          "t": 3622.3999999910593,
+          "y": 16,
+          "pending": false
+        },
+        {
+          "t": 3654.199999988079,
+          "y": 18,
+          "pending": false
+        },
+        {
+          "t": 3682.5,
+          "y": 20,
+          "pending": false
+        }
+      ]
+    },
+    {
+      "code": "C7",
+      "series": [
+        {
+          "t": 2383.3999999910593,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2414.2999999970198,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2443.5,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2474.2999999970198,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2510.3999999910593,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2534.2999999970198,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2564.5999999940395,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2593.8999999910593,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2624.5,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2654.5,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2684.699999988079,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2713.5999999940395,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2743.5,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2773.8999999910593,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2804.2999999970198,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2833.7999999970198,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2863.5999999940395,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2894.5999999940395,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2924.5,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2954.0999999940395,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 2984,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3013.8999999910593,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3044.3999999910593,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3074.2999999970198,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3103.5,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3134,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3163.8999999910593,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3195.2999999970198,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3224.0999999940395,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3253.7999999970198,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3284.0999999940395,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3314.3999999910593,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3344.199999988079,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3373.8999999910593,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3404.5999999940395,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3435.0999999940395,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3463.8999999910593,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3493.699999988079,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3524.3999999910593,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3555.3999999910593,
+          "y": 0,
+          "pending": true
+        },
+        {
+          "t": 3585.2999999970198,
+          "y": 0,
+          "pending": false
+        },
+        {
+          "t": 3614.199999988079,
+          "y": 2,
+          "pending": false
+        },
+        {
+          "t": 3644.3999999910593,
+          "y": 4,
+          "pending": false
+        },
+        {
+          "t": 3674.0999999940395,
+          "y": 5,
+          "pending": false
+        },
+        {
+          "t": 3703.8999999910593,
+          "y": 7,
+          "pending": false
+        },
+        {
+          "t": 3733.8999999910593,
+          "y": 8,
+          "pending": false
+        },
+        {
+          "t": 3763.2999999970198,
+          "y": 10,
+          "pending": false
+        },
+        {
+          "t": 3794.5,
+          "y": 12,
+          "pending": false
+        },
+        {
+          "t": 3824,
+          "y": 13,
+          "pending": false
+        },
+        {
+          "t": 3854,
+          "y": 15,
+          "pending": false
+        },
+        {
+          "t": 3884.5,
+          "y": 17,
+          "pending": false
+        },
+        {
+          "t": 3914.5999999940395,
+          "y": 19,
+          "pending": false
+        },
+        {
+          "t": 3943.3999999910593,
+          "y": 20,
+          "pending": false
+        }
+      ]
+    }
+  ]
+}

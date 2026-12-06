@@ -1,0 +1,164 @@
+<!doctype html><html lang="vi"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>13-template-regression-report</title><style>body{margin:0;background:#fff8ef;color:#302826;font:16px/1.7 system-ui,sans-serif}main{max-width:1120px;margin:auto;padding:40px 24px 80px}h1,h2,h3{color:#790c24;line-height:1.25}h1{font-size:32px}h2{margin-top:40px}a{color:#790c24;text-underline-offset:4px}a:focus-visible{outline:2px solid #790c24;outline-offset:4px}p{max-width:80ch}code{font-size:.9em;background:#f0e5db;padding:2px 4px}.table-scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px;margin:20px 0}td,th{border:1px solid #d7c9c5;text-align:left;padding:9px;vertical-align:top}th{background:#f0e5db}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px}.gallery img{width:100%;height:auto;display:block}figure{margin:0}figcaption{font-size:13px}.overview{width:100%;height:auto}nav{display:flex;flex-wrap:wrap;gap:18px;padding-bottom:20px;border-bottom:1px solid #d7c9c5}pre{white-space:pre-wrap;overflow-wrap:anywhere}@media(max-width:600px){main{padding:24px 14px}h1{font-size:27px}}</style><main><nav><a href="../editor-v2-report.html">Báo cáo tổng hợp</a><a href="reports.zip">Tải17 tài liệu</a></nav><h1>Báo cáo riêng157 mẫu</h1>
+<p>Mỗi dòng có6 trạng thái render thật; tổng942 kiểm tra đạt và157 Preview kiểm tra lại sau sửa ảnh bìa. Source node và metadata chuyển động gốc không đổi. Rà contact sheet phục vụ đối chiếu tổng quan; không chứng nhận mọi pixel/từng frame hoặc mọi nội dung ảnh chụp đã được OCR/chỉnh sửa. Demo gốc và editor mở bìa có chủ đích nên viewport khác nhau.</p>
+<p>Tên/ngày QA chỉ là fixture trong schema riêng. Chỉ assert các semantic binding đã xác minh. Cột cuối ghi rõ core fields chưa tự gán và số node unresolved/candidate, gồm cả thành phần trang trí không hỗ trợ. Với những mục này, dùng liên kết thủ công và xem lại toàn thiệp trước khi gửi khách; không tự suy vai hoặc đổi dữ liệu nguồn.</p>
+<div class="table-scroll"><table><thead>
+<tr><th>Mã</th><th>Gốc</th><th>Editor</th><th>Thông tin</th><th>Ảnh</th><th>Preview</th><th>Published</th><th>Đối chiếu / semantic chưa đủ</th></tr>
+</thead><tbody>
+<tr><td>C-XANH</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>ngày cưới;19 unresolved/candidate; ảnh six-states-01.jpg</td></tr>
+<tr><td>C1</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;8 unresolved/candidate; ảnh six-states-01.jpg</td></tr>
+<tr><td>C2</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;6 unresolved/candidate; ảnh six-states-01.jpg</td></tr>
+<tr><td>C3</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;4 unresolved/candidate; ảnh six-states-01.jpg</td></tr>
+<tr><td>C4</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể;10 unresolved/candidate; ảnh six-states-01.jpg</td></tr>
+<tr><td>C5</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể;10 unresolved/candidate; ảnh six-states-01.jpg</td></tr>
+<tr><td>C6</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;4 unresolved/candidate; ảnh six-states-01.jpg</td></tr>
+<tr><td>C7</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;17 unresolved/candidate; ảnh six-states-01.jpg</td></tr>
+<tr><td>C8</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;19 unresolved/candidate; ảnh six-states-02.jpg</td></tr>
+<tr><td>C9</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;5 unresolved/candidate; ảnh six-states-02.jpg</td></tr>
+<tr><td>C10</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;7 unresolved/candidate; ảnh six-states-02.jpg</td></tr>
+<tr><td>C11</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;15 unresolved/candidate; ảnh six-states-02.jpg</td></tr>
+<tr><td>C12</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;10 unresolved/candidate; ảnh six-states-02.jpg</td></tr>
+<tr><td>C13</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;20 unresolved/candidate; ảnh six-states-02.jpg</td></tr>
+<tr><td>C14</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;13 unresolved/candidate; ảnh six-states-02.jpg</td></tr>
+<tr><td>C15</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;6 unresolved/candidate; ảnh six-states-02.jpg</td></tr>
+<tr><td>C16</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;20 unresolved/candidate; ảnh six-states-03.jpg</td></tr>
+<tr><td>C17</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;5 unresolved/candidate; ảnh six-states-03.jpg</td></tr>
+<tr><td>C18</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;6 unresolved/candidate; ảnh six-states-03.jpg</td></tr>
+<tr><td>C19</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;9 unresolved/candidate; ảnh six-states-03.jpg</td></tr>
+<tr><td>C20</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;7 unresolved/candidate; ảnh six-states-03.jpg</td></tr>
+<tr><td>C21</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;8 unresolved/candidate; ảnh six-states-03.jpg</td></tr>
+<tr><td>C22</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;55 unresolved/candidate; ảnh six-states-03.jpg</td></tr>
+<tr><td>C23</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;13 unresolved/candidate; ảnh six-states-03.jpg</td></tr>
+<tr><td>C24</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;4 unresolved/candidate; ảnh six-states-04.jpg</td></tr>
+<tr><td>C25</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>ngày cưới;14 unresolved/candidate; ảnh six-states-04.jpg</td></tr>
+<tr><td>C26</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;5 unresolved/candidate; ảnh six-states-04.jpg</td></tr>
+<tr><td>C27</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;32 unresolved/candidate; ảnh six-states-04.jpg</td></tr>
+<tr><td>C28</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;5 unresolved/candidate; ảnh six-states-04.jpg</td></tr>
+<tr><td>C29</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;5 unresolved/candidate; ảnh six-states-04.jpg</td></tr>
+<tr><td>C30</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;13 unresolved/candidate; ảnh six-states-04.jpg</td></tr>
+<tr><td>C31</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;7 unresolved/candidate; ảnh six-states-04.jpg</td></tr>
+<tr><td>C32</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;22 unresolved/candidate; ảnh six-states-05.jpg</td></tr>
+<tr><td>C33</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;14 unresolved/candidate; ảnh six-states-05.jpg</td></tr>
+<tr><td>C34</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;9 unresolved/candidate; ảnh six-states-05.jpg</td></tr>
+<tr><td>C35</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;11 unresolved/candidate; ảnh six-states-05.jpg</td></tr>
+<tr><td>C36</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;17 unresolved/candidate; ảnh six-states-05.jpg</td></tr>
+<tr><td>C37</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;8 unresolved/candidate; ảnh six-states-05.jpg</td></tr>
+<tr><td>C38</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;18 unresolved/candidate; ảnh six-states-05.jpg</td></tr>
+<tr><td>C39</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;10 unresolved/candidate; ảnh six-states-05.jpg</td></tr>
+<tr><td>C40</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;16 unresolved/candidate; ảnh six-states-06.jpg</td></tr>
+<tr><td>C41</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;8 unresolved/candidate; ảnh six-states-06.jpg</td></tr>
+<tr><td>C42</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;36 unresolved/candidate; ảnh six-states-06.jpg</td></tr>
+<tr><td>C43</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;34 unresolved/candidate; ảnh six-states-06.jpg</td></tr>
+<tr><td>C44</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;8 unresolved/candidate; ảnh six-states-06.jpg</td></tr>
+<tr><td>C46</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;30 unresolved/candidate; ảnh six-states-06.jpg</td></tr>
+<tr><td>C47</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;20 unresolved/candidate; ảnh six-states-06.jpg</td></tr>
+<tr><td>C48</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;11 unresolved/candidate; ảnh six-states-06.jpg</td></tr>
+<tr><td>C49</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;13 unresolved/candidate; ảnh six-states-07.jpg</td></tr>
+<tr><td>C50</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;13 unresolved/candidate; ảnh six-states-07.jpg</td></tr>
+<tr><td>C52</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;10 unresolved/candidate; ảnh six-states-07.jpg</td></tr>
+<tr><td>C53</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;18 unresolved/candidate; ảnh six-states-07.jpg</td></tr>
+<tr><td>C54</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;19 unresolved/candidate; ảnh six-states-07.jpg</td></tr>
+<tr><td>C55</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;31 unresolved/candidate; ảnh six-states-07.jpg</td></tr>
+<tr><td>C56</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;11 unresolved/candidate; ảnh six-states-07.jpg</td></tr>
+<tr><td>C57</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;21 unresolved/candidate; ảnh six-states-07.jpg</td></tr>
+<tr><td>C58</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;23 unresolved/candidate; ảnh six-states-08.jpg</td></tr>
+<tr><td>C59</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;20 unresolved/candidate; ảnh six-states-08.jpg</td></tr>
+<tr><td>C60</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;14 unresolved/candidate; ảnh six-states-08.jpg</td></tr>
+<tr><td>C61</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;10 unresolved/candidate; ảnh six-states-08.jpg</td></tr>
+<tr><td>C62</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;23 unresolved/candidate; ảnh six-states-08.jpg</td></tr>
+<tr><td>C63</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>ngày cưới;18 unresolved/candidate; ảnh six-states-08.jpg</td></tr>
+<tr><td>C64</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể;13 unresolved/candidate; ảnh six-states-08.jpg</td></tr>
+<tr><td>C65</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;9 unresolved/candidate; ảnh six-states-08.jpg</td></tr>
+<tr><td>C66</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;11 unresolved/candidate; ảnh six-states-09.jpg</td></tr>
+<tr><td>C67</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;5 unresolved/candidate; ảnh six-states-09.jpg</td></tr>
+<tr><td>C68</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;3 unresolved/candidate; ảnh six-states-09.jpg</td></tr>
+<tr><td>C69</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;10 unresolved/candidate; ảnh six-states-09.jpg</td></tr>
+<tr><td>C70</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;1 unresolved/candidate; ảnh six-states-09.jpg</td></tr>
+<tr><td>C71</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;18 unresolved/candidate; ảnh six-states-09.jpg</td></tr>
+<tr><td>C72</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;12 unresolved/candidate; ảnh six-states-09.jpg</td></tr>
+<tr><td>C73</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;13 unresolved/candidate; ảnh six-states-09.jpg</td></tr>
+<tr><td>C74</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;2 unresolved/candidate; ảnh six-states-10.jpg</td></tr>
+<tr><td>C75</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;5 unresolved/candidate; ảnh six-states-10.jpg</td></tr>
+<tr><td>C76</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;6 unresolved/candidate; ảnh six-states-10.jpg</td></tr>
+<tr><td>C77</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;3 unresolved/candidate; ảnh six-states-10.jpg</td></tr>
+<tr><td>C78</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;8 unresolved/candidate; ảnh six-states-10.jpg</td></tr>
+<tr><td>C79</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;32 unresolved/candidate; ảnh six-states-10.jpg</td></tr>
+<tr><td>C80</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;15 unresolved/candidate; ảnh six-states-10.jpg</td></tr>
+<tr><td>C81</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;4 unresolved/candidate; ảnh six-states-10.jpg</td></tr>
+<tr><td>C82</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;2 unresolved/candidate; ảnh six-states-11.jpg</td></tr>
+<tr><td>C83</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;9 unresolved/candidate; ảnh six-states-11.jpg</td></tr>
+<tr><td>C84</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;8 unresolved/candidate; ảnh six-states-11.jpg</td></tr>
+<tr><td>C85</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;19 unresolved/candidate; ảnh six-states-11.jpg</td></tr>
+<tr><td>C86</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;4 unresolved/candidate; ảnh six-states-11.jpg</td></tr>
+<tr><td>C87</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;15 unresolved/candidate; ảnh six-states-11.jpg</td></tr>
+<tr><td>C88</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;7 unresolved/candidate; ảnh six-states-11.jpg</td></tr>
+<tr><td>C89</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;9 unresolved/candidate; ảnh six-states-11.jpg</td></tr>
+<tr><td>C90</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;18 unresolved/candidate; ảnh six-states-12.jpg</td></tr>
+<tr><td>C91</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;5 unresolved/candidate; ảnh six-states-12.jpg</td></tr>
+<tr><td>C92</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;10 unresolved/candidate; ảnh six-states-12.jpg</td></tr>
+<tr><td>C93</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;1 unresolved/candidate; ảnh six-states-12.jpg</td></tr>
+<tr><td>C94</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;7 unresolved/candidate; ảnh six-states-12.jpg</td></tr>
+<tr><td>C95</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;11 unresolved/candidate; ảnh six-states-12.jpg</td></tr>
+<tr><td>C96</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;7 unresolved/candidate; ảnh six-states-12.jpg</td></tr>
+<tr><td>C97</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;10 unresolved/candidate; ảnh six-states-12.jpg</td></tr>
+<tr><td>C98</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;10 unresolved/candidate; ảnh six-states-13.jpg</td></tr>
+<tr><td>C99</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;19 unresolved/candidate; ảnh six-states-13.jpg</td></tr>
+<tr><td>C100</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;10 unresolved/candidate; ảnh six-states-13.jpg</td></tr>
+<tr><td>C101</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;13 unresolved/candidate; ảnh six-states-13.jpg</td></tr>
+<tr><td>C102</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>ngày cưới;13 unresolved/candidate; ảnh six-states-13.jpg</td></tr>
+<tr><td>C103</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;8 unresolved/candidate; ảnh six-states-13.jpg</td></tr>
+<tr><td>C104</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;6 unresolved/candidate; ảnh six-states-13.jpg</td></tr>
+<tr><td>C105</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;17 unresolved/candidate; ảnh six-states-13.jpg</td></tr>
+<tr><td>C106</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;12 unresolved/candidate; ảnh six-states-14.jpg</td></tr>
+<tr><td>C107</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;9 unresolved/candidate; ảnh six-states-14.jpg</td></tr>
+<tr><td>C108</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;24 unresolved/candidate; ảnh six-states-14.jpg</td></tr>
+<tr><td>C114</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;24 unresolved/candidate; ảnh six-states-14.jpg</td></tr>
+<tr><td>C115</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;16 unresolved/candidate; ảnh six-states-14.jpg</td></tr>
+<tr><td>C116</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;13 unresolved/candidate; ảnh six-states-14.jpg</td></tr>
+<tr><td>C117</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;17 unresolved/candidate; ảnh six-states-14.jpg</td></tr>
+<tr><td>C118</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;5 unresolved/candidate; ảnh six-states-14.jpg</td></tr>
+<tr><td>C119</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;14 unresolved/candidate; ảnh six-states-15.jpg</td></tr>
+<tr><td>C120</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;4 unresolved/candidate; ảnh six-states-15.jpg</td></tr>
+<tr><td>C122</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;27 unresolved/candidate; ảnh six-states-15.jpg</td></tr>
+<tr><td>C123</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;15 unresolved/candidate; ảnh six-states-15.jpg</td></tr>
+<tr><td>C124</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;53 unresolved/candidate; ảnh six-states-15.jpg</td></tr>
+<tr><td>C125</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;12 unresolved/candidate; ảnh six-states-15.jpg</td></tr>
+<tr><td>C126</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;5 unresolved/candidate; ảnh six-states-15.jpg</td></tr>
+<tr><td>C127</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;25 unresolved/candidate; ảnh six-states-15.jpg</td></tr>
+<tr><td>C128</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>ngày cưới;11 unresolved/candidate; ảnh six-states-16.jpg</td></tr>
+<tr><td>C129</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;8 unresolved/candidate; ảnh six-states-16.jpg</td></tr>
+<tr><td>C130</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;7 unresolved/candidate; ảnh six-states-16.jpg</td></tr>
+<tr><td>C131</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;5 unresolved/candidate; ảnh six-states-16.jpg</td></tr>
+<tr><td>C132</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;6 unresolved/candidate; ảnh six-states-16.jpg</td></tr>
+<tr><td>C133</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;2 unresolved/candidate; ảnh six-states-16.jpg</td></tr>
+<tr><td>C134</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;10 unresolved/candidate; ảnh six-states-16.jpg</td></tr>
+<tr><td>C136</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;14 unresolved/candidate; ảnh six-states-16.jpg</td></tr>
+<tr><td>C137</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;2 unresolved/candidate; ảnh six-states-17.jpg</td></tr>
+<tr><td>C138</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;18 unresolved/candidate; ảnh six-states-17.jpg</td></tr>
+<tr><td>C139</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;18 unresolved/candidate; ảnh six-states-17.jpg</td></tr>
+<tr><td>C140</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;3 unresolved/candidate; ảnh six-states-17.jpg</td></tr>
+<tr><td>C141</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;13 unresolved/candidate; ảnh six-states-17.jpg</td></tr>
+<tr><td>C142</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;13 unresolved/candidate; ảnh six-states-17.jpg</td></tr>
+<tr><td>C143</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;20 unresolved/candidate; ảnh six-states-17.jpg</td></tr>
+<tr><td>C144</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;21 unresolved/candidate; ảnh six-states-17.jpg</td></tr>
+<tr><td>C145</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;16 unresolved/candidate; ảnh six-states-18.jpg</td></tr>
+<tr><td>C146</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;11 unresolved/candidate; ảnh six-states-18.jpg</td></tr>
+<tr><td>C147</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;13 unresolved/candidate; ảnh six-states-18.jpg</td></tr>
+<tr><td>C148</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;14 unresolved/candidate; ảnh six-states-18.jpg</td></tr>
+<tr><td>C149</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;14 unresolved/candidate; ảnh six-states-18.jpg</td></tr>
+<tr><td>C150</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;19 unresolved/candidate; ảnh six-states-18.jpg</td></tr>
+<tr><td>C151</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;19 unresolved/candidate; ảnh six-states-18.jpg</td></tr>
+<tr><td>C152</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;4 unresolved/candidate; ảnh six-states-18.jpg</td></tr>
+<tr><td>C153</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;12 unresolved/candidate; ảnh six-states-19.jpg</td></tr>
+<tr><td>C157</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;9 unresolved/candidate; ảnh six-states-19.jpg</td></tr>
+<tr><td>C158</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;7 unresolved/candidate; ảnh six-states-19.jpg</td></tr>
+<tr><td>C159</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;29 unresolved/candidate; ảnh six-states-19.jpg</td></tr>
+<tr><td>C160</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;4 unresolved/candidate; ảnh six-states-19.jpg</td></tr>
+<tr><td>C161</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>tên cô dâu, tên chú rể, ngày cưới;13 unresolved/candidate; ảnh six-states-19.jpg</td></tr>
+<tr><td>C162</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;2 unresolved/candidate; ảnh six-states-19.jpg</td></tr>
+<tr><td>C163</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;20 unresolved/candidate; ảnh six-states-19.jpg</td></tr>
+<tr><td>C164</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;25 unresolved/candidate; ảnh six-states-20.jpg</td></tr>
+<tr><td>C165</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;5 unresolved/candidate; ảnh six-states-20.jpg</td></tr>
+<tr><td>BW1</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;10 unresolved/candidate; ảnh six-states-20.jpg</td></tr>
+<tr><td>M1</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;20 unresolved/candidate; ảnh six-states-20.jpg</td></tr>
+<tr><td>M2</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>Đạt</td><td>core fields đã có binding;18 unresolved/candidate; ảnh six-states-20.jpg</td></tr>
+</tbody></table></div></main></html>

@@ -24,6 +24,34 @@ const OPENING_LAYERS: Record<string, string> = {
 };
 const timers = new WeakMap<Document, number>();
 
+/** Wait for the actual overlay to leave; this never opens a cover or changes its animation. */
+export function waitForSourceOpeningComplete(doc: Document, complete: () => void): () => void {
+  const win = doc.defaultView;
+  if (!win) return () => {};
+  let cancelled = false, timer: number | undefined;
+  const cleanup = () => {
+    cancelled = true;
+    if (timer !== undefined) win.clearTimeout(timer);
+    doc.removeEventListener('cl:cover-open', check);
+    doc.removeEventListener('cl:opening-complete', check);
+  };
+  const check = () => {
+    if (cancelled) return;
+    if (timer !== undefined) win.clearTimeout(timer);
+    const visible = !doc.documentElement.hasAttribute('data-v5-pending') && !Array.from(doc.querySelectorAll<HTMLElement>(`[data-v5-cover],${OVERLAYS},.envelope-modal-backdrop`)).some(cover => {
+      if (cover.hidden || !cover.getClientRects().length) return false;
+      const style = win.getComputedStyle(cover);
+      return style.display !== 'none' && style.visibility !== 'hidden';
+    });
+    const envelopeBusy = timers.has(doc) && Boolean(doc.querySelector('.envelope-container'));
+    if (visible && !envelopeBusy) { cleanup(); complete(); }
+    else timer = win.setTimeout(check, doc.hidden ? 250 : 60);
+  };
+  doc.addEventListener('cl:cover-open', check);
+  doc.addEventListener('cl:opening-complete', check);
+  check(); return cleanup;
+}
+
 export function findCoverHintBoxes(doc: Document): HTMLElement[] {
   const seen = new Set<HTMLElement>();
   const hints: HTMLElement[] = [];
@@ -216,6 +244,7 @@ export function setSourceOpening(doc: Document, open: boolean): void {
         }
       });
       timers.delete(doc);
+      doc.dispatchEvent(new win.CustomEvent('cl:opening-complete'));
     }, backdropDelay);
     timers.set(doc, timer);
   }

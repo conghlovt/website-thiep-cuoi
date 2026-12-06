@@ -1,0 +1,222 @@
+{
+  "passed": 54,
+  "total": 54,
+  "results": [
+    {
+      "name": "Couple name limit matches the existing 120-character save API contract",
+      "passed": true
+    },
+    {
+      "name": "A 120-character couple name is not silently shortened or rejected by the client limit",
+      "passed": true
+    },
+    {
+      "name": "Initialization does not consume history",
+      "passed": true
+    },
+    {
+      "name": "Shared data is undoable",
+      "passed": true
+    },
+    {
+      "name": "Redo restores business data",
+      "passed": true
+    },
+    {
+      "name": "Acknowledgements do not consume history",
+      "passed": true
+    },
+    {
+      "name": "Text transaction coalesces repeated keystrokes",
+      "passed": true
+    },
+    {
+      "name": "New edit after undo invalidates redo",
+      "passed": true
+    },
+    {
+      "name": "Template undo restores reference AND layout/settings",
+      "passed": true
+    },
+    {
+      "name": "History cannot revert publication lifecycle or CAS token",
+      "passed": true
+    },
+    {
+      "name": "Switching document clears old account history",
+      "passed": true
+    },
+    {
+      "name": "History is bounded to 50 transactions",
+      "passed": true
+    },
+    {
+      "name": "Date validation 2028-02-29",
+      "passed": true
+    },
+    {
+      "name": "Date validation 2027-02-29",
+      "passed": true
+    },
+    {
+      "name": "Date validation 2026-04-31",
+      "passed": true
+    },
+    {
+      "name": "Date validation 2030-12-31",
+      "passed": true
+    },
+    {
+      "name": "Date validation ",
+      "passed": true
+    },
+    {
+      "name": "Date validation 2026-00-10",
+      "passed": true
+    },
+    {
+      "name": "Date validation 2026-13-10",
+      "passed": true
+    },
+    {
+      "name": "Date validation 1900-02-29",
+      "passed": true
+    },
+    {
+      "name": "Date validation 2000-02-29",
+      "passed": true
+    },
+    {
+      "name": "Main date does not modify independent events",
+      "passed": true
+    },
+    {
+      "name": "Calendar takes selected event date/time/venue",
+      "passed": true
+    },
+    {
+      "name": "Google and ICS describe exactly the same UTC event",
+      "passed": true
+    },
+    {
+      "name": "Midnight remains 00:00 and end crosses day/year",
+      "passed": true
+    },
+    {
+      "name": "ICS content escapes text fields and has CRLF folding",
+      "passed": true
+    },
+    {
+      "name": "Incomplete events produce no invented calendar",
+      "passed": true
+    },
+    {
+      "name": "International event uses IANA summer offset",
+      "passed": true
+    },
+    {
+      "name": "International event uses IANA winter offset",
+      "passed": true
+    },
+    {
+      "name": "DST gap and fold are rejected instead of guessed",
+      "passed": true
+    },
+    {
+      "name": "Unknown zones are invalid and midnight is exact",
+      "passed": true
+    },
+    {
+      "name": "International Google and ICS share selected time zone",
+      "passed": true
+    },
+    {
+      "name": "Legacy events retain source order without displayOrder",
+      "passed": true
+    },
+    {
+      "name": "Reorder persists stable displayOrder without mutating the original array",
+      "passed": true
+    },
+    {
+      "name": "Hidden selected events fall back to the first visible event",
+      "passed": true
+    },
+    {
+      "name": "All hidden events fall back to canonical wedding data without leaking hidden venue",
+      "passed": true
+    },
+    {
+      "name": "Explicit endTime and description are identical in Google Calendar and ICS",
+      "passed": true
+    },
+    {
+      "name": "Equal or malformed end time cannot silently use the default duration",
+      "passed": true
+    },
+    {
+      "name": "Overnight explicit end time resolves the following local calendar day across year end",
+      "passed": true
+    },
+    {
+      "name": "Explicit event end time respects DST and rejects gaps/folds independently of start",
+      "passed": true
+    },
+    {
+      "name": "Visible invalid end time produces actionable publication validation",
+      "passed": true
+    },
+    {
+      "name": "Hidden incomplete events remain recoverable without blocking publication",
+      "passed": true
+    },
+    {
+      "name": "Derived event visibility suppresses stale binding errors without rewriting node.hidden",
+      "passed": true
+    },
+    {
+      "name": "Invalid event title/time/date navigate to the event editor",
+      "passed": true
+    },
+    {
+      "name": "Demo bank accounts cannot pass publication validation",
+      "passed": true
+    },
+    {
+      "name": "Opting in to gifts with no account cannot pass publication validation",
+      "passed": true
+    },
+    {
+      "name": "Unverified source name/date bindings require an explicit preview review",
+      "passed": true
+    },
+    {
+      "name": "Only explicit printed role labels establish participant identity",
+      "passed": true
+    },
+    {
+      "name": "Explicit source role parsing preserves actual name and label spacing",
+      "passed": true
+    },
+    {
+      "name": "Vietnamese lunar calendar matches Tet2026 primary reference",
+      "passed": true
+    },
+    {
+      "name": "Vietnamese lunar calendar matches Tet2024 primary reference",
+      "passed": true
+    },
+    {
+      "name": "Leap lunar month remains explicit",
+      "passed": true
+    },
+    {
+      "name": "Vietnamese calendar uses its own dates rather than UTC8 calendar",
+      "passed": true
+    },
+    {
+      "name": "Invalid or unsupported lunar dates never replace Gregorian data",
+      "passed": true
+    }
+  ]
+}

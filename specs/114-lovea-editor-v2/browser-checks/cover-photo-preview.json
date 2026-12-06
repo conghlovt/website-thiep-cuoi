@@ -1,0 +1,87 @@
+{
+  "passed": 12,
+  "total": 12,
+  "checks": [
+    {
+      "code": "C5",
+      "passed": true,
+      "evidence": {
+        "sameAsset": true,
+        "decoded": true,
+        "width": 1024,
+        "height": 1536,
+        "coverPresent": true,
+        "bodyOpacity": "1"
+      }
+    },
+    {
+      "code": "C5",
+      "name": "guestKeeps",
+      "passed": true
+    },
+    {
+      "code": "C5",
+      "name": "resetRestoresOriginal",
+      "passed": true
+    },
+    {
+      "code": "C5",
+      "name": "explicitPhotoCanBeRestored",
+      "passed": true
+    },
+    {
+      "code": "C8",
+      "passed": true,
+      "evidence": {
+        "sameAsset": true,
+        "decoded": true,
+        "width": 1024,
+        "height": 1536,
+        "coverPresent": true,
+        "bodyOpacity": "1"
+      }
+    },
+    {
+      "code": "C8",
+      "name": "guestKeeps",
+      "passed": true
+    },
+    {
+      "code": "C8",
+      "name": "resetRestoresOriginal",
+      "passed": true
+    },
+    {
+      "code": "C8",
+      "name": "explicitPhotoCanBeRestored",
+      "passed": true
+    },
+    {
+      "code": "C122",
+      "passed": true,
+      "evidence": {
+        "sameAsset": true,
+        "decoded": true,
+        "width": 1024,
+        "height": 1536,
+        "coverPresent": true,
+        "bodyOpacity": "1"
+      }
+    },
+    {
+      "code": "C122",
+      "name": "guestKeeps",
+      "passed": true
+    },
+    {
+      "code": "C122",
+      "name": "resetRestoresOriginal",
+      "passed": true
+    },
+    {
+      "code": "C122",
+      "name": "explicitPhotoCanBeRestored",
+      "passed": true
+    }
+  ]
+}

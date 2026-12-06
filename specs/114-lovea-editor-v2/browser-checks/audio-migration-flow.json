@@ -1,0 +1,51 @@
+{
+  "checks": [
+    {
+      "name": "Audio library has correct empty text and supported MP3 input",
+      "passed": true
+    },
+    {
+      "name": "Audio selection stores canonical private URL without capability token",
+      "passed": true
+    },
+    {
+      "name": "Selected audio is protected from deletion by document/history",
+      "passed": true
+    },
+    {
+      "name": "Uploaded actual MP3 decodes and plays",
+      "passed": true,
+      "evidence": {
+        "duration": 180.697687,
+        "time": 0.032641
+      }
+    },
+    {
+      "name": "Restoring source music removes custom playback and source override",
+      "passed": true
+    },
+    {
+      "name": "Legacy migration changes the image reference only",
+      "passed": true
+    },
+    {
+      "name": "Full pre-migration backup retains the original embedded photo",
+      "passed": true
+    },
+    {
+      "name": "Migration is a new undoable document revision",
+      "passed": true
+    },
+    {
+      "name": "Undo after migration restores the embedded image",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime error",
+      "passed": true,
+      "evidence": []
+    }
+  ],
+  "passed": 10,
+  "total": 10
+}

@@ -1,0 +1,2094 @@
+{
+  "browser": "chrome",
+  "fixtureOnly": true,
+  "checks": [
+    {
+      "name": "Accessible names: initial desktop",
+      "passed": true,
+      "evidence": {
+        "controls": 241,
+        "missing": []
+      }
+    },
+    {
+      "name": "Accessible names: selected photo properties",
+      "passed": true,
+      "evidence": {
+        "controls": 253,
+        "missing": []
+      }
+    },
+    {
+      "name": "Canvas fit and stable 320x740",
+      "passed": true,
+      "evidence": {
+        "width": 320,
+        "height": 740,
+        "viewport": {
+          "x": 0,
+          "y": 194,
+          "w": 320,
+          "h": 408.25,
+          "right": 320,
+          "bottom": 602.25
+        },
+        "frame": {
+          "x": 16,
+          "y": 204,
+          "w": 288,
+          "h": 384.2459716796875,
+          "right": 304,
+          "bottom": 588.2459716796875
+        },
+        "documentWidth": 320,
+        "bodyHeight": 740,
+        "actions": [
+          {
+            "name": "Nội dung",
+            "x": 10,
+            "y": 69,
+            "w": 56.796875,
+            "h": 50,
+            "right": 66.796875,
+            "bottom": 119
+          },
+          {
+            "name": "Thuộc tính",
+            "x": 70.796875,
+            "y": 64,
+            "w": 56.796875,
+            "h": 60,
+            "right": 127.59375,
+            "bottom": 124
+          },
+          {
+            "name": "Xem trước",
+            "x": 131.59375,
+            "y": 64,
+            "w": 56.796875,
+            "h": 60,
+            "right": 188.390625,
+            "bottom": 124
+          },
+          {
+            "name": "Lưu nháp",
+            "x": 192.390625,
+            "y": 69,
+            "w": 56.796875,
+            "h": 50,
+            "right": 249.1875,
+            "bottom": 119
+          },
+          {
+            "name": "Xuất bản",
+            "x": 253.1875,
+            "y": 69,
+            "w": 56.796875,
+            "h": 50,
+            "right": 309.984375,
+            "bottom": 119
+          }
+        ],
+        "sameCanvas": true,
+        "sameDocument": true
+      }
+    },
+    {
+      "name": "Toolbar actions fit 320",
+      "passed": true,
+      "evidence": [
+        {
+          "name": "Nội dung",
+          "x": 10,
+          "y": 69,
+          "w": 56.796875,
+          "h": 50,
+          "right": 66.796875,
+          "bottom": 119
+        },
+        {
+          "name": "Thuộc tính",
+          "x": 70.796875,
+          "y": 64,
+          "w": 56.796875,
+          "h": 60,
+          "right": 127.59375,
+          "bottom": 124
+        },
+        {
+          "name": "Xem trước",
+          "x": 131.59375,
+          "y": 64,
+          "w": 56.796875,
+          "h": 60,
+          "right": 188.390625,
+          "bottom": 124
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 192.390625,
+          "y": 69,
+          "w": 56.796875,
+          "h": 50,
+          "right": 249.1875,
+          "bottom": 119
+        },
+        {
+          "name": "Xuất bản",
+          "x": 253.1875,
+          "y": 69,
+          "w": 56.796875,
+          "h": 50,
+          "right": 309.984375,
+          "bottom": 119
+        }
+      ]
+    },
+    {
+      "name": "Canvas fit and stable 375x812",
+      "passed": true,
+      "evidence": {
+        "width": 375,
+        "height": 812,
+        "viewport": {
+          "x": 0,
+          "y": 184,
+          "w": 375,
+          "h": 490.25,
+          "right": 375,
+          "bottom": 674.25
+        },
+        "frame": {
+          "x": 16,
+          "y": 194,
+          "w": 343,
+          "h": 466.244140625,
+          "right": 359,
+          "bottom": 660.244140625
+        },
+        "documentWidth": 375,
+        "bodyHeight": 812,
+        "actions": [
+          {
+            "name": "Nội dung",
+            "x": 10,
+            "y": 64,
+            "w": 67.796875,
+            "h": 50,
+            "right": 77.796875,
+            "bottom": 114
+          },
+          {
+            "name": "Thuộc tính",
+            "x": 81.796875,
+            "y": 64,
+            "w": 67.796875,
+            "h": 50,
+            "right": 149.59375,
+            "bottom": 114
+          },
+          {
+            "name": "Xem trước",
+            "x": 153.59375,
+            "y": 64,
+            "w": 67.796875,
+            "h": 50,
+            "right": 221.390625,
+            "bottom": 114
+          },
+          {
+            "name": "Lưu nháp",
+            "x": 225.390625,
+            "y": 64,
+            "w": 67.796875,
+            "h": 50,
+            "right": 293.1875,
+            "bottom": 114
+          },
+          {
+            "name": "Xuất bản",
+            "x": 297.1875,
+            "y": 64,
+            "w": 67.8125,
+            "h": 50,
+            "right": 365,
+            "bottom": 114
+          }
+        ],
+        "sameCanvas": true,
+        "sameDocument": true
+      }
+    },
+    {
+      "name": "Toolbar actions fit 375",
+      "passed": true,
+      "evidence": [
+        {
+          "name": "Nội dung",
+          "x": 10,
+          "y": 64,
+          "w": 67.796875,
+          "h": 50,
+          "right": 77.796875,
+          "bottom": 114
+        },
+        {
+          "name": "Thuộc tính",
+          "x": 81.796875,
+          "y": 64,
+          "w": 67.796875,
+          "h": 50,
+          "right": 149.59375,
+          "bottom": 114
+        },
+        {
+          "name": "Xem trước",
+          "x": 153.59375,
+          "y": 64,
+          "w": 67.796875,
+          "h": 50,
+          "right": 221.390625,
+          "bottom": 114
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 225.390625,
+          "y": 64,
+          "w": 67.796875,
+          "h": 50,
+          "right": 293.1875,
+          "bottom": 114
+        },
+        {
+          "name": "Xuất bản",
+          "x": 297.1875,
+          "y": 64,
+          "w": 67.8125,
+          "h": 50,
+          "right": 365,
+          "bottom": 114
+        }
+      ]
+    },
+    {
+      "name": "Canvas fit and stable 390x844",
+      "passed": true,
+      "evidence": {
+        "width": 390,
+        "height": 844,
+        "viewport": {
+          "x": 0,
+          "y": 184,
+          "w": 390,
+          "h": 522.25,
+          "right": 390,
+          "bottom": 706.25
+        },
+        "frame": {
+          "x": 16,
+          "y": 194,
+          "w": 358,
+          "h": 498.24652099609375,
+          "right": 374,
+          "bottom": 692.2465209960938
+        },
+        "documentWidth": 390,
+        "bodyHeight": 844,
+        "actions": [
+          {
+            "name": "Nội dung",
+            "x": 10,
+            "y": 64,
+            "w": 70.796875,
+            "h": 50,
+            "right": 80.796875,
+            "bottom": 114
+          },
+          {
+            "name": "Thuộc tính",
+            "x": 84.796875,
+            "y": 64,
+            "w": 70.796875,
+            "h": 50,
+            "right": 155.59375,
+            "bottom": 114
+          },
+          {
+            "name": "Xem trước",
+            "x": 159.59375,
+            "y": 64,
+            "w": 70.796875,
+            "h": 50,
+            "right": 230.390625,
+            "bottom": 114
+          },
+          {
+            "name": "Lưu nháp",
+            "x": 234.390625,
+            "y": 64,
+            "w": 70.796875,
+            "h": 50,
+            "right": 305.1875,
+            "bottom": 114
+          },
+          {
+            "name": "Xuất bản",
+            "x": 309.1875,
+            "y": 64,
+            "w": 70.8125,
+            "h": 50,
+            "right": 380,
+            "bottom": 114
+          }
+        ],
+        "sameCanvas": true,
+        "sameDocument": true
+      }
+    },
+    {
+      "name": "Toolbar actions fit 390",
+      "passed": true,
+      "evidence": [
+        {
+          "name": "Nội dung",
+          "x": 10,
+          "y": 64,
+          "w": 70.796875,
+          "h": 50,
+          "right": 80.796875,
+          "bottom": 114
+        },
+        {
+          "name": "Thuộc tính",
+          "x": 84.796875,
+          "y": 64,
+          "w": 70.796875,
+          "h": 50,
+          "right": 155.59375,
+          "bottom": 114
+        },
+        {
+          "name": "Xem trước",
+          "x": 159.59375,
+          "y": 64,
+          "w": 70.796875,
+          "h": 50,
+          "right": 230.390625,
+          "bottom": 114
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 234.390625,
+          "y": 64,
+          "w": 70.796875,
+          "h": 50,
+          "right": 305.1875,
+          "bottom": 114
+        },
+        {
+          "name": "Xuất bản",
+          "x": 309.1875,
+          "y": 64,
+          "w": 70.8125,
+          "h": 50,
+          "right": 380,
+          "bottom": 114
+        }
+      ]
+    },
+    {
+      "name": "Canvas fit and stable 430x932",
+      "passed": true,
+      "evidence": {
+        "width": 430,
+        "height": 932,
+        "viewport": {
+          "x": 0,
+          "y": 184,
+          "w": 430,
+          "h": 610.25,
+          "right": 430,
+          "bottom": 794.25
+        },
+        "frame": {
+          "x": 16,
+          "y": 194,
+          "w": 398,
+          "h": 586.2415771484375,
+          "right": 414,
+          "bottom": 780.2415771484375
+        },
+        "documentWidth": 430,
+        "bodyHeight": 932,
+        "actions": [
+          {
+            "name": "Nội dung",
+            "x": 10,
+            "y": 64,
+            "w": 78.796875,
+            "h": 50,
+            "right": 88.796875,
+            "bottom": 114
+          },
+          {
+            "name": "Thuộc tính",
+            "x": 92.796875,
+            "y": 64,
+            "w": 78.796875,
+            "h": 50,
+            "right": 171.59375,
+            "bottom": 114
+          },
+          {
+            "name": "Xem trước",
+            "x": 175.59375,
+            "y": 64,
+            "w": 78.796875,
+            "h": 50,
+            "right": 254.390625,
+            "bottom": 114
+          },
+          {
+            "name": "Lưu nháp",
+            "x": 258.390625,
+            "y": 64,
+            "w": 78.796875,
+            "h": 50,
+            "right": 337.1875,
+            "bottom": 114
+          },
+          {
+            "name": "Xuất bản",
+            "x": 341.1875,
+            "y": 64,
+            "w": 78.8125,
+            "h": 50,
+            "right": 420,
+            "bottom": 114
+          }
+        ],
+        "sameCanvas": true,
+        "sameDocument": true
+      }
+    },
+    {
+      "name": "Toolbar actions fit 430",
+      "passed": true,
+      "evidence": [
+        {
+          "name": "Nội dung",
+          "x": 10,
+          "y": 64,
+          "w": 78.796875,
+          "h": 50,
+          "right": 88.796875,
+          "bottom": 114
+        },
+        {
+          "name": "Thuộc tính",
+          "x": 92.796875,
+          "y": 64,
+          "w": 78.796875,
+          "h": 50,
+          "right": 171.59375,
+          "bottom": 114
+        },
+        {
+          "name": "Xem trước",
+          "x": 175.59375,
+          "y": 64,
+          "w": 78.796875,
+          "h": 50,
+          "right": 254.390625,
+          "bottom": 114
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 258.390625,
+          "y": 64,
+          "w": 78.796875,
+          "h": 50,
+          "right": 337.1875,
+          "bottom": 114
+        },
+        {
+          "name": "Xuất bản",
+          "x": 341.1875,
+          "y": 64,
+          "w": 78.8125,
+          "h": 50,
+          "right": 420,
+          "bottom": 114
+        }
+      ]
+    },
+    {
+      "name": "Canvas fit and stable 768x1024",
+      "passed": true,
+      "evidence": {
+        "width": 768,
+        "height": 1024,
+        "viewport": {
+          "x": 0,
+          "y": 187.5,
+          "w": 768,
+          "h": 698.75,
+          "right": 768,
+          "bottom": 886.25
+        },
+        "frame": {
+          "x": 154,
+          "y": 199.5,
+          "w": 460,
+          "h": 670.7374877929688,
+          "right": 614,
+          "bottom": 870.2374877929688
+        },
+        "documentWidth": 768,
+        "bodyHeight": 1024,
+        "actions": [
+          {
+            "name": "Nội dung",
+            "x": 14,
+            "y": 64,
+            "w": 143.1875,
+            "h": 50,
+            "right": 157.1875,
+            "bottom": 114
+          },
+          {
+            "name": "Thuộc tính",
+            "x": 163.1875,
+            "y": 64,
+            "w": 143.203125,
+            "h": 50,
+            "right": 306.390625,
+            "bottom": 114
+          },
+          {
+            "name": "Xem trước",
+            "x": 312.390625,
+            "y": 64,
+            "w": 143.203125,
+            "h": 50,
+            "right": 455.59375,
+            "bottom": 114
+          },
+          {
+            "name": "Lưu nháp",
+            "x": 461.59375,
+            "y": 64,
+            "w": 143.203125,
+            "h": 50,
+            "right": 604.796875,
+            "bottom": 114
+          },
+          {
+            "name": "Xuất bản",
+            "x": 610.796875,
+            "y": 64,
+            "w": 143.1875,
+            "h": 50,
+            "right": 753.984375,
+            "bottom": 114
+          }
+        ],
+        "sameCanvas": true,
+        "sameDocument": true
+      }
+    },
+    {
+      "name": "Toolbar actions fit 768",
+      "passed": true,
+      "evidence": [
+        {
+          "name": "Nội dung",
+          "x": 14,
+          "y": 64,
+          "w": 143.1875,
+          "h": 50,
+          "right": 157.1875,
+          "bottom": 114
+        },
+        {
+          "name": "Thuộc tính",
+          "x": 163.1875,
+          "y": 64,
+          "w": 143.203125,
+          "h": 50,
+          "right": 306.390625,
+          "bottom": 114
+        },
+        {
+          "name": "Xem trước",
+          "x": 312.390625,
+          "y": 64,
+          "w": 143.203125,
+          "h": 50,
+          "right": 455.59375,
+          "bottom": 114
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 461.59375,
+          "y": 64,
+          "w": 143.203125,
+          "h": 50,
+          "right": 604.796875,
+          "bottom": 114
+        },
+        {
+          "name": "Xuất bản",
+          "x": 610.796875,
+          "y": 64,
+          "w": 143.1875,
+          "h": 50,
+          "right": 753.984375,
+          "bottom": 114
+        }
+      ]
+    },
+    {
+      "name": "Canvas fit and stable 1024x768",
+      "passed": true,
+      "evidence": {
+        "width": 1024,
+        "height": 768,
+        "viewport": {
+          "x": 0,
+          "y": 187.5,
+          "w": 1024,
+          "h": 432.75,
+          "right": 1024,
+          "bottom": 620.25
+        },
+        "frame": {
+          "x": 282,
+          "y": 199.5,
+          "w": 460,
+          "h": 404.74249267578125,
+          "right": 742,
+          "bottom": 604.2424926757812
+        },
+        "documentWidth": 1024,
+        "bodyHeight": 768,
+        "actions": [
+          {
+            "name": "Nội dung",
+            "x": 14,
+            "y": 64,
+            "w": 194.390625,
+            "h": 50,
+            "right": 208.390625,
+            "bottom": 114
+          },
+          {
+            "name": "Thuộc tính",
+            "x": 214.390625,
+            "y": 64,
+            "w": 194.40625,
+            "h": 50,
+            "right": 408.796875,
+            "bottom": 114
+          },
+          {
+            "name": "Xem trước",
+            "x": 414.796875,
+            "y": 64,
+            "w": 194.390625,
+            "h": 50,
+            "right": 609.1875,
+            "bottom": 114
+          },
+          {
+            "name": "Lưu nháp",
+            "x": 615.1875,
+            "y": 64,
+            "w": 194.40625,
+            "h": 50,
+            "right": 809.59375,
+            "bottom": 114
+          },
+          {
+            "name": "Xuất bản",
+            "x": 815.59375,
+            "y": 64,
+            "w": 194.390625,
+            "h": 50,
+            "right": 1009.984375,
+            "bottom": 114
+          }
+        ],
+        "sameCanvas": true,
+        "sameDocument": true
+      }
+    },
+    {
+      "name": "Toolbar actions fit 1024",
+      "passed": true,
+      "evidence": [
+        {
+          "name": "Nội dung",
+          "x": 14,
+          "y": 64,
+          "w": 194.390625,
+          "h": 50,
+          "right": 208.390625,
+          "bottom": 114
+        },
+        {
+          "name": "Thuộc tính",
+          "x": 214.390625,
+          "y": 64,
+          "w": 194.40625,
+          "h": 50,
+          "right": 408.796875,
+          "bottom": 114
+        },
+        {
+          "name": "Xem trước",
+          "x": 414.796875,
+          "y": 64,
+          "w": 194.390625,
+          "h": 50,
+          "right": 609.1875,
+          "bottom": 114
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 615.1875,
+          "y": 64,
+          "w": 194.40625,
+          "h": 50,
+          "right": 809.59375,
+          "bottom": 114
+        },
+        {
+          "name": "Xuất bản",
+          "x": 815.59375,
+          "y": 64,
+          "w": 194.390625,
+          "h": 50,
+          "right": 1009.984375,
+          "bottom": 114
+        }
+      ]
+    },
+    {
+      "name": "Canvas fit and stable 1280x800",
+      "passed": true,
+      "evidence": {
+        "width": 1280,
+        "height": 800,
+        "viewport": {
+          "x": 344,
+          "y": 132.5,
+          "w": 636,
+          "h": 517.75,
+          "right": 980,
+          "bottom": 650.25
+        },
+        "frame": {
+          "x": 432,
+          "y": 144.5,
+          "w": 460,
+          "h": 489.74188232421875,
+          "right": 892,
+          "bottom": 634.2418823242188
+        },
+        "documentWidth": 1280,
+        "bodyHeight": 800,
+        "actions": [
+          {
+            "name": "Xem trước",
+            "x": 922.90625,
+            "y": 10.5,
+            "w": 112.4375,
+            "h": 44,
+            "right": 1035.34375,
+            "bottom": 54.5
+          },
+          {
+            "name": "Lưu nháp",
+            "x": 1042.34375,
+            "y": 10.5,
+            "w": 106.46875,
+            "h": 44,
+            "right": 1148.8125,
+            "bottom": 54.5
+          },
+          {
+            "name": "Xuất bản",
+            "x": 1155.8125,
+            "y": 10.5,
+            "w": 104.1875,
+            "h": 44,
+            "right": 1260,
+            "bottom": 54.5
+          }
+        ],
+        "sameCanvas": true,
+        "sameDocument": true
+      }
+    },
+    {
+      "name": "Toolbar actions fit 1280",
+      "passed": true,
+      "evidence": [
+        {
+          "name": "Xem trước",
+          "x": 922.90625,
+          "y": 10.5,
+          "w": 112.4375,
+          "h": 44,
+          "right": 1035.34375,
+          "bottom": 54.5
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 1042.34375,
+          "y": 10.5,
+          "w": 106.46875,
+          "h": 44,
+          "right": 1148.8125,
+          "bottom": 54.5
+        },
+        {
+          "name": "Xuất bản",
+          "x": 1155.8125,
+          "y": 10.5,
+          "w": 104.1875,
+          "h": 44,
+          "right": 1260,
+          "bottom": 54.5
+        }
+      ]
+    },
+    {
+      "name": "Canvas fit and stable 1440x900",
+      "passed": true,
+      "evidence": {
+        "width": 1440,
+        "height": 900,
+        "viewport": {
+          "x": 396,
+          "y": 132.5,
+          "w": 699,
+          "h": 617.75,
+          "right": 1095,
+          "bottom": 750.25
+        },
+        "frame": {
+          "x": 515.5,
+          "y": 144.5,
+          "w": 460,
+          "h": 589.748779296875,
+          "right": 975.5,
+          "bottom": 734.248779296875
+        },
+        "documentWidth": 1440,
+        "bodyHeight": 900,
+        "actions": [
+          {
+            "name": "Xem trước",
+            "x": 1082.90625,
+            "y": 10.5,
+            "w": 112.4375,
+            "h": 44,
+            "right": 1195.34375,
+            "bottom": 54.5
+          },
+          {
+            "name": "Lưu nháp",
+            "x": 1202.34375,
+            "y": 10.5,
+            "w": 106.46875,
+            "h": 44,
+            "right": 1308.8125,
+            "bottom": 54.5
+          },
+          {
+            "name": "Xuất bản",
+            "x": 1315.8125,
+            "y": 10.5,
+            "w": 104.1875,
+            "h": 44,
+            "right": 1420,
+            "bottom": 54.5
+          }
+        ],
+        "sameCanvas": true,
+        "sameDocument": true
+      }
+    },
+    {
+      "name": "Toolbar actions fit 1440",
+      "passed": true,
+      "evidence": [
+        {
+          "name": "Xem trước",
+          "x": 1082.90625,
+          "y": 10.5,
+          "w": 112.4375,
+          "h": 44,
+          "right": 1195.34375,
+          "bottom": 54.5
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 1202.34375,
+          "y": 10.5,
+          "w": 106.46875,
+          "h": 44,
+          "right": 1308.8125,
+          "bottom": 54.5
+        },
+        {
+          "name": "Xuất bản",
+          "x": 1315.8125,
+          "y": 10.5,
+          "w": 104.1875,
+          "h": 44,
+          "right": 1420,
+          "bottom": 54.5
+        }
+      ]
+    },
+    {
+      "name": "Canvas fit and stable 1920x1080",
+      "passed": true,
+      "evidence": {
+        "width": 1920,
+        "height": 1080,
+        "viewport": {
+          "x": 396,
+          "y": 132.5,
+          "w": 1179,
+          "h": 807.75,
+          "right": 1575,
+          "bottom": 940.25
+        },
+        "frame": {
+          "x": 755.5,
+          "y": 144.5,
+          "w": 460,
+          "h": 779.7431640625,
+          "right": 1215.5,
+          "bottom": 924.2431640625
+        },
+        "documentWidth": 1920,
+        "bodyHeight": 1080,
+        "actions": [
+          {
+            "name": "Xem trước",
+            "x": 1562.90625,
+            "y": 10.5,
+            "w": 112.4375,
+            "h": 44,
+            "right": 1675.34375,
+            "bottom": 54.5
+          },
+          {
+            "name": "Lưu nháp",
+            "x": 1682.34375,
+            "y": 10.5,
+            "w": 106.46875,
+            "h": 44,
+            "right": 1788.8125,
+            "bottom": 54.5
+          },
+          {
+            "name": "Xuất bản",
+            "x": 1795.8125,
+            "y": 10.5,
+            "w": 104.1875,
+            "h": 44,
+            "right": 1900,
+            "bottom": 54.5
+          }
+        ],
+        "sameCanvas": true,
+        "sameDocument": true
+      }
+    },
+    {
+      "name": "Toolbar actions fit 1920",
+      "passed": true,
+      "evidence": [
+        {
+          "name": "Xem trước",
+          "x": 1562.90625,
+          "y": 10.5,
+          "w": 112.4375,
+          "h": 44,
+          "right": 1675.34375,
+          "bottom": 54.5
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 1682.34375,
+          "y": 10.5,
+          "w": 106.46875,
+          "h": 44,
+          "right": 1788.8125,
+          "bottom": 54.5
+        },
+        {
+          "name": "Xuất bản",
+          "x": 1795.8125,
+          "y": 10.5,
+          "w": 104.1875,
+          "h": 44,
+          "right": 1900,
+          "bottom": 54.5
+        }
+      ]
+    },
+    {
+      "name": "Canvas fit and stable 844x390",
+      "passed": true,
+      "evidence": {
+        "width": 844,
+        "height": 390,
+        "viewport": {
+          "x": 0,
+          "y": 131,
+          "w": 844,
+          "h": 189,
+          "right": 844,
+          "bottom": 320
+        },
+        "frame": {
+          "x": 188,
+          "y": 137,
+          "w": 460,
+          "h": 779.7431640625,
+          "right": 648,
+          "bottom": 916.7431640625
+        },
+        "documentWidth": 844,
+        "bodyHeight": 390,
+        "actions": [
+          {
+            "name": "Nội dung",
+            "x": 14,
+            "y": 57,
+            "w": 158.390625,
+            "h": 44,
+            "right": 172.390625,
+            "bottom": 101
+          },
+          {
+            "name": "Thuộc tính",
+            "x": 178.390625,
+            "y": 57,
+            "w": 158.40625,
+            "h": 44,
+            "right": 336.796875,
+            "bottom": 101
+          },
+          {
+            "name": "Xem trước",
+            "x": 342.796875,
+            "y": 57,
+            "w": 158.390625,
+            "h": 44,
+            "right": 501.1875,
+            "bottom": 101
+          },
+          {
+            "name": "Lưu nháp",
+            "x": 507.1875,
+            "y": 57,
+            "w": 158.40625,
+            "h": 44,
+            "right": 665.59375,
+            "bottom": 101
+          },
+          {
+            "name": "Xuất bản",
+            "x": 671.59375,
+            "y": 57,
+            "w": 158.390625,
+            "h": 44,
+            "right": 829.984375,
+            "bottom": 101
+          }
+        ],
+        "sameCanvas": true,
+        "sameDocument": true
+      }
+    },
+    {
+      "name": "Toolbar actions fit 844",
+      "passed": true,
+      "evidence": [
+        {
+          "name": "Nội dung",
+          "x": 14,
+          "y": 57,
+          "w": 158.390625,
+          "h": 44,
+          "right": 172.390625,
+          "bottom": 101
+        },
+        {
+          "name": "Thuộc tính",
+          "x": 178.390625,
+          "y": 57,
+          "w": 158.40625,
+          "h": 44,
+          "right": 336.796875,
+          "bottom": 101
+        },
+        {
+          "name": "Xem trước",
+          "x": 342.796875,
+          "y": 57,
+          "w": 158.390625,
+          "h": 44,
+          "right": 501.1875,
+          "bottom": 101
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 507.1875,
+          "y": 57,
+          "w": 158.40625,
+          "h": 44,
+          "right": 665.59375,
+          "bottom": 101
+        },
+        {
+          "name": "Xuất bản",
+          "x": 671.59375,
+          "y": 57,
+          "w": 158.390625,
+          "h": 44,
+          "right": 829.984375,
+          "bottom": 101
+        }
+      ]
+    },
+    {
+      "name": "Touch opens one named content dialog",
+      "passed": true
+    },
+    {
+      "name": "Content Escape closes and restores focus",
+      "passed": true,
+      "evidence": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"editor-library-panel\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" st"
+    },
+    {
+      "name": "Accessible names: mobile inspector",
+      "passed": true,
+      "evidence": {
+        "controls": 24,
+        "missing": []
+      }
+    },
+    {
+      "name": "Edit survives panel close/reopen",
+      "passed": true
+    },
+    {
+      "name": "Preview is named and fits phone",
+      "passed": true,
+      "evidence": {
+        "name": "Xem trước thiệp",
+        "width": 346,
+        "left": 22,
+        "right": 368,
+        "dialogWidth": 378,
+        "focusInside": true,
+        "canvasStable": true
+      }
+    },
+    {
+      "name": "Preview renders original invitation after loading",
+      "passed": true
+    },
+    {
+      "name": "Preview Escape removes preview and returns focus",
+      "passed": true,
+      "evidence": "<button type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide luc"
+    },
+    {
+      "name": "503 never acknowledges cloud and preserves draft",
+      "passed": true,
+      "evidence": {
+        "revision": 3,
+        "ack": 0,
+        "status": "Chưa thể đồng bộ lên máy chủ. Vui lòng thử lưu lại.",
+        "calls": [
+          {
+            "method": "POST",
+            "path": "/api/v1/invitations"
+          },
+          {
+            "method": "POST",
+            "path": "/api/v1/invitations"
+          },
+          {
+            "method": "POST",
+            "path": "/api/v1/invitations"
+          },
+          {
+            "method": "PUT",
+            "path": "/api/v1/invitations/22222222-2222-4222-8222-222222222222"
+          },
+          {
+            "method": "PUT",
+            "path": "/api/v1/invitations/22222222-2222-4222-8222-222222222222"
+          },
+          {
+            "method": "PUT",
+            "path": "/api/v1/invitations/22222222-2222-4222-8222-222222222222"
+          },
+          {
+            "method": "PUT",
+            "path": "/api/v1/invitations/22222222-2222-4222-8222-222222222222"
+          },
+          {
+            "method": "PUT",
+            "path": "/api/v1/invitations/22222222-2222-4222-8222-222222222222"
+          },
+          {
+            "method": "PUT",
+            "path": "/api/v1/invitations/22222222-2222-4222-8222-222222222222"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Publish failure keeps draft and no success dialog",
+      "passed": true
+    },
+    {
+      "name": "Success acknowledges only current revision",
+      "passed": true,
+      "evidence": {
+        "revision": 3,
+        "ack": 3,
+        "status": "Đã đồng bộ máy chủ (Rev #3)"
+      }
+    },
+    {
+      "name": "401 retains previous acknowledgement",
+      "passed": true
+    },
+    {
+      "name": "Offline saves locally without API",
+      "passed": true
+    },
+    {
+      "name": "Accessible names: tool ChínhThông tin",
+      "passed": true,
+      "evidence": {
+        "controls": 253,
+        "missing": []
+      }
+    },
+    {
+      "name": "Accessible names: tool Ảnh",
+      "passed": true,
+      "evidence": {
+        "controls": 150,
+        "missing": []
+      }
+    },
+    {
+      "name": "Accessible names: tool Đồng bộLịch & sự kiện",
+      "passed": true,
+      "evidence": {
+        "controls": 101,
+        "missing": []
+      }
+    },
+    {
+      "name": "Accessible names: tool Âm nhạc",
+      "passed": true,
+      "evidence": {
+        "controls": 141,
+        "missing": []
+      }
+    },
+    {
+      "name": "Accessible names: tool Tiện ích",
+      "passed": true,
+      "evidence": {
+        "controls": 89,
+        "missing": []
+      }
+    },
+    {
+      "name": "Accessible names: tool Chế độ nâng cao",
+      "passed": true,
+      "evidence": {
+        "controls": 92,
+        "missing": []
+      }
+    },
+    {
+      "name": "Accessible names: page settings",
+      "passed": true,
+      "evidence": {
+        "controls": 82,
+        "missing": []
+      }
+    },
+    {
+      "name": "Visibility menu cannot fake a published state on failure",
+      "passed": true
+    },
+    {
+      "name": "Accessible names: publication dialog",
+      "passed": true,
+      "evidence": {
+        "controls": 3,
+        "missing": []
+      }
+    },
+    {
+      "name": "Publish confirmation follows full server acknowledgement",
+      "passed": true
+    },
+    {
+      "name": "Denied clipboard keeps actionable feedback above publication dialog",
+      "passed": true
+    },
+    {
+      "name": "Clipboard success is acknowledged after promise resolves",
+      "passed": true
+    },
+    {
+      "name": "Draft after publish keeps frozen public snapshot",
+      "passed": true
+    },
+    {
+      "name": "Native options and theme state",
+      "passed": true
+    },
+    {
+      "name": "Reduced motion media respected",
+      "passed": true
+    },
+    {
+      "name": "Canvas still same after all interactions",
+      "passed": true
+    },
+    {
+      "name": "Reload retains private edits and frozen published copy",
+      "passed": true
+    },
+    {
+      "name": "Quota failure keeps RAM edit and exposes error",
+      "passed": true
+    },
+    {
+      "name": "No uncaught runtime exceptions",
+      "passed": true,
+      "evidence": []
+    }
+  ],
+  "count": 53,
+  "allPassed": true,
+  "layouts": [
+    {
+      "width": 320,
+      "height": 740,
+      "viewport": {
+        "x": 0,
+        "y": 194,
+        "w": 320,
+        "h": 408.25,
+        "right": 320,
+        "bottom": 602.25
+      },
+      "frame": {
+        "x": 16,
+        "y": 204,
+        "w": 288,
+        "h": 384.2459716796875,
+        "right": 304,
+        "bottom": 588.2459716796875
+      },
+      "documentWidth": 320,
+      "bodyHeight": 740,
+      "actions": [
+        {
+          "name": "Nội dung",
+          "x": 10,
+          "y": 69,
+          "w": 56.796875,
+          "h": 50,
+          "right": 66.796875,
+          "bottom": 119
+        },
+        {
+          "name": "Thuộc tính",
+          "x": 70.796875,
+          "y": 64,
+          "w": 56.796875,
+          "h": 60,
+          "right": 127.59375,
+          "bottom": 124
+        },
+        {
+          "name": "Xem trước",
+          "x": 131.59375,
+          "y": 64,
+          "w": 56.796875,
+          "h": 60,
+          "right": 188.390625,
+          "bottom": 124
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 192.390625,
+          "y": 69,
+          "w": 56.796875,
+          "h": 50,
+          "right": 249.1875,
+          "bottom": 119
+        },
+        {
+          "name": "Xuất bản",
+          "x": 253.1875,
+          "y": 69,
+          "w": 56.796875,
+          "h": 50,
+          "right": 309.984375,
+          "bottom": 119
+        }
+      ],
+      "sameCanvas": true,
+      "sameDocument": true
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "viewport": {
+        "x": 0,
+        "y": 184,
+        "w": 375,
+        "h": 490.25,
+        "right": 375,
+        "bottom": 674.25
+      },
+      "frame": {
+        "x": 16,
+        "y": 194,
+        "w": 343,
+        "h": 466.244140625,
+        "right": 359,
+        "bottom": 660.244140625
+      },
+      "documentWidth": 375,
+      "bodyHeight": 812,
+      "actions": [
+        {
+          "name": "Nội dung",
+          "x": 10,
+          "y": 64,
+          "w": 67.796875,
+          "h": 50,
+          "right": 77.796875,
+          "bottom": 114
+        },
+        {
+          "name": "Thuộc tính",
+          "x": 81.796875,
+          "y": 64,
+          "w": 67.796875,
+          "h": 50,
+          "right": 149.59375,
+          "bottom": 114
+        },
+        {
+          "name": "Xem trước",
+          "x": 153.59375,
+          "y": 64,
+          "w": 67.796875,
+          "h": 50,
+          "right": 221.390625,
+          "bottom": 114
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 225.390625,
+          "y": 64,
+          "w": 67.796875,
+          "h": 50,
+          "right": 293.1875,
+          "bottom": 114
+        },
+        {
+          "name": "Xuất bản",
+          "x": 297.1875,
+          "y": 64,
+          "w": 67.8125,
+          "h": 50,
+          "right": 365,
+          "bottom": 114
+        }
+      ],
+      "sameCanvas": true,
+      "sameDocument": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "viewport": {
+        "x": 0,
+        "y": 184,
+        "w": 390,
+        "h": 522.25,
+        "right": 390,
+        "bottom": 706.25
+      },
+      "frame": {
+        "x": 16,
+        "y": 194,
+        "w": 358,
+        "h": 498.24652099609375,
+        "right": 374,
+        "bottom": 692.2465209960938
+      },
+      "documentWidth": 390,
+      "bodyHeight": 844,
+      "actions": [
+        {
+          "name": "Nội dung",
+          "x": 10,
+          "y": 64,
+          "w": 70.796875,
+          "h": 50,
+          "right": 80.796875,
+          "bottom": 114
+        },
+        {
+          "name": "Thuộc tính",
+          "x": 84.796875,
+          "y": 64,
+          "w": 70.796875,
+          "h": 50,
+          "right": 155.59375,
+          "bottom": 114
+        },
+        {
+          "name": "Xem trước",
+          "x": 159.59375,
+          "y": 64,
+          "w": 70.796875,
+          "h": 50,
+          "right": 230.390625,
+          "bottom": 114
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 234.390625,
+          "y": 64,
+          "w": 70.796875,
+          "h": 50,
+          "right": 305.1875,
+          "bottom": 114
+        },
+        {
+          "name": "Xuất bản",
+          "x": 309.1875,
+          "y": 64,
+          "w": 70.8125,
+          "h": 50,
+          "right": 380,
+          "bottom": 114
+        }
+      ],
+      "sameCanvas": true,
+      "sameDocument": true
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "viewport": {
+        "x": 0,
+        "y": 184,
+        "w": 430,
+        "h": 610.25,
+        "right": 430,
+        "bottom": 794.25
+      },
+      "frame": {
+        "x": 16,
+        "y": 194,
+        "w": 398,
+        "h": 586.2415771484375,
+        "right": 414,
+        "bottom": 780.2415771484375
+      },
+      "documentWidth": 430,
+      "bodyHeight": 932,
+      "actions": [
+        {
+          "name": "Nội dung",
+          "x": 10,
+          "y": 64,
+          "w": 78.796875,
+          "h": 50,
+          "right": 88.796875,
+          "bottom": 114
+        },
+        {
+          "name": "Thuộc tính",
+          "x": 92.796875,
+          "y": 64,
+          "w": 78.796875,
+          "h": 50,
+          "right": 171.59375,
+          "bottom": 114
+        },
+        {
+          "name": "Xem trước",
+          "x": 175.59375,
+          "y": 64,
+          "w": 78.796875,
+          "h": 50,
+          "right": 254.390625,
+          "bottom": 114
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 258.390625,
+          "y": 64,
+          "w": 78.796875,
+          "h": 50,
+          "right": 337.1875,
+          "bottom": 114
+        },
+        {
+          "name": "Xuất bản",
+          "x": 341.1875,
+          "y": 64,
+          "w": 78.8125,
+          "h": 50,
+          "right": 420,
+          "bottom": 114
+        }
+      ],
+      "sameCanvas": true,
+      "sameDocument": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "viewport": {
+        "x": 0,
+        "y": 187.5,
+        "w": 768,
+        "h": 698.75,
+        "right": 768,
+        "bottom": 886.25
+      },
+      "frame": {
+        "x": 154,
+        "y": 199.5,
+        "w": 460,
+        "h": 670.7374877929688,
+        "right": 614,
+        "bottom": 870.2374877929688
+      },
+      "documentWidth": 768,
+      "bodyHeight": 1024,
+      "actions": [
+        {
+          "name": "Nội dung",
+          "x": 14,
+          "y": 64,
+          "w": 143.1875,
+          "h": 50,
+          "right": 157.1875,
+          "bottom": 114
+        },
+        {
+          "name": "Thuộc tính",
+          "x": 163.1875,
+          "y": 64,
+          "w": 143.203125,
+          "h": 50,
+          "right": 306.390625,
+          "bottom": 114
+        },
+        {
+          "name": "Xem trước",
+          "x": 312.390625,
+          "y": 64,
+          "w": 143.203125,
+          "h": 50,
+          "right": 455.59375,
+          "bottom": 114
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 461.59375,
+          "y": 64,
+          "w": 143.203125,
+          "h": 50,
+          "right": 604.796875,
+          "bottom": 114
+        },
+        {
+          "name": "Xuất bản",
+          "x": 610.796875,
+          "y": 64,
+          "w": 143.1875,
+          "h": 50,
+          "right": 753.984375,
+          "bottom": 114
+        }
+      ],
+      "sameCanvas": true,
+      "sameDocument": true
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "viewport": {
+        "x": 0,
+        "y": 187.5,
+        "w": 1024,
+        "h": 432.75,
+        "right": 1024,
+        "bottom": 620.25
+      },
+      "frame": {
+        "x": 282,
+        "y": 199.5,
+        "w": 460,
+        "h": 404.74249267578125,
+        "right": 742,
+        "bottom": 604.2424926757812
+      },
+      "documentWidth": 1024,
+      "bodyHeight": 768,
+      "actions": [
+        {
+          "name": "Nội dung",
+          "x": 14,
+          "y": 64,
+          "w": 194.390625,
+          "h": 50,
+          "right": 208.390625,
+          "bottom": 114
+        },
+        {
+          "name": "Thuộc tính",
+          "x": 214.390625,
+          "y": 64,
+          "w": 194.40625,
+          "h": 50,
+          "right": 408.796875,
+          "bottom": 114
+        },
+        {
+          "name": "Xem trước",
+          "x": 414.796875,
+          "y": 64,
+          "w": 194.390625,
+          "h": 50,
+          "right": 609.1875,
+          "bottom": 114
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 615.1875,
+          "y": 64,
+          "w": 194.40625,
+          "h": 50,
+          "right": 809.59375,
+          "bottom": 114
+        },
+        {
+          "name": "Xuất bản",
+          "x": 815.59375,
+          "y": 64,
+          "w": 194.390625,
+          "h": 50,
+          "right": 1009.984375,
+          "bottom": 114
+        }
+      ],
+      "sameCanvas": true,
+      "sameDocument": true
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "viewport": {
+        "x": 344,
+        "y": 132.5,
+        "w": 636,
+        "h": 517.75,
+        "right": 980,
+        "bottom": 650.25
+      },
+      "frame": {
+        "x": 432,
+        "y": 144.5,
+        "w": 460,
+        "h": 489.74188232421875,
+        "right": 892,
+        "bottom": 634.2418823242188
+      },
+      "documentWidth": 1280,
+      "bodyHeight": 800,
+      "actions": [
+        {
+          "name": "Xem trước",
+          "x": 922.90625,
+          "y": 10.5,
+          "w": 112.4375,
+          "h": 44,
+          "right": 1035.34375,
+          "bottom": 54.5
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 1042.34375,
+          "y": 10.5,
+          "w": 106.46875,
+          "h": 44,
+          "right": 1148.8125,
+          "bottom": 54.5
+        },
+        {
+          "name": "Xuất bản",
+          "x": 1155.8125,
+          "y": 10.5,
+          "w": 104.1875,
+          "h": 44,
+          "right": 1260,
+          "bottom": 54.5
+        }
+      ],
+      "sameCanvas": true,
+      "sameDocument": true
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "viewport": {
+        "x": 396,
+        "y": 132.5,
+        "w": 699,
+        "h": 617.75,
+        "right": 1095,
+        "bottom": 750.25
+      },
+      "frame": {
+        "x": 515.5,
+        "y": 144.5,
+        "w": 460,
+        "h": 589.748779296875,
+        "right": 975.5,
+        "bottom": 734.248779296875
+      },
+      "documentWidth": 1440,
+      "bodyHeight": 900,
+      "actions": [
+        {
+          "name": "Xem trước",
+          "x": 1082.90625,
+          "y": 10.5,
+          "w": 112.4375,
+          "h": 44,
+          "right": 1195.34375,
+          "bottom": 54.5
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 1202.34375,
+          "y": 10.5,
+          "w": 106.46875,
+          "h": 44,
+          "right": 1308.8125,
+          "bottom": 54.5
+        },
+        {
+          "name": "Xuất bản",
+          "x": 1315.8125,
+          "y": 10.5,
+          "w": 104.1875,
+          "h": 44,
+          "right": 1420,
+          "bottom": 54.5
+        }
+      ],
+      "sameCanvas": true,
+      "sameDocument": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "viewport": {
+        "x": 396,
+        "y": 132.5,
+        "w": 1179,
+        "h": 807.75,
+        "right": 1575,
+        "bottom": 940.25
+      },
+      "frame": {
+        "x": 755.5,
+        "y": 144.5,
+        "w": 460,
+        "h": 779.7431640625,
+        "right": 1215.5,
+        "bottom": 924.2431640625
+      },
+      "documentWidth": 1920,
+      "bodyHeight": 1080,
+      "actions": [
+        {
+          "name": "Xem trước",
+          "x": 1562.90625,
+          "y": 10.5,
+          "w": 112.4375,
+          "h": 44,
+          "right": 1675.34375,
+          "bottom": 54.5
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 1682.34375,
+          "y": 10.5,
+          "w": 106.46875,
+          "h": 44,
+          "right": 1788.8125,
+          "bottom": 54.5
+        },
+        {
+          "name": "Xuất bản",
+          "x": 1795.8125,
+          "y": 10.5,
+          "w": 104.1875,
+          "h": 44,
+          "right": 1900,
+          "bottom": 54.5
+        }
+      ],
+      "sameCanvas": true,
+      "sameDocument": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "viewport": {
+        "x": 0,
+        "y": 131,
+        "w": 844,
+        "h": 189,
+        "right": 844,
+        "bottom": 320
+      },
+      "frame": {
+        "x": 188,
+        "y": 137,
+        "w": 460,
+        "h": 779.7431640625,
+        "right": 648,
+        "bottom": 916.7431640625
+      },
+      "documentWidth": 844,
+      "bodyHeight": 390,
+      "actions": [
+        {
+          "name": "Nội dung",
+          "x": 14,
+          "y": 57,
+          "w": 158.390625,
+          "h": 44,
+          "right": 172.390625,
+          "bottom": 101
+        },
+        {
+          "name": "Thuộc tính",
+          "x": 178.390625,
+          "y": 57,
+          "w": 158.40625,
+          "h": 44,
+          "right": 336.796875,
+          "bottom": 101
+        },
+        {
+          "name": "Xem trước",
+          "x": 342.796875,
+          "y": 57,
+          "w": 158.390625,
+          "h": 44,
+          "right": 501.1875,
+          "bottom": 101
+        },
+        {
+          "name": "Lưu nháp",
+          "x": 507.1875,
+          "y": 57,
+          "w": 158.40625,
+          "h": 44,
+          "right": 665.59375,
+          "bottom": 101
+        },
+        {
+          "name": "Xuất bản",
+          "x": 671.59375,
+          "y": 57,
+          "w": 158.390625,
+          "h": 44,
+          "right": 829.984375,
+          "bottom": 101
+        }
+      ],
+      "sameCanvas": true,
+      "sameDocument": true
+    }
+  ],
+  "calls": [
+    {
+      "method": "POST",
+      "path": "/api/v1/invitations"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/invitations"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/invitations"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/invitations/22222222-2222-4222-8222-222222222222"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/invitations/22222222-2222-4222-8222-222222222222"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/invitations/22222222-2222-4222-8222-222222222222"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/invitations/22222222-2222-4222-8222-222222222222"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/invitations/22222222-2222-4222-8222-222222222222"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/invitations/22222222-2222-4222-8222-222222222222"
+    }
+  ],
+  "exceptions": [],
+  "limits": "Viewport and touch emulation; no physical devices, real account/database writes, real publication or provider consent."
+}

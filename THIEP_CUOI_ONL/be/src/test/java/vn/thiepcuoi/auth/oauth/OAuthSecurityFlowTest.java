@@ -122,7 +122,7 @@ class OAuthSecurityFlowTest {
         var session = new MockHttpSession();
         session.setAttribute(HttpSessionSecurityContextRepository.SPRING_SECURITY_CONTEXT_KEY,
                 new SecurityContextImpl(new UsernamePasswordAuthenticationToken("oauth-user", null, List.of())));
-        assertEquals(403, mvc.perform(get("/api/private-oauth-test").session(session)).andReturn().getResponse().getStatus());
+        assertEquals(401, mvc.perform(get("/api/private-oauth-test").session(session)).andReturn().getResponse().getStatus());
         var jwt = context.getBean(JwtService.class); when(jwt.validateToken("valid-test-jwt")).thenReturn(true);
         when(jwt.extractUserId("valid-test-jwt")).thenReturn(UUID.randomUUID());
         assertEquals(200, mvc.perform(get("/api/private-oauth-test").header("Authorization", "Bearer valid-test-jwt"))

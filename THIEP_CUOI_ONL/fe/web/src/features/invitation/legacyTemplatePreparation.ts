@@ -243,8 +243,10 @@ export function prepareCineLovePreviewHtml(html: string, templateSlug: string, s
       }).filter(Boolean);
       function updateCountdowns() {
         countdownRecords.forEach(function(record) {
-          var diff = Math.max(0, Math.floor((record.targetTime - Date.now()) / 1000));
-          var vals = [Math.floor(diff / 86400), Math.floor((diff % 86400) / 3600), Math.floor((diff % 3600) / 60), diff % 60];
+          var override = record.box.getAttribute('data-lovea-countdown-target');
+          var target = override === null ? record.targetTime : Date.parse(override);
+          var diff = Math.max(0, Math.floor((target - Date.now()) / 1000));
+          var vals = isFinite(target) ? [Math.floor(diff / 86400), Math.floor((diff % 86400) / 3600), Math.floor((diff % 3600) / 60), diff % 60] : ['--','--','--','--'];
           var cols = record.box.children;
           for (var i = 0; i < Math.min(4, cols.length); i++) {
             if (cols[i] && cols[i].children && cols[i].children[0]) {
@@ -254,6 +256,7 @@ export function prepareCineLovePreviewHtml(html: string, templateSlug: string, s
         });
       }
       updateCountdowns();
+      document.addEventListener('cl:countdown-data',updateCountdowns);
       if (countdownRecords.length) setInterval(updateCountdowns, 1000);
     }
 
@@ -394,10 +397,10 @@ export function prepareCineLovePreviewHtml(html: string, templateSlug: string, s
       }
     }
     function startAutoScroll() {
-      if (!scrollRoot || userInteracted) return;
+      if (!scrollRoot || userInteracted || document.documentElement.dataset.loveaScrollController === 'host') return;
       var lastTime = performance.now();
       function step(now) {
-        if (userInteracted || !scrollRoot) return;
+        if (userInteracted || !scrollRoot || document.documentElement.dataset.loveaScrollController === 'host') return;
         var dt = now - lastTime;
         if (dt >= 16) {
           scrollRoot.scrollTop += 0.65;

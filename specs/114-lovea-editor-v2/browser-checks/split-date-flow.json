@@ -1,0 +1,1808 @@
+{
+  "passed": 66,
+  "total": 66,
+  "checks": [
+    {
+      "name": "Inventory covers every reviewed three-part date",
+      "passed": true,
+      "evidence": 16
+    },
+    {
+      "name": "C39 all three reviewed parts are bound without inventing a source date",
+      "passed": true,
+      "evidence": {
+        "sourceDate": "2026-12-15",
+        "parts": [
+          {
+            "id": "pnJuuV6lsM",
+            "part": "day",
+            "source": "15",
+            "value": "28",
+            "override": "28"
+          },
+          {
+            "id": "4JjGAZWdPb",
+            "part": "month",
+            "source": "THÁNG 12 ",
+            "value": "THÁNG 02 ",
+            "override": "THÁNG 02 "
+          },
+          {
+            "id": "n5UeryTiVP",
+            "part": "year",
+            "source": "NĂM 2026",
+            "value": "NĂM 2200",
+            "override": "NĂM 2200"
+          }
+        ],
+        "direct": [
+          {
+            "part": "day",
+            "valid": null,
+            "invalid": null
+          },
+          {
+            "part": "month",
+            "valid": {
+              "weddingDate": "2200-03-28",
+              "events": []
+            },
+            "invalid": null
+          },
+          {
+            "part": "year",
+            "valid": {
+              "weddingDate": "2204-02-28",
+              "events": []
+            },
+            "invalid": null
+          }
+        ],
+        "noInventedTime": ""
+      }
+    },
+    {
+      "name": "C39 future dates update only the corresponding number and preserve labels",
+      "passed": true,
+      "evidence": [
+        {
+          "id": "pnJuuV6lsM",
+          "part": "day",
+          "source": "15",
+          "value": "28",
+          "override": "28"
+        },
+        {
+          "id": "4JjGAZWdPb",
+          "part": "month",
+          "source": "THÁNG 12 ",
+          "value": "THÁNG 02 ",
+          "override": "THÁNG 02 "
+        },
+        {
+          "id": "n5UeryTiVP",
+          "part": "year",
+          "source": "NĂM 2026",
+          "value": "NĂM 2200",
+          "override": "NĂM 2200"
+        }
+      ]
+    },
+    {
+      "name": "C39 direct year/month edits use the same semantic date and impossible dates remain invalid",
+      "passed": true,
+      "evidence": [
+        {
+          "part": "day",
+          "valid": null,
+          "invalid": null
+        },
+        {
+          "part": "month",
+          "valid": {
+            "weddingDate": "2200-03-28",
+            "events": []
+          },
+          "invalid": null
+        },
+        {
+          "part": "year",
+          "valid": {
+            "weddingDate": "2204-02-28",
+            "events": []
+          },
+          "invalid": null
+        }
+      ]
+    },
+    {
+      "name": "C39 date-only source does not invent a countdown time",
+      "passed": true
+    },
+    {
+      "name": "C38 all three reviewed parts are bound without inventing a source date",
+      "passed": true,
+      "evidence": {
+        "sourceDate": "2025-11-16",
+        "parts": [
+          {
+            "id": "gWfqITRa0Q",
+            "part": "day",
+            "source": "16",
+            "value": "28",
+            "override": "28"
+          },
+          {
+            "id": "uya9IM7a9n",
+            "part": "year",
+            "source": "2025",
+            "value": "2200",
+            "override": "2200"
+          },
+          {
+            "id": "dNlbbMWgUx",
+            "part": "month",
+            "source": "Tháng 11",
+            "value": "Tháng 02",
+            "override": "Tháng 02"
+          }
+        ],
+        "direct": [
+          {
+            "part": "day",
+            "valid": null,
+            "invalid": null
+          },
+          {
+            "part": "year",
+            "valid": {
+              "weddingDate": "2204-02-28",
+              "events": []
+            },
+            "invalid": null
+          },
+          {
+            "part": "month",
+            "valid": {
+              "weddingDate": "2200-03-28",
+              "events": []
+            },
+            "invalid": null
+          }
+        ],
+        "noInventedTime": ""
+      }
+    },
+    {
+      "name": "C38 future dates update only the corresponding number and preserve labels",
+      "passed": true,
+      "evidence": [
+        {
+          "id": "gWfqITRa0Q",
+          "part": "day",
+          "source": "16",
+          "value": "28",
+          "override": "28"
+        },
+        {
+          "id": "uya9IM7a9n",
+          "part": "year",
+          "source": "2025",
+          "value": "2200",
+          "override": "2200"
+        },
+        {
+          "id": "dNlbbMWgUx",
+          "part": "month",
+          "source": "Tháng 11",
+          "value": "Tháng 02",
+          "override": "Tháng 02"
+        }
+      ]
+    },
+    {
+      "name": "C38 direct year/month edits use the same semantic date and impossible dates remain invalid",
+      "passed": true,
+      "evidence": [
+        {
+          "part": "day",
+          "valid": null,
+          "invalid": null
+        },
+        {
+          "part": "year",
+          "valid": {
+            "weddingDate": "2204-02-28",
+            "events": []
+          },
+          "invalid": null
+        },
+        {
+          "part": "month",
+          "valid": {
+            "weddingDate": "2200-03-28",
+            "events": []
+          },
+          "invalid": null
+        }
+      ]
+    },
+    {
+      "name": "C38 date-only source does not invent a countdown time",
+      "passed": true
+    },
+    {
+      "name": "C57 all three reviewed parts are bound without inventing a source date",
+      "passed": true,
+      "evidence": {
+        "sourceDate": "2026-03-22",
+        "parts": [
+          {
+            "id": "g28ylIyUKT",
+            "part": "day",
+            "source": "22",
+            "value": "28",
+            "override": "28"
+          },
+          {
+            "id": "VtKg_8wxV1",
+            "part": "month",
+            "source": "THÁNG 03",
+            "value": "THÁNG 02",
+            "override": "THÁNG 02"
+          },
+          {
+            "id": "RbYhUBTK4k",
+            "part": "year",
+            "source": "NĂM 2026",
+            "value": "NĂM 2200",
+            "override": "NĂM 2200"
+          }
+        ],
+        "direct": [
+          {
+            "part": "day",
+            "valid": null,
+            "invalid": null
+          },
+          {
+            "part": "month",
+            "valid": {
+              "weddingDate": "2200-03-28",
+              "events": []
+            },
+            "invalid": null
+          },
+          {
+            "part": "year",
+            "valid": {
+              "weddingDate": "2204-02-28",
+              "events": []
+            },
+            "invalid": null
+          }
+        ],
+        "noInventedTime": ""
+      }
+    },
+    {
+      "name": "C57 future dates update only the corresponding number and preserve labels",
+      "passed": true,
+      "evidence": [
+        {
+          "id": "g28ylIyUKT",
+          "part": "day",
+          "source": "22",
+          "value": "28",
+          "override": "28"
+        },
+        {
+          "id": "VtKg_8wxV1",
+          "part": "month",
+          "source": "THÁNG 03",
+          "value": "THÁNG 02",
+          "override": "THÁNG 02"
+        },
+        {
+          "id": "RbYhUBTK4k",
+          "part": "year",
+          "source": "NĂM 2026",
+          "value": "NĂM 2200",
+          "override": "NĂM 2200"
+        }
+      ]
+    },
+    {
+      "name": "C57 direct year/month edits use the same semantic date and impossible dates remain invalid",
+      "passed": true,
+      "evidence": [
+        {
+          "part": "day",
+          "valid": null,
+          "invalid": null
+        },
+        {
+          "part": "month",
+          "valid": {
+            "weddingDate": "2200-03-28",
+            "events": []
+          },
+          "invalid": null
+        },
+        {
+          "part": "year",
+          "valid": {
+            "weddingDate": "2204-02-28",
+            "events": []
+          },
+          "invalid": null
+        }
+      ]
+    },
+    {
+      "name": "C57 date-only source does not invent a countdown time",
+      "passed": true
+    },
+    {
+      "name": "C55 all three reviewed parts are bound without inventing a source date",
+      "passed": true,
+      "evidence": {
+        "sourceDate": "2026-02-28",
+        "parts": [
+          {
+            "id": "9NJK6Rb6BP",
+            "part": "day",
+            "source": "28",
+            "value": "28",
+            "override": "28"
+          },
+          {
+            "id": "vmCkOybaCi",
+            "part": "month",
+            "source": "Tháng 2",
+            "value": "Tháng 2",
+            "override": "Tháng 2"
+          },
+          {
+            "id": "LqnMVwwzfi",
+            "part": "year",
+            "source": "2026",
+            "value": "2200",
+            "override": "2200"
+          }
+        ],
+        "direct": [
+          {
+            "part": "day",
+            "valid": null,
+            "invalid": null
+          },
+          {
+            "part": "month",
+            "valid": {
+              "weddingDate": "2200-03-28",
+              "events": []
+            },
+            "invalid": null
+          },
+          {
+            "part": "year",
+            "valid": {
+              "weddingDate": "2204-02-28",
+              "events": []
+            },
+            "invalid": null
+          }
+        ],
+        "noInventedTime": ""
+      }
+    },
+    {
+      "name": "C55 future dates update only the corresponding number and preserve labels",
+      "passed": true,
+      "evidence": [
+        {
+          "id": "9NJK6Rb6BP",
+          "part": "day",
+          "source": "28",
+          "value": "28",
+          "override": "28"
+        },
+        {
+          "id": "vmCkOybaCi",
+          "part": "month",
+          "source": "Tháng 2",
+          "value": "Tháng 2",
+          "override": "Tháng 2"
+        },
+        {
+          "id": "LqnMVwwzfi",
+          "part": "year",
+          "source": "2026",
+          "value": "2200",
+          "override": "2200"
+        }
+      ]
+    },
+    {
+      "name": "C55 direct year/month edits use the same semantic date and impossible dates remain invalid",
+      "passed": true,
+      "evidence": [
+        {
+          "part": "day",
+          "valid": null,
+          "invalid": null
+        },
+        {
+          "part": "month",
+          "valid": {
+            "weddingDate": "2200-03-28",
+            "events": []
+          },
+          "invalid": null
+        },
+        {
+          "part": "year",
+          "valid": {
+            "weddingDate": "2204-02-28",
+            "events": []
+          },
+          "invalid": null
+        }
+      ]
+    },
+    {
+      "name": "C55 date-only source does not invent a countdown time",
+      "passed": true
+    },
+    {
+      "name": "C101 all three reviewed parts are bound without inventing a source date",
+      "passed": true,
+      "evidence": {
+        "sourceDate": "2026-11-29",
+        "parts": [
+          {
+            "id": "uZRs1zLEHK",
+            "part": "day",
+            "source": "29",
+            "value": "28",
+            "override": "28"
+          },
+          {
+            "id": "OpbdK54KXT",
+            "part": "year",
+            "source": "NĂM 2026",
+            "value": "NĂM 2200",
+            "override": "NĂM 2200"
+          },
+          {
+            "id": "zWBVcGWxhM",
+            "part": "month",
+            "source": "THÁNG 11",
+            "value": "THÁNG 02",
+            "override": "THÁNG 02"
+          }
+        ],
+        "direct": [
+          {
+            "part": "day",
+            "valid": null,
+            "invalid": null
+          },
+          {
+            "part": "year",
+            "valid": {
+              "weddingDate": "2204-02-28",
+              "events": []
+            },
+            "invalid": null
+          },
+          {
+            "part": "month",
+            "valid": {
+              "weddingDate": "2200-03-28",
+              "events": []
+            },
+            "invalid": null
+          }
+        ],
+        "noInventedTime": ""
+      }
+    },
+    {
+      "name": "C101 future dates update only the corresponding number and preserve labels",
+      "passed": true,
+      "evidence": [
+        {
+          "id": "uZRs1zLEHK",
+          "part": "day",
+          "source": "29",
+          "value": "28",
+          "override": "28"
+        },
+        {
+          "id": "OpbdK54KXT",
+          "part": "year",
+          "source": "NĂM 2026",
+          "value": "NĂM 2200",
+          "override": "NĂM 2200"
+        },
+        {
+          "id": "zWBVcGWxhM",
+          "part": "month",
+          "source": "THÁNG 11",
+          "value": "THÁNG 02",
+          "override": "THÁNG 02"
+        }
+      ]
+    },
+    {
+      "name": "C101 direct year/month edits use the same semantic date and impossible dates remain invalid",
+      "passed": true,
+      "evidence": [
+        {
+          "part": "day",
+          "valid": null,
+          "invalid": null
+        },
+        {
+          "part": "year",
+          "valid": {
+            "weddingDate": "2204-02-28",
+            "events": []
+          },
+          "invalid": null
+        },
+        {
+          "part": "month",
+          "valid": {
+            "weddingDate": "2200-03-28",
+            "events": []
+          },
+          "invalid": null
+        }
+      ]
+    },
+    {
+      "name": "C101 date-only source does not invent a countdown time",
+      "passed": true
+    },
+    {
+      "name": "C92 all three reviewed parts are bound without inventing a source date",
+      "passed": true,
+      "evidence": {
+        "sourceDate": "2026-11-28",
+        "parts": [
+          {
+            "id": "22R3wz3hfL",
+            "part": "day",
+            "source": "28",
+            "value": "28",
+            "override": "28"
+          },
+          {
+            "id": "JTDoif-U10",
+            "part": "month",
+            "source": "Tháng 11",
+            "value": "Tháng 02",
+            "override": "Tháng 02"
+          },
+          {
+            "id": "46TI-nN8kx",
+            "part": "year",
+            "source": "Năm 2026",
+            "value": "Năm 2200",
+            "override": "Năm 2200"
+          }
+        ],
+        "direct": [
+          {
+            "part": "day",
+            "valid": null,
+            "invalid": null
+          },
+          {
+            "part": "month",
+            "valid": {
+              "weddingDate": "2200-03-28",
+              "events": []
+            },
+            "invalid": null
+          },
+          {
+            "part": "year",
+            "valid": {
+              "weddingDate": "2204-02-28",
+              "events": []
+            },
+            "invalid": null
+          }
+        ],
+        "noInventedTime": ""
+      }
+    },
+    {
+      "name": "C92 future dates update only the corresponding number and preserve labels",
+      "passed": true,
+      "evidence": [
+        {
+          "id": "22R3wz3hfL",
+          "part": "day",
+          "source": "28",
+          "value": "28",
+          "override": "28"
+        },
+        {
+          "id": "JTDoif-U10",
+          "part": "month",
+          "source": "Tháng 11",
+          "value": "Tháng 02",
+          "override": "Tháng 02"
+        },
+        {
+          "id": "46TI-nN8kx",
+          "part": "year",
+          "source": "Năm 2026",
+          "value": "Năm 2200",
+          "override": "Năm 2200"
+        }
+      ]
+    },
+    {
+      "name": "C92 direct year/month edits use the same semantic date and impossible dates remain invalid",
+      "passed": true,
+      "evidence": [
+        {
+          "part": "day",
+          "valid": null,
+          "invalid": null
+        },
+        {
+          "part": "month",
+          "valid": {
+            "weddingDate": "2200-03-28",
+            "events": []
+          },
+          "invalid": null
+        },
+        {
+          "part": "year",
+          "valid": {
+            "weddingDate": "2204-02-28",
+            "events": []
+          },
+          "invalid": null
+        }
+      ]
+    },
+    {
+      "name": "C92 date-only source does not invent a countdown time",
+      "passed": true
+    },
+    {
+      "name": "C71 all three reviewed parts are bound without inventing a source date",
+      "passed": true,
+      "evidence": {
+        "sourceDate": "2026-11-29",
+        "parts": [
+          {
+            "id": "VqZTWq9mvw",
+            "part": "day",
+            "source": "29",
+            "value": "28",
+            "override": "28"
+          },
+          {
+            "id": "oemZtr_2aB",
+            "part": "month",
+            "source": "Tháng 11",
+            "value": "Tháng 02",
+            "override": "Tháng 02"
+          },
+          {
+            "id": "DHjzq_Yzxu",
+            "part": "year",
+            "source": "Năm 2026",
+            "value": "Năm 2200",
+            "override": "Năm 2200"
+          }
+        ],
+        "direct": [
+          {
+            "part": "day",
+            "valid": null,
+            "invalid": null
+          },
+          {
+            "part": "month",
+            "valid": {
+              "weddingDate": "2200-03-28",
+              "events": []
+            },
+            "invalid": null
+          },
+          {
+            "part": "year",
+            "valid": {
+              "weddingDate": "2204-02-28",
+              "events": []
+            },
+            "invalid": null
+          }
+        ],
+        "noInventedTime": ""
+      }
+    },
+    {
+      "name": "C71 future dates update only the corresponding number and preserve labels",
+      "passed": true,
+      "evidence": [
+        {
+          "id": "VqZTWq9mvw",
+          "part": "day",
+          "source": "29",
+          "value": "28",
+          "override": "28"
+        },
+        {
+          "id": "oemZtr_2aB",
+          "part": "month",
+          "source": "Tháng 11",
+          "value": "Tháng 02",
+          "override": "Tháng 02"
+        },
+        {
+          "id": "DHjzq_Yzxu",
+          "part": "year",
+          "source": "Năm 2026",
+          "value": "Năm 2200",
+          "override": "Năm 2200"
+        }
+      ]
+    },
+    {
+      "name": "C71 direct year/month edits use the same semantic date and impossible dates remain invalid",
+      "passed": true,
+      "evidence": [
+        {
+          "part": "day",
+          "valid": null,
+          "invalid": null
+        },
+        {
+          "part": "month",
+          "valid": {
+            "weddingDate": "2200-03-28",
+            "events": []
+          },
+          "invalid": null
+        },
+        {
+          "part": "year",
+          "valid": {
+            "weddingDate": "2204-02-28",
+            "events": []
+          },
+          "invalid": null
+        }
+      ]
+    },
+    {
+      "name": "C71 date-only source does not invent a countdown time",
+      "passed": true
+    },
+    {
+      "name": "C91 all three reviewed parts are bound without inventing a source date",
+      "passed": true,
+      "evidence": {
+        "sourceDate": "2026-11-28",
+        "parts": [
+          {
+            "id": "CP-7LLEBU9",
+            "part": "day",
+            "source": "28",
+            "value": "28",
+            "override": "28"
+          },
+          {
+            "id": "Y8GBKIIMrc",
+            "part": "month",
+            "source": "THÁNG 11",
+            "value": "THÁNG 02",
+            "override": "THÁNG 02"
+          },
+          {
+            "id": "HTKq-bqzdC",
+            "part": "year",
+            "source": "NĂM 2026",
+            "value": "NĂM 2200",
+            "override": "NĂM 2200"
+          }
+        ],
+        "direct": [
+          {
+            "part": "day",
+            "valid": null,
+            "invalid": null
+          },
+          {
+            "part": "month",
+            "valid": {
+              "weddingDate": "2200-03-28",
+              "events": []
+            },
+            "invalid": null
+          },
+          {
+            "part": "year",
+            "valid": {
+              "weddingDate": "2204-02-28",
+              "events": []
+            },
+            "invalid": null
+          }
+        ],
+        "noInventedTime": ""
+      }
+    },
+    {
+      "name": "C91 future dates update only the corresponding number and preserve labels",
+      "passed": true,
+      "evidence": [
+        {
+          "id": "CP-7LLEBU9",
+          "part": "day",
+          "source": "28",
+          "value": "28",
+          "override": "28"
+        },
+        {
+          "id": "Y8GBKIIMrc",
+          "part": "month",
+          "source": "THÁNG 11",
+          "value": "THÁNG 02",
+          "override": "THÁNG 02"
+        },
+        {
+          "id": "HTKq-bqzdC",
+          "part": "year",
+          "source": "NĂM 2026",
+          "value": "NĂM 2200",
+          "override": "NĂM 2200"
+        }
+      ]
+    },
+    {
+      "name": "C91 direct year/month edits use the same semantic date and impossible dates remain invalid",
+      "passed": true,
+      "evidence": [
+        {
+          "part": "day",
+          "valid": null,
+          "invalid": null
+        },
+        {
+          "part": "month",
+          "valid": {
+            "weddingDate": "2200-03-28",
+            "events": []
+          },
+          "invalid": null
+        },
+        {
+          "part": "year",
+          "valid": {
+            "weddingDate": "2204-02-28",
+            "events": []
+          },
+          "invalid": null
+        }
+      ]
+    },
+    {
+      "name": "C91 date-only source does not invent a countdown time",
+      "passed": true
+    },
+    {
+      "name": "C80 all three reviewed parts are bound without inventing a source date",
+      "passed": true,
+      "evidence": {
+        "sourceDate": "2026-11-29",
+        "parts": [
+          {
+            "id": "GWYYzp2G4q",
+            "part": "day",
+            "source": "29",
+            "value": "28",
+            "override": "28"
+          },
+          {
+            "id": "YOSuogiMhR",
+            "part": "month",
+            "source": "Tháng 11",
+            "value": "Tháng 02",
+            "override": "Tháng 02"
+          },
+          {
+            "id": "pT6hVKj4kx",
+            "part": "year",
+            "source": "Năm 2026",
+            "value": "Năm 2200",
+            "override": "Năm 2200"
+          }
+        ],
+        "direct": [
+          {
+            "part": "day",
+            "valid": null,
+            "invalid": null
+          },
+          {
+            "part": "month",
+            "valid": {
+              "weddingDate": "2200-03-28",
+              "events": []
+            },
+            "invalid": null
+          },
+          {
+            "part": "year",
+            "valid": {
+              "weddingDate": "2204-02-28",
+              "events": []
+            },
+            "invalid": null
+          }
+        ],
+        "noInventedTime": ""
+      }
+    },
+    {
+      "name": "C80 future dates update only the corresponding number and preserve labels",
+      "passed": true,
+      "evidence": [
+        {
+          "id": "GWYYzp2G4q",
+          "part": "day",
+          "source": "29",
+          "value": "28",
+          "override": "28"
+        },
+        {
+          "id": "YOSuogiMhR",
+          "part": "month",
+          "source": "Tháng 11",
+          "value": "Tháng 02",
+          "override": "Tháng 02"
+        },
+        {
+          "id": "pT6hVKj4kx",
+          "part": "year",
+          "source": "Năm 2026",
+          "value": "Năm 2200",
+          "override": "Năm 2200"
+        }
+      ]
+    },
+    {
+      "name": "C80 direct year/month edits use the same semantic date and impossible dates remain invalid",
+      "passed": true,
+      "evidence": [
+        {
+          "part": "day",
+          "valid": null,
+          "invalid": null
+        },
+        {
+          "part": "month",
+          "valid": {
+            "weddingDate": "2200-03-28",
+            "events": []
+          },
+          "invalid": null
+        },
+        {
+          "part": "year",
+          "valid": {
+            "weddingDate": "2204-02-28",
+            "events": []
+          },
+          "invalid": null
+        }
+      ]
+    },
+    {
+      "name": "C80 date-only source does not invent a countdown time",
+      "passed": true
+    },
+    {
+      "name": "C90 all three reviewed parts are bound without inventing a source date",
+      "passed": true,
+      "evidence": {
+        "sourceDate": "2026-11-28",
+        "parts": [
+          {
+            "id": "gvcO5ajXsO",
+            "part": "day",
+            "source": "28",
+            "value": "28",
+            "override": "28"
+          },
+          {
+            "id": "_zcSSWPuhQ",
+            "part": "month",
+            "source": "Tháng 11",
+            "value": "Tháng 02",
+            "override": "Tháng 02"
+          },
+          {
+            "id": "4BPi1w1ZBf",
+            "part": "year",
+            "source": "Năm 2026",
+            "value": "Năm 2200",
+            "override": "Năm 2200"
+          }
+        ],
+        "direct": [
+          {
+            "part": "day",
+            "valid": null,
+            "invalid": null
+          },
+          {
+            "part": "month",
+            "valid": {
+              "weddingDate": "2200-03-28",
+              "events": []
+            },
+            "invalid": null
+          },
+          {
+            "part": "year",
+            "valid": {
+              "weddingDate": "2204-02-28",
+              "events": []
+            },
+            "invalid": null
+          }
+        ],
+        "noInventedTime": ""
+      }
+    },
+    {
+      "name": "C90 future dates update only the corresponding number and preserve labels",
+      "passed": true,
+      "evidence": [
+        {
+          "id": "gvcO5ajXsO",
+          "part": "day",
+          "source": "28",
+          "value": "28",
+          "override": "28"
+        },
+        {
+          "id": "_zcSSWPuhQ",
+          "part": "month",
+          "source": "Tháng 11",
+          "value": "Tháng 02",
+          "override": "Tháng 02"
+        },
+        {
+          "id": "4BPi1w1ZBf",
+          "part": "year",
+          "source": "Năm 2026",
+          "value": "Năm 2200",
+          "override": "Năm 2200"
+        }
+      ]
+    },
+    {
+      "name": "C90 direct year/month edits use the same semantic date and impossible dates remain invalid",
+      "passed": true,
+      "evidence": [
+        {
+          "part": "day",
+          "valid": null,
+          "invalid": null
+        },
+        {
+          "part": "month",
+          "valid": {
+            "weddingDate": "2200-03-28",
+            "events": []
+          },
+          "invalid": null
+        },
+        {
+          "part": "year",
+          "valid": {
+            "weddingDate": "2204-02-28",
+            "events": []
+          },
+          "invalid": null
+        }
+      ]
+    },
+    {
+      "name": "C90 date-only source does not invent a countdown time",
+      "passed": true
+    },
+    {
+      "name": "C86 all three reviewed parts are bound without inventing a source date",
+      "passed": true,
+      "evidence": {
+        "sourceDate": "2026-11-29",
+        "parts": [
+          {
+            "id": "XVjkG0wZKt",
+            "part": "day",
+            "source": "29",
+            "value": "28",
+            "override": "28"
+          },
+          {
+            "id": "sFR-xJ9y2Y",
+            "part": "month",
+            "source": "Tháng 11",
+            "value": "Tháng 02",
+            "override": "Tháng 02"
+          },
+          {
+            "id": "dtqyo999ER",
+            "part": "year",
+            "source": "Năm 2026",
+            "value": "Năm 2200",
+            "override": "Năm 2200"
+          }
+        ],
+        "direct": [
+          {
+            "part": "day",
+            "valid": null,
+            "invalid": null
+          },
+          {
+            "part": "month",
+            "valid": {
+              "weddingDate": "2200-03-28",
+              "events": []
+            },
+            "invalid": null
+          },
+          {
+            "part": "year",
+            "valid": {
+              "weddingDate": "2204-02-28",
+              "events": []
+            },
+            "invalid": null
+          }
+        ],
+        "noInventedTime": ""
+      }
+    },
+    {
+      "name": "C86 future dates update only the corresponding number and preserve labels",
+      "passed": true,
+      "evidence": [
+        {
+          "id": "XVjkG0wZKt",
+          "part": "day",
+          "source": "29",
+          "value": "28",
+          "override": "28"
+        },
+        {
+          "id": "sFR-xJ9y2Y",
+          "part": "month",
+          "source": "Tháng 11",
+          "value": "Tháng 02",
+          "override": "Tháng 02"
+        },
+        {
+          "id": "dtqyo999ER",
+          "part": "year",
+          "source": "Năm 2026",
+          "value": "Năm 2200",
+          "override": "Năm 2200"
+        }
+      ]
+    },
+    {
+      "name": "C86 direct year/month edits use the same semantic date and impossible dates remain invalid",
+      "passed": true,
+      "evidence": [
+        {
+          "part": "day",
+          "valid": null,
+          "invalid": null
+        },
+        {
+          "part": "month",
+          "valid": {
+            "weddingDate": "2200-03-28",
+            "events": []
+          },
+          "invalid": null
+        },
+        {
+          "part": "year",
+          "valid": {
+            "weddingDate": "2204-02-28",
+            "events": []
+          },
+          "invalid": null
+        }
+      ]
+    },
+    {
+      "name": "C86 date-only source does not invent a countdown time",
+      "passed": true
+    },
+    {
+      "name": "C147 all three reviewed parts are bound without inventing a source date",
+      "passed": true,
+      "evidence": {
+        "sourceDate": "2026-12-29",
+        "parts": [
+          {
+            "id": "POvR6bh2zV",
+            "part": "day",
+            "source": "29",
+            "value": "28",
+            "override": "28"
+          },
+          {
+            "id": "6pyFQIc_C8",
+            "part": "year",
+            "source": "NĂM 2026",
+            "value": "NĂM 2200",
+            "override": "NĂM 2200"
+          },
+          {
+            "id": "ToHOugtD-U",
+            "part": "month",
+            "source": "Tháng 12",
+            "value": "Tháng 02",
+            "override": "Tháng 02"
+          }
+        ],
+        "direct": [
+          {
+            "part": "day",
+            "valid": null,
+            "invalid": null
+          },
+          {
+            "part": "year",
+            "valid": {
+              "weddingDate": "2204-02-28",
+              "events": []
+            },
+            "invalid": null
+          },
+          {
+            "part": "month",
+            "valid": {
+              "weddingDate": "2200-03-28",
+              "events": []
+            },
+            "invalid": null
+          }
+        ],
+        "noInventedTime": ""
+      }
+    },
+    {
+      "name": "C147 future dates update only the corresponding number and preserve labels",
+      "passed": true,
+      "evidence": [
+        {
+          "id": "POvR6bh2zV",
+          "part": "day",
+          "source": "29",
+          "value": "28",
+          "override": "28"
+        },
+        {
+          "id": "6pyFQIc_C8",
+          "part": "year",
+          "source": "NĂM 2026",
+          "value": "NĂM 2200",
+          "override": "NĂM 2200"
+        },
+        {
+          "id": "ToHOugtD-U",
+          "part": "month",
+          "source": "Tháng 12",
+          "value": "Tháng 02",
+          "override": "Tháng 02"
+        }
+      ]
+    },
+    {
+      "name": "C147 direct year/month edits use the same semantic date and impossible dates remain invalid",
+      "passed": true,
+      "evidence": [
+        {
+          "part": "day",
+          "valid": null,
+          "invalid": null
+        },
+        {
+          "part": "year",
+          "valid": {
+            "weddingDate": "2204-02-28",
+            "events": []
+          },
+          "invalid": null
+        },
+        {
+          "part": "month",
+          "valid": {
+            "weddingDate": "2200-03-28",
+            "events": []
+          },
+          "invalid": null
+        }
+      ]
+    },
+    {
+      "name": "C147 date-only source does not invent a countdown time",
+      "passed": true
+    },
+    {
+      "name": "C136 all three reviewed parts are bound without inventing a source date",
+      "passed": true,
+      "evidence": {
+        "sourceDate": "2027-01-29",
+        "parts": [
+          {
+            "id": "VlslBiJeDT",
+            "part": "day",
+            "source": "29",
+            "value": "28",
+            "override": "28"
+          },
+          {
+            "id": "Sc28lGY4Zw",
+            "part": "month",
+            "source": "THÁNG 01",
+            "value": "THÁNG 02",
+            "override": "THÁNG 02"
+          },
+          {
+            "id": "gUDVVkxM59",
+            "part": "year",
+            "source": "NĂM 2027",
+            "value": "NĂM 2200",
+            "override": "NĂM 2200"
+          }
+        ],
+        "direct": [
+          {
+            "part": "day",
+            "valid": null,
+            "invalid": null
+          },
+          {
+            "part": "month",
+            "valid": {
+              "weddingDate": "2200-03-28",
+              "events": []
+            },
+            "invalid": null
+          },
+          {
+            "part": "year",
+            "valid": {
+              "weddingDate": "2204-02-28",
+              "events": []
+            },
+            "invalid": null
+          }
+        ],
+        "noInventedTime": ""
+      }
+    },
+    {
+      "name": "C136 future dates update only the corresponding number and preserve labels",
+      "passed": true,
+      "evidence": [
+        {
+          "id": "VlslBiJeDT",
+          "part": "day",
+          "source": "29",
+          "value": "28",
+          "override": "28"
+        },
+        {
+          "id": "Sc28lGY4Zw",
+          "part": "month",
+          "source": "THÁNG 01",
+          "value": "THÁNG 02",
+          "override": "THÁNG 02"
+        },
+        {
+          "id": "gUDVVkxM59",
+          "part": "year",
+          "source": "NĂM 2027",
+          "value": "NĂM 2200",
+          "override": "NĂM 2200"
+        }
+      ]
+    },
+    {
+      "name": "C136 direct year/month edits use the same semantic date and impossible dates remain invalid",
+      "passed": true,
+      "evidence": [
+        {
+          "part": "day",
+          "valid": null,
+          "invalid": null
+        },
+        {
+          "part": "month",
+          "valid": {
+            "weddingDate": "2200-03-28",
+            "events": []
+          },
+          "invalid": null
+        },
+        {
+          "part": "year",
+          "valid": {
+            "weddingDate": "2204-02-28",
+            "events": []
+          },
+          "invalid": null
+        }
+      ]
+    },
+    {
+      "name": "C136 date-only source does not invent a countdown time",
+      "passed": true
+    },
+    {
+      "name": "C149 all three reviewed parts are bound without inventing a source date",
+      "passed": true,
+      "evidence": {
+        "sourceDate": "2026-12-29",
+        "parts": [
+          {
+            "id": "yXqjkQUYu_",
+            "part": "day",
+            "source": "29",
+            "value": "28",
+            "override": "28"
+          },
+          {
+            "id": "FSsZCR4I_u",
+            "part": "year",
+            "source": "NĂM 2026",
+            "value": "NĂM 2200",
+            "override": "NĂM 2200"
+          },
+          {
+            "id": "vMzub-nJ68",
+            "part": "month",
+            "source": "THÁNG 12",
+            "value": "THÁNG 02",
+            "override": "THÁNG 02"
+          }
+        ],
+        "direct": [
+          {
+            "part": "day",
+            "valid": null,
+            "invalid": null
+          },
+          {
+            "part": "year",
+            "valid": {
+              "weddingDate": "2204-02-28",
+              "events": []
+            },
+            "invalid": null
+          },
+          {
+            "part": "month",
+            "valid": {
+              "weddingDate": "2200-03-28",
+              "events": []
+            },
+            "invalid": null
+          }
+        ],
+        "noInventedTime": ""
+      }
+    },
+    {
+      "name": "C149 future dates update only the corresponding number and preserve labels",
+      "passed": true,
+      "evidence": [
+        {
+          "id": "yXqjkQUYu_",
+          "part": "day",
+          "source": "29",
+          "value": "28",
+          "override": "28"
+        },
+        {
+          "id": "FSsZCR4I_u",
+          "part": "year",
+          "source": "NĂM 2026",
+          "value": "NĂM 2200",
+          "override": "NĂM 2200"
+        },
+        {
+          "id": "vMzub-nJ68",
+          "part": "month",
+          "source": "THÁNG 12",
+          "value": "THÁNG 02",
+          "override": "THÁNG 02"
+        }
+      ]
+    },
+    {
+      "name": "C149 direct year/month edits use the same semantic date and impossible dates remain invalid",
+      "passed": true,
+      "evidence": [
+        {
+          "part": "day",
+          "valid": null,
+          "invalid": null
+        },
+        {
+          "part": "year",
+          "valid": {
+            "weddingDate": "2204-02-28",
+            "events": []
+          },
+          "invalid": null
+        },
+        {
+          "part": "month",
+          "valid": {
+            "weddingDate": "2200-03-28",
+            "events": []
+          },
+          "invalid": null
+        }
+      ]
+    },
+    {
+      "name": "C149 date-only source does not invent a countdown time",
+      "passed": true
+    },
+    {
+      "name": "C146 all three reviewed parts are bound without inventing a source date",
+      "passed": true,
+      "evidence": {
+        "sourceDate": "2026-12-29",
+        "parts": [
+          {
+            "id": "wf0P4XkFK1",
+            "part": "day",
+            "source": "29",
+            "value": "28",
+            "override": "28"
+          },
+          {
+            "id": "QbkNsCUCNy",
+            "part": "year",
+            "source": "NĂM 2026",
+            "value": "NĂM 2200",
+            "override": "NĂM 2200"
+          },
+          {
+            "id": "TRiQ8ANbWI",
+            "part": "month",
+            "source": "THÁNG 12",
+            "value": "THÁNG 02",
+            "override": "THÁNG 02"
+          }
+        ],
+        "direct": [
+          {
+            "part": "day",
+            "valid": null,
+            "invalid": null
+          },
+          {
+            "part": "year",
+            "valid": {
+              "weddingDate": "2204-02-28",
+              "events": []
+            },
+            "invalid": null
+          },
+          {
+            "part": "month",
+            "valid": {
+              "weddingDate": "2200-03-28",
+              "events": []
+            },
+            "invalid": null
+          }
+        ],
+        "noInventedTime": ""
+      }
+    },
+    {
+      "name": "C146 future dates update only the corresponding number and preserve labels",
+      "passed": true,
+      "evidence": [
+        {
+          "id": "wf0P4XkFK1",
+          "part": "day",
+          "source": "29",
+          "value": "28",
+          "override": "28"
+        },
+        {
+          "id": "QbkNsCUCNy",
+          "part": "year",
+          "source": "NĂM 2026",
+          "value": "NĂM 2200",
+          "override": "NĂM 2200"
+        },
+        {
+          "id": "TRiQ8ANbWI",
+          "part": "month",
+          "source": "THÁNG 12",
+          "value": "THÁNG 02",
+          "override": "THÁNG 02"
+        }
+      ]
+    },
+    {
+      "name": "C146 direct year/month edits use the same semantic date and impossible dates remain invalid",
+      "passed": true,
+      "evidence": [
+        {
+          "part": "day",
+          "valid": null,
+          "invalid": null
+        },
+        {
+          "part": "year",
+          "valid": {
+            "weddingDate": "2204-02-28",
+            "events": []
+          },
+          "invalid": null
+        },
+        {
+          "part": "month",
+          "valid": {
+            "weddingDate": "2200-03-28",
+            "events": []
+          },
+          "invalid": null
+        }
+      ]
+    },
+    {
+      "name": "C146 date-only source does not invent a countdown time",
+      "passed": true
+    },
+    {
+      "name": "C142 all three reviewed parts are bound without inventing a source date",
+      "passed": true,
+      "evidence": {
+        "sourceDate": "2027-01-30",
+        "parts": [
+          {
+            "id": "uj9igtdw_d",
+            "part": "day",
+            "source": "30",
+            "value": "28",
+            "override": "28"
+          },
+          {
+            "id": "-sEN2duz1r",
+            "part": "month",
+            "source": "THÁNG 01",
+            "value": "THÁNG 02",
+            "override": "THÁNG 02"
+          },
+          {
+            "id": "TGUd1vddY3",
+            "part": "year",
+            "source": "NĂM 2027",
+            "value": "NĂM 2200",
+            "override": "NĂM 2200"
+          }
+        ],
+        "direct": [
+          {
+            "part": "day",
+            "valid": null,
+            "invalid": null
+          },
+          {
+            "part": "month",
+            "valid": {
+              "weddingDate": "2200-03-28",
+              "events": []
+            },
+            "invalid": null
+          },
+          {
+            "part": "year",
+            "valid": {
+              "weddingDate": "2204-02-28",
+              "events": []
+            },
+            "invalid": null
+          }
+        ],
+        "noInventedTime": ""
+      }
+    },
+    {
+      "name": "C142 future dates update only the corresponding number and preserve labels",
+      "passed": true,
+      "evidence": [
+        {
+          "id": "uj9igtdw_d",
+          "part": "day",
+          "source": "30",
+          "value": "28",
+          "override": "28"
+        },
+        {
+          "id": "-sEN2duz1r",
+          "part": "month",
+          "source": "THÁNG 01",
+          "value": "THÁNG 02",
+          "override": "THÁNG 02"
+        },
+        {
+          "id": "TGUd1vddY3",
+          "part": "year",
+          "source": "NĂM 2027",
+          "value": "NĂM 2200",
+          "override": "NĂM 2200"
+        }
+      ]
+    },
+    {
+      "name": "C142 direct year/month edits use the same semantic date and impossible dates remain invalid",
+      "passed": true,
+      "evidence": [
+        {
+          "part": "day",
+          "valid": null,
+          "invalid": null
+        },
+        {
+          "part": "month",
+          "valid": {
+            "weddingDate": "2200-03-28",
+            "events": []
+          },
+          "invalid": null
+        },
+        {
+          "part": "year",
+          "valid": {
+            "weddingDate": "2204-02-28",
+            "events": []
+          },
+          "invalid": null
+        }
+      ]
+    },
+    {
+      "name": "C142 date-only source does not invent a countdown time",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime error",
+      "passed": true,
+      "evidence": []
+    }
+  ]
+}

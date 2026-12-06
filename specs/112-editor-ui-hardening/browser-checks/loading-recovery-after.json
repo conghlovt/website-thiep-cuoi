@@ -1,0 +1,46 @@
+{
+  "rows": [
+    {
+      "case": "canvas-network-error",
+      "text": "Không tải được mẫu thiệp. Kiểm tra kết nối rồi thử lại; bản nháp của bạn vẫn được giữ nguyên.\n\nThử tải lại mẫu thiệp",
+      "buttonHeight": 44,
+      "buttonWidth": 170.421875,
+      "hidden": "true"
+    },
+    {
+      "case": "canvas-retry-enter",
+      "ready": true
+    },
+    {
+      "case": "sameDocument-after-resize-panel-edit",
+      "same": true
+    },
+    {
+      "case": "preview-network-error",
+      "text": "Không tải được bản xem trước. Kiểm tra kết nối rồi thử lại, hoặc đóng để tiếp tục chỉnh sửa.\n\nThử tải lại bản xem trước",
+      "iframeHidden": "true"
+    },
+    {
+      "case": "preview-retry-space",
+      "ready": true
+    },
+    {
+      "case": "preview-close",
+      "closed": true
+    },
+    {
+      "case": "preview-slow-eight-seconds",
+      "slow": true
+    },
+    {
+      "case": "preview-timeout-twenty-seconds",
+      "error": true
+    },
+    {
+      "case": "timeout-retry",
+      "ready": true
+    }
+  ],
+  "failedCount": 3,
+  "exceptions": []
+}

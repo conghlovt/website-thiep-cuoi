@@ -1,0 +1,14 @@
+{
+  "reports": 17,
+  "templates": 157,
+  "states": 942,
+  "previewRechecked": 157,
+  "backend": {
+    "tests": 109,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "url": "http://localhost:5183/screenshots/editor-v2-report.html",
+  "status": "local only; not committed, pushed or deployed"
+}

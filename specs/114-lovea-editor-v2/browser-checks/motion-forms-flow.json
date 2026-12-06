@@ -1,0 +1,91 @@
+{
+  "checks": [
+    {
+      "name": "Actual node motion UI applies a single chosen animation",
+      "passed": true
+    },
+    {
+      "name": "Per-node motion preserves source transform and mask",
+      "passed": true
+    },
+    {
+      "name": "Reduced motion shortens the real node animation and clears delay",
+      "passed": true
+    },
+    {
+      "name": "Returning to source motion restores the exact native animation",
+      "passed": true
+    },
+    {
+      "name": "Publication review reports measured text outside its source frame",
+      "passed": true
+    },
+    {
+      "name": "Editor fits viewport 320",
+      "passed": true
+    },
+    {
+      "name": "Editor fits viewport 375",
+      "passed": true
+    },
+    {
+      "name": "Editor fits viewport 390",
+      "passed": true
+    },
+    {
+      "name": "Editor fits viewport 430",
+      "passed": true
+    },
+    {
+      "name": "Editor fits viewport 768",
+      "passed": true
+    },
+    {
+      "name": "Editor fits viewport 1024",
+      "passed": true
+    },
+    {
+      "name": "Editor fits viewport 1440",
+      "passed": true
+    },
+    {
+      "name": "Editor fits viewport 1920",
+      "passed": true
+    },
+    {
+      "name": "Short mobile viewport keeps the editor within screen bounds",
+      "passed": true
+    },
+    {
+      "name": "Original custom wish form is present in the actual public source",
+      "passed": true
+    },
+    {
+      "name": "Native wish form uses the real API with duplicate submission protection",
+      "passed": true
+    },
+    {
+      "name": "Native standalone wishes never create fake attendance",
+      "passed": true
+    },
+    {
+      "name": "Unapproved native wishes stay private",
+      "passed": true
+    },
+    {
+      "name": "A stalled source document reaches an explicit retry state",
+      "passed": true
+    },
+    {
+      "name": "Source retry restores the correct invitation without another source fallback",
+      "passed": true
+    },
+    {
+      "name": "No runtime exception",
+      "passed": true,
+      "evidence": []
+    }
+  ],
+  "passed": 21,
+  "total": 21
+}

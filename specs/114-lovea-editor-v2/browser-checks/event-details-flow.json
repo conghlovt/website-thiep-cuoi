@@ -1,0 +1,84 @@
+{
+  "passed": 17,
+  "total": 17,
+  "checks": [
+    {
+      "name": "Optional event metadata is saved from real controls",
+      "passed": true
+    },
+    {
+      "name": "Overnight end time has an explicit explanation",
+      "passed": true
+    },
+    {
+      "name": "Calendar uses the selected event own date, end time, zone and description",
+      "passed": true,
+      "evidence": {
+        "id": "559b32fd-c913-4c99-a79c-0ca4efb17580",
+        "title": "Tiệc gia đình: Hà Nhi & Mạnh Đạt",
+        "start": "20311231T143000Z",
+        "end": "20311231T161500Z",
+        "location": "Vườn tiệc riêng, Địa chỉ gia đình",
+        "description": "Ăn tối cùng gia đình, rồi khiêu vũ.",
+        "timezone": "Asia/Tokyo"
+      }
+    },
+    {
+      "name": "Move down changes order and persists explicit displayOrder",
+      "passed": true
+    },
+    {
+      "name": "Move up retains all private event data",
+      "passed": true
+    },
+    {
+      "name": "Hiding the active event selects a visible event for countdown/calendar",
+      "passed": true
+    },
+    {
+      "name": "Hiding does not overwrite the node own visibility flag",
+      "passed": true
+    },
+    {
+      "name": "Bound native content is hidden by the actual rendered event visibility",
+      "passed": true
+    },
+    {
+      "name": "Hidden events cannot be selected for countdown/calendar in UI",
+      "passed": true
+    },
+    {
+      "name": "Showing restores native content without losing metadata",
+      "passed": true
+    },
+    {
+      "name": "Showing restores the same event date/description",
+      "passed": true
+    },
+    {
+      "name": "Event controls fit viewport 320",
+      "passed": true
+    },
+    {
+      "name": "Event controls fit viewport 390",
+      "passed": true
+    },
+    {
+      "name": "Event controls fit viewport 768",
+      "passed": true
+    },
+    {
+      "name": "Event controls fit viewport 1024",
+      "passed": true
+    },
+    {
+      "name": "Refresh retains order, end time and independent date",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime error",
+      "passed": true,
+      "evidence": []
+    }
+  ]
+}

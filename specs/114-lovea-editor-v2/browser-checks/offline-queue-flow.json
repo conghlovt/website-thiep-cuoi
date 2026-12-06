@@ -1,0 +1,81 @@
+{
+  "checks": [
+    {
+      "name": "Offline editing persists a complete local draft",
+      "passed": true
+    },
+    {
+      "name": "Offline save does not claim a new server revision",
+      "passed": true
+    },
+    {
+      "name": "Offline text remains visible on mobile",
+      "passed": true
+    },
+    {
+      "name": "Reconnect and deliberate retry synchronize the actual offline changes",
+      "passed": true
+    },
+    {
+      "name": "Real unauthorized HTTP save retains the current local document",
+      "passed": true
+    },
+    {
+      "name": "Rejected authentication cannot alter the server draft",
+      "passed": true
+    },
+    {
+      "name": "Unauthorized save explains that authentication must be renewed",
+      "passed": true
+    },
+    {
+      "name": "Retry with valid authentication saves the retained edit",
+      "passed": true
+    },
+    {
+      "name": "Two same-tab queued saves use only their own acknowledgements",
+      "passed": true,
+      "evidence": [
+        {
+          "saved": true,
+          "revision": 4
+        },
+        {
+          "saved": true,
+          "revision": 5
+        }
+      ]
+    },
+    {
+      "name": "Queued changes finish with the latest content",
+      "passed": true
+    },
+    {
+      "name": "Refresh restores the latest complete draft",
+      "passed": true
+    },
+    {
+      "name": "Quota failure leaves the unsaved input visible",
+      "passed": true
+    },
+    {
+      "name": "Server acknowledgement remains independent of failed local persistence",
+      "passed": true
+    },
+    {
+      "name": "Quota failure is reported without a false local success",
+      "passed": true
+    },
+    {
+      "name": "Storage retry restores normal local persistence",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime exception",
+      "passed": true,
+      "evidence": []
+    }
+  ],
+  "passed": 16,
+  "total": 16
+}

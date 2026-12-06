@@ -1,0 +1,25 @@
+{
+  "before": {
+    "inputToNextFrameP95Ms": 247.1,
+    "longTasks": 25,
+    "layoutCount": 349,
+    "layoutTimeMs": 2060.38,
+    "styleCount": 652,
+    "styleTimeMs": 271.14,
+    "scriptTimeMs": 2713.06,
+    "frameIntervalP95Ms": 200,
+    "allFramesAndAudioCleaned": true
+  },
+  "after": {
+    "inputToNextFrameP95Ms": 168.3,
+    "longTasks": 16,
+    "layoutCount": 150,
+    "layoutTimeMs": 34.23,
+    "styleCount": 454,
+    "styleTimeMs": 208.55,
+    "scriptTimeMs": 2366.91,
+    "frameIntervalP95Ms": 100,
+    "allFramesAndAudioCleaned": true
+  },
+  "limits": "Local headless Edge development benchmark; three runs each; not field INP, physical mobile FPS, GPU dropped-frame counts, or proof of absence of every memory leak."
+}

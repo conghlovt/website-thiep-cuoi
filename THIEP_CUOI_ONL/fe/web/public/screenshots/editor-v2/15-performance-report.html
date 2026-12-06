@@ -1,0 +1,19 @@
+<!doctype html><html lang="vi"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>15-performance-report</title><style>body{margin:0;background:#fff8ef;color:#302826;font:16px/1.7 system-ui,sans-serif}main{max-width:1120px;margin:auto;padding:40px 24px 80px}h1,h2,h3{color:#790c24;line-height:1.25}h1{font-size:32px}h2{margin-top:40px}a{color:#790c24;text-underline-offset:4px}a:focus-visible{outline:2px solid #790c24;outline-offset:4px}p{max-width:80ch}code{font-size:.9em;background:#f0e5db;padding:2px 4px}.table-scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px;margin:20px 0}td,th{border:1px solid #d7c9c5;text-align:left;padding:9px;vertical-align:top}th{background:#f0e5db}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px}.gallery img{width:100%;height:auto;display:block}figure{margin:0}figcaption{font-size:13px}.overview{width:100%;height:auto}nav{display:flex;flex-wrap:wrap;gap:18px;padding-bottom:20px;border-bottom:1px solid #d7c9c5}pre{white-space:pre-wrap;overflow-wrap:anywhere}@media(max-width:600px){main{padding:24px 14px}h1{font-size:27px}}</style><main><nav><a href="../editor-v2-report.html">Báo cáo tổng hợp</a><a href="reports.zip">Tải17 tài liệu</a></nav><h1>Hiệu năng — số đo cục bộ</h1>
+<p>Manifest nguồn cuối tổng10.618.296 byte cho157 mẫu; frontend tải theo mẫu đang mở, không tải cả danh mục vào editor. Media có thumbnail tối đa640px, phân trang24 mục phía FE, lazy/decode async, hash tái sử dụng và ảnh hiển thị tối đa3200px cho JPEG/PNG. GIF giữ animation; WebP cần thumbnail chuẩn do browser tạo. Tệp gốc giữ riêng.</p>
+<p>Không cập nhật vị trí bằng React state mỗi frame. Save queue tuần tự theo page/token, history giới hạn50 transaction và20MiB; media URL được chia sẻ trong snapshot. Capability private chỉ ở bộ nhớ, không ghi vào document.</p>
+<p>Bằng chứng: editor-performance-final.log, browser-checks/editor-performance.json và performance-summary.json. Ba lượt trước/ba lượt sau chạy xen kẽ trên Edge headless, GPU disabled, Vite dev, cùng dependencies/assets;25 lần gõ thật/lượt. Baseline173 file FE từ ZIP trướcV2 ở bản sao riêng, không ghi đè source hiện tại. Bảng dùng trung vị ba lượt.</p>
+<div class="table-scroll"><table><thead>
+<tr><th>Chỉ số</th><th>Trước</th><th>Sau</th></tr>
+</thead><tbody>
+<tr><td>Input event → next RAF P95</td><td>247,1ms</td><td>168,3ms</td></tr>
+<tr><td>Long tasks</td><td>25</td><td>16</td></tr>
+<tr><td>Layout count</td><td>349</td><td>150</td></tr>
+<tr><td>Layout time</td><td>2060,38ms</td><td>34,23ms</td></tr>
+<tr><td>Style count</td><td>652</td><td>454</td></tr>
+<tr><td>Style time</td><td>271,14ms</td><td>208,55ms</td></tr>
+<tr><td>Script time</td><td>2713,06ms</td><td>2366,91ms</td></tr>
+<tr><td>RAF interval P95</td><td>200ms</td><td>100ms</td></tr>
+</tbody></table></div>
+<p>Không gọi input→RAF là INP thực địa, không suy FPS điện thoại/GPU dropped frames.16 long tasks còn lại cho thấy vẫn cần profiling trên thiết bị mục tiêu. LocalStorage đồng bộ và page editor lớn là giới hạn còn lại, không cam kết mượt tuyệt đối.</p>
+<p>Điều hướng SPA unmount thật trong cả6 lượt không còn iframe/media đang phát; DOM nodes cuối557 trước/563 sau, documents counter25 ổn định. Chưa có heap snapshot dài hạn để kết luận không có mọi memory leak. Hiệu chuẩn hard navigation ban đầu không dùng làm chứng cứ cleanup vì history/BFCache khác SPA. Tham khảo <a href="https://developer.chrome.com/docs/lighthouse/performance/bf-cache" rel="noreferrer">Chrome BFCache</a>, <a href="https://developer.chrome.com/docs/devtools/memory-problems" rel="noreferrer">Chrome memory tools</a>.</p>
+<p>Không đo benchmark đồng thời với job catalog dài. Trace thô nằm trong thư mục bị Git bỏ qua, không đưa vào trang công khai.</p></main></html>

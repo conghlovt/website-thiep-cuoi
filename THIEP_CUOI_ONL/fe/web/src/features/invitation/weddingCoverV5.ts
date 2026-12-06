@@ -601,20 +601,24 @@ export function installWeddingCoverV5(doc: Document, profile?: Profile): void {
     const guestNode = text.get('guest');
     if (guestNode && data.guest !== undefined) ('editorialCover' in profile ? guestNode.firstElementChild || guestNode : guestNode).textContent = guestVal;
 
-    let nextPhoto = originalPhoto;
-    if (data.photo) {
-      try {
-        const url = new win.URL(data.photo, doc.baseURI);
-        if (/^https?:$|^blob:$/.test(url.protocol) || /^data:image\//i.test(data.photo)) {
-          nextPhoto = url.href;
+    // Guest/name-only updates must not reset an already edited photograph.
+    // The bridge explicitly sends photo: undefined for an intentional reset.
+    if (Object.prototype.hasOwnProperty.call(data, 'photo')) {
+      let nextPhoto = originalPhoto;
+      if (data.photo) {
+        try {
+          const url = new win.URL(data.photo, doc.baseURI);
+          if (/^https?:$|^blob:$/.test(url.protocol) || /^data:image\//i.test(data.photo)) {
+            nextPhoto = url.href;
+          }
+        } catch {
+          // Keep the verified source photo when the override is invalid.
         }
-      } catch {
-        // Keep the verified source photo when the override is invalid.
       }
-    }
-    if (requestedPhoto !== nextPhoto) {
-      requestedPhoto = nextPhoto;
-      photo.src = nextPhoto;
+      if (requestedPhoto !== nextPhoto) {
+        requestedPhoto = nextPhoto;
+        photo.src = nextPhoto;
+      }
     }
     fit();
   };

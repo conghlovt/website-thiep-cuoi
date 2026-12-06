@@ -1,0 +1,1262 @@
+{
+  "results": [
+    {
+      "templateId": "cl-thiep-cuoi-42",
+      "code": "C42",
+      "passed": true,
+      "nodes": 102,
+      "unresolved": 36,
+      "version": "source-v2-b47ce58b"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-44",
+      "code": "C44",
+      "passed": true,
+      "nodes": 73,
+      "unresolved": 8,
+      "version": "source-v2-f2039c07"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-39",
+      "code": "C39",
+      "passed": true,
+      "nodes": 56,
+      "unresolved": 10,
+      "version": "source-v2-adc7b43f"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-47",
+      "code": "C47",
+      "passed": true,
+      "nodes": 78,
+      "unresolved": 20,
+      "version": "source-v2-50c9ca1b"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-2",
+      "code": "C2",
+      "passed": true,
+      "nodes": 80,
+      "unresolved": 6,
+      "version": "source-v2-8263cde8"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-46",
+      "code": "C46",
+      "passed": true,
+      "nodes": 81,
+      "unresolved": 30,
+      "version": "source-v2-99f2087b"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-38",
+      "code": "C38",
+      "passed": true,
+      "nodes": 58,
+      "unresolved": 18,
+      "version": "source-v2-28363542"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-157",
+      "code": "C157",
+      "passed": true,
+      "nodes": 45,
+      "unresolved": 9,
+      "version": "source-v2-22a5fb88"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-163",
+      "code": "C163",
+      "passed": true,
+      "nodes": 21,
+      "unresolved": 20,
+      "version": "source-v2-4ead67a9"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-36",
+      "code": "C36",
+      "passed": true,
+      "nodes": 77,
+      "unresolved": 17,
+      "version": "source-v2-1328c598"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-48",
+      "code": "C48",
+      "passed": true,
+      "nodes": 91,
+      "unresolved": 11,
+      "version": "source-v2-992a8557"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-61",
+      "code": "C61",
+      "passed": true,
+      "nodes": 58,
+      "unresolved": 10,
+      "version": "source-v2-ebf8e918"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-53",
+      "code": "C53",
+      "passed": true,
+      "nodes": 85,
+      "unresolved": 18,
+      "version": "source-v2-bbf6dd3d"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-40",
+      "code": "C40",
+      "passed": true,
+      "nodes": 59,
+      "unresolved": 16,
+      "version": "source-v2-a215267e"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-1",
+      "code": "C1",
+      "passed": true,
+      "nodes": 67,
+      "unresolved": 8,
+      "version": "source-v2-96bca45c"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-19",
+      "code": "C19",
+      "passed": true,
+      "nodes": 47,
+      "unresolved": 9,
+      "version": "source-v2-f9fd4db8"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-16",
+      "code": "C16",
+      "passed": true,
+      "nodes": 46,
+      "unresolved": 20,
+      "version": "source-v2-f036c387"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-56",
+      "code": "C56",
+      "passed": true,
+      "nodes": 50,
+      "unresolved": 11,
+      "version": "source-v2-875ef00d"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-52",
+      "code": "C52",
+      "passed": true,
+      "nodes": 81,
+      "unresolved": 10,
+      "version": "source-v2-7bd9b3fb"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-5",
+      "code": "C5",
+      "passed": true,
+      "nodes": 54,
+      "unresolved": 10,
+      "version": "source-v2-5a93a55c"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-23",
+      "code": "C23",
+      "passed": true,
+      "nodes": 49,
+      "unresolved": 13,
+      "version": "source-v2-43e1310a"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-49",
+      "code": "C49",
+      "passed": true,
+      "nodes": 68,
+      "unresolved": 13,
+      "version": "source-v2-9487086f"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-8",
+      "code": "C8",
+      "passed": true,
+      "nodes": 110,
+      "unresolved": 19,
+      "version": "source-v2-866d331c"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-tone-xanh",
+      "code": "C-XANH",
+      "passed": true,
+      "nodes": 79,
+      "unresolved": 19,
+      "version": "source-v2-ba3db061"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-60",
+      "code": "C60",
+      "passed": true,
+      "nodes": 74,
+      "unresolved": 14,
+      "version": "source-v2-a3df1301"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-28",
+      "code": "C28",
+      "passed": true,
+      "nodes": 52,
+      "unresolved": 5,
+      "version": "source-v2-7c9d579c"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-17",
+      "code": "C17",
+      "passed": true,
+      "nodes": 67,
+      "unresolved": 5,
+      "version": "source-v2-ed0a280b"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-57",
+      "code": "C57",
+      "passed": true,
+      "nodes": 79,
+      "unresolved": 21,
+      "version": "source-v2-44e13043"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-7",
+      "code": "C7",
+      "passed": true,
+      "nodes": 70,
+      "unresolved": 17,
+      "version": "source-v2-ec2e2fb9"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-11",
+      "code": "C11",
+      "passed": true,
+      "nodes": 55,
+      "unresolved": 15,
+      "version": "source-v2-273ace4c"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-30",
+      "code": "C30",
+      "passed": true,
+      "nodes": 54,
+      "unresolved": 13,
+      "version": "source-v2-25a8c59a"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-12",
+      "code": "C12",
+      "passed": true,
+      "nodes": 69,
+      "unresolved": 10,
+      "version": "source-v2-632a1e16"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-4",
+      "code": "C4",
+      "passed": true,
+      "nodes": 57,
+      "unresolved": 10,
+      "version": "source-v2-c3c7a1a3"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-55",
+      "code": "C55",
+      "passed": true,
+      "nodes": 59,
+      "unresolved": 31,
+      "version": "source-v2-abfaff74"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-41",
+      "code": "C41",
+      "passed": true,
+      "nodes": 57,
+      "unresolved": 8,
+      "version": "source-v2-51afca74"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-21",
+      "code": "C21",
+      "passed": true,
+      "nodes": 74,
+      "unresolved": 8,
+      "version": "source-v2-9c82c749"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-14",
+      "code": "C14",
+      "passed": true,
+      "nodes": 68,
+      "unresolved": 13,
+      "version": "source-v2-d5eb23cb"
+    },
+    {
+      "templateId": "cl-thiep-bw-1",
+      "code": "BW1",
+      "passed": true,
+      "nodes": 28,
+      "unresolved": 10,
+      "version": "source-v2-12560342"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-6",
+      "code": "C6",
+      "passed": true,
+      "nodes": 66,
+      "unresolved": 4,
+      "version": "source-v2-5b9a0893"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-43",
+      "code": "C43",
+      "passed": true,
+      "nodes": 89,
+      "unresolved": 34,
+      "version": "source-v2-724ad616"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-10",
+      "code": "C10",
+      "passed": true,
+      "nodes": 58,
+      "unresolved": 7,
+      "version": "source-v2-d9b984b8"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-31",
+      "code": "C31",
+      "passed": true,
+      "nodes": 25,
+      "unresolved": 7,
+      "version": "source-v2-181f61bf"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-3",
+      "code": "C3",
+      "passed": true,
+      "nodes": 78,
+      "unresolved": 4,
+      "version": "source-v2-6cbebf31"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-18",
+      "code": "C18",
+      "passed": true,
+      "nodes": 63,
+      "unresolved": 6,
+      "version": "source-v2-9ba7fe67"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-15",
+      "code": "C15",
+      "passed": true,
+      "nodes": 45,
+      "unresolved": 6,
+      "version": "source-v2-f6410bb6"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-20",
+      "code": "C20",
+      "passed": true,
+      "nodes": 69,
+      "unresolved": 7,
+      "version": "source-v2-ff2a4d04"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-34",
+      "code": "C34",
+      "passed": true,
+      "nodes": 49,
+      "unresolved": 9,
+      "version": "source-v2-7058a202"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-50",
+      "code": "C50",
+      "passed": true,
+      "nodes": 77,
+      "unresolved": 13,
+      "version": "source-v2-fb007b29"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-9",
+      "code": "C9",
+      "passed": true,
+      "nodes": 64,
+      "unresolved": 5,
+      "version": "source-v2-e1f4b250"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-24",
+      "code": "C24",
+      "passed": true,
+      "nodes": 53,
+      "unresolved": 4,
+      "version": "source-v2-a0ecad9a"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-37",
+      "code": "C37",
+      "passed": true,
+      "nodes": 50,
+      "unresolved": 8,
+      "version": "source-v2-8844efa9"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-54",
+      "code": "C54",
+      "passed": true,
+      "nodes": 66,
+      "unresolved": 19,
+      "version": "source-v2-8e6f91db"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-114",
+      "code": "C114",
+      "passed": true,
+      "nodes": 84,
+      "unresolved": 24,
+      "version": "source-v2-eec813e9"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-32",
+      "code": "C32",
+      "passed": true,
+      "nodes": 57,
+      "unresolved": 22,
+      "version": "source-v2-1f76fbf0"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-22",
+      "code": "C22",
+      "passed": true,
+      "nodes": 104,
+      "unresolved": 55,
+      "version": "source-v2-82b7dba9"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-33",
+      "code": "C33",
+      "passed": true,
+      "nodes": 71,
+      "unresolved": 14,
+      "version": "source-v2-55b3b9c4"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-35",
+      "code": "C35",
+      "passed": true,
+      "nodes": 74,
+      "unresolved": 11,
+      "version": "source-v2-27befa05"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-29",
+      "code": "C29",
+      "passed": true,
+      "nodes": 62,
+      "unresolved": 5,
+      "version": "source-v2-8e4a4964"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-13",
+      "code": "C13",
+      "passed": true,
+      "nodes": 78,
+      "unresolved": 20,
+      "version": "source-v2-3c25e86b"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-26",
+      "code": "C26",
+      "passed": true,
+      "nodes": 61,
+      "unresolved": 5,
+      "version": "source-v2-db9a2fcd"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-81",
+      "code": "C81",
+      "passed": true,
+      "nodes": 22,
+      "unresolved": 4,
+      "version": "source-v2-42a7fcb6"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-27",
+      "code": "C27",
+      "passed": true,
+      "nodes": 75,
+      "unresolved": 32,
+      "version": "source-v2-d782cdc1"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-101",
+      "code": "C101",
+      "passed": true,
+      "nodes": 62,
+      "unresolved": 13,
+      "version": "source-v2-3f3972ee"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-69",
+      "code": "C69",
+      "passed": true,
+      "nodes": 31,
+      "unresolved": 10,
+      "version": "source-v2-9c651925"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-25",
+      "code": "C25",
+      "passed": true,
+      "nodes": 50,
+      "unresolved": 14,
+      "version": "source-v2-d1dec96d"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-79",
+      "code": "C79",
+      "passed": true,
+      "nodes": 75,
+      "unresolved": 32,
+      "version": "source-v2-1b29d1ea"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-70",
+      "code": "C70",
+      "passed": true,
+      "nodes": 48,
+      "unresolved": 1,
+      "version": "source-v2-d2b6e4ac"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-75",
+      "code": "C75",
+      "passed": true,
+      "nodes": 34,
+      "unresolved": 5,
+      "version": "source-v2-50349573"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-66",
+      "code": "C66",
+      "passed": true,
+      "nodes": 83,
+      "unresolved": 11,
+      "version": "source-v2-19c4d722"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-106",
+      "code": "C106",
+      "passed": true,
+      "nodes": 59,
+      "unresolved": 12,
+      "version": "source-v2-59478ea3"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-74",
+      "code": "C74",
+      "passed": true,
+      "nodes": 61,
+      "unresolved": 2,
+      "version": "source-v2-a85d7dd2"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-73",
+      "code": "C73",
+      "passed": true,
+      "nodes": 68,
+      "unresolved": 13,
+      "version": "source-v2-81014804"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-102",
+      "code": "C102",
+      "passed": true,
+      "nodes": 46,
+      "unresolved": 13,
+      "version": "source-v2-ee1e785c"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-92",
+      "code": "C92",
+      "passed": true,
+      "nodes": 55,
+      "unresolved": 10,
+      "version": "source-v2-23e5a333"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-71",
+      "code": "C71",
+      "passed": true,
+      "nodes": 61,
+      "unresolved": 18,
+      "version": "source-v2-7b742cbe"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-63",
+      "code": "C63",
+      "passed": true,
+      "nodes": 90,
+      "unresolved": 18,
+      "version": "source-v2-c878f144"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-88",
+      "code": "C88",
+      "passed": true,
+      "nodes": 50,
+      "unresolved": 7,
+      "version": "source-v2-2e8548b7"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-91",
+      "code": "C91",
+      "passed": true,
+      "nodes": 47,
+      "unresolved": 5,
+      "version": "source-v2-deefd546"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-85",
+      "code": "C85",
+      "passed": true,
+      "nodes": 80,
+      "unresolved": 19,
+      "version": "source-v2-3dc1970d"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-100",
+      "code": "C100",
+      "passed": true,
+      "nodes": 36,
+      "unresolved": 10,
+      "version": "source-v2-e05d94fb"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-72",
+      "code": "C72",
+      "passed": true,
+      "nodes": 53,
+      "unresolved": 12,
+      "version": "source-v2-ddf8e45b"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-68",
+      "code": "C68",
+      "passed": true,
+      "nodes": 52,
+      "unresolved": 3,
+      "version": "source-v2-2dae5c1c"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-103",
+      "code": "C103",
+      "passed": true,
+      "nodes": 54,
+      "unresolved": 8,
+      "version": "source-v2-e9cde185"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-95",
+      "code": "C95",
+      "passed": true,
+      "nodes": 48,
+      "unresolved": 11,
+      "version": "source-v2-d6754d76"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-58",
+      "code": "C58",
+      "passed": true,
+      "nodes": 86,
+      "unresolved": 23,
+      "version": "source-v2-a50deb4e"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-62",
+      "code": "C62",
+      "passed": true,
+      "nodes": 96,
+      "unresolved": 23,
+      "version": "source-v2-d2b0e439"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-76",
+      "code": "C76",
+      "passed": true,
+      "nodes": 62,
+      "unresolved": 6,
+      "version": "source-v2-3bf62b06"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-87",
+      "code": "C87",
+      "passed": true,
+      "nodes": 48,
+      "unresolved": 15,
+      "version": "source-v2-a3e0afcb"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-67",
+      "code": "C67",
+      "passed": true,
+      "nodes": 68,
+      "unresolved": 5,
+      "version": "source-v2-b8ed54c1"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-80",
+      "code": "C80",
+      "passed": true,
+      "nodes": 66,
+      "unresolved": 15,
+      "version": "source-v2-4f2e610b"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-104",
+      "code": "C104",
+      "passed": true,
+      "nodes": 86,
+      "unresolved": 6,
+      "version": "source-v2-8c3304b"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-107",
+      "code": "C107",
+      "passed": true,
+      "nodes": 45,
+      "unresolved": 9,
+      "version": "source-v2-92ac05d5"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-98",
+      "code": "C98",
+      "passed": true,
+      "nodes": 41,
+      "unresolved": 10,
+      "version": "source-v2-cf534b09"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-84",
+      "code": "C84",
+      "passed": true,
+      "nodes": 51,
+      "unresolved": 8,
+      "version": "source-v2-ab5f6275"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-83",
+      "code": "C83",
+      "passed": true,
+      "nodes": 56,
+      "unresolved": 9,
+      "version": "source-v2-72a71138"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-64",
+      "code": "C64",
+      "passed": true,
+      "nodes": 74,
+      "unresolved": 13,
+      "version": "source-v2-9b7018b1"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-82",
+      "code": "C82",
+      "passed": true,
+      "nodes": 27,
+      "unresolved": 2,
+      "version": "source-v2-634e0798"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-108",
+      "code": "C108",
+      "passed": true,
+      "nodes": 69,
+      "unresolved": 24,
+      "version": "source-v2-a7a869c0"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-93",
+      "code": "C93",
+      "passed": true,
+      "nodes": 50,
+      "unresolved": 1,
+      "version": "source-v2-dff9b07c"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-77",
+      "code": "C77",
+      "passed": true,
+      "nodes": 31,
+      "unresolved": 3,
+      "version": "source-v2-b11704d2"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-105",
+      "code": "C105",
+      "passed": true,
+      "nodes": 82,
+      "unresolved": 17,
+      "version": "source-v2-a4b38dbc"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-94",
+      "code": "C94",
+      "passed": true,
+      "nodes": 70,
+      "unresolved": 7,
+      "version": "source-v2-cb8509a8"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-78",
+      "code": "C78",
+      "passed": true,
+      "nodes": 73,
+      "unresolved": 8,
+      "version": "source-v2-9437d226"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-99",
+      "code": "C99",
+      "passed": true,
+      "nodes": 63,
+      "unresolved": 19,
+      "version": "source-v2-2c68e917"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-89",
+      "code": "C89",
+      "passed": true,
+      "nodes": 66,
+      "unresolved": 9,
+      "version": "source-v2-163f6456"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-65",
+      "code": "C65",
+      "passed": true,
+      "nodes": 107,
+      "unresolved": 9,
+      "version": "source-v2-d16caec6"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-96",
+      "code": "C96",
+      "passed": true,
+      "nodes": 39,
+      "unresolved": 7,
+      "version": "source-v2-298adc47"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-59",
+      "code": "C59",
+      "passed": true,
+      "nodes": 91,
+      "unresolved": 20,
+      "version": "source-v2-1075f350"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-97",
+      "code": "C97",
+      "passed": true,
+      "nodes": 38,
+      "unresolved": 10,
+      "version": "source-v2-86a57beb"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-90",
+      "code": "C90",
+      "passed": true,
+      "nodes": 64,
+      "unresolved": 18,
+      "version": "source-v2-23e64799"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-86",
+      "code": "C86",
+      "passed": true,
+      "nodes": 63,
+      "unresolved": 4,
+      "version": "source-v2-5e6dcd01"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-117",
+      "code": "C117",
+      "passed": true,
+      "nodes": 54,
+      "unresolved": 17,
+      "version": "source-v2-82c724d8"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-148",
+      "code": "C148",
+      "passed": true,
+      "nodes": 75,
+      "unresolved": 14,
+      "version": "source-v2-f253b638"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-165",
+      "code": "C165",
+      "passed": true,
+      "nodes": 38,
+      "unresolved": 5,
+      "version": "source-v2-8e39f789"
+    },
+    {
+      "templateId": "cl-phong-bi-do",
+      "code": "M2",
+      "passed": true,
+      "nodes": 74,
+      "unresolved": 18,
+      "version": "source-v2-a38c05a2"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-147",
+      "code": "C147",
+      "passed": true,
+      "nodes": 65,
+      "unresolved": 13,
+      "version": "source-v2-b91b3bbe"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-160",
+      "code": "C160",
+      "passed": true,
+      "nodes": 51,
+      "unresolved": 4,
+      "version": "source-v2-c6e0c708"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-123",
+      "code": "C123",
+      "passed": true,
+      "nodes": 62,
+      "unresolved": 15,
+      "version": "source-v2-184bf914"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-128",
+      "code": "C128",
+      "passed": true,
+      "nodes": 83,
+      "unresolved": 11,
+      "version": "source-v2-feec90c4"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-136",
+      "code": "C136",
+      "passed": true,
+      "nodes": 65,
+      "unresolved": 14,
+      "version": "source-v2-9e4d5d6f"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-139",
+      "code": "C139",
+      "passed": true,
+      "nodes": 63,
+      "unresolved": 18,
+      "version": "source-v2-703045cd"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-122",
+      "code": "C122",
+      "passed": true,
+      "nodes": 84,
+      "unresolved": 27,
+      "version": "source-v2-b0e4bf41"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-127",
+      "code": "C127",
+      "passed": true,
+      "nodes": 85,
+      "unresolved": 25,
+      "version": "source-v2-31a66cc2"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-140",
+      "code": "C140",
+      "passed": true,
+      "nodes": 52,
+      "unresolved": 3,
+      "version": "source-v2-ee20e81"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-144",
+      "code": "C144",
+      "passed": true,
+      "nodes": 54,
+      "unresolved": 21,
+      "version": "source-v2-73a0e6a4"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-149",
+      "code": "C149",
+      "passed": true,
+      "nodes": 68,
+      "unresolved": 14,
+      "version": "source-v2-1c4a547a"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-151",
+      "code": "C151",
+      "passed": true,
+      "nodes": 66,
+      "unresolved": 19,
+      "version": "source-v2-e3b17c0c"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-158",
+      "code": "C158",
+      "passed": true,
+      "nodes": 83,
+      "unresolved": 7,
+      "version": "source-v2-aedb7da1"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-164",
+      "code": "C164",
+      "passed": true,
+      "nodes": 68,
+      "unresolved": 25,
+      "version": "source-v2-44cf563"
+    },
+    {
+      "templateId": "cl-mau-den-trang",
+      "code": "M1",
+      "passed": true,
+      "nodes": 55,
+      "unresolved": 20,
+      "version": "source-v2-605a1b3f"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-116",
+      "code": "C116",
+      "passed": true,
+      "nodes": 60,
+      "unresolved": 13,
+      "version": "source-v2-d97b4ab1"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-119",
+      "code": "C119",
+      "passed": true,
+      "nodes": 60,
+      "unresolved": 14,
+      "version": "source-v2-421f6497"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-120",
+      "code": "C120",
+      "passed": true,
+      "nodes": 61,
+      "unresolved": 4,
+      "version": "source-v2-5943679f"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-125",
+      "code": "C125",
+      "passed": true,
+      "nodes": 44,
+      "unresolved": 12,
+      "version": "source-v2-2a58c54c"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-126",
+      "code": "C126",
+      "passed": true,
+      "nodes": 17,
+      "unresolved": 5,
+      "version": "source-v2-fd779bc2"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-132",
+      "code": "C132",
+      "passed": true,
+      "nodes": 61,
+      "unresolved": 6,
+      "version": "source-v2-76402702"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-133",
+      "code": "C133",
+      "passed": true,
+      "nodes": 60,
+      "unresolved": 2,
+      "version": "source-v2-170a865a"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-137",
+      "code": "C137",
+      "passed": true,
+      "nodes": 46,
+      "unresolved": 2,
+      "version": "source-v2-3140015e"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-143",
+      "code": "C143",
+      "passed": true,
+      "nodes": 63,
+      "unresolved": 20,
+      "version": "source-v2-ede7a668"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-146",
+      "code": "C146",
+      "passed": true,
+      "nodes": 68,
+      "unresolved": 11,
+      "version": "source-v2-a7866555"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-150",
+      "code": "C150",
+      "passed": true,
+      "nodes": 73,
+      "unresolved": 19,
+      "version": "source-v2-a244d8a8"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-159",
+      "code": "C159",
+      "passed": true,
+      "nodes": 43,
+      "unresolved": 29,
+      "version": "source-v2-4db0c8b"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-115",
+      "code": "C115",
+      "passed": true,
+      "nodes": 61,
+      "unresolved": 16,
+      "version": "source-v2-925336ea"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-118",
+      "code": "C118",
+      "passed": true,
+      "nodes": 55,
+      "unresolved": 5,
+      "version": "source-v2-373181b"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-124",
+      "code": "C124",
+      "passed": true,
+      "nodes": 68,
+      "unresolved": 53,
+      "version": "source-v2-3f1c4126"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-129",
+      "code": "C129",
+      "passed": true,
+      "nodes": 58,
+      "unresolved": 8,
+      "version": "source-v2-26874016"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-130",
+      "code": "C130",
+      "passed": true,
+      "nodes": 49,
+      "unresolved": 7,
+      "version": "source-v2-ff2df4a"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-131",
+      "code": "C131",
+      "passed": true,
+      "nodes": 32,
+      "unresolved": 5,
+      "version": "source-v2-4717bae2"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-134",
+      "code": "C134",
+      "passed": true,
+      "nodes": 79,
+      "unresolved": 10,
+      "version": "source-v2-a81a40f7"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-138",
+      "code": "C138",
+      "passed": true,
+      "nodes": 40,
+      "unresolved": 18,
+      "version": "source-v2-afa920c9"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-141",
+      "code": "C141",
+      "passed": true,
+      "nodes": 55,
+      "unresolved": 13,
+      "version": "source-v2-a2f4b2ad"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-142",
+      "code": "C142",
+      "passed": true,
+      "nodes": 56,
+      "unresolved": 13,
+      "version": "source-v2-a6c2e5fa"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-145",
+      "code": "C145",
+      "passed": true,
+      "nodes": 61,
+      "unresolved": 16,
+      "version": "source-v2-a280f1c2"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-152",
+      "code": "C152",
+      "passed": true,
+      "nodes": 74,
+      "unresolved": 4,
+      "version": "source-v2-4695949d"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-153",
+      "code": "C153",
+      "passed": true,
+      "nodes": 59,
+      "unresolved": 12,
+      "version": "source-v2-4d324ee1"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-161",
+      "code": "C161",
+      "passed": true,
+      "nodes": 71,
+      "unresolved": 13,
+      "version": "source-v2-cc037bc1"
+    },
+    {
+      "templateId": "cl-thiep-cuoi-162",
+      "code": "C162",
+      "passed": true,
+      "nodes": 70,
+      "unresolved": 2,
+      "version": "source-v2-ea03b03d"
+    }
+  ],
+  "total": 157,
+  "passed": 157
+}

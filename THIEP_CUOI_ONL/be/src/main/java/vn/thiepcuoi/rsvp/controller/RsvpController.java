@@ -7,6 +7,10 @@ import org.springframework.security.core.annotation.AuthenticationPrincipal;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.PatchMapping;
+import org.springframework.web.bind.annotation.DeleteMapping;
+import vn.thiepcuoi.rsvp.dto.ModerateWishRequest;
+import vn.thiepcuoi.common.exception.BusinessValidationException;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
@@ -41,9 +45,8 @@ public class RsvpController {
             @PathVariable UUID invitationId,
             @Valid @RequestBody SubmitRsvpRequest request
     ) {
-        SubmitRsvpRequest effectiveRequest = request.invitationId() != null
-                ? request
-                : new SubmitRsvpRequest(
+        if(request.invitationId()!=null && !invitationId.equals(request.invitationId()))throw new BusinessValidationException("Mã thiệp trong đường dẫn và phản hồi không khớp.");
+        SubmitRsvpRequest effectiveRequest = new SubmitRsvpRequest(
                         invitationId,
                         request.guestId(),
                         request.respondentName(),
@@ -52,7 +55,7 @@ public class RsvpController {
                         request.needsShuttle(),
                         request.dietaryNote(),
                         request.wishMessage(),
-                        request.songRequest()
+                        request.songRequest(), request.guestToken(), request.eventId(), request.wishOnly()
                 );
         GuestResponseDto response = rsvpService.submitRsvp(effectiveRequest);
         return ResponseEntity.status(HttpStatus.CREATED)
@@ -66,13 +69,23 @@ public class RsvpController {
             return ResponseEntity.status(HttpStatus.UNAUTHORIZED).body(ApiResponse.error("Vui lòng đăng nhập"));
         }
         List<GuestResponseDto> list = rsvpService.getResponsesByInvitation(currentUserId, invitationId);
-        return ResponseEntity.ok(ApiResponse.ok(list, "Lấy danh sách phản hồi RSVP thành công"));
+        return ResponseEntity.ok().header("Cache-Control","no-store").body(ApiResponse.ok(list, "Lấy danh sách phản hồi RSVP thành công"));
     }
 
     @GetMapping("/invitations/{invitationId}/rsvp/public")
     public ResponseEntity<ApiResponse<List<PublicWishDto>>> getPublicWishes(@PathVariable UUID invitationId) {
         List<PublicWishDto> list = rsvpService.getPublicWishes(invitationId);
-        return ResponseEntity.ok(ApiResponse.ok(list, "Lấy danh sách lời chúc thành công"));
+        return ResponseEntity.ok().header("Cache-Control","no-store").body(ApiResponse.ok(list, "Lấy danh sách lời chúc thành công"));
+    }
+
+    @PatchMapping("/invitations/{invitationId}/rsvp/{responseId}/wish")
+    public ResponseEntity<ApiResponse<GuestResponseDto>> moderateWish(@AuthenticationPrincipal UUID owner,
+            @PathVariable UUID invitationId,@PathVariable UUID responseId,@Valid @RequestBody ModerateWishRequest request) {
+        return ResponseEntity.ok().header("Cache-Control","no-store").body(ApiResponse.ok(rsvpService.moderateWish(owner,invitationId,responseId,request.status()),"Đã cập nhật lời chúc"));
+    }
+    @DeleteMapping("/invitations/{invitationId}/rsvp/{responseId}/wish")
+    public ResponseEntity<ApiResponse<Void>> removeWish(@AuthenticationPrincipal UUID owner,@PathVariable UUID invitationId,@PathVariable UUID responseId) {
+        rsvpService.removeWish(owner,invitationId,responseId);return ResponseEntity.ok(ApiResponse.ok(null,"Đã xóa lời chúc; phản hồi tham dự được giữ nguyên"));
     }
 }
 

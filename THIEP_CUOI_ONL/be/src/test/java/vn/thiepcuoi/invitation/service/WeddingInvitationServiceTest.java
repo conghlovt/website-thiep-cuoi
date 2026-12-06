@@ -26,7 +26,7 @@ class WeddingInvitationServiceTest {
         templates = mock(WeddingTemplateRepository.class);
         invitations = mock(WeddingInvitationRepository.class);
         service = new WeddingInvitationService(invitations,
-                mock(WeddingInvitationMapper.class), templates);
+                mock(WeddingInvitationMapper.class), templates, mock(InvitationVersions.class), mock(InvitationRevisionStore.class));
         template = new WeddingTemplateEntity();
         template.setId(UUID.randomUUID());
     }
@@ -51,10 +51,9 @@ class WeddingInvitationServiceTest {
         verify(templates, never()).findAll();
     }
 
-    @Test void unknownIdentifierUsesBoundedFallback() {
-        when(templates.findFirstByOrderByCreatedAtAscIdAsc()).thenReturn(Optional.of(template));
-        assertEquals(template.getId(), service.resolveTemplateId("missing"));
-        verify(templates).findFirstByOrderByCreatedAtAscIdAsc();
+    @Test void unknownIdentifierNeverSubstitutesAnotherTemplate() {
+        assertNull(service.resolveTemplateId("missing"));
+        verify(templates, never()).findFirstByOrderByCreatedAtAscIdAsc();
         verify(templates, never()).findAll();
     }
 
@@ -62,7 +61,7 @@ class WeddingInvitationServiceTest {
         assertNull(service.resolveTemplateId("missing"));
         assertNull(service.resolveTemplateId(" "));
         assertNull(service.resolveTemplateId(null));
-        verify(templates, times(1)).findFirstByOrderByCreatedAtAscIdAsc();
+        verify(templates, never()).findFirstByOrderByCreatedAtAscIdAsc();
         verify(templates, never()).findAll();
     }
 

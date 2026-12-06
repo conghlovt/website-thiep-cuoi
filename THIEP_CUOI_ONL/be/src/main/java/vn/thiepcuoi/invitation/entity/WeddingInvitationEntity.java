@@ -16,6 +16,10 @@ import java.util.UUID;
 @Entity
 @Table(name = "wedding_invitations")
 public class WeddingInvitationEntity {
+    @Column(nullable = false)
+    private int documentSchemaVersion = 1;
+    public int getDocumentSchemaVersion(){return documentSchemaVersion;}
+    public void setDocumentSchemaVersion(int version){documentSchemaVersion=version;}
 
     @Id
     @Column(name = "id", nullable = false, updatable = false)
@@ -118,6 +122,32 @@ public class WeddingInvitationEntity {
 
     @Column(name = "updated_at", nullable = false)
     private Instant updatedAt;
+
+    @Column(name = "draft_revision", nullable = false)
+    private long draftRevision;
+
+    @Column(name = "published_revision")
+    private Long publishedRevision;
+
+    @Column(name = "published_at")
+    private Instant publishedAt;
+
+    @JdbcTypeCode(SqlTypes.JSON)
+    @Column(name = "published_snapshot", columnDefinition = "jsonb")
+    private String publishedSnapshot;
+
+    @jakarta.persistence.Version
+    @Column(name = "lock_version", nullable = false)
+    private long lockVersion;
+
+    public long getDraftRevision() { return draftRevision; }
+    public void setDraftRevision(long value) { draftRevision = value; }
+    public Long getPublishedRevision() { return publishedRevision; }
+    public void setPublishedRevision(Long value) { publishedRevision = value; }
+    public Instant getPublishedAt() { return publishedAt; }
+    public void setPublishedAt(Instant value) { publishedAt = value; }
+    public String getPublishedSnapshot() { return publishedSnapshot; }
+    public void setPublishedSnapshot(String value) { publishedSnapshot = value; }
 
     @PrePersist
     protected void onCreate() {

@@ -54,7 +54,9 @@ public class GuestEntity {
             this.salutation = "Bạn";
         }
         if (this.inviteToken == null) {
-            this.inviteToken = UUID.randomUUID().toString().replace("-", "").substring(0, 16);
+            byte[] random = new byte[24];
+            new java.security.SecureRandom().nextBytes(random);
+            this.inviteToken = java.util.Base64.getUrlEncoder().withoutPadding().encodeToString(random);
         }
         Instant now = Instant.now();
         this.createdAt = now;

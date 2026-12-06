@@ -1,0 +1,46 @@
+{
+  "browser": "chrome",
+  "rows": [
+    {
+      "name": "Canvas network failure exposes a named alert and a 44px retry action",
+      "passed": true,
+      "text": "Không tải được mẫu thiệp. Kiểm tra kết nối rồi thử lại; bản nháp của bạn vẫn được giữ nguyên.\n\nThử tải lại mẫu thiệp",
+      "buttonHeight": 44,
+      "hidden": "true"
+    },
+    {
+      "name": "Enter retries the canvas and restores invitation content",
+      "passed": true
+    },
+    {
+      "name": "Resize, panel interaction and title edits preserve the canvas document",
+      "passed": true
+    },
+    {
+      "name": "Preview network failure exposes an alert and retry",
+      "passed": true
+    },
+    {
+      "name": "Space retries the preview and restores invitation content",
+      "passed": true
+    },
+    {
+      "name": "Escape closes the recovered preview",
+      "passed": true
+    },
+    {
+      "name": "A pending preview offers retry after eight seconds",
+      "passed": true
+    },
+    {
+      "name": "A pending preview reports failure after twenty seconds",
+      "passed": true
+    },
+    {
+      "name": "Enter recovers a timed-out preview",
+      "passed": true
+    }
+  ],
+  "failedRequestCount": 3,
+  "exceptions": []
+}

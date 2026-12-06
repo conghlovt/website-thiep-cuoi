@@ -81,3 +81,23 @@ Lưu trên thiết bị, xác nhận máy chủ và phiên bản xuất bản l�
 ## Do's and Don'ts
 
 Giữ nội dung, ảnh, font, lịch và animation của mẫu. Dùng mẫu thực để đối chiếu; không tự sửa ngày hoặc suy đoán tên cô dâu/chú rể. Không báo đồng bộ bằng navigator.onLine; không ghi đè thay đổi phát sinh trong lúc lưu. Không áp chuyển động của trang marketing vào vùng thao tác.
+
+## Hardening112
+
+Upload label là containing block của input file ẩn để không tạo overflow ra ngoài workspace. Hành động mở Thuộc tính tách khỏi focus nhập liệu; shortcut checklist phải chuyển cả công cụ và bảng compact. Mục chọn có pressed state, layer/ảnh/bản đồ/lịch có nút bàn phím riêng. Vùng bấm compact44px; swatch vẫn thể hiện màu thật.
+
+Giờ lễ xếp một cột trong panel hẹp, QR có thể xuống dòng. Khi chạy thử ở màn hình thấp, dành chỗ cho canvas bằng cách ẩn shortcut ảnh/hint và thu thanh điều khiển; các công cụ vẫn có trong Nội dung. Không dùng chuyển động hoặc blur trang trí trên thanh chạy thử.
+
+Canvas và preview có báo tải chậm8s, lỗi20s và hành động Retry44px không bị scale. Chỉ retry/đổi nguồn có chủ đích tạo iframe mới. Toast dùng manual popover, có live status và không nhận focus/pointer; Clipboard chỉ xác nhận sau promise thành công.
+
+Tên/vai/ngày khởi tạo lấy từ binding mẫu đã đối chiếu; lịch trang trí đầu tiên không được ghi đè ngày lễ. `personalizedFields` chỉ ghi sau thao tác sửa rõ ràng, không coi default là dữ liệu khách đã xác nhận và không tự di trú bản nháp cũ.
+
+## Minimal113
+
+Ưu tiên canvas và một hành động chính Xuất bản. Xem trước/Lưu nháp là hành động phụ; số mục đã sửa nằm trong menu tùy chọn. Rail bỏ badge trang trí nhưng giữ tên công cụ và pressed state.
+
+Thông tin chung luôn hiện. Nội dung theo từng phần dùng native details/summary, mặc định thu gọn; tìm kiếm mở các phần phù hợp. Checklist và vị trí ảnh là các nhóm mở rộng có nhãn, không unmount control khi thu gọn. Checklist giữ đủ sáu lối vào; nút publish/preview trùng trong inspector đã được gom về header và cửa sổ Xem trước.
+
+Canvas chỉ hiện Chạy thử, Thêm và thu phóng. Menu Thêm dùng native popover, đặt cạnh nút khi mở, giữ đủ hạt rơi/nhạc/animation/bìa/QR/lên đầu/xuống cuối. Escape trả focus; menu thoát vùng overflow của dock. Không có animation trang trí mới.
+
+Nhóm form phẳng, ít nền màu và bóng. Bảng thuộc tính chỉ hiển thị lựa chọn phù hợp với node đang chọn. Sidebars desktop rộng300px ở màn hình lớn; compact vẫn dùng dialog và vùng bấm đã kiểm tra trong112. Shell này không thay phong cách của mẫu thiệp.

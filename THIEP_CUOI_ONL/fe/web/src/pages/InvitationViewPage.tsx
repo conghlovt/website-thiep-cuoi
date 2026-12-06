@@ -1,11 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Link, useParams, useSearchParams } from 'react-router-dom';
-import { getCineLovePageBySlug } from '../features/cinelove-editor/cineLoveAutosave';
+import { useParams, useSearchParams } from 'react-router-dom';
 import type { CineLoveNodeOverride, CineLovePageSettings } from '../features/cinelove-editor/cineLoveTypes';
 import {
   applyDesignStateToCanvas,
   injectCineLoveEditorStyles,
   setupCineLoveCinematicReveals,
+  scanCineLoveNodes,
+  stopCineLoveSlowAutoScroll,
 } from '../features/cinelove-editor/cineLoveCanvasBridge';
 import { ChineseLuxuryInvitation } from '../features/invitation/ChineseLuxuryInvitation';
 import { INITIAL_EDITOR_DATA, extractShortName, type InvitationEditorData } from '../features/editor/editorConstants';
@@ -14,6 +15,7 @@ import {
   cleanTemplateWatermarks,
   getTemplateScrollRoot,
   startMotionDemo,
+  stopMotionDemo,
   triggerOpenEnvelope,
 } from '../features/invitation/templateDomSync';
 import { WEDDING_TEMPLATES } from '../services/catalogData';
@@ -21,15 +23,32 @@ import { invitationService, type WeddingInvitationDto } from '../services/invita
 import { ApiError } from '../services/apiClient';
 import { PublicRouteState } from '../components/common/PublicRouteState';
 import { findWeddingTemplate, resolvePublicTemplate } from '../services/templateIdentity';
+import { guestService } from '../services/guestService';
+import { applyEditorGuestGreeting } from '../features/cinelove-editor/editorGuestGreeting';
+import { disposeEditorCountdown } from '../features/cinelove-editor/editorCountdown';
+import { PublicInvitationEngagement } from '../features/invitation/PublicInvitationEngagement';
 
 function safeParse(json?: string | null): Partial<InvitationEditorData> | null {
   if (!json) return null;
   try {
     const parsed = JSON.parse(json);
-    return parsed && typeof parsed === 'object' ? parsed : null;
+    return parsed && typeof parsed === 'object' && !Array.isArray(parsed) ? parsed : null;
   } catch {
     return null;
   }
+}
+
+/** The retired structured editor has its own renderer. Never show an untouched
+ * catalog demo in place of a saved structured invitation or an unknown engine. */
+function publishedFormat(editorData?: string): 'canvas' | 'structured' | 'unsupported' {
+  if (!editorData) return 'structured'; // Pre-editor invitations only stored DTO fields.
+  try {
+    const value = JSON.parse(editorData);
+    if (!value || typeof value !== 'object' || Array.isArray(value)) return 'unsupported';
+    if (value.engine === 'CINELOVE_CANVAS_V1') return readPublishedCanvas(editorData) ? 'canvas' : 'unsupported';
+    if (value.engine !== undefined) return 'unsupported';
+    return ['groomFullName', 'brideFullName', 'groomShortName', 'brideShortName'].some(key => typeof value[key] === 'string') ? 'structured' : 'unsupported';
+  } catch { return 'unsupported'; }
 }
 
 function readPublishedCanvas(editorData?: string) {
@@ -59,22 +78,28 @@ function mergeFromDto(dto: WeddingInvitationDto): InvitationEditorData {
 
   const base: InvitationEditorData = {
     ...INITIAL_EDITOR_DATA,
-    groomFullName: dto.groomName || INITIAL_EDITOR_DATA.groomFullName,
-    brideFullName: dto.brideName || INITIAL_EDITOR_DATA.brideFullName,
+    // Empty legacy fields stay empty; sample people, dates, photos and bank
+    // accounts are creation defaults, never a substitute for published data.
+    heroPhoto: '', groomPhoto: '', bridePhoto: '', galleryImages: [],
+    groomFather: '', groomMother: '', groomAddress: '', brideFather: '', brideMother: '', brideAddress: '',
+    ceremonies: [], timelineEvents: [], bankAccounts: [], dresscodeColors: [], rsvpQuestions: [],
+    guestReceptionTime: '', banquetTime: '',
+    groomFullName: dto.groomName || '',
+    brideFullName: dto.brideName || '',
     groomShortName: dto.groomShortName || '',
     brideShortName: dto.brideShortName || '',
-    groomBirthOrder: dto.groomBirthOrder || INITIAL_EDITOR_DATA.groomBirthOrder,
-    brideBirthOrder: dto.brideBirthOrder || INITIAL_EDITOR_DATA.brideBirthOrder,
+    groomBirthOrder: dto.groomBirthOrder || '',
+    brideBirthOrder: dto.brideBirthOrder || '',
     brideFirst: dto.brideFirst ?? false,
-    date: dtoDate || INITIAL_EDITOR_DATA.date,
-    time: dtoTime || INITIAL_EDITOR_DATA.time,
-    partyVenueTitle: dto.venueName || INITIAL_EDITOR_DATA.partyVenueTitle,
-    address: dto.venueAddress || INITIAL_EDITOR_DATA.address,
-    mapAddress: dto.mapUrl || dto.venueAddress || INITIAL_EDITOR_DATA.mapAddress,
-    customAnnouncementText: dto.invitationMessage || INITIAL_EDITOR_DATA.customAnnouncementText,
-    musicTrackId: dto.musicTrackId || INITIAL_EDITOR_DATA.musicTrackId,
+    date: dtoDate || '',
+    time: dtoTime || '',
+    partyVenueTitle: dto.venueName || '',
+    address: dto.venueAddress || '',
+    mapAddress: dto.mapUrl || dto.venueAddress || '',
+    customAnnouncementText: dto.invitationMessage || '',
+    musicTrackId: dto.musicTrackId || '',
     envelopeGreeting: dto.envelopeGreeting || INITIAL_EDITOR_DATA.envelopeGreeting,
-    thankYouNote: dto.thankYouNote || INITIAL_EDITOR_DATA.thankYouNote,
+    thankYouNote: dto.thankYouNote || '',
     slug: dto.slug,
   };
   return { ...base, ...fromEditor } as InvitationEditorData;
@@ -84,30 +109,29 @@ export function InvitationViewPage() {
   const { slug } = useParams<{ slug: string }>();
   const [params] = useSearchParams();
   const [dto, setDto] = useState<WeddingInvitationDto | null>(null);
-  const [loading, setLoading] = useState(Boolean(slug));
   const [loadError, setLoadError] = useState<'missing' | 'network' | null>(null);
   const [retryRevision, setRetryRevision] = useState(0);
   const [serverTemplateId, setServerTemplateId] = useState<string>();
   const [loadedSlug, setLoadedSlug] = useState<string>();
-  const [isIframeReady, setIsIframeReady] = useState(false);
+  const [readyCanvasKey, setReadyCanvasKey] = useState<string>();
+  const [canvasErrorKey, setCanvasErrorKey] = useState<string>();
+  const [recipient, setRecipient] = useState<string>();
   const iframeRef = useRef<HTMLIFrameElement | null>(null);
+  const publicCleanup = useRef<(() => void) | null>(null);
 
-  const skipCover = params.get('open') === 'true';
+  const skipCover = !slug && params.get('open') === 'true';
+  const guestToken = params.get('g') || '';
+  const publicRequestKey = `${slug || ''}:${guestToken}:${retryRevision}`;
+  const canvasReadinessKey = slug ? publicRequestKey : `${params}:${retryRevision}`;
+  const isIframeReady = readyCanvasKey === canvasReadinessKey;
+  const publishedCanvas = useMemo(() => readPublishedCanvas(dto?.editorData), [dto?.editorData]);
+  const publicFormat = slug && dto ? publishedFormat(dto.editorData) : undefined;
 
-  // Kiểm tra xem slug có thuộc Page CineLove đã tạo trong hệ thống hay không
-  const cineLovePage = useMemo(() => {
-    if (!slug) return null;
-    return getCineLovePageBySlug(slug);
-  }, [slug]);
-
-  const templateId =
-    params.get('templateId') ||
-    cineLovePage?.publishedSourceTemplateId || cineLovePage?.sourceTemplateId ||
-    dto?.templateId ||
-    slug;
+  // Public slugs are authoritative server snapshots, never local drafts or query overrides.
+  const templateId = slug ? dto?.templateId : params.get('templateId') || undefined;
   const template = useMemo(() => {
     const remote = readPublishedCanvas(dto?.editorData);
-    const found = [templateId, cineLovePage?.publishedTemplateCode, cineLovePage?.templateCode, remote?.sourceTemplateId, remote?.templateCode, serverTemplateId].map(value => findWeddingTemplate(value)).find(Boolean);
+    const found = [templateId, remote?.sourceTemplateId, remote?.templateCode, serverTemplateId].map(value => findWeddingTemplate(value)).find(Boolean);
     if (found) return found;
     if (slug) return undefined;
     if (templateId) {
@@ -132,9 +156,10 @@ export function InvitationViewPage() {
       if (found) return found;
     }
     return WEDDING_TEMPLATES[0];
-  }, [templateId, cineLovePage?.publishedTemplateCode, cineLovePage?.templateCode, dto?.editorData, serverTemplateId, slug]);
+  }, [templateId, dto?.editorData, serverTemplateId, slug]);
 
   const previewData = useMemo(() => {
+    if (slug) return null;
     if (params.get('draft') === '1' && template) {
       try {
         return safeParse(localStorage.getItem(`thiepcuoi_draft_${template.id}`));
@@ -143,25 +168,34 @@ export function InvitationViewPage() {
       }
     }
     return safeParse(params.get('editorData'));
-  }, [params, template]);
+  }, [params, template, slug]);
 
-  const guestName = params.get('khach') || params.get('guest') || undefined;
+  const guestName = slug ? recipient : params.get('khach') || params.get('guest') || undefined;
 
   useEffect(() => {
-    if (!slug || cineLovePage) {
-      setLoading(false);
-      return;
-    }
+    if (!slug) return;
     let alive = true;
     const controller = new AbortController();
-    setLoading(true);
-    setLoadError(null);
-    setServerTemplateId(undefined);
+    const timeout = window.setTimeout(() => {
+      if (!alive) return;
+      setDto(null); setLoadError('network'); setLoadedSlug(publicRequestKey);
+      alive = false; controller.abort();
+    }, 20000);
     invitationService
-      .getPublicInvitation(slug)
+      .getPublicInvitation(slug, controller.signal)
       .then(async res => {
         if (!alive) return;
         const valid = res && res.id && res.isPublished !== false;
+        if (valid && guestToken) {
+          try {
+            const context = await guestService.resolve(slug, guestToken, controller.signal);
+            if (!alive) return;
+            setRecipient(context.greeting);
+          } catch (error) {
+            if (alive) { setDto(null); setLoadError(error instanceof ApiError && [404,410].includes(error.status) ? 'missing' : 'network'); }
+            return;
+          }
+        } else setRecipient(undefined);
         setDto(valid ? res : null);
         if (!valid) { setLoadError('missing'); return; }
         const remote = readPublishedCanvas(res.editorData);
@@ -170,12 +204,20 @@ export function InvitationViewPage() {
         if (alive) setServerTemplateId(resolved?.id);
       })
       .catch(error => { if (alive) { setDto(null); setLoadError(error instanceof ApiError && [404,410].includes(error.status) ? 'missing' : 'network'); } })
-      .finally(() => { if (alive) { setLoadedSlug(slug); setLoading(false); } });
+      .finally(() => { window.clearTimeout(timeout); if (alive) setLoadedSlug(publicRequestKey); });
     return () => {
       alive = false;
+      window.clearTimeout(timeout);
       controller.abort();
     };
-  }, [slug, cineLovePage, retryRevision]);
+  }, [slug, guestToken, publicRequestKey, retryRevision]);
+
+  useEffect(() => () => { publicCleanup.current?.(); publicCleanup.current = null; }, [canvasReadinessKey]);
+  useEffect(() => {
+    if (!template?.demoUrl || (slug && publicFormat !== 'canvas') || isIframeReady || canvasErrorKey === canvasReadinessKey || (slug && loadedSlug !== publicRequestKey)) return;
+    const timeout = window.setTimeout(() => setCanvasErrorKey(canvasReadinessKey), 20000);
+    return () => window.clearTimeout(timeout);
+  }, [template?.demoUrl, publicFormat, isIframeReady, canvasErrorKey, canvasReadinessKey, slug, loadedSlug, publicRequestKey]);
 
   const data = useMemo<InvitationEditorData>(() => {
     const merged = dto ? mergeFromDto(dto) : { ...INITIAL_EDITOR_DATA };
@@ -188,25 +230,28 @@ export function InvitationViewPage() {
   }, [dto, previewData]);
 
   useEffect(() => {
-    if (slug && !cineLovePage && (!dto || loadedSlug !== slug)) return;
-    if (cineLovePage) {
-      document.title = cineLovePage.publishedSettings?.pageName || cineLovePage.settings.pageName;
-    } else {
-      document.title = `Thiệp cưới ${data.groomShortName} & ${data.brideShortName}`;
-    }
-  }, [cineLovePage, data.groomShortName, data.brideShortName, slug, dto, loadedSlug]);
+    if (slug && (!dto || loadedSlug !== publicRequestKey)) return;
+    const shared = publishedCanvas?.settings.sharedData;
+    document.title = `Thiệp cưới ${shared?.groomName || data.groomShortName} & ${shared?.brideName || data.brideShortName}`;
+  }, [data.groomShortName, data.brideShortName, publishedCanvas, slug, dto, loadedSlug, publicRequestKey]);
 
   const handleIframeLoad = () => {
     try {
       const doc = iframeRef.current?.contentDocument;
       if (!doc) return;
+      publicCleanup.current?.();
+      const timers: number[] = [], disposers: (() => void)[] = [];
+      publicCleanup.current = () => { timers.forEach(window.clearTimeout); disposers.forEach(dispose => dispose()); stopMotionDemo(doc); stopCineLoveSlowAutoScroll(doc); disposeEditorCountdown(doc); };
+      const later = (work: () => void, ms: number) => timers.push(window.setTimeout(() => { if (iframeRef.current?.contentDocument === doc) work(); }, ms));
       cleanTemplateWatermarks(doc);
 
       const remoteCanvas = readPublishedCanvas(dto?.editorData);
-      if (cineLovePage || remoteCanvas) {
+      if (remoteCanvas) {
         // Ưu tiên hiển thị bản Published (publishedDesignState) để tách biệt với các chỉnh sửa nháp chưa xuất bản
-        const activeState = cineLovePage ? cineLovePage.publishedDesignState || cineLovePage.designState : remoteCanvas!.designState;
-        const activeSettings = cineLovePage ? cineLovePage.publishedSettings || cineLovePage.settings : remoteCanvas!.settings;
+        const activeState = remoteCanvas.designState;
+        const activeSettings = remoteCanvas.settings;
+        const sourceNodes = scanCineLoveNodes(doc);
+        if (!sourceNodes.length) throw new Error('Source invitation did not load.');
 
         const applyPublished = () => {
           injectCineLoveEditorStyles(
@@ -219,7 +264,8 @@ export function InvitationViewPage() {
             },
             activeState
           );
-          applyDesignStateToCanvas(doc, activeState, activeSettings, false);
+          applyDesignStateToCanvas(doc, activeState, activeSettings, false, sourceNodes);
+          applyEditorGuestGreeting(doc, guestName || activeSettings.guestGreetingPlaceholder || 'Quý khách');
         };
         applyPublished();
 
@@ -237,28 +283,28 @@ export function InvitationViewPage() {
         );
 
         // Gắn sự kiện mở thiệp: mở cánh cổng & phong bì mượt mà, kích hoạt ảnh nở nhẹ
-        bindOpeningAndAutoScroll(doc, () => {
+        disposers.push(bindOpeningAndAutoScroll(doc, () => {
           triggerOpenEnvelope(doc);
           if (activeSettings.autoScroll || params.get('demo') === '1' || params.get('autoscroll') === '1' || params.get('play') === 'true') {
-            startMotionDemo(doc, { speed: 34, delayAfterOpenMs: 1400 });
+            startMotionDemo(doc, { speed: 34, delayAfterOpenMs: 0 });
           }
-        });
+        }));
 
         // Đợi DOM & ảnh tiệc cưới gán xong ổn định trước khi mở màn hình, chống hiện tượng nhảy ảnh cũ
-        window.setTimeout(() => {
+        later(() => {
           applyPublished();
-          setIsIframeReady(true);
+          setReadyCanvasKey(canvasReadinessKey);
           setupCineLoveCinematicReveals(doc, false, template?.slug || template?.id);
           if (skipCover || activeSettings.openingEffect === 'direct') {
             triggerOpenEnvelope(doc);
             if (activeSettings.autoScroll || params.get('demo') === '1' || params.get('autoscroll') === '1' || params.get('play') === 'true') {
-              startMotionDemo(doc, { speed: 34, delayAfterOpenMs: 1400 });
+              startMotionDemo(doc, { speed: 34, delayAfterOpenMs: 0 });
             }
           }
         }, 120);
 
-        window.setTimeout(applyPublished, 650);
-        window.setTimeout(applyPublished, 1200);
+        later(applyPublished, 650);
+        later(applyPublished, 1200);
       } else {
         // Bắt sự kiện lăn chuột trên iframe để luôn cuộn trơn tru container thiệp
         doc.addEventListener(
@@ -273,27 +319,27 @@ export function InvitationViewPage() {
           { passive: true }
         );
 
-        bindOpeningAndAutoScroll(doc, () => {
+        disposers.push(bindOpeningAndAutoScroll(doc, () => {
           triggerOpenEnvelope(doc);
           if (params.get('demo') === '1' || params.get('autoscroll') === '1' || params.get('play') === 'true') {
-            startMotionDemo(doc, { speed: 34, delayAfterOpenMs: 1200 });
+            startMotionDemo(doc, { speed: 34, delayAfterOpenMs: 0 });
           }
-        });
+        }));
         setupCineLoveCinematicReveals(doc, false, template?.slug || template?.id);
-        setIsIframeReady(true);
+        setReadyCanvasKey(canvasReadinessKey);
         if (skipCover) {
           triggerOpenEnvelope(doc);
           if (params.get('demo') === '1' || params.get('autoscroll') === '1' || params.get('play') === 'true') {
-            startMotionDemo(doc, { speed: 34, delayAfterOpenMs: 1200 });
+            startMotionDemo(doc, { speed: 34, delayAfterOpenMs: 0 });
           }
         }
       }
     } catch {
-      setIsIframeReady(true);
+      setCanvasErrorKey(canvasReadinessKey);
     }
   };
 
-  if (loading || (slug && !cineLovePage && loadedSlug !== slug)) {
+  if (slug && loadedSlug !== publicRequestKey) {
     return (
       <div className="flex min-h-screen items-center justify-center bg-[#65000F]" role="status" aria-label="Đang tải thiệp cưới">
         <span
@@ -306,36 +352,20 @@ export function InvitationViewPage() {
     );
   }
 
-  if (slug && !cineLovePage && !dto) {
+  if (slug && !dto) {
     return <PublicRouteState standalone title={loadError === 'network' ? 'Chưa tải được thiệp' : 'Không tìm thấy thiệp'} description={loadError === 'network' ? 'Kết nối chưa sẵn sàng. Vui lòng thử lại để mở đúng thiệp từ đường dẫn của bạn.' : 'Đường dẫn này không tồn tại hoặc thiệp chưa được công khai. Hãy kiểm tra lại đường dẫn với người gửi.'} onRetry={loadError === 'network' ? () => setRetryRevision(value => value + 1) : undefined} />;
   }
   if (slug && !template) return <PublicRouteState standalone title="Chưa mở được mẫu thiệp" description="Chưa xác định được mẫu tương ứng với thiệp này. Vui lòng thử lại hoặc kiểm tra với người gửi." onRetry={() => setRetryRevision(value => value + 1)} />;
-
-  // Nếu trang thiệp ở trạng thái tạm khóa (expired)
-  if (cineLovePage && cineLovePage.settings.status === 'expired') {
-    return (
-      <div className="flex min-h-screen flex-col items-center justify-center bg-gray-950 p-6 text-center text-white">
-        <h1 className="text-2xl font-bold">Trang thiệp cưới này hiện đã tạm khóa</h1>
-        <p className="mt-2 max-w-md text-xs text-gray-400">
-          Chủ nhân của tấm thiệp đã chuyển trạng thái thiệp sang tạm khóa hoặc hết hạn hiển thị.
-        </p>
-        <Link
-          to="/pages"
-          className="mt-5 rounded-full bg-[#e11d48] px-5 py-2 text-xs font-semibold text-white"
-        >
-          Quản lý thiệp của tôi
-        </Link>
-      </div>
-    );
-  }
+  if (publicFormat === 'unsupported') return <PublicRouteState standalone title="Chưa đọc được dữ liệu thiệp" description="Dữ liệu đã lưu chưa tương thích. Vui lòng liên hệ người gửi để kiểm tra lại bản thiệp; nội dung đã lưu vẫn được giữ nguyên." />;
 
   const mode = params.get('mode');
-  const activeDemoUrl = cineLovePage?.publishedRevision != null ? template?.demoUrl : cineLovePage?.demoUrl || template?.demoUrl;
+  const activeDemoUrl = template?.demoUrl;
+  if (canvasErrorKey === canvasReadinessKey) return <PublicRouteState standalone title="Chưa tải được nội dung thiệp" description="Mẫu gốc chưa sẵn sàng. Hãy thử tải lại để xem đúng nội dung đã xuất bản." onRetry={() => setRetryRevision(value => value + 1)} />;
 
-  if (activeDemoUrl && mode !== 'react') {
+  if (activeDemoUrl && (slug ? publicFormat === 'canvas' : mode !== 'react')) {
     const iframeParams = new URLSearchParams();
     if (skipCover) iframeParams.set('open', 'true');
-    if (guestName) iframeParams.set('khach', guestName);
+    if (!slug && guestName) iframeParams.set('khach', guestName);
     const iframeQuery = iframeParams.toString();
     const iframeSrc = iframeQuery ? `${activeDemoUrl}?${iframeQuery}` : activeDemoUrl;
 
@@ -348,7 +378,7 @@ export function InvitationViewPage() {
               <span className="absolute text-2xl font-serif text-amber-200">囍</span>
             </div>
             <p className="font-serif text-base font-semibold tracking-wider text-rose-100">
-              {cineLovePage?.settings.pageName || 'Đang mở thiệp cưới...'}
+              {'Đang mở thiệp cưới...'}
             </p>
             <p className="mt-1 text-xs text-rose-200/60">Gửi trọn yêu thương & hạnh phúc trăm năm</p>
           </div>
@@ -356,9 +386,9 @@ export function InvitationViewPage() {
 
         <iframe
           ref={iframeRef}
-          key={`${cineLovePage?.pageId || template?.id}-${skipCover ? 'open' : 'cover'}`}
+          key={`${dto?.id || template?.id}-${skipCover ? 'open' : 'cover'}:${retryRevision}`}
           src={iframeSrc}
-          title={`Thiệp cưới - ${cineLovePage?.settings.pageName || template?.name}`}
+          title={`Thiệp cưới - ${template?.name}`}
           style={{
             opacity: isIframeReady ? 1 : 0,
             transition: 'opacity 0.35s ease',
@@ -366,13 +396,16 @@ export function InvitationViewPage() {
           className="h-full w-full border-0 bg-white"
           allow="autoplay; fullscreen"
           onLoad={handleIframeLoad}
+          onError={() => setCanvasErrorKey(canvasReadinessKey)}
         />
+        {dto && publishedCanvas && <PublicInvitationEngagement key={`${dto.id}:${retryRevision}`} settings={publishedCanvas.settings} invitationId={dto.id} guestToken={guestToken || undefined} recipient={guestName} iframe={iframeRef} ready={isIframeReady} />}
       </div>
     );
   }
 
   return (
     <ChineseLuxuryInvitation
+      key={dto?.id || template?.id}
       data={data}
       template={template}
       invitationId={dto?.id}

@@ -1,0 +1,57 @@
+{
+  "checks": [
+    {
+      "name": "Real source with explicit printed roles initializes matching names",
+      "passed": true,
+      "evidence": {
+        "groom": "Anh Tuấn",
+        "bride": "Thu Trang"
+      }
+    },
+    {
+      "name": "Unverified source does not guess original bride/groom roles",
+      "passed": true
+    },
+    {
+      "name": "Compatibility UI explains the manual association before bulk edits",
+      "passed": true
+    },
+    {
+      "name": "A deliberate user association initializes an empty common field with the selected text",
+      "passed": true,
+      "evidence": {
+        "expectedId": "gGIGEA6OsO",
+        "boundIds": [
+          "gGIGEA6OsO"
+        ],
+        "valueLength": 8,
+        "sourceLength": 8
+      }
+    },
+    {
+      "name": "Linking one role does not guess or overwrite the other role",
+      "passed": true
+    },
+    {
+      "name": "Manually linked source text follows the actual common form",
+      "passed": true,
+      "evidence": {
+        "field": "Nguyễn Hoàng Minh Thư QA",
+        "override": "Nguyễn Hoàng Minh Thư QA",
+        "rendered": "Nguyễn Hoàng Minh Thư QA",
+        "focus": {
+          "iframeHasFocus": false,
+          "sameActiveElement": false,
+          "hostActive": "editor-bride-name"
+        }
+      }
+    },
+    {
+      "name": "No browser runtime exception",
+      "passed": true,
+      "evidence": []
+    }
+  ],
+  "passed": 7,
+  "total": 7
+}

@@ -1,0 +1,204 @@
+{
+  "startedAt": "2026-12-05T18:09:31.119Z",
+  "method": "Actual browser render at six states; automation asserts structure, data and motion metadata. Screenshots require visual review; unresolved semantics stay explicit.",
+  "templates": [
+    {
+      "templateId": "cl-thiep-cuoi-42",
+      "code": "C42",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 102,
+            "imageErrors": []
+          },
+          "shot": "C42-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C42-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C42-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "decodedImage": {
+              "width": 1024,
+              "height": 1536
+            },
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C42-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "decodedImage": {
+              "width": 1024,
+              "height": 1536
+            },
+            "imageErrors": []
+          },
+          "shot": "C42-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "decodedImage": {
+              "width": 1024,
+              "height": 1536
+            },
+            "imageErrors": []
+          },
+          "shot": "C42-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    },
+    {
+      "templateId": "cl-thiep-cuoi-44",
+      "code": "C44",
+      "states": [
+        {
+          "name": "original",
+          "passed": true,
+          "evidence": {
+            "nodes": 73,
+            "imageErrors": []
+          },
+          "shot": "C44-1-original.jpg"
+        },
+        {
+          "name": "untouched-editor",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "protectedStyleDifferences": [],
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ]
+          },
+          "shot": "C44-2-editor.jpg"
+        },
+        {
+          "name": "edited-information",
+          "passed": true,
+          "evidence": {
+            "linkedNameNodes": 0,
+            "linkedNamesCorrect": true,
+            "unverifiedFields": [
+              "brideName",
+              "groomName",
+              "weddingDate"
+            ],
+            "sourceUnchanged": true
+          },
+          "shot": "C44-3-info.jpg"
+        },
+        {
+          "name": "changed-photo",
+          "passed": true,
+          "evidence": {
+            "actualOwnedImage": true,
+            "decodedImage": {
+              "width": 1024,
+              "height": 1536
+            },
+            "maskPreserved": true,
+            "sourceUnchanged": true
+          },
+          "shot": "C44-4-photo.jpg"
+        },
+        {
+          "name": "preview",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "coverPending": false,
+            "decodedImage": {
+              "width": 1024,
+              "height": 1536
+            },
+            "imageErrors": []
+          },
+          "shot": "C44-5-preview.jpg"
+        },
+        {
+          "name": "published",
+          "passed": true,
+          "evidence": {
+            "sourceUnchanged": true,
+            "revision": 1,
+            "coverWasPending": false,
+            "coverCompleted": true,
+            "actualOpenControl": true,
+            "decodedImage": {
+              "width": 1024,
+              "height": 1536
+            },
+            "imageErrors": []
+          },
+          "shot": "C44-6-published.jpg"
+        }
+      ],
+      "unverifiedFields": [
+        "brideName",
+        "groomName",
+        "weddingDate"
+      ],
+      "runtimeErrors": [],
+      "motionChanges": [],
+      "passed": true
+    }
+  ],
+  "catalogCount": 157,
+  "finishedAt": "2026-12-05T18:09:52.526Z",
+  "totalStates": 12,
+  "passedStates": 12
+}

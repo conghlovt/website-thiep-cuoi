@@ -10,30 +10,26 @@ export interface PublicWishItem {
 export interface AccountRsvpResponse extends PublicWishItem {
   invitationId: string;
   guestId?: string | null;
-  attendanceStatus: 'ATTENDING' | 'DECLINED';
+  attendanceStatus: 'ATTENDING' | 'DECLINED' | 'NONE';
+  eventId?: string;
+  responseKind?: 'RSVP' | 'WISH';
+  wishStatus?: 'VISIBLE' | 'PENDING' | 'HIDDEN';
   attendeeCount: number;
   needsShuttle: boolean;
   dietaryNote?: string | null;
   songRequest?: string | null;
 }
 
-export interface GuestResponseItem {
-  id: string;
-  invitationId: string;
-  respondentName: string;
-  attendanceStatus: 'ATTENDING' | 'DECLINED';
-  attendeeCount: number;
-  dietaryNote?: string;
-  wishMessage?: string;
-  isWishPublic: boolean;
-  createdAt: string;
-}
+export interface GuestResponseItem extends AccountRsvpResponse { isWishPublic?: boolean }
 
 export interface SubmitRsvpPayload {
   invitationId: string;
   guestId?: string;
   respondentName: string;
-  attendanceStatus: 'ATTENDING' | 'DECLINED';
+  attendanceStatus: 'ATTENDING' | 'DECLINED' | 'NONE';
+  guestToken?: string;
+  eventId?: string;
+  wishOnly?: boolean;
   attendeeCount: number;
   dietaryNote?: string;
   wishMessage?: string;
@@ -54,15 +50,22 @@ export interface GuestItem {
 }
 
 export const rsvpService = {
-  async submitRsvp(payload: SubmitRsvpPayload): Promise<GuestResponseItem> {
+  async moderateWish(invitationId: string, responseId: string, status: 'VISIBLE' | 'HIDDEN' | 'PENDING'): Promise<AccountRsvpResponse> {
+    return requestApi(`/api/v1/invitations/${encodeURIComponent(invitationId)}/rsvp/${encodeURIComponent(responseId)}/wish`, { method: 'PATCH', body: JSON.stringify({ status }) });
+  },
+  async removeWish(invitationId: string, responseId: string): Promise<void> {
+    await requestApi(`/api/v1/invitations/${encodeURIComponent(invitationId)}/rsvp/${encodeURIComponent(responseId)}/wish`, { method: 'DELETE' });
+  },
+  async submitRsvp(payload: SubmitRsvpPayload, signal?: AbortSignal): Promise<GuestResponseItem> {
     return requestApi<GuestResponseItem>(`/api/v1/invitations/${payload.invitationId}/rsvp`, {
       method: 'POST',
-      body: JSON.stringify(payload),
+      body: JSON.stringify({ needsShuttle: false, wishOnly: false, ...payload }),
+      signal,
     });
   },
 
-  async getPublicWishes(invitationId: string): Promise<PublicWishItem[]> {
-    return requestApi<PublicWishItem[]>(`/api/v1/invitations/${encodeURIComponent(invitationId)}/rsvp/public`);
+  async getPublicWishes(invitationId: string, signal?: AbortSignal): Promise<PublicWishItem[]> {
+    return requestApi<PublicWishItem[]>(`/api/v1/invitations/${encodeURIComponent(invitationId)}/rsvp/public`, { signal });
   },
 
   async getResponses(invitationId: string, signal?: AbortSignal): Promise<AccountRsvpResponse[]> {

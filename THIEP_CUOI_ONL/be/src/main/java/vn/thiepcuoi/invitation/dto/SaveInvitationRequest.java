@@ -58,9 +58,10 @@ public record SaveInvitationRequest(
 
         String thankYouNote,
 
-        String editorData,
+        @Size(max = 16777216) String editorData,
 
-        Boolean isPublished
+        Boolean isPublished,
+        @jakarta.validation.constraints.Min(0) Long expectedRevision
 ) {
 }
 
