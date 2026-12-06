@@ -1,0 +1,43 @@
+{
+  "checks": [
+    {
+      "name": "Mobile desktop-mode error/retry is44px outside scaling",
+      "passed": true,
+      "data": {
+        "height": 44,
+        "inScale": false,
+        "role": "alert",
+        "foreground": "rgb(255, 248, 239)",
+        "background": "rgb(121, 12, 36)",
+        "contrast": 10.536646268272252,
+        "source": {
+          "protocol": "http:",
+          "fault": "actual replacement document is empty, not a mocked React error state"
+        }
+      }
+    },
+    {
+      "name": "Early pause at zero retains transport and resumes correctly",
+      "passed": true,
+      "data": {
+        "pausedAt": 0,
+        "resumedAt": 1
+      }
+    },
+    {
+      "name": "Keyboard Tab and ShiftTab stay in native preview dialog",
+      "passed": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert(row.inside)\n"
+    }
+  ],
+  "failures": [
+    "Keyboard Tab and ShiftTab stay in native preview dialog"
+  ],
+  "shots": [
+    "browser-checks/after/error-mobile-desktop-mode.png",
+    "browser-checks/after/early-pause-zero.png"
+  ],
+  "writes": [],
+  "runtimeErrors": [],
+  "passed": false
+}

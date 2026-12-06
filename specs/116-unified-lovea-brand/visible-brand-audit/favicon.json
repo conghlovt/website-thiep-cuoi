@@ -1,0 +1,23 @@
+[
+  {
+    "path": "/favicon.svg",
+    "status": 200,
+    "mime": "image/svg+xml",
+    "sameAsLovea": true,
+    "vite": false
+  },
+  {
+    "path": "/favicon.ico",
+    "status": 200,
+    "mime": "image/svg+xml; charset=utf-8",
+    "sameAsLovea": true,
+    "vite": false
+  },
+  {
+    "path": "/media/lovea/lovea-mark.svg",
+    "status": 200,
+    "mime": "image/svg+xml",
+    "sameAsLovea": true,
+    "vite": false
+  }
+]

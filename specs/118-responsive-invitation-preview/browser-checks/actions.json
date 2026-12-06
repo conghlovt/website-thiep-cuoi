@@ -1,0 +1,523 @@
+{
+  "checks": [
+    {
+      "name": "Responsive controls stay44px and stage remains usable at seven sizes",
+      "passed": true,
+      "data": [
+        {
+          "width": 1440,
+          "overflow": 0,
+          "controlsOverflow": 0,
+          "stageHeight": 837,
+          "close": {
+            "x": 1364,
+            "y": 26,
+            "w": 44,
+            "h": 44
+          },
+          "targets": [
+            {
+              "label": "Di động",
+              "height": 44,
+              "width": 89.890625
+            },
+            {
+              "label": "Tablet",
+              "height": 44,
+              "width": 80.296875
+            },
+            {
+              "label": "Máy tính",
+              "height": 44,
+              "width": 95.328125
+            },
+            {
+              "label": "Phát lại từ đầu",
+              "height": 44,
+              "width": 88.375
+            },
+            {
+              "label": "Chạy trình diễn",
+              "height": 44,
+              "width": 105.046875
+            },
+            {
+              "label": "Xem mẫu gốc trong tab mới",
+              "height": 44,
+              "width": 96.953125
+            },
+            {
+              "label": "Đóng xem trước",
+              "height": 44,
+              "width": 44
+            },
+            {
+              "label": "",
+              "height": 44,
+              "width": 260
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "overflow": 0,
+          "controlsOverflow": 0,
+          "stageHeight": 809,
+          "close": {
+            "x": 692,
+            "y": 26,
+            "w": 44,
+            "h": 44
+          },
+          "targets": [
+            {
+              "label": "Di động",
+              "height": 44,
+              "width": 89.890625
+            },
+            {
+              "label": "Tablet",
+              "height": 44,
+              "width": 80.296875
+            },
+            {
+              "label": "Máy tính",
+              "height": 44,
+              "width": 95.328125
+            },
+            {
+              "label": "Phát lại từ đầu",
+              "height": 44,
+              "width": 88.375
+            },
+            {
+              "label": "Chạy trình diễn",
+              "height": 44,
+              "width": 105.046875
+            },
+            {
+              "label": "Xem mẫu gốc trong tab mới",
+              "height": 44,
+              "width": 96.953125
+            },
+            {
+              "label": "Đóng xem trước",
+              "height": 44,
+              "width": 44
+            },
+            {
+              "label": "",
+              "height": 44,
+              "width": 260
+            }
+          ]
+        },
+        {
+          "width": 601,
+          "overflow": 0,
+          "controlsOverflow": 0,
+          "stageHeight": 745,
+          "close": {
+            "x": 525,
+            "y": 26,
+            "w": 44,
+            "h": 44
+          },
+          "targets": [
+            {
+              "label": "Di động",
+              "height": 44,
+              "width": 89.890625
+            },
+            {
+              "label": "Tablet",
+              "height": 44,
+              "width": 80.296875
+            },
+            {
+              "label": "Máy tính",
+              "height": 44,
+              "width": 95.328125
+            },
+            {
+              "label": "Phát lại từ đầu",
+              "height": 44,
+              "width": 44
+            },
+            {
+              "label": "Chạy trình diễn",
+              "height": 44,
+              "width": 44
+            },
+            {
+              "label": "Xem mẫu gốc trong tab mới",
+              "height": 44,
+              "width": 44
+            },
+            {
+              "label": "Đóng xem trước",
+              "height": 44,
+              "width": 44
+            },
+            {
+              "label": "",
+              "height": 44,
+              "width": 260
+            }
+          ]
+        },
+        {
+          "width": 700,
+          "overflow": 0,
+          "controlsOverflow": 0,
+          "stageHeight": 745,
+          "close": {
+            "x": 624,
+            "y": 26,
+            "w": 44,
+            "h": 44
+          },
+          "targets": [
+            {
+              "label": "Di động",
+              "height": 44,
+              "width": 89.890625
+            },
+            {
+              "label": "Tablet",
+              "height": 44,
+              "width": 80.296875
+            },
+            {
+              "label": "Máy tính",
+              "height": 44,
+              "width": 95.328125
+            },
+            {
+              "label": "Phát lại từ đầu",
+              "height": 44,
+              "width": 44
+            },
+            {
+              "label": "Chạy trình diễn",
+              "height": 44,
+              "width": 44
+            },
+            {
+              "label": "Xem mẫu gốc trong tab mới",
+              "height": 44,
+              "width": 44
+            },
+            {
+              "label": "Đóng xem trước",
+              "height": 44,
+              "width": 44
+            },
+            {
+              "label": "",
+              "height": 44,
+              "width": 260
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "overflow": 0,
+          "controlsOverflow": 0,
+          "stageHeight": 639,
+          "close": {
+            "x": 334,
+            "y": 8,
+            "w": 44,
+            "h": 44
+          },
+          "targets": [
+            {
+              "label": "Di động",
+              "height": 44,
+              "width": 72.65625
+            },
+            {
+              "label": "Tablet",
+              "height": 44,
+              "width": 72.671875
+            },
+            {
+              "label": "Máy tính",
+              "height": 44,
+              "width": 72.671875
+            },
+            {
+              "label": "Phát lại từ đầu",
+              "height": 44,
+              "width": 44
+            },
+            {
+              "label": "Chạy trình diễn",
+              "height": 44,
+              "width": 44
+            },
+            {
+              "label": "Xem mẫu gốc trong tab mới",
+              "height": 44,
+              "width": 44
+            },
+            {
+              "label": "Đóng xem trước",
+              "height": 44,
+              "width": 44
+            },
+            {
+              "label": "",
+              "height": 44,
+              "width": 272.125
+            }
+          ]
+        },
+        {
+          "width": 320,
+          "overflow": 0,
+          "controlsOverflow": 0,
+          "stageHeight": 535,
+          "close": {
+            "x": 264,
+            "y": 8,
+            "w": 44,
+            "h": 44
+          },
+          "targets": [
+            {
+              "label": "Di động",
+              "height": 44,
+              "width": 49.328125
+            },
+            {
+              "label": "Tablet",
+              "height": 44,
+              "width": 49.34375
+            },
+            {
+              "label": "Máy tính",
+              "height": 44,
+              "width": 49.328125
+            },
+            {
+              "label": "Phát lại từ đầu",
+              "height": 44,
+              "width": 44
+            },
+            {
+              "label": "Chạy trình diễn",
+              "height": 44,
+              "width": 44
+            },
+            {
+              "label": "Xem mẫu gốc trong tab mới",
+              "height": 44,
+              "width": 44
+            },
+            {
+              "label": "Đóng xem trước",
+              "height": 44,
+              "width": 44
+            },
+            {
+              "label": "",
+              "height": 44,
+              "width": 202.125
+            }
+          ]
+        },
+        {
+          "width": 844,
+          "overflow": 0,
+          "controlsOverflow": 0,
+          "stageHeight": 241,
+          "close": {
+            "x": 772,
+            "y": 22,
+            "w": 44,
+            "h": 44
+          },
+          "targets": [
+            {
+              "label": "Di động",
+              "height": 44,
+              "width": 89.890625
+            },
+            {
+              "label": "Tablet",
+              "height": 44,
+              "width": 80.296875
+            },
+            {
+              "label": "Máy tính",
+              "height": 44,
+              "width": 95.328125
+            },
+            {
+              "label": "Phát lại từ đầu",
+              "height": 44,
+              "width": 44
+            },
+            {
+              "label": "Chạy trình diễn",
+              "height": 44,
+              "width": 44
+            },
+            {
+              "label": "Xem mẫu gốc trong tab mới",
+              "height": 44,
+              "width": 44
+            },
+            {
+              "label": "Đóng xem trước",
+              "height": 44,
+              "width": 44
+            },
+            {
+              "label": "",
+              "height": 44,
+              "width": 260
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Three real device widths change without replacing document",
+      "passed": true,
+      "data": [
+        {
+          "same": true,
+          "token": "same-document",
+          "width": 768,
+          "body": "rgb(248, 241, 231) none repeat scroll 0% 0% / auto padding-box border-box",
+          "source": "@media (min-width: 601px) { html, body { background: rgb(248, 241, 231) !important; } }",
+          "stage": "rgb(248, 241, 231) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "same": true,
+          "token": "same-document",
+          "width": 1200,
+          "body": "rgb(248, 241, 231) none repeat scroll 0% 0% / auto padding-box border-box",
+          "source": "@media (min-width: 601px) { html, body { background: rgb(248, 241, 231) !important; } }",
+          "stage": "rgb(248, 241, 231) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "same": true,
+          "token": "same-document",
+          "width": 390,
+          "body": "rgb(24, 19, 18) none repeat scroll 0% 0% / auto padding-box border-box",
+          "source": "@media (min-width: 601px) { html, body { background: rgb(248, 241, 231) !important; } }",
+          "stage": "rgb(248, 241, 231) none repeat scroll 0% 0% / auto padding-box border-box"
+        }
+      ]
+    },
+    {
+      "name": "Device controls support Space and Enter",
+      "passed": true
+    },
+    {
+      "name": "Long guest name updates preview only and stays inside field",
+      "passed": true,
+      "data": {
+        "value": "Gia đình Anh Tuấn và Chị Linh · Cùng những người thương",
+        "guest": true,
+        "font": "16px",
+        "overflow": 0
+      }
+    },
+    {
+      "name": "Original-template link retains identity and safe new-tab navigation",
+      "passed": true,
+      "data": {
+        "href": "/template/thiep-cuoi-39/preview?layout=feed",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      }
+    },
+    {
+      "name": "Invitation does not open or scroll until viewer acts",
+      "passed": true,
+      "data": {
+        "cover": true,
+        "visible": "visible",
+        "playing": "false",
+        "progress": false
+      }
+    },
+    {
+      "name": "Replay reloads once and preserves selected device",
+      "passed": true
+    },
+    {
+      "name": "Demo opens and shows inline progress instead of covering artwork",
+      "passed": true,
+      "data": {
+        "value": 1,
+        "noOverlay": true
+      }
+    },
+    {
+      "name": "Speed and mute controls update actual UI/media state",
+      "passed": true,
+      "data": {
+        "speed": "1.5",
+        "mutedLabel": true,
+        "muted": true
+      }
+    },
+    {
+      "name": "Pause retains transport and resume continues",
+      "passed": true,
+      "data": {
+        "paused": 1,
+        "resumed": 2
+      }
+    },
+    {
+      "name": "Stop removes transport and pending playback",
+      "passed": true
+    },
+    {
+      "name": "Demo RSVP submission stays in sandbox",
+      "passed": true
+    },
+    {
+      "name": "Escape in iframe closes preview, returns focus and removes owned style",
+      "passed": true,
+      "data": {
+        "focus": "Xem trước",
+        "owned": false
+      }
+    },
+    {
+      "name": "Mobile desktop-mode error/retry is44px outside scaling",
+      "passed": false,
+      "error": "Timeout: !!document.querySelector(\".editor-preview-load-state button\")"
+    },
+    {
+      "name": "Reduced motion and mobile touch remain usable",
+      "passed": true
+    },
+    {
+      "name": "No business write requests or runtime exceptions",
+      "passed": true,
+      "data": {
+        "writes": [],
+        "runtimeErrors": 0
+      }
+    }
+  ],
+  "failures": [
+    "Mobile desktop-mode error/retry is44px outside scaling"
+  ],
+  "shots": [
+    "browser-checks/after/demo-desktop.png",
+    "browser-checks/after/demo-mobile.png"
+  ],
+  "writes": [],
+  "runtimeErrors": [],
+  "passed": false
+}

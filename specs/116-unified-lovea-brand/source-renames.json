@@ -1,0 +1,202 @@
+[
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/CineLoveEditorPage.tsx",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/LoveaEditorPage.tsx"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/DESIGN.md",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/DESIGN.md"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorCloudConflict.tsx",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorCloudConflict.tsx"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorCloudHistory.tsx",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorCloudHistory.tsx"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorCoupleFields.tsx",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorCoupleFields.tsx"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorEngagementPanel.tsx",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorEngagementPanel.tsx"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorEventBinding.tsx",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorEventBinding.tsx"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorEventsPanel.tsx",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorEventsPanel.tsx"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorGuestsPanel.tsx",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorGuestsPanel.tsx"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorGuidedNavigation.tsx",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorGuidedNavigation.tsx"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorGuidedPanels.tsx",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorGuidedPanels.tsx"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorMediaLibrary.tsx",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorMediaLibrary.tsx"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorModal.tsx",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorModal.tsx"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorNativeMediaControls.tsx",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorNativeMediaControls.tsx"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorNodeMotion.tsx",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorNodeMotion.tsx"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorPanel.tsx",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorPanel.tsx"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorPhotoTray.tsx",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorPhotoTray.tsx"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorPreviewViewport.tsx",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorPreviewViewport.tsx"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorPublishReview.tsx",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorPublishReview.tsx"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorToast.tsx",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorToast.tsx"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorToolbar.tsx",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorToolbar.tsx"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveAutosave.ts",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaAutosave.ts"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveCanvasBridge.ts",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaCanvasBridge.ts"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveSaveSupport.ts",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaSaveSupport.ts"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveTypes.ts",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editor-native-controls.css",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editor-native-controls.css"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editor-workspace.css",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editor-workspace.css"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorBindings.ts",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorBindings.ts"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorCloudRecord.ts",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorCloudRecord.ts"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorCountdown.ts",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorCountdown.ts"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorEvents.ts",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorEvents.ts"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorFieldCatalog.ts",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorFieldCatalog.ts"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorGuestGreeting.ts",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorGuestGreeting.ts"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorHistory.ts",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorHistory.ts"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorManifest.ts",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorManifest.ts"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorMedia.ts",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorMedia.ts"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorRecovery.ts",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorRecovery.ts"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorRoute.ts",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorRoute.ts"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorStorage.ts",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorStorage.ts"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorTextOverflow.ts",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorTextOverflow.ts"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorValidation.ts",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorValidation.ts"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/nodeMotionRuntime.ts",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/nodeMotionRuntime.ts"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/useEditorAccountScope.ts",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/useEditorAccountScope.ts"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/useEditorDocument.ts",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/useEditorDocument.ts"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/useEditorTemplateManifest.ts",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/useEditorTemplateManifest.ts"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/useEditorViewport.ts",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/useEditorViewport.ts"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/useEditorWorkspace.ts",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/useEditorWorkspace.ts"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/invitation/CineLoveFeedPreview.tsx",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/invitation/LoveaFeedPreview.tsx"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/features/invitation/cineLoveFeedLayout.css",
+    "to": "THIEP_CUOI_ONL/fe/web/src/features/invitation/loveaFeedLayout.css"
+  },
+  {
+    "from": "THIEP_CUOI_ONL/fe/web/src/services/cineLoveTemplateReferences.json",
+    "to": "THIEP_CUOI_ONL/fe/web/src/services/loveaTemplateReferences.json"
+  }
+]

@@ -1,0 +1,148 @@
+{
+  "passed": 16,
+  "total": 17,
+  "checks": [
+    {
+      "name": "home Lovea branding and viewport 1440",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Thiệp cưới online, kể câu chuyện của bạn | Lovea"
+      }
+    },
+    {
+      "name": "about Lovea branding and viewport 1440",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Câu chuyện của Lovea | Lovea"
+      }
+    },
+    {
+      "name": "catalog Lovea branding and viewport 1440",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Khám phá mẫu thiệp cưới online | Lovea"
+      }
+    },
+    {
+      "name": "pricing Lovea branding and viewport 1440",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Bảng giá linh hoạt cho mọi nhu cầu | Lovea"
+      }
+    },
+    {
+      "name": "support Lovea branding and viewport 1440",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Trung tâm hỗ trợ Lovea | Lovea"
+      }
+    },
+    {
+      "name": "account Lovea branding and viewport 1440",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Đăng nhập vào Lovea | Lovea"
+      }
+    },
+    {
+      "name": "home Lovea branding and viewport 390",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Thiệp cưới online, kể câu chuyện của bạn | Lovea"
+      }
+    },
+    {
+      "name": "about Lovea branding and viewport 390",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Câu chuyện của Lovea | Lovea"
+      }
+    },
+    {
+      "name": "catalog Lovea branding and viewport 390",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Khám phá mẫu thiệp cưới online | Lovea"
+      }
+    },
+    {
+      "name": "pricing Lovea branding and viewport 390",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Bảng giá linh hoạt cho mọi nhu cầu | Lovea"
+      }
+    },
+    {
+      "name": "support Lovea branding and viewport 390",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Trung tâm hỗ trợ Lovea | Lovea"
+      }
+    },
+    {
+      "name": "account Lovea branding and viewport 390",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Đăng nhập vào Lovea | Lovea"
+      }
+    },
+    {
+      "name": "Old catalog route forwards to Lovea",
+      "passed": true
+    },
+    {
+      "name": "canonical prepared preview has canonical metadata and clean visible brand",
+      "passed": true
+    },
+    {
+      "name": "canonical cover remains closed before viewer action",
+      "passed": true
+    },
+    {
+      "name": "Scenario completes",
+      "passed": false,
+      "evidence": "{\"exceptionId\":1,\"text\":\"Uncaught\",\"lineNumber\":0,\"columnNumber\":40,\"scriptId\":\"330\",\"stackTrace\":{\"callFrames\":[{\"functionName\":\"\",\"scriptId\":\"330\",\"url\":\"\",\"lineNumber\":0,\"columnNumber\":40}]},\"exception\":{\"type\":\"object\",\"subtype\":\"error\",\"className\":\"TypeError\",\"description\":\"TypeError: Cannot read properties of null (reading 'focus')\\n    at <anonymous>:1:41\",\"objectId\":\"-5594902363655437167.15.2\"}}"
+    },
+    {
+      "name": "No browser runtime exception",
+      "passed": true,
+      "evidence": []
+    }
+  ]
+}

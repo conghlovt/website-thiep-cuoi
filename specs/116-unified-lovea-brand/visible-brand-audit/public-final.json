@@ -1,0 +1,1378 @@
+{
+  "passed": 81,
+  "total": 81,
+  "checks": [
+    {
+      "name": "home-1440",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Thiệp cưới online, kể câu chuyện của bạn | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "home-revealed-1440",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Thiệp cưới online, kể câu chuyện của bạn | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "about-1440",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Câu chuyện của Lovea | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "about-revealed-1440",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Câu chuyện của Lovea | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "catalog-1440",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Khám phá mẫu thiệp cưới online | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": [
+            " lời mời riêng, dành cho ngày chung đôi."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pricing-1440",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Bảng giá linh hoạt cho mọi nhu cầu | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": [
+            " lời mời riêng, dành cho ngày chung đôi."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pricing-revealed-1440",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Bảng giá linh hoạt cho mọi nhu cầu | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": [
+            " lời mời riêng, dành cho ngày chung đôi."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "support-1440",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Trung tâm hỗ trợ Lovea | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": [
+            " lời mời riêng, dành cho ngày chung đôi."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "support-revealed-1440",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Trung tâm hỗ trợ Lovea | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": [
+            " lời mời riêng, dành cho ngày chung đôi."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "guide-1440",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Hướng dẫn sử dụng & Cẩm nang chuẩn bị đám cưới | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "legal-1440",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Điều khoản sử dụng & Chính sách quyền riêng tư | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "privacy-1440",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Điều khoản sử dụng & Chính sách quyền riêng tư | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "login-1440",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Đăng nhập vào Lovea | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "register-1440",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Tạo tài khoản Lovea | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "my-pages-1440",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Quản lý thiệp của tôi | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "not-found-1440",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Không tìm thấy trang | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "home-768",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Thiệp cưới online, kể câu chuyện của bạn | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "about-768",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Câu chuyện của Lovea | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "catalog-768",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Khám phá mẫu thiệp cưới online | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": [
+            " lời mời riêng, dành cho ngày chung đôi."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pricing-768",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Bảng giá linh hoạt cho mọi nhu cầu | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": [
+            " lời mời riêng, dành cho ngày chung đôi."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "support-768",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Trung tâm hỗ trợ Lovea | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": [
+            " lời mời riêng, dành cho ngày chung đôi."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "guide-768",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Hướng dẫn sử dụng & Cẩm nang chuẩn bị đám cưới | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "legal-768",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Điều khoản sử dụng & Chính sách quyền riêng tư | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "privacy-768",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Điều khoản sử dụng & Chính sách quyền riêng tư | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "login-768",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Đăng nhập vào Lovea | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "register-768",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Tạo tài khoản Lovea | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "my-pages-768",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Quản lý thiệp của tôi | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "not-found-768",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Không tìm thấy trang | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "home-390",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Thiệp cưới online, kể câu chuyện của bạn | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "home-revealed-390",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Thiệp cưới online, kể câu chuyện của bạn | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "Mobile public menu shows Lovea",
+      "passed": true
+    },
+    {
+      "name": "about-390",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Câu chuyện của Lovea | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "about-revealed-390",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Câu chuyện của Lovea | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "catalog-390",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Khám phá mẫu thiệp cưới online | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": [
+            " lời mời riêng, dành cho ngày chung đôi."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pricing-390",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Bảng giá linh hoạt cho mọi nhu cầu | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": [
+            " lời mời riêng, dành cho ngày chung đôi."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pricing-revealed-390",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Bảng giá linh hoạt cho mọi nhu cầu | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": [
+            " lời mời riêng, dành cho ngày chung đôi."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "support-390",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Trung tâm hỗ trợ Lovea | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": [
+            " lời mời riêng, dành cho ngày chung đôi."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "support-revealed-390",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Trung tâm hỗ trợ Lovea | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": [
+            " lời mời riêng, dành cho ngày chung đôi."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "guide-390",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Hướng dẫn sử dụng & Cẩm nang chuẩn bị đám cưới | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "legal-390",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Điều khoản sử dụng & Chính sách quyền riêng tư | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "privacy-390",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Điều khoản sử dụng & Chính sách quyền riêng tư | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "login-390",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Đăng nhập vào Lovea | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "register-390",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Tạo tài khoản Lovea | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "my-pages-390",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Quản lý thiệp của tôi | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "not-found-390",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Không tìm thấy trang | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-overview-1440",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Tổng quan — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-invitations-1440",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Thiệp của tôi — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-wedding-profile-1440",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Hồ sơ cưới — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-websites-1440",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Website của tôi — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-favorites-1440",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Mẫu yêu thích — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-wishes-1440",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Lời chúc — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-rsvp-1440",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Phản hồi tham dự — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-plans-1440",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Gói dịch vụ — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-profile-1440",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Thông tin tài khoản — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-support-1440",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Trung tâm hỗ trợ — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "Authenticated avatar menu 1440",
+      "passed": true
+    },
+    {
+      "name": "Editor and its rendered invitation 1440",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Lovea | Thiệp cưới online, kể câu chuyện của bạn",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        },
+        {
+          "document": "iframe-0",
+          "title": "Mẫu thiệp cưới voan trắng Hold me tight - Thiệp online Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-overview-768",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Tổng quan — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-invitations-768",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Thiệp của tôi — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-wedding-profile-768",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Hồ sơ cưới — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-websites-768",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Website của tôi — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-favorites-768",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Mẫu yêu thích — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-wishes-768",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Lời chúc — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-rsvp-768",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Phản hồi tham dự — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-plans-768",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Gói dịch vụ — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-profile-768",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Thông tin tài khoản — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-support-768",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Trung tâm hỗ trợ — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "Authenticated avatar menu 768",
+      "passed": true
+    },
+    {
+      "name": "Editor and its rendered invitation 768",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Lovea | Thiệp cưới online, kể câu chuyện của bạn",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        },
+        {
+          "document": "iframe-0",
+          "title": "Mẫu thiệp cưới voan trắng Hold me tight - Thiệp online Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-overview-390",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Tổng quan — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-invitations-390",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Thiệp của tôi — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-wedding-profile-390",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Hồ sơ cưới — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-websites-390",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Website của tôi — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-favorites-390",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Mẫu yêu thích — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-wishes-390",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Lời chúc — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-rsvp-390",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Phản hồi tham dự — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-plans-390",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Gói dịch vụ — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-profile-390",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Thông tin tài khoản — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "account-support-390",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Trung tâm hỗ trợ — Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "controls": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "Authenticated avatar menu 390",
+      "passed": true
+    },
+    {
+      "name": "Editor and its rendered invitation 390",
+      "passed": true
+    }
+  ],
+  "browser": "Edge",
+  "viewports": [
+    1440,
+    768,
+    390
+  ],
+  "attempts": [
+    "public-capture-attempt.json",
+    "public-transport-attempt.json",
+    "affected.json"
+  ],
+  "note": "79 product assertions passed before a CDP touch timeout; the two remaining assertions passed in a fresh context. Infrastructure failures remain in their original reports."
+}

@@ -1,0 +1,16 @@
+{
+  "checks": [
+    {
+      "name": "Keyboard Tab and ShiftTab stay in native preview dialog",
+      "passed": false,
+      "error": "{\"inside\":false,\"tag\":\"BODY\",\"label\":\"LoveaC39 · Tên thiệpCơ bảnXem trướcLưu nhápXu\",\"pageFocus\":true,\"modal\":true}"
+    }
+  ],
+  "failures": [
+    "Keyboard Tab and ShiftTab stay in native preview dialog"
+  ],
+  "shots": [],
+  "writes": [],
+  "runtimeErrors": [],
+  "passed": false
+}

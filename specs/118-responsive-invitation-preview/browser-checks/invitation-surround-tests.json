@@ -1,0 +1,39 @@
+{
+  "generatedAt": "2026-12-06T12:39:41.502Z",
+  "node": "v24.14.1",
+  "runner": "Vite ssrLoadModule; no listening server",
+  "webRoot": "D:\\developer\\Website\\THIEP_CUOI_ONL\\fe\\web\\",
+  "testedSource": "src/features/invitation/invitationSurround.ts",
+  "sourceSha256": "f21626b53be7379450d71c0e7355e8e6b7120f57585cc39c1deef68830ed16fe",
+  "checks": [
+    {
+      "name": "Deterministic neutral and catalog fallback; invalid catalog CSS cannot become a declaration",
+      "status": "passed"
+    },
+    {
+      "name": "Reviewed palette takes precedence over catalog and archive-default white",
+      "status": "passed"
+    },
+    {
+      "name": "A colored rendered canvas and source canvas take precedence over reviewed palette",
+      "status": "passed"
+    },
+    {
+      "name": "Loaded cover with nested rgb gradient wins over canvas and profile",
+      "status": "passed"
+    },
+    {
+      "name": "Reject URLs, variable expressions, transparent colors, malformed stops and declaration injection",
+      "status": "passed"
+    },
+    {
+      "name": "Style targets desktop html/body only, appends after archived body CSS and cleans up safely across replacements",
+      "status": "passed"
+    },
+    {
+      "name": "Foreground preserves readable light-palette labels and switches for dark rgb, shorthand hex and gradient stops",
+      "status": "passed"
+    }
+  ],
+  "status": "passed"
+}

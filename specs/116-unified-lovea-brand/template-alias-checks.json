@@ -1,0 +1,54 @@
+{
+  "passed": 12,
+  "total": 12,
+  "checks": [
+    {
+      "name": "Canonical and saved legacy previews are prepared from the same original",
+      "passed": true
+    },
+    {
+      "name": "Relative resources return original bytes and MIME",
+      "passed": true
+    },
+    {
+      "name": "Canonical detail aliases show the prepared wedding rather than the raw vendor wrapper",
+      "passed": true
+    },
+    {
+      "name": "Saved native detail bookmarks redirect only to a verified canonical wedding",
+      "passed": true
+    },
+    {
+      "name": "Missing canonical resources do not become SPA HTML or transparent image placeholders",
+      "passed": true
+    },
+    {
+      "name": "Alias and legacy credential paths are denied",
+      "passed": true
+    },
+    {
+      "name": "Raw, encoded and Windows traversal aliases are rejected before normalization",
+      "passed": true
+    },
+    {
+      "name": "Alias cannot follow an archived link outside public",
+      "passed": true
+    },
+    {
+      "name": "Warm cache does not hide a deleted source preview",
+      "passed": true
+    },
+    {
+      "name": "Build emits two prepared HTML paths while keeping the source tree intact",
+      "passed": true
+    },
+    {
+      "name": "Static detail navigation preserves query and hash without activating the wedding cover",
+      "passed": true
+    },
+    {
+      "name": "Alias prefix matching and base insertion are exact and idempotent",
+      "passed": true
+    }
+  ]
+}

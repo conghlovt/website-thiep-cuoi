@@ -1,0 +1,50 @@
+{
+  "mode": "public",
+  "startedAt": "2026-12-06T06:52:08.043Z",
+  "checks": [
+    {
+      "name": "home-1440",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Thiệp cưới online, kể câu chuyện của bạn | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "home-revealed-1440",
+      "passed": true,
+      "evidence": [
+        {
+          "document": "page",
+          "title": "Thiệp cưới online, kể câu chuyện của bạn | Lovea",
+          "titleClean": true,
+          "hits": [],
+          "attributes": [],
+          "links": [],
+          "metadata": [],
+          "prose": []
+        }
+      ]
+    },
+    {
+      "name": "Audit completes",
+      "passed": false,
+      "evidence": "Page.captureScreenshot"
+    }
+  ],
+  "templates": [],
+  "screenshots": [],
+  "error": "Page.captureScreenshot",
+  "runtimeExceptions": [],
+  "finishedAt": "2026-12-06T06:52:42.031Z",
+  "passed": 2,
+  "total": 3
+}

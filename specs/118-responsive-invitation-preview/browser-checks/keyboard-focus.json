@@ -1,0 +1,244 @@
+{
+  "checks": [
+    {
+      "name": "Keyboard Tab and ShiftTab stay in native preview dialog",
+      "passed": true,
+      "data": {
+        "forward": 24,
+        "reverse": 8,
+        "focus": [
+          {
+            "inside": true,
+            "tag": "BUTTON",
+            "label": "Tablet",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "BUTTON",
+            "label": "Máy tính",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "BUTTON",
+            "label": "Phát lại từ đầu",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "BUTTON",
+            "label": "Chạy trình diễn",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "A",
+            "label": "Xem mẫu gốc trong tab mới",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "BUTTON",
+            "label": "Đóng xem trước",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "INPUT",
+            "label": "",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "IFRAME",
+            "label": "",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "IFRAME",
+            "label": "",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "IFRAME",
+            "label": "",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "IFRAME",
+            "label": "",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "IFRAME",
+            "label": "",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "IFRAME",
+            "label": "",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "IFRAME",
+            "label": "",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "BUTTON",
+            "label": "Di động",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "BUTTON",
+            "label": "Tablet",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "BUTTON",
+            "label": "Máy tính",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "BUTTON",
+            "label": "Phát lại từ đầu",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "BUTTON",
+            "label": "Chạy trình diễn",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "A",
+            "label": "Xem mẫu gốc trong tab mới",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "BUTTON",
+            "label": "Đóng xem trước",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "INPUT",
+            "label": "",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "IFRAME",
+            "label": "",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "IFRAME",
+            "label": "",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "IFRAME",
+            "label": "",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "INPUT",
+            "label": "",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "BUTTON",
+            "label": "Đóng xem trước",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "A",
+            "label": "Xem mẫu gốc trong tab mới",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "BUTTON",
+            "label": "Chạy trình diễn",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "BUTTON",
+            "label": "Phát lại từ đầu",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "BUTTON",
+            "label": "Máy tính",
+            "pageFocus": true,
+            "modal": true
+          },
+          {
+            "inside": true,
+            "tag": "BUTTON",
+            "label": "Tablet",
+            "pageFocus": true,
+            "modal": true
+          }
+        ],
+        "note": "Browser chrome focus (BODY + document.hasFocus=false) is allowed; background editor controls are never allowed."
+      }
+    }
+  ],
+  "failures": [],
+  "shots": [],
+  "writes": [],
+  "runtimeErrors": [],
+  "passed": true
+}

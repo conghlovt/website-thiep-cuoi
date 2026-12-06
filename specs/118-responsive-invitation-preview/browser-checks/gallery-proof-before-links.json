@@ -1,0 +1,22 @@
+{
+  "checks": [
+    {
+      "width": 1440,
+      "overflow": 0,
+      "images": 12,
+      "loaded": true,
+      "report": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "overflow": 0,
+      "images": 12,
+      "loaded": true,
+      "report": true,
+      "passed": true
+    }
+  ],
+  "links": [],
+  "runtimeExceptions": 0
+}

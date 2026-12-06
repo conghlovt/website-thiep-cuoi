@@ -1,0 +1,643 @@
+[
+  {
+    "width": 1440,
+    "height": 1000,
+    "overflow": 0,
+    "modal": {
+      "x": 16,
+      "y": 16,
+      "width": 1408,
+      "height": 968
+    },
+    "chrome": {
+      "x": 16,
+      "y": 16,
+      "width": 1408,
+      "height": 131
+    },
+    "toolbar": {
+      "x": 16,
+      "y": 16,
+      "width": 1408,
+      "height": 71
+    },
+    "stage": {
+      "x": 16,
+      "y": 147,
+      "width": 1408,
+      "height": 837
+    },
+    "frame": {
+      "x": 525,
+      "y": 164,
+      "width": 390,
+      "height": 803
+    },
+    "stageBg": "rgb(248, 241, 231) none repeat scroll 0% 0% / auto padding-box border-box",
+    "bodyBg": "rgb(24, 19, 18) none repeat scroll 0% 0% / auto padding-box border-box",
+    "root": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 5221.3125,
+      "top": 0,
+      "right": 390,
+      "bottom": 5221.3125,
+      "left": 0
+    },
+    "controls": [
+      {
+        "label": "Di động",
+        "x": 773.109375,
+        "y": 29,
+        "width": 89.890625,
+        "height": 44
+      },
+      {
+        "label": "Tablet",
+        "x": 863,
+        "y": 29,
+        "width": 80.296875,
+        "height": 44
+      },
+      {
+        "label": "Máy tính",
+        "x": 943.296875,
+        "y": 29,
+        "width": 95.328125,
+        "height": 44
+      },
+      {
+        "label": "Phát lại từ đầu",
+        "x": 1053.625,
+        "y": 29,
+        "width": 88.375,
+        "height": 44
+      },
+      {
+        "label": "Chạy trình diễn",
+        "x": 1146,
+        "y": 29,
+        "width": 105.046875,
+        "height": 44
+      },
+      {
+        "label": "Xem mẫu gốc trong tab mới",
+        "x": 1255.046875,
+        "y": 29,
+        "width": 96.953125,
+        "height": 44
+      },
+      {
+        "label": "Đóng xem trước",
+        "x": 1364,
+        "y": 26,
+        "width": 44,
+        "height": 44
+      },
+      {
+        "label": "",
+        "x": 129.875,
+        "y": 95,
+        "width": 260,
+        "height": 44
+      }
+    ],
+    "shot": "browser-checks/after/preview-1440x1000.png"
+  },
+  {
+    "device": "desktop",
+    "width": 1440,
+    "shot": "browser-checks/after/preview-desktop-mode.png"
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "overflow": 0,
+    "modal": {
+      "x": 120,
+      "y": 16,
+      "width": 1680,
+      "height": 1048
+    },
+    "chrome": {
+      "x": 120,
+      "y": 16,
+      "width": 1680,
+      "height": 131
+    },
+    "toolbar": {
+      "x": 120,
+      "y": 16,
+      "width": 1680,
+      "height": 71
+    },
+    "stage": {
+      "x": 120,
+      "y": 147,
+      "width": 1680,
+      "height": 917
+    },
+    "frame": {
+      "x": 765,
+      "y": 164,
+      "width": 390,
+      "height": 883
+    },
+    "stageBg": "rgb(248, 241, 231) none repeat scroll 0% 0% / auto padding-box border-box",
+    "bodyBg": "rgb(24, 19, 18) none repeat scroll 0% 0% / auto padding-box border-box",
+    "root": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 5221.3125,
+      "top": 0,
+      "right": 390,
+      "bottom": 5221.3125,
+      "left": 0
+    },
+    "controls": [
+      {
+        "label": "Di động",
+        "x": 1149.109375,
+        "y": 29,
+        "width": 89.890625,
+        "height": 44
+      },
+      {
+        "label": "Tablet",
+        "x": 1239,
+        "y": 29,
+        "width": 80.296875,
+        "height": 44
+      },
+      {
+        "label": "Máy tính",
+        "x": 1319.296875,
+        "y": 29,
+        "width": 95.328125,
+        "height": 44
+      },
+      {
+        "label": "Phát lại từ đầu",
+        "x": 1429.625,
+        "y": 29,
+        "width": 88.375,
+        "height": 44
+      },
+      {
+        "label": "Chạy trình diễn",
+        "x": 1522,
+        "y": 29,
+        "width": 105.046875,
+        "height": 44
+      },
+      {
+        "label": "Xem mẫu gốc trong tab mới",
+        "x": 1631.046875,
+        "y": 29,
+        "width": 96.953125,
+        "height": 44
+      },
+      {
+        "label": "Đóng xem trước",
+        "x": 1740,
+        "y": 26,
+        "width": 44,
+        "height": 44
+      },
+      {
+        "label": "",
+        "x": 233.875,
+        "y": 95,
+        "width": 260,
+        "height": 44
+      }
+    ],
+    "shot": "browser-checks/after/preview-1920x1080.png"
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "overflow": 0,
+    "modal": {
+      "x": 16,
+      "y": 16,
+      "width": 736,
+      "height": 992
+    },
+    "chrome": {
+      "x": 16,
+      "y": 16,
+      "width": 736,
+      "height": 183
+    },
+    "toolbar": {
+      "x": 16,
+      "y": 16,
+      "width": 736,
+      "height": 123
+    },
+    "stage": {
+      "x": 16,
+      "y": 199,
+      "width": 736,
+      "height": 809
+    },
+    "frame": {
+      "x": 189,
+      "y": 216,
+      "width": 390,
+      "height": 775
+    },
+    "stageBg": "rgb(248, 241, 231) none repeat scroll 0% 0% / auto padding-box border-box",
+    "bodyBg": "rgb(24, 19, 18) none repeat scroll 0% 0% / auto padding-box border-box",
+    "root": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 5221.3125,
+      "top": 0,
+      "right": 390,
+      "bottom": 5221.3125,
+      "left": 0
+    },
+    "controls": [
+      {
+        "label": "Di động",
+        "x": 35,
+        "y": 81,
+        "width": 89.890625,
+        "height": 44
+      },
+      {
+        "label": "Tablet",
+        "x": 124.890625,
+        "y": 81,
+        "width": 80.296875,
+        "height": 44
+      },
+      {
+        "label": "Máy tính",
+        "x": 205.1875,
+        "y": 81,
+        "width": 95.328125,
+        "height": 44
+      },
+      {
+        "label": "Phát lại từ đầu",
+        "x": 437.625,
+        "y": 81,
+        "width": 88.375,
+        "height": 44
+      },
+      {
+        "label": "Chạy trình diễn",
+        "x": 530,
+        "y": 81,
+        "width": 105.046875,
+        "height": 44
+      },
+      {
+        "label": "Xem mẫu gốc trong tab mới",
+        "x": 639.046875,
+        "y": 81,
+        "width": 96.953125,
+        "height": 44
+      },
+      {
+        "label": "Đóng xem trước",
+        "x": 692,
+        "y": 26,
+        "width": 44,
+        "height": 44
+      },
+      {
+        "label": "",
+        "x": 129.875,
+        "y": 147,
+        "width": 260,
+        "height": 44
+      }
+    ],
+    "shot": "browser-checks/after/preview-768x1024.png"
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "overflow": 0,
+    "modal": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 844
+    },
+    "chrome": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 205.265625
+    },
+    "toolbar": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 127.765625
+    },
+    "stage": {
+      "x": 0,
+      "y": 205.265625,
+      "width": 390,
+      "height": 638.734375
+    },
+    "frame": {
+      "x": 5,
+      "y": 214.265625,
+      "width": 380,
+      "height": 620.7275390625
+    },
+    "stageBg": "rgb(248, 241, 231) none repeat scroll 0% 0% / auto padding-box border-box",
+    "bodyBg": "rgb(24, 19, 18) none repeat scroll 0% 0% / auto padding-box border-box",
+    "root": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 5221.3125,
+      "top": 0,
+      "right": 390,
+      "bottom": 5221.3125,
+      "left": 0
+    },
+    "controls": [
+      {
+        "label": "Di động",
+        "x": 14,
+        "y": 72.765625,
+        "width": 72.65625,
+        "height": 44
+      },
+      {
+        "label": "Tablet",
+        "x": 86.65625,
+        "y": 72.765625,
+        "width": 72.671875,
+        "height": 44
+      },
+      {
+        "label": "Máy tính",
+        "x": 159.328125,
+        "y": 72.765625,
+        "width": 72.671875,
+        "height": 44
+      },
+      {
+        "label": "Phát lại từ đầu",
+        "x": 242,
+        "y": 72.765625,
+        "width": 44,
+        "height": 44
+      },
+      {
+        "label": "Chạy trình diễn",
+        "x": 288,
+        "y": 72.765625,
+        "width": 44,
+        "height": 44
+      },
+      {
+        "label": "Xem mẫu gốc trong tab mới",
+        "x": 334,
+        "y": 72.765625,
+        "width": 44,
+        "height": 44
+      },
+      {
+        "label": "Đóng xem trước",
+        "x": 334,
+        "y": 8,
+        "width": 44,
+        "height": 44
+      },
+      {
+        "label": "",
+        "x": 105.875,
+        "y": 133.765625,
+        "width": 272.125,
+        "height": 44
+      }
+    ],
+    "shot": "browser-checks/after/preview-390x844.png"
+  },
+  {
+    "width": 320,
+    "height": 740,
+    "overflow": 0,
+    "modal": {
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 740
+    },
+    "chrome": {
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 205.265625
+    },
+    "toolbar": {
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 127.765625
+    },
+    "stage": {
+      "x": 0,
+      "y": 205.265625,
+      "width": 320,
+      "height": 534.734375
+    },
+    "frame": {
+      "x": 5,
+      "y": 214.265625,
+      "width": 310,
+      "height": 516.728759765625
+    },
+    "stageBg": "rgb(248, 241, 231) none repeat scroll 0% 0% / auto padding-box border-box",
+    "bodyBg": "rgb(24, 19, 18) none repeat scroll 0% 0% / auto padding-box border-box",
+    "root": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 5221.3125,
+      "top": 0,
+      "right": 390,
+      "bottom": 5221.3125,
+      "left": 0
+    },
+    "controls": [
+      {
+        "label": "Di động",
+        "x": 14,
+        "y": 72.765625,
+        "width": 49.328125,
+        "height": 44
+      },
+      {
+        "label": "Tablet",
+        "x": 63.328125,
+        "y": 72.765625,
+        "width": 49.34375,
+        "height": 44
+      },
+      {
+        "label": "Máy tính",
+        "x": 112.671875,
+        "y": 72.765625,
+        "width": 49.328125,
+        "height": 44
+      },
+      {
+        "label": "Phát lại từ đầu",
+        "x": 172,
+        "y": 72.765625,
+        "width": 44,
+        "height": 44
+      },
+      {
+        "label": "Chạy trình diễn",
+        "x": 218,
+        "y": 72.765625,
+        "width": 44,
+        "height": 44
+      },
+      {
+        "label": "Xem mẫu gốc trong tab mới",
+        "x": 264,
+        "y": 72.765625,
+        "width": 44,
+        "height": 44
+      },
+      {
+        "label": "Đóng xem trước",
+        "x": 264,
+        "y": 8,
+        "width": 44,
+        "height": 44
+      },
+      {
+        "label": "",
+        "x": 105.875,
+        "y": 133.765625,
+        "width": 202.125,
+        "height": 44
+      }
+    ],
+    "shot": "browser-checks/after/preview-320x740.png"
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "overflow": 0,
+    "modal": {
+      "x": 16,
+      "y": 16,
+      "width": 812,
+      "height": 358
+    },
+    "chrome": {
+      "x": 16,
+      "y": 16,
+      "width": 812,
+      "height": 117
+    },
+    "toolbar": {
+      "x": 16,
+      "y": 16,
+      "width": 812,
+      "height": 63
+    },
+    "stage": {
+      "x": 16,
+      "y": 133,
+      "width": 812,
+      "height": 241
+    },
+    "frame": {
+      "x": 227,
+      "y": 150,
+      "width": 390,
+      "height": 207
+    },
+    "stageBg": "rgb(248, 241, 231) none repeat scroll 0% 0% / auto padding-box border-box",
+    "bodyBg": "rgb(24, 19, 18) none repeat scroll 0% 0% / auto padding-box border-box",
+    "root": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 5221.3125,
+      "top": 0,
+      "right": 390,
+      "bottom": 5221.3125,
+      "left": 0
+    },
+    "controls": [
+      {
+        "label": "Di động",
+        "x": 343.484375,
+        "y": 25,
+        "width": 89.890625,
+        "height": 44
+      },
+      {
+        "label": "Tablet",
+        "x": 433.375,
+        "y": 25,
+        "width": 80.296875,
+        "height": 44
+      },
+      {
+        "label": "Máy tính",
+        "x": 513.671875,
+        "y": 25,
+        "width": 95.328125,
+        "height": 44
+      },
+      {
+        "label": "Phát lại từ đầu",
+        "x": 624,
+        "y": 25,
+        "width": 44,
+        "height": 44
+      },
+      {
+        "label": "Chạy trình diễn",
+        "x": 672,
+        "y": 25,
+        "width": 44,
+        "height": 44
+      },
+      {
+        "label": "Xem mẫu gốc trong tab mới",
+        "x": 720,
+        "y": 25,
+        "width": 44,
+        "height": 44
+      },
+      {
+        "label": "Đóng xem trước",
+        "x": 772,
+        "y": 22,
+        "width": 44,
+        "height": 44
+      },
+      {
+        "label": "",
+        "x": 125.875,
+        "y": 84,
+        "width": 260,
+        "height": 44
+      }
+    ],
+    "shot": "browser-checks/after/preview-844x390.png"
+  }
+]

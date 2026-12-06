@@ -1,0 +1,34 @@
+[
+  {
+    "path": "scripts/clean-all-lovea-templates.mjs",
+    "syntax": "pass"
+  },
+  {
+    "path": "THIEP_CUOI_ONL/tests/layout-qa/test-parse-lovea.js",
+    "syntax": "pass"
+  },
+  {
+    "path": "THIEP_CUOI_ONL/tests/layout-qa/verify-lovea-references.cjs",
+    "syntax": "pass"
+  },
+  {
+    "path": "THIEP_CUOI_ONL/tests/layout-qa/verify-lovea-regressions.js",
+    "syntax": "pass"
+  },
+  {
+    "path": "scripts/import-lovea-source.py",
+    "syntax": "pass"
+  },
+  {
+    "path": "scripts/recover-lovea-fonts.py",
+    "syntax": "pass"
+  },
+  {
+    "path": "scripts/recover-lovea-media.py",
+    "syntax": "pass"
+  },
+  {
+    "path": "scripts/extract_template_animations.py",
+    "syntax": "pass"
+  }
+]

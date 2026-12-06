@@ -1,0 +1,147 @@
+{
+  "generatedAt": "2026-12-06T13:07:41.096Z",
+  "browser": "Edge Chromium CDP9461",
+  "sources": {
+    "helper": "f21626b53be7379450d71c0e7355e8e6b7120f57585cc39c1deef68830ed16fe",
+    "editor": "d567c787b8be7086c88dae672dbcecce2a85dc63f33ce4fc51a395643f85266b",
+    "viewport": "0a6213cf88f11f9620b194eddb75ccd74151d81e938d0dd3fa097fb8c11ddd57",
+    "feed": "5083923c242abe071c288a225c73186c0cb4032252752efec9639c2ac556a652"
+  },
+  "apiRequests": [],
+  "blockedWrites": [],
+  "nativeDialogs": [],
+  "editor": [
+    {
+      "mobile": {
+        "width": 390,
+        "body": "rgb(24, 19, 18)",
+        "open": null,
+        "sourceFingerprint": "12e31871ab0d3aa00e6dd08a57d25f08b61c1a7073a0441dbb0978c60febba8f"
+      },
+      "desktop": {
+        "template": "CL39",
+        "route": "/editor/cl_mxbuwjcn_qqjw",
+        "deviceWidth": 1200,
+        "outer": {
+          "color": "rgb(248, 241, 231)",
+          "image": "none"
+        },
+        "inner": {
+          "color": "rgb(248, 241, 231)",
+          "image": "none"
+        },
+        "declared": {
+          "color": "rgb(248, 241, 231)",
+          "image": "none"
+        },
+        "ownedStyleCount": 1,
+        "cssSelector": "html, body",
+        "mediaMatches": true,
+        "sameIframe": true,
+        "sameDocument": true,
+        "sameRoot": true,
+        "sourceFingerprint": "12e31871ab0d3aa00e6dd08a57d25f08b61c1a7073a0441dbb0978c60febba8f",
+        "open": null,
+        "pressed": "true"
+      }
+    },
+    {
+      "mobile": {
+        "width": 390,
+        "body": "rgb(24, 19, 18)",
+        "open": "false",
+        "sourceFingerprint": "1870df958f34d46255408c751d12e04058036e4f5e550ed2371b68700e781e9d"
+      },
+      "desktop": {
+        "template": "CL17",
+        "route": "/editor/cl_mxbuwmra_oahx",
+        "deviceWidth": 1200,
+        "outer": {
+          "color": "rgb(46, 16, 23)",
+          "image": "none"
+        },
+        "inner": {
+          "color": "rgb(46, 16, 23)",
+          "image": "none"
+        },
+        "declared": {
+          "color": "rgb(46, 16, 23)",
+          "image": "none"
+        },
+        "ownedStyleCount": 1,
+        "cssSelector": "html, body",
+        "mediaMatches": true,
+        "sameIframe": true,
+        "sameDocument": true,
+        "sameRoot": true,
+        "sourceFingerprint": "1870df958f34d46255408c751d12e04058036e4f5e550ed2371b68700e781e9d",
+        "open": "false",
+        "pressed": "true",
+        "screenshot": "browser-checks/palette-completion/editor-CL17-desktop1200.png"
+      }
+    },
+    {
+      "mobile": {
+        "width": 390,
+        "body": "rgb(24, 19, 18)",
+        "open": "false",
+        "sourceFingerprint": "bf0ca8da7c218f1705e88df88011cee9c8477c53d211304af769694260d3a126"
+      },
+      "desktop": {
+        "template": "CL162",
+        "route": "/editor/cl_mxbuwqds_mjkp",
+        "deviceWidth": 1200,
+        "outer": {
+          "color": "rgb(212, 195, 167)",
+          "image": "none"
+        },
+        "inner": {
+          "color": "rgb(212, 195, 167)",
+          "image": "none"
+        },
+        "declared": {
+          "color": "rgb(212, 195, 167)",
+          "image": "none"
+        },
+        "ownedStyleCount": 1,
+        "cssSelector": "html, body",
+        "mediaMatches": true,
+        "sameIframe": true,
+        "sameDocument": true,
+        "sameRoot": true,
+        "sourceFingerprint": "bf0ca8da7c218f1705e88df88011cee9c8477c53d211304af769694260d3a126",
+        "open": "false",
+        "pressed": "true",
+        "screenshot": "browser-checks/palette-completion/editor-CL162-desktop1200.png"
+      }
+    }
+  ],
+  "feed": [
+    {
+      "template": "CL162",
+      "route": "/template/thiep-cuoi-162/preview?layout=feed",
+      "stageColor": "rgb(212, 195, 167)",
+      "labelColor": "rgb(56, 34, 28)",
+      "iframeWidth": 450,
+      "bodyColor": "rgb(24, 19, 18)",
+      "baselineBody": "rgb(24, 19, 18)",
+      "mediaMatches": false,
+      "ownedStyles": 1,
+      "sourceFingerprint": "bf0ca8da7c218f1705e88df88011cee9c8477c53d211304af769694260d3a126",
+      "artworkUnchanged": true,
+      "open": "false",
+      "contrast": 8.603806590707217,
+      "screenshot": "browser-checks/palette-completion/feed-CL162-1440.png"
+    }
+  ],
+  "runtimeExceptions": [],
+  "status": "passed",
+  "browserCleanup": {
+    "port": 9461,
+    "listeners": 0,
+    "ownedProcesses": 0,
+    "verifiedAt": "2026-12-06T13:08:17.788Z"
+  },
+  "visualReview": "Inspected all three screenshots: editor CL17 and CL162 at desktop1200 inside1440 viewport, feed CL162 desktop1440. Matching surrounds; source artwork and controls retain their existing design.",
+  "limitations": "Edge Chromium emulated viewports only. Scratch local editor drafts were opened without changing fields or calling business writes. Prior public12 and feed4 matrices were not rerun."
+}

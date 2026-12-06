@@ -1,0 +1,257 @@
+[
+  {
+    "width": 1440,
+    "overflow": 0,
+    "modal": {
+      "x": 12,
+      "y": 12,
+      "width": 1416,
+      "height": 976
+    },
+    "toolbar": {
+      "x": 12,
+      "y": 12,
+      "width": 1416,
+      "height": 69
+    },
+    "stage": {
+      "x": 12,
+      "y": 141,
+      "width": 1416,
+      "height": 847
+    },
+    "frame": {
+      "x": 525,
+      "y": 161,
+      "width": 390,
+      "height": 807
+    },
+    "stageBg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+    "bodyBg": "rgb(24, 19, 18) none repeat scroll 0% 0% / auto padding-box border-box",
+    "root": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 5221.3125,
+      "top": 0,
+      "right": 390,
+      "bottom": 5221.3125,
+      "left": 0
+    },
+    "buttons": [
+      {
+        "text": "Di động",
+        "x": 660.59375,
+        "y": 26,
+        "width": 82.484375,
+        "height": 40
+      },
+      {
+        "text": "Tablet",
+        "x": 743.078125,
+        "y": 26,
+        "width": 73.90625,
+        "height": 40
+      },
+      {
+        "text": "Máy tính",
+        "x": 816.984375,
+        "y": 26,
+        "width": 87.921875,
+        "height": 40
+      },
+      {
+        "text": "Chạy lại từ đầu",
+        "x": 914.90625,
+        "y": 26,
+        "width": 128.109375,
+        "height": 40
+      },
+      {
+        "text": "Bật Video Demo",
+        "x": 1051.015625,
+        "y": 26,
+        "width": 134.71875,
+        "height": 40
+      },
+      {
+        "text": "Đóng",
+        "x": 1328.828125,
+        "y": 26,
+        "width": 79.171875,
+        "height": 40
+      }
+    ],
+    "shot": "browser-checks/before/preview-1440.png"
+  },
+  {
+    "width": 768,
+    "overflow": 0,
+    "modal": {
+      "x": 12,
+      "y": 12,
+      "width": 744,
+      "height": 976
+    },
+    "toolbar": {
+      "x": 12,
+      "y": 12,
+      "width": 744,
+      "height": 149
+    },
+    "stage": {
+      "x": 12,
+      "y": 221,
+      "width": 744,
+      "height": 767
+    },
+    "frame": {
+      "x": 189,
+      "y": 241,
+      "width": 390,
+      "height": 727
+    },
+    "stageBg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+    "bodyBg": "rgb(24, 19, 18) none repeat scroll 0% 0% / auto padding-box border-box",
+    "root": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 5221.3125,
+      "top": 0,
+      "right": 390,
+      "bottom": 5221.3125,
+      "left": 0
+    },
+    "buttons": [
+      {
+        "text": "Di động",
+        "x": 34,
+        "y": 58,
+        "width": 82.484375,
+        "height": 40
+      },
+      {
+        "text": "Tablet",
+        "x": 116.484375,
+        "y": 58,
+        "width": 73.90625,
+        "height": 40
+      },
+      {
+        "text": "Máy tính",
+        "x": 190.390625,
+        "y": 58,
+        "width": 87.921875,
+        "height": 40
+      },
+      {
+        "text": "Chạy lại từ đầu",
+        "x": 288.3125,
+        "y": 58,
+        "width": 128.109375,
+        "height": 40
+      },
+      {
+        "text": "Bật Video Demo",
+        "x": 424.421875,
+        "y": 58,
+        "width": 134.71875,
+        "height": 40
+      },
+      {
+        "text": "Đóng",
+        "x": 32,
+        "y": 108,
+        "width": 79.171875,
+        "height": 40
+      }
+    ],
+    "shot": "browser-checks/before/preview-768.png"
+  },
+  {
+    "width": 390,
+    "overflow": 0,
+    "modal": {
+      "x": 6,
+      "y": 6,
+      "width": 378,
+      "height": 832
+    },
+    "toolbar": {
+      "x": 6,
+      "y": 6,
+      "width": 378,
+      "height": 204.359375
+    },
+    "stage": {
+      "x": 6,
+      "y": 294.859375,
+      "width": 378,
+      "height": 543.140625
+    },
+    "frame": {
+      "x": 26,
+      "y": 314.859375,
+      "width": 338,
+      "height": 503.140625
+    },
+    "stageBg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+    "bodyBg": "rgb(24, 19, 18) none repeat scroll 0% 0% / auto padding-box border-box",
+    "root": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 5221.3125,
+      "top": 0,
+      "right": 390,
+      "bottom": 5221.3125,
+      "left": 0
+    },
+    "buttons": [
+      {
+        "text": "Di động",
+        "x": 16,
+        "y": 65.359375,
+        "width": 82.484375,
+        "height": 40
+      },
+      {
+        "text": "Tablet",
+        "x": 98.484375,
+        "y": 65.359375,
+        "width": 73.90625,
+        "height": 40
+      },
+      {
+        "text": "Máy tính",
+        "x": 172.390625,
+        "y": 65.359375,
+        "width": 87.921875,
+        "height": 40
+      },
+      {
+        "text": "Chạy lại từ đầu",
+        "x": 14,
+        "y": 114.359375,
+        "width": 128.109375,
+        "height": 40
+      },
+      {
+        "text": "Bật Video Demo",
+        "x": 149.109375,
+        "y": 114.359375,
+        "width": 134.71875,
+        "height": 40
+      },
+      {
+        "text": "Đóng",
+        "x": 148.09375,
+        "y": 161.359375,
+        "width": 79.171875,
+        "height": 40
+      }
+    ],
+    "shot": "browser-checks/before/preview-390.png"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "checks": [
+    {
+      "name": "Mobile desktop-mode error/retry is44px outside scaling",
+      "passed": false,
+      "error": "Timeout: !!document.querySelector(\".editor-preview-load-state button\")"
+    }
+  ],
+  "failures": [
+    "Mobile desktop-mode error/retry is44px outside scaling"
+  ],
+  "shots": [],
+  "writes": [],
+  "runtimeErrors": [],
+  "passed": false
+}

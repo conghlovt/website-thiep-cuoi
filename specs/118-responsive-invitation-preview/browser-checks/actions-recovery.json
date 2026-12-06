@@ -1,0 +1,24 @@
+{
+  "checks": [
+    {
+      "name": "Mobile desktop-mode error/retry is44px outside scaling",
+      "passed": true,
+      "data": {
+        "height": 44,
+        "inScale": false,
+        "role": "alert",
+        "source": {
+          "protocol": "http:",
+          "fault": "actual replacement document is empty, not a mocked React error state"
+        }
+      }
+    }
+  ],
+  "failures": [],
+  "shots": [
+    "browser-checks/after/error-mobile-desktop-mode.png"
+  ],
+  "writes": [],
+  "runtimeErrors": [],
+  "passed": true
+}

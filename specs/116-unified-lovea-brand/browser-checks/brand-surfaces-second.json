@@ -1,0 +1,189 @@
+{
+  "passed": 24,
+  "total": 25,
+  "checks": [
+    {
+      "name": "home Lovea branding and viewport 1440",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Thiệp cưới online, kể câu chuyện của bạn | Lovea"
+      }
+    },
+    {
+      "name": "about Lovea branding and viewport 1440",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Câu chuyện của Lovea | Lovea"
+      }
+    },
+    {
+      "name": "catalog Lovea branding and viewport 1440",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Khám phá mẫu thiệp cưới online | Lovea"
+      }
+    },
+    {
+      "name": "pricing Lovea branding and viewport 1440",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Bảng giá linh hoạt cho mọi nhu cầu | Lovea"
+      }
+    },
+    {
+      "name": "support Lovea branding and viewport 1440",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Trung tâm hỗ trợ Lovea | Lovea"
+      }
+    },
+    {
+      "name": "account Lovea branding and viewport 1440",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Đăng nhập vào Lovea | Lovea"
+      }
+    },
+    {
+      "name": "home Lovea branding and viewport 390",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Thiệp cưới online, kể câu chuyện của bạn | Lovea"
+      }
+    },
+    {
+      "name": "about Lovea branding and viewport 390",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Câu chuyện của Lovea | Lovea"
+      }
+    },
+    {
+      "name": "catalog Lovea branding and viewport 390",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Khám phá mẫu thiệp cưới online | Lovea"
+      }
+    },
+    {
+      "name": "pricing Lovea branding and viewport 390",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Bảng giá linh hoạt cho mọi nhu cầu | Lovea"
+      }
+    },
+    {
+      "name": "support Lovea branding and viewport 390",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Trung tâm hỗ trợ Lovea | Lovea"
+      }
+    },
+    {
+      "name": "account Lovea branding and viewport 390",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Đăng nhập vào Lovea | Lovea"
+      }
+    },
+    {
+      "name": "Old catalog route forwards to Lovea",
+      "passed": true
+    },
+    {
+      "name": "canonical prepared preview has canonical metadata and clean visible brand",
+      "passed": true
+    },
+    {
+      "name": "canonical cover remains closed before viewer action",
+      "passed": true
+    },
+    {
+      "name": "canonical opens with keyboard into visible invitation",
+      "passed": true
+    },
+    {
+      "name": "legacy prepared preview has canonical metadata and clean visible brand",
+      "passed": true
+    },
+    {
+      "name": "legacy cover remains closed before viewer action",
+      "passed": true
+    },
+    {
+      "name": "legacy opens with keyboard into visible invitation",
+      "passed": true
+    },
+    {
+      "name": "Admin old store becomes Lovea",
+      "passed": true,
+      "evidence": {
+        "brand": "Lovea",
+        "source": true,
+        "order": true,
+        "account": true,
+        "contact": true,
+        "theme": "dark",
+        "visibleOld": false
+      }
+    },
+    {
+      "name": "Admin migration preserves contacts, bank configuration and orders",
+      "passed": true
+    },
+    {
+      "name": "Admin migration preserves old backup and dark theme",
+      "passed": true
+    },
+    {
+      "name": "Admin rebrand fits mobile",
+      "passed": true
+    },
+    {
+      "name": "Scenario completes",
+      "passed": false,
+      "evidence": "Command failed: docker exec thiepcuoi_postgres psql -U postgres -d wedding_invitation -Atc SELECT json_build_object('email',u.email,'invitation',w.id) FROM editor_v2_qa_d9cddc8e2e0e.users u JOIN editor_v2_qa_d9cddc8e2e0e.wedding_invitations w ON w.user_id=u.id WHERE u.email LIKE 'matrix-%@example.invalid' AND w.editor_data LIKE '%CINELOVE_CANVAS_V1%' AND w.editor_data::jsonb->>'sourceTemplateId'='cl-thiep-cuoi-122' ORDER BY u.created_at LIMIT 1\nERROR:  operator does not exist: jsonb ~~ unknown\nLINE 1: ...LIKE 'matrix-%@example.invalid' AND w.editor_data LIKE '%CIN...\n                                                             ^\nHINT:  No operator matches the given name and argument types. You might need to add explicit type casts.\n"
+    },
+    {
+      "name": "No browser runtime exception",
+      "passed": true,
+      "evidence": []
+    }
+  ]
+}

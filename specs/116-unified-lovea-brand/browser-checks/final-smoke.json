@@ -1,0 +1,75 @@
+{
+  "passed": 10,
+  "total": 10,
+  "checks": [
+    {
+      "name": "Saved native detail bookmark reaches the canonical Lovea preview",
+      "passed": true,
+      "evidence": {
+        "path": "/templates/lovea/thiep-cuoi-122/preview.html",
+        "query": "?guest=LegacyBrandQA",
+        "hash": "#recipient",
+        "title": "Mẫu thiệp cưới voan trắng Hold me tight - Thiệp online Lovea",
+        "closed": true
+      }
+    },
+    {
+      "name": "Saved detail preserves guest query, fragment and unopened cover",
+      "passed": true,
+      "evidence": {
+        "path": "/templates/lovea/thiep-cuoi-122/preview.html",
+        "query": "?guest=LegacyBrandQA",
+        "hash": "#recipient",
+        "title": "Mẫu thiệp cưới voan trắng Hold me tight - Thiệp online Lovea",
+        "closed": true
+      }
+    },
+    {
+      "name": "Canonical detail has Lovea title, metadata and real favicon",
+      "passed": true,
+      "evidence": {
+        "title": "Mẫu thiệp cưới voan trắng Hold me tight - Thiệp online Lovea",
+        "site": "Lovea",
+        "icon": "/media/lovea/lovea-mark.svg",
+        "oldBrand": false,
+        "closed": true
+      }
+    },
+    {
+      "name": "Canonical detail still waits for viewer opening",
+      "passed": true
+    },
+    {
+      "name": "Space opens canonical detail into visible content",
+      "passed": true
+    },
+    {
+      "name": "Settled preview has no leftover opacity after entrance",
+      "passed": true,
+      "evidence": {
+        "frameOpacity": 1,
+        "modalOpacity": 1,
+        "bodyOpacity": 1,
+        "title": "Mẫu thiệp cưới voan trắng Hold me tight - Thiệp online Lovea",
+        "fonts": "loaded"
+      }
+    },
+    {
+      "name": "Editor iframe metadata uses Lovea",
+      "passed": true
+    },
+    {
+      "name": "Admin uses the shared Lovea SVG logo and title",
+      "passed": true
+    },
+    {
+      "name": "Lovea admin navigation fits mobile",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime error",
+      "passed": true,
+      "evidence": []
+    }
+  ]
+}

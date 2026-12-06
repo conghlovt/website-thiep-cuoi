@@ -1,0 +1,2791 @@
+{
+  "browser": "Edge (Chromium), CDP port 9461",
+  "origin": "http://localhost:5183",
+  "route": "/thiep-mau?templateId=cl-thiep-cuoi-<number>",
+  "routeEvidence": "AppRouter.tsx: /thiep-mau and /thiep/:slug render InvitationViewPage; /template/:slug/preview renders TemplateFeedPreviewPage.",
+  "generatedAt": "2026-12-06T12:32:39.129Z",
+  "requests": [],
+  "blockedWrites": [],
+  "results": [
+    {
+      "beforeInteraction": {
+        "open": null,
+        "pending": null,
+        "cover": {
+          "hidden": false,
+          "ariaHidden": null,
+          "opacity": "1"
+        },
+        "scrollTop": 0
+      },
+      "template": "CL39",
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "iframeWidth": 1440
+      },
+      "mediaMatches": true,
+      "themed": {
+        "color": "rgb(248, 241, 231)",
+        "image": "none"
+      },
+      "baseline": {
+        "bodyColor": "rgb(24, 19, 18)",
+        "bodyImage": "none",
+        "artwork": {
+          "root": {
+            "x": 470,
+            "y": 0,
+            "width": 500,
+            "height": 6694
+          },
+          "parent": "DIV.relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+          "rootStyle": "background-color: rgb(255, 255, 255); background-image: none; background-size: cover; width: 500px !important; height: 6694px !important; position: relative; zoom: 1; transform: none !important; margin-bottom: 0px !important; min-width: 500px !important; min-height: 6694px !important; overflow: clip !important; display: block;",
+          "rootBackground": "rgb(255, 255, 255) none repeat scroll 0% 0% / cover padding-box border-box",
+          "rootContentHash": "d67eb107",
+          "sourceFingerprint": "12e31871ab0d3aa00e6dd08a57d25f08b61c1a7073a0441dbb0978c60febba8f",
+          "cover": {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "parent": "BODY.",
+            "hidden": false,
+            "style": "opacity: 1 !important; transition: none !important; background: transparent; pointer-events: none; display: none;",
+            "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+          },
+          "nodes": [
+            {
+              "id": "n5UeryTiVP",
+              "rect": {
+                "x": 778.422,
+                "y": 3245.563,
+                "width": 180.5,
+                "height": 86
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "n5UeryTiVP",
+              "rect": {
+                "x": 828.422,
+                "y": 3245.563,
+                "width": 180.5,
+                "height": 86
+              },
+              "parent": "DIV.jsx-2812541578 text-box-component "
+            },
+            {
+              "id": "80xpWx-p-O",
+              "rect": {
+                "x": 499.875,
+                "y": 3348.125,
+                "width": 448,
+                "height": 42
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "80xpWx-p-O",
+              "rect": {
+                "x": 499.875,
+                "y": 3398.125,
+                "width": 448,
+                "height": 42
+              },
+              "parent": "DIV.jsx-3951157770 text-box-component "
+            },
+            {
+              "id": "pnJuuV6lsM",
+              "rect": {
+                "x": 621.375,
+                "y": 3239.469,
+                "width": 205,
+                "height": 170
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "pnJuuV6lsM",
+              "rect": {
+                "x": 621.375,
+                "y": 3289.469,
+                "width": 205,
+                "height": 170
+              },
+              "parent": "DIV.jsx-3951157770 text-box-component "
+            }
+          ]
+        }
+      },
+      "declared": {
+        "color": "rgb(248, 241, 231)",
+        "image": "none"
+      },
+      "css": {
+        "media": "(min-width: 601px)",
+        "selector": "html, body",
+        "text": "@media (min-width: 601px) { html, body { background: rgb(248, 241, 231) !important; } }",
+        "parent": "BODY",
+        "isLastBodyChild": true,
+        "count": 1
+      },
+      "artworkUnchanged": true,
+      "parentUnchanged": true,
+      "artwork": {
+        "root": {
+          "x": 470,
+          "y": 0,
+          "width": 500,
+          "height": 6694
+        },
+        "parent": "DIV.relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+        "rootStyle": "background-color: rgb(255, 255, 255); background-image: none; background-size: cover; width: 500px !important; height: 6694px !important; position: relative; zoom: 1; transform: none !important; margin-bottom: 0px !important; min-width: 500px !important; min-height: 6694px !important; overflow: clip !important; display: block;",
+        "rootBackground": "rgb(255, 255, 255) none repeat scroll 0% 0% / cover padding-box border-box",
+        "rootContentHash": "d67eb107",
+        "sourceFingerprint": "12e31871ab0d3aa00e6dd08a57d25f08b61c1a7073a0441dbb0978c60febba8f",
+        "cover": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "parent": "BODY.",
+          "hidden": false,
+          "style": "opacity: 1 !important; transition: none !important; background: transparent; pointer-events: none; display: none;",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        "nodes": [
+          {
+            "id": "n5UeryTiVP",
+            "rect": {
+              "x": 778.422,
+              "y": 3245.563,
+              "width": 180.5,
+              "height": 86
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "n5UeryTiVP",
+            "rect": {
+              "x": 828.422,
+              "y": 3245.563,
+              "width": 180.5,
+              "height": 86
+            },
+            "parent": "DIV.jsx-2812541578 text-box-component "
+          },
+          {
+            "id": "80xpWx-p-O",
+            "rect": {
+              "x": 499.875,
+              "y": 3348.125,
+              "width": 448,
+              "height": 42
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "80xpWx-p-O",
+            "rect": {
+              "x": 499.875,
+              "y": 3398.125,
+              "width": 448,
+              "height": 42
+            },
+            "parent": "DIV.jsx-3951157770 text-box-component "
+          },
+          {
+            "id": "pnJuuV6lsM",
+            "rect": {
+              "x": 621.375,
+              "y": 3239.469,
+              "width": 205,
+              "height": 170
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "pnJuuV6lsM",
+            "rect": {
+              "x": 621.375,
+              "y": 3289.469,
+              "width": 205,
+              "height": 170
+            },
+            "parent": "DIV.jsx-3951157770 text-box-component "
+          }
+        ]
+      },
+      "afterOpen": {
+        "open": "true",
+        "pending": null,
+        "scrollTop": 0,
+        "cover": {
+          "hidden": false,
+          "ariaHidden": "true",
+          "opacity": "1"
+        }
+      },
+      "screenshot": "browser-checks/public-proof/public-CL39-1440-opened.png",
+      "themeAfterOpening": {
+        "background": "#E9E0D8",
+        "accent": "#77242D",
+        "source": "profile"
+      }
+    },
+    {
+      "beforeInteraction": {
+        "open": null,
+        "pending": null,
+        "cover": {
+          "hidden": false,
+          "ariaHidden": null,
+          "opacity": "1"
+        },
+        "scrollTop": 0
+      },
+      "template": "CL39",
+      "viewport": {
+        "width": 768,
+        "height": 1024,
+        "iframeWidth": 768
+      },
+      "mediaMatches": true,
+      "themed": {
+        "color": "rgb(248, 241, 231)",
+        "image": "none"
+      },
+      "baseline": {
+        "bodyColor": "rgb(24, 19, 18)",
+        "bodyImage": "none",
+        "artwork": {
+          "root": {
+            "x": 134,
+            "y": 0,
+            "width": 500,
+            "height": 6694
+          },
+          "parent": "DIV.relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+          "rootStyle": "background-color: rgb(255, 255, 255); background-image: none; background-size: cover; width: 500px !important; height: 6694px !important; position: relative; zoom: 1; transform: none !important; margin-bottom: 0px !important; min-width: 500px !important; min-height: 6694px !important; overflow: clip !important; display: block;",
+          "rootBackground": "rgb(255, 255, 255) none repeat scroll 0% 0% / cover padding-box border-box",
+          "rootContentHash": "214ac551",
+          "sourceFingerprint": "12e31871ab0d3aa00e6dd08a57d25f08b61c1a7073a0441dbb0978c60febba8f",
+          "cover": {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "parent": "BODY.",
+            "hidden": false,
+            "style": "opacity: 1 !important; transition: none !important; background: transparent; pointer-events: none; display: none;",
+            "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+          },
+          "nodes": [
+            {
+              "id": "n5UeryTiVP",
+              "rect": {
+                "x": 442.422,
+                "y": 3245.563,
+                "width": 180.5,
+                "height": 86
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "n5UeryTiVP",
+              "rect": {
+                "x": 492.422,
+                "y": 3245.563,
+                "width": 180.5,
+                "height": 86
+              },
+              "parent": "DIV.jsx-2812541578 text-box-component "
+            },
+            {
+              "id": "80xpWx-p-O",
+              "rect": {
+                "x": 163.875,
+                "y": 3348.125,
+                "width": 448,
+                "height": 42
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "80xpWx-p-O",
+              "rect": {
+                "x": 163.875,
+                "y": 3398.125,
+                "width": 448,
+                "height": 42
+              },
+              "parent": "DIV.jsx-3951157770 text-box-component "
+            },
+            {
+              "id": "pnJuuV6lsM",
+              "rect": {
+                "x": 285.375,
+                "y": 3239.469,
+                "width": 205,
+                "height": 170
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "pnJuuV6lsM",
+              "rect": {
+                "x": 285.375,
+                "y": 3289.469,
+                "width": 205,
+                "height": 170
+              },
+              "parent": "DIV.jsx-3951157770 text-box-component "
+            }
+          ]
+        }
+      },
+      "declared": {
+        "color": "rgb(248, 241, 231)",
+        "image": "none"
+      },
+      "css": {
+        "media": "(min-width: 601px)",
+        "selector": "html, body",
+        "text": "@media (min-width: 601px) { html, body { background: rgb(248, 241, 231) !important; } }",
+        "parent": "BODY",
+        "isLastBodyChild": true,
+        "count": 1
+      },
+      "artworkUnchanged": true,
+      "parentUnchanged": true,
+      "artwork": {
+        "root": {
+          "x": 134,
+          "y": 0,
+          "width": 500,
+          "height": 6694
+        },
+        "parent": "DIV.relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+        "rootStyle": "background-color: rgb(255, 255, 255); background-image: none; background-size: cover; width: 500px !important; height: 6694px !important; position: relative; zoom: 1; transform: none !important; margin-bottom: 0px !important; min-width: 500px !important; min-height: 6694px !important; overflow: clip !important; display: block;",
+        "rootBackground": "rgb(255, 255, 255) none repeat scroll 0% 0% / cover padding-box border-box",
+        "rootContentHash": "214ac551",
+        "sourceFingerprint": "12e31871ab0d3aa00e6dd08a57d25f08b61c1a7073a0441dbb0978c60febba8f",
+        "cover": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "parent": "BODY.",
+          "hidden": false,
+          "style": "opacity: 1 !important; transition: none !important; background: transparent; pointer-events: none; display: none;",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        "nodes": [
+          {
+            "id": "n5UeryTiVP",
+            "rect": {
+              "x": 442.422,
+              "y": 3245.563,
+              "width": 180.5,
+              "height": 86
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "n5UeryTiVP",
+            "rect": {
+              "x": 492.422,
+              "y": 3245.563,
+              "width": 180.5,
+              "height": 86
+            },
+            "parent": "DIV.jsx-2812541578 text-box-component "
+          },
+          {
+            "id": "80xpWx-p-O",
+            "rect": {
+              "x": 163.875,
+              "y": 3348.125,
+              "width": 448,
+              "height": 42
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "80xpWx-p-O",
+            "rect": {
+              "x": 163.875,
+              "y": 3398.125,
+              "width": 448,
+              "height": 42
+            },
+            "parent": "DIV.jsx-3951157770 text-box-component "
+          },
+          {
+            "id": "pnJuuV6lsM",
+            "rect": {
+              "x": 285.375,
+              "y": 3239.469,
+              "width": 205,
+              "height": 170
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "pnJuuV6lsM",
+            "rect": {
+              "x": 285.375,
+              "y": 3289.469,
+              "width": 205,
+              "height": 170
+            },
+            "parent": "DIV.jsx-3951157770 text-box-component "
+          }
+        ]
+      },
+      "afterOpen": {
+        "open": "true",
+        "pending": null,
+        "scrollTop": 0,
+        "cover": {
+          "hidden": false,
+          "ariaHidden": "true",
+          "opacity": "1"
+        }
+      },
+      "themeAfterOpening": {
+        "background": "#E9E0D8",
+        "accent": "#77242D",
+        "source": "profile"
+      }
+    },
+    {
+      "beforeInteraction": {
+        "open": null,
+        "pending": null,
+        "cover": {
+          "hidden": false,
+          "ariaHidden": null,
+          "opacity": "1"
+        },
+        "scrollTop": 0
+      },
+      "template": "CL39",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "iframeWidth": 390
+      },
+      "mediaMatches": false,
+      "themed": {
+        "color": "rgb(24, 19, 18)",
+        "image": "none"
+      },
+      "baseline": {
+        "bodyColor": "rgb(24, 19, 18)",
+        "bodyImage": "none",
+        "artwork": {
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 5221.313
+          },
+          "parent": "DIV.relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+          "rootStyle": "background-color: rgb(255, 255, 255); background-image: none; background-size: cover; width: 500px !important; height: 6694px !important; position: relative; zoom: 0.78; transform: none !important; margin-bottom: 0px !important; min-width: 500px !important; min-height: 6694px !important; overflow: clip !important; display: block;",
+          "rootBackground": "rgb(255, 255, 255) none repeat scroll 0% 0% / cover padding-box border-box",
+          "rootContentHash": "bd5ef4f7",
+          "sourceFingerprint": "12e31871ab0d3aa00e6dd08a57d25f08b61c1a7073a0441dbb0978c60febba8f",
+          "cover": {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "parent": "BODY.",
+            "hidden": false,
+            "style": "opacity: 1 !important; transition: none !important; background: transparent; pointer-events: none; display: none;",
+            "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+          },
+          "nodes": [
+            {
+              "id": "n5UeryTiVP",
+              "rect": {
+                "x": 240.563,
+                "y": 2531.531,
+                "width": 140.781,
+                "height": 65.156
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "n5UeryTiVP",
+              "rect": {
+                "x": 279.563,
+                "y": 2531.531,
+                "width": 140.781,
+                "height": 65.156
+              },
+              "parent": "DIV.jsx-2812541578 text-box-component "
+            },
+            {
+              "id": "80xpWx-p-O",
+              "rect": {
+                "x": 23.297,
+                "y": 2611.531,
+                "width": 349.438,
+                "height": 32
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "80xpWx-p-O",
+              "rect": {
+                "x": 23.297,
+                "y": 2650.531,
+                "width": 349.438,
+                "height": 32
+              },
+              "parent": "DIV.jsx-3951157770 text-box-component "
+            },
+            {
+              "id": "pnJuuV6lsM",
+              "rect": {
+                "x": 118.078,
+                "y": 2526.781,
+                "width": 159.891,
+                "height": 132
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "pnJuuV6lsM",
+              "rect": {
+                "x": 118.078,
+                "y": 2565.781,
+                "width": 159.891,
+                "height": 132
+              },
+              "parent": "DIV.jsx-3951157770 text-box-component "
+            }
+          ]
+        }
+      },
+      "declared": {
+        "color": "rgb(248, 241, 231)",
+        "image": "none"
+      },
+      "css": {
+        "media": "(min-width: 601px)",
+        "selector": "html, body",
+        "text": "@media (min-width: 601px) { html, body { background: rgb(248, 241, 231) !important; } }",
+        "parent": "BODY",
+        "isLastBodyChild": true,
+        "count": 1
+      },
+      "artworkUnchanged": true,
+      "parentUnchanged": true,
+      "artwork": {
+        "root": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 5221.313
+        },
+        "parent": "DIV.relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+        "rootStyle": "background-color: rgb(255, 255, 255); background-image: none; background-size: cover; width: 500px !important; height: 6694px !important; position: relative; zoom: 0.78; transform: none !important; margin-bottom: 0px !important; min-width: 500px !important; min-height: 6694px !important; overflow: clip !important; display: block;",
+        "rootBackground": "rgb(255, 255, 255) none repeat scroll 0% 0% / cover padding-box border-box",
+        "rootContentHash": "bd5ef4f7",
+        "sourceFingerprint": "12e31871ab0d3aa00e6dd08a57d25f08b61c1a7073a0441dbb0978c60febba8f",
+        "cover": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "parent": "BODY.",
+          "hidden": false,
+          "style": "opacity: 1 !important; transition: none !important; background: transparent; pointer-events: none; display: none;",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        "nodes": [
+          {
+            "id": "n5UeryTiVP",
+            "rect": {
+              "x": 240.563,
+              "y": 2531.531,
+              "width": 140.781,
+              "height": 65.156
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "n5UeryTiVP",
+            "rect": {
+              "x": 279.563,
+              "y": 2531.531,
+              "width": 140.781,
+              "height": 65.156
+            },
+            "parent": "DIV.jsx-2812541578 text-box-component "
+          },
+          {
+            "id": "80xpWx-p-O",
+            "rect": {
+              "x": 23.297,
+              "y": 2611.531,
+              "width": 349.438,
+              "height": 32
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "80xpWx-p-O",
+            "rect": {
+              "x": 23.297,
+              "y": 2650.531,
+              "width": 349.438,
+              "height": 32
+            },
+            "parent": "DIV.jsx-3951157770 text-box-component "
+          },
+          {
+            "id": "pnJuuV6lsM",
+            "rect": {
+              "x": 118.078,
+              "y": 2526.781,
+              "width": 159.891,
+              "height": 132
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "pnJuuV6lsM",
+            "rect": {
+              "x": 118.078,
+              "y": 2565.781,
+              "width": 159.891,
+              "height": 132
+            },
+            "parent": "DIV.jsx-3951157770 text-box-component "
+          }
+        ]
+      },
+      "afterOpen": {
+        "open": "true",
+        "pending": null,
+        "scrollTop": 0,
+        "cover": {
+          "hidden": false,
+          "ariaHidden": "true",
+          "opacity": "1"
+        }
+      },
+      "screenshot": "browser-checks/public-proof/public-CL39-390-opened.png",
+      "themeAfterOpening": {
+        "background": "#E9E0D8",
+        "accent": "#77242D",
+        "source": "profile"
+      }
+    },
+    {
+      "beforeInteraction": {
+        "open": "false",
+        "pending": "true",
+        "cover": {
+          "hidden": false,
+          "ariaHidden": null,
+          "opacity": "1"
+        },
+        "scrollTop": 0
+      },
+      "template": "CL47",
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "iframeWidth": 1440
+      },
+      "mediaMatches": true,
+      "themed": {
+        "color": "rgb(252, 247, 237)",
+        "image": "none"
+      },
+      "baseline": {
+        "bodyColor": "rgb(24, 19, 18)",
+        "bodyImage": "none",
+        "artwork": {
+          "root": {
+            "x": 470,
+            "y": 0,
+            "width": 500,
+            "height": 7931
+          },
+          "parent": "DIV.relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+          "rootStyle": "background-color: rgb(255, 255, 255); background-image: none; background-size: cover; width: 500px !important; height: 7931px !important; position: relative; zoom: 1; transform: none !important; margin-bottom: 0px !important; min-width: 500px !important; min-height: 7931px !important; overflow: clip !important; display: block; visibility: visible;",
+          "rootBackground": "rgb(255, 255, 255) none repeat scroll 0% 0% / cover padding-box border-box",
+          "rootContentHash": "3eabda69",
+          "sourceFingerprint": "3f183adf2471c3c58bbb2d4fa1bd747abf7e844388c2c7a8357e509cd5c9c187",
+          "cover": {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "parent": "BODY.",
+            "hidden": true,
+            "style": "--v5-backdrop: #FCF7ED; --v5-accent: #7C3531; --v5-photo-pos: center; --v5-button-bg: #7C3531; --v5-button-border: 0 solid transparent; --v5-button-shadow: none; cursor: pointer;",
+            "background": "rgb(252, 247, 237) none repeat scroll 0% 0% / auto padding-box border-box"
+          },
+          "nodes": [
+            {
+              "id": "TYc-FN2qLT",
+              "rect": {
+                "x": 470,
+                "y": 0,
+                "width": 500,
+                "height": 767.313
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "TYc-FN2qLT",
+              "rect": {
+                "x": 470,
+                "y": 0,
+                "width": 500,
+                "height": 767.313
+              },
+              "parent": "DIV.jsx-8714137441931921"
+            },
+            {
+              "id": "3W_JLuREJ8",
+              "rect": {
+                "x": 843,
+                "y": 74,
+                "width": 127,
+                "height": 39
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "3W_JLuREJ8",
+              "rect": {
+                "x": 843,
+                "y": 74,
+                "width": 127,
+                "height": 39
+              },
+              "parent": "DIV.jsx-3951157770 text-box-component "
+            },
+            {
+              "id": "OqH_eITLxf",
+              "rect": {
+                "x": 858,
+                "y": 144,
+                "width": 127,
+                "height": 39
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "OqH_eITLxf",
+              "rect": {
+                "x": 858,
+                "y": 144,
+                "width": 127,
+                "height": 39
+              },
+              "parent": "DIV.jsx-3951157770 text-box-component "
+            }
+          ]
+        }
+      },
+      "declared": {
+        "color": "rgb(252, 247, 237)",
+        "image": "none"
+      },
+      "css": {
+        "media": "(min-width: 601px)",
+        "selector": "html, body",
+        "text": "@media (min-width: 601px) { html, body { background: rgb(252, 247, 237) !important; } }",
+        "parent": "BODY",
+        "isLastBodyChild": true,
+        "count": 1
+      },
+      "artworkUnchanged": true,
+      "parentUnchanged": true,
+      "artwork": {
+        "root": {
+          "x": 470,
+          "y": 0,
+          "width": 500,
+          "height": 7931
+        },
+        "parent": "DIV.relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+        "rootStyle": "background-color: rgb(255, 255, 255); background-image: none; background-size: cover; width: 500px !important; height: 7931px !important; position: relative; zoom: 1; transform: none !important; margin-bottom: 0px !important; min-width: 500px !important; min-height: 7931px !important; overflow: clip !important; display: block; visibility: visible;",
+        "rootBackground": "rgb(255, 255, 255) none repeat scroll 0% 0% / cover padding-box border-box",
+        "rootContentHash": "3eabda69",
+        "sourceFingerprint": "3f183adf2471c3c58bbb2d4fa1bd747abf7e844388c2c7a8357e509cd5c9c187",
+        "cover": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "parent": "BODY.",
+          "hidden": true,
+          "style": "--v5-backdrop: #FCF7ED; --v5-accent: #7C3531; --v5-photo-pos: center; --v5-button-bg: #7C3531; --v5-button-border: 0 solid transparent; --v5-button-shadow: none; cursor: pointer;",
+          "background": "rgb(252, 247, 237) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        "nodes": [
+          {
+            "id": "TYc-FN2qLT",
+            "rect": {
+              "x": 470,
+              "y": 0,
+              "width": 500,
+              "height": 767.313
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "TYc-FN2qLT",
+            "rect": {
+              "x": 470,
+              "y": 0,
+              "width": 500,
+              "height": 767.313
+            },
+            "parent": "DIV.jsx-8714137441931921"
+          },
+          {
+            "id": "3W_JLuREJ8",
+            "rect": {
+              "x": 843,
+              "y": 74,
+              "width": 127,
+              "height": 39
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "3W_JLuREJ8",
+            "rect": {
+              "x": 843,
+              "y": 74,
+              "width": 127,
+              "height": 39
+            },
+            "parent": "DIV.jsx-3951157770 text-box-component "
+          },
+          {
+            "id": "OqH_eITLxf",
+            "rect": {
+              "x": 858,
+              "y": 144,
+              "width": 127,
+              "height": 39
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "OqH_eITLxf",
+            "rect": {
+              "x": 858,
+              "y": 144,
+              "width": 127,
+              "height": 39
+            },
+            "parent": "DIV.jsx-3951157770 text-box-component "
+          }
+        ]
+      },
+      "afterOpen": {
+        "open": "true",
+        "pending": null,
+        "scrollTop": 0,
+        "cover": {
+          "hidden": true,
+          "ariaHidden": null,
+          "opacity": "1"
+        }
+      },
+      "themeAfterOpening": {
+        "background": "rgb(252, 247, 237)",
+        "accent": "#7C3531",
+        "source": "rendered"
+      }
+    },
+    {
+      "beforeInteraction": {
+        "open": "false",
+        "pending": "true",
+        "cover": {
+          "hidden": false,
+          "ariaHidden": null,
+          "opacity": "1"
+        },
+        "scrollTop": 0
+      },
+      "template": "CL47",
+      "viewport": {
+        "width": 768,
+        "height": 1024,
+        "iframeWidth": 768
+      },
+      "mediaMatches": true,
+      "themed": {
+        "color": "rgb(252, 247, 237)",
+        "image": "none"
+      },
+      "baseline": {
+        "bodyColor": "rgb(24, 19, 18)",
+        "bodyImage": "none",
+        "artwork": {
+          "root": {
+            "x": 134,
+            "y": 0,
+            "width": 500,
+            "height": 7931
+          },
+          "parent": "DIV.relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+          "rootStyle": "background-color: rgb(255, 255, 255); background-image: none; background-size: cover; width: 500px !important; height: 7931px !important; position: relative; zoom: 1; transform: none !important; margin-bottom: 0px !important; min-width: 500px !important; min-height: 7931px !important; overflow: clip !important; display: block; visibility: visible;",
+          "rootBackground": "rgb(255, 255, 255) none repeat scroll 0% 0% / cover padding-box border-box",
+          "rootContentHash": "18475cae",
+          "sourceFingerprint": "3f183adf2471c3c58bbb2d4fa1bd747abf7e844388c2c7a8357e509cd5c9c187",
+          "cover": {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "parent": "BODY.",
+            "hidden": true,
+            "style": "--v5-backdrop: #FCF7ED; --v5-accent: #7C3531; --v5-photo-pos: center; --v5-button-bg: #7C3531; --v5-button-border: 0 solid transparent; --v5-button-shadow: none; cursor: pointer;",
+            "background": "rgb(252, 247, 237) none repeat scroll 0% 0% / auto padding-box border-box"
+          },
+          "nodes": [
+            {
+              "id": "TYc-FN2qLT",
+              "rect": {
+                "x": 134,
+                "y": 0,
+                "width": 500,
+                "height": 767.313
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "TYc-FN2qLT",
+              "rect": {
+                "x": 134,
+                "y": 0,
+                "width": 500,
+                "height": 767.313
+              },
+              "parent": "DIV.jsx-8714137441931921"
+            },
+            {
+              "id": "3W_JLuREJ8",
+              "rect": {
+                "x": 507,
+                "y": 74,
+                "width": 127,
+                "height": 39
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "3W_JLuREJ8",
+              "rect": {
+                "x": 507,
+                "y": 74,
+                "width": 127,
+                "height": 39
+              },
+              "parent": "DIV.jsx-3951157770 text-box-component "
+            },
+            {
+              "id": "OqH_eITLxf",
+              "rect": {
+                "x": 522,
+                "y": 144,
+                "width": 127,
+                "height": 39
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "OqH_eITLxf",
+              "rect": {
+                "x": 522,
+                "y": 144,
+                "width": 127,
+                "height": 39
+              },
+              "parent": "DIV.jsx-3951157770 text-box-component "
+            }
+          ]
+        }
+      },
+      "declared": {
+        "color": "rgb(252, 247, 237)",
+        "image": "none"
+      },
+      "css": {
+        "media": "(min-width: 601px)",
+        "selector": "html, body",
+        "text": "@media (min-width: 601px) { html, body { background: rgb(252, 247, 237) !important; } }",
+        "parent": "BODY",
+        "isLastBodyChild": true,
+        "count": 1
+      },
+      "artworkUnchanged": true,
+      "parentUnchanged": true,
+      "artwork": {
+        "root": {
+          "x": 134,
+          "y": 0,
+          "width": 500,
+          "height": 7931
+        },
+        "parent": "DIV.relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+        "rootStyle": "background-color: rgb(255, 255, 255); background-image: none; background-size: cover; width: 500px !important; height: 7931px !important; position: relative; zoom: 1; transform: none !important; margin-bottom: 0px !important; min-width: 500px !important; min-height: 7931px !important; overflow: clip !important; display: block; visibility: visible;",
+        "rootBackground": "rgb(255, 255, 255) none repeat scroll 0% 0% / cover padding-box border-box",
+        "rootContentHash": "18475cae",
+        "sourceFingerprint": "3f183adf2471c3c58bbb2d4fa1bd747abf7e844388c2c7a8357e509cd5c9c187",
+        "cover": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "parent": "BODY.",
+          "hidden": true,
+          "style": "--v5-backdrop: #FCF7ED; --v5-accent: #7C3531; --v5-photo-pos: center; --v5-button-bg: #7C3531; --v5-button-border: 0 solid transparent; --v5-button-shadow: none; cursor: pointer;",
+          "background": "rgb(252, 247, 237) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        "nodes": [
+          {
+            "id": "TYc-FN2qLT",
+            "rect": {
+              "x": 134,
+              "y": 0,
+              "width": 500,
+              "height": 767.313
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "TYc-FN2qLT",
+            "rect": {
+              "x": 134,
+              "y": 0,
+              "width": 500,
+              "height": 767.313
+            },
+            "parent": "DIV.jsx-8714137441931921"
+          },
+          {
+            "id": "3W_JLuREJ8",
+            "rect": {
+              "x": 507,
+              "y": 74,
+              "width": 127,
+              "height": 39
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "3W_JLuREJ8",
+            "rect": {
+              "x": 507,
+              "y": 74,
+              "width": 127,
+              "height": 39
+            },
+            "parent": "DIV.jsx-3951157770 text-box-component "
+          },
+          {
+            "id": "OqH_eITLxf",
+            "rect": {
+              "x": 522,
+              "y": 144,
+              "width": 127,
+              "height": 39
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "OqH_eITLxf",
+            "rect": {
+              "x": 522,
+              "y": 144,
+              "width": 127,
+              "height": 39
+            },
+            "parent": "DIV.jsx-3951157770 text-box-component "
+          }
+        ]
+      },
+      "afterOpen": {
+        "open": "true",
+        "pending": null,
+        "scrollTop": 0,
+        "cover": {
+          "hidden": true,
+          "ariaHidden": null,
+          "opacity": "1"
+        }
+      },
+      "screenshot": "browser-checks/public-proof/public-CL47-768-opened.png",
+      "themeAfterOpening": {
+        "background": "rgb(252, 247, 237)",
+        "accent": "#7C3531",
+        "source": "rendered"
+      }
+    },
+    {
+      "beforeInteraction": {
+        "open": "false",
+        "pending": "true",
+        "cover": {
+          "hidden": false,
+          "ariaHidden": null,
+          "opacity": "1"
+        },
+        "scrollTop": 0
+      },
+      "template": "CL47",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "iframeWidth": 390
+      },
+      "mediaMatches": false,
+      "themed": {
+        "color": "rgb(24, 19, 18)",
+        "image": "none"
+      },
+      "baseline": {
+        "bodyColor": "rgb(24, 19, 18)",
+        "bodyImage": "none",
+        "artwork": {
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 6186.172
+          },
+          "parent": "DIV.relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+          "rootStyle": "background-color: rgb(255, 255, 255); background-image: none; background-size: cover; width: 500px !important; height: 7931px !important; position: relative; zoom: 0.78; transform: none !important; margin-bottom: 0px !important; min-width: 500px !important; min-height: 7931px !important; overflow: clip !important; display: block; visibility: visible;",
+          "rootBackground": "rgb(255, 255, 255) none repeat scroll 0% 0% / cover padding-box border-box",
+          "rootContentHash": "8cdaec2b",
+          "sourceFingerprint": "3f183adf2471c3c58bbb2d4fa1bd747abf7e844388c2c7a8357e509cd5c9c187",
+          "cover": {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "parent": "BODY.",
+            "hidden": true,
+            "style": "--v5-backdrop: #FCF7ED; --v5-accent: #7C3531; --v5-photo-pos: center; --v5-button-bg: #7C3531; --v5-button-border: 0 solid transparent; --v5-button-shadow: none; cursor: pointer;",
+            "background": "rgb(252, 247, 237) none repeat scroll 0% 0% / auto padding-box border-box"
+          },
+          "nodes": [
+            {
+              "id": "TYc-FN2qLT",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 390,
+                "height": 598.5
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "TYc-FN2qLT",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 390,
+                "height": 598.5
+              },
+              "parent": "DIV.jsx-8714137441931921"
+            },
+            {
+              "id": "3W_JLuREJ8",
+              "rect": {
+                "x": 290.938,
+                "y": 57.719,
+                "width": 99.047,
+                "height": 30
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "3W_JLuREJ8",
+              "rect": {
+                "x": 290.938,
+                "y": 57.719,
+                "width": 99.047,
+                "height": 30
+              },
+              "parent": "DIV.jsx-3951157770 text-box-component "
+            },
+            {
+              "id": "OqH_eITLxf",
+              "rect": {
+                "x": 302.625,
+                "y": 112.313,
+                "width": 99.047,
+                "height": 30
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "OqH_eITLxf",
+              "rect": {
+                "x": 302.625,
+                "y": 112.313,
+                "width": 99.047,
+                "height": 30
+              },
+              "parent": "DIV.jsx-3951157770 text-box-component "
+            }
+          ]
+        }
+      },
+      "declared": {
+        "color": "rgb(252, 247, 237)",
+        "image": "none"
+      },
+      "css": {
+        "media": "(min-width: 601px)",
+        "selector": "html, body",
+        "text": "@media (min-width: 601px) { html, body { background: rgb(252, 247, 237) !important; } }",
+        "parent": "BODY",
+        "isLastBodyChild": true,
+        "count": 1
+      },
+      "artworkUnchanged": true,
+      "parentUnchanged": true,
+      "artwork": {
+        "root": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 6186.172
+        },
+        "parent": "DIV.relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+        "rootStyle": "background-color: rgb(255, 255, 255); background-image: none; background-size: cover; width: 500px !important; height: 7931px !important; position: relative; zoom: 0.78; transform: none !important; margin-bottom: 0px !important; min-width: 500px !important; min-height: 7931px !important; overflow: clip !important; display: block; visibility: visible;",
+        "rootBackground": "rgb(255, 255, 255) none repeat scroll 0% 0% / cover padding-box border-box",
+        "rootContentHash": "8cdaec2b",
+        "sourceFingerprint": "3f183adf2471c3c58bbb2d4fa1bd747abf7e844388c2c7a8357e509cd5c9c187",
+        "cover": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "parent": "BODY.",
+          "hidden": true,
+          "style": "--v5-backdrop: #FCF7ED; --v5-accent: #7C3531; --v5-photo-pos: center; --v5-button-bg: #7C3531; --v5-button-border: 0 solid transparent; --v5-button-shadow: none; cursor: pointer;",
+          "background": "rgb(252, 247, 237) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        "nodes": [
+          {
+            "id": "TYc-FN2qLT",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 598.5
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "TYc-FN2qLT",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 598.5
+            },
+            "parent": "DIV.jsx-8714137441931921"
+          },
+          {
+            "id": "3W_JLuREJ8",
+            "rect": {
+              "x": 290.938,
+              "y": 57.719,
+              "width": 99.047,
+              "height": 30
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "3W_JLuREJ8",
+            "rect": {
+              "x": 290.938,
+              "y": 57.719,
+              "width": 99.047,
+              "height": 30
+            },
+            "parent": "DIV.jsx-3951157770 text-box-component "
+          },
+          {
+            "id": "OqH_eITLxf",
+            "rect": {
+              "x": 302.625,
+              "y": 112.313,
+              "width": 99.047,
+              "height": 30
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "OqH_eITLxf",
+            "rect": {
+              "x": 302.625,
+              "y": 112.313,
+              "width": 99.047,
+              "height": 30
+            },
+            "parent": "DIV.jsx-3951157770 text-box-component "
+          }
+        ]
+      },
+      "afterOpen": {
+        "open": "true",
+        "pending": null,
+        "scrollTop": 0,
+        "cover": {
+          "hidden": true,
+          "ariaHidden": null,
+          "opacity": "1"
+        }
+      },
+      "themeAfterOpening": {
+        "background": "rgb(252, 247, 237)",
+        "accent": "#7C3531",
+        "source": "rendered"
+      }
+    },
+    {
+      "beforeInteraction": {
+        "open": "false",
+        "pending": "true",
+        "cover": {
+          "hidden": false,
+          "ariaHidden": null,
+          "opacity": "1"
+        },
+        "scrollTop": 0
+      },
+      "template": "CL162",
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "iframeWidth": 1440
+      },
+      "mediaMatches": true,
+      "themed": {
+        "color": "rgb(212, 195, 167)",
+        "image": "none"
+      },
+      "baseline": {
+        "bodyColor": "rgb(24, 19, 18)",
+        "bodyImage": "none",
+        "artwork": {
+          "root": {
+            "x": 470,
+            "y": 0,
+            "width": 500,
+            "height": 9896
+          },
+          "parent": "DIV.relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+          "rootStyle": "background-color: rgb(255, 255, 255); background-image: none; background-size: cover; width: 500px !important; height: 9896px !important; position: relative; zoom: 1; transform: none !important; margin-bottom: 0px !important; min-width: 500px !important; min-height: 9896px !important; overflow: clip !important; display: block; visibility: visible;",
+          "rootBackground": "rgb(255, 255, 255) none repeat scroll 0% 0% / cover padding-box border-box",
+          "rootContentHash": "569bc00f",
+          "sourceFingerprint": "bf0ca8da7c218f1705e88df88011cee9c8477c53d211304af769694260d3a126",
+          "cover": {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "parent": "BODY.cl162-readable",
+            "hidden": true,
+            "style": "--v5-backdrop: #D4C3A7; --v5-accent: #5C4325; --v5-photo-pos: center; --v5-button-bg: #5C4325; --v5-button-border: 0 solid transparent; --v5-button-shadow: none; cursor: pointer;",
+            "background": "rgb(212, 195, 167) none repeat scroll 0% 0% / auto padding-box border-box"
+          },
+          "nodes": [
+            {
+              "id": "PGIVAifWGM",
+              "rect": {
+                "x": 671.328,
+                "y": 6007.156,
+                "width": 100,
+                "height": 100
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "PGIVAifWGM",
+              "rect": {
+                "x": 671.328,
+                "y": 6057.156,
+                "width": 100,
+                "height": 100
+              },
+              "parent": "DIV.jsx-8714137441931921"
+            },
+            {
+              "id": "-ABXgNb3vP",
+              "rect": {
+                "x": 636.656,
+                "y": 625.531,
+                "width": 169.328,
+                "height": 112
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "-ABXgNb3vP",
+              "rect": {
+                "x": 636.656,
+                "y": 625.531,
+                "width": 169.328,
+                "height": 112
+              },
+              "parent": "DIV.jsx-8714137441931921"
+            },
+            {
+              "id": "e33RfjHAf_",
+              "rect": {
+                "x": 602.656,
+                "y": 179.531,
+                "width": 237.328,
+                "height": 42.656
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "e33RfjHAf_",
+              "rect": {
+                "x": 602.656,
+                "y": 179.531,
+                "width": 237.328,
+                "height": 42.656
+              },
+              "parent": "DIV.jsx-8714137441931921"
+            }
+          ]
+        }
+      },
+      "declared": {
+        "color": "rgb(212, 195, 167)",
+        "image": "none"
+      },
+      "css": {
+        "media": "(min-width: 601px)",
+        "selector": "html, body",
+        "text": "@media (min-width: 601px) { html, body { background: rgb(212, 195, 167) !important; } }",
+        "parent": "BODY",
+        "isLastBodyChild": true,
+        "count": 1
+      },
+      "artworkUnchanged": true,
+      "parentUnchanged": true,
+      "artwork": {
+        "root": {
+          "x": 470,
+          "y": 0,
+          "width": 500,
+          "height": 9896
+        },
+        "parent": "DIV.relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+        "rootStyle": "background-color: rgb(255, 255, 255); background-image: none; background-size: cover; width: 500px !important; height: 9896px !important; position: relative; zoom: 1; transform: none !important; margin-bottom: 0px !important; min-width: 500px !important; min-height: 9896px !important; overflow: clip !important; display: block; visibility: visible;",
+        "rootBackground": "rgb(255, 255, 255) none repeat scroll 0% 0% / cover padding-box border-box",
+        "rootContentHash": "569bc00f",
+        "sourceFingerprint": "bf0ca8da7c218f1705e88df88011cee9c8477c53d211304af769694260d3a126",
+        "cover": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "parent": "BODY.cl162-readable",
+          "hidden": true,
+          "style": "--v5-backdrop: #D4C3A7; --v5-accent: #5C4325; --v5-photo-pos: center; --v5-button-bg: #5C4325; --v5-button-border: 0 solid transparent; --v5-button-shadow: none; cursor: pointer;",
+          "background": "rgb(212, 195, 167) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        "nodes": [
+          {
+            "id": "PGIVAifWGM",
+            "rect": {
+              "x": 671.328,
+              "y": 6007.156,
+              "width": 100,
+              "height": 100
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "PGIVAifWGM",
+            "rect": {
+              "x": 671.328,
+              "y": 6057.156,
+              "width": 100,
+              "height": 100
+            },
+            "parent": "DIV.jsx-8714137441931921"
+          },
+          {
+            "id": "-ABXgNb3vP",
+            "rect": {
+              "x": 636.656,
+              "y": 625.531,
+              "width": 169.328,
+              "height": 112
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "-ABXgNb3vP",
+            "rect": {
+              "x": 636.656,
+              "y": 625.531,
+              "width": 169.328,
+              "height": 112
+            },
+            "parent": "DIV.jsx-8714137441931921"
+          },
+          {
+            "id": "e33RfjHAf_",
+            "rect": {
+              "x": 602.656,
+              "y": 179.531,
+              "width": 237.328,
+              "height": 42.656
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "e33RfjHAf_",
+            "rect": {
+              "x": 602.656,
+              "y": 179.531,
+              "width": 237.328,
+              "height": 42.656
+            },
+            "parent": "DIV.jsx-8714137441931921"
+          }
+        ]
+      },
+      "afterOpen": {
+        "open": "true",
+        "pending": null,
+        "scrollTop": 0,
+        "cover": {
+          "hidden": true,
+          "ariaHidden": null,
+          "opacity": "1"
+        }
+      },
+      "screenshot": "browser-checks/public-proof/public-CL162-1440-opened.png",
+      "themeAfterOpening": {
+        "background": "rgb(212, 195, 167)",
+        "accent": "#5C4325",
+        "source": "rendered"
+      }
+    },
+    {
+      "beforeInteraction": {
+        "open": "false",
+        "pending": "true",
+        "cover": {
+          "hidden": false,
+          "ariaHidden": null,
+          "opacity": "1"
+        },
+        "scrollTop": 0
+      },
+      "template": "CL162",
+      "viewport": {
+        "width": 768,
+        "height": 1024,
+        "iframeWidth": 768
+      },
+      "mediaMatches": true,
+      "themed": {
+        "color": "rgb(212, 195, 167)",
+        "image": "none"
+      },
+      "baseline": {
+        "bodyColor": "rgb(24, 19, 18)",
+        "bodyImage": "none",
+        "artwork": {
+          "root": {
+            "x": 134,
+            "y": 0,
+            "width": 500,
+            "height": 9896
+          },
+          "parent": "DIV.relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+          "rootStyle": "background-color: rgb(255, 255, 255); background-image: none; background-size: cover; width: 500px !important; height: 9896px !important; position: relative; zoom: 1; transform: none !important; margin-bottom: 0px !important; min-width: 500px !important; min-height: 9896px !important; overflow: clip !important; display: block; visibility: visible;",
+          "rootBackground": "rgb(255, 255, 255) none repeat scroll 0% 0% / cover padding-box border-box",
+          "rootContentHash": "569bc00f",
+          "sourceFingerprint": "bf0ca8da7c218f1705e88df88011cee9c8477c53d211304af769694260d3a126",
+          "cover": {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "parent": "BODY.cl162-readable",
+            "hidden": true,
+            "style": "--v5-backdrop: #D4C3A7; --v5-accent: #5C4325; --v5-photo-pos: center; --v5-button-bg: #5C4325; --v5-button-border: 0 solid transparent; --v5-button-shadow: none; cursor: pointer;",
+            "background": "rgb(212, 195, 167) none repeat scroll 0% 0% / auto padding-box border-box"
+          },
+          "nodes": [
+            {
+              "id": "PGIVAifWGM",
+              "rect": {
+                "x": 335.328,
+                "y": 6007.156,
+                "width": 100,
+                "height": 100
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "PGIVAifWGM",
+              "rect": {
+                "x": 335.328,
+                "y": 6057.156,
+                "width": 100,
+                "height": 100
+              },
+              "parent": "DIV.jsx-8714137441931921"
+            },
+            {
+              "id": "-ABXgNb3vP",
+              "rect": {
+                "x": 300.656,
+                "y": 625.531,
+                "width": 169.328,
+                "height": 112
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "-ABXgNb3vP",
+              "rect": {
+                "x": 300.656,
+                "y": 625.531,
+                "width": 169.328,
+                "height": 112
+              },
+              "parent": "DIV.jsx-8714137441931921"
+            },
+            {
+              "id": "e33RfjHAf_",
+              "rect": {
+                "x": 266.656,
+                "y": 179.531,
+                "width": 237.328,
+                "height": 42.656
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "e33RfjHAf_",
+              "rect": {
+                "x": 266.656,
+                "y": 179.531,
+                "width": 237.328,
+                "height": 42.656
+              },
+              "parent": "DIV.jsx-8714137441931921"
+            }
+          ]
+        }
+      },
+      "declared": {
+        "color": "rgb(212, 195, 167)",
+        "image": "none"
+      },
+      "css": {
+        "media": "(min-width: 601px)",
+        "selector": "html, body",
+        "text": "@media (min-width: 601px) { html, body { background: rgb(212, 195, 167) !important; } }",
+        "parent": "BODY",
+        "isLastBodyChild": true,
+        "count": 1
+      },
+      "artworkUnchanged": true,
+      "parentUnchanged": true,
+      "artwork": {
+        "root": {
+          "x": 134,
+          "y": 0,
+          "width": 500,
+          "height": 9896
+        },
+        "parent": "DIV.relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+        "rootStyle": "background-color: rgb(255, 255, 255); background-image: none; background-size: cover; width: 500px !important; height: 9896px !important; position: relative; zoom: 1; transform: none !important; margin-bottom: 0px !important; min-width: 500px !important; min-height: 9896px !important; overflow: clip !important; display: block; visibility: visible;",
+        "rootBackground": "rgb(255, 255, 255) none repeat scroll 0% 0% / cover padding-box border-box",
+        "rootContentHash": "569bc00f",
+        "sourceFingerprint": "bf0ca8da7c218f1705e88df88011cee9c8477c53d211304af769694260d3a126",
+        "cover": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "parent": "BODY.cl162-readable",
+          "hidden": true,
+          "style": "--v5-backdrop: #D4C3A7; --v5-accent: #5C4325; --v5-photo-pos: center; --v5-button-bg: #5C4325; --v5-button-border: 0 solid transparent; --v5-button-shadow: none; cursor: pointer;",
+          "background": "rgb(212, 195, 167) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        "nodes": [
+          {
+            "id": "PGIVAifWGM",
+            "rect": {
+              "x": 335.328,
+              "y": 6007.156,
+              "width": 100,
+              "height": 100
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "PGIVAifWGM",
+            "rect": {
+              "x": 335.328,
+              "y": 6057.156,
+              "width": 100,
+              "height": 100
+            },
+            "parent": "DIV.jsx-8714137441931921"
+          },
+          {
+            "id": "-ABXgNb3vP",
+            "rect": {
+              "x": 300.656,
+              "y": 625.531,
+              "width": 169.328,
+              "height": 112
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "-ABXgNb3vP",
+            "rect": {
+              "x": 300.656,
+              "y": 625.531,
+              "width": 169.328,
+              "height": 112
+            },
+            "parent": "DIV.jsx-8714137441931921"
+          },
+          {
+            "id": "e33RfjHAf_",
+            "rect": {
+              "x": 266.656,
+              "y": 179.531,
+              "width": 237.328,
+              "height": 42.656
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "e33RfjHAf_",
+            "rect": {
+              "x": 266.656,
+              "y": 179.531,
+              "width": 237.328,
+              "height": 42.656
+            },
+            "parent": "DIV.jsx-8714137441931921"
+          }
+        ]
+      },
+      "afterOpen": {
+        "open": "true",
+        "pending": null,
+        "scrollTop": 0,
+        "cover": {
+          "hidden": true,
+          "ariaHidden": null,
+          "opacity": "1"
+        }
+      },
+      "themeAfterOpening": {
+        "background": "rgb(212, 195, 167)",
+        "accent": "#5C4325",
+        "source": "rendered"
+      }
+    },
+    {
+      "beforeInteraction": {
+        "open": "false",
+        "pending": "true",
+        "cover": {
+          "hidden": false,
+          "ariaHidden": null,
+          "opacity": "1"
+        },
+        "scrollTop": 0
+      },
+      "template": "CL162",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "iframeWidth": 390
+      },
+      "mediaMatches": false,
+      "themed": {
+        "color": "rgb(24, 19, 18)",
+        "image": "none"
+      },
+      "baseline": {
+        "bodyColor": "rgb(24, 19, 18)",
+        "bodyImage": "none",
+        "artwork": {
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 7718.875
+          },
+          "parent": "DIV.relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+          "rootStyle": "background-color: rgb(255, 255, 255); background-image: none; background-size: cover; width: 500px !important; height: 9896px !important; position: relative; zoom: 0.78; transform: none !important; margin-bottom: 0px !important; min-width: 500px !important; min-height: 9896px !important; overflow: clip !important; display: block; visibility: visible;",
+          "rootBackground": "rgb(255, 255, 255) none repeat scroll 0% 0% / cover padding-box border-box",
+          "rootContentHash": "569bc00f",
+          "sourceFingerprint": "bf0ca8da7c218f1705e88df88011cee9c8477c53d211304af769694260d3a126",
+          "cover": {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "parent": "BODY.cl162-readable",
+            "hidden": true,
+            "style": "--v5-backdrop: #D4C3A7; --v5-accent: #5C4325; --v5-photo-pos: center; --v5-button-bg: #5C4325; --v5-button-border: 0 solid transparent; --v5-button-shadow: none; cursor: pointer;",
+            "background": "rgb(212, 195, 167) none repeat scroll 0% 0% / auto padding-box border-box"
+          },
+          "nodes": [
+            {
+              "id": "PGIVAifWGM",
+              "rect": {
+                "x": 157.031,
+                "y": 4685.578,
+                "width": 78,
+                "height": 78
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "PGIVAifWGM",
+              "rect": {
+                "x": 157.031,
+                "y": 4724.578,
+                "width": 78,
+                "height": 78
+              },
+              "parent": "DIV.jsx-8714137441931921"
+            },
+            {
+              "id": "-ABXgNb3vP",
+              "rect": {
+                "x": 130,
+                "y": 487.922,
+                "width": 132.078,
+                "height": 87.359
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "-ABXgNb3vP",
+              "rect": {
+                "x": 130,
+                "y": 487.922,
+                "width": 132.078,
+                "height": 87.359
+              },
+              "parent": "DIV.jsx-8714137441931921"
+            },
+            {
+              "id": "e33RfjHAf_",
+              "rect": {
+                "x": 103.469,
+                "y": 140.031,
+                "width": 185.109,
+                "height": 33.266
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "e33RfjHAf_",
+              "rect": {
+                "x": 103.469,
+                "y": 140.031,
+                "width": 185.109,
+                "height": 33.266
+              },
+              "parent": "DIV.jsx-8714137441931921"
+            }
+          ]
+        }
+      },
+      "declared": {
+        "color": "rgb(212, 195, 167)",
+        "image": "none"
+      },
+      "css": {
+        "media": "(min-width: 601px)",
+        "selector": "html, body",
+        "text": "@media (min-width: 601px) { html, body { background: rgb(212, 195, 167) !important; } }",
+        "parent": "BODY",
+        "isLastBodyChild": true,
+        "count": 1
+      },
+      "artworkUnchanged": true,
+      "parentUnchanged": true,
+      "artwork": {
+        "root": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 7718.875
+        },
+        "parent": "DIV.relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+        "rootStyle": "background-color: rgb(255, 255, 255); background-image: none; background-size: cover; width: 500px !important; height: 9896px !important; position: relative; zoom: 0.78; transform: none !important; margin-bottom: 0px !important; min-width: 500px !important; min-height: 9896px !important; overflow: clip !important; display: block; visibility: visible;",
+        "rootBackground": "rgb(255, 255, 255) none repeat scroll 0% 0% / cover padding-box border-box",
+        "rootContentHash": "569bc00f",
+        "sourceFingerprint": "bf0ca8da7c218f1705e88df88011cee9c8477c53d211304af769694260d3a126",
+        "cover": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "parent": "BODY.cl162-readable",
+          "hidden": true,
+          "style": "--v5-backdrop: #D4C3A7; --v5-accent: #5C4325; --v5-photo-pos: center; --v5-button-bg: #5C4325; --v5-button-border: 0 solid transparent; --v5-button-shadow: none; cursor: pointer;",
+          "background": "rgb(212, 195, 167) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        "nodes": [
+          {
+            "id": "PGIVAifWGM",
+            "rect": {
+              "x": 157.031,
+              "y": 4685.578,
+              "width": 78,
+              "height": 78
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "PGIVAifWGM",
+            "rect": {
+              "x": 157.031,
+              "y": 4724.578,
+              "width": 78,
+              "height": 78
+            },
+            "parent": "DIV.jsx-8714137441931921"
+          },
+          {
+            "id": "-ABXgNb3vP",
+            "rect": {
+              "x": 130,
+              "y": 487.922,
+              "width": 132.078,
+              "height": 87.359
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "-ABXgNb3vP",
+            "rect": {
+              "x": 130,
+              "y": 487.922,
+              "width": 132.078,
+              "height": 87.359
+            },
+            "parent": "DIV.jsx-8714137441931921"
+          },
+          {
+            "id": "e33RfjHAf_",
+            "rect": {
+              "x": 103.469,
+              "y": 140.031,
+              "width": 185.109,
+              "height": 33.266
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "e33RfjHAf_",
+            "rect": {
+              "x": 103.469,
+              "y": 140.031,
+              "width": 185.109,
+              "height": 33.266
+            },
+            "parent": "DIV.jsx-8714137441931921"
+          }
+        ]
+      },
+      "afterOpen": {
+        "open": "true",
+        "pending": null,
+        "scrollTop": 0,
+        "cover": {
+          "hidden": true,
+          "ariaHidden": null,
+          "opacity": "1"
+        }
+      },
+      "themeAfterOpening": {
+        "background": "rgb(212, 195, 167)",
+        "accent": "#5C4325",
+        "source": "rendered"
+      }
+    },
+    {
+      "beforeInteraction": {
+        "open": "false",
+        "pending": "true",
+        "cover": {
+          "hidden": false,
+          "ariaHidden": null,
+          "opacity": "1"
+        },
+        "scrollTop": 0
+      },
+      "template": "CL17",
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "iframeWidth": 1440
+      },
+      "mediaMatches": true,
+      "themed": {
+        "color": "rgb(46, 16, 23)",
+        "image": "none"
+      },
+      "baseline": {
+        "bodyColor": "rgb(24, 19, 18)",
+        "bodyImage": "none",
+        "artwork": {
+          "root": {
+            "x": 470,
+            "y": 0,
+            "width": 500,
+            "height": 9742
+          },
+          "parent": "DIV.relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+          "rootStyle": "background-color: rgb(255, 255, 255); background-image: none; background-size: cover; width: 500px !important; height: 9742px !important; position: relative; zoom: 1; transform: none !important; margin-bottom: 0px !important; min-width: 500px !important; min-height: 9742px !important; overflow: clip !important; display: block; visibility: visible;",
+          "rootBackground": "rgb(255, 255, 255) none repeat scroll 0% 0% / cover padding-box border-box",
+          "rootContentHash": "70af488e",
+          "sourceFingerprint": "1870df958f34d46255408c751d12e04058036e4f5e550ed2371b68700e781e9d",
+          "cover": {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "parent": "BODY.",
+            "hidden": true,
+            "style": "--v5-backdrop: #2E1017; --v5-accent: #D2B78A; --v5-photo-pos: center 44%; --v5-button-bg: #E9D4A5; --v5-button-border: 0 solid transparent; --v5-button-shadow: none; cursor: pointer;",
+            "background": "rgb(46, 16, 23) none repeat scroll 0% 0% / auto padding-box border-box"
+          },
+          "nodes": [
+            {
+              "id": "Ya0ENNkvvS",
+              "rect": {
+                "x": 470,
+                "y": 0,
+                "width": 500,
+                "height": 984.203
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "Ya0ENNkvvS",
+              "rect": {
+                "x": 470,
+                "y": 0,
+                "width": 500,
+                "height": 984.203
+              },
+              "parent": "DIV.jsx-8714137441931921"
+            },
+            {
+              "id": "e7oNOsMu5y",
+              "rect": {
+                "x": 579,
+                "y": 9,
+                "width": 282,
+                "height": 31
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "e7oNOsMu5y",
+              "rect": {
+                "x": 579,
+                "y": 9,
+                "width": 282,
+                "height": 31
+              },
+              "parent": "DIV.jsx-3951157770 text-box-component "
+            },
+            {
+              "id": "H6s8z5eryZ",
+              "rect": {
+                "x": 692.156,
+                "y": 47,
+                "width": 54.781,
+                "height": 65.281
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "H6s8z5eryZ",
+              "rect": {
+                "x": 692.156,
+                "y": 47,
+                "width": 54.781,
+                "height": 65.281
+              },
+              "parent": "DIV.jsx-6b79f838dbcd3756"
+            }
+          ]
+        }
+      },
+      "declared": {
+        "color": "rgb(46, 16, 23)",
+        "image": "none"
+      },
+      "css": {
+        "media": "(min-width: 601px)",
+        "selector": "html, body",
+        "text": "@media (min-width: 601px) { html, body { background: rgb(46, 16, 23) !important; } }",
+        "parent": "BODY",
+        "isLastBodyChild": true,
+        "count": 1
+      },
+      "artworkUnchanged": true,
+      "parentUnchanged": true,
+      "artwork": {
+        "root": {
+          "x": 470,
+          "y": 0,
+          "width": 500,
+          "height": 9742
+        },
+        "parent": "DIV.relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+        "rootStyle": "background-color: rgb(255, 255, 255); background-image: none; background-size: cover; width: 500px !important; height: 9742px !important; position: relative; zoom: 1; transform: none !important; margin-bottom: 0px !important; min-width: 500px !important; min-height: 9742px !important; overflow: clip !important; display: block; visibility: visible;",
+        "rootBackground": "rgb(255, 255, 255) none repeat scroll 0% 0% / cover padding-box border-box",
+        "rootContentHash": "70af488e",
+        "sourceFingerprint": "1870df958f34d46255408c751d12e04058036e4f5e550ed2371b68700e781e9d",
+        "cover": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "parent": "BODY.",
+          "hidden": true,
+          "style": "--v5-backdrop: #2E1017; --v5-accent: #D2B78A; --v5-photo-pos: center 44%; --v5-button-bg: #E9D4A5; --v5-button-border: 0 solid transparent; --v5-button-shadow: none; cursor: pointer;",
+          "background": "rgb(46, 16, 23) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        "nodes": [
+          {
+            "id": "Ya0ENNkvvS",
+            "rect": {
+              "x": 470,
+              "y": 0,
+              "width": 500,
+              "height": 984.203
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "Ya0ENNkvvS",
+            "rect": {
+              "x": 470,
+              "y": 0,
+              "width": 500,
+              "height": 984.203
+            },
+            "parent": "DIV.jsx-8714137441931921"
+          },
+          {
+            "id": "e7oNOsMu5y",
+            "rect": {
+              "x": 579,
+              "y": 9,
+              "width": 282,
+              "height": 31
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "e7oNOsMu5y",
+            "rect": {
+              "x": 579,
+              "y": 9,
+              "width": 282,
+              "height": 31
+            },
+            "parent": "DIV.jsx-3951157770 text-box-component "
+          },
+          {
+            "id": "H6s8z5eryZ",
+            "rect": {
+              "x": 692.156,
+              "y": 47,
+              "width": 54.781,
+              "height": 65.281
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "H6s8z5eryZ",
+            "rect": {
+              "x": 692.156,
+              "y": 47,
+              "width": 54.781,
+              "height": 65.281
+            },
+            "parent": "DIV.jsx-6b79f838dbcd3756"
+          }
+        ]
+      },
+      "afterOpen": {
+        "open": "true",
+        "pending": null,
+        "scrollTop": 0,
+        "cover": {
+          "hidden": true,
+          "ariaHidden": null,
+          "opacity": "1"
+        }
+      },
+      "screenshot": "browser-checks/public-proof/public-CL17-1440-opened.png",
+      "themeAfterOpening": {
+        "background": "rgb(46, 16, 23)",
+        "accent": "#D2B78A",
+        "source": "rendered"
+      }
+    },
+    {
+      "beforeInteraction": {
+        "open": "false",
+        "pending": "true",
+        "cover": {
+          "hidden": false,
+          "ariaHidden": null,
+          "opacity": "1"
+        },
+        "scrollTop": 0
+      },
+      "template": "CL17",
+      "viewport": {
+        "width": 768,
+        "height": 1024,
+        "iframeWidth": 768
+      },
+      "mediaMatches": true,
+      "themed": {
+        "color": "rgb(46, 16, 23)",
+        "image": "none"
+      },
+      "baseline": {
+        "bodyColor": "rgb(24, 19, 18)",
+        "bodyImage": "none",
+        "artwork": {
+          "root": {
+            "x": 134,
+            "y": 0,
+            "width": 500,
+            "height": 9742
+          },
+          "parent": "DIV.relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+          "rootStyle": "background-color: rgb(255, 255, 255); background-image: none; background-size: cover; width: 500px !important; height: 9742px !important; position: relative; zoom: 1; transform: none !important; margin-bottom: 0px !important; min-width: 500px !important; min-height: 9742px !important; overflow: clip !important; display: block; visibility: visible;",
+          "rootBackground": "rgb(255, 255, 255) none repeat scroll 0% 0% / cover padding-box border-box",
+          "rootContentHash": "70af488e",
+          "sourceFingerprint": "1870df958f34d46255408c751d12e04058036e4f5e550ed2371b68700e781e9d",
+          "cover": {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "parent": "BODY.",
+            "hidden": true,
+            "style": "--v5-backdrop: #2E1017; --v5-accent: #D2B78A; --v5-photo-pos: center 44%; --v5-button-bg: #E9D4A5; --v5-button-border: 0 solid transparent; --v5-button-shadow: none; cursor: pointer;",
+            "background": "rgb(46, 16, 23) none repeat scroll 0% 0% / auto padding-box border-box"
+          },
+          "nodes": [
+            {
+              "id": "Ya0ENNkvvS",
+              "rect": {
+                "x": 134,
+                "y": 0,
+                "width": 500,
+                "height": 984.203
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "Ya0ENNkvvS",
+              "rect": {
+                "x": 134,
+                "y": 0,
+                "width": 500,
+                "height": 984.203
+              },
+              "parent": "DIV.jsx-8714137441931921"
+            },
+            {
+              "id": "e7oNOsMu5y",
+              "rect": {
+                "x": 243,
+                "y": 9,
+                "width": 282,
+                "height": 31
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "e7oNOsMu5y",
+              "rect": {
+                "x": 243,
+                "y": 9,
+                "width": 282,
+                "height": 31
+              },
+              "parent": "DIV.jsx-3951157770 text-box-component "
+            },
+            {
+              "id": "H6s8z5eryZ",
+              "rect": {
+                "x": 356.156,
+                "y": 47,
+                "width": 54.781,
+                "height": 65.281
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "H6s8z5eryZ",
+              "rect": {
+                "x": 356.156,
+                "y": 47,
+                "width": 54.781,
+                "height": 65.281
+              },
+              "parent": "DIV.jsx-6b79f838dbcd3756"
+            }
+          ]
+        }
+      },
+      "declared": {
+        "color": "rgb(46, 16, 23)",
+        "image": "none"
+      },
+      "css": {
+        "media": "(min-width: 601px)",
+        "selector": "html, body",
+        "text": "@media (min-width: 601px) { html, body { background: rgb(46, 16, 23) !important; } }",
+        "parent": "BODY",
+        "isLastBodyChild": true,
+        "count": 1
+      },
+      "artworkUnchanged": true,
+      "parentUnchanged": true,
+      "artwork": {
+        "root": {
+          "x": 134,
+          "y": 0,
+          "width": 500,
+          "height": 9742
+        },
+        "parent": "DIV.relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+        "rootStyle": "background-color: rgb(255, 255, 255); background-image: none; background-size: cover; width: 500px !important; height: 9742px !important; position: relative; zoom: 1; transform: none !important; margin-bottom: 0px !important; min-width: 500px !important; min-height: 9742px !important; overflow: clip !important; display: block; visibility: visible;",
+        "rootBackground": "rgb(255, 255, 255) none repeat scroll 0% 0% / cover padding-box border-box",
+        "rootContentHash": "70af488e",
+        "sourceFingerprint": "1870df958f34d46255408c751d12e04058036e4f5e550ed2371b68700e781e9d",
+        "cover": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "parent": "BODY.",
+          "hidden": true,
+          "style": "--v5-backdrop: #2E1017; --v5-accent: #D2B78A; --v5-photo-pos: center 44%; --v5-button-bg: #E9D4A5; --v5-button-border: 0 solid transparent; --v5-button-shadow: none; cursor: pointer;",
+          "background": "rgb(46, 16, 23) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        "nodes": [
+          {
+            "id": "Ya0ENNkvvS",
+            "rect": {
+              "x": 134,
+              "y": 0,
+              "width": 500,
+              "height": 984.203
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "Ya0ENNkvvS",
+            "rect": {
+              "x": 134,
+              "y": 0,
+              "width": 500,
+              "height": 984.203
+            },
+            "parent": "DIV.jsx-8714137441931921"
+          },
+          {
+            "id": "e7oNOsMu5y",
+            "rect": {
+              "x": 243,
+              "y": 9,
+              "width": 282,
+              "height": 31
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "e7oNOsMu5y",
+            "rect": {
+              "x": 243,
+              "y": 9,
+              "width": 282,
+              "height": 31
+            },
+            "parent": "DIV.jsx-3951157770 text-box-component "
+          },
+          {
+            "id": "H6s8z5eryZ",
+            "rect": {
+              "x": 356.156,
+              "y": 47,
+              "width": 54.781,
+              "height": 65.281
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "H6s8z5eryZ",
+            "rect": {
+              "x": 356.156,
+              "y": 47,
+              "width": 54.781,
+              "height": 65.281
+            },
+            "parent": "DIV.jsx-6b79f838dbcd3756"
+          }
+        ]
+      },
+      "afterOpen": {
+        "open": "true",
+        "pending": null,
+        "scrollTop": 0,
+        "cover": {
+          "hidden": true,
+          "ariaHidden": null,
+          "opacity": "1"
+        }
+      },
+      "themeAfterOpening": {
+        "background": "rgb(46, 16, 23)",
+        "accent": "#D2B78A",
+        "source": "rendered"
+      }
+    },
+    {
+      "beforeInteraction": {
+        "open": "false",
+        "pending": "true",
+        "cover": {
+          "hidden": false,
+          "ariaHidden": null,
+          "opacity": "1"
+        },
+        "scrollTop": 0
+      },
+      "template": "CL17",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "iframeWidth": 390
+      },
+      "mediaMatches": false,
+      "themed": {
+        "color": "rgb(24, 19, 18)",
+        "image": "none"
+      },
+      "baseline": {
+        "bodyColor": "rgb(24, 19, 18)",
+        "bodyImage": "none",
+        "artwork": {
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 7598.75
+          },
+          "parent": "DIV.relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+          "rootStyle": "background-color: rgb(255, 255, 255); background-image: none; background-size: cover; width: 500px !important; height: 9742px !important; position: relative; zoom: 0.78; transform: none !important; margin-bottom: 0px !important; min-width: 500px !important; min-height: 9742px !important; overflow: clip !important; display: block; visibility: visible;",
+          "rootBackground": "rgb(255, 255, 255) none repeat scroll 0% 0% / cover padding-box border-box",
+          "rootContentHash": "70af488e",
+          "sourceFingerprint": "1870df958f34d46255408c751d12e04058036e4f5e550ed2371b68700e781e9d",
+          "cover": {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "parent": "BODY.",
+            "hidden": true,
+            "style": "--v5-backdrop: #2E1017; --v5-accent: #D2B78A; --v5-photo-pos: center 44%; --v5-button-bg: #E9D4A5; --v5-button-border: 0 solid transparent; --v5-button-shadow: none; cursor: pointer;",
+            "background": "rgb(46, 16, 23) none repeat scroll 0% 0% / auto padding-box border-box"
+          },
+          "nodes": [
+            {
+              "id": "Ya0ENNkvvS",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 390,
+                "height": 767.672
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "Ya0ENNkvvS",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 390,
+                "height": 767.672
+              },
+              "parent": "DIV.jsx-8714137441931921"
+            },
+            {
+              "id": "e7oNOsMu5y",
+              "rect": {
+                "x": 85.016,
+                "y": 7.016,
+                "width": 219.953,
+                "height": 25
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "e7oNOsMu5y",
+              "rect": {
+                "x": 85.016,
+                "y": 7.016,
+                "width": 219.953,
+                "height": 25
+              },
+              "parent": "DIV.jsx-3951157770 text-box-component "
+            },
+            {
+              "id": "H6s8z5eryZ",
+              "rect": {
+                "x": 173.281,
+                "y": 36.656,
+                "width": 42.734,
+                "height": 50.906
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "H6s8z5eryZ",
+              "rect": {
+                "x": 173.281,
+                "y": 36.656,
+                "width": 42.734,
+                "height": 50.906
+              },
+              "parent": "DIV.jsx-6b79f838dbcd3756"
+            }
+          ]
+        }
+      },
+      "declared": {
+        "color": "rgb(46, 16, 23)",
+        "image": "none"
+      },
+      "css": {
+        "media": "(min-width: 601px)",
+        "selector": "html, body",
+        "text": "@media (min-width: 601px) { html, body { background: rgb(46, 16, 23) !important; } }",
+        "parent": "BODY",
+        "isLastBodyChild": true,
+        "count": 1
+      },
+      "artworkUnchanged": true,
+      "parentUnchanged": true,
+      "artwork": {
+        "root": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 7598.75
+        },
+        "parent": "DIV.relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+        "rootStyle": "background-color: rgb(255, 255, 255); background-image: none; background-size: cover; width: 500px !important; height: 9742px !important; position: relative; zoom: 0.78; transform: none !important; margin-bottom: 0px !important; min-width: 500px !important; min-height: 9742px !important; overflow: clip !important; display: block; visibility: visible;",
+        "rootBackground": "rgb(255, 255, 255) none repeat scroll 0% 0% / cover padding-box border-box",
+        "rootContentHash": "70af488e",
+        "sourceFingerprint": "1870df958f34d46255408c751d12e04058036e4f5e550ed2371b68700e781e9d",
+        "cover": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "parent": "BODY.",
+          "hidden": true,
+          "style": "--v5-backdrop: #2E1017; --v5-accent: #D2B78A; --v5-photo-pos: center 44%; --v5-button-bg: #E9D4A5; --v5-button-border: 0 solid transparent; --v5-button-shadow: none; cursor: pointer;",
+          "background": "rgb(46, 16, 23) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        "nodes": [
+          {
+            "id": "Ya0ENNkvvS",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 767.672
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "Ya0ENNkvvS",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 767.672
+            },
+            "parent": "DIV.jsx-8714137441931921"
+          },
+          {
+            "id": "e7oNOsMu5y",
+            "rect": {
+              "x": 85.016,
+              "y": 7.016,
+              "width": 219.953,
+              "height": 25
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "e7oNOsMu5y",
+            "rect": {
+              "x": 85.016,
+              "y": 7.016,
+              "width": 219.953,
+              "height": 25
+            },
+            "parent": "DIV.jsx-3951157770 text-box-component "
+          },
+          {
+            "id": "H6s8z5eryZ",
+            "rect": {
+              "x": 173.281,
+              "y": 36.656,
+              "width": 42.734,
+              "height": 50.906
+            },
+            "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+          },
+          {
+            "id": "H6s8z5eryZ",
+            "rect": {
+              "x": 173.281,
+              "y": 36.656,
+              "width": 42.734,
+              "height": 50.906
+            },
+            "parent": "DIV.jsx-6b79f838dbcd3756"
+          }
+        ]
+      },
+      "afterOpen": {
+        "open": "true",
+        "pending": null,
+        "scrollTop": 0,
+        "cover": {
+          "hidden": true,
+          "ariaHidden": null,
+          "opacity": "1"
+        }
+      },
+      "screenshot": "browser-checks/public-proof/public-CL17-390-opened.png",
+      "themeAfterOpening": {
+        "background": "rgb(46, 16, 23)",
+        "accent": "#D2B78A",
+        "source": "rendered"
+      }
+    }
+  ],
+  "runtimeExceptions": [],
+  "status": "passed",
+  "themeObservation": "The installed style was selected at load while the entry cover existed. themeAfterOpening was recomputed only for observation; opening can remove collection cover DOM, so it may fall back to a reviewed profile. The applied color was compared with the installed CSS declaration.",
+  "sourceSha256": "351033657d489ea33d018e67054bc7f69483a6d1cc88198577b4e39ae92e5913",
+  "provenanceClarification": "Renamed the existing theme measurement to themeAfterOpening after review; no recorded measurement was changed.",
+  "visualReview": "All six captured screenshots inspected: CL39 desktop/mobile, CL47 tablet, CL162 desktop, CL17 desktop/mobile. Existing central artwork remains visible; palette surrounds match installed CSS.",
+  "limitations": "Edge Chromium emulated viewports only; no physical devices or Safari. /thiep-mau exercises the actual public renderer without backend invitation data; authenticated published-slug loading was not exercised here.",
+  "browserCleanup": {
+    "debugPort": 9461,
+    "listeners": 0,
+    "ownedEdgeProcesses": 0,
+    "verifiedAt": "2026-12-06T12:34:56.683Z"
+  },
+  "explicitCoverStateCheck": "All 12 pre-interaction covers existed, were not hidden, were not aria-hidden and had opacity >0.9; open flag was never true."
+}

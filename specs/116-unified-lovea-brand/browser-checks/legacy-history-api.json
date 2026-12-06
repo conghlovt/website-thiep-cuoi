@@ -1,0 +1,34 @@
+{
+  "passed": 7,
+  "total": 7,
+  "checks": [
+    {
+      "name": "An actual old-engine revision remains readable",
+      "passed": true
+    },
+    {
+      "name": "Restore returns a newer acknowledged draft revision",
+      "passed": true
+    },
+    {
+      "name": "Restore keeps exact old document and template identity",
+      "passed": true
+    },
+    {
+      "name": "Restore preserves published snapshot, slug and revision",
+      "passed": true
+    },
+    {
+      "name": "Historical revision bytes remain immutable after restore",
+      "passed": true
+    },
+    {
+      "name": "Guests continue reading canonical Lovea public document",
+      "passed": true
+    },
+    {
+      "name": "Legacy aliases do not expose private history anonymously",
+      "passed": true
+    }
+  ]
+}

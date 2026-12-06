@@ -1,0 +1,38 @@
+{
+  "unchangedProtectedFiles": 330,
+  "changedProtectedFiles": [],
+  "templates": 157,
+  "catalogsEqual": true,
+  "unexpectedCatalogChanges": [],
+  "production": {
+    "passed": 157,
+    "total": 157,
+    "failures": []
+  },
+  "links": [
+    {
+      "url": "http://localhost:5183/",
+      "status": 200,
+      "location": null,
+      "passed": true
+    },
+    {
+      "url": "http://localhost:5183/mau-thiep",
+      "status": 200,
+      "location": null,
+      "passed": true
+    },
+    {
+      "url": "http://localhost:5184/admin/settings/general",
+      "status": 200,
+      "location": null,
+      "passed": true
+    },
+    {
+      "url": "http://localhost:5183/legacy/cinelove/cinelove.me/template/thiep-cuoi-122.html?guest=BrandQA",
+      "status": 302,
+      "location": "/templates/lovea/thiep-cuoi-122/preview.html?guest=BrandQA",
+      "passed": true
+    }
+  ]
+}

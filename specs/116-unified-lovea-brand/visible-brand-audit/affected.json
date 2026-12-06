@@ -1,0 +1,247 @@
+{
+  "codes": [
+    "C54",
+    "C69",
+    "C74",
+    "C104",
+    "C107",
+    "C108",
+    "C105",
+    "C159"
+  ],
+  "checks": [
+    {
+      "name": "C54-venue-1440",
+      "passed": true,
+      "evidence": {
+        "matches": [
+          "tại trung tâm tiệc cưới Lovea",
+          "Trung tâm tiệc cướiLovea"
+        ],
+        "bodyClean": true,
+        "sourceOriginal": true,
+        "openingComplete": true
+      }
+    },
+    {
+      "name": "C69-venue-1440",
+      "passed": true,
+      "evidence": {
+        "matches": [
+          "Khách sạn LoveaTòa nhà A, Tầng 9, Sảnh tiệc Happiness"
+        ],
+        "bodyClean": true,
+        "sourceOriginal": true,
+        "openingComplete": true
+      }
+    },
+    {
+      "name": "C74-venue-1440",
+      "passed": true,
+      "evidence": {
+        "matches": [
+          "Khách sạn LoveaTòa nhà Hạnh Phúc"
+        ],
+        "bodyClean": true,
+        "sourceOriginal": true,
+        "openingComplete": true
+      }
+    },
+    {
+      "name": "C104-venue-1440",
+      "passed": true,
+      "evidence": {
+        "matches": [
+          "Trung Tâm Tiệc Cưới Lovea48 Lê Văn Lương , Hà Nội"
+        ],
+        "bodyClean": true,
+        "sourceOriginal": true,
+        "openingComplete": true
+      }
+    },
+    {
+      "name": "C107-venue-1440",
+      "passed": true,
+      "evidence": {
+        "matches": [
+          "Trung Tâm Tiệc Cưới Lovea48 Lê Văn lương - Hà Nội"
+        ],
+        "bodyClean": true,
+        "sourceOriginal": true,
+        "openingComplete": true
+      }
+    },
+    {
+      "name": "C108-venue-1440",
+      "passed": true,
+      "evidence": {
+        "matches": [
+          "Trung Tâm Tiệc Cưới Lovea 48 Lê Văn lương _ Hà Nội",
+          "Trung Tâm Tiệc Cưới Lovea48 Lê Văn lương _ Hà Nội"
+        ],
+        "bodyClean": true,
+        "sourceOriginal": true,
+        "openingComplete": true
+      }
+    },
+    {
+      "name": "C105-venue-1440",
+      "passed": true,
+      "evidence": {
+        "matches": [
+          "Trung Tâm Tiệc Cưới Lovea48 Lê Văn Lương, Hà Nội"
+        ],
+        "bodyClean": true,
+        "sourceOriginal": true,
+        "openingComplete": true
+      }
+    },
+    {
+      "name": "C159-venue-1440",
+      "passed": true,
+      "evidence": {
+        "matches": [
+          "Trung tâm tiệc cưới LoveaSảnh A, Tòa B1 Lê Văn Lương, Nhân Chính",
+          "Trung tâm tiệc cưới LoveaSảnh A, Tòa B1 Lê Văn Lương, Nhân Chính"
+        ],
+        "bodyClean": true,
+        "sourceOriginal": true,
+        "openingComplete": true
+      }
+    },
+    {
+      "name": "C54-venue-390",
+      "passed": true,
+      "evidence": {
+        "matches": [
+          "tại trung tâm tiệc cưới Lovea",
+          "Trung tâm tiệc cướiLovea"
+        ],
+        "bodyClean": true,
+        "sourceOriginal": true,
+        "openingComplete": true
+      }
+    },
+    {
+      "name": "C69-venue-390",
+      "passed": true,
+      "evidence": {
+        "matches": [
+          "Khách sạn LoveaTòa nhà A, Tầng 9, Sảnh tiệc Happiness"
+        ],
+        "bodyClean": true,
+        "sourceOriginal": true,
+        "openingComplete": true
+      }
+    },
+    {
+      "name": "C74-venue-390",
+      "passed": true,
+      "evidence": {
+        "matches": [
+          "Khách sạn LoveaTòa nhà Hạnh Phúc"
+        ],
+        "bodyClean": true,
+        "sourceOriginal": true,
+        "openingComplete": true
+      }
+    },
+    {
+      "name": "C104-venue-390",
+      "passed": true,
+      "evidence": {
+        "matches": [
+          "Trung Tâm Tiệc Cưới Lovea48 Lê Văn Lương , Hà Nội"
+        ],
+        "bodyClean": true,
+        "sourceOriginal": true,
+        "openingComplete": true
+      }
+    },
+    {
+      "name": "C107-venue-390",
+      "passed": true,
+      "evidence": {
+        "matches": [
+          "Trung Tâm Tiệc Cưới Lovea48 Lê Văn lương - Hà Nội"
+        ],
+        "bodyClean": true,
+        "sourceOriginal": true,
+        "openingComplete": true
+      }
+    },
+    {
+      "name": "C108-venue-390",
+      "passed": true,
+      "evidence": {
+        "matches": [
+          "Trung Tâm Tiệc Cưới Lovea 48 Lê Văn lương _ Hà Nội",
+          "Trung Tâm Tiệc Cưới Lovea48 Lê Văn lương _ Hà Nội"
+        ],
+        "bodyClean": true,
+        "sourceOriginal": true,
+        "openingComplete": true
+      }
+    },
+    {
+      "name": "C105-venue-390",
+      "passed": true,
+      "evidence": {
+        "matches": [
+          "Trung Tâm Tiệc Cưới Lovea48 Lê Văn Lương, Hà Nội"
+        ],
+        "bodyClean": true,
+        "sourceOriginal": true,
+        "openingComplete": true
+      }
+    },
+    {
+      "name": "C159-venue-390",
+      "passed": true,
+      "evidence": {
+        "matches": [
+          "Trung tâm tiệc cưới LoveaSảnh A, Tòa B1 Lê Văn Lương, Nhân Chính",
+          "Trung tâm tiệc cưới LoveaSảnh A, Tòa B1 Lê Văn Lương, Nhân Chính"
+        ],
+        "bodyClean": true,
+        "sourceOriginal": true,
+        "openingComplete": true
+      }
+    },
+    {
+      "name": "No runtime exception",
+      "passed": true
+    }
+  ],
+  "publicRemainder": [
+    {
+      "name": "Authenticated avatar menu 390",
+      "passed": true
+    },
+    {
+      "name": "Editor and its rendered invitation 390",
+      "passed": true
+    }
+  ],
+  "screenshots": [
+    "edge/account-menu-final-390.png",
+    "edge/fixed-C54-1440.png",
+    "edge/fixed-C69-1440.png",
+    "edge/fixed-C74-1440.png",
+    "edge/fixed-C104-1440.png",
+    "edge/fixed-C107-1440.png",
+    "edge/fixed-C108-1440.png",
+    "edge/fixed-C105-1440.png",
+    "edge/fixed-C159-1440.png",
+    "edge/fixed-C54-390.png",
+    "edge/fixed-C69-390.png",
+    "edge/fixed-C74-390.png",
+    "edge/fixed-C104-390.png",
+    "edge/fixed-C107-390.png",
+    "edge/fixed-C108-390.png",
+    "edge/fixed-C105-390.png",
+    "edge/fixed-C159-390.png"
+  ],
+  "passed": 17,
+  "total": 17
+}

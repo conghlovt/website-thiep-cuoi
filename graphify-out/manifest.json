@@ -104,10 +104,10 @@
     "semantic_hash": "4d0ed3a3af1b6b8d191cbdc8bd8d255a"
   },
   "THIEP_CUOI_ONL/scripts/build-full-catalog.mjs": {
-    "mtime": 1796533931.2822647,
-    "seen": 1796534207.3433452,
-    "ast_hash": "9ec9e6dae225081aa80f8081437fdb04",
-    "semantic_hash": "9ec9e6dae225081aa80f8081437fdb04"
+    "mtime": 1796535824.5340886,
+    "seen": 1796538479.8754716,
+    "ast_hash": "25d1ad385236be79f7a9c2dfc83ffd6d",
+    "semantic_hash": "25d1ad385236be79f7a9c2dfc83ffd6d"
   },
   "THIEP_CUOI_ONL/scripts/extract-legacy-templates.ps1": {
     "mtime": 1796444084.037637,
@@ -255,12 +255,6 @@
     "ast_hash": "96317e2bc0d409d23182e4167bc11ebd",
     "semantic_hash": "96317e2bc0d409d23182e4167bc11ebd"
   },
-  "THIEP_CUOI_ONL/tests/layout-qa/test-parse-cinelove.js": {
-    "mtime": 1796444084.5433161,
-    "seen": 1796444655.3900545,
-    "ast_hash": "33527f3d526e42489a6d27d4c26d8594",
-    "semantic_hash": "33527f3d526e42489a6d27d4c26d8594"
-  },
   "THIEP_CUOI_ONL/tests/layout-qa/verify-c42-clean-photo-repair.mjs": {
     "mtime": 1796444084.5453181,
     "seen": 1796444655.3900545,
@@ -274,10 +268,10 @@
     "semantic_hash": "2497b3bd548a83f224876e94594b5a50"
   },
   "THIEP_CUOI_ONL/tests/layout-qa/verify-c42-seven-repairs.cjs": {
-    "mtime": 1796444084.5486035,
-    "seen": 1796444655.3910475,
-    "ast_hash": "3d4f82a0faacedd19a8bc171760ac8dc",
-    "semantic_hash": "3d4f82a0faacedd19a8bc171760ac8dc"
+    "mtime": 1796536268.098274,
+    "seen": 1796538479.9326744,
+    "ast_hash": "fb1003c74a8744b178d7114663d953dc",
+    "semantic_hash": "fb1003c74a8744b178d7114663d953dc"
   },
   "THIEP_CUOI_ONL/tests/layout-qa/verify-c42-typography.js": {
     "mtime": 1796444084.5694919,
@@ -297,18 +291,6 @@
     "ast_hash": "5ee5103529ef844048979152d14f7cce",
     "semantic_hash": "5ee5103529ef844048979152d14f7cce"
   },
-  "THIEP_CUOI_ONL/tests/layout-qa/verify-cinelove-references.cjs": {
-    "mtime": 1796444084.5734966,
-    "seen": 1796444655.3920553,
-    "ast_hash": "ee11d8998a602b997682a59abdb1a145",
-    "semantic_hash": "ee11d8998a602b997682a59abdb1a145"
-  },
-  "THIEP_CUOI_ONL/tests/layout-qa/verify-cinelove-regressions.js": {
-    "mtime": 1794799616.240103,
-    "seen": 1796008960.197954,
-    "ast_hash": "39e9d5a254d591b642fc8c8baf21a80c",
-    "semantic_hash": "39e9d5a254d591b642fc8c8baf21a80c"
-  },
   "THIEP_CUOI_ONL/tests/layout-qa/verify-clean-images.mjs": {
     "mtime": 1796444317.3295462,
     "seen": 1796444655.3920553,
@@ -316,10 +298,10 @@
     "semantic_hash": "801e5e2dc1fe3ddab5e144d42948d409"
   },
   "THIEP_CUOI_ONL/tests/layout-qa/verify-code-optimization.cjs": {
-    "mtime": 1795505605.7741735,
-    "seen": 1796008960.1989565,
-    "ast_hash": "9af4cfed211685a67dfa9b69c39abd4e",
-    "semantic_hash": "9af4cfed211685a67dfa9b69c39abd4e"
+    "mtime": 1796536268.0994413,
+    "seen": 1796538479.9336727,
+    "ast_hash": "98c137e3ea7fc952fff260ce527fd4d1",
+    "semantic_hash": "98c137e3ea7fc952fff260ce527fd4d1"
   },
   "THIEP_CUOI_ONL/tests/layout-qa/verify-demo-input-opening.cjs": {
     "mtime": 1794975713.5676453,
@@ -364,10 +346,10 @@
     "semantic_hash": "71338ce8087fe6792899cd5d2f6840d7"
   },
   "THIEP_CUOI_ONL/tests/layout-qa/verify-source-catalog.cjs": {
-    "mtime": 1796444084.6131592,
-    "seen": 1796444655.3955562,
-    "ast_hash": "6a5e1b02efb1b0634b9cbfe71d59a495",
-    "semantic_hash": "6a5e1b02efb1b0634b9cbfe71d59a495"
+    "mtime": 1796536268.10001,
+    "seen": 1796538479.9376764,
+    "ast_hash": "6d1ad57213088b6275fe504e3670b837",
+    "semantic_hash": "6d1ad57213088b6275fe504e3670b837"
   },
   "THIEP_CUOI_ONL/tests/layout-qa/verify-source-configs.mjs": {
     "mtime": 1796444084.6154983,
@@ -376,10 +358,10 @@
     "semantic_hash": "0ba08067ee7fce573cbaf7b8fec1823b"
   },
   "THIEP_CUOI_ONL/tests/layout-qa/verify-template-collections.cjs": {
-    "mtime": 1796444084.6174977,
-    "seen": 1796444655.3955562,
-    "ast_hash": "38f55a391ce1ee31874984775b111e1c",
-    "semantic_hash": "38f55a391ce1ee31874984775b111e1c"
+    "mtime": 1796536268.101076,
+    "seen": 1796538479.9386785,
+    "ast_hash": "7c7436799ab63a8272a2b0046c5033d7",
+    "semantic_hash": "7c7436799ab63a8272a2b0046c5033d7"
   },
   "THIEP_CUOI_ONL/tests/layout-qa/verify-template-footer.js": {
     "mtime": 1794651199.6299725,
@@ -461,10 +443,10 @@
     "ast_empty": true
   },
   "THIEP_CUOI_ONL/be/pom.xml": {
-    "mtime": 1796477411.2741077,
-    "seen": 1796494526.7471704,
-    "ast_hash": "b4240bbeac7d9e4e86a9ae5ead8e0715",
-    "semantic_hash": "b4240bbeac7d9e4e86a9ae5ead8e0715"
+    "mtime": 1796535425.5853589,
+    "seen": 1796538479.70916,
+    "ast_hash": "de5ddb79ecd805d76ca9d9e241ef59ce",
+    "semantic_hash": "de5ddb79ecd805d76ca9d9e241ef59ce"
   },
   "THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/WeddingInvitationApplication.java": {
     "mtime": 1793694887.6360626,
@@ -809,10 +791,10 @@
     "semantic_hash": "bc057008a5d505d4d4822ec1c958a96e"
   },
   "THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/template/config/TemplateDataInitializer.java": {
-    "mtime": 1796010576.5159214,
-    "seen": 1796444655.345701,
-    "ast_hash": "45b86f98b7deccc0fc83d4ff980525f9",
-    "semantic_hash": "45b86f98b7deccc0fc83d4ff980525f9"
+    "mtime": 1796535425.5819952,
+    "seen": 1796538479.7326913,
+    "ast_hash": "473f56e74e7b8df1e5c2e932e339ab78",
+    "semantic_hash": "473f56e74e7b8df1e5c2e932e339ab78"
   },
   "THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/template/controller/WeddingTemplateController.java": {
     "mtime": 1793717810.470622,
@@ -827,28 +809,28 @@
     "semantic_hash": "f6164035676b6d1fb1771566872cf617"
   },
   "THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/template/entity/WeddingTemplateEntity.java": {
-    "mtime": 1796477411.2730515,
-    "seen": 1796494526.7704785,
-    "ast_hash": "8ccd3fc2bece5d5924960f3e01f556ee",
-    "semantic_hash": "8ccd3fc2bece5d5924960f3e01f556ee"
+    "mtime": 1796535425.5800717,
+    "seen": 1796538479.7336884,
+    "ast_hash": "2d3a92bbf1d5136fff04f05e16fe9cfe",
+    "semantic_hash": "2d3a92bbf1d5136fff04f05e16fe9cfe"
   },
   "THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/template/mapper/WeddingTemplateMapper.java": {
-    "mtime": 1795504831.9769213,
-    "seen": 1796444655.345701,
-    "ast_hash": "92912e8e57fb5682c0495d174e2374aa",
-    "semantic_hash": "92912e8e57fb5682c0495d174e2374aa"
+    "mtime": 1796535425.5811505,
+    "seen": 1796538479.7336884,
+    "ast_hash": "ab5804ce66f9eea2b03cda337b0a1e95",
+    "semantic_hash": "ab5804ce66f9eea2b03cda337b0a1e95"
   },
   "THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/template/repository/WeddingTemplateRepository.java": {
-    "mtime": 1794818672.2722423,
-    "seen": 1796444655.345701,
-    "ast_hash": "d640a884e10df6cc99f3d78796c48571",
-    "semantic_hash": "d640a884e10df6cc99f3d78796c48571"
+    "mtime": 1796535425.5837216,
+    "seen": 1796538479.7346876,
+    "ast_hash": "fe15a3ef2cec59f1e6d8ddcd0e844471",
+    "semantic_hash": "fe15a3ef2cec59f1e6d8ddcd0e844471"
   },
   "THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/template/service/WeddingTemplateService.java": {
-    "mtime": 1796491985.773419,
-    "seen": 1796494526.7710686,
-    "ast_hash": "10a4bcaa99a6c7e528107565abf57eb8",
-    "semantic_hash": "10a4bcaa99a6c7e528107565abf57eb8"
+    "mtime": 1796535425.5825324,
+    "seen": 1796538479.7346876,
+    "ast_hash": "16e35288438faae91710dfd35b71c48a",
+    "semantic_hash": "16e35288438faae91710dfd35b71c48a"
   },
   "THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/user/dto/UserResponse.java": {
     "mtime": 1796389792.500637,
@@ -875,10 +857,10 @@
     "semantic_hash": "53929b8bf04975095dc19e48cc14cc33"
   },
   "THIEP_CUOI_ONL/be/src/main/resources/data/fullTemplateCatalog.json": {
-    "mtime": 1796533997.6261156,
-    "seen": 1796534207.218241,
-    "ast_hash": "5a866376c2cc3d3a0c37ab84b108b175",
-    "semantic_hash": "5a866376c2cc3d3a0c37ab84b108b175",
+    "mtime": 1796535890.837337,
+    "seen": 1796538479.7356923,
+    "ast_hash": "fa8fa81ab3af3ab0d592a42b85fb0768",
+    "semantic_hash": "fa8fa81ab3af3ab0d592a42b85fb0768",
     "ast_empty": true
   },
   "THIEP_CUOI_ONL/be/src/main/resources/db/migration/V10__add_oauth_identities.sql": {
@@ -1032,10 +1014,10 @@
     "semantic_hash": "3f8c84690e2f05fdc69161a94317473c"
   },
   "THIEP_CUOI_ONL/fe/admin/src/components/layout/AdminShell.tsx": {
-    "mtime": 1796204436.548722,
-    "seen": 1796444655.3537111,
-    "ast_hash": "b6ad980d32d2bf2f8e16ba13ee3799d3",
-    "semantic_hash": "b6ad980d32d2bf2f8e16ba13ee3799d3"
+    "mtime": 1796536939.6823466,
+    "seen": 1796538479.7512102,
+    "ast_hash": "ca4ef8626ab5294b4b3323fd3b1c2990",
+    "semantic_hash": "ca4ef8626ab5294b4b3323fd3b1c2990"
   },
   "THIEP_CUOI_ONL/fe/admin/src/components/layout/SidebarNav.tsx": {
     "mtime": 1796204436.548722,
@@ -1080,10 +1062,10 @@
     "semantic_hash": "6b45e8a7fba381cbfaa312af94503696"
   },
   "THIEP_CUOI_ONL/fe/admin/src/data/seedData.ts": {
-    "mtime": 1796204436.5529554,
-    "seen": 1796444655.3547187,
-    "ast_hash": "d05e2dd593269817c0456fae946de574",
-    "semantic_hash": "d05e2dd593269817c0456fae946de574"
+    "mtime": 1796535889.9539907,
+    "seen": 1796538479.7532086,
+    "ast_hash": "cce48d55c0ed941dfe24258dff4542c4",
+    "semantic_hash": "cce48d55c0ed941dfe24258dff4542c4"
   },
   "THIEP_CUOI_ONL/fe/admin/src/main.tsx": {
     "mtime": 1796204436.5529554,
@@ -1122,16 +1104,16 @@
     "semantic_hash": "54ae93a0087f7c6f788bbbc82d47b225"
   },
   "THIEP_CUOI_ONL/fe/admin/src/pages/invitations/InvitationDetailPage.tsx": {
-    "mtime": 1796204436.5565243,
-    "seen": 1796444655.3557181,
-    "ast_hash": "5293e571bc89199176fc5ab58d025244",
-    "semantic_hash": "5293e571bc89199176fc5ab58d025244"
+    "mtime": 1796535833.037395,
+    "seen": 1796538479.754208,
+    "ast_hash": "48b9ac518d17670a5dc3d0ee350c818e",
+    "semantic_hash": "48b9ac518d17670a5dc3d0ee350c818e"
   },
   "THIEP_CUOI_ONL/fe/admin/src/pages/invitations/InvitationsListPage.tsx": {
-    "mtime": 1796204436.5570827,
-    "seen": 1796444655.3557181,
-    "ast_hash": "cde972a021f24fdfe930a33f39e2485e",
-    "semantic_hash": "cde972a021f24fdfe930a33f39e2485e"
+    "mtime": 1796535832.546034,
+    "seen": 1796538479.755718,
+    "ast_hash": "02f23fa7c13900420d03e414ddfe93fd",
+    "semantic_hash": "02f23fa7c13900420d03e414ddfe93fd"
   },
   "THIEP_CUOI_ONL/fe/admin/src/pages/orders/OrderDetailPage.tsx": {
     "mtime": 1796204436.5576136,
@@ -1182,10 +1164,10 @@
     "semantic_hash": "9b0e7b86cef943d8ca90b48880cfacf0"
   },
   "THIEP_CUOI_ONL/fe/admin/src/pages/templates/TemplateEditorPage.tsx": {
-    "mtime": 1796204436.5625095,
-    "seen": 1796444655.3577187,
-    "ast_hash": "87e35552cb56d908abce82c01b44187d",
-    "semantic_hash": "87e35552cb56d908abce82c01b44187d"
+    "mtime": 1796535832.544032,
+    "seen": 1796538479.757725,
+    "ast_hash": "69f9e50e31316c27f4e40e05970d17a9",
+    "semantic_hash": "69f9e50e31316c27f4e40e05970d17a9"
   },
   "THIEP_CUOI_ONL/fe/admin/src/pages/templates/TemplatesListPage.tsx": {
     "mtime": 1796204436.5630429,
@@ -1194,10 +1176,10 @@
     "semantic_hash": "2f6fb37d0e1a4e499c9d1c35101c82cb"
   },
   "THIEP_CUOI_ONL/fe/admin/src/store/AdminStoreContext.tsx": {
-    "mtime": 1796204436.5640976,
-    "seen": 1796444655.3577187,
-    "ast_hash": "795a5d42f6aba2e074f665659ed2c58f",
-    "semantic_hash": "795a5d42f6aba2e074f665659ed2c58f"
+    "mtime": 1796535866.324145,
+    "seen": 1796538479.7587233,
+    "ast_hash": "ee7d4eaa413fa0c3997e69ef81b2c9a7",
+    "semantic_hash": "ee7d4eaa413fa0c3997e69ef81b2c9a7"
   },
   "THIEP_CUOI_ONL/fe/admin/src/styles/liquid-glass.css": {
     "mtime": 1796204436.5646174,
@@ -1207,10 +1189,10 @@
     "ast_empty": true
   },
   "THIEP_CUOI_ONL/fe/admin/src/types/admin.ts": {
-    "mtime": 1796204436.5651438,
-    "seen": 1796444655.3577187,
-    "ast_hash": "9b1b4b836ff109210dea2e81e0ab21d7",
-    "semantic_hash": "9b1b4b836ff109210dea2e81e0ab21d7"
+    "mtime": 1796535832.5430331,
+    "seen": 1796538479.7587233,
+    "ast_hash": "c8350f1fb5d2829b7582fe33d9841da7",
+    "semantic_hash": "c8350f1fb5d2829b7582fe33d9841da7"
   },
   "THIEP_CUOI_ONL/fe/admin/src/utils/formatters.ts": {
     "mtime": 1796204436.5656602,
@@ -2612,10 +2594,10 @@
     "semantic_hash": "385d2925afaac40030a4c42f7c8aadc5"
   },
   "THIEP_CUOI_ONL/fe/web/src/app/router/AppRouter.tsx": {
-    "mtime": 1796402847.2284622,
-    "seen": 1796444655.3597171,
-    "ast_hash": "b9c8f1bd4a1b0bb10e249de424e35958",
-    "semantic_hash": "b9c8f1bd4a1b0bb10e249de424e35958"
+    "mtime": 1796535437.3821645,
+    "seen": 1796538479.8216646,
+    "ast_hash": "a435bfedd208757fd02723305f344be7",
+    "semantic_hash": "a435bfedd208757fd02723305f344be7"
   },
   "THIEP_CUOI_ONL/fe/web/src/components/common/FloatingPreviewWishes.tsx": {
     "mtime": 1794977422.6191583,
@@ -2630,10 +2612,10 @@
     "semantic_hash": "13c240706ec54673c637db0cbd6e17df"
   },
   "THIEP_CUOI_ONL/fe/web/src/components/common/InvitationDemoModal.tsx": {
-    "mtime": 1796403378.8806858,
-    "seen": 1796444655.36072,
-    "ast_hash": "98a5037031f320f6152536c34b77cd6f",
-    "semantic_hash": "98a5037031f320f6152536c34b77cd6f"
+    "mtime": 1796535437.385163,
+    "seen": 1796538479.8226643,
+    "ast_hash": "29ee37e9d2160973ef76a27081a6fe60",
+    "semantic_hash": "29ee37e9d2160973ef76a27081a6fe60"
   },
   "THIEP_CUOI_ONL/fe/web/src/components/common/ModalSurface.tsx": {
     "mtime": 1796403631.945693,
@@ -2660,10 +2642,10 @@
     "semantic_hash": "0eddccb8c82567edaadda5d6aa5a1267"
   },
   "THIEP_CUOI_ONL/fe/web/src/components/common/TemplateCardLivePreview.tsx": {
-    "mtime": 1796291937.9511096,
-    "seen": 1796444655.3617194,
-    "ast_hash": "fdedf95ed9f7f71a55212cda66a04c99",
-    "semantic_hash": "fdedf95ed9f7f71a55212cda66a04c99"
+    "mtime": 1796535437.386166,
+    "seen": 1796538479.8236618,
+    "ast_hash": "156c7615891d22451749ba99b8cb2164",
+    "semantic_hash": "156c7615891d22451749ba99b8cb2164"
   },
   "THIEP_CUOI_ONL/fe/web/src/components/common/TemplateInteriorPoster.tsx": {
     "mtime": 1796292196.8818243,
@@ -2678,10 +2660,10 @@
     "semantic_hash": "a6408d3c047e737383539a7205602d42"
   },
   "THIEP_CUOI_ONL/fe/web/src/components/common/card-preview/CardInteriorRunner.tsx": {
-    "mtime": 1796351516.0033493,
-    "seen": 1796444655.3617194,
-    "ast_hash": "faca0a6b2b6606269697296059e6b0e2",
-    "semantic_hash": "faca0a6b2b6606269697296059e6b0e2"
+    "mtime": 1796535437.3881702,
+    "seen": 1796538479.824661,
+    "ast_hash": "fe38a50a31a6f1e9bdd92cca0f513c6b",
+    "semantic_hash": "fe38a50a31a6f1e9bdd92cca0f513c6b"
   },
   "THIEP_CUOI_ONL/fe/web/src/components/common/card-preview/CardPreviewControls.tsx": {
     "mtime": 1796349612.2624967,
@@ -2811,10 +2793,10 @@
     "ast_empty": true
   },
   "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/dashboardData.ts": {
-    "mtime": 1796486171.6100984,
-    "seen": 1796494526.8525777,
-    "ast_hash": "3e90a23151573c9618099a1b59f12232",
-    "semantic_hash": "3e90a23151573c9618099a1b59f12232"
+    "mtime": 1796535437.3921776,
+    "seen": 1796538479.8318326,
+    "ast_hash": "865a8bdcb7da536d4b7a6dee9309b6f2",
+    "semantic_hash": "865a8bdcb7da536d4b7a6dee9309b6f2"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/dashboardFavorites.ts": {
     "mtime": 1796377902.8295686,
@@ -2829,10 +2811,10 @@
     "semantic_hash": "46d5aaec89b69157d323556cf79a1e51"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/useDashboardData.ts": {
-    "mtime": 1796378348.9685643,
-    "seen": 1796444655.3647287,
-    "ast_hash": "3ab89ad00c166b243adcdd848c3b03fc",
-    "semantic_hash": "3ab89ad00c166b243adcdd848c3b03fc"
+    "mtime": 1796535538.5974338,
+    "seen": 1796538479.8328333,
+    "ast_hash": "724d4d2111db9066aa237887d13eccde",
+    "semantic_hash": "724d4d2111db9066aa237887d13eccde"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/account/AccountAvatar.tsx": {
     "mtime": 1796378051.8918884,
@@ -2859,84 +2841,17 @@
     "ast_hash": "d4fb6851808eefc2913d9a5d6a4de8de",
     "semantic_hash": "d4fb6851808eefc2913d9a5d6a4de8de"
   },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/CineLoveEditorPage.tsx": {
-    "mtime": 1796532887.9027305,
-    "seen": 1796533464.705213,
-    "ast_hash": "44db3ee9b6aeb2a4fc0fbd9f60e97744",
-    "semantic_hash": "44db3ee9b6aeb2a4fc0fbd9f60e97744"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorModal.tsx": {
-    "mtime": 1796396474.533506,
-    "seen": 1796444655.365723,
-    "ast_hash": "ce65fb45980fbcbbb373a084092e72e1",
-    "semantic_hash": "ce65fb45980fbcbbb373a084092e72e1"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorPanel.tsx": {
-    "mtime": 1796395459.649877,
-    "seen": 1796444655.366726,
-    "ast_hash": "6c72915b43caaa140a0f9c72c2bc708c",
-    "semantic_hash": "6c72915b43caaa140a0f9c72c2bc708c"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorToolbar.tsx": {
-    "mtime": 1796481101.91083,
-    "seen": 1796494526.859793,
-    "ast_hash": "565db3a5e816b7cc1ff0e7a747805496",
-    "semantic_hash": "565db3a5e816b7cc1ff0e7a747805496"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveAutosave.ts": {
-    "mtime": 1796492073.655396,
-    "seen": 1796494526.859793,
-    "ast_hash": "d317b203c21380416345fd6f04e9f5aa",
-    "semantic_hash": "d317b203c21380416345fd6f04e9f5aa"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveCanvasBridge.ts": {
-    "mtime": 1796495134.1333597,
-    "seen": 1796496683.9008052,
-    "ast_hash": "b084ac1a6861e8f99eb574080c13c275",
-    "semantic_hash": "b084ac1a6861e8f99eb574080c13c275"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveSaveSupport.ts": {
-    "mtime": 1796491985.775375,
-    "seen": 1796494526.8607929,
-    "ast_hash": "3041b42b605d9c2b7091771768eba4b5",
-    "semantic_hash": "3041b42b605d9c2b7091771768eba4b5"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveTypes.ts": {
-    "mtime": 1796495134.128348,
-    "seen": 1796496683.9018137,
-    "ast_hash": "487999c0dbc8ad1793f69403d1389e97",
-    "semantic_hash": "487999c0dbc8ad1793f69403d1389e97"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editor-workspace.css": {
-    "mtime": 1796495292.6718116,
-    "seen": 1796496683.9018137,
-    "ast_hash": "a4f32d9d975da7ad2d929d0ca369cb20",
-    "semantic_hash": "a4f32d9d975da7ad2d929d0ca369cb20",
-    "ast_empty": true
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/useEditorViewport.ts": {
-    "mtime": 1796395459.650876,
-    "seen": 1796444655.3677373,
-    "ast_hash": "3d1142048625dc0ef2507dfdac508e69",
-    "semantic_hash": "3d1142048625dc0ef2507dfdac508e69"
-  },
   "THIEP_CUOI_ONL/fe/web/src/features/editor/editorConstants.ts": {
-    "mtime": 1795505335.7448168,
-    "seen": 1796444655.3677373,
-    "ast_hash": "439db2c57e60fd861f355701c791fe1c",
-    "semantic_hash": "439db2c57e60fd861f355701c791fe1c"
+    "mtime": 1796535437.3941715,
+    "seen": 1796538479.8338335,
+    "ast_hash": "287b4c55fa6d1b8f259f36d299616070",
+    "semantic_hash": "287b4c55fa6d1b8f259f36d299616070"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/ChineseLuxuryInvitation.tsx": {
-    "mtime": 1796532903.4552107,
-    "seen": 1796533464.7132137,
-    "ast_hash": "c6e43e66ce062f010edf8b7a950b0e68",
-    "semantic_hash": "c6e43e66ce062f010edf8b7a950b0e68"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/invitation/CineLoveFeedPreview.tsx": {
-    "mtime": 1796403235.4653552,
-    "seen": 1796444655.3677373,
-    "ast_hash": "7262ab4328ff3ed48283c3408c8cdaae",
-    "semantic_hash": "7262ab4328ff3ed48283c3408c8cdaae"
+    "mtime": 1796535437.4008746,
+    "seen": 1796538479.8338335,
+    "ast_hash": "931ea720d454939dbfd6d4b06285329e",
+    "semantic_hash": "931ea720d454939dbfd6d4b06285329e"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/Ornaments.tsx": {
     "mtime": 1793851335.5079136,
@@ -2951,22 +2866,22 @@
     "semantic_hash": "c50ff5adc89d78bcb8a6d5e3decfca89"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/animations/animationEngine.ts": {
-    "mtime": 1796180818.1712162,
-    "seen": 1796444655.368732,
-    "ast_hash": "3b96c45e56e4dc38d2287b363335b75d",
-    "semantic_hash": "3b96c45e56e4dc38d2287b363335b75d"
+    "mtime": 1796535519.2661228,
+    "seen": 1796538479.834835,
+    "ast_hash": "b684770cb73acfbf24becc2dca52b0cb",
+    "semantic_hash": "b684770cb73acfbf24becc2dca52b0cb"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/animations/animationKeyframes.ts": {
-    "mtime": 1794798504.9340081,
-    "seen": 1796444655.368732,
-    "ast_hash": "e86db0b09c45edaaaecc80f31d178f2a",
-    "semantic_hash": "e86db0b09c45edaaaecc80f31d178f2a"
+    "mtime": 1796535437.4197288,
+    "seen": 1796538479.8358335,
+    "ast_hash": "16dcebf938c8f5f0afce93e3e3945a83",
+    "semantic_hash": "16dcebf938c8f5f0afce93e3e3945a83"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/animations/animationRegistry.ts": {
-    "mtime": 1794801006.391798,
-    "seen": 1796444655.368732,
-    "ast_hash": "d7ed2647e907bc79729318f3eae36bf0",
-    "semantic_hash": "d7ed2647e907bc79729318f3eae36bf0"
+    "mtime": 1796535437.42073,
+    "seen": 1796538479.8358335,
+    "ast_hash": "49ad6fe0be8c505eb3a38a5193fb2b71",
+    "semantic_hash": "49ad6fe0be8c505eb3a38a5193fb2b71"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/animations/templateAnimationCatalog.json": {
     "mtime": 1796197289.9305913,
@@ -2982,10 +2897,10 @@
     "semantic_hash": "e35c824f395680b2c864ea4e8cc69a67"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/archivedTemplateRepairs.ts": {
-    "mtime": 1796014163.7388728,
-    "seen": 1796444655.3697317,
-    "ast_hash": "5ee6911e0eddabe3baa1645ee343f76e",
-    "semantic_hash": "5ee6911e0eddabe3baa1645ee343f76e"
+    "mtime": 1796535597.4552128,
+    "seen": 1796538479.8368373,
+    "ast_hash": "1560b96e445d97b5f32bd899cadc68cf",
+    "semantic_hash": "1560b96e445d97b5f32bd899cadc68cf"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/atelierEntryProfiles.json": {
     "mtime": 1796199401.2218227,
@@ -3001,17 +2916,10 @@
     "semantic_hash": "128a239d3a66f516d25c3d62734e5d73"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/chinese-luxury.css": {
-    "mtime": 1793853413.5832388,
-    "seen": 1796444655.3697317,
-    "ast_hash": "160c4c4b5915537e58a5d6fb64f07f5a",
-    "semantic_hash": "160c4c4b5915537e58a5d6fb64f07f5a",
-    "ast_empty": true
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/invitation/cineLoveFeedLayout.css": {
-    "mtime": 1796403055.172696,
-    "seen": 1796444655.3697317,
-    "ast_hash": "72800608175caf15720100558cc484a0",
-    "semantic_hash": "72800608175caf15720100558cc484a0",
+    "mtime": 1796535437.3988576,
+    "seen": 1796538479.8368373,
+    "ast_hash": "676ee9dbc537e58bbf524f99e05b3d7a",
+    "semantic_hash": "676ee9dbc537e58bbf524f99e05b3d7a",
     "ast_empty": true
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/cleanedTemplateAssets.json": {
@@ -3074,10 +2982,10 @@
     "ast_empty": true
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/heroOpeningMotion.ts": {
-    "mtime": 1796180818.1692197,
-    "seen": 1796444655.3707323,
-    "ast_hash": "d91aad822212919b0cc9fd35360158d3",
-    "semantic_hash": "d91aad822212919b0cc9fd35360158d3"
+    "mtime": 1796535597.4574907,
+    "seen": 1796538479.8408377,
+    "ast_hash": "f2a51fb7d8b5302d56378d5ba4a83f63",
+    "semantic_hash": "f2a51fb7d8b5302d56378d5ba4a83f63"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/illustratedEntryProfiles.json": {
     "mtime": 1796210385.4194195,
@@ -3087,10 +2995,10 @@
     "ast_empty": true
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/legacyTemplatePreparation.ts": {
-    "mtime": 1796485649.8507211,
-    "seen": 1796494526.8730025,
-    "ast_hash": "f9bf97e9e098dd132a8a4f4cfebdfbaf",
-    "semantic_hash": "f9bf97e9e098dd132a8a4f4cfebdfbaf"
+    "mtime": 1796540291.9317603,
+    "seen": 1796540538.6525342,
+    "ast_hash": "4439b3da81fa02e35563934cabc43052",
+    "semantic_hash": "4439b3da81fa02e35563934cabc43052"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/portraitEntryProfiles.json": {
     "mtime": 1796199401.2156465,
@@ -3127,16 +3035,16 @@
     "ast_empty": true
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/sourceOpening.ts": {
-    "mtime": 1796483804.518423,
-    "seen": 1796494526.8745933,
-    "ast_hash": "3b5201168907abea77b8ce55a02b1aa6",
-    "semantic_hash": "3b5201168907abea77b8ce55a02b1aa6"
+    "mtime": 1796535519.2457566,
+    "seen": 1796538479.8428335,
+    "ast_hash": "7c52ad272ab45c1811daee0e732b6d8f",
+    "semantic_hash": "7c52ad272ab45c1811daee0e732b6d8f"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/sourceTemplateRuntime.ts": {
-    "mtime": 1796449979.2322476,
-    "seen": 1796450454.6049044,
-    "ast_hash": "cdc39b14ae54c7af32751a42ac2d3f4c",
-    "semantic_hash": "cdc39b14ae54c7af32751a42ac2d3f4c"
+    "mtime": 1796540291.9307356,
+    "seen": 1796540538.6535516,
+    "ast_hash": "f0c4e643faf76bd08fdd73471db24678",
+    "semantic_hash": "f0c4e643faf76bd08fdd73471db24678"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/sourceTemplateTypes.ts": {
     "mtime": 1794799196.9550674,
@@ -3151,10 +3059,10 @@
     "semantic_hash": "5be6b21ffc7f9f5ac3696caadd99438a"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateDomSync.ts": {
-    "mtime": 1796483870.060326,
-    "seen": 1796494526.8761177,
-    "ast_hash": "7f3437f6ae6bc4dfadc32495208a5ea0",
-    "semantic_hash": "7f3437f6ae6bc4dfadc32495208a5ea0"
+    "mtime": 1796540291.9327612,
+    "seen": 1796540538.654735,
+    "ast_hash": "8e61554ffb435cbc99a253f8191d9078",
+    "semantic_hash": "8e61554ffb435cbc99a253f8191d9078"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateEnvelopeDefaults.ts": {
     "mtime": 1794488921.2744792,
@@ -3170,10 +3078,10 @@
     "ast_empty": true
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateLayoutCorrections.ts": {
-    "mtime": 1796228222.5834107,
-    "seen": 1796444655.3717322,
-    "ast_hash": "9c8fb20670c073026b7b1013a02e87c0",
-    "semantic_hash": "9c8fb20670c073026b7b1013a02e87c0"
+    "mtime": 1796535597.461569,
+    "seen": 1796538479.8448334,
+    "ast_hash": "314764008dca716db413b07c3e327f66",
+    "semantic_hash": "314764008dca716db413b07c3e327f66"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/useDemoWishes.ts": {
     "mtime": 1794977780.0464892,
@@ -3182,10 +3090,10 @@
     "semantic_hash": "7c3b2cf9591b53b1e0c42f9009f59c09"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/weddingCoverV5.ts": {
-    "mtime": 1796495872.9765036,
-    "seen": 1796496683.9243672,
-    "ast_hash": "d8277fd96083f71b41808845d9dd856d",
-    "semantic_hash": "d8277fd96083f71b41808845d9dd856d"
+    "mtime": 1796535597.462713,
+    "seen": 1796538479.8458369,
+    "ast_hash": "dadd38368a61457e83a17c0f9d4e9756",
+    "semantic_hash": "dadd38368a61457e83a17c0f9d4e9756"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/weddingCoverV5Profiles.json": {
     "mtime": 1796199401.2141368,
@@ -3357,16 +3265,16 @@
     "semantic_hash": "8548632ae4f5bbd327502817b04a09dc"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/marketing/pages/SupportPage.tsx": {
-    "mtime": 1796402847.2244685,
-    "seen": 1796444655.3777733,
-    "ast_hash": "3fda01a72ef90350c309a3f0480374de",
-    "semantic_hash": "3fda01a72ef90350c309a3f0480374de"
+    "mtime": 1796543470.212664,
+    "seen": 1796544607.996166,
+    "ast_hash": "9ffb50edddf47144ec584a18cc794530",
+    "semantic_hash": "9ffb50edddf47144ec584a18cc794530"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/marketing/publicCatalogCopy.ts": {
-    "mtime": 1796289289.6642857,
-    "seen": 1796444655.3777733,
-    "ast_hash": "cef197db3a00b7c005757163d140e834",
-    "semantic_hash": "cef197db3a00b7c005757163d140e834"
+    "mtime": 1796536160.2953897,
+    "seen": 1796538479.8609564,
+    "ast_hash": "3c5e4ebead5c96ebf8fc330b908f3703",
+    "semantic_hash": "3c5e4ebead5c96ebf8fc330b908f3703"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/marketing/useAccountSession.ts": {
     "mtime": 1796378520.790905,
@@ -3405,10 +3313,10 @@
     "semantic_hash": "24072f2501668e2c00c33016558739d5"
   },
   "THIEP_CUOI_ONL/fe/web/src/pages/GuidePage.tsx": {
-    "mtime": 1796402847.2244685,
-    "seen": 1796444655.3798862,
-    "ast_hash": "7311d2efe13226b16a455e57c3de9f1c",
-    "semantic_hash": "7311d2efe13226b16a455e57c3de9f1c"
+    "mtime": 1796541556.5698135,
+    "seen": 1796544608.0002396,
+    "ast_hash": "7f1c62ad93b25e5ba9a54dd1a21f3e58",
+    "semantic_hash": "7f1c62ad93b25e5ba9a54dd1a21f3e58"
   },
   "THIEP_CUOI_ONL/fe/web/src/pages/HomePage.tsx": {
     "mtime": 1796392179.84162,
@@ -3417,34 +3325,34 @@
     "semantic_hash": "47f7b03c88957fa6fbb3ae16d7a75882"
   },
   "THIEP_CUOI_ONL/fe/web/src/pages/InvitationViewPage.tsx": {
-    "mtime": 1796490599.6683693,
-    "seen": 1796494526.8891706,
-    "ast_hash": "1b09f93196b8db30212ff8fa148fe28b",
-    "semantic_hash": "1b09f93196b8db30212ff8fa148fe28b"
+    "mtime": 1796559655.616335,
+    "seen": 1796561659.3219461,
+    "ast_hash": "9b6873311696ff960f4a83fee64bce75",
+    "semantic_hash": "9b6873311696ff960f4a83fee64bce75"
   },
   "THIEP_CUOI_ONL/fe/web/src/pages/LegalPage.tsx": {
-    "mtime": 1796402847.225461,
-    "seen": 1796444655.3798862,
-    "ast_hash": "0bf365ac39c3c9878473ac0e80aea357",
-    "semantic_hash": "0bf365ac39c3c9878473ac0e80aea357"
+    "mtime": 1796535519.4663448,
+    "seen": 1796538479.8644638,
+    "ast_hash": "b94f03f8fc60b505c7978a14d20e908a",
+    "semantic_hash": "b94f03f8fc60b505c7978a14d20e908a"
   },
   "THIEP_CUOI_ONL/fe/web/src/pages/MyPagesPage.tsx": {
-    "mtime": 1796403378.878223,
-    "seen": 1796444655.3808882,
-    "ast_hash": "c27dd7d9a7d1258a1f2ea254816494f0",
-    "semantic_hash": "c27dd7d9a7d1258a1f2ea254816494f0"
+    "mtime": 1796535437.464585,
+    "seen": 1796538479.8644638,
+    "ast_hash": "5006d866478a362144d3566ca0cabcce",
+    "semantic_hash": "5006d866478a362144d3566ca0cabcce"
   },
   "THIEP_CUOI_ONL/fe/web/src/pages/TemplateFeedPreviewPage.tsx": {
-    "mtime": 1796403980.087691,
-    "seen": 1796444655.3808882,
-    "ast_hash": "f278761b3d1853af70a520561e44df40",
-    "semantic_hash": "f278761b3d1853af70a520561e44df40"
+    "mtime": 1796535437.465588,
+    "seen": 1796538479.8644638,
+    "ast_hash": "b8036261a7cb5e51455af23540f6a45e",
+    "semantic_hash": "b8036261a7cb5e51455af23540f6a45e"
   },
   "THIEP_CUOI_ONL/fe/web/src/pages/TemplatesPage.tsx": {
-    "mtime": 1796363026.7460082,
-    "seen": 1796444655.3808882,
-    "ast_hash": "5069b5cbb4ff9109c4ef7a44b27d45b0",
-    "semantic_hash": "5069b5cbb4ff9109c4ef7a44b27d45b0"
+    "mtime": 1796535519.4648383,
+    "seen": 1796538479.8644638,
+    "ast_hash": "f6b28528a62a1804eb95730851390e21",
+    "semantic_hash": "f6b28528a62a1804eb95730851390e21"
   },
   "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts": {
     "mtime": 1796478544.3998518,
@@ -3459,10 +3367,10 @@
     "semantic_hash": "6f25458befd62ccc9bd8b466bf5d5c34"
   },
   "THIEP_CUOI_ONL/fe/web/src/services/catalogData.ts": {
-    "mtime": 1796403378.88308,
-    "seen": 1796444655.3808882,
-    "ast_hash": "671959717f16aa7e5bdad58814e416fa",
-    "semantic_hash": "671959717f16aa7e5bdad58814e416fa"
+    "mtime": 1796541556.5688157,
+    "seen": 1796544608.003879,
+    "ast_hash": "ce466a70bc2fcec626597ea028be2ce3",
+    "semantic_hash": "ce466a70bc2fcec626597ea028be2ce3"
   },
   "THIEP_CUOI_ONL/fe/web/src/services/catalogImageUrls.json": {
     "mtime": 1796196797.870749,
@@ -3472,23 +3380,16 @@
     "ast_empty": true
   },
   "THIEP_CUOI_ONL/fe/web/src/services/catalogService.ts": {
-    "mtime": 1795505154.8637757,
-    "seen": 1796444655.3808882,
-    "ast_hash": "d1266988dfecbf2290270ad051ccc6d8",
-    "semantic_hash": "d1266988dfecbf2290270ad051ccc6d8"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/services/cineLoveTemplateReferences.json": {
-    "mtime": 1796196797.8694763,
-    "seen": 1796444655.382397,
-    "ast_hash": "9a771d88765f253e6745ef08c56dcb8e",
-    "semantic_hash": "9a771d88765f253e6745ef08c56dcb8e",
-    "ast_empty": true
+    "mtime": 1796535754.0635715,
+    "seen": 1796538479.8654726,
+    "ast_hash": "e5b56f1172e15cb3d22f337dca8addc3",
+    "semantic_hash": "e5b56f1172e15cb3d22f337dca8addc3"
   },
   "THIEP_CUOI_ONL/fe/web/src/services/fullTemplateCatalog.json": {
-    "mtime": 1796210054.3925393,
-    "seen": 1796444655.382397,
-    "ast_hash": "5a866376c2cc3d3a0c37ab84b108b175",
-    "semantic_hash": "5a866376c2cc3d3a0c37ab84b108b175",
+    "mtime": 1796535890.836333,
+    "seen": 1796538479.8654726,
+    "ast_hash": "fa8fa81ab3af3ab0d592a42b85fb0768",
+    "semantic_hash": "fa8fa81ab3af3ab0d592a42b85fb0768",
     "ast_empty": true
   },
   "THIEP_CUOI_ONL/fe/web/src/services/invitationService.ts": {
@@ -3629,16 +3530,16 @@
     "ast_empty": true
   },
   "THIEP_CUOI_ONL/fe/web/src/types/domain.ts": {
-    "mtime": 1795508200.226737,
-    "seen": 1796444655.382397,
-    "ast_hash": "6b5dea0e8650f4b955d83fb2dfaa6599",
-    "semantic_hash": "6b5dea0e8650f4b955d83fb2dfaa6599"
+    "mtime": 1796535437.4735932,
+    "seen": 1796538479.8724737,
+    "ast_hash": "5089bd6a130949b4e2f7182d415b5341",
+    "semantic_hash": "5089bd6a130949b4e2f7182d415b5341"
   },
   "THIEP_CUOI_ONL/fe/web/src/utils/qrCode.ts": {
-    "mtime": 1795505297.1411297,
-    "seen": 1796444655.3834097,
-    "ast_hash": "6cf520784af0f6026e8697c430b25afe",
-    "semantic_hash": "6cf520784af0f6026e8697c430b25afe"
+    "mtime": 1796535519.4648383,
+    "seen": 1796538479.8724737,
+    "ast_hash": "febaef1dab7878151ebac5fee7d9c2a5",
+    "semantic_hash": "febaef1dab7878151ebac5fee7d9c2a5"
   },
   "THIEP_CUOI_ONL/fe/web/src/utils/templateInterior.ts": {
     "mtime": 1796292196.9257257,
@@ -3858,10 +3759,10 @@
     "semantic_hash": "115038e29ec45cf9e63e669d83444e34"
   },
   "THIEP_CUOI_ONL/fe/web/tooling/legacyTemplatesPlugin.ts": {
-    "mtime": 1796445749.1543045,
-    "seen": 1796446433.9033298,
-    "ast_hash": "7ff971658c88b3d53f5c3d8f9149b873",
-    "semantic_hash": "7ff971658c88b3d53f5c3d8f9149b873"
+    "mtime": 1796539249.3540547,
+    "seen": 1796539434.3465292,
+    "ast_hash": "1b3ea7e86a16083c9f17847db671ed2a",
+    "semantic_hash": "1b3ea7e86a16083c9f17847db671ed2a"
   },
   "THIEP_CUOI_ONL/fe/web/tooling/preparedTemplateCache.ts": {
     "mtime": 1796445802.2822618,
@@ -3870,10 +3771,10 @@
     "semantic_hash": "c70a5af5fa583c0a8516d11ddd801816"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/collectionEntryCovers.ts": {
-    "mtime": 1796450487.2788503,
-    "seen": 1796450751.764462,
-    "ast_hash": "cfb99a8cc24986f810c400a086fce5e8",
-    "semantic_hash": "cfb99a8cc24986f810c400a086fce5e8"
+    "mtime": 1796535597.4564943,
+    "seen": 1796538479.837834,
+    "ast_hash": "4f37bcd651a8bb1ff7138fdf3c4d7553",
+    "semantic_hash": "4f37bcd651a8bb1ff7138fdf3c4d7553"
   },
   "THIEP_CUOI_ONL/tests/layout-qa/verify-collection-entry-covers.mjs": {
     "mtime": 1796450198.001436,
@@ -3886,12 +3787,6 @@
     "seen": 1796450878.4709356,
     "ast_hash": "3797ac0b0d531271dde4ce5f8b1e0f07",
     "semantic_hash": "3797ac0b0d531271dde4ce5f8b1e0f07"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorToast.tsx": {
-    "mtime": 1796455090.6329284,
-    "seen": 1796455723.301533,
-    "ast_hash": "eb9c8b5d36252c8f5cd323d7f474c5c6",
-    "semantic_hash": "eb9c8b5d36252c8f5cd323d7f474c5c6"
   },
   "THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/common/exception/RevisionConflictException.java": {
     "mtime": 1796473434.8573456,
@@ -3948,10 +3843,10 @@
     "semantic_hash": "6f4cb57ca67ff8bff05a1da1174523a1"
   },
   "THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/invitation/service/InvitationVersions.java": {
-    "mtime": 1796532602.035612,
-    "seen": 1796533464.6362252,
-    "ast_hash": "d3a30076357858fe4e51ba350ee3f1c4",
-    "semantic_hash": "d3a30076357858fe4e51ba350ee3f1c4"
+    "mtime": 1796535425.5848303,
+    "seen": 1796538479.724689,
+    "ast_hash": "ab07ab58a2b0c3a00dbd51c040141a0c",
+    "semantic_hash": "ab07ab58a2b0c3a00dbd51c040141a0c"
   },
   "THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/media/dto/MediaAssetResponse.java": {
     "mtime": 1796475717.3150127,
@@ -4067,216 +3962,11 @@
     "ast_hash": "ec80802187ac64d955a056d36a112174",
     "semantic_hash": "ec80802187ac64d955a056d36a112174"
   },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorCloudConflict.tsx": {
-    "mtime": 1796486312.0963793,
-    "seen": 1796494526.856089,
-    "ast_hash": "3d543efee37132181afb471734a07450",
-    "semantic_hash": "3d543efee37132181afb471734a07450"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorCloudHistory.tsx": {
-    "mtime": 1796486312.0953865,
-    "seen": 1796494526.856089,
-    "ast_hash": "1072d673f622b2324ee17c7057637f1f",
-    "semantic_hash": "1072d673f622b2324ee17c7057637f1f"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorCoupleFields.tsx": {
-    "mtime": 1796482429.0055165,
-    "seen": 1796494526.856089,
-    "ast_hash": "46e35a89b1bb230d500ed171fe270919",
-    "semantic_hash": "46e35a89b1bb230d500ed171fe270919"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorEngagementPanel.tsx": {
-    "mtime": 1796487175.8987045,
-    "seen": 1796494526.856089,
-    "ast_hash": "dc273cc9a25463491f2947470671cbb7",
-    "semantic_hash": "dc273cc9a25463491f2947470671cbb7"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorEventBinding.tsx": {
-    "mtime": 1796495223.9013565,
-    "seen": 1796496683.8960307,
-    "ast_hash": "0e653e5ce907a7d4eb0e48b61b67b104",
-    "semantic_hash": "0e653e5ce907a7d4eb0e48b61b67b104"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorEventsPanel.tsx": {
-    "mtime": 1796495223.8993564,
-    "seen": 1796496683.8960307,
-    "ast_hash": "3bf997cb3c76ba738cc18e785c8a7358",
-    "semantic_hash": "3bf997cb3c76ba738cc18e785c8a7358"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorGuestsPanel.tsx": {
-    "mtime": 1796482280.6877108,
-    "seen": 1796494526.857096,
-    "ast_hash": "e02adc0541f027dda23f22e33953c57b",
-    "semantic_hash": "e02adc0541f027dda23f22e33953c57b"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorGuidedNavigation.tsx": {
-    "mtime": 1796481044.6620746,
-    "seen": 1796494526.857096,
-    "ast_hash": "cd46f4ecee557702a4117725a7261aec",
-    "semantic_hash": "cd46f4ecee557702a4117725a7261aec"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorGuidedPanels.tsx": {
-    "mtime": 1796489464.4140928,
-    "seen": 1796494526.857096,
-    "ast_hash": "616de1cabb438ae78de50dc08e1c8987",
-    "semantic_hash": "616de1cabb438ae78de50dc08e1c8987"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorMediaLibrary.tsx": {
-    "mtime": 1796487801.33627,
-    "seen": 1796494526.857096,
-    "ast_hash": "88f43cde0510abc01f2785c9b8bec94f",
-    "semantic_hash": "88f43cde0510abc01f2785c9b8bec94f"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorNativeMediaControls.tsx": {
-    "mtime": 1796486119.442274,
-    "seen": 1796494526.858786,
-    "ast_hash": "9857596aa4643a2a25aa11b93e14c24e",
-    "semantic_hash": "9857596aa4643a2a25aa11b93e14c24e"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorNodeMotion.tsx": {
-    "mtime": 1796482922.7191215,
-    "seen": 1796494526.858786,
-    "ast_hash": "671d7765cd87118d3422c3472d0b8a8a",
-    "semantic_hash": "671d7765cd87118d3422c3472d0b8a8a"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorPreviewViewport.tsx": {
-    "mtime": 1796483224.8522065,
-    "seen": 1796494526.858786,
-    "ast_hash": "d265d6053167291415848afe9a79fd9c",
-    "semantic_hash": "d265d6053167291415848afe9a79fd9c"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorPublishReview.tsx": {
-    "mtime": 1796491016.4814537,
-    "seen": 1796494526.859793,
-    "ast_hash": "8b3fcfb4c0636cdf9877810f52753027",
-    "semantic_hash": "8b3fcfb4c0636cdf9877810f52753027"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editor-native-controls.css": {
-    "mtime": 1796488499.4809031,
-    "seen": 1796494526.8607929,
-    "ast_hash": "76dc85a235ee37faa777572b6c59b4f9",
-    "semantic_hash": "76dc85a235ee37faa777572b6c59b4f9",
-    "ast_empty": true
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorBindings.ts": {
-    "mtime": 1796486426.9814036,
-    "seen": 1796494526.8607929,
-    "ast_hash": "d914bbea89e4abded6bdc0a807b9e7b3",
-    "semantic_hash": "d914bbea89e4abded6bdc0a807b9e7b3"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorCloudRecord.ts": {
-    "mtime": 1796486171.6113725,
-    "seen": 1796494526.8612978,
-    "ast_hash": "e4e00a52ef9c7ca3d3f14b92611182d6",
-    "semantic_hash": "e4e00a52ef9c7ca3d3f14b92611182d6"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorCountdown.ts": {
-    "mtime": 1796486426.9814036,
-    "seen": 1796494526.8612978,
-    "ast_hash": "f17e33309bd0c76f3d9574501885c1c0",
-    "semantic_hash": "f17e33309bd0c76f3d9574501885c1c0"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorEvents.ts": {
-    "mtime": 1796495134.1293664,
-    "seen": 1796496683.9028196,
-    "ast_hash": "3387054bb39402d25a1a441472c155a7",
-    "semantic_hash": "3387054bb39402d25a1a441472c155a7"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorFieldCatalog.ts": {
-    "mtime": 1796488987.6620274,
-    "seen": 1796494526.8612978,
-    "ast_hash": "adb092fc4906200bd8ca0fc85e366240",
-    "semantic_hash": "adb092fc4906200bd8ca0fc85e366240"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorGuestGreeting.ts": {
-    "mtime": 1796481811.3774936,
-    "seen": 1796494526.8612978,
-    "ast_hash": "0affb4d6ce13985640d97815c68ba7a0",
-    "semantic_hash": "0affb4d6ce13985640d97815c68ba7a0"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorHistory.ts": {
-    "mtime": 1796485147.512594,
-    "seen": 1796494526.8612978,
-    "ast_hash": "b4004d74d43fe4164ed85f9894ef4f92",
-    "semantic_hash": "b4004d74d43fe4164ed85f9894ef4f92"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorManifest.ts": {
-    "mtime": 1796491309.1456225,
-    "seen": 1796494526.8623037,
-    "ast_hash": "861c3109e68437d1c2726cdda6ef5c11",
-    "semantic_hash": "861c3109e68437d1c2726cdda6ef5c11"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorMedia.ts": {
-    "mtime": 1796488498.878922,
-    "seen": 1796494526.8623037,
-    "ast_hash": "1c04ae00b0278154e3620e3b501bb9a8",
-    "semantic_hash": "1c04ae00b0278154e3620e3b501bb9a8"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorRecovery.ts": {
-    "mtime": 1796480274.1898746,
-    "seen": 1796494526.8623037,
-    "ast_hash": "80b397fe078bdab5e1ca7e45e16c15b6",
-    "semantic_hash": "80b397fe078bdab5e1ca7e45e16c15b6"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorRoute.ts": {
-    "mtime": 1796482328.1388385,
-    "seen": 1796494526.8623037,
-    "ast_hash": "82692df02e317d9a93efd545e2fc0361",
-    "semantic_hash": "82692df02e317d9a93efd545e2fc0361"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorStorage.ts": {
-    "mtime": 1796474008.9885132,
-    "seen": 1796494526.8623037,
-    "ast_hash": "657620c189861c09fb87023938cc4b6a",
-    "semantic_hash": "657620c189861c09fb87023938cc4b6a"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorTextOverflow.ts": {
-    "mtime": 1796490948.2765737,
-    "seen": 1796494526.8633034,
-    "ast_hash": "4e0ac095a9d85a5a1413b9e5c21715e7",
-    "semantic_hash": "4e0ac095a9d85a5a1413b9e5c21715e7"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorValidation.ts": {
-    "mtime": 1796497272.190086,
-    "seen": 1796497523.5389972,
-    "ast_hash": "5d714de95d386ec079b44962278396f6",
-    "semantic_hash": "5d714de95d386ec079b44962278396f6"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/nodeMotionRuntime.ts": {
-    "mtime": 1796482922.7171147,
-    "seen": 1796494526.8633034,
-    "ast_hash": "f2ab4ea7a4bfd7e0895acf61811f949d",
-    "semantic_hash": "f2ab4ea7a4bfd7e0895acf61811f949d"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/useEditorAccountScope.ts": {
-    "mtime": 1796478544.401235,
-    "seen": 1796494526.8633034,
-    "ast_hash": "8cb14ed9451f097bc90223a423639d3c",
-    "semantic_hash": "8cb14ed9451f097bc90223a423639d3c"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/useEditorDocument.ts": {
-    "mtime": 1796481589.820282,
-    "seen": 1796494526.8633034,
-    "ast_hash": "04c8cb4cbff4158c6656fc506d551bd2",
-    "semantic_hash": "04c8cb4cbff4158c6656fc506d551bd2"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/useEditorTemplateManifest.ts": {
-    "mtime": 1796479666.350525,
-    "seen": 1796494526.8643038,
-    "ast_hash": "85b36d487f88c8bcf650af0ed4bf9b14",
-    "semantic_hash": "85b36d487f88c8bcf650af0ed4bf9b14"
-  },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/useEditorWorkspace.ts": {
-    "mtime": 1796487175.8997083,
-    "seen": 1796494526.8643038,
-    "ast_hash": "b47fde709e65c36c7c81815a27fd8d29",
-    "semantic_hash": "b47fde709e65c36c7c81815a27fd8d29"
-  },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/PublicInvitationEngagement.tsx": {
-    "mtime": 1796495223.9023826,
-    "seen": 1796496683.9099138,
-    "ast_hash": "ee238a9a47fcab7acf609d6433814509",
-    "semantic_hash": "ee238a9a47fcab7acf609d6433814509"
+    "mtime": 1796535437.4079711,
+    "seen": 1796538479.834835,
+    "ast_hash": "4189bc6493cbeab993c44ea7f050ca02",
+    "semantic_hash": "4189bc6493cbeab993c44ea7f050ca02"
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/public-engagement.css": {
     "mtime": 1796487331.1125102,
@@ -4286,10 +3976,10 @@
     "ast_empty": true
   },
   "THIEP_CUOI_ONL/fe/web/src/features/invitation/publishedEngagement.ts": {
-    "mtime": 1796488390.6499753,
-    "seen": 1796494526.8740096,
-    "ast_hash": "407d7722b3396bc378af6bbe969eca56",
-    "semantic_hash": "407d7722b3396bc378af6bbe969eca56"
+    "mtime": 1796535437.4086878,
+    "seen": 1796538479.8418345,
+    "ast_hash": "79673c1493fa20c28ef3d65048bd8cf8",
+    "semantic_hash": "79673c1493fa20c28ef3d65048bd8cf8"
   },
   "THIEP_CUOI_ONL/fe/web/src/services/guestService.ts": {
     "mtime": 1796481896.429528,
@@ -5420,12 +5110,6 @@
     "ast_hash": "967e9082eafc3945d8e62f5c90569fad",
     "semantic_hash": "967e9082eafc3945d8e62f5c90569fad"
   },
-  "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorPhotoTray.tsx": {
-    "mtime": 1796533048.0292761,
-    "seen": 1796533464.7082179,
-    "ast_hash": "ec04f321b5d52603cf6dc94389af6ec6",
-    "semantic_hash": "ec04f321b5d52603cf6dc94389af6ec6"
-  },
   "THIEP_CUOI_ONL/scripts/catalog-files.mjs": {
     "mtime": 1796533931.2812681,
     "seen": 1796534207.3443592,
@@ -5437,5 +5121,533 @@
     "seen": 1796534207.3719873,
     "ast_hash": "e1ae34ee7e57f48ca9e9d12246256989",
     "semantic_hash": "e1ae34ee7e57f48ca9e9d12246256989"
+  },
+  "THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/invitation/service/CanvasDocumentEngine.java": {
+    "mtime": 1796535425.5790207,
+    "seen": 1796538479.7236817,
+    "ast_hash": "42c52e98d119992d23c77bce3cf911eb",
+    "semantic_hash": "42c52e98d119992d23c77bce3cf911eb"
+  },
+  "THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/template/TemplateBrand.java": {
+    "mtime": 1796535425.5785012,
+    "seen": 1796538479.7326913,
+    "ast_hash": "224266040ada543febe93135a9a292ae",
+    "semantic_hash": "224266040ada543febe93135a9a292ae"
+  },
+  "THIEP_CUOI_ONL/be/src/main/resources/db/migration/V17__unify_lovea_template_brand.sql": {
+    "mtime": 1796535425.5864408,
+    "seen": 1796538479.7376919,
+    "ast_hash": "2a67ae6b6f4984e854f757181ef2c185",
+    "semantic_hash": "2a67ae6b6f4984e854f757181ef2c185"
+  },
+  "THIEP_CUOI_ONL/be/src/test/java/vn/thiepcuoi/invitation/service/CanvasEngineCompatibilityTest.java": {
+    "mtime": 1796535485.9358368,
+    "seen": 1796538479.7442083,
+    "ast_hash": "db1873e14e86bc55a92c0c61ef8e22c9",
+    "semantic_hash": "db1873e14e86bc55a92c0c61ef8e22c9"
+  },
+  "THIEP_CUOI_ONL/be/src/test/java/vn/thiepcuoi/template/LoveaBrandDatabaseTest.java": {
+    "mtime": 1796536043.6576195,
+    "seen": 1796538479.746208,
+    "ast_hash": "48277498e7d767eb19ea579c87e4bc52",
+    "semantic_hash": "48277498e7d767eb19ea579c87e4bc52"
+  },
+  "THIEP_CUOI_ONL/be/src/test/java/vn/thiepcuoi/template/TemplateBrandCompatibilityTest.java": {
+    "mtime": 1796535485.9358368,
+    "seen": 1796538479.746208,
+    "ast_hash": "1d83ba074c2d230e87f1df2c0c062fcb",
+    "semantic_hash": "1d83ba074c2d230e87f1df2c0c062fcb"
+  },
+  "THIEP_CUOI_ONL/fe/admin/src/utils/adminBrand.ts": {
+    "mtime": 1796535832.5404763,
+    "seen": 1796538479.7587233,
+    "ast_hash": "1237005a70f100b49192dea5535b12bb",
+    "semantic_hash": "1237005a70f100b49192dea5535b12bb"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/invitation/LoveaFeedPreview.tsx": {
+    "mtime": 1796560753.953988,
+    "seen": 1796561659.2555573,
+    "ast_hash": "dac2fafd094204c37a4f31bbcf51cdeb",
+    "semantic_hash": "dac2fafd094204c37a4f31bbcf51cdeb"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/invitation/loveaFeedLayout.css": {
+    "mtime": 1796403055.172696,
+    "seen": 1796538479.8408377,
+    "ast_hash": "72800608175caf15720100558cc484a0",
+    "semantic_hash": "72800608175caf15720100558cc484a0",
+    "ast_empty": true
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/invitation/loveaPreviewMetadata.ts": {
+    "mtime": 1796538149.913143,
+    "seen": 1796538479.8408377,
+    "ast_hash": "e2eb6e92ed8d515982df653e0843c663",
+    "semantic_hash": "e2eb6e92ed8d515982df653e0843c663"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorCloudConflict.tsx": {
+    "mtime": 1796535437.4243557,
+    "seen": 1796538479.8458369,
+    "ast_hash": "48e4bd3203432468b1154fa7e89d6fec",
+    "semantic_hash": "48e4bd3203432468b1154fa7e89d6fec"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorCloudHistory.tsx": {
+    "mtime": 1796535437.4256022,
+    "seen": 1796538479.8458369,
+    "ast_hash": "772e73d6d178b8eb3d508a43bcd5a1e6",
+    "semantic_hash": "772e73d6d178b8eb3d508a43bcd5a1e6"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorCoupleFields.tsx": {
+    "mtime": 1796535437.426619,
+    "seen": 1796538479.8458369,
+    "ast_hash": "96586f1a82827ca0e278335b62c9a97e",
+    "semantic_hash": "96586f1a82827ca0e278335b62c9a97e"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorEngagementPanel.tsx": {
+    "mtime": 1796535437.4276273,
+    "seen": 1796538479.8468359,
+    "ast_hash": "a7a37cf3d8ef62b6eac94245e5e3e66d",
+    "semantic_hash": "a7a37cf3d8ef62b6eac94245e5e3e66d"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorEventBinding.tsx": {
+    "mtime": 1796535437.4276273,
+    "seen": 1796538479.8468359,
+    "ast_hash": "ccf3f1c2f34dd1296faa61bd69f11e99",
+    "semantic_hash": "ccf3f1c2f34dd1296faa61bd69f11e99"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorEventsPanel.tsx": {
+    "mtime": 1796535437.4287243,
+    "seen": 1796538479.8468359,
+    "ast_hash": "61e97d166a97b89bdc9b6e45f28957d0",
+    "semantic_hash": "61e97d166a97b89bdc9b6e45f28957d0"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorGuestsPanel.tsx": {
+    "mtime": 1796535437.4301753,
+    "seen": 1796538479.8468359,
+    "ast_hash": "2bf5e99f338c4e10f266d81ca8a29da9",
+    "semantic_hash": "2bf5e99f338c4e10f266d81ca8a29da9"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorGuidedNavigation.tsx": {
+    "mtime": 1796481044.6620746,
+    "seen": 1796538479.8468359,
+    "ast_hash": "cd46f4ecee557702a4117725a7261aec",
+    "semantic_hash": "cd46f4ecee557702a4117725a7261aec"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorGuidedPanels.tsx": {
+    "mtime": 1796535437.4301753,
+    "seen": 1796538479.8468359,
+    "ast_hash": "8933ae4e92a3abf2b78c5f3d031bc40f",
+    "semantic_hash": "8933ae4e92a3abf2b78c5f3d031bc40f"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorMediaLibrary.tsx": {
+    "mtime": 1796487801.33627,
+    "seen": 1796538479.8478334,
+    "ast_hash": "88f43cde0510abc01f2785c9b8bec94f",
+    "semantic_hash": "88f43cde0510abc01f2785c9b8bec94f"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorModal.tsx": {
+    "mtime": 1796562076.5763369,
+    "seen": 1796562359.0557866,
+    "ast_hash": "51f99f636987612c99860710d75294a9",
+    "semantic_hash": "51f99f636987612c99860710d75294a9"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorNativeMediaControls.tsx": {
+    "mtime": 1796535437.4327106,
+    "seen": 1796538479.8478334,
+    "ast_hash": "16ded9d14d808f677d51fe4f02a21a06",
+    "semantic_hash": "16ded9d14d808f677d51fe4f02a21a06"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorNodeMotion.tsx": {
+    "mtime": 1796482922.7191215,
+    "seen": 1796538479.8478334,
+    "ast_hash": "671d7765cd87118d3422c3472d0b8a8a",
+    "semantic_hash": "671d7765cd87118d3422c3472d0b8a8a"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorPanel.tsx": {
+    "mtime": 1796395459.649877,
+    "seen": 1796538479.8478334,
+    "ast_hash": "6c72915b43caaa140a0f9c72c2bc708c",
+    "semantic_hash": "6c72915b43caaa140a0f9c72c2bc708c"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorPhotoTray.tsx": {
+    "mtime": 1796535437.433705,
+    "seen": 1796538479.8478334,
+    "ast_hash": "a89010be2a4df531b89069e85c930c8d",
+    "semantic_hash": "a89010be2a4df531b89069e85c930c8d"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorPreviewViewport.tsx": {
+    "mtime": 1796560062.3192136,
+    "seen": 1796561659.2848022,
+    "ast_hash": "039fc3acf6446a6be1a89a3b2e815d52",
+    "semantic_hash": "039fc3acf6446a6be1a89a3b2e815d52"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorPublishReview.tsx": {
+    "mtime": 1796535437.434705,
+    "seen": 1796538479.8488333,
+    "ast_hash": "b118fdcb996eb69bf827c3377f68f3e9",
+    "semantic_hash": "b118fdcb996eb69bf827c3377f68f3e9"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorToast.tsx": {
+    "mtime": 1796455090.6329284,
+    "seen": 1796538479.8488333,
+    "ast_hash": "eb9c8b5d36252c8f5cd323d7f474c5c6",
+    "semantic_hash": "eb9c8b5d36252c8f5cd323d7f474c5c6"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorToolbar.tsx": {
+    "mtime": 1796481101.91083,
+    "seen": 1796538479.8488333,
+    "ast_hash": "565db3a5e816b7cc1ff0e7a747805496",
+    "semantic_hash": "565db3a5e816b7cc1ff0e7a747805496"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/LoveaEditorPage.tsx": {
+    "mtime": 1796561791.5549307,
+    "seen": 1796562359.059782,
+    "ast_hash": "b88fafe9b8d80caf02736487486924d0",
+    "semantic_hash": "b88fafe9b8d80caf02736487486924d0"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editor-native-controls.css": {
+    "mtime": 1796488499.4809031,
+    "seen": 1796538479.8488333,
+    "ast_hash": "76dc85a235ee37faa777572b6c59b4f9",
+    "semantic_hash": "76dc85a235ee37faa777572b6c59b4f9",
+    "ast_empty": true
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editor-workspace.css": {
+    "mtime": 1796560109.405633,
+    "seen": 1796561659.2874815,
+    "ast_hash": "ab2dc1c5d0e772d172c7e8470855740c",
+    "semantic_hash": "ab2dc1c5d0e772d172c7e8470855740c",
+    "ast_empty": true
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorBindings.ts": {
+    "mtime": 1796535437.4230838,
+    "seen": 1796538479.8488333,
+    "ast_hash": "8db86e46732b474ce58584c7a38245ff",
+    "semantic_hash": "8db86e46732b474ce58584c7a38245ff"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorCloudRecord.ts": {
+    "mtime": 1796535468.1708512,
+    "seen": 1796538479.8488333,
+    "ast_hash": "dda3493ae51ee951b1cd972a416fcece",
+    "semantic_hash": "dda3493ae51ee951b1cd972a416fcece"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorCountdown.ts": {
+    "mtime": 1796535437.426619,
+    "seen": 1796538479.8498385,
+    "ast_hash": "04ed32cecdd2db2fca88a5cb06c7c3f7",
+    "semantic_hash": "04ed32cecdd2db2fca88a5cb06c7c3f7"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorEvents.ts": {
+    "mtime": 1796535437.4287243,
+    "seen": 1796538479.8498385,
+    "ast_hash": "436fdde67cf56ab6aae66e7d67922cee",
+    "semantic_hash": "436fdde67cf56ab6aae66e7d67922cee"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorFieldCatalog.ts": {
+    "mtime": 1796488987.6620274,
+    "seen": 1796538479.8498385,
+    "ast_hash": "adb092fc4906200bd8ca0fc85e366240",
+    "semantic_hash": "adb092fc4906200bd8ca0fc85e366240"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorGuestGreeting.ts": {
+    "mtime": 1796481811.3774936,
+    "seen": 1796538479.8498385,
+    "ast_hash": "0affb4d6ce13985640d97815c68ba7a0",
+    "semantic_hash": "0affb4d6ce13985640d97815c68ba7a0"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorHistory.ts": {
+    "mtime": 1796535437.4301753,
+    "seen": 1796538479.8498385,
+    "ast_hash": "17e5f6d91479f212f9e1fe2be1a01692",
+    "semantic_hash": "17e5f6d91479f212f9e1fe2be1a01692"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorManifest.ts": {
+    "mtime": 1796535519.2780552,
+    "seen": 1796538479.8498385,
+    "ast_hash": "2aa289dfbbdb777dc85680ea30c79ad3",
+    "semantic_hash": "2aa289dfbbdb777dc85680ea30c79ad3"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorMedia.ts": {
+    "mtime": 1796535437.4327106,
+    "seen": 1796538479.8498385,
+    "ast_hash": "e7efb614f8cbd5d5587b25437d5f9b0a",
+    "semantic_hash": "e7efb614f8cbd5d5587b25437d5f9b0a"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorRecovery.ts": {
+    "mtime": 1796535468.1718717,
+    "seen": 1796538479.8508382,
+    "ast_hash": "0c7a68534128b382f1ff0efad3d121b5",
+    "semantic_hash": "0c7a68534128b382f1ff0efad3d121b5"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorRoute.ts": {
+    "mtime": 1796535437.434705,
+    "seen": 1796538479.8508382,
+    "ast_hash": "45373dbd9b2da91d56d920cbf98e6576",
+    "semantic_hash": "45373dbd9b2da91d56d920cbf98e6576"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorStorage.ts": {
+    "mtime": 1796474008.9885132,
+    "seen": 1796538479.8508382,
+    "ast_hash": "657620c189861c09fb87023938cc4b6a",
+    "semantic_hash": "657620c189861c09fb87023938cc4b6a"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorTextOverflow.ts": {
+    "mtime": 1796535437.4359906,
+    "seen": 1796538479.8508382,
+    "ast_hash": "2a33078bd5d4d0658ac9dfbe1f6a3443",
+    "semantic_hash": "2a33078bd5d4d0658ac9dfbe1f6a3443"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorValidation.ts": {
+    "mtime": 1796535437.4369903,
+    "seen": 1796538479.8508382,
+    "ast_hash": "3458d36957096cfdc9953f07f1327416",
+    "semantic_hash": "3458d36957096cfdc9953f07f1327416"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaAutosave.ts": {
+    "mtime": 1796535519.288342,
+    "seen": 1796538479.8508382,
+    "ast_hash": "d317f79f8f538df0242e6868414f93c8",
+    "semantic_hash": "d317f79f8f538df0242e6868414f93c8"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaCanvasBridge.ts": {
+    "mtime": 1796535519.29864,
+    "seen": 1796538479.8518388,
+    "ast_hash": "06a807c4a38541db142e2aade919f139",
+    "semantic_hash": "06a807c4a38541db142e2aade919f139"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaSaveSupport.ts": {
+    "mtime": 1796535468.1708512,
+    "seen": 1796538479.8518388,
+    "ast_hash": "2d349808b4e0974321ed8d11da855b25",
+    "semantic_hash": "2d349808b4e0974321ed8d11da855b25"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts": {
+    "mtime": 1796535437.4511702,
+    "seen": 1796538479.8518388,
+    "ast_hash": "60478ef8d1afc7efe0ec2761fb1d810a",
+    "semantic_hash": "60478ef8d1afc7efe0ec2761fb1d810a"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/nodeMotionRuntime.ts": {
+    "mtime": 1796482922.7171147,
+    "seen": 1796538479.8518388,
+    "ast_hash": "f2ab4ea7a4bfd7e0895acf61811f949d",
+    "semantic_hash": "f2ab4ea7a4bfd7e0895acf61811f949d"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/useEditorAccountScope.ts": {
+    "mtime": 1796478544.401235,
+    "seen": 1796538479.8518388,
+    "ast_hash": "8cb14ed9451f097bc90223a423639d3c",
+    "semantic_hash": "8cb14ed9451f097bc90223a423639d3c"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/useEditorDocument.ts": {
+    "mtime": 1796535437.452166,
+    "seen": 1796538479.8518388,
+    "ast_hash": "7819fcd791d1af71b38a2655f8417f66",
+    "semantic_hash": "7819fcd791d1af71b38a2655f8417f66"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/useEditorTemplateManifest.ts": {
+    "mtime": 1796535437.453172,
+    "seen": 1796538479.8518388,
+    "ast_hash": "4f867359773a1118ade5e0f8087c5e94",
+    "semantic_hash": "4f867359773a1118ade5e0f8087c5e94"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/useEditorViewport.ts": {
+    "mtime": 1796395459.650876,
+    "seen": 1796538479.8528378,
+    "ast_hash": "3d1142048625dc0ef2507dfdac508e69",
+    "semantic_hash": "3d1142048625dc0ef2507dfdac508e69"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/useEditorWorkspace.ts": {
+    "mtime": 1796487175.8997083,
+    "seen": 1796538479.8528378,
+    "ast_hash": "b47fde709e65c36c7c81815a27fd8d29",
+    "semantic_hash": "b47fde709e65c36c7c81815a27fd8d29"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/services/loveaTemplateReferences.json": {
+    "mtime": 1796196797.8694763,
+    "seen": 1796538479.8664749,
+    "ast_hash": "9a771d88765f253e6745ef08c56dcb8e",
+    "semantic_hash": "9a771d88765f253e6745ef08c56dcb8e",
+    "ast_empty": true
+  },
+  "THIEP_CUOI_ONL/fe/web/src/utils/loveaIdentity.ts": {
+    "mtime": 1796535538.5984342,
+    "seen": 1796538479.8724737,
+    "ast_hash": "ea0f76f3c14f6a948d0628f2e92364b3",
+    "semantic_hash": "ea0f76f3c14f6a948d0628f2e92364b3"
+  },
+  "THIEP_CUOI_ONL/fe/web/tooling/templateUrlAliases.ts": {
+    "mtime": 1796538633.1658037,
+    "seen": 1796539221.167709,
+    "ast_hash": "d1aa23b387a6c8808d865828ded8459f",
+    "semantic_hash": "d1aa23b387a6c8808d865828ded8459f"
+  },
+  "THIEP_CUOI_ONL/tests/brand/admin-brand.test.mjs": {
+    "mtime": 1796535934.7614584,
+    "seen": 1796538479.9235744,
+    "ast_hash": "976273cd78fbfd385bd45f5e71329c85",
+    "semantic_hash": "976273cd78fbfd385bd45f5e71329c85"
+  },
+  "THIEP_CUOI_ONL/tests/brand/editor-identity.test.mjs": {
+    "mtime": 1796535664.533362,
+    "seen": 1796538479.9245734,
+    "ast_hash": "a2e6fc3de185e371d5fb8140d666c06c",
+    "semantic_hash": "a2e6fc3de185e371d5fb8140d666c06c"
+  },
+  "THIEP_CUOI_ONL/tests/brand/preview-metadata.test.mjs": {
+    "mtime": 1796538149.914145,
+    "seen": 1796538479.9245734,
+    "ast_hash": "7b31662a295365ad96441bf97cce3977",
+    "semantic_hash": "7b31662a295365ad96441bf97cce3977"
+  },
+  "THIEP_CUOI_ONL/tests/layout-qa/test-parse-lovea.js": {
+    "mtime": 1796444084.5433161,
+    "seen": 1796538479.931673,
+    "ast_hash": "33527f3d526e42489a6d27d4c26d8594",
+    "semantic_hash": "33527f3d526e42489a6d27d4c26d8594"
+  },
+  "THIEP_CUOI_ONL/tests/layout-qa/verify-lovea-references.cjs": {
+    "mtime": 1796537453.194298,
+    "seen": 1796538479.9366724,
+    "ast_hash": "052ba67e01e25bd16975db613d301110",
+    "semantic_hash": "052ba67e01e25bd16975db613d301110"
+  },
+  "THIEP_CUOI_ONL/tests/layout-qa/verify-lovea-regressions.js": {
+    "mtime": 1796537453.1960046,
+    "seen": 1796538479.9366724,
+    "ast_hash": "4d7db43f48b6547c292642387deaa360",
+    "semantic_hash": "4d7db43f48b6547c292642387deaa360"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/invitation/loveaTemplateBrand.ts": {
+    "mtime": 1796540268.9513013,
+    "seen": 1796540538.6525342,
+    "ast_hash": "b4e80000bc9ee41f70dcfcba4934e10e",
+    "semantic_hash": "b4e80000bc9ee41f70dcfcba4934e10e"
+  },
+  "THIEP_CUOI_ONL/fe/web/public/media/lovea/support/article-rsvp.webp.json": {
+    "mtime": 1796543877.395517,
+    "seen": 1796544607.9422774,
+    "ast_hash": "42af9631281197d4f374dfab76411cef",
+    "semantic_hash": "42af9631281197d4f374dfab76411cef",
+    "ast_empty": true
+  },
+  "THIEP_CUOI_ONL/fe/web/public/media/lovea/support/invitation-mobile.webp.json": {
+    "mtime": 1796543877.4896493,
+    "seen": 1796544607.9422774,
+    "ast_hash": "2d3ddd43e8c09797c2782e61545d8e80",
+    "semantic_hash": "2d3ddd43e8c09797c2782e61545d8e80",
+    "ast_empty": true
+  },
+  "THIEP_CUOI_ONL/fe/web/public/media/lovea/support/process-catalog.webp.json": {
+    "mtime": 1796543877.587214,
+    "seen": 1796544607.9422774,
+    "ast_hash": "73828757c7532061f19b282b83a203b7",
+    "semantic_hash": "73828757c7532061f19b282b83a203b7",
+    "ast_empty": true
+  },
+  "THIEP_CUOI_ONL/fe/web/public/media/lovea/support/process-editor.webp.json": {
+    "mtime": 1796543877.687035,
+    "seen": 1796544607.9422774,
+    "ast_hash": "427562921a84d6282528d16fddbe12de",
+    "semantic_hash": "427562921a84d6282528d16fddbe12de",
+    "ast_empty": true
+  },
+  "THIEP_CUOI_ONL/fe/web/public/media/lovea/support/process-preview.webp.json": {
+    "mtime": 1796543877.7799358,
+    "seen": 1796544607.9422774,
+    "ast_hash": "70b5b1928988c73ae0c1a07bda3ffeed",
+    "semantic_hash": "70b5b1928988c73ae0c1a07bda3ffeed",
+    "ast_empty": true
+  },
+  "THIEP_CUOI_ONL/fe/web/public/media/lovea/support/process-share.webp.json": {
+    "mtime": 1796543877.8712792,
+    "seen": 1796544607.9422774,
+    "ast_hash": "ea5ba9e5ced1da1650ba08a565726e37",
+    "semantic_hash": "ea5ba9e5ced1da1650ba08a565726e37",
+    "ast_empty": true
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/SupportArticles.tsx": {
+    "mtime": 1796544887.9713156,
+    "seen": 1796545211.3716657,
+    "ast_hash": "6421556d30bb5805e803a037e172ee26",
+    "semantic_hash": "6421556d30bb5805e803a037e172ee26"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/SupportFaq.tsx": {
+    "mtime": 1796541922.323689,
+    "seen": 1796544607.9976363,
+    "ast_hash": "0efd6cbd0a1166df5f9b354ce273693a",
+    "semantic_hash": "0efd6cbd0a1166df5f9b354ce273693a"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/SupportHero.tsx": {
+    "mtime": 1796542847.7246532,
+    "seen": 1796544607.9976363,
+    "ast_hash": "a3a9f502e6a4731cb698b513b9bec2a9",
+    "semantic_hash": "a3a9f502e6a4731cb698b513b9bec2a9"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/SupportProcess.tsx": {
+    "mtime": 1796544196.3254883,
+    "seen": 1796544607.9976363,
+    "ast_hash": "dcf149388c812c2ce97919a19d45cf16",
+    "semantic_hash": "dcf149388c812c2ce97919a19d45cf16"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/SupportTopics.tsx": {
+    "mtime": 1796541963.726204,
+    "seen": 1796544607.9976363,
+    "ast_hash": "08055567acf077150ef83019252fe491",
+    "semantic_hash": "08055567acf077150ef83019252fe491"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/loadSupportArticles.ts": {
+    "mtime": 1796542330.3985927,
+    "seen": 1796544607.9976363,
+    "ast_hash": "51aa0de3b66e87f28338beccb3f11f2c",
+    "semantic_hash": "51aa0de3b66e87f28338beccb3f11f2c"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/supportCopy.ts": {
+    "mtime": 1796543260.1783073,
+    "seen": 1796544607.9976363,
+    "ast_hash": "42a811fc1a8cd852601bf9f046952f1a",
+    "semantic_hash": "42a811fc1a8cd852601bf9f046952f1a"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/supportProcessData.ts": {
+    "mtime": 1796544196.3254883,
+    "seen": 1796544607.9988108,
+    "ast_hash": "451c9837f34fe5cc9206fd911a5f6ca5",
+    "semantic_hash": "451c9837f34fe5cc9206fd911a5f6ca5"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/supportSearch.ts": {
+    "mtime": 1796543260.1783073,
+    "seen": 1796544607.9988108,
+    "ast_hash": "72e2e86342d92f1be8dc57d88e7240d3",
+    "semantic_hash": "72e2e86342d92f1be8dc57d88e7240d3"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/useSupportMotion.ts": {
+    "mtime": 1796542120.9935372,
+    "seen": 1796544607.9988108,
+    "ast_hash": "387cc5747949f4afe3536bec59965904",
+    "semantic_hash": "387cc5747949f4afe3536bec59965904"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/styles/lovea-support-reference.css": {
+    "mtime": 1796544887.972481,
+    "seen": 1796545211.3866713,
+    "ast_hash": "ea936b298b6af50a88a2484bd62b82e1",
+    "semantic_hash": "ea936b298b6af50a88a2484bd62b82e1",
+    "ast_empty": true
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/invitation/invitationSurround.ts": {
+    "mtime": 1796560753.951863,
+    "seen": 1796561659.2672117,
+    "ast_hash": "5dc85350b4bc094efae0783c10ac0af9",
+    "semantic_hash": "5dc85350b4bc094efae0783c10ac0af9"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorPreviewToolbar.tsx": {
+    "mtime": 1796560691.945397,
+    "seen": 1796561659.2848022,
+    "ast_hash": "69c5ddcdfb9d463d8f50790d97c4a7d2",
+    "semantic_hash": "69c5ddcdfb9d463d8f50790d97c4a7d2"
+  },
+  "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editor-preview.css": {
+    "mtime": 1796561791.5476458,
+    "seen": 1796562359.060781,
+    "ast_hash": "baadf2ec0a4920d154ec744f9d60e566",
+    "semantic_hash": "baadf2ec0a4920d154ec744f9d60e566",
+    "ast_empty": true
   }
 }

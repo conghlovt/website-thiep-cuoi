@@ -1,0 +1,20 @@
+{
+  "templates": 157,
+  "uniqueStates": 942,
+  "passedUniqueStates": 942,
+  "rawBrowserRows": 158,
+  "rawBrowserStates": 948,
+  "overlap": [
+    "cl-thiep-cuoi-65"
+  ],
+  "runtimeExceptions": 0,
+  "styleDifferences": 0,
+  "motionDifferences": 0,
+  "visibleImageErrors": [],
+  "unresolvedSemanticTemplates": 44,
+  "semanticCoverageChangesFrom114": [],
+  "browserPorts": {
+    "9460": "closed",
+    "9461": "closed"
+  }
+}

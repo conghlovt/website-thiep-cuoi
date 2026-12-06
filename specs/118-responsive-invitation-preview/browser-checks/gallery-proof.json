@@ -1,0 +1,93 @@
+{
+  "checks": [
+    {
+      "width": 1440,
+      "overflow": 0,
+      "images": 12,
+      "loaded": true,
+      "report": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "overflow": 0,
+      "images": 12,
+      "loaded": true,
+      "report": true,
+      "passed": true
+    }
+  ],
+  "links": [
+    {
+      "url": "http://localhost:5183/editor-template/thiep-cuoi-39",
+      "status": 200,
+      "type": "text/html"
+    },
+    {
+      "url": "http://localhost:5183/thiep-mau?templateId=cl-thiep-cuoi-39",
+      "status": 200,
+      "type": "text/html"
+    },
+    {
+      "url": "http://localhost:5183/screenshots/preview118/desktop.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "url": "http://localhost:5183/screenshots/preview118/desktop-mode.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "url": "http://localhost:5183/screenshots/preview118/tablet.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "url": "http://localhost:5183/screenshots/preview118/mobile.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "url": "http://localhost:5183/screenshots/preview118/mobile-small.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "url": "http://localhost:5183/screenshots/preview118/landscape.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "url": "http://localhost:5183/screenshots/preview118/demo-desktop.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "url": "http://localhost:5183/screenshots/preview118/demo-mobile.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "url": "http://localhost:5183/screenshots/preview118/recovery.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "url": "http://localhost:5183/screenshots/preview118/paused.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "url": "http://localhost:5183/screenshots/preview118/public-dark.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "url": "http://localhost:5183/screenshots/preview118/public-warm.webp",
+      "status": 200,
+      "type": "image/webp"
+    }
+  ],
+  "runtimeExceptions": 0
+}

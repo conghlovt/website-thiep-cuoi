@@ -1,0 +1,35 @@
+{
+  "route": "/template/thiep-cuoi-39/preview?layout=feed",
+  "stageBackground": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+  "frameSrc": "/templates/lovea/thiep-cuoi-39/preview.html",
+  "frameRect": {
+    "x": 350.921875,
+    "y": 16,
+    "width": 450,
+    "height": 968,
+    "top": 16,
+    "right": 800.921875,
+    "bottom": 984,
+    "left": 350.921875
+  },
+  "root": {
+    "x": 0,
+    "y": 0,
+    "width": 450,
+    "height": 6024.59375,
+    "top": 0,
+    "right": 450,
+    "bottom": 6024.59375,
+    "left": 0
+  },
+  "rootBackground": "rgb(255, 255, 255) none repeat scroll 0% 0% / cover padding-box border-box",
+  "rootParent": "relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+  "cover": {
+    "hidden": false,
+    "ariaHidden": null,
+    "opacity": "1"
+  },
+  "open": "false",
+  "sourceFingerprint": "12e31871ab0d3aa00e6dd08a57d25f08b61c1a7073a0441dbb0978c60febba8f",
+  "screenshot": "browser-checks/feed-proof/feed-before-CL39-1440.png"
+}

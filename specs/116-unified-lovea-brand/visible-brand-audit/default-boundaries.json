@@ -1,0 +1,67 @@
+{
+  "passed": 15,
+  "total": 15,
+  "checks": [
+    {
+      "name": "Actual editor venue is branded while embedded original source stays intact",
+      "passed": true
+    },
+    {
+      "name": "Visible editor event fields do not expose old default branding",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "Only supplied provider placeholder becomes Lovea",
+      "passed": true
+    },
+    {
+      "name": "Editor-owned custom text remains byte exact",
+      "passed": true
+    },
+    {
+      "name": "Unrelated non-default text is not rewritten",
+      "passed": true
+    },
+    {
+      "name": "Ordinary wedding prose stays intact",
+      "passed": true
+    },
+    {
+      "name": "Contact domains are never invented",
+      "passed": true
+    },
+    {
+      "name": "Source metadata is unchanged",
+      "passed": true
+    },
+    {
+      "name": "Image URL and text markup/style stay intact",
+      "passed": true
+    },
+    {
+      "name": "Source script and CSS bytes stay intact",
+      "passed": true
+    },
+    {
+      "name": "Text outside source canvas is unchanged",
+      "passed": true
+    },
+    {
+      "name": "Repeated application is idempotent",
+      "passed": true
+    },
+    {
+      "name": "Legacy credit cleaner also preserves editor-owned text",
+      "passed": true
+    },
+    {
+      "name": "Serialized standalone function has no missing closure",
+      "passed": true
+    },
+    {
+      "name": "No runtime exception",
+      "passed": true
+    }
+  ]
+}

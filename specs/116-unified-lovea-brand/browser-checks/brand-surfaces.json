@@ -1,0 +1,208 @@
+{
+  "passed": 30,
+  "total": 30,
+  "checks": [
+    {
+      "name": "home Lovea branding and viewport 1440",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Thiệp cưới online, kể câu chuyện của bạn | Lovea"
+      }
+    },
+    {
+      "name": "about Lovea branding and viewport 1440",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Câu chuyện của Lovea | Lovea"
+      }
+    },
+    {
+      "name": "catalog Lovea branding and viewport 1440",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Khám phá mẫu thiệp cưới online | Lovea"
+      }
+    },
+    {
+      "name": "pricing Lovea branding and viewport 1440",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Bảng giá linh hoạt cho mọi nhu cầu | Lovea"
+      }
+    },
+    {
+      "name": "support Lovea branding and viewport 1440",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Trung tâm hỗ trợ Lovea | Lovea"
+      }
+    },
+    {
+      "name": "account Lovea branding and viewport 1440",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Đăng nhập vào Lovea | Lovea"
+      }
+    },
+    {
+      "name": "home Lovea branding and viewport 390",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Thiệp cưới online, kể câu chuyện của bạn | Lovea"
+      }
+    },
+    {
+      "name": "about Lovea branding and viewport 390",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Câu chuyện của Lovea | Lovea"
+      }
+    },
+    {
+      "name": "catalog Lovea branding and viewport 390",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Khám phá mẫu thiệp cưới online | Lovea"
+      }
+    },
+    {
+      "name": "pricing Lovea branding and viewport 390",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Bảng giá linh hoạt cho mọi nhu cầu | Lovea"
+      }
+    },
+    {
+      "name": "support Lovea branding and viewport 390",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Trung tâm hỗ trợ Lovea | Lovea"
+      }
+    },
+    {
+      "name": "account Lovea branding and viewport 390",
+      "passed": true,
+      "evidence": {
+        "lovea": true,
+        "oldBrand": false,
+        "fits": true,
+        "title": "Đăng nhập vào Lovea | Lovea"
+      }
+    },
+    {
+      "name": "Old catalog route forwards to Lovea",
+      "passed": true
+    },
+    {
+      "name": "canonical prepared preview has canonical metadata and clean visible brand",
+      "passed": true
+    },
+    {
+      "name": "canonical cover remains closed before viewer action",
+      "passed": true
+    },
+    {
+      "name": "canonical opens with keyboard into visible invitation",
+      "passed": true
+    },
+    {
+      "name": "legacy prepared preview has canonical metadata and clean visible brand",
+      "passed": true
+    },
+    {
+      "name": "legacy cover remains closed before viewer action",
+      "passed": true
+    },
+    {
+      "name": "legacy opens with keyboard into visible invitation",
+      "passed": true
+    },
+    {
+      "name": "Admin old store becomes Lovea",
+      "passed": true,
+      "evidence": {
+        "brand": "Lovea",
+        "source": true,
+        "order": true,
+        "account": true,
+        "contact": true,
+        "theme": "dark",
+        "visibleOld": false
+      }
+    },
+    {
+      "name": "Admin migration preserves contacts, bank configuration and orders",
+      "passed": true
+    },
+    {
+      "name": "Admin migration preserves old backup and dark theme",
+      "passed": true
+    },
+    {
+      "name": "Admin rebrand fits mobile",
+      "passed": true
+    },
+    {
+      "name": "Fixture is an actual persisted pre-rebrand engine",
+      "passed": true
+    },
+    {
+      "name": "Old persisted document opens in branded editor",
+      "passed": true
+    },
+    {
+      "name": "Old draft saves as canonical engine with real server acknowledgement",
+      "passed": true
+    },
+    {
+      "name": "Rebrand save leaves the previously published snapshot exact",
+      "passed": true
+    },
+    {
+      "name": "Explicit publication uses canonical Lovea engine",
+      "passed": true
+    },
+    {
+      "name": "Historical revisions remain retained after migration/save/publish",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime exception",
+      "passed": true,
+      "evidence": []
+    }
+  ]
+}

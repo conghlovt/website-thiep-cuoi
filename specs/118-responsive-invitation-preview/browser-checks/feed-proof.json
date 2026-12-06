@@ -1,0 +1,737 @@
+{
+  "generatedAt": "2026-12-06T12:39:59.064Z",
+  "browser": "Edge Chromium, CDP9461",
+  "source": "src/features/invitation/LoveaFeedPreview.tsx",
+  "sourceSha256": "5083923c242abe071c288a225c73186c0cb4032252752efec9639c2ac556a652",
+  "cases": [
+    {
+      "template": "CL39",
+      "route": "/template/thiep-cuoi-39/preview?layout=feed",
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "iframeWidth": 450
+      },
+      "themed": {
+        "stage": "rgb(248, 241, 231)",
+        "body": "rgb(24, 19, 18)"
+      },
+      "baseline": {
+        "stage": "rgba(0, 0, 0, 0)",
+        "body": "rgb(24, 19, 18)",
+        "artwork": {
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 450,
+            "height": 6024.59375
+          },
+          "parent": "DIV.relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+          "rootAttributes": [
+            [
+              "id",
+              "root-page-container"
+            ],
+            [
+              "style",
+              "background-color: rgb(255, 255, 255); background-image: none; background-size: cover; width: 500px !important; height: 6694px !important; position: relative; zoom: 0.9; transform: none !important; margin-bottom: 0px !important; min-width: 500px !important; min-height: 6694px !important; overflow: clip !important;"
+            ],
+            [
+              "class",
+              "jsx-7bcb8cec9f2990d1"
+            ],
+            [
+              "data-source-template",
+              "thiep-cuoi-39"
+            ],
+            [
+              "data-source-fingerprint",
+              "12e31871ab0d3aa00e6dd08a57d25f08b61c1a7073a0441dbb0978c60febba8f"
+            ]
+          ],
+          "background": "rgb(255, 255, 255) none repeat scroll 0% 0% / cover padding-box border-box",
+          "contentHash": "3abea1f6",
+          "cover": {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 450,
+              "height": 968
+            },
+            "hidden": false,
+            "ariaHidden": null,
+            "opacity": "1",
+            "background": "rgb(248, 241, 231) none repeat scroll 0% 0% / auto padding-box border-box"
+          },
+          "nodes": [
+            {
+              "id": "n5UeryTiVP",
+              "rect": {
+                "x": 277.578125,
+                "y": 2921,
+                "width": 162.4375,
+                "height": 75.796875
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "n5UeryTiVP",
+              "rect": {
+                "x": 322.578125,
+                "y": 2921,
+                "width": 162.4375,
+                "height": 75.796875
+              },
+              "parent": "DIV.jsx-2812541578 text-box-component "
+            },
+            {
+              "id": "80xpWx-p-O",
+              "rect": {
+                "x": 26.890625,
+                "y": 3013.3125,
+                "width": 403.1875,
+                "height": 38
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "80xpWx-p-O",
+              "rect": {
+                "x": 26.890625,
+                "y": 3058.3125,
+                "width": 403.1875,
+                "height": 38
+              },
+              "parent": "DIV.jsx-3951157770 text-box-component "
+            },
+            {
+              "id": "pnJuuV6lsM",
+              "rect": {
+                "x": 136.234375,
+                "y": 2915.515625,
+                "width": 184.5,
+                "height": 154
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "pnJuuV6lsM",
+              "rect": {
+                "x": 136.234375,
+                "y": 2960.515625,
+                "width": 184.5,
+                "height": 154
+              },
+              "parent": "DIV.jsx-3951157770 text-box-component "
+            }
+          ]
+        }
+      },
+      "css": {
+        "selector": "html, body",
+        "media": "(min-width: 601px)",
+        "mediaMatches": false,
+        "styleCount": 1
+      },
+      "frameSrc": "/templates/lovea/thiep-cuoi-39/preview.html",
+      "frameRect": {
+        "x": 350.921875,
+        "y": 16,
+        "width": 450,
+        "height": 968
+      },
+      "sourceFingerprint": "12e31871ab0d3aa00e6dd08a57d25f08b61c1a7073a0441dbb0978c60febba8f",
+      "artworkUnchanged": true,
+      "identityUnchanged": true,
+      "open": "false",
+      "cover": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 450,
+          "height": 968
+        },
+        "hidden": false,
+        "ariaHidden": null,
+        "opacity": "1",
+        "background": "rgb(248, 241, 231) none repeat scroll 0% 0% / auto padding-box border-box"
+      },
+      "scrollTop": 0,
+      "labelColor": "rgb(115, 100, 94)",
+      "iconColor": "rgb(22, 24, 35)",
+      "sidebarMuted": "#73645e",
+      "layout": {
+        "columns": "252px 788px 400px",
+        "stage": {
+          "x": 252,
+          "y": 0,
+          "width": 788,
+          "height": 1000
+        },
+        "card": {
+          "x": 350.921875,
+          "y": 16,
+          "width": 450,
+          "height": 968
+        },
+        "side": "flex"
+      },
+      "labelContrast": 5.043081578350121,
+      "matchesIncumbentFrameGeometryAndOpening": true,
+      "sessionPreserved": true
+    },
+    {
+      "template": "CL39",
+      "route": "/template/thiep-cuoi-39/preview?layout=feed",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "iframeWidth": 318
+      },
+      "themed": {
+        "stage": "rgb(248, 241, 231)",
+        "body": "rgb(24, 19, 18)"
+      },
+      "baseline": {
+        "stage": "rgba(0, 0, 0, 0)",
+        "body": "rgb(24, 19, 18)",
+        "artwork": {
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 318,
+            "height": 4257.375
+          },
+          "parent": "DIV.relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+          "rootAttributes": [
+            [
+              "id",
+              "root-page-container"
+            ],
+            [
+              "style",
+              "background-color: rgb(255, 255, 255); background-image: none; background-size: cover; width: 500px !important; height: 6694px !important; position: relative; zoom: 0.636; transform: none !important; margin-bottom: 0px !important; min-width: 500px !important; min-height: 6694px !important; overflow: clip !important;"
+            ],
+            [
+              "class",
+              "jsx-7bcb8cec9f2990d1"
+            ],
+            [
+              "data-source-template",
+              "thiep-cuoi-39"
+            ],
+            [
+              "data-source-fingerprint",
+              "12e31871ab0d3aa00e6dd08a57d25f08b61c1a7073a0441dbb0978c60febba8f"
+            ]
+          ],
+          "background": "rgb(255, 255, 255) none repeat scroll 0% 0% / cover padding-box border-box",
+          "contentHash": "d5ff25a2",
+          "cover": {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 318,
+              "height": 764
+            },
+            "hidden": false,
+            "ariaHidden": null,
+            "opacity": "1",
+            "background": "rgb(248, 241, 231) none repeat scroll 0% 0% / auto padding-box border-box"
+          },
+          "nodes": [
+            {
+              "id": "n5UeryTiVP",
+              "rect": {
+                "x": 196.15625,
+                "y": 2064.171875,
+                "width": 114.796875,
+                "height": 53.984375
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "n5UeryTiVP",
+              "rect": {
+                "x": 227.9562530517578,
+                "y": 2064.171875,
+                "width": 114.79685974121094,
+                "height": 53.984375
+              },
+              "parent": "DIV.jsx-2812541578 text-box-component "
+            },
+            {
+              "id": "80xpWx-p-O",
+              "rect": {
+                "x": 19,
+                "y": 2129.40625,
+                "width": 284.921875,
+                "height": 26
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "80xpWx-p-O",
+              "rect": {
+                "x": 19,
+                "y": 2161.206298828125,
+                "width": 284.921875,
+                "height": 26
+              },
+              "parent": "DIV.jsx-3951157770 text-box-component "
+            },
+            {
+              "id": "pnJuuV6lsM",
+              "rect": {
+                "x": 96.265625,
+                "y": 2060.296875,
+                "width": 130.375,
+                "height": 108
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "pnJuuV6lsM",
+              "rect": {
+                "x": 96.265625,
+                "y": 2092.096923828125,
+                "width": 130.375,
+                "height": 108
+              },
+              "parent": "DIV.jsx-3951157770 text-box-component "
+            }
+          ]
+        }
+      },
+      "css": {
+        "selector": "html, body",
+        "media": "(min-width: 601px)",
+        "mediaMatches": false,
+        "styleCount": 1
+      },
+      "frameSrc": "/templates/lovea/thiep-cuoi-39/preview.html",
+      "frameRect": {
+        "x": 8,
+        "y": 72,
+        "width": 318,
+        "height": 764
+      },
+      "sourceFingerprint": "12e31871ab0d3aa00e6dd08a57d25f08b61c1a7073a0441dbb0978c60febba8f",
+      "artworkUnchanged": true,
+      "identityUnchanged": true,
+      "open": "false",
+      "cover": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 318,
+          "height": 764
+        },
+        "hidden": false,
+        "ariaHidden": null,
+        "opacity": "1",
+        "background": "rgb(248, 241, 231) none repeat scroll 0% 0% / auto padding-box border-box"
+      },
+      "scrollTop": 0,
+      "labelColor": "rgb(115, 100, 94)",
+      "iconColor": "rgb(22, 24, 35)",
+      "sidebarMuted": "#73645e",
+      "layout": {
+        "columns": "390px",
+        "stage": {
+          "x": 0,
+          "y": 64,
+          "width": 390,
+          "height": 780
+        },
+        "card": {
+          "x": 8,
+          "y": 72,
+          "width": 318,
+          "height": 764
+        },
+        "side": "none"
+      },
+      "labelContrast": 5.043081578350121,
+      "screenshot": "browser-checks/feed-proof/feed-CL39-390.png",
+      "sessionPreserved": true
+    },
+    {
+      "template": "CL17",
+      "route": "/preview/thiep-cuoi-17",
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "iframeWidth": 450
+      },
+      "themed": {
+        "stage": "rgb(46, 16, 23)",
+        "body": "rgb(24, 19, 18)"
+      },
+      "baseline": {
+        "stage": "rgba(0, 0, 0, 0)",
+        "body": "rgb(24, 19, 18)",
+        "artwork": {
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 450,
+            "height": 8767.796875
+          },
+          "parent": "DIV.relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+          "rootAttributes": [
+            [
+              "id",
+              "root-page-container"
+            ],
+            [
+              "style",
+              "background-color: rgb(255, 255, 255); background-image: none; background-size: cover; width: 500px !important; height: 9742px !important; position: relative; zoom: 0.9; transform: none !important; margin-bottom: 0px !important; min-width: 500px !important; min-height: 9742px !important; overflow: clip !important;"
+            ],
+            [
+              "class",
+              "jsx-7bcb8cec9f2990d1"
+            ],
+            [
+              "inert",
+              ""
+            ],
+            [
+              "data-source-template",
+              "thiep-cuoi-17"
+            ],
+            [
+              "data-source-fingerprint",
+              "1870df958f34d46255408c751d12e04058036e4f5e550ed2371b68700e781e9d"
+            ]
+          ],
+          "background": "rgb(255, 255, 255) none repeat scroll 0% 0% / cover padding-box border-box",
+          "contentHash": "c2b1b3fe",
+          "cover": {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 450,
+              "height": 968
+            },
+            "hidden": false,
+            "ariaHidden": null,
+            "opacity": "1",
+            "background": "rgb(46, 16, 23) none repeat scroll 0% 0% / auto padding-box border-box"
+          },
+          "nodes": [
+            {
+              "id": "Ya0ENNkvvS",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 450,
+                "height": 885.78125
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "Ya0ENNkvvS",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 450,
+                "height": 885.78125
+              },
+              "parent": "DIV.jsx-8714137441931921"
+            },
+            {
+              "id": "e7oNOsMu5y",
+              "rect": {
+                "x": 98.09375,
+                "y": 8.09375,
+                "width": 253.796875,
+                "height": 28
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "e7oNOsMu5y",
+              "rect": {
+                "x": 98.09375,
+                "y": 8.09375,
+                "width": 253.796875,
+                "height": 28
+              },
+              "parent": "DIV.jsx-3951157770 text-box-component "
+            },
+            {
+              "id": "H6s8z5eryZ",
+              "rect": {
+                "x": 199.9375,
+                "y": 42.296875,
+                "width": 49.296875,
+                "height": 58.75
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "H6s8z5eryZ",
+              "rect": {
+                "x": 199.9375,
+                "y": 42.296875,
+                "width": 49.296875,
+                "height": 58.75
+              },
+              "parent": "DIV.jsx-6b79f838dbcd3756"
+            }
+          ]
+        }
+      },
+      "css": {
+        "selector": "html, body",
+        "media": "(min-width: 601px)",
+        "mediaMatches": false,
+        "styleCount": 1
+      },
+      "frameSrc": "/templates/lovea/thiep-cuoi-17/preview.html",
+      "frameRect": {
+        "x": 350.921875,
+        "y": 16,
+        "width": 450,
+        "height": 968
+      },
+      "sourceFingerprint": "1870df958f34d46255408c751d12e04058036e4f5e550ed2371b68700e781e9d",
+      "artworkUnchanged": true,
+      "identityUnchanged": true,
+      "open": "false",
+      "cover": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 450,
+          "height": 968
+        },
+        "hidden": false,
+        "ariaHidden": null,
+        "opacity": "1",
+        "background": "rgb(46, 16, 23) none repeat scroll 0% 0% / auto padding-box border-box"
+      },
+      "scrollTop": 0,
+      "labelColor": "rgb(255, 248, 239)",
+      "iconColor": "rgb(22, 24, 35)",
+      "sidebarMuted": "#73645e",
+      "layout": {
+        "columns": "252px 788px 400px",
+        "stage": {
+          "x": 252,
+          "y": 0,
+          "width": 788,
+          "height": 1000
+        },
+        "card": {
+          "x": 350.921875,
+          "y": 16,
+          "width": 450,
+          "height": 968
+        },
+        "side": "flex"
+      },
+      "labelContrast": 16.56777954030017,
+      "screenshot": "browser-checks/feed-proof/feed-CL17-1440.png",
+      "sessionPreserved": true
+    },
+    {
+      "template": "CL17",
+      "route": "/preview/thiep-cuoi-17",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "iframeWidth": 318
+      },
+      "themed": {
+        "stage": "rgb(46, 16, 23)",
+        "body": "rgb(24, 19, 18)"
+      },
+      "baseline": {
+        "stage": "rgba(0, 0, 0, 0)",
+        "body": "rgb(24, 19, 18)",
+        "artwork": {
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 318,
+            "height": 6195.90625
+          },
+          "parent": "DIV.relative overflow-x-hidden styles_customScroll__X5r6w h-full",
+          "rootAttributes": [
+            [
+              "id",
+              "root-page-container"
+            ],
+            [
+              "style",
+              "background-color: rgb(255, 255, 255); background-image: none; background-size: cover; width: 500px !important; height: 9742px !important; position: relative; zoom: 0.636; transform: none !important; margin-bottom: 0px !important; min-width: 500px !important; min-height: 9742px !important; overflow: clip !important;"
+            ],
+            [
+              "class",
+              "jsx-7bcb8cec9f2990d1"
+            ],
+            [
+              "inert",
+              ""
+            ],
+            [
+              "data-source-template",
+              "thiep-cuoi-17"
+            ],
+            [
+              "data-source-fingerprint",
+              "1870df958f34d46255408c751d12e04058036e4f5e550ed2371b68700e781e9d"
+            ]
+          ],
+          "background": "rgb(255, 255, 255) none repeat scroll 0% 0% / cover padding-box border-box",
+          "contentHash": "c2b1b3fe",
+          "cover": {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 318,
+              "height": 764
+            },
+            "hidden": false,
+            "ariaHidden": null,
+            "opacity": "1",
+            "background": "rgb(46, 16, 23) none repeat scroll 0% 0% / auto padding-box border-box"
+          },
+          "nodes": [
+            {
+              "id": "Ya0ENNkvvS",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 318,
+                "height": 625.953125
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "Ya0ENNkvvS",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 318,
+                "height": 625.953125
+              },
+              "parent": "DIV.jsx-8714137441931921"
+            },
+            {
+              "id": "e7oNOsMu5y",
+              "rect": {
+                "x": 69.3125,
+                "y": 5.71875,
+                "width": 179.34375,
+                "height": 20
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "e7oNOsMu5y",
+              "rect": {
+                "x": 69.3125,
+                "y": 5.71875,
+                "width": 179.34375,
+                "height": 20
+              },
+              "parent": "DIV.jsx-3951157770 text-box-component "
+            },
+            {
+              "id": "H6s8z5eryZ",
+              "rect": {
+                "x": 141.28125,
+                "y": 29.890625,
+                "width": 34.84375,
+                "height": 41.515625
+              },
+              "parent": "DIV.jsx-7bcb8cec9f2990d1 w-full h-full"
+            },
+            {
+              "id": "H6s8z5eryZ",
+              "rect": {
+                "x": 141.28125,
+                "y": 29.890625,
+                "width": 34.84375,
+                "height": 41.515625
+              },
+              "parent": "DIV.jsx-6b79f838dbcd3756"
+            }
+          ]
+        }
+      },
+      "css": {
+        "selector": "html, body",
+        "media": "(min-width: 601px)",
+        "mediaMatches": false,
+        "styleCount": 1
+      },
+      "frameSrc": "/templates/lovea/thiep-cuoi-17/preview.html",
+      "frameRect": {
+        "x": 8,
+        "y": 72,
+        "width": 318,
+        "height": 764
+      },
+      "sourceFingerprint": "1870df958f34d46255408c751d12e04058036e4f5e550ed2371b68700e781e9d",
+      "artworkUnchanged": true,
+      "identityUnchanged": true,
+      "open": "false",
+      "cover": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 318,
+          "height": 764
+        },
+        "hidden": false,
+        "ariaHidden": null,
+        "opacity": "1",
+        "background": "rgb(46, 16, 23) none repeat scroll 0% 0% / auto padding-box border-box"
+      },
+      "scrollTop": 0,
+      "labelColor": "rgb(255, 248, 239)",
+      "iconColor": "rgb(22, 24, 35)",
+      "sidebarMuted": "#73645e",
+      "layout": {
+        "columns": "390px",
+        "stage": {
+          "x": 0,
+          "y": 64,
+          "width": 390,
+          "height": 780
+        },
+        "card": {
+          "x": 8,
+          "y": 72,
+          "width": 318,
+          "height": 764
+        },
+        "side": "none"
+      },
+      "labelContrast": 16.56777954030017,
+      "sessionPreserved": true
+    }
+  ],
+  "apiRequests": [],
+  "blockedWrites": [],
+  "runtimeExceptions": [],
+  "status": "passed",
+  "helperSourceSha256": "f21626b53be7379450d71c0e7355e8e6b7120f57585cc39c1deef68830ed16fe",
+  "visualReview": "Both final screenshots inspected: CL17 desktop and CL39 phone. Main-stage labels adapt to the surround; button icon ink/sidebar remain unchanged.",
+  "contrastCorrection": {
+    "before": "CL17 #73645e on #2e1017 measured3.0877:1; see feed-contrast-before.json and feed-CL17-1440-before-contrast.png",
+    "after": "CL17 #fff8ef on #2e1017 measured16.5678:1; CL39 retains #73645e at5.0431:1",
+    "scope": "--feed-muted and --feed-faint on main only"
+  },
+  "browserCleanup": {
+    "debugPort": 9461,
+    "listeners": 0,
+    "ownedEdgeProcesses": 0,
+    "verifiedAt": "2026-12-06T12:40:35.471Z"
+  },
+  "limitations": "Edge Chromium emulated desktop/phone; no physical devices or Safari. Public renderer12-case proof was not rerun because source-background selection behavior was unchanged; helper tests reran after the foreground addition."
+}
