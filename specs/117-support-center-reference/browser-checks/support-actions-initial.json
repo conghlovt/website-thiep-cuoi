@@ -1,0 +1,50 @@
+{
+  "browser": "Microsoft Edge / CDP 9461",
+  "origin": "http://localhost:5183",
+  "startedAt": "2026-12-06T07:44:16.651Z",
+  "checks": [
+    {
+      "name": "initial five article cards, four filter buttons and real pricing topic link",
+      "passed": true
+    },
+    {
+      "name": "search Enter: uppercase Vietnamese D-stroke and accented letters",
+      "passed": false,
+      "message": "Error: Timeout: new URLSearchParams(location.search).get('q')===\"ĐỔI MẪU\" && (new URLSearchParams(location.search).get('topic')||'')===\"\" && document.querySelectorAll('.support-article-card').length===1\n    at Object.until (D:\\developer\\Website\\specs\\114-lovea-editor-v2\\browser-checks\\browser.cjs:36:11)\n    at async results (D:\\developer\\Website\\specs\\117-support-center-reference\\browser-checks\\support-actions.cjs:30:3)\n    at async check (D:\\developer\\Website\\specs\\117-support-center-reference\\browser-checks\\support-actions.cjs:11:26)\n    at async D:\\developer\\Website\\specs\\117-support-center-reference\\browser-checks\\support-actions.cjs:69:5"
+    },
+    {
+      "name": "submit button: accent-insensitive query",
+      "passed": false,
+      "message": "Error: Timeout: new URLSearchParams(location.search).get('q')===\"doi mau\" && (new URLSearchParams(location.search).get('topic')||'')===\"\" && document.querySelectorAll('.support-article-card').length===1\n    at Object.until (D:\\developer\\Website\\specs\\114-lovea-editor-v2\\browser-checks\\browser.cjs:36:11)\n    at async results (D:\\developer\\Website\\specs\\117-support-center-reference\\browser-checks\\support-actions.cjs:30:3)\n    at async check (D:\\developer\\Website\\specs\\117-support-center-reference\\browser-checks\\support-actions.cjs:11:26)\n    at async D:\\developer\\Website\\specs\\117-support-center-reference\\browser-checks\\support-actions.cjs:72:5"
+    },
+    {
+      "name": "topic and query combine, input clear keeps selected topic and returns focus",
+      "passed": false,
+      "message": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n+   'guide-2'\n-   'guide-4'\n  ]\n\n    at results (D:\\developer\\Website\\specs\\117-support-center-reference\\browser-checks\\support-actions.cjs:31:10)\n    at async check (D:\\developer\\Website\\specs\\117-support-center-reference\\browser-checks\\support-actions.cjs:11:26)\n    at async D:\\developer\\Website\\specs\\117-support-center-reference\\browser-checks\\support-actions.cjs:75:5"
+    }
+  ],
+  "failures": [
+    {
+      "name": "search Enter: uppercase Vietnamese D-stroke and accented letters",
+      "passed": false,
+      "message": "Error: Timeout: new URLSearchParams(location.search).get('q')===\"ĐỔI MẪU\" && (new URLSearchParams(location.search).get('topic')||'')===\"\" && document.querySelectorAll('.support-article-card').length===1\n    at Object.until (D:\\developer\\Website\\specs\\114-lovea-editor-v2\\browser-checks\\browser.cjs:36:11)\n    at async results (D:\\developer\\Website\\specs\\117-support-center-reference\\browser-checks\\support-actions.cjs:30:3)\n    at async check (D:\\developer\\Website\\specs\\117-support-center-reference\\browser-checks\\support-actions.cjs:11:26)\n    at async D:\\developer\\Website\\specs\\117-support-center-reference\\browser-checks\\support-actions.cjs:69:5"
+    },
+    {
+      "name": "submit button: accent-insensitive query",
+      "passed": false,
+      "message": "Error: Timeout: new URLSearchParams(location.search).get('q')===\"doi mau\" && (new URLSearchParams(location.search).get('topic')||'')===\"\" && document.querySelectorAll('.support-article-card').length===1\n    at Object.until (D:\\developer\\Website\\specs\\114-lovea-editor-v2\\browser-checks\\browser.cjs:36:11)\n    at async results (D:\\developer\\Website\\specs\\117-support-center-reference\\browser-checks\\support-actions.cjs:30:3)\n    at async check (D:\\developer\\Website\\specs\\117-support-center-reference\\browser-checks\\support-actions.cjs:11:26)\n    at async D:\\developer\\Website\\specs\\117-support-center-reference\\browser-checks\\support-actions.cjs:72:5"
+    },
+    {
+      "name": "topic and query combine, input clear keeps selected topic and returns focus",
+      "passed": false,
+      "message": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n+   'guide-2'\n-   'guide-4'\n  ]\n\n    at results (D:\\developer\\Website\\specs\\117-support-center-reference\\browser-checks\\support-actions.cjs:31:10)\n    at async check (D:\\developer\\Website\\specs\\117-support-center-reference\\browser-checks\\support-actions.cjs:11:26)\n    at async D:\\developer\\Website\\specs\\117-support-center-reference\\browser-checks\\support-actions.cjs:75:5"
+    }
+  ],
+  "metrics": {},
+  "limits": [
+    "Desktop Edge and emulated mobile touch; no physical iOS/Android device or other browser in this harness.",
+    "No API/database writes, no production deployment or performance trace.",
+    "Loading/error network failures are not injected; this run waits for the real article module to load.",
+    "No screenshot goldens while page CSS is still being refined."
+  ]
+}

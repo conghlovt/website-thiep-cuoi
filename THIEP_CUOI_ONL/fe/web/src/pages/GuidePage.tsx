@@ -1,6 +1,5 @@
 import { PublicDocumentHero } from "../features/marketing/pages/PublicPageParts";
-import { useState } from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import { Link, useLocation, useSearchParams } from 'react-router-dom';
 import { BookOpen, CheckCircle2, Clock, Lightbulb, Sparkles } from 'lucide-react';
 import { usePageMetadata } from '../hooks/usePageMetadata';
 import { getGuideArticles } from '../services/catalogService';
@@ -20,32 +19,53 @@ const CATEGORIES = [
 
 export function GuidePage({ onSelectTemplate: _onSelectTemplate }: GuidePageProps) {
   const location = useLocation();
-  usePageMetadata({
-    title: 'Hướng dẫn sử dụng & Cẩm nang chuẩn bị đám cưới',
-    description:
-      'Hướng dẫn chi tiết cách tạo thiệp cưới online, tạo link tên khách mời tự động, gắn bản đồ Google Maps, chốt bàn tiệc qua RSVP và cách viết lời mời cưới.',
-    canonicalPath: '/huong-dan',
-  });
-
+  const [searchParams, setSearchParams] = useSearchParams();
   const articles = getGuideArticles();
-  const [selectedCategory, setSelectedCategory] = useState<string>('Tất cả');
-  const [activeArticleId, setActiveArticleId] = useState<string>(() => {
-    const state = location.state as { articleId?: unknown } | null;
-    return articles.find(article => article.id === state?.articleId)?.id ?? articles[0].id;
-  });
-
+  const state = location.state as { articleId?: unknown } | null;
+  const requestedArticle = articles.find(article => article.id === searchParams.get('article'))
+    ?? articles.find(article => article.id === state?.articleId);
+  const requestedCategory = searchParams.get('category');
+  const selectedCategory = CATEGORIES.find(category => category === requestedCategory
+    && (!requestedArticle || category === 'Tất cả' || category === requestedArticle.category)) ?? 'Tất cả';
   const filteredArticles =
     selectedCategory === 'Tất cả'
       ? articles
       : articles.filter((a) => a.category === selectedCategory);
 
   const currentArticle =
-    filteredArticles.find((a) => a.id === activeArticleId) ?? filteredArticles[0] ?? articles[0];
+    filteredArticles.find(article => article.id === requestedArticle?.id) ?? filteredArticles[0] ?? articles[0];
+
+  usePageMetadata({
+    title: currentArticle.title,
+    description: currentArticle.summary,
+    canonicalPath: `/huong-dan?article=${encodeURIComponent(currentArticle.id)}`,
+  });
+
+  const selectArticle = (articleId: string) => {
+    if (articleId === currentArticle.id && searchParams.get('article') === articleId) return;
+    const next = new URLSearchParams(searchParams);
+    next.set('article', articleId);
+    setSearchParams(next, { state: location.state });
+  };
+  const selectCategory = (category: typeof CATEGORIES[number]) => {
+    const article = category === 'Tất cả' ? currentArticle : articles.find(item => item.category === category);
+    if (!article) return;
+    const next = new URLSearchParams(searchParams);
+    next.set('article', article.id);
+    if (category === 'Tất cả') next.delete('category');
+    else next.set('category', category);
+    setSearchParams(next, { state: location.state });
+  };
 
   return (
     <div className="lovea-public-document lovea-public-document--catalog">
       {/* Header */}
       <PublicDocumentHero>
+        <nav aria-label="Đường dẫn bài viết" className="mb-4 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm">
+          <Link to="/ho-tro" className="underline underline-offset-4">Trung tâm hỗ trợ</Link>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">{currentArticle.title}</span>
+        </nav>
         <span className="inline-flex items-center gap-1.5 rounded-full bg-[#fff8ef] px-3 py-1 text-xs font-semibold text-[#790c24] border border-[#d9baa6]">
           <BookOpen className="h-3.5 w-3.5" />
           Trung tâm Hướng dẫn &amp; Cẩm nang cưới
@@ -63,7 +83,7 @@ export function GuidePage({ onSelectTemplate: _onSelectTemplate }: GuidePageProp
             <button
               key={cat}
               type="button"
-              onClick={() => setSelectedCategory(cat)}
+              onClick={() => selectCategory(cat)}
               aria-pressed={selectedCategory === cat}
               className={`lovea-document-chip min-h-[40px] rounded-xl px-4 py-2 text-xs font-semibold transition ${
                 selectedCategory === cat
@@ -86,7 +106,7 @@ export function GuidePage({ onSelectTemplate: _onSelectTemplate }: GuidePageProp
               <button
                 key={art.id}
                 type="button"
-                onClick={() => setActiveArticleId(art.id)}
+                onClick={() => selectArticle(art.id)}
                 aria-pressed={isSelected}
                 aria-controls="lovea-guide-article"
                 className={`w-full rounded-2xl border p-5 text-left transition ${
@@ -117,7 +137,7 @@ export function GuidePage({ onSelectTemplate: _onSelectTemplate }: GuidePageProp
               {currentArticle.category}
             </span>
             <span className="text-xs text-[#70564b]">
-              Thời gian thực hiện: ~{currentArticle.readTimeMinutes} phút
+              {currentArticle.readTimeMinutes} phút đọc
             </span>
           </div>
 
@@ -157,7 +177,7 @@ export function GuidePage({ onSelectTemplate: _onSelectTemplate }: GuidePageProp
           <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-[#d9baa6] pt-5">
             <span className="inline-flex items-center gap-1.5 text-xs font-medium text-emerald-800">
               <CheckCircle2 className="h-4 w-4" />
-              Áp dụng ngay trên trình tạo thiệp miễn phí
+              Kiểm tra lại thiệp trước khi xuất bản
             </span>
             <Link
               to="/mau-thiep"

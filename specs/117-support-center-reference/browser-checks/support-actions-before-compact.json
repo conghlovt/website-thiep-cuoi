@@ -1,0 +1,298 @@
+{
+  "browser": "Microsoft Edge / CDP 9461",
+  "origin": "http://localhost:5183",
+  "startedAt": "2026-12-06T07:48:13.888Z",
+  "checks": [
+    {
+      "name": "initial five article cards, four filter buttons and real pricing topic link",
+      "passed": true
+    },
+    {
+      "name": "search Enter: uppercase Vietnamese D-stroke and accented letters",
+      "passed": true,
+      "evidence": {
+        "articles": [
+          "guide-1",
+          "guide-2",
+          "guide-5"
+        ],
+        "search": "?q=%C4%90%E1%BB%94I+M%E1%BA%AAU",
+        "focus": "support-articles-title"
+      }
+    },
+    {
+      "name": "submit button: accent-insensitive query",
+      "passed": true,
+      "evidence": {
+        "articles": [
+          "guide-1",
+          "guide-2",
+          "guide-5"
+        ],
+        "search": "?q=doi+mau",
+        "focus": "support-articles-title"
+      }
+    },
+    {
+      "name": "topic and query combine, input clear keeps selected topic and returns focus",
+      "passed": true,
+      "evidence": {
+        "articles": [
+          "guide-4"
+        ],
+        "search": "?topic=edit&q=google+maps",
+        "focus": "support-articles-title"
+      }
+    },
+    {
+      "name": "suggested keyword ban do finds and ranks the actual Maps article first",
+      "passed": true,
+      "evidence": {
+        "matches": [
+          "guide-2",
+          "guide-4"
+        ],
+        "ranked": [
+          "guide-4",
+          "guide-2"
+        ]
+      }
+    },
+    {
+      "name": "topic filter start and toggle off",
+      "passed": true,
+      "evidence": {
+        "articles": [
+          "guide-1",
+          "guide-2",
+          "guide-3",
+          "guide-4",
+          "guide-5"
+        ],
+        "search": "",
+        "focus": "support-articles-title"
+      }
+    },
+    {
+      "name": "topic filter edit and toggle off",
+      "passed": true,
+      "evidence": {
+        "articles": [
+          "guide-1",
+          "guide-2",
+          "guide-3",
+          "guide-4",
+          "guide-5"
+        ],
+        "search": "",
+        "focus": "support-articles-title"
+      }
+    },
+    {
+      "name": "topic filter rsvp and toggle off",
+      "passed": true,
+      "evidence": {
+        "articles": [
+          "guide-1",
+          "guide-2",
+          "guide-3",
+          "guide-4",
+          "guide-5"
+        ],
+        "search": "",
+        "focus": "support-articles-title"
+      }
+    },
+    {
+      "name": "topic filter inspiration and toggle off",
+      "passed": true,
+      "evidence": {
+        "articles": [
+          "guide-1",
+          "guide-2",
+          "guide-3",
+          "guide-4",
+          "guide-5"
+        ],
+        "search": "",
+        "focus": "support-articles-title"
+      }
+    },
+    {
+      "name": "quick search chip RSVP",
+      "passed": true,
+      "evidence": {
+        "query": "RSVP",
+        "matches": [
+          "guide-3"
+        ]
+      }
+    },
+    {
+      "name": "quick search chip ảnh",
+      "passed": true,
+      "evidence": {
+        "query": "ảnh",
+        "matches": [
+          "guide-1",
+          "guide-2",
+          "guide-4",
+          "guide-5"
+        ]
+      }
+    },
+    {
+      "name": "quick search chip khách mời",
+      "passed": true,
+      "evidence": {
+        "query": "khách mời",
+        "matches": [
+          "guide-1",
+          "guide-2",
+          "guide-3",
+          "guide-4",
+          "guide-5"
+        ]
+      }
+    },
+    {
+      "name": "empty results and reset all filters",
+      "passed": true,
+      "evidence": {
+        "articles": [
+          "guide-1",
+          "guide-2",
+          "guide-3",
+          "guide-4",
+          "guide-5"
+        ],
+        "search": "",
+        "focus": "support-articles-title"
+      }
+    },
+    {
+      "name": "URL back and forward restore query, input and results",
+      "passed": true
+    },
+    {
+      "name": "four process panels: click activation, ARIA associations, AX exposure and stable wrapper height",
+      "passed": true,
+      "evidence": {
+        "heights": [
+          273.65625,
+          273.65625,
+          273.65625,
+          273.65625
+        ]
+      }
+    },
+    {
+      "name": "process keyboard ArrowRight/ArrowLeft/Home/End follows focus and selection",
+      "passed": true
+    },
+    {
+      "name": "all five FAQs closed initially; mouse, Enter and Space toggle each answer",
+      "passed": true
+    },
+    {
+      "name": "article link guide-1 opens its actual guide and metadata",
+      "passed": true,
+      "evidence": {
+        "title": "Hướng dẫn tạo thiệp cưới online đầu tiên với 4 bước",
+        "url": "/huong-dan?article=guide-1"
+      }
+    },
+    {
+      "name": "article link guide-2 opens its actual guide and metadata",
+      "passed": true,
+      "evidence": {
+        "title": "Đổi mẫu thiệp và kiểm tra lại thông tin đã nhập",
+        "url": "/huong-dan?article=guide-2"
+      }
+    },
+    {
+      "name": "article link guide-3 opens its actual guide and metadata",
+      "passed": true,
+      "evidence": {
+        "title": "Tạo link riêng cho khách mời và theo dõi RSVP",
+        "url": "/huong-dan?article=guide-3"
+      }
+    },
+    {
+      "name": "article link guide-4 opens its actual guide and metadata",
+      "passed": true,
+      "evidence": {
+        "title": "Gắn Google Maps và thiết lập Hộp mừng cưới QR",
+        "url": "/huong-dan?article=guide-4"
+      }
+    },
+    {
+      "name": "article link guide-5 opens its actual guide and metadata",
+      "passed": true,
+      "evidence": {
+        "title": "Cẩm nang cách viết lời mời cưới ấm áp, trang trọng cho từng nhóm khách mời",
+        "url": "/huong-dan?article=guide-5"
+      }
+    },
+    {
+      "name": "mobile touch topic, search and clear results without horizontal overflow",
+      "passed": true,
+      "evidence": {
+        "articles": [
+          "guide-1",
+          "guide-2",
+          "guide-3",
+          "guide-4",
+          "guide-5"
+        ],
+        "search": "",
+        "focus": "support-articles-title"
+      }
+    },
+    {
+      "name": "mobile four process touch states preserve accessible panel and stable height",
+      "passed": true,
+      "evidence": {
+        "heights": [
+          548.359375,
+          548.359375,
+          548.359375,
+          548.359375
+        ]
+      }
+    },
+    {
+      "name": "mobile FAQ touch toggles and real guide touch navigation",
+      "passed": true
+    },
+    {
+      "name": "no runtime exceptions",
+      "passed": true,
+      "evidence": []
+    }
+  ],
+  "failures": [],
+  "metrics": {
+    "desktopPanelHeights": [
+      273.65625,
+      273.65625,
+      273.65625,
+      273.65625
+    ],
+    "mobilePanelHeights": [
+      548.359375,
+      548.359375,
+      548.359375,
+      548.359375
+    ]
+  },
+  "limits": [
+    "Desktop Edge and emulated mobile touch; no physical iOS/Android device or other browser in this harness.",
+    "No API/database writes, no production deployment or performance trace.",
+    "Loading/error network failures are not injected; this run waits for the real article module to load.",
+    "No screenshot goldens while page CSS is still being refined."
+  ],
+  "runtimeErrors": [],
+  "finishedAt": "2026-12-06T07:48:39.547Z",
+  "passed": true
+}

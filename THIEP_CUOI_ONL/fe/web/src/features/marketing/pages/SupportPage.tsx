@@ -1,232 +1,71 @@
-import { useState } from "react";
-import { Link } from "react-router-dom";
-import {
-  ArrowRight,
-  BookOpen,
-  Pencil,
-  UsersRound,
-  Heart,
-  Search,
-  ShieldCheck,
-  Layers,
-} from "lucide-react";
-import {
-  getFaqItems,
-  getGuideArticles,
-} from "../../../services/catalogService";
-import { LoveaImage } from "../LoveaImage";
-import { LoveaProcess } from "../LoveaProcess";
-import { PublicClosing, PublicFaq, PublicHero } from "./PublicPageParts";
-import { usePublicMetadata } from "../usePublicMetadata";
-import { publicCatalogCopy } from "../publicCatalogCopy";
-
-const topics = [
-  { name: "Bắt đầu nhanh", title: "Bắt đầu sử dụng", icon: BookOpen },
-  {
-    name: "Chỉnh sửa & Đa phương tiện",
-    title: "Chỉnh sửa thiệp",
-    icon: Pencil,
-  },
-  { name: "Quản lý khách & RSVP", title: "Quản lý RSVP", icon: UsersRound },
-  { name: "Cẩm nang cưới", title: "Cảm hứng ngày cưới", icon: Heart },
-];
-const normalize = (text: string) =>
-  text
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .replace(/đ/g, "d")
-    .toLocaleLowerCase("vi");
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
+import { ArrowRight, ShieldCheck } from 'lucide-react';
+import { usePublicMetadata } from '../usePublicMetadata';
+import { SupportHero } from '../support/SupportHero';
+import { SupportTopics } from '../support/SupportTopics';
+import { SupportProcess } from '../support/SupportProcess';
+import { SupportArticles, type SupportArticleLoad } from '../support/SupportArticles';
+import { SupportFaq } from '../support/SupportFaq';
+import { SUPPORT_FAQS } from '../support/supportCopy';
+import { filterSupportArticles, readSupportFilters } from '../support/supportSearch';
+import { useSupportMotion } from '../support/useSupportMotion';
+import '../../../styles/lovea-support-reference.css';
 
 export function SupportPage() {
-  usePublicMetadata(
-    "Trung tâm hỗ trợ Lovea",
-    "/ho-tro",
-    "Tìm hướng dẫn tạo thiệp, chỉnh sửa nội dung và quản lý khách mời trên Lovea.",
-  );
-  const [query, setQuery] = useState("");
-  const [category, setCategory] = useState("");
-  const articles = getGuideArticles().filter(
-    (article) =>
-      (!category || article.category === category) &&
-      normalize(
-        [article.title, article.summary, ...article.steps].join(" "),
-      ).includes(normalize(query.trim())),
-  );
-  const filterTopic = (value: string) => {
-    setCategory(value);
-    document
-      .getElementById("lovea-support-articles")
-      ?.scrollIntoView({ behavior: "instant", block: "start" });
+  const page = useRef<HTMLDivElement>(null);
+  useSupportMotion(page);
+  usePublicMetadata('Trung tâm hỗ trợ', '/ho-tro', 'Tìm hướng dẫn tạo thiệp, chỉnh sửa nội dung, gửi lời mời và quản lý phản hồi RSVP trên Lovea.');
+  const [params, setParams] = useSearchParams();
+  const { query, topic } = readSupportFilters(params);
+  const [draft, setDraft] = useState({ query, value: query });
+  if (draft.query !== query) setDraft({ query, value: query });
+  const input = draft.query === query ? draft.value : query;
+  const setInput = (value: string) => setDraft({ query, value });
+  const [load, setLoad] = useState<SupportArticleLoad>({ status: 'loading' });
+  const [attempt, setAttempt] = useState(0);
+  useEffect(() => {
+    let active = true;
+    import('../support/loadSupportArticles').then(module => {
+      const articles = module.getSupportArticles();
+      if (active) setLoad({ status: 'ready', articles });
+    }).catch(() => { if (active) setLoad({ status: 'error' }); });
+    return () => { active = false; };
+  }, [attempt]);
+  const articles = useMemo(() => filterSupportArticles(load.status === 'ready' ? load.articles : [], query, topic), [load, query, topic]);
+  const commit = (nextQuery: string, nextTopic: string, scroll = true) => {
+    const next = new URLSearchParams(params);
+    const value = nextQuery.trim().slice(0, 120);
+    if (value) next.set('q', value); else next.delete('q');
+    if (nextTopic) next.set('topic', nextTopic); else next.delete('topic');
+    setInput(value);
+    if (next.toString() !== params.toString()) setParams(next, { preventScrollReset: true });
+    if (scroll) requestAnimationFrame(() => {
+      const results = document.getElementById('support-articles-title');
+      results?.focus({ preventScroll: true });
+      results?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' });
+    });
   };
-  return (
-    <div className="lovea-marketing lovea-public-page">
-      <PublicHero
-        title="Trung tâm hỗ trợ Lovea"
-        description="Tìm hướng dẫn và giải đáp để tạo lời mời thật dễ dàng. Từ những bước đầu tiên đến khi tấm thiệp sẵn sàng gửi đi."
-      >
-        <form
-          className="lovea-page-search"
-          role="search"
-          onSubmit={(event) => {
-            event.preventDefault();
-            setQuery(String(new FormData(event.currentTarget).get("q") || ""));
-          }}
-        >
-          <Search size={19} aria-hidden="true" />
-          <label className="lovea-visually-hidden" htmlFor="lovea-help-query">
-            Tìm bài hỗ trợ
-          </label>
-          <input
-            id="lovea-help-query"
-            name="q"
-            maxLength={120}
-            value={query}
-            onChange={event => setQuery(event.target.value)}
-            style={{ fontSize: '1rem' }}
-            placeholder="Chỉnh sửa thiệp, RSVP, bản đồ…"
-          />
-          <button className="lovea-button">Tìm kiếm</button>
-        </form>
-        <div className="lovea-quick-search">
-          <span>Tìm nhanh:</span>
-          {["RSVP", "ảnh", "khách mời"].map((word) => (
-            <button
-              key={word}
-              onClick={() => {
-                setQuery(word);
-                setCategory("");
-              }}
-            >
-              {word}
-            </button>
-          ))}
-        </div>
-      </PublicHero>
-      <section className="lovea-container lovea-page-section">
-        <h2>Khám phá trợ giúp theo chủ đề</h2>
-        <p>Chọn điều bạn đang cần để tìm hướng dẫn phù hợp.</p>
-        <div className="lovea-support-topics">
-          {topics.map(({ name, title, icon: Icon }) => (
-            <button
-              key={name}
-              aria-pressed={category === name}
-              onClick={() => filterTopic(name)}
-            >
-              <Icon size={31} />
-              <strong>{title}</strong>
-              <span>
-                Khám phá hướng dẫn <ArrowRight size={16} />
-              </span>
-            </button>
-          ))}
-          <Link to="/bang-gia">
-            <Layers size={31} />
-            <strong>Gói dịch vụ</strong>
-            <span>
-              Xem giá và tính năng <ArrowRight size={16} />
-            </span>
-          </Link>
-        </div>
-      </section>
-      <div className="lovea-page-soft">
-        <LoveaProcess />
-      </div>
-      <section
-        id="lovea-support-articles"
-        className="lovea-container lovea-page-section"
-      >
-        <div className="lovea-section-heading">
-          <div>
-            <h2>Bài viết hỗ trợ</h2>
-            <p aria-live="polite">
-              {articles.length} hướng dẫn{query && ` cho “${query}”`}
-              {category && ` · ${category}`}
-            </p>
-          </div>
-          {(query || category) && (
-            <button
-              className="lovea-text-link"
-              onClick={() => {
-                setQuery("");
-                setCategory("");
-              }}
-            >
-              Xem tất cả hướng dẫn <ArrowRight size={16} />
-            </button>
-          )}
-        </div>
-        <div className="lovea-support-articles">
-          {articles.map((article, index) => (
-            <Link
-              className="lovea-support-article"
-              to="/huong-dan"
-              state={{ articleId: article.id }}
-              key={article.id}
-            >
-              <LoveaImage
-                src={
-                  index % 2 === 0
-                    ? "/media/lovea/editor-cl122.jpg"
-                    : "/images/covers/v5/CL122/photo.webp"
-                }
-                alt=""
-                width="640"
-                height="400"
-                loading="lazy"
-              />
-              <div>
-                <span>
-                  {article.category} · {article.readTimeMinutes} phút đọc
-                </span>
-                <h3>{publicCatalogCopy(article.title)}</h3>
-                <p>{publicCatalogCopy(article.summary)}</p>
-                <span className="lovea-text-link">
-                  Đọc hướng dẫn <ArrowRight size={16} />
-                </span>
-              </div>
-            </Link>
-          ))}
-        </div>
-        {!articles.length && (
-          <div className="lovea-empty" role="status">
-            <Search size={30} />
-            <h3>Chưa tìm thấy hướng dẫn</h3>
-            <p>Thử từ khóa ngắn hơn hoặc chọn chủ đề khác.</p>
-            <button
-              className="lovea-button"
-              onClick={() => {
-                setQuery("");
-                setCategory("");
-              }}
-            >
-              Xóa bộ lọc
-            </button>
-          </div>
-        )}
-      </section>
-      <section className="lovea-container lovea-page-section lovea-faq-layout">
-        <div>
-          <h2>Câu hỏi thường gặp</h2>
-          <p>Những giải đáp trước khi bắt đầu.</p>
-        </div>
-        <PublicFaq
-          items={getFaqItems().filter((item) => item.category !== "PRICING")}
-        />
-      </section>
-      <section className="lovea-container lovea-page-section lovea-help-more">
-        <ShieldCheck size={32} />
-        <div>
-          <h2>Cần tìm hiểu về tài khoản?</h2>
-          <p>
-            Đọc chính sách trước khi đăng ký, hoặc trở lại cẩm nang để xem hướng
-            dẫn chi tiết.
-          </p>
-        </div>
-        <Link className="lovea-button lovea-button--outline" to="/phap-ly">
-          Điều khoản &amp; bảo mật <ArrowRight size={16} />
-        </Link>
-      </section>
-      <PublicClosing title="Cùng hoàn thiện lời mời của bạn." />
-    </div>
-  );
+  return <div ref={page} className="lovea-marketing lovea-public-page lovea-support-page">
+    <script type="application/ld+json">{JSON.stringify({ '@context': 'https://schema.org', '@graph': [
+      { '@type': 'WebPage', name: 'Trung tâm hỗ trợ Lovea', inLanguage: 'vi', url: new URL('/ho-tro', window.location.origin).href },
+      { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Lovea', item: window.location.origin + '/' }, { '@type': 'ListItem', position: 2, name: 'Trung tâm hỗ trợ', item: new URL('/ho-tro', window.location.origin).href }] },
+      { '@type': 'FAQPage', mainEntity: SUPPORT_FAQS.map(item => ({ '@type': 'Question', name: item.question, acceptedAnswer: { '@type': 'Answer', text: item.answer } })) },
+    ] }).replace(/</g, '\\u003c')}</script>
+    <SupportHero query={input} onQuery={setInput} onSearch={() => commit(input, topic)} onQuick={value => commit(value, topic)} onClear={() => commit('', topic, false)} />
+    <SupportTopics selected={topic} onSelect={value => commit(input, value)} />
+    <div className="support-process-section" data-support-region="process"><div className="support-wrap"><SupportProcess /></div></div>
+    <SupportArticles load={load} articles={articles} query={query} topic={topic} onReset={() => commit('', '')} onRetry={() => { setLoad({ status: 'loading' }); setAttempt(value => value + 1); }} />
+    <section className="support-wrap support-faq-layout" id="support-faq" aria-labelledby="support-faq-title" data-support-region="faq">
+      <div className="support-section-heading" data-support-reveal><h2 id="support-faq-title">Câu hỏi thường gặp</h2><p>Những giải đáp trước khi bắt đầu.</p><img className="support-faq-illustration" src="/media/lovea/ivory-stationery.webp" width="1774" height="887" alt="" loading="lazy" aria-hidden="true" /></div>
+      <SupportFaq items={SUPPORT_FAQS} />
+    </section>
+    <section className="support-wrap support-policy" aria-labelledby="support-policy-title" data-support-region="policy" data-support-reveal>
+      <ShieldCheck size={32} strokeWidth={1.5} aria-hidden="true" /><div><h2 id="support-policy-title">Cần tìm hiểu về tài khoản?</h2><p>Đọc chính sách trước khi đăng ký, hoặc trở lại cẩm nang để xem hướng dẫn chi tiết.</p></div><Link className="support-button support-button-outline" to="/phap-ly">Điều khoản &amp; bảo mật <ArrowRight size={17} aria-hidden="true" /></Link>
+    </section>
+    <section className="support-final" aria-labelledby="support-final-title" data-support-region="cta">
+      <div className="support-final-rose" aria-hidden="true"><img src="/media/lovea/catalog-cinema/stationery-scene-mobile.webp" width="900" height="563" alt="" loading="lazy" /></div>
+      <div className="support-wrap" data-support-reveal><h2 id="support-final-title">Cùng hoàn thiện lời mời của bạn.</h2><p>Một lời mời riêng, dành cho ngày chung đôi.</p><div className="support-final-actions"><Link className="support-button" to="/mau-thiep">Khám phá mẫu thiệp <ArrowRight size={17} aria-hidden="true" /></Link><Link className="support-button support-button-outline" to="/dang-ky">Tạo tài khoản</Link></div></div>
+    </section>
+  </div>;
 }

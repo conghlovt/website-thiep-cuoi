@@ -1,0 +1,7 @@
+process.env.QA_BROWSER = 'chrome'; process.env.QA_ORIGIN = 'http://localhost:5183'; process.env.QA_PHASE = 'before';
+const fs = require('node:fs');const path = require('node:path');const {connect}=require('./browser.cjs');
+(async()=>{const b=await connect();const report=[];try{
+  for(const width of [1024,390]){await b.viewport(width,width===390?844:1000,width===390);await b.navigate('/ho-tro','!!document.querySelector("h1")');await b.wait(500);report.push({route:'/ho-tro',width,shot:await b.shot('support-'+width,true),height:await b.run('document.documentElement.scrollHeight')});}
+  await b.viewport(1440,960);
+  for(const route of ['/','/ve-lovea','/mau-thiep','/bang-gia']){await b.navigate(route,'!!document.querySelector("h1")');await b.wait(250);report.push({route,width:1440,styles:await b.run(`(()=>{const selectors=['.lovea-header-inner','.lovea-brand','h1','.lovea-footer'];return selectors.map(selector=>{const n=document.querySelector(selector);if(!n)return{selector,absent:true};const r=n.getBoundingClientRect(),s=getComputedStyle(n);return{selector,width:r.width,height:r.height,font:s.font,fontSize:s.fontSize,color:s.color,background:s.backgroundColor}})})()`)});}
+}finally{await b.close();fs.writeFileSync(path.join(__dirname,'baseline.json'),JSON.stringify(report,null,2));console.log('Baseline renders captured',report.length);}})().catch(e=>{console.error(e.message);process.exitCode=1});

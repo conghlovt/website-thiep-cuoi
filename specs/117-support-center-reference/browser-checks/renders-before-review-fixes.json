@@ -1,0 +1,316 @@
+[
+  {
+    "width": 1024,
+    "height": 2470,
+    "overflow": -15,
+    "title": "Trung tâm hỗ trợ | Lovea",
+    "h1": 1,
+    "regions": [
+      {
+        "id": "hero",
+        "y": 0,
+        "height": 393.453125
+      },
+      {
+        "id": "topics",
+        "y": 393.453125,
+        "height": 313.234375
+      },
+      {
+        "id": "process",
+        "y": 706.6875,
+        "height": 409.375
+      },
+      {
+        "id": "articles",
+        "y": 1116.0625,
+        "height": 495.265625
+      },
+      {
+        "id": "faq",
+        "y": 1611.328125,
+        "height": 313
+      },
+      {
+        "id": "policy",
+        "y": 1924.328125,
+        "height": 92.078125
+      },
+      {
+        "id": "cta",
+        "y": 2016.40625,
+        "height": 185
+      }
+    ],
+    "broken": [],
+    "fallbacks": 0,
+    "shot": "browser-checks/after/support-1024.png"
+  },
+  {
+    "width": 1440,
+    "height": 2573,
+    "overflow": -15,
+    "title": "Trung tâm hỗ trợ | Lovea",
+    "h1": 1,
+    "regions": [
+      {
+        "id": "hero",
+        "y": 0,
+        "height": 475.1875
+      },
+      {
+        "id": "topics",
+        "y": 475.1875,
+        "height": 331.234375
+      },
+      {
+        "id": "process",
+        "y": 806.421875,
+        "height": 417.84375
+      },
+      {
+        "id": "articles",
+        "y": 1224.265625,
+        "height": 511.4375
+      },
+      {
+        "id": "faq",
+        "y": 1735.703125,
+        "height": 281
+      },
+      {
+        "id": "policy",
+        "y": 2016.703125,
+        "height": 92.078125
+      },
+      {
+        "id": "cta",
+        "y": 2108.78125,
+        "height": 194.953125
+      }
+    ],
+    "broken": [],
+    "fallbacks": 0,
+    "shot": "browser-checks/after/support-1440.png"
+  },
+  {
+    "width": 1920,
+    "height": 2638,
+    "overflow": -15,
+    "title": "Trung tâm hỗ trợ | Lovea",
+    "h1": 1,
+    "regions": [
+      {
+        "id": "hero",
+        "y": 0,
+        "height": 520
+      },
+      {
+        "id": "topics",
+        "y": 520,
+        "height": 331.59375
+      },
+      {
+        "id": "process",
+        "y": 851.59375,
+        "height": 427.28125
+      },
+      {
+        "id": "articles",
+        "y": 1278.875,
+        "height": 521.78125
+      },
+      {
+        "id": "faq",
+        "y": 1800.65625,
+        "height": 281
+      },
+      {
+        "id": "policy",
+        "y": 2081.65625,
+        "height": 92.078125
+      },
+      {
+        "id": "cta",
+        "y": 2173.734375,
+        "height": 194.953125
+      }
+    ],
+    "broken": [],
+    "fallbacks": 0,
+    "shot": "browser-checks/after/support-1920.png"
+  },
+  {
+    "width": 768,
+    "height": 3536,
+    "overflow": -15,
+    "title": "Trung tâm hỗ trợ | Lovea",
+    "h1": 1,
+    "regions": [
+      {
+        "id": "hero",
+        "y": 0,
+        "height": 475
+      },
+      {
+        "id": "topics",
+        "y": 475,
+        "height": 521.4375
+      },
+      {
+        "id": "process",
+        "y": 996.4375,
+        "height": 530.96875
+      },
+      {
+        "id": "articles",
+        "y": 1527.40625,
+        "height": 930.375
+      },
+      {
+        "id": "faq",
+        "y": 2457.78125,
+        "height": 376.46875
+      },
+      {
+        "id": "policy",
+        "y": 2834.25,
+        "height": 115.3125
+      },
+      {
+        "id": "cta",
+        "y": 2949.5625,
+        "height": 185
+      }
+    ],
+    "broken": [],
+    "fallbacks": 0,
+    "shot": "browser-checks/after/support-768.png"
+  },
+  {
+    "width": 390,
+    "height": 6328,
+    "overflow": 0,
+    "title": "Trung tâm hỗ trợ | Lovea",
+    "h1": 1,
+    "regions": [
+      {
+        "id": "hero",
+        "y": 0,
+        "height": 669.375
+      },
+      {
+        "id": "topics",
+        "y": 669.375,
+        "height": 792.109375
+      },
+      {
+        "id": "process",
+        "y": 1461.484375,
+        "height": 966.828125
+      },
+      {
+        "id": "articles",
+        "y": 2428.3125,
+        "height": 2211.703125
+      },
+      {
+        "id": "faq",
+        "y": 4640.015625,
+        "height": 576.71875
+      },
+      {
+        "id": "policy",
+        "y": 5216.734375,
+        "height": 175.3125
+      },
+      {
+        "id": "cta",
+        "y": 5392.046875,
+        "height": 265
+      }
+    ],
+    "broken": [],
+    "fallbacks": 0,
+    "shot": "browser-checks/after/support-390.png"
+  },
+  {
+    "width": 360,
+    "height": 6567,
+    "overflow": 0,
+    "title": "Trung tâm hỗ trợ | Lovea",
+    "h1": 1,
+    "regions": [
+      {
+        "id": "hero",
+        "y": 0,
+        "height": 721.375
+      },
+      {
+        "id": "topics",
+        "y": 721.375,
+        "height": 853.703125
+      },
+      {
+        "id": "process",
+        "y": 1575.078125,
+        "height": 990.34375
+      },
+      {
+        "id": "articles",
+        "y": 2565.421875,
+        "height": 2236.34375
+      },
+      {
+        "id": "faq",
+        "y": 4801.765625,
+        "height": 624.71875
+      },
+      {
+        "id": "policy",
+        "y": 5426.484375,
+        "height": 197
+      },
+      {
+        "id": "cta",
+        "y": 5623.484375,
+        "height": 265
+      }
+    ],
+    "broken": [],
+    "fallbacks": 0,
+    "shot": "browser-checks/after/support-360.png"
+  },
+  {
+    "state": 1,
+    "shot": "browser-checks/after/support-process-1.png",
+    "panel": {
+      "height": 273.65625,
+      "title": "Khám phá bộ sưu tập mẫu thiệp"
+    }
+  },
+  {
+    "state": 2,
+    "shot": "browser-checks/after/support-process-2.png",
+    "panel": {
+      "height": 273.65625,
+      "title": "Biến tấm thiệp thành câu chuyện của bạn"
+    }
+  },
+  {
+    "state": 3,
+    "shot": "browser-checks/after/support-process-3.png",
+    "panel": {
+      "height": 273.65625,
+      "title": "Xem trước từng khoảnh khắc"
+    }
+  },
+  {
+    "state": 4,
+    "shot": "browser-checks/after/support-process-4.png",
+    "panel": {
+      "height": 273.65625,
+      "title": "Gửi lời mời đến những người thương"
+    }
+  }
+]

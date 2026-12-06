@@ -1,0 +1,393 @@
+/* Support reference117. Every rule is local to this page, including shared shell refinements. */
+.lovea-public-shell .lovea-support-page {
+  --support-dark: #2f060b; --support-wine: #80051f; --support-accent: #980c2b;
+  --support-heading: #790b22; --support-gold: #c6a06a; --support-champagne: #f3d8ad;
+  --support-ivory: #fdf6ed; --support-card: #fef6f0; --support-blush: #fdf0e9;
+  --support-border: #ddc8b9; --support-ink: #382923; --support-muted: #75645d;
+  margin: 0; padding: 0; overflow: clip; color: var(--support-ink); background: var(--support-ivory);
+  font: 400 16px/1.55 Inter, sans-serif;
+}
+.lovea-support-page .support-wrap { width: 86%; max-width: 1280px; margin-inline: auto; }
+.lovea-public-shell .lovea-support-page :is(figure,p,h1,h2,h3) { margin: 0; }
+.lovea-public-shell .lovea-support-page :is(h1,h2) { font-family: 'Lovea Display', Georgia, serif; font-weight: 400; font-style: italic; letter-spacing: -.025em; color: var(--support-heading); }
+.lovea-public-shell .lovea-support-page h2 { font-size: clamp(29px,2.7vw,39px); line-height: 1.12; text-wrap: balance; }
+.lovea-public-shell .lovea-support-page h3 { font: 650 16px/1.4 Inter, sans-serif; letter-spacing: -.015em; color: var(--support-heading); }
+.lovea-support-page p { color: var(--support-muted); }
+.lovea-support-page img { display: block; max-width: 100%; }
+.lovea-support-page button { font-family: inherit; cursor: pointer; }
+.lovea-support-page a { text-decoration: none; }
+.lovea-support-page ::selection { color: var(--support-ivory); background: var(--support-wine); }
+.lovea-support-page :is(input,button,a) { -webkit-tap-highlight-color: transparent; }
+.lovea-support-page :is(a,button,input,[tabindex]):focus-visible { outline: 2px solid var(--support-wine); outline-offset: 4px; }
+.lovea-support-page .support-hero :is(a,button,input):focus-visible { outline-color: var(--support-champagne); }
+.lovea-support-page .support-search :is(input,button):focus-visible { outline-color: var(--support-wine); outline-offset: 2px; }
+.lovea-support-page .support-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; border: 0; clip-path: inset(50%); white-space: nowrap; overflow: hidden; }
+.lovea-support-page .support-button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 44px; padding: 11px 25px; border: 1px solid var(--support-wine); border-radius: 10px; background: var(--support-wine); color: var(--support-ivory); font: 600 14px/1.4 Inter,sans-serif; transition: background-color 180ms, color 180ms, transform 180ms; }
+.lovea-support-page .support-button:hover { background: var(--support-accent); }
+.lovea-support-page .support-button:active { transform: translateY(1px); }
+.lovea-support-page .support-button-outline { background: transparent; color: var(--support-wine); }
+.lovea-support-page .support-button-outline:hover { background: var(--support-blush); }
+.lovea-support-page .support-text-link { display: inline-flex; align-items: center; gap: 9px; color: var(--support-wine); font: 650 14px/1.4 Inter,sans-serif; text-underline-offset: 4px; }
+.lovea-support-page .support-text-link svg { flex: 0 0 auto; transition: transform 180ms ease; }
+.lovea-support-page .support-text-link:hover { text-decoration: underline; }
+.lovea-support-page .support-text-link:hover svg { transform: translateX(3px); }
+.lovea-support-page .support-section-heading > p { margin-top: 8px; font-size: 14px; line-height: 1.5; }
+
+/* Layered velvet + real stationery art. Inputs never share a moving layer. */
+.lovea-support-page .support-hero { position: relative; isolation: isolate; overflow: clip; background: var(--support-dark); }
+.lovea-support-page .support-hero-backdrop { position: absolute; inset: -10px; z-index: -1; background: url('/media/lovea/catalog-cinema/velvet-backdrop.webp') center 44%/cover no-repeat; transform: translate3d(calc(var(--support-x,0px) * -.25),calc(var(--support-y,0px) * -.25),0); }
+.lovea-support-page .support-hero-inner { position: relative; min-height: clamp(365px,33vw,480px); padding-block: clamp(91px,7.9vw,114px) 57px; }
+.lovea-support-page .support-hero-copy { width: 45%; position: relative; z-index: 3; }
+.lovea-public-shell .lovea-support-page .support-hero h1 { font-size: clamp(44px,4.5vw,65px); color: var(--support-champagne); line-height: .98; letter-spacing: -.025em; }
+.lovea-support-page .support-hero-copy > p { max-width: 51ch; color: #fff7ee; margin-top: 14px; font-size: clamp(13px,1.08vw,16px); line-height: 1.5; }
+.lovea-support-page .support-search { display: flex; align-items: center; gap: 10px; width: 100%; margin-top: 16px; min-height: 47px; padding: 4px 5px 4px 14px; border: 1px solid #fff9f2; border-radius: 16px; background: #fffaf3; color: var(--support-wine); }
+.lovea-support-page .support-search > svg { flex-shrink: 0; }
+.lovea-support-page .support-search input { width: 0; min-width: 0; flex: 1; padding: 4px 0; background: transparent; border: 0; color: var(--support-ink); font: 400 16px/1.4 Inter,sans-serif; outline-offset: 2px; }
+.lovea-support-page .support-search input::placeholder { color: #76665f; font-size: 14px; }
+.lovea-support-page .support-search-submit { flex: 0 0 auto; min-height: 38px; padding: 7px 21px; border: 0; border-radius: 12px; color: var(--support-ivory); background: var(--support-wine); font-weight: 650; font-size: 14px; transition: background-color 160ms; }
+.lovea-support-page .support-search-submit:hover { background: var(--support-accent); }
+.lovea-support-page .support-search-clear { display: grid; place-items: center; min-width: 28px; height: 32px; border: 0; padding: 0; color: var(--support-wine); background: transparent; border-radius: 5px; }
+.lovea-support-page .support-quick-search { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 14px; color: #fff4e8; font-size: 14px; }
+.lovea-support-page .support-quick-search button { min-height: 32px; padding: 5px 16px; border: 1px solid #f5decf; border-radius: 999px; background: #fff7ef; color: var(--support-wine); font-size: 13px; transition: background-color 180ms, transform 180ms; }
+.lovea-support-page .support-quick-search button:hover { background: var(--support-champagne); transform: translateY(-1px); }
+.lovea-support-page .support-hero-scene { position: absolute; z-index: 1; right: -8%; bottom: -24px; width: 68%; pointer-events: none; transform: translate3d(var(--support-x,0px),var(--support-y,0px),0); }
+.lovea-support-page .support-hero-scene img { width: 100%; height: auto; }
+.lovea-support-page .support-wedding-script { position: absolute; top: 21%; right: 16%; transform: rotate(13deg); color: #ae7951; font: 400 clamp(20px,2.5vw,34px)/.9 'Lovea Catalog Script',cursive; text-align: center; }
+.lovea-support-page .support-hero-silk { position: absolute; width: 110%; max-width: none; height: 82px; left: -5%; bottom: -23px; z-index: 2; pointer-events: none; object-fit: fill; }
+.lovea-support-page .support-hero::after { content: ''; position: absolute; inset: auto 0 0; height: 30px; z-index: 2; background: linear-gradient(transparent,var(--support-ivory)); pointer-events: none; }
+
+/* Five equal editorial topic cards, as supplied. */
+.lovea-support-page .support-topics { padding-block: 27px 29px; }
+.lovea-support-page .support-topic-grid { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 12px; margin-top: 18px; }
+.lovea-support-page .support-topic-card { display: flex; align-items: center; flex-direction: column; gap: 8px; min-width: 0; min-height: 160px; padding: 17px 14px 12px; border: 1px solid var(--support-border); border-radius: 13px; color: var(--support-wine); background: var(--support-card); text-align: center; transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease, background-color 220ms ease; }
+.lovea-support-page .support-topic-card h3 { font-size: clamp(14px,1.1vw,16px); }
+.lovea-support-page .support-topic-card p { max-width: 26ch; margin: 0; color: #65544c; font-size: 13px; line-height: 1.45; }
+.lovea-support-page .support-card-arrow { margin-top: auto; transition: transform 200ms ease; }
+.lovea-support-page .support-topic-card:hover { transform: translateY(-3px); border-color: var(--support-wine); box-shadow: 0 7px 15px #5d25100c; }
+.lovea-support-page .support-topic-card:hover .support-card-arrow { transform: translateX(3px); }
+.lovea-support-page .support-topic-card[aria-pressed='true'] { border-color: var(--support-wine); background: #f6e5db; }
+
+/* Manual four-step story; genuine screenshots inside simple device frames. */
+.lovea-support-page .support-process-section { padding-block: 24px 30px; background: #fbefe5 url('/media/lovea/about-reference/editor-decor.webp') center bottom/cover no-repeat; }
+.lovea-support-page .support-process { display: grid; grid-template-columns: 23% minmax(0,1fr); grid-template-areas: 'intro tabs' 'intro panels'; column-gap: 4%; row-gap: 20px; }
+.lovea-support-page .support-process-intro { grid-area: intro; padding-top: 7px; }
+.lovea-support-page .support-process-intro h2 { font-size: clamp(28px,2.75vw,39px); line-height: 1.08; text-wrap: pretty; }
+.lovea-support-page .support-process-intro p { max-width: 27ch; margin-top: 19px; font-size: 14px; color: var(--support-ink); }
+.lovea-support-page .support-process-flourish { display: block; color: var(--support-wine); margin: 7px 0 -7px 42px; }
+.lovea-support-page .support-process-tabs { grid-area: tabs; display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 12px; }
+.lovea-support-page .support-process-tab { position: relative; display: flex; flex-direction: column; align-items: center; gap: 7px; padding: 0 3px 12px; border: 0; border-bottom: 2px solid transparent; background: transparent; color: var(--support-ink); font-size: 13px; line-height: 1.4; text-align: center; }
+.lovea-support-page .support-process-tab::before { content: ''; position: absolute; left: calc(50% + 23px); right: calc(-50% + 11px); top: 15px; height: 1px; background: var(--support-border); }
+.lovea-support-page .support-process-tab:last-child::before { display: none; }
+.lovea-support-page .support-process-tab-number { display: grid; place-items: center; width: 31px; height: 31px; flex: 0 0 auto; border-radius: 50%; background: #f2dfd2; color: var(--support-wine); font-weight: 650; }
+.lovea-support-page .support-process-tab[aria-selected='true'] { border-color: var(--support-wine); color: var(--support-wine); font-weight: 650; }
+.lovea-support-page .support-process-tab[aria-selected='true'] .support-process-tab-number { background: var(--support-wine); color: var(--support-ivory); }
+.lovea-support-page .support-process-panels { grid-area: panels; display: grid; min-width: 0; min-height: 235px; border: 1px solid #e6d1bf; border-radius: 16px; background: #fff8efbf; overflow: hidden; }
+.lovea-support-page .support-process-panel { grid-area: 1/1; display: grid; grid-template-columns: 65px minmax(0,1fr) 37%; align-items: center; gap: 20px; min-height: 235px; padding: 18px 16px 18px 19px; }
+/* Hidden panels reserve only layout: inert/aria-hidden remove interaction; images mount only on the active panel. */
+.lovea-support-page .support-process-panel[aria-hidden='true'] { visibility: hidden; pointer-events: none; }
+.lovea-support-page .support-process-number { align-self: start; color: #bb8c51; font: 400 clamp(48px,4.6vw,66px)/1 'Lovea Display',Georgia,serif; font-variant-numeric: lining-nums tabular-nums; border-right: 1px solid var(--support-border); }
+.lovea-public-shell .lovea-support-page .support-process-copy h3 { font: 650 clamp(18px,1.6vw,23px)/1.25 'Lovea Display',Georgia,serif; color: var(--support-heading); letter-spacing: -.015em; }
+.lovea-support-page .support-process-copy p { margin-block: 10px 13px; font-size: 14px; color: var(--support-ink); line-height: 1.5; }
+.lovea-support-page .support-process-copy a { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 0; border: 0; border-radius: 0; background: transparent; color: var(--support-wine); font: 650 14px/1.4 Inter,sans-serif; }
+.lovea-support-page .support-process-copy a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.lovea-support-page .support-process-art { position: relative; min-width: 0; margin: 0; padding-right: 8px; }
+.lovea-support-page .support-process-devices { position: relative; }
+.lovea-support-page .support-laptop { position: relative; width: 100%; transform: perspective(900px) rotateY(-9deg) rotateX(3deg); }
+.lovea-support-page .support-laptop-screen { overflow: hidden; border: 7px solid #302c2a; border-bottom-width: 10px; border-radius: 10px 10px 5px 5px; background: #fdf6ed; aspect-ratio: 1.56; }
+.lovea-support-page .support-laptop-screen img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.lovea-support-page .support-laptop-base { display: block; position: relative; width: 112%; height: 9px; margin-left: -6%; border-radius: 1px 1px 48% 48%; background: linear-gradient(#d5cbc2,#8e8175); box-shadow: 0 11px 14px #53331f25; }
+.lovea-support-page .support-phone { position: absolute; width: 25%; right: -2px; bottom: -3px; overflow: hidden; border: 4px solid #312a27; border-radius: 13px; background: var(--support-ivory); transform: rotate(4deg); }
+.lovea-support-page .support-phone-screen { aspect-ratio: 390/844; overflow: hidden; }
+.lovea-support-page .support-phone-screen img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.lovea-support-page .support-process-caption { margin-top: 13px; font-size: 11px; line-height: 1.4; text-align: center; color: var(--support-muted); }
+
+/* Five article cards with stable image areas and foot-aligned links. */
+.lovea-support-page .support-articles { padding-block: 26px 29px; scroll-margin-top: 95px; }
+.lovea-support-page .support-articles-heading { display: flex; align-items: end; justify-content: space-between; gap: 20px; }
+.lovea-support-page #support-articles-title { scroll-margin-top: 95px; outline-offset: 7px; }
+.lovea-support-page .support-articles-heading > .support-text-link { margin-bottom: 3px; white-space: nowrap; font-size: 13px; }
+.lovea-support-page .support-article-grid { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 12px; margin-top: 20px; }
+.lovea-support-page .support-article-card { display: flex; min-width: 0; flex-direction: column; overflow: hidden; border: 1px solid var(--support-border); border-radius: 13px; background: var(--support-card); color: var(--support-ink); transition: transform 220ms, border-color 220ms, box-shadow 220ms; }
+.lovea-support-page .support-article-card:hover { transform: translateY(-3px); border-color: #ad7e6f; box-shadow: 0 7px 15px #5d25100d; }
+.lovea-support-page .support-article-image { overflow: hidden; aspect-ratio: 1.7; background: #ebdbce; }
+.lovea-support-page .support-article-image img { width: 100%; height: 100%; object-fit: cover; transition: transform 350ms ease; }
+.lovea-support-page .support-article-card:nth-child(2) img { object-position: center 39%; }
+.lovea-support-page .support-article-card:hover img { transform: scale(1.03); }
+.lovea-support-page .support-article-copy { display: flex; align-items: start; flex-direction: column; flex: 1; gap: 11px; padding: 14px 13px 15px; }
+.lovea-support-page .support-article-meta { display: flex; align-items: start; flex-wrap: wrap; column-gap: 5px; row-gap: 3px; color: var(--support-heading); font-size: 11px; line-height: 1.4; }
+.lovea-support-page .support-article-meta > span:first-of-type { flex: 1; }
+.lovea-support-page .support-article-meta > span:last-child { color: var(--support-muted); white-space: nowrap; }
+.lovea-public-shell .lovea-support-page .support-article-copy h3 { font-size: clamp(14px,1.05vw,16px); line-height: 1.45; }
+.lovea-support-page .support-article-copy > p:not(.support-article-meta) { color: #67584f; font-size: 13px; line-height: 1.55; }
+.lovea-support-page .support-article-copy > .support-text-link { margin-top: auto; padding-top: 7px; font-size: 13px; }
+.lovea-support-page .support-active-filters { display: flex; justify-content: space-between; align-items: center; gap: 15px; margin-top: 17px; padding: 10px 14px; border-radius: 8px; background: #f3e3d7; color: var(--support-wine); font-size: 14px; }
+.lovea-support-page .support-active-filters button { display: inline-flex; align-items: center; justify-content: center; min-height: 32px; gap: 7px; border: 0; background: transparent; color: var(--support-wine); font-weight: 600; }
+.lovea-support-page .support-result-state { padding: 35px 20px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; border: 1px solid var(--support-border); border-radius: 14px; color: var(--support-wine); }
+.lovea-support-page .support-article-skeleton { min-height: 310px; border: 1px solid var(--support-border); border-radius: 13px; overflow: hidden; padding-bottom: 20px; background: var(--support-card); }
+.lovea-support-page .support-article-skeleton span { display: block; aspect-ratio: 1.7; background: #f0e1d5; }
+.lovea-support-page .support-article-skeleton i { display: block; width: 80%; height: 18px; margin: 17px 14px 0; background: #ead9ce; border-radius: 4px; }
+.lovea-support-page .support-article-skeleton i:last-child { width: 60%; }
+
+/* FAQ rows, policy and the reference's light final floral scene. */
+.lovea-support-page .support-faq-layout { display: grid; grid-template-columns: 29% minmax(0,1fr); gap: 4%; align-items: start; padding-block: 12px 17px; }
+.lovea-support-page .support-faq-illustration { width: 100%; margin-top: 8px; height: 140px; object-fit: cover; object-position: right center; border-radius: 8px; }
+.lovea-support-page .support-faq { min-width: 0; padding: 8px 17px; border: 1px solid #ead7c9; border-radius: 13px; background: #fff9f180; }
+.lovea-support-page .support-faq-item + .support-faq-item { border-top: 1px solid var(--support-border); }
+.lovea-public-shell .lovea-support-page .support-faq-heading { margin: 0; font-family: Inter,sans-serif; }
+.lovea-support-page .support-faq-question { display: flex; align-items: center; justify-content: space-between; gap: 20px; width: 100%; min-height: 46px; padding: 10px 0; text-align: left; color: var(--support-ink); border: 0; background: transparent; font-size: 14px; font-weight: 450; line-height: 1.5; }
+.lovea-support-page .support-faq-icon { display: inline-flex; flex: 0 0 auto; color: var(--support-wine); }
+.lovea-support-page .support-faq-answer { padding: 0 24px 14px 0; color: #65544d; font-size: 14px; line-height: 1.65; }
+.lovea-support-page .support-faq-answer[hidden] { display: none; }
+.lovea-support-page .support-faq-item.is-open .support-faq-answer { animation: support-answer-in 240ms ease-out; }
+.lovea-support-page .support-policy { display: flex; align-items: center; gap: 24px; padding-block: 22px; border-top: 1px solid var(--support-border); }
+.lovea-support-page .support-policy > svg { color: var(--support-wine); flex-shrink: 0; }
+.lovea-public-shell .lovea-support-page .support-policy h2 { font: 650 17px/1.35 Inter,sans-serif; letter-spacing: -.015em; }
+.lovea-support-page .support-policy p { margin-top: 4px; font-size: 13px; color: var(--support-ink); }
+.lovea-support-page .support-policy .support-button { margin-left: auto; flex: 0 0 auto; }
+.lovea-support-page .support-final { position: relative; isolation: isolate; overflow: clip; min-height: 185px; display: grid; align-items: center; padding-block: 24px 28px; background: #f8e9dc url('/media/lovea/about-reference/editor-decor.webp') center 65%/cover no-repeat; text-align: center; }
+.lovea-support-page .support-final > .support-wrap { position: relative; z-index: 2; }
+.lovea-public-shell .lovea-support-page .support-final h2 { font-size: clamp(31px,3vw,43px); line-height: 1.12; }
+.lovea-support-page .support-final p { margin-top: 8px; font-size: 16px; color: var(--support-ink); }
+.lovea-support-page .support-final-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+.lovea-support-page .support-final-actions .support-button { min-width: 170px; }
+.lovea-support-page .support-final-rose { position: absolute; left: 0; bottom: -6px; width: 18%; height: 125%; overflow: hidden; pointer-events: none; z-index: 1; }
+.lovea-support-page .support-final-rose img { position: absolute; max-width: none; width: 440%; right: -3%; bottom: -13%; }
+
+/* Shared shell only changes while the support page is mounted. */
+.lovea-public-shell:has(.lovea-support-page) .lovea-header.lovea-reference-header .lovea-header-inner { width: 86%; }
+.lovea-public-shell:has(.lovea-support-page) .lovea-footer { background: #4d0914; padding: 31px 0 18px; }
+.lovea-public-shell:has(.lovea-support-page) .lovea-footer .lovea-container { width: 86%; max-width: 1280px; }
+.lovea-public-shell:has(.lovea-support-page) .lovea-footer-grid { grid-template-columns: 1.35fr .9fr .95fr 1.1fr 1.2fr; gap: 30px; }
+.lovea-public-shell:has(.lovea-support-page) .lovea-footer-start { display: block; }
+.lovea-public-shell:has(.lovea-support-page) .lovea-footer .lovea-brand { font-size: 31px; }
+.lovea-public-shell:has(.lovea-support-page) .lovea-footer h2 { font: 650 14px/1.4 Inter,sans-serif; margin-bottom: 12px; }
+.lovea-public-shell:has(.lovea-support-page) .lovea-footer p,
+.lovea-public-shell:has(.lovea-support-page) .lovea-footer-grid a { font-size: 12px; line-height: 1.65; }
+.lovea-public-shell:has(.lovea-support-page) .lovea-footer-grid a { margin-bottom: 7px; }
+.lovea-public-shell:has(.lovea-support-page) .lovea-footer-grid > div > a:not(:has(.lovea-brand)) { display: block; min-height: 0; padding-block: 0; margin-block: 0 7px; line-height: 1.55; }
+.lovea-public-shell:has(.lovea-support-page) .lovea-footer-bottom { margin-top: 25px; padding-top: 16px; font-size: 12px; }
+
+@keyframes support-reveal-in { from { opacity: .6; transform: translate3d(0,10px,0); } to { opacity: 1; transform: translate3d(0,0,0); } }
+@keyframes support-answer-in { from { opacity: .5; transform: translateY(-3px); } to { opacity: 1; transform: translateY(0); } }
+.lovea-support-page.support-motion .support-reveal-in { animation: support-reveal-in 650ms cubic-bezier(.16,1,.3,1) both; }
+.lovea-support-page.support-motion .support-topic-card.support-reveal-in:nth-child(2) { animation-delay: 45ms; }
+.lovea-support-page.support-motion .support-topic-card.support-reveal-in:nth-child(3) { animation-delay: 90ms; }
+.lovea-support-page.support-motion .support-topic-card.support-reveal-in:nth-child(4) { animation-delay: 135ms; }
+.lovea-support-page.support-motion .support-topic-card.support-reveal-in:nth-child(5) { animation-delay: 180ms; }
+.lovea-support-page.support-motion .support-process-panel.is-active { animation: support-reveal-in 350ms ease-out; }
+
+@media (min-width: 1700px) { .lovea-support-page .support-hero-inner { min-height: 520px; } }
+@media (max-width: 1100px) and (min-width: 901px) {
+  .lovea-support-page .support-wrap { width: 86%; }
+  .lovea-support-page .support-hero-inner { padding-bottom: 49px; }
+  .lovea-support-page .support-topic-card { padding-inline: 9px; }
+  .lovea-support-page .support-topic-card p { font-size: 12px; }
+  .lovea-support-page .support-process { column-gap: 3%; grid-template-columns: 24% minmax(0,1fr); }
+  .lovea-support-page .support-process-panel { grid-template-columns: 47px minmax(0,1fr) 40%; gap: 14px; padding-inline: 15px; }
+  .lovea-support-page .support-article-copy { padding: 11px 10px 13px; }
+  .lovea-support-page .support-article-copy > p:not(.support-article-meta) { font-size: 12px; }
+  .lovea-support-page .support-article-meta { font-size: 10px; }
+}
+/* Compact desktop rhythm; keep touch sizes and reflow independent on smaller screens. */
+@media (min-width: 901px) {
+  .lovea-support-page .support-hero-inner { min-height: 320px; padding-block: clamp(72px,6.7vw,96px) 22px; }
+  .lovea-support-page .support-hero-copy > p { margin-top: 10px; }
+  .lovea-support-page .support-search { margin-top: 12px; }
+  .lovea-support-page .support-quick-search { margin-top: 10px; }
+  .lovea-support-page .support-hero-scene { width: clamp(490px,49vw,700px); right: -5%; bottom: -21px; }
+  .lovea-support-page .support-topics { padding-block: 20px; }
+  .lovea-support-page .support-topic-grid { margin-top: 13px; }
+  .lovea-support-page .support-topic-card { gap: 5px; min-height: 140px; padding: 12px 10px 10px; }
+  .lovea-support-page .support-topic-card > svg:first-child { width: 26px; height: 26px; }
+  .lovea-public-shell .lovea-support-page .support-topic-card h3 { font-size: 14px; line-height: 1.35; }
+  .lovea-support-page .support-topic-card p { font-size: 12px; line-height: 1.4; }
+  .lovea-support-page .support-process-section { padding-block: 19px 22px; }
+  .lovea-support-page .support-process { column-gap: 3%; row-gap: 14px; }
+  .lovea-support-page .support-process-intro h2 { font-size: clamp(25px,2.4vw,34px); }
+  .lovea-support-page .support-process-intro p { margin-top: 15px; font-size: 13px; }
+  .lovea-support-page .support-process-tab { gap: 6px; padding-bottom: 8px; font-size: 12px; }
+  .lovea-support-page .support-process-panel { grid-template-columns: 44px minmax(0,1fr) 35%; min-height: 210px; gap: 13px; padding: 14px 13px; }
+  .lovea-support-page .support-process-panels { min-height: 210px; }
+  .lovea-public-shell .lovea-support-page .support-process-copy h3 { font-size: clamp(18px,1.5vw,21px); }
+  .lovea-support-page .support-process-copy p { margin-block: 8px 10px; font-size: 13px; }
+  .lovea-support-page .support-process-caption { margin-top: 15px; }
+  .lovea-support-page .support-articles { padding-block: 20px 23px; }
+  .lovea-support-page .support-article-grid { margin-top: 15px; }
+  .lovea-support-page .support-article-copy { gap: 9px; padding: 12px 11px; }
+  .lovea-support-page .support-article-copy > p:not(.support-article-meta) { font-size: 12px; }
+  .lovea-support-page .support-faq-layout { padding-block: 10px 15px; }
+  .lovea-support-page .support-faq { padding: 5px 14px; }
+  .lovea-support-page .support-faq-question { min-height: 39px; padding-block: 7px; font-size: 13px; }
+  .lovea-support-page .support-faq-illustration { height: 110px; }
+  .lovea-support-page .support-policy { padding-block: 17px; }
+  .lovea-support-page .support-final { min-height: 170px; padding-block: 19px 22px; }
+  .lovea-support-page .support-final-actions { margin-top: 14px; }
+  .lovea-public-shell:has(.lovea-support-page) .lovea-footer { padding-block: 23px 16px; }
+  .lovea-public-shell:has(.lovea-support-page) .lovea-footer-grid > div > a:not(:has(.lovea-brand)) { margin-bottom: 5px; }
+  .lovea-public-shell:has(.lovea-support-page) .lovea-footer h2 { margin-bottom: 10px; }
+  .lovea-public-shell:has(.lovea-support-page) .lovea-footer-bottom { margin-top: 18px; padding-top: 12px; }
+}
+/* Laptop reference density: reflow spacing and summaries, never scale the page. */
+@media (min-width: 901px) and (max-width: 1100px) {
+  .lovea-public-shell:has(.lovea-support-page) .lovea-header.lovea-reference-header .lovea-header-inner { height: 48px; }
+  .lovea-public-shell:has(.lovea-support-page) .lovea-header.lovea-reference-header .lovea-brand { font-size: 29px; line-height: 1; }
+  .lovea-public-shell:has(.lovea-support-page) .lovea-header.lovea-reference-header .lovea-brand svg { width: 25px; height: 25px; }
+  .lovea-support-page .support-hero-inner { padding-block: 64px 14px; min-height: 285px; }
+  .lovea-public-shell .lovea-support-page .support-hero h1 { font-size: 42px; }
+  .lovea-support-page .support-hero-copy > p { margin-top: 8px; line-height: 1.45; }
+  .lovea-support-page .support-search { min-height: 44px; margin-top: 8px; padding-block: 3px; }
+  .lovea-support-page .support-search-submit { min-height: 36px; }
+  .lovea-support-page .support-quick-search { margin-top: 8px; }
+  .lovea-public-shell .lovea-support-page h2 { font-size: 26px; }
+  .lovea-support-page .support-section-heading > p { margin-top: 6px; font-size: 13px; line-height: 1.4; }
+  .lovea-support-page .support-topics { padding-block: 12px; }
+  .lovea-support-page .support-topic-grid { margin-top: 10px; }
+  .lovea-support-page .support-topic-card { padding: 9px 10px; min-height: 125px; gap: 3px; }
+  .lovea-support-page .support-topic-card > svg:first-child { width: 23px; height: 23px; }
+  .lovea-public-shell .lovea-support-page .support-topic-card h3 { font-size: 13px; line-height: 1.3; }
+  .lovea-support-page .support-topic-card p { font-size: 12px; line-height: 1.3; }
+  .lovea-support-page .support-card-arrow { width: 16px; height: 16px; }
+  .lovea-support-page .support-process-section { padding-block: 13px; }
+  .lovea-support-page .support-process { row-gap: 10px; }
+  .lovea-support-page .support-process-intro h2 { font-size: 25px; }
+  .lovea-support-page .support-process-intro p { font-size: 12px; line-height: 1.45; margin-top: 12px; }
+  .lovea-support-page .support-process-tab { gap: 5px; font-size: 11.5px; padding-bottom: 7px; }
+  .lovea-support-page .support-process-tab-number { width: 26px; height: 26px; }
+  .lovea-support-page .support-process-tab::before { top: 13px; }
+  .lovea-support-page .support-process-panel { grid-template-columns: 36px minmax(0,1fr) 27%; min-height: 172px; gap: 10px; padding: 9px 12px; }
+  .lovea-support-page .support-process-panels { min-height: 172px; }
+  .lovea-support-page .support-process-number { font-size: 43px; }
+  .lovea-public-shell .lovea-support-page .support-process-copy h3 { font-size: 17px; line-height: 1.2; }
+  .lovea-support-page .support-process-copy p { font-size: 12px; line-height: 1.45; margin-block: 6px; }
+  .lovea-support-page .support-process-copy a { font-size: 12px; min-height: 30px; }
+  .lovea-support-page .support-process-caption { font-size: 10px; line-height: 1.3; margin-top: 10px; }
+  .lovea-support-page .support-articles { padding-block: 15px 18px; }
+  .lovea-support-page .support-article-grid { margin-top: 12px; }
+  .lovea-support-page .support-article-image { aspect-ratio: 2; }
+  .lovea-support-page .support-article-copy { padding: 10px; gap: 7px; }
+  .lovea-public-shell .lovea-support-page .support-article-copy h3 { font-size: 13px; line-height: 1.35; }
+  .lovea-support-page .support-article-copy > p:not(.support-article-meta) { line-height: 1.4; }
+  .lovea-support-page .support-article-copy > .support-text-link { padding-top: 3px; font-size: 12px; }
+  .lovea-support-page .support-faq-layout { padding-block: 8px 12px; }
+  .lovea-support-page .support-faq { padding: 4px 12px; }
+  .lovea-support-page .support-faq-question { font-size: 12px; line-height: 1.35; min-height: 28px; padding-block: 3px; gap: 12px; }
+  .lovea-support-page .support-faq-illustration { height: 90px; }
+  .lovea-support-page .support-policy { padding-block: 12px; gap: 18px; }
+  .lovea-public-shell .lovea-support-page .support-policy h2 { font-size: 15px; }
+  .lovea-support-page .support-policy p { font-size: 12px; }
+  .lovea-support-page .support-policy .support-button { min-height: 38px; padding: 8px 17px; font-size: 12px; }
+  .lovea-support-page .support-final { min-height: 145px; padding-block: 14px; }
+  .lovea-public-shell .lovea-support-page .support-final h2 { font-size: 31px; }
+  .lovea-support-page .support-final p { font-size: 14px; margin-top: 5px; }
+  .lovea-support-page .support-final-actions { margin-top: 11px; }
+  .lovea-support-page .support-final-actions .support-button { min-height: 38px; padding-block: 8px; font-size: 12px; }
+  .lovea-public-shell:has(.lovea-support-page) .lovea-footer { padding-block: 14px 11px; }
+  .lovea-public-shell:has(.lovea-support-page) .lovea-footer-grid { gap: 25px; }
+  .lovea-public-shell:has(.lovea-support-page) .lovea-footer .lovea-brand { font-size: 27px; }
+  .lovea-public-shell:has(.lovea-support-page) .lovea-footer h2 { font-size: 12px; margin-bottom: 6px; }
+  .lovea-public-shell:has(.lovea-support-page) .lovea-footer p { font-size: 11.5px; line-height: 1.4; margin-top: 8px; }
+  .lovea-public-shell:has(.lovea-support-page) .lovea-footer-grid > div > a:not(:has(.lovea-brand)) { font-size: 11.5px; line-height: 1.4; margin-bottom: 3px; }
+  .lovea-public-shell:has(.lovea-support-page) .lovea-footer-bottom { margin-top: 12px; padding-top: 9px; }
+  .lovea-public-shell:has(.lovea-support-page) .lovea-footer-bottom > button { width: 32px; height: 32px; }
+}
+@media (max-width: 900px) {
+  .lovea-support-page .support-wrap { width: calc(100% - 48px); }
+  .lovea-support-page .support-hero-inner { min-height: 475px; padding-top: 100px; padding-bottom: 65px; }
+  .lovea-support-page .support-hero-copy { width: 52%; }
+  .lovea-support-page .support-hero h1 { font-size: 45px; }
+  .lovea-support-page .support-hero-scene { width: 67%; right: -17%; bottom: 3px; }
+  .lovea-support-page .support-search { padding-left: 10px; gap: 6px; }
+  .lovea-support-page .support-search-submit { padding-inline: 12px; }
+  .lovea-support-page .support-topic-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 13px; }
+  .lovea-support-page .support-topic-card { min-height: 160px; }
+  .lovea-support-page .support-topic-card p { font-size: 14px; }
+  .lovea-support-page .support-process { grid-template-columns: 1fr; grid-template-areas: 'intro' 'tabs' 'panels'; gap: 20px; }
+  .lovea-support-page .support-process-intro { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 30px; }
+  .lovea-support-page .support-process-intro p { margin-top: 0; max-width: 35ch; }
+  .lovea-support-page .support-process-tabs { gap: 8px; }
+  .lovea-support-page .support-article-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; }
+  .lovea-support-page .support-article-copy > p:not(.support-article-meta) { font-size: 14px; }
+  .lovea-support-page .support-article-meta { font-size: 12px; }
+  .lovea-support-page .support-faq-layout { grid-template-columns: 1fr; gap: 19px; padding-block: 18px 26px; }
+  .lovea-support-page .support-faq-illustration { display: none; }
+  .lovea-support-page .support-policy { gap: 15px; }
+  .lovea-support-page .support-policy p { font-size: 14px; }
+  .lovea-support-page .support-policy .support-button { padding-inline: 15px; }
+  .lovea-public-shell:has(.lovea-support-page) .lovea-header.lovea-reference-header .lovea-header-inner { width: calc(100% - 48px); }
+  .lovea-public-shell:has(.lovea-support-page) .lovea-footer-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; }
+}
+@media (max-width: 767px) {
+  .lovea-support-page .support-wrap { width: calc(100% - 40px); }
+  .lovea-support-page .support-hero-inner { min-height: 0; padding-block: 100px 270px; }
+  .lovea-support-page .support-hero-copy { width: 100%; }
+  .lovea-public-shell .lovea-support-page .support-hero h1 { font-size: clamp(40px,9.8vw,52px); }
+  .lovea-support-page .support-hero-copy > p { max-width: 39ch; font-size: 16px; margin-top: 16px; }
+  .lovea-support-page .support-hero-scene { width: 100%; max-width: 510px; right: -7%; bottom: -3px; }
+  .lovea-support-page .support-wedding-script { font-size: 23px; }
+  .lovea-support-page .support-search { min-height: 54px; margin-top: 22px; }
+  .lovea-support-page .support-search input { font-size: 16px; }
+  .lovea-support-page .support-search input::placeholder { font-size: 13px; }
+  .lovea-support-page .support-search-submit { min-height: 44px; font-size: 13px; padding-inline: 12px; }
+  .lovea-support-page .support-search-clear { min-width: 44px; min-height: 44px; }
+  .lovea-support-page .support-quick-search { margin-top: 13px; gap: 8px; }
+  .lovea-support-page .support-quick-search button { min-height: 44px; padding-inline: 15px; font-size: 14px; }
+  .lovea-support-page .support-hero-silk { height: 65px; bottom: -14px; }
+  .lovea-support-page .support-topics { padding-block: 23px 30px; }
+  .lovea-public-shell .lovea-support-page h2 { font-size: 31px; }
+  .lovea-support-page .support-topic-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; margin-top: 20px; }
+  .lovea-support-page .support-topic-card { min-height: 192px; padding: 18px 12px 15px; }
+  .lovea-support-page .support-topic-card:last-child { grid-column: 1/-1; min-height: 157px; }
+  .lovea-support-page .support-topic-card h3 { font-size: 15px; }
+  .lovea-support-page .support-topic-card p { font-size: 14px; }
+  .lovea-support-page .support-process-section { padding-block: 25px 28px; background-size: auto 100%; }
+  .lovea-support-page .support-process-intro { display: block; }
+  .lovea-support-page .support-process-intro h2 { max-width: 14ch; }
+  .lovea-support-page .support-process-intro p { margin-top: 14px; max-width: 39ch; font-size: 16px; }
+  .lovea-support-page .support-process-tabs { overflow-x: auto; grid-template-columns: repeat(4,minmax(95px,1fr)); padding: 4px 3px 0; margin-inline: -3px; overscroll-behavior-x: contain; scrollbar-width: thin; scrollbar-color: #c6a06a transparent; }
+  .lovea-support-page .support-process-tab { min-height: 92px; padding-bottom: 9px; font-size: 12px; gap: 10px; }
+  .lovea-support-page .support-process-tab::before { top: 15px; }
+  .lovea-support-page .support-process-panels { min-height: 480px; }
+  .lovea-support-page .support-process-panel { min-height: 480px; grid-template-columns: 46px minmax(0,1fr); grid-template-rows: auto 1fr; gap: 18px 13px; padding: 24px 17px 21px; }
+  .lovea-support-page .support-process-number { font-size: 47px; }
+  .lovea-public-shell .lovea-support-page .support-process-copy h3 { font-size: 23px; }
+  .lovea-support-page .support-process-copy p { font-size: 15px; }
+  .lovea-support-page .support-process-copy a { min-height: 44px; font-size: 15px; }
+  .lovea-support-page .support-process-art { grid-column: 1/-1; width: 94%; margin-inline: auto; padding-right: 8px; align-self: end; }
+  .lovea-support-page .support-process-caption { margin-top: 14px; font-size: 12px; }
+  .lovea-support-page .support-articles { padding-block: 28px 25px; }
+  .lovea-support-page .support-articles-heading { align-items: start; flex-direction: column; gap: 12px; }
+  .lovea-support-page .support-articles-heading > .support-text-link { min-height: 44px; font-size: 14px; }
+  .lovea-support-page .support-article-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 15px; }
+  .lovea-support-page .support-article-copy { padding: 14px; gap: 10px; }
+  .lovea-support-page .support-article-meta { font-size: 11px; }
+  .lovea-support-page .support-article-meta > span:last-child { width: 100%; padding-left: 19px; }
+  .lovea-support-page .support-article-copy h3 { font-size: 16px; }
+  .lovea-support-page .support-article-copy > p:not(.support-article-meta) { font-size: 14px; }
+  .lovea-support-page .support-active-filters { align-items: start; }
+  .lovea-support-page .support-active-filters button { min-height: 44px; flex-shrink: 0; }
+  .lovea-support-page .support-faq { padding-inline: 14px; }
+  .lovea-support-page .support-faq-question { font-size: 16px; gap: 15px; min-height: 63px; padding-block: 14px; }
+  .lovea-support-page .support-faq-answer { font-size: 16px; padding-right: 6px; }
+  .lovea-support-page .support-policy { display: grid; grid-template-columns: 30px minmax(0,1fr); padding-block: 23px 27px; gap: 10px 15px; align-items: start; }
+  .lovea-support-page .support-policy .support-button { grid-column: 2; justify-self: start; margin-left: 0; font-size: 14px; }
+  .lovea-support-page .support-final { min-height: 265px; padding-block: 32px 38px; background-position: 65% center; }
+  .lovea-support-page .support-final h2 { font-size: 34px; max-width: 16ch; margin-inline: auto; }
+  .lovea-support-page .support-final p { max-width: 25ch; margin-inline: auto; }
+  .lovea-support-page .support-final-rose { width: 26%; opacity: .8; }
+  .lovea-support-page .support-final-actions { gap: 10px; }
+  .lovea-support-page .support-final-actions .support-button { min-width: 0; padding-inline: 14px; font-size: 13px; }
+  .lovea-public-shell:has(.lovea-support-page) .lovea-header.lovea-reference-header .lovea-header-inner { width: calc(100% - 40px); }
+  .lovea-public-shell:has(.lovea-support-page) .lovea-footer .lovea-container { width: calc(100% - 40px); }
+  .lovea-public-shell:has(.lovea-support-page) .lovea-footer-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 26px 20px; }
+  .lovea-public-shell:has(.lovea-support-page) .lovea-footer-intro { grid-column: 1/-1; }
+  .lovea-public-shell:has(.lovea-support-page) .lovea-footer-grid a { display: flex; align-items: center; min-height: 36px; font-size: 14px; }
+  .lovea-public-shell:has(.lovea-support-page) .lovea-footer-grid > div > a:not(:has(.lovea-brand)) { display: flex; min-height: 44px; padding-block: 4px; margin-bottom: 3px; }
+  .lovea-public-shell:has(.lovea-support-page) .lovea-footer p { font-size: 14px; }
+}
+@media (max-width: 479px) { .lovea-support-page .support-article-grid { grid-template-columns: 1fr; } .lovea-support-page .support-article-image { aspect-ratio: 1.85; } .lovea-support-page .support-article-meta { font-size: 12px; } .lovea-support-page .support-article-meta > span:last-child { width: auto; padding-left: 0; } .lovea-support-page .support-article-copy { padding: 17px; } .lovea-support-page .support-article-copy > .support-text-link { min-height: 36px; font-size: 14px; } }
+@media (prefers-reduced-motion: reduce) {
+  .lovea-support-page .support-hero-backdrop,.lovea-support-page .support-hero-scene { transform: none; }
+  .lovea-support-page .support-reveal-in,.lovea-support-page .support-process-panel.is-active,.lovea-support-page .support-faq-item.is-open .support-faq-answer { animation: none; }
+  .lovea-support-page :is(.support-topic-card,.support-article-card,.support-article-image img,.support-card-arrow,.support-button,.support-text-link svg) { transition: color 100ms, background-color 100ms, border-color 100ms; }
+  .lovea-support-page :is(.support-topic-card,.support-article-card):hover,.lovea-support-page .support-topic-card:hover .support-card-arrow,.lovea-support-page .support-article-card:hover img { transform: none; }
+}

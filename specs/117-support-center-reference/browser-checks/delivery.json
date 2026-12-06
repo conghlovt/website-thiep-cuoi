@@ -1,0 +1,50 @@
+[
+  {
+    "width": 1440,
+    "route": "/screenshots/support117/index.html",
+    "title": "Ảnh kiểm tra trang hỗ trợ Lovea",
+    "overflow": -15,
+    "images": 10,
+    "report": true,
+    "stale": false,
+    "has1734": true,
+    "passed": true
+  },
+  {
+    "width": 1440,
+    "route": "/screenshots/support117/report.html",
+    "title": "Báo cáo kiểm tra hỗ trợ Lovea",
+    "overflow": -15,
+    "images": 0,
+    "report": false,
+    "stale": false,
+    "has1734": true,
+    "passed": true
+  },
+  {
+    "width": 390,
+    "route": "/screenshots/support117/index.html",
+    "title": "Ảnh kiểm tra trang hỗ trợ Lovea",
+    "overflow": 0,
+    "images": 10,
+    "report": true,
+    "stale": false,
+    "has1734": true,
+    "passed": true
+  },
+  {
+    "width": 390,
+    "route": "/screenshots/support117/report.html",
+    "title": "Báo cáo kiểm tra hỗ trợ Lovea",
+    "overflow": 0,
+    "images": 0,
+    "report": false,
+    "stale": false,
+    "has1734": true,
+    "passed": true
+  },
+  {
+    "runtimeErrors": 0,
+    "passed": true
+  }
+]

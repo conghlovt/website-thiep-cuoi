@@ -1,0 +1,20 @@
+process.env.QA_BROWSER='chrome';process.env.QA_ORIGIN='http://127.0.0.1:5190';
+const fs=require('node:fs');const path=require('node:path');const {connect}=require('./browser.cjs');
+const install=`(()=>{window.__supportPerf={lcp:[],cls:[],tasks:[],events:[]};const observe=(type,fn,options={})=>{try{new PerformanceObserver(list=>list.getEntries().forEach(fn)).observe({type,buffered:true,...options})}catch{}};observe('largest-contentful-paint',e=>__supportPerf.lcp.push({time:e.startTime,size:e.size,tag:e.element?.tagName,src:e.element?.currentSrc}));observe('layout-shift',e=>{if(!e.hadRecentInput)__supportPerf.cls.push({value:e.value,time:e.startTime})});observe('longtask',e=>__supportPerf.tasks.push({start:e.startTime,duration:e.duration}));observe('event',e=>__supportPerf.events.push({name:e.name,duration:e.duration,id:e.interactionId}),{durationThreshold:16})})()`;
+(async()=>{const b=await connect();const samples=[];try{
+ await b.send('Network.enable');await b.send('Network.setCacheDisabled',{cacheDisabled:true});await b.send('Performance.enable');await b.send('Page.addScriptToEvaluateOnNewDocument',{source:install});
+ for(const width of [1440,390])for(let run=1;run<=2;run++){
+  await b.viewport(width,width===390?844:960,width===390);await b.navigate('/ho-tro','document.querySelectorAll(".support-article-card").length===5');
+  await b.until('[...document.querySelectorAll(".support-hero img")].every(n=>n.complete&&n.naturalWidth>0)');await b.wait(1200);
+  const load=await b.run('({...__supportPerf,paint:performance.getEntriesByType("paint").map(e=>({name:e.name,time:e.startTime})),resources:performance.getEntriesByType("resource").map(e=>({name:e.name,transfer:e.transferSize,duration:e.duration}))})');
+  const lcp=load.lcp.at(-1)?.time||null;const cls=load.cls.reduce((s,e)=>s+e.value,0);
+  const point=await b.run('(()=>{const n=document.querySelector("#support-query");n.scrollIntoView({behavior:"instant",block:"center"});const r=n.getBoundingClientRect();return {x:r.x+20,y:r.y+r.height/2}})()');
+  await b.send('Input.dispatchMouseEvent',{type:'mousePressed',button:'left',clickCount:1,...point});await b.send('Input.dispatchMouseEvent',{type:'mouseReleased',button:'left',clickCount:1,...point});
+  await b.send('Input.insertText',{text:'RSVP'});await b.press('Enter','Enter',13);await b.until('location.search.includes("q=RSVP")');await b.wait(250);
+  const tab=await b.hover('.support-process-tab:nth-child(2)');const p=await b.run('(()=>{const r=document.querySelectorAll(".support-process-tab")[1].getBoundingClientRect();return{x:r.x+r.width/2,y:r.y+r.height/2}})()');
+  await b.send('Input.dispatchMouseEvent',{type:'mousePressed',button:'left',clickCount:1,...p});await b.send('Input.dispatchMouseEvent',{type:'mouseReleased',button:'left',clickCount:1,...p});await b.wait(150);
+  const after=await b.run('({events:__supportPerf.events,tasks:__supportPerf.tasks,cls:__supportPerf.cls,overflow:document.documentElement.scrollWidth-innerWidth})');
+  const timings=(await b.send('Performance.getMetrics')).metrics.filter(n=>['JSHeapUsedSize','LayoutDuration','RecalcStyleDuration','TaskDuration','LayoutCount','RecalcStyleCount'].includes(n.name));
+  const row={width,run,origin:process.env.QA_ORIGIN,browser:'headless Chrome local production preview',network:'cache disabled; no network/CPU throttling',lcpMs:lcp,clsBeforeInput:cls,clsAfterInteraction:after.cls.reduce((s,e)=>s+e.value,0),paint:load.paint,initialBytes:load.resources.reduce((s,e)=>s+e.transfer,0),initialLongTasks:load.tasks,interactionEvents:after.events,observedEventMaxMs:Math.max(0,...after.events.filter(e=>e.id).map(e=>e.duration)),allLongTasks:after.tasks,metrics:timings,overflow:after.overflow};samples.push(row);console.log(JSON.stringify(row));
+ }
+}finally{await b.close();fs.writeFileSync(path.join(__dirname,'performance.json'),JSON.stringify({note:'Local laboratory samples, not field INP or a physical mobile/FPS certification. No baseline performance was captured before changes.',samples,runtimeErrors:b.exceptions.length},null,2));}})().catch(e=>{console.error(e.message);process.exitCode=1});

@@ -1,0 +1,26 @@
+[
+  {
+    "name": "process-catalog",
+    "route": "/mau-thiep",
+    "width": 1280,
+    "height": 820
+  },
+  {
+    "name": "process-editor",
+    "route": "/editor/cl_mxbilhoq_mqga",
+    "width": 1280,
+    "height": 820
+  },
+  {
+    "name": "process-preview",
+    "route": "/editor/cl_mxbilhoq_mqga",
+    "width": 1280,
+    "height": 820
+  },
+  {
+    "name": "process-share",
+    "route": "/editor/cl_mxbilhoq_mqga",
+    "width": 1280,
+    "height": 820
+  }
+]

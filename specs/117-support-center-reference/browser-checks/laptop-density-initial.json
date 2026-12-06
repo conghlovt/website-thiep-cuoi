@@ -1,0 +1,426 @@
+{
+  "startedAt": "2026-12-06T08:17:30.169Z",
+  "browser": "Edge CDP 9461",
+  "origin": "http://localhost:5183",
+  "checks": [
+    {
+      "name": "density boundary and content identity at 1024",
+      "passed": true,
+      "evidence": {
+        "width": 1024,
+        "scrollWidth": 1009,
+        "headerHeight": 49,
+        "headerInnerHeight": 48,
+        "h1Count": 1,
+        "h1": "Trung tâm hỗ trợ Lovea",
+        "topicCount": 5,
+        "articleIds": [
+          "guide-1",
+          "guide-2",
+          "guide-3",
+          "guide-4",
+          "guide-5"
+        ]
+      }
+    },
+    {
+      "name": "density boundary and content identity at 1100",
+      "passed": true,
+      "evidence": {
+        "width": 1100,
+        "scrollWidth": 1085,
+        "headerHeight": 49,
+        "headerInnerHeight": 48,
+        "h1Count": 1,
+        "h1": "Trung tâm hỗ trợ Lovea",
+        "topicCount": 5,
+        "articleIds": [
+          "guide-1",
+          "guide-2",
+          "guide-3",
+          "guide-4",
+          "guide-5"
+        ]
+      }
+    },
+    {
+      "name": "density boundary and content identity at 1101",
+      "passed": false,
+      "message": "AssertionError [ERR_ASSERTION]: expected header inner 80, got 64.515625\n    at D:\\developer\\Website\\specs\\117-support-center-reference\\browser-checks\\laptop-density.cjs:32:16\n    at async check (D:\\developer\\Website\\specs\\117-support-center-reference\\browser-checks\\laptop-density.cjs:11:26)\n    at async D:\\developer\\Website\\specs\\117-support-center-reference\\browser-checks\\laptop-density.cjs:27:7"
+    },
+    {
+      "name": "density boundary and content identity at 900",
+      "passed": true,
+      "evidence": {
+        "width": 900,
+        "scrollWidth": 885,
+        "headerHeight": 65,
+        "headerInnerHeight": 64,
+        "h1Count": 1,
+        "h1": "Trung tâm hỗ trợ Lovea",
+        "topicCount": 5,
+        "articleIds": [
+          "guide-1",
+          "guide-2",
+          "guide-3",
+          "guide-4",
+          "guide-5"
+        ]
+      }
+    },
+    {
+      "name": "density boundary and content identity at 390",
+      "passed": true,
+      "evidence": {
+        "width": 390,
+        "scrollWidth": 390,
+        "headerHeight": 65,
+        "headerInnerHeight": 64,
+        "h1Count": 1,
+        "h1": "Trung tâm hỗ trợ Lovea",
+        "topicCount": 5,
+        "articleIds": [
+          "guide-1",
+          "guide-2",
+          "guide-3",
+          "guide-4",
+          "guide-5"
+        ]
+      }
+    },
+    {
+      "name": "1024 four panels stable and caption clear of phone",
+      "passed": true,
+      "evidence": {
+        "heights": [
+          174,
+          174,
+          174,
+          174
+        ],
+        "overlapAreas": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "1024 Arrow Home End maintains correct active tab and focus",
+      "passed": true
+    },
+    {
+      "name": "five concise card labels keep their guide IDs and actual article destinations",
+      "passed": true,
+      "evidence": [
+        {
+          "href": "/huong-dan?article=guide-1",
+          "label": "Tạo thiệp cưới đầu tiên qua 4 bước"
+        },
+        {
+          "href": "/huong-dan?article=guide-2",
+          "label": "Đổi mẫu và kiểm tra lại thông tin"
+        },
+        {
+          "href": "/huong-dan?article=guide-3",
+          "label": "Tạo link khách mời và theo dõi RSVP"
+        },
+        {
+          "href": "/huong-dan?article=guide-4",
+          "label": "Google Maps và QR mừng cưới"
+        },
+        {
+          "href": "/huong-dan?article=guide-5",
+          "label": "Viết lời mời cưới ấm áp, trang trọng"
+        }
+      ]
+    },
+    {
+      "name": "concise card opens actual guide-3 identity and preserves it after reload",
+      "passed": true,
+      "evidence": {
+        "article": "guide-3",
+        "title": "Tạo link riêng cho khách mời và theo dõi RSVP"
+      }
+    },
+    {
+      "name": "mobile touch controls retain at least 44px targets and 64px header",
+      "passed": true,
+      "evidence": {
+        "count": 21,
+        "minWidth": 56.421875,
+        "minHeight": 44
+      }
+    },
+    {
+      "name": "no runtime exceptions",
+      "passed": true,
+      "evidence": {
+        "count": 0
+      }
+    }
+  ],
+  "failures": [
+    {
+      "name": "density boundary and content identity at 1101",
+      "passed": false,
+      "message": "AssertionError [ERR_ASSERTION]: expected header inner 80, got 64.515625\n    at D:\\developer\\Website\\specs\\117-support-center-reference\\browser-checks\\laptop-density.cjs:32:16\n    at async check (D:\\developer\\Website\\specs\\117-support-center-reference\\browser-checks\\laptop-density.cjs:11:26)\n    at async D:\\developer\\Website\\specs\\117-support-center-reference\\browser-checks\\laptop-density.cjs:27:7"
+    }
+  ],
+  "metrics": {
+    "390": {
+      "width": 390,
+      "scrollWidth": 390,
+      "headerHeight": 65,
+      "headerInnerHeight": 64,
+      "h1Count": 1,
+      "h1": "Trung tâm hỗ trợ Lovea",
+      "topicCount": 5,
+      "articleIds": [
+        "guide-1",
+        "guide-2",
+        "guide-3",
+        "guide-4",
+        "guide-5"
+      ]
+    },
+    "900": {
+      "width": 900,
+      "scrollWidth": 885,
+      "headerHeight": 65,
+      "headerInnerHeight": 64,
+      "h1Count": 1,
+      "h1": "Trung tâm hỗ trợ Lovea",
+      "topicCount": 5,
+      "articleIds": [
+        "guide-1",
+        "guide-2",
+        "guide-3",
+        "guide-4",
+        "guide-5"
+      ]
+    },
+    "1024": {
+      "width": 1024,
+      "scrollWidth": 1009,
+      "headerHeight": 49,
+      "headerInnerHeight": 48,
+      "h1Count": 1,
+      "h1": "Trung tâm hỗ trợ Lovea",
+      "topicCount": 5,
+      "articleIds": [
+        "guide-1",
+        "guide-2",
+        "guide-3",
+        "guide-4",
+        "guide-5"
+      ]
+    },
+    "1100": {
+      "width": 1100,
+      "scrollWidth": 1085,
+      "headerHeight": 49,
+      "headerInnerHeight": 48,
+      "h1Count": 1,
+      "h1": "Trung tâm hỗ trợ Lovea",
+      "topicCount": 5,
+      "articleIds": [
+        "guide-1",
+        "guide-2",
+        "guide-3",
+        "guide-4",
+        "guide-5"
+      ]
+    },
+    "panels1024": [
+      {
+        "height": 174,
+        "caption": {
+          "top": 751.8146362304688,
+          "bottom": 764.8146362304688,
+          "left": 761.359375,
+          "right": 917.359375
+        },
+        "phone": {
+          "top": 668.4677124023438,
+          "bottom": 746.0834350585938,
+          "left": 877.7882690429688,
+          "right": 921.9304809570312
+        },
+        "overlapArea": 0,
+        "selected": 0,
+        "focus": 0
+      },
+      {
+        "height": 174,
+        "caption": {
+          "top": 745.296875,
+          "bottom": 771.296875,
+          "left": 761.359375,
+          "right": 917.359375
+        },
+        "phone": {
+          "top": 661.949951171875,
+          "bottom": 739.565673828125,
+          "left": 877.7882690429688,
+          "right": 921.9304809570312
+        },
+        "overlapArea": 0,
+        "selected": 1,
+        "focus": 1
+      },
+      {
+        "height": 174,
+        "caption": {
+          "top": 751.796875,
+          "bottom": 764.796875,
+          "left": 761.359375,
+          "right": 917.359375
+        },
+        "phone": {
+          "top": 668.449951171875,
+          "bottom": 746.065673828125,
+          "left": 877.7882690429688,
+          "right": 921.9304809570312
+        },
+        "overlapArea": 0,
+        "selected": 2,
+        "focus": 2
+      },
+      {
+        "height": 174,
+        "caption": {
+          "top": 745.296875,
+          "bottom": 771.296875,
+          "left": 761.359375,
+          "right": 917.359375
+        },
+        "phone": {
+          "top": 661.949951171875,
+          "bottom": 739.565673828125,
+          "left": 877.7882690429688,
+          "right": 921.9304809570312
+        },
+        "overlapArea": 0,
+        "selected": 3,
+        "focus": 3
+      }
+    ],
+    "mobileTapTargets": [
+      {
+        "text": "Tìm kiếm",
+        "width": 81.828125,
+        "height": 44
+      },
+      {
+        "text": "RSVP",
+        "width": 68.59375,
+        "height": 44
+      },
+      {
+        "text": "ảnh",
+        "width": 56.421875,
+        "height": 44
+      },
+      {
+        "text": "khách mời",
+        "width": 100.046875,
+        "height": 44
+      },
+      {
+        "text": "Bắt đầu sử dụngHướng dẫn tạo tài khoản, làm quen với Lovea và tạo thiệp đầu tiên.",
+        "width": 169,
+        "height": 212.18743896484375
+      },
+      {
+        "text": "Chỉnh sửa thiệpTùy chỉnh nội dung, hình ảnh, màu sắc và bố cục theo công cụ của mẫu.",
+        "width": 169,
+        "height": 212.1875
+      },
+      {
+        "text": "Quản lý RSVPTheo dõi phản hồi khách mời, số người tham dự và các ghi chú.",
+        "width": 169,
+        "height": 212.890625
+      },
+      {
+        "text": "Cảm hứng ngày cướiGợi ý ý tưởng thiệp, phong cách thiết kế và nội dung hay.",
+        "width": 169,
+        "height": 212.890625
+      },
+      {
+        "text": "Gói dịch vụTìm hiểu các gói dịch vụ và lựa chọn phù hợp với nhu cầu.",
+        "width": 350,
+        "height": 171.59375
+      },
+      {
+        "text": "01Chọn mẫu yêu thích",
+        "width": 95,
+        "height": 92
+      },
+      {
+        "text": "02Cá nhân hóa thông tin",
+        "width": 95,
+        "height": 92
+      },
+      {
+        "text": "03Xem trước & hoàn thiện",
+        "width": 95,
+        "height": 92
+      },
+      {
+        "text": "04Xuất bản & chia sẻ",
+        "width": 95,
+        "height": 92
+      },
+      {
+        "text": "Tạo thiệp cưới online tại đây có miễn phí không?",
+        "width": 320,
+        "height": 76
+      },
+      {
+        "text": "Tôi có thể chỉnh sửa thông tin hoặc đổi mẫu sau khi đã xuất bản và gửi link cho khách không?",
+        "width": 320,
+        "height": 100
+      },
+      {
+        "text": "Làm sao để gửi thiệp cho khách mời? Khách có cần cài ứng dụng không?",
+        "width": 320,
+        "height": 76
+      },
+      {
+        "text": "Làm sao tôi biết ai đã xác nhận tham dự (RSVP) và ai đã mở xem thiệp?",
+        "width": 320,
+        "height": 76
+      },
+      {
+        "text": "Danh sách khách mời, số điện thoại và dữ liệu RSVP được bảo mật như thế nào?",
+        "width": 320,
+        "height": 100
+      },
+      {
+        "text": "Điều khoản & bảo mật",
+        "width": 207.984375,
+        "height": 44
+      },
+      {
+        "text": "Khám phá mẫu thiệp",
+        "width": 187.546875,
+        "height": 44
+      },
+      {
+        "text": "Tạo tài khoản",
+        "width": 114.734375,
+        "height": 44
+      }
+    ]
+  },
+  "limits": [
+    "Focused density proof only; preserves earlier 26-group functional and 25-group guide reports.",
+    "Mobile uses emulated touch; no claim about physical iOS/Android or other engines.",
+    "No API or database writes."
+  ],
+  "runtimeErrors": [],
+  "passed": false,
+  "finishedAt": "2026-12-06T08:17:42.472Z"
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Actual pending module displays five skeletons, keeps search enabled",
+    "passed": true
+  },
+  {
+    "name": "Skeleton resolves to five real articles",
+    "passed": true
+  },
+  {
+    "name": "Fine pointer moves decoration while text/search remain fixed",
+    "passed": true,
+    "before": {
+      "x": 99.75,
+      "y": 113.75,
+      "width": 551.46875,
+      "height": 297.765625
+    },
+    "motion": {
+      "x": "3.13px",
+      "y": "-2.47px",
+      "scene": "matrix(1, 0, 0, 1, 3.13, -2.47)",
+      "text": {
+        "x": 99.75,
+        "y": 113.75,
+        "width": 551.46875,
+        "height": 297.765625
+      }
+    }
+  },
+  {
+    "name": "Offscreen hero clears parallax variables",
+    "passed": true
+  },
+  {
+    "name": "Reduced motion removes parallax/reveal animations",
+    "passed": true,
+    "reduced": {
+      "root": "lovea-marketing lovea-public-page lovea-support-page",
+      "scene": "none",
+      "x": "",
+      "anim": [
+        "none"
+      ]
+    }
+  },
+  {
+    "name": "Reduced motion preserves tabs/FAQ functionality",
+    "passed": true
+  },
+  {
+    "name": "Extras completed",
+    "passed": false,
+    "error": "{\"exceptionId\":1,\"text\":\"Uncaught\",\"lineNumber\":0,\"columnNumber\":166,\"scriptId\":\"181\",\"exception\":{\"type\":\"object\",\"subtype\":\"error\",\"className\":\"SyntaxError\",\"description\":\"SyntaxError: missing ) after argument list\",\"objectId\":\"-1738064791280740298.3.2\"}}"
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "name": "Actual pending module displays five skeletons, keeps search enabled",
+    "passed": true
+  },
+  {
+    "name": "Skeleton resolves to five real articles",
+    "passed": true
+  },
+  {
+    "name": "Fine pointer moves decoration while text/search remain fixed",
+    "passed": true,
+    "before": {
+      "x": 99.75,
+      "y": 96,
+      "width": 551.46875,
+      "height": 285.765625
+    },
+    "motion": {
+      "x": "3.13px",
+      "y": "-2.47px",
+      "scene": "matrix(1, 0, 0, 1, 3.13, -2.47)",
+      "text": {
+        "x": 99.75,
+        "y": 96,
+        "width": 551.46875,
+        "height": 285.765625
+      }
+    }
+  },
+  {
+    "name": "Offscreen hero clears parallax variables",
+    "passed": true
+  },
+  {
+    "name": "Reduced motion removes parallax/reveal animations",
+    "passed": true,
+    "reduced": {
+      "root": "lovea-marketing lovea-public-page lovea-support-page",
+      "scene": "none",
+      "x": "",
+      "anim": [
+        "none"
+      ]
+    }
+  },
+  {
+    "name": "Reduced motion preserves tabs/FAQ functionality",
+    "passed": true
+  },
+  {
+    "name": "Metadata/canonical and structured data reflect the real support route",
+    "passed": true,
+    "seo": {
+      "title": "Trung tâm hỗ trợ | Lovea",
+      "canonical": "http://localhost:5183/ho-tro",
+      "h1": 1,
+      "data": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "name": "Trung tâm hỗ trợ Lovea",
+            "inLanguage": "vi",
+            "url": "http://localhost:5183/ho-tro"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Lovea",
+                "item": "http://localhost:5183/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Trung tâm hỗ trợ",
+                "item": "http://localhost:5183/ho-tro"
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Tạo thiệp cưới online tại đây có miễn phí không?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Bạn có thể bắt đầu với gói Free 0đ và những mẫu miễn phí. Xem Bảng giá để đối chiếu lựa chọn hiện có trước khi quyết định gói phù hợp."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Tôi có thể chỉnh sửa thông tin hoặc đổi mẫu sau khi đã xuất bản và gửi link cho khách không?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Có. Chỉnh sửa bản nháp, xem trước rồi bấm Xuất bản lại để cập nhật thiệp tại đường dẫn đã gửi. Khi đổi mẫu, hệ thống giữ thông tin chung và tạo bản sao lưu; bạn cần kiểm tra lại chữ, ảnh và bố cục trên mẫu mới."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Làm sao để gửi thiệp cho khách mời? Khách có cần cài ứng dụng không?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sao chép đường dẫn hoặc mã QR của thiệp và gửi qua ứng dụng bạn thường sử dụng. Khách mở bằng trình duyệt trên điện thoại hoặc máy tính, không cần cài Lovea. Hãy kiểm tra bản đã xuất bản trước khi gửi."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Làm sao tôi biết ai đã xác nhận tham dự (RSVP) và ai đã mở xem thiệp?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Mở Phản hồi tham dự trong tài khoản để xem các xác nhận và số người đi cùng. Tổng quan có tổng lượt xem thiệp; hiện chưa có giao diện xác định chính xác từng người đã mở thiệp. Không suy ra việc tham dự chỉ từ lượt xem."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Danh sách khách mời, số điện thoại và dữ liệu RSVP được bảo mật như thế nào?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Danh sách quản lý khách mời và phản hồi RSVP yêu cầu tài khoản chủ thiệp. Lời chúc được cho phép có thể hiển thị công khai trên thiệp. Giữ kín đường dẫn khách mời riêng và đọc Chính sách quyền riêng tư để hiểu cách thông tin được sử dụng."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Unchanged route geometry/styles after Support CSS loads: /",
+    "passed": true,
+    "differences": []
+  },
+  {
+    "name": "Unchanged route geometry/styles after Support CSS loads: /ve-lovea",
+    "passed": true,
+    "differences": []
+  },
+  {
+    "name": "Unchanged route geometry/styles after Support CSS loads: /mau-thiep",
+    "passed": true,
+    "differences": []
+  },
+  {
+    "name": "Unchanged route geometry/styles after Support CSS loads: /bang-gia",
+    "passed": true,
+    "differences": []
+  },
+  {
+    "name": "No runtime exceptions in loading/motion/route checks",
+    "passed": true,
+    "count": 0
+  }
+]

@@ -1,0 +1,1073 @@
+{
+  "note": "Local laboratory samples, not field INP or a physical mobile/FPS certification. No baseline performance was captured before changes.",
+  "samples": [
+    {
+      "width": 1440,
+      "run": 1,
+      "origin": "http://127.0.0.1:5190",
+      "browser": "headless Chrome local production preview",
+      "network": "cache disabled; no network/CPU throttling",
+      "lcpMs": 692,
+      "clsBeforeInput": 0.005946405448471324,
+      "clsAfterInteraction": 0.005946405448471324,
+      "paint": [
+        {
+          "name": "first-paint",
+          "time": 260
+        },
+        {
+          "name": "first-contentful-paint",
+          "time": 336
+        }
+      ],
+      "initialBytes": 3148074,
+      "initialLongTasks": [],
+      "interactionEvents": [
+        {
+          "name": "pointerover",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "mouseover",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerdown",
+          "duration": 16,
+          "id": 8850
+        },
+        {
+          "name": "mousedown",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "beforeinput",
+          "duration": 24,
+          "id": 0
+        },
+        {
+          "name": "input",
+          "duration": 24,
+          "id": 0
+        },
+        {
+          "name": "keydown",
+          "duration": 32,
+          "id": 8857
+        },
+        {
+          "name": "keypress",
+          "duration": 32,
+          "id": 8857
+        },
+        {
+          "name": "beforeinput",
+          "duration": 32,
+          "id": 0
+        },
+        {
+          "name": "click",
+          "duration": 32,
+          "id": 8857
+        },
+        {
+          "name": "keyup",
+          "duration": 24,
+          "id": 8857
+        },
+        {
+          "name": "pointerout",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerover",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "mouseout",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "mouseover",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerout",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerover",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "mouseout",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "mouseover",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerout",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerover",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "mouseout",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "mouseover",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerout",
+          "duration": 24,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 24,
+          "id": 0
+        },
+        {
+          "name": "pointerover",
+          "duration": 24,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 24,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 24,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 24,
+          "id": 0
+        },
+        {
+          "name": "mouseout",
+          "duration": 24,
+          "id": 0
+        },
+        {
+          "name": "mouseover",
+          "duration": 24,
+          "id": 0
+        },
+        {
+          "name": "pointerout",
+          "duration": 32,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 32,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 32,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 32,
+          "id": 0
+        },
+        {
+          "name": "pointerover",
+          "duration": 32,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 32,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 32,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 32,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 32,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 32,
+          "id": 0
+        },
+        {
+          "name": "mouseout",
+          "duration": 32,
+          "id": 0
+        },
+        {
+          "name": "mouseover",
+          "duration": 32,
+          "id": 0
+        },
+        {
+          "name": "pointerdown",
+          "duration": 32,
+          "id": 8864
+        },
+        {
+          "name": "mousedown",
+          "duration": 32,
+          "id": 0
+        },
+        {
+          "name": "pointerup",
+          "duration": 32,
+          "id": 8864
+        },
+        {
+          "name": "mouseup",
+          "duration": 32,
+          "id": 0
+        },
+        {
+          "name": "click",
+          "duration": 32,
+          "id": 8864
+        }
+      ],
+      "observedEventMaxMs": 32,
+      "allLongTasks": [],
+      "metrics": [
+        {
+          "name": "LayoutCount",
+          "value": 21
+        },
+        {
+          "name": "RecalcStyleCount",
+          "value": 97
+        },
+        {
+          "name": "LayoutDuration",
+          "value": 0.123293
+        },
+        {
+          "name": "RecalcStyleDuration",
+          "value": 0.042286
+        },
+        {
+          "name": "TaskDuration",
+          "value": 0.353038
+        },
+        {
+          "name": "JSHeapUsedSize",
+          "value": 4259040
+        }
+      ],
+      "overflow": -15
+    },
+    {
+      "width": 1440,
+      "run": 2,
+      "origin": "http://127.0.0.1:5190",
+      "browser": "headless Chrome local production preview",
+      "network": "cache disabled; no network/CPU throttling",
+      "lcpMs": 560,
+      "clsBeforeInput": 0.0035322560627629013,
+      "clsAfterInteraction": 0.0035322560627629013,
+      "paint": [
+        {
+          "name": "first-paint",
+          "time": 172
+        },
+        {
+          "name": "first-contentful-paint",
+          "time": 188
+        }
+      ],
+      "initialBytes": 3147381,
+      "initialLongTasks": [],
+      "interactionEvents": [
+        {
+          "name": "beforeinput",
+          "duration": 24,
+          "id": 0
+        },
+        {
+          "name": "input",
+          "duration": 24,
+          "id": 0
+        },
+        {
+          "name": "keydown",
+          "duration": 32,
+          "id": 4466
+        },
+        {
+          "name": "keypress",
+          "duration": 32,
+          "id": 4466
+        },
+        {
+          "name": "beforeinput",
+          "duration": 32,
+          "id": 0
+        },
+        {
+          "name": "click",
+          "duration": 32,
+          "id": 4466
+        },
+        {
+          "name": "keyup",
+          "duration": 16,
+          "id": 4466
+        },
+        {
+          "name": "pointerout",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerover",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "mouseout",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "mouseover",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerout",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerover",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "mouseout",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "mouseover",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerout",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerover",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "mouseout",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "mouseover",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerout",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerover",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "mouseout",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "mouseover",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerout",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerleave",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerover",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerenter",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "mouseout",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "mouseover",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "pointerdown",
+          "duration": 32,
+          "id": 4473
+        },
+        {
+          "name": "mousedown",
+          "duration": 32,
+          "id": 0
+        },
+        {
+          "name": "pointerup",
+          "duration": 32,
+          "id": 4473
+        },
+        {
+          "name": "mouseup",
+          "duration": 32,
+          "id": 0
+        },
+        {
+          "name": "click",
+          "duration": 32,
+          "id": 4473
+        }
+      ],
+      "observedEventMaxMs": 32,
+      "allLongTasks": [],
+      "metrics": [
+        {
+          "name": "LayoutCount",
+          "value": 20
+        },
+        {
+          "name": "RecalcStyleCount",
+          "value": 91
+        },
+        {
+          "name": "LayoutDuration",
+          "value": 0.058633
+        },
+        {
+          "name": "RecalcStyleDuration",
+          "value": 0.039407
+        },
+        {
+          "name": "TaskDuration",
+          "value": 0.243358
+        },
+        {
+          "name": "JSHeapUsedSize",
+          "value": 6672552
+        }
+      ],
+      "overflow": -15
+    },
+    {
+      "width": 390,
+      "run": 1,
+      "origin": "http://127.0.0.1:5190",
+      "browser": "headless Chrome local production preview",
+      "network": "cache disabled; no network/CPU throttling",
+      "lcpMs": 488,
+      "clsBeforeInput": 0,
+      "clsAfterInteraction": 0,
+      "paint": [
+        {
+          "name": "first-paint",
+          "time": 104
+        },
+        {
+          "name": "first-contentful-paint",
+          "time": 124
+        }
+      ],
+      "initialBytes": 802111,
+      "initialLongTasks": [],
+      "interactionEvents": [
+        {
+          "name": "beforeinput",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "input",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "keydown",
+          "duration": 16,
+          "id": 6311
+        },
+        {
+          "name": "keypress",
+          "duration": 16,
+          "id": 6311
+        },
+        {
+          "name": "pointerdown",
+          "duration": 24,
+          "id": 6318
+        },
+        {
+          "name": "mousedown",
+          "duration": 24,
+          "id": 0
+        },
+        {
+          "name": "pointerup",
+          "duration": 24,
+          "id": 6318
+        },
+        {
+          "name": "mouseup",
+          "duration": 24,
+          "id": 0
+        },
+        {
+          "name": "click",
+          "duration": 24,
+          "id": 6318
+        }
+      ],
+      "observedEventMaxMs": 24,
+      "allLongTasks": [],
+      "metrics": [
+        {
+          "name": "LayoutCount",
+          "value": 22
+        },
+        {
+          "name": "RecalcStyleCount",
+          "value": 77
+        },
+        {
+          "name": "LayoutDuration",
+          "value": 0.066697
+        },
+        {
+          "name": "RecalcStyleDuration",
+          "value": 0.034429
+        },
+        {
+          "name": "TaskDuration",
+          "value": 0.224152
+        },
+        {
+          "name": "JSHeapUsedSize",
+          "value": 8755184
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "run": 2,
+      "origin": "http://127.0.0.1:5190",
+      "browser": "headless Chrome local production preview",
+      "network": "cache disabled; no network/CPU throttling",
+      "lcpMs": 480,
+      "clsBeforeInput": 0,
+      "clsAfterInteraction": 0,
+      "paint": [
+        {
+          "name": "first-paint",
+          "time": 96
+        },
+        {
+          "name": "first-contentful-paint",
+          "time": 112
+        }
+      ],
+      "initialBytes": 802111,
+      "initialLongTasks": [],
+      "interactionEvents": [
+        {
+          "name": "beforeinput",
+          "duration": 16,
+          "id": 0
+        },
+        {
+          "name": "keyup",
+          "duration": 16,
+          "id": 4712
+        },
+        {
+          "name": "pointerdown",
+          "duration": 24,
+          "id": 4719
+        },
+        {
+          "name": "mousedown",
+          "duration": 24,
+          "id": 0
+        },
+        {
+          "name": "pointerup",
+          "duration": 24,
+          "id": 4719
+        },
+        {
+          "name": "mouseup",
+          "duration": 24,
+          "id": 0
+        },
+        {
+          "name": "click",
+          "duration": 24,
+          "id": 4719
+        }
+      ],
+      "observedEventMaxMs": 24,
+      "allLongTasks": [],
+      "metrics": [
+        {
+          "name": "LayoutCount",
+          "value": 21
+        },
+        {
+          "name": "RecalcStyleCount",
+          "value": 73
+        },
+        {
+          "name": "LayoutDuration",
+          "value": 0.053886
+        },
+        {
+          "name": "RecalcStyleDuration",
+          "value": 0.032778
+        },
+        {
+          "name": "TaskDuration",
+          "value": 0.205763
+        },
+        {
+          "name": "JSHeapUsedSize",
+          "value": 11408480
+        }
+      ],
+      "overflow": 0
+    }
+  ],
+  "runtimeErrors": 0
+}

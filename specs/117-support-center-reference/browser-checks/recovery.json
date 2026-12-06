@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Real article chunk failure has an actionable error state",
+    "passed": true
+  },
+  {
+    "name": "Retry recovers actual five articles after chunk transport failure",
+    "passed": true
+  }
+]

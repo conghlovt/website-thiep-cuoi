@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "checks": [
+    "direct link + title/description/canonical: guide-1",
+    "direct link + title/description/canonical: guide-2",
+    "direct link + title/description/canonical: guide-3",
+    "direct link + title/description/canonical: guide-4",
+    "direct link + title/description/canonical: guide-5",
+    "reload: guide-5",
+    "invalid query fallback: guide-1",
+    "legacy location.state: guide-4",
+    "query takes priority over legacy state: guide-2",
+    "article click: guide-3",
+    "second article click: guide-5",
+    "back: guide-3",
+    "second back: guide-1",
+    "forward: guide-3",
+    "category click: guide-3",
+    "clear category keeps article: guide-3",
+    "category back: guide-3",
+    "article wins conflicting category: guide-4",
+    "breadcrumb links to actual support route",
+    "responsive 1440: guide-3",
+    "no horizontal overflow 1440",
+    "responsive 768: guide-3",
+    "no horizontal overflow 768",
+    "responsive 390: guide-3",
+    "no horizontal overflow 390"
+  ],
+  "runtimeErrors": []
+}
