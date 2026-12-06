@@ -1,0 +1,71 @@
+{
+  "passed": 11,
+  "total": 11,
+  "checks": [
+    {
+      "name": "Tray hover keeps iframe and visually marks one slot",
+      "passed": true,
+      "evidence": {
+        "sameHooks": false,
+        "hovered": true,
+        "sameFrame": true
+      }
+    },
+    {
+      "name": "Baseline hover updates the whole editor hooks",
+      "passed": true,
+      "evidence": {
+        "sameHooks": false,
+        "hovered": true,
+        "sameFrame": true
+      }
+    },
+    {
+      "name": "Baseline reproduces private thumbnail failing to decode",
+      "passed": true,
+      "evidence": {
+        "decoded": false,
+        "canonicalReference": true
+      }
+    },
+    {
+      "name": "Only canonical media reference is saved",
+      "passed": true
+    },
+    {
+      "name": "Editor fits mobile after tray extraction",
+      "passed": true
+    },
+    {
+      "name": "Legacy cover initially remains closed",
+      "passed": true
+    },
+    {
+      "name": "skipCover latch survives true to false transition",
+      "passed": true
+    },
+    {
+      "name": "Legacy cover uses original exit class",
+      "passed": true
+    },
+    {
+      "name": "Opening duration remains one second",
+      "passed": true,
+      "evidence": {
+        "elapsedMs": 1036
+      }
+    },
+    {
+      "name": "Baseline reproduces pending opening timer after unmount",
+      "passed": true,
+      "evidence": {
+        "pending": 1
+      }
+    },
+    {
+      "name": "No browser runtime error",
+      "passed": true,
+      "evidence": []
+    }
+  ]
+}

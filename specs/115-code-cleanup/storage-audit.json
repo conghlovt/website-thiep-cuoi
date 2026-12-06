@@ -1,0 +1,110 @@
+[
+  {
+    "path": ".tmp-editor-audit/.tmp-screens-chrome-profile",
+    "kind": "qa-browser-profile",
+    "files": 735,
+    "bytes": 159402139
+  },
+  {
+    "path": ".tmp-editor-responsive/profile-chrome-profile",
+    "kind": "qa-browser-profile",
+    "files": 537,
+    "bytes": 108681093
+  },
+  {
+    "path": "scripts/__pycache__",
+    "kind": "python-bytecode",
+    "files": 1,
+    "bytes": 941
+  },
+  {
+    "path": "specs/111-codebase-cleanup/browser-checks/.tmp-screens-chrome-profile",
+    "kind": "qa-browser-profile",
+    "files": 972,
+    "bytes": 310428833
+  },
+  {
+    "path": "specs/111-codebase-cleanup/browser-checks/.tmp-screens-edge-profile",
+    "kind": "qa-browser-profile",
+    "files": 1271,
+    "bytes": 178668320
+  },
+  {
+    "path": "specs/112-editor-ui-hardening/browser-checks/.tmp-capture-chrome-profile",
+    "kind": "qa-browser-profile",
+    "files": 441,
+    "bytes": 113068474
+  },
+  {
+    "path": "specs/112-editor-ui-hardening/browser-checks/.tmp-data-truth-chrome-profile",
+    "kind": "qa-browser-profile",
+    "files": 834,
+    "bytes": 221448647
+  },
+  {
+    "path": "specs/112-editor-ui-hardening/browser-checks/.tmp-editor-chrome-profile",
+    "kind": "qa-browser-profile",
+    "files": 868,
+    "bytes": 182339512
+  },
+  {
+    "path": "specs/112-editor-ui-hardening/browser-checks/.tmp-editor-edge-profile",
+    "kind": "qa-browser-profile",
+    "files": 1140,
+    "bytes": 155370324
+  },
+  {
+    "path": "specs/112-editor-ui-hardening/browser-checks/.tmp-editor-loading-chrome-profile",
+    "kind": "qa-browser-profile",
+    "files": 587,
+    "bytes": 131394846
+  },
+  {
+    "path": "specs/112-editor-ui-hardening/browser-checks/.tmp-independent-editor-chrome-profile",
+    "kind": "qa-browser-profile",
+    "files": 805,
+    "bytes": 177412768
+  },
+  {
+    "path": "specs/112-editor-ui-hardening/browser-checks/.tmp-independent-editor-edge-profile",
+    "kind": "qa-browser-profile",
+    "files": 1559,
+    "bytes": 194654104
+  },
+  {
+    "path": "specs/113-editor-minimal/browser-checks/.tmp-minimal-chrome-profile",
+    "kind": "qa-browser-profile",
+    "files": 886,
+    "bytes": 194812825
+  },
+  {
+    "path": "specs/113-editor-minimal/browser-checks/.tmp-minimal-edge-profile",
+    "kind": "qa-browser-profile",
+    "files": 1464,
+    "bytes": 199503784
+  },
+  {
+    "path": "specs/113-editor-minimal/browser-checks/.tmp-minimal-loading-chrome-profile",
+    "kind": "qa-browser-profile",
+    "files": 588,
+    "bytes": 131122374
+  },
+  {
+    "path": "specs/113-editor-minimal/browser-checks/.tmp-truth-chrome-profile",
+    "kind": "qa-browser-profile",
+    "files": 733,
+    "bytes": 238583902
+  },
+  {
+    "path": "specs/114-lovea-editor-v2/browser-checks/.tmp-editor-v2-chrome-profile",
+    "kind": "qa-browser-profile",
+    "files": 1775,
+    "bytes": 575242229
+  },
+  {
+    "path": "specs/114-lovea-editor-v2/browser-checks/.tmp-editor-v2-edge-profile",
+    "kind": "qa-browser-profile",
+    "files": 2507,
+    "bytes": 802058010
+  }
+]

@@ -1,0 +1,482 @@
+diff --git a/THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/invitation/service/InvitationVersions.java b/THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/invitation/service/InvitationVersions.java
+index c6b29ed..e410e44 100644
+--- a/THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/invitation/service/InvitationVersions.java
++++ b/THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/invitation/service/InvitationVersions.java
+@@ -119,0 +120 @@ public class InvitationVersions {
++        var hiddenEventIds = WeddingEventRules.hiddenIds(settings.path("sharedData").path("events"));
+@@ -121,2 +122 @@ public class InvitationVersions {
+-            boolean eventHidden=false;
+-            if(!node.path("binding").isNull() && !node.path("eventId").asText().isBlank())for(var event:settings.path("sharedData").path("events"))if(node.path("eventId").asText().equals(event.path("id").asText()) && event.path("isVisible").isBoolean() && !event.path("isVisible").asBoolean())eventHidden=true;
++            boolean eventHidden = WeddingEventRules.isHiddenBinding(node, hiddenEventIds);
+@@ -147,2 +147 @@ public class InvitationVersions {
+-        var eventIds=new java.util.HashSet<String>();
+-        for(var event:shared.path("events"))if(event.path("id").asText().isBlank()||!eventIds.add(event.path("id").asText()))throw new BusinessValidationException("Mã sự kiện bị thiếu hoặc trùng nhau.");
++        var eventIds = WeddingEventRules.eventIds(shared.path("events"));
+@@ -171,22 +170 @@ public class InvitationVersions {
+-            for(var event:shared.path("events")) {
+-                if(event.hasNonNull("isVisible") && !event.path("isVisible").isBoolean())throw new BusinessValidationException("Trạng thái hiển thị sự kiện chưa hợp lệ.");
+-                if(event.hasNonNull("displayOrder") && (!event.path("displayOrder").isIntegralNumber() || event.path("displayOrder").asLong()<0 || event.path("displayOrder").asLong()>100000))throw new BusinessValidationException("Thứ tự sự kiện chưa hợp lệ.");
+-                if(event.path("eventType").asText().length()>120 || event.path("description").asText().length()>2000)throw new BusinessValidationException("Loại hoặc mô tả sự kiện vượt giới hạn.");
+-                // Hidden events stay recoverable in the snapshot but cannot be selected by guests.
+-                if(event.path("isVisible").isBoolean() && !event.path("isVisible").asBoolean())continue;
+-                java.time.LocalDate.parse(event.path("date").asText());
+-                if(event.path("title").asText().isBlank()) throw new BusinessValidationException("Sự kiện cần có tên.");
+-                if(!event.path("time").asText().matches("([01][0-9]|2[0-3]):[0-5][0-9]"))throw new BusinessValidationException("Giờ sự kiện chưa hợp lệ.");
+-                var zone=java.time.ZoneId.of(event.path("timezone").asText(mainZone.getId()));
+-                var local=java.time.LocalDateTime.of(java.time.LocalDate.parse(event.path("date").asText()),java.time.LocalTime.parse(event.path("time").asText()));
+-                if(zone.getRules().getValidOffsets(local).size()!=1)throw new BusinessValidationException("Giờ sự kiện bị trùng hoặc khuyết khi đổi giờ mùa. Hãy chọn giờ khác.");
+-                var endText=event.path("endTime").asText();
+-                if(!endText.isBlank()) {
+-                    if(!endText.matches("([01][0-9]|2[0-3]):[0-5][0-9]"))throw new BusinessValidationException("Giờ kết thúc sự kiện chưa hợp lệ.");
+-                    var endTime=java.time.LocalTime.parse(endText);
+-                    if(endTime.equals(local.toLocalTime()))throw new BusinessValidationException("Giờ kết thúc không được trùng giờ bắt đầu.");
+-                    var end=java.time.LocalDateTime.of(endTime.isBefore(local.toLocalTime())?local.toLocalDate().plusDays(1):local.toLocalDate(),endTime);
+-                    if(zone.getRules().getValidOffsets(end).size()!=1)throw new BusinessValidationException("Giờ kết thúc bị trùng hoặc khuyết khi đổi giờ mùa. Hãy chọn giờ khác.");
+-                    if(!end.atZone(zone).toInstant().isAfter(local.atZone(zone).toInstant()))throw new BusinessValidationException("Giờ kết thúc phải sau giờ bắt đầu.");
+-                }
+-            }
++            WeddingEventRules.validatePublication(shared.path("events"), mainZone);
+diff --git a/THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/invitation/service/WeddingEventRules.java b/THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/invitation/service/WeddingEventRules.java
+new file mode 100644
+index 0000000..fcd4f89
+--- /dev/null
++++ b/THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/invitation/service/WeddingEventRules.java
+@@ -0,0 +1,111 @@
++package vn.thiepcuoi.invitation.service;
++
++import tools.jackson.databind.JsonNode;
++import vn.thiepcuoi.common.exception.BusinessValidationException;
++
++import java.time.LocalDate;
++import java.time.LocalDateTime;
++import java.time.LocalTime;
++import java.time.ZoneId;
++import java.util.HashSet;
++import java.util.Set;
++import java.util.regex.Pattern;
++
++/** Shared event rules for publication and the frozen public RSVP policy. */
++public final class WeddingEventRules {
++    private static final Pattern TIME = Pattern.compile("([01][0-9]|2[0-3]):[0-5][0-9]");
++
++    private WeddingEventRules() {}
++
++    public static boolean isHidden(JsonNode event) {
++        return event.path("isVisible").isBoolean() && !event.path("isVisible").asBoolean();
++    }
++
++    public static Set<String> eventIds(JsonNode events) {
++        Set<String> ids = new HashSet<>();
++        for (var event : events) {
++            String id = event.path("id").asText();
++            if (id.isBlank() || !ids.add(id)) {
++                throw new BusinessValidationException("Mã sự kiện bị thiếu hoặc trùng nhau.");
++            }
++        }
++        return ids;
++    }
++
++    public static Set<String> hiddenIds(JsonNode events) {
++        Set<String> ids = new HashSet<>();
++        for (var event : events) {
++            if (isHidden(event)) ids.add(event.path("id").asText());
++        }
++        return ids;
++    }
++
++    public static boolean hasVisibleEvent(JsonNode events, String eventId) {
++        for (var event : events) {
++            if (eventId.equals(event.path("id").asText()) && !isHidden(event)) return true;
++        }
++        return false;
++    }
++
++    public static boolean isHiddenBinding(JsonNode node, Set<String> hiddenIds) {
++        String eventId = node.path("eventId").asText();
++        return !node.path("binding").isNull() && !eventId.isBlank() && hiddenIds.contains(eventId);
++    }
++
++    public static void validatePublication(JsonNode events, ZoneId mainZone) {
++        for (var event : events) {
++            validateMetadata(event);
++            // Hidden, unfinished events remain recoverable without exposing them to guests.
++            if (isHidden(event)) continue;
++
++            LocalDate date = LocalDate.parse(event.path("date").asText());
++            if (event.path("title").asText().isBlank()) {
++                throw new BusinessValidationException("Sự kiện cần có tên.");
++            }
++            String time = event.path("time").asText();
++            if (!TIME.matcher(time).matches()) {
++                throw new BusinessValidationException("Giờ sự kiện chưa hợp lệ.");
++            }
++            ZoneId zone = ZoneId.of(event.path("timezone").asText(mainZone.getId()));
++            LocalDateTime start = LocalDateTime.of(date, LocalTime.parse(time));
++            requireUnambiguousTime(start, zone, "Giờ sự kiện bị trùng hoặc khuyết khi đổi giờ mùa. Hãy chọn giờ khác.");
++            validateEndTime(event.path("endTime").asText(), start, zone);
++        }
++    }
++
++    private static void validateMetadata(JsonNode event) {
++        if (event.hasNonNull("isVisible") && !event.path("isVisible").isBoolean()) {
++            throw new BusinessValidationException("Trạng thái hiển thị sự kiện chưa hợp lệ.");
++        }
++        var order = event.path("displayOrder");
++        if (event.hasNonNull("displayOrder") && (!order.isIntegralNumber() || order.asLong() < 0 || order.asLong() > 100000)) {
++            throw new BusinessValidationException("Thứ tự sự kiện chưa hợp lệ.");
++        }
++        if (event.path("eventType").asText().length() > 120 || event.path("description").asText().length() > 2000) {
++            throw new BusinessValidationException("Loại hoặc mô tả sự kiện vượt giới hạn.");
++        }
++    }
++
++    private static void validateEndTime(String value, LocalDateTime start, ZoneId zone) {
++        if (value.isBlank()) return;
++        if (!TIME.matcher(value).matches()) {
++            throw new BusinessValidationException("Giờ kết thúc sự kiện chưa hợp lệ.");
++        }
++        LocalTime time = LocalTime.parse(value);
++        if (time.equals(start.toLocalTime())) {
++            throw new BusinessValidationException("Giờ kết thúc không được trùng giờ bắt đầu.");
++        }
++        LocalDate date = time.isBefore(start.toLocalTime()) ? start.toLocalDate().plusDays(1) : start.toLocalDate();
++        LocalDateTime end = LocalDateTime.of(date, time);
++        requireUnambiguousTime(end, zone, "Giờ kết thúc bị trùng hoặc khuyết khi đổi giờ mùa. Hãy chọn giờ khác.");
++        if (!end.atZone(zone).toInstant().isAfter(start.atZone(zone).toInstant())) {
++            throw new BusinessValidationException("Giờ kết thúc phải sau giờ bắt đầu.");
++        }
++    }
++
++    private static void requireUnambiguousTime(LocalDateTime local, ZoneId zone, String message) {
++        if (zone.getRules().getValidOffsets(local).size() != 1) {
++            throw new BusinessValidationException(message);
++        }
++    }
++}
+diff --git a/THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/rsvp/service/RsvpService.java b/THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/rsvp/service/RsvpService.java
+index 3b5d0d3..eca49fb 100644
+--- a/THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/rsvp/service/RsvpService.java
++++ b/THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/rsvp/service/RsvpService.java
+@@ -14,0 +15 @@ import vn.thiepcuoi.invitation.entity.WeddingInvitationEntity;
++import vn.thiepcuoi.invitation.service.WeddingEventRules;
+@@ -19,0 +21,4 @@ import java.util.UUID;
++import java.time.DateTimeException;
++import java.time.LocalDate;
++import java.time.ZoneId;
++import java.util.regex.Pattern;
+@@ -22,0 +28 @@ public class RsvpService {
++    private static final Pattern GUEST_TOKEN = Pattern.compile("[A-Za-z0-9_-]{16,80}");
+@@ -35 +41,2 @@ public class RsvpService {
+-        this.guests=guests; this.json=json;
++        this.guests = guests;
++        this.json = json;
+@@ -40,26 +47,4 @@ public class RsvpService {
+-        var invitation=requirePublished(request.invitationId());
+-        var settings=publishedSettings(invitation);
+-        if(request.wishOnly()) {
+-            if(!settings.path("wishesEnabled").asBoolean(true) || request.wishMessage()==null || request.wishMessage().isBlank())throw new BusinessValidationException("Lời chúc chưa được bật hoặc còn trống.");
+-            if(!"NONE".equals(request.attendanceStatus()))throw new BusinessValidationException("Lời chúc riêng không được tạo xác nhận tham dự.");
+-        } else {
+-            if(!settings.path("rsvpEnabled").asBoolean(true))throw new BusinessValidationException("Thiệp đang tắt xác nhận tham dự.");
+-            if(!java.util.List.of("ATTENDING","DECLINED").contains(request.attendanceStatus()))throw new BusinessValidationException("Chọn tham dự hoặc không thể tham dự.");
+-            if("ATTENDING".equals(request.attendanceStatus()) && (request.attendeeCount()<1 || request.attendeeCount()>10))throw new BusinessValidationException("Số người tham dự phải từ 1 đến 10.");
+-            var deadline=settings.path("rsvpDeadline").asText("");
+-            if(!deadline.isBlank()) {
+-                try {
+-                    var zone=java.time.ZoneId.of(settings.path("sharedData").path("timezone").asText("Asia/Ho_Chi_Minh"));
+-                    if(java.time.LocalDate.now(zone).isAfter(java.time.LocalDate.parse(deadline)))throw new BusinessValidationException("Đã qua hạn xác nhận. Vui lòng liên hệ người gửi thiệp.");
+-                }catch(java.time.DateTimeException invalid){throw new BusinessValidationException("Thời hạn xác nhận chưa được cấu hình hợp lệ.");}
+-            }
+-        }
+-        if(request.wishMessage()!=null && !request.wishMessage().isBlank() && !settings.path("wishesEnabled").asBoolean(true))throw new BusinessValidationException("Thiệp đang tắt lời chúc.");
+-        UUID guestId=null;
+-        if(request.guestToken()!=null && !request.guestToken().isBlank()) {
+-            if(!request.guestToken().matches("[A-Za-z0-9_-]{16,80}"))throw new ResourceNotFoundException("Link khách mời không còn hợp lệ.");
+-            var guest=guests.findByInviteToken(request.guestToken()).filter(value -> value.getInvitationId().equals(request.invitationId()))
+-                .orElseThrow(() -> new ResourceNotFoundException("Link khách mời không còn hợp lệ."));
+-            guestId=guest.getId();
+-        }
+-        if(request.guestId()!=null && !request.guestId().equals(guestId))throw new BusinessValidationException("Dùng link riêng của khách để liên kết phản hồi.");
++        var invitation = requirePublished(request.invitationId());
++        var settings = publishedSettings(invitation);
++        validateResponsePolicy(request, settings);
++        UUID guestId = resolveGuestId(request);
+@@ -67,2 +52,3 @@ public class RsvpService {
+-            boolean found=false;for(var event:settings.path("sharedData").path("events"))if(request.eventId().equals(event.path("id").asText()) && !(event.path("isVisible").isBoolean() && !event.path("isVisible").asBoolean()))found=true;
+-            if(!found)throw new BusinessValidationException("Sự kiện không thuộc phiên bản thiệp đang công khai.");
++            if (!WeddingEventRules.hasVisibleEvent(settings.path("sharedData").path("events"), request.eventId())) {
++                throw new BusinessValidationException("Sự kiện không thuộc phiên bản thiệp đang công khai.");
++            }
+@@ -77,2 +63,3 @@ public class RsvpService {
+-        entity.setEventId(request.eventId()); entity.setResponseKind(request.wishOnly()?"WISH":"RSVP");
+-        entity.setWishStatus(settings.path("wishModeration").asBoolean(false)?"PENDING":"VISIBLE");
++        entity.setEventId(request.eventId());
++        entity.setResponseKind(request.wishOnly() ? "WISH" : "RSVP");
++        entity.setWishStatus(settings.path("wishModeration").asBoolean(false) ? "PENDING" : "VISIBLE");
+@@ -87,0 +75,56 @@ public class RsvpService {
++    private void validateResponsePolicy(SubmitRsvpRequest request, JsonNode settings) {
++        if (request.wishOnly()) {
++            if (!settings.path("wishesEnabled").asBoolean(true) || request.wishMessage() == null || request.wishMessage().isBlank()) {
++                throw new BusinessValidationException("Lời chúc chưa được bật hoặc còn trống.");
++            }
++            if (!"NONE".equals(request.attendanceStatus())) {
++                throw new BusinessValidationException("Lời chúc riêng không được tạo xác nhận tham dự.");
++            }
++        } else {
++            if (!settings.path("rsvpEnabled").asBoolean(true)) {
++                throw new BusinessValidationException("Thiệp đang tắt xác nhận tham dự.");
++            }
++            if (!List.of("ATTENDING", "DECLINED").contains(request.attendanceStatus())) {
++                throw new BusinessValidationException("Chọn tham dự hoặc không thể tham dự.");
++            }
++            if ("ATTENDING".equals(request.attendanceStatus()) && (request.attendeeCount() < 1 || request.attendeeCount() > 10)) {
++                throw new BusinessValidationException("Số người tham dự phải từ 1 đến 10.");
++            }
++            validateDeadline(settings);
++        }
++        if (request.wishMessage() != null && !request.wishMessage().isBlank() && !settings.path("wishesEnabled").asBoolean(true)) {
++            throw new BusinessValidationException("Thiệp đang tắt lời chúc.");
++        }
++    }
++
++    private void validateDeadline(JsonNode settings) {
++        String deadline = settings.path("rsvpDeadline").asText("");
++        if (deadline.isBlank()) return;
++        try {
++            ZoneId zone = ZoneId.of(settings.path("sharedData").path("timezone").asText("Asia/Ho_Chi_Minh"));
++            if (LocalDate.now(zone).isAfter(LocalDate.parse(deadline))) {
++                throw new BusinessValidationException("Đã qua hạn xác nhận. Vui lòng liên hệ người gửi thiệp.");
++            }
++        } catch (DateTimeException invalid) {
++            throw new BusinessValidationException("Thời hạn xác nhận chưa được cấu hình hợp lệ.");
++        }
++    }
++
++    private UUID resolveGuestId(SubmitRsvpRequest request) {
++        UUID guestId = null;
++        String token = request.guestToken();
++        if (token != null && !token.isBlank()) {
++            if (!GUEST_TOKEN.matcher(token).matches()) {
++                throw new ResourceNotFoundException("Link khách mời không còn hợp lệ.");
++            }
++            guestId = guests.findByInviteToken(token)
++                    .filter(guest -> guest.getInvitationId().equals(request.invitationId()))
++                    .orElseThrow(() -> new ResourceNotFoundException("Link khách mời không còn hợp lệ."))
++                    .getId();
++        }
++        if (request.guestId() != null && !request.guestId().equals(guestId)) {
++            throw new BusinessValidationException("Dùng link riêng của khách để liên kết phản hồi.");
++        }
++        return guestId;
++    }
++
+diff --git a/THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/CineLoveEditorPage.tsx b/THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/CineLoveEditorPage.tsx
+index 6a86247..f8c4239 100644
+--- a/THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/CineLoveEditorPage.tsx
++++ b/THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/CineLoveEditorPage.tsx
+@@ -3,0 +4 @@ import { equalDesignState, expandDateBindings, sharedPatchBindings } from './edi
++import { EditorPhotoTray } from './EditorPhotoTray';
+@@ -504 +504,0 @@ function CineLoveEditorWorkspace({ accountScope }: { accountScope: string }) {
+-  const [hoveredSlotNodeId, setHoveredSlotNodeId] = useState<string | null>(null);
+@@ -3722,70 +3722,6 @@ function CineLoveEditorWorkspace({ accountScope }: { accountScope: string }) {
+-          {nodes.filter((n) => n.type === 'photo').length > 0 && (
+-            <details className="editor-photo-tray">
+-              <summary>Vị trí ảnh <span>{nodes.filter(n => n.type === 'photo').length}</span><ChevronDown size={15} aria-hidden="true" /></summary>
+-            <div className="editor-photo-slots z-10 mb-2 flex max-w-[500px] w-full items-center gap-2 overflow-x-auto rounded-2xl border border-black/10 bg-white/95 px-3 py-1.5 shadow-sm backdrop-blur-md" role="group" aria-label="Chọn vị trí ảnh trên thiệp">
+-              <span className="shrink-0 text-[10px] font-extrabold uppercase tracking-wider text-gray-500">
+-                Vị trí ảnh:
+-              </span>
+-              <div className="flex items-center gap-1.5">
+-                {nodes
+-                  .filter((n) => n.type === 'photo')
+-                  .map((photoNode, idx) => {
+-                    const slotNum = photoNode.photoSlotIndex || idx + 1;
+-                    const isCover = slotNum === 1;
+-                    const slotTitle = isCover ? 'Ảnh bìa' : `Ảnh ${String(slotNum).padStart(2, '0')}`;
+-                    const isSelected = selectedNodeId === photoNode.nodeId;
+-                    const isHovered = hoveredSlotNodeId === photoNode.nodeId;
+-                    const overrideImg = page.designState[photoNode.nodeId]?.imageUrl;
+-                    const displayImg = overrideImg || photoNode.defaultImageUrl;
+-
+-                    return (
+-                      <button
+-                        key={photoNode.nodeId}
+-                        type="button"
+-                        aria-pressed={isSelected}
+-                        aria-label={`Chỉnh ${slotTitle.toLowerCase()}: ${photoNode.label}`}
+-                        onMouseEnter={() => setHoveredSlotNodeId(photoNode.nodeId)}
+-                        onMouseLeave={() => setHoveredSlotNodeId(null)}
+-                        onClick={() => {
+-                          handleOpenNodeInspector(photoNode.nodeId);
+-                        }}
+-                        className={`group relative flex shrink-0 cursor-pointer items-center gap-1.5 rounded-xl border p-1 transition ${
+-                          isSelected
+-                            ? 'border-[#e11d48] bg-rose-50 ring-2 ring-rose-200'
+-                            : isHovered
+-                            ? 'border-rose-300 bg-gray-50'
+-                            : 'border-gray-200 bg-white hover:border-gray-300'
+-                        }`}
+-                        title={`${slotTitle}: ${photoNode.label} (${photoNode.width}×${photoNode.height}px) - Bấm để căn cúp`}
+-                      >
+-                        <div className="relative h-7 w-7 shrink-0 overflow-hidden rounded-lg bg-gray-100">
+-                          {displayImg ? (
+-                            <img
+-                              src={displayImg}
+-                              alt={slotTitle}
+-                              className="h-full w-full object-cover"
+-                            />
+-                          ) : (
+-                            <div className="flex h-full w-full items-center justify-center text-gray-400">
+-                              <ImageIcon className="h-3.5 w-3.5" />
+-                            </div>
+-                          )}
+-                          {overrideImg && (
+-                            <span className="absolute bottom-0 right-0 h-2 w-2 rounded-full bg-emerald-500 ring-1 ring-white" />
+-                          )}
+-                        </div>
+-                        <div className="pr-1 text-left">
+-                          <p className="text-[10px] font-bold text-gray-800 leading-tight">
+-                            {slotTitle}
+-                          </p>
+-                          <span className="text-[9px] text-gray-500">
+-                            {overrideImg ? 'Đã đổi' : 'Mẫu'}
+-                          </span>
+-                        </div>
+-                      </button>
+-                    );
+-                  })}
+-              </div>
+-          </div>
+-            </details>
+-          )}
++          <EditorPhotoTray
++            nodes={nodes}
++            designState={page.designState}
++            selectedNodeId={selectedNodeId}
++            onSelectNode={handleOpenNodeInspector}
++          />
+diff --git a/THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorPhotoTray.tsx b/THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorPhotoTray.tsx
+new file mode 100644
+index 0000000..da01aca
+--- /dev/null
++++ b/THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorPhotoTray.tsx
+@@ -0,0 +1,87 @@
++import { useState } from 'react';
++import { ChevronDown, Image as ImageIcon } from 'lucide-react';
++import type { CineLoveNodeMeta, CineLoveNodeOverride } from './cineLoveTypes';
++import { resolveEditorImageUrl } from './editorMedia';
++
++interface EditorPhotoTrayProps {
++  nodes: CineLoveNodeMeta[];
++  designState: Record<string, CineLoveNodeOverride>;
++  selectedNodeId: string | null;
++  onSelectNode: (nodeId: string) => void;
++}
++
++export function EditorPhotoTray({ nodes, designState, selectedNodeId, onSelectNode }: EditorPhotoTrayProps) {
++  const [hoveredSlotNodeId, setHoveredSlotNodeId] = useState<string | null>(null);
++  const photos = nodes.filter(node => node.type === 'photo');
++  if (photos.length === 0) return null;
++
++  return (
++    <details className="editor-photo-tray">
++      <summary>Vị trí ảnh <span>{photos.length}</span><ChevronDown size={15} aria-hidden="true" /></summary>
++      <div className="editor-photo-slots z-10 mb-2 flex max-w-[500px] w-full items-center gap-2 overflow-x-auto rounded-2xl border border-black/10 bg-white/95 px-3 py-1.5 shadow-sm backdrop-blur-md" role="group" aria-label="Chọn vị trí ảnh trên thiệp">
++        <span className="shrink-0 text-[10px] font-extrabold uppercase tracking-wider text-gray-500">
++          Vị trí ảnh:
++        </span>
++        <div className="flex items-center gap-1.5">
++          {photos
++            .map((photoNode, idx) => {
++              const slotNum = photoNode.photoSlotIndex || idx + 1;
++              const isCover = slotNum === 1;
++              const slotTitle = isCover ? 'Ảnh bìa' : `Ảnh ${String(slotNum).padStart(2, '0')}`;
++              const isSelected = selectedNodeId === photoNode.nodeId;
++              const isHovered = hoveredSlotNodeId === photoNode.nodeId;
++              const overrideImg = designState[photoNode.nodeId]?.imageUrl;
++              const displayImg = overrideImg || photoNode.defaultImageUrl;
++
++              return (
++                <button
++                  key={photoNode.nodeId}
++                  type="button"
++                  aria-pressed={isSelected}
++                  aria-label={`Chỉnh ${slotTitle.toLowerCase()}: ${photoNode.label}`}
++                  onMouseEnter={() => setHoveredSlotNodeId(photoNode.nodeId)}
++                  onMouseLeave={() => setHoveredSlotNodeId(null)}
++                  onClick={() => {
++                    onSelectNode(photoNode.nodeId);
++                  }}
++                  className={`group relative flex shrink-0 cursor-pointer items-center gap-1.5 rounded-xl border p-1 transition ${
++                    isSelected
++                      ? 'border-[#e11d48] bg-rose-50 ring-2 ring-rose-200'
++                      : isHovered
++                      ? 'border-rose-300 bg-gray-50'
++                      : 'border-gray-200 bg-white hover:border-gray-300'
++                  }`}
++                  title={`${slotTitle}: ${photoNode.label} (${photoNode.width}×${photoNode.height}px) - Bấm để căn cúp`}
++                >
++                  <div className="relative h-7 w-7 shrink-0 overflow-hidden rounded-lg bg-gray-100">
++                    {displayImg ? (
++                      <img
++                        src={resolveEditorImageUrl(displayImg)}
++                        alt={slotTitle}
++                        className="h-full w-full object-cover"
++                      />
++                    ) : (
++                      <div className="flex h-full w-full items-center justify-center text-gray-400">
++                        <ImageIcon className="h-3.5 w-3.5" />
++                      </div>
++                    )}
++                    {overrideImg && (
++                      <span className="absolute bottom-0 right-0 h-2 w-2 rounded-full bg-emerald-500 ring-1 ring-white" />
++                    )}
++                  </div>
++                  <div className="pr-1 text-left">
++                    <p className="text-[10px] font-bold text-gray-800 leading-tight">
++                      {slotTitle}
++                    </p>
++                    <span className="text-[9px] text-gray-500">
++                      {overrideImg ? 'Đã đổi' : 'Mẫu'}
++                    </span>
++                  </div>
++                </button>
++              );
++            })}
++        </div>
++      </div>
++    </details>
++  );
++}
+diff --git a/THIEP_CUOI_ONL/fe/web/src/features/invitation/ChineseLuxuryInvitation.tsx b/THIEP_CUOI_ONL/fe/web/src/features/invitation/ChineseLuxuryInvitation.tsx
+index 1bcf60c..101b314 100644
+--- a/THIEP_CUOI_ONL/fe/web/src/features/invitation/ChineseLuxuryInvitation.tsx
++++ b/THIEP_CUOI_ONL/fe/web/src/features/invitation/ChineseLuxuryInvitation.tsx
+@@ -187,2 +187,5 @@ export function ChineseLuxuryInvitation({
+-  const [opened, setOpened] = useState(skipCover);
+-  const [coverGone, setCoverGone] = useState(skipCover);
++  const [coverPhase, setCoverPhase] = useState<'closed' | 'opening' | 'open'>(skipCover ? 'open' : 'closed');
++  // Once bypassed, keep the cover open even if the prop is later removed.
++  if (skipCover && coverPhase !== 'open') setCoverPhase('open');
++  const opened = coverPhase !== 'closed';
++  const coverGone = coverPhase === 'open';
+@@ -190,0 +194,6 @@ export function ChineseLuxuryInvitation({
++  useEffect(() => {
++    if (coverPhase !== 'opening') return;
++    const timer = window.setTimeout(() => setCoverPhase('open'), 1000);
++    return () => window.clearTimeout(timer);
++  }, [coverPhase]);
++
+@@ -301,2 +310,2 @@ export function ChineseLuxuryInvitation({
+-    setOpened(true);
+-    window.setTimeout(() => setCoverGone(true), 1000);
++    if (coverPhase !== 'closed') return;
++    setCoverPhase('opening');
+@@ -307,7 +315,0 @@ export function ChineseLuxuryInvitation({
+-  useEffect(() => {
+-    if (skipCover) {
+-      setOpened(true);
+-      setCoverGone(true);
+-    }
+-  }, [skipCover]);
+-

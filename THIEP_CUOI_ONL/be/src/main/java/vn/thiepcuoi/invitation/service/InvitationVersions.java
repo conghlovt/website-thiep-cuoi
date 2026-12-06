@@ -117,9 +117,9 @@ public class InvitationVersions {
         var personalized = new java.util.HashSet<String>();
         for (var field : settings.path("sharedData").path("personalizedFields")) personalized.add(field.asText());
         boolean customPhoto = false;
+        var hiddenEventIds = WeddingEventRules.hiddenIds(settings.path("sharedData").path("events"));
         for (var node : doc.path("designState")) {
-            boolean eventHidden=false;
-            if(!node.path("binding").isNull() && !node.path("eventId").asText().isBlank())for(var event:settings.path("sharedData").path("events"))if(node.path("eventId").asText().equals(event.path("id").asText()) && event.path("isVisible").isBoolean() && !event.path("isVisible").asBoolean())eventHidden=true;
+            boolean eventHidden = WeddingEventRules.isHiddenBinding(node, hiddenEventIds);
             if (!node.path("hidden").asBoolean(false) && !eventHidden && !node.path("bindingError").asText("").isBlank()) throw new BusinessValidationException("Ngày hoặc giờ trên thiệp chưa hợp lệ. Hãy sửa nội dung đang liên kết trước khi xuất bản.");
             if (!node.path("imageUrl").asText("").isBlank()) customPhoto = true;
         }
@@ -144,8 +144,7 @@ public class InvitationVersions {
         var covered=new java.util.HashSet<String>();for(var field:manifest.path("semanticFields"))covered.add(field.asText());
         for(var node:doc.path("designState"))if(node.hasNonNull("binding"))covered.add(node.path("binding").asText());
         if(!confirmWarnings)for(var field:shared.path("personalizedFields"))if(java.util.List.of("brideName","groomName","weddingDate").contains(field.asText())&&!covered.contains(field.asText()))throw new BusinessValidationException("Có ô tên hoặc ngày chưa được liên kết. Hãy kiểm tra bìa và thân thiệp, sửa thủ công hoặc liên kết dữ liệu rồi xác nhận trước khi xuất bản.");
-        var eventIds=new java.util.HashSet<String>();
-        for(var event:shared.path("events"))if(event.path("id").asText().isBlank()||!eventIds.add(event.path("id").asText()))throw new BusinessValidationException("Mã sự kiện bị thiếu hoặc trùng nhau.");
+        var eventIds = WeddingEventRules.eventIds(shared.path("events"));
         for(var entry:doc.path("designState").properties()) {
             if(!declared.containsKey(entry.getKey()) || !declared.get(entry.getKey()).equals(entry.getValue().path("type").asText())) throw new BusinessValidationException("Có mục thiết kế không thuộc mẫu đang chọn. Hãy kiểm tra bản nháp hoặc khôi phục bản sao lưu.");
             var node=entry.getValue();
@@ -168,28 +167,7 @@ public class InvitationVersions {
             var date=java.time.LocalDate.parse(shared.path("weddingDate").asText());
             var mainZone=java.time.ZoneId.of(shared.path("timezone").asText("Asia/Ho_Chi_Minh"));
             if(!date.equals(entity.getWeddingDate().atZone(mainZone).toLocalDate()))throw new BusinessValidationException("Ngày cưới trong bản nháp chưa khớp ngày xuất bản.");
-            for(var event:shared.path("events")) {
-                if(event.hasNonNull("isVisible") && !event.path("isVisible").isBoolean())throw new BusinessValidationException("Trạng thái hiển thị sự kiện chưa hợp lệ.");
-                if(event.hasNonNull("displayOrder") && (!event.path("displayOrder").isIntegralNumber() || event.path("displayOrder").asLong()<0 || event.path("displayOrder").asLong()>100000))throw new BusinessValidationException("Thứ tự sự kiện chưa hợp lệ.");
-                if(event.path("eventType").asText().length()>120 || event.path("description").asText().length()>2000)throw new BusinessValidationException("Loại hoặc mô tả sự kiện vượt giới hạn.");
-                // Hidden events stay recoverable in the snapshot but cannot be selected by guests.
-                if(event.path("isVisible").isBoolean() && !event.path("isVisible").asBoolean())continue;
-                java.time.LocalDate.parse(event.path("date").asText());
-                if(event.path("title").asText().isBlank()) throw new BusinessValidationException("Sự kiện cần có tên.");
-                if(!event.path("time").asText().matches("([01][0-9]|2[0-3]):[0-5][0-9]"))throw new BusinessValidationException("Giờ sự kiện chưa hợp lệ.");
-                var zone=java.time.ZoneId.of(event.path("timezone").asText(mainZone.getId()));
-                var local=java.time.LocalDateTime.of(java.time.LocalDate.parse(event.path("date").asText()),java.time.LocalTime.parse(event.path("time").asText()));
-                if(zone.getRules().getValidOffsets(local).size()!=1)throw new BusinessValidationException("Giờ sự kiện bị trùng hoặc khuyết khi đổi giờ mùa. Hãy chọn giờ khác.");
-                var endText=event.path("endTime").asText();
-                if(!endText.isBlank()) {
-                    if(!endText.matches("([01][0-9]|2[0-3]):[0-5][0-9]"))throw new BusinessValidationException("Giờ kết thúc sự kiện chưa hợp lệ.");
-                    var endTime=java.time.LocalTime.parse(endText);
-                    if(endTime.equals(local.toLocalTime()))throw new BusinessValidationException("Giờ kết thúc không được trùng giờ bắt đầu.");
-                    var end=java.time.LocalDateTime.of(endTime.isBefore(local.toLocalTime())?local.toLocalDate().plusDays(1):local.toLocalDate(),endTime);
-                    if(zone.getRules().getValidOffsets(end).size()!=1)throw new BusinessValidationException("Giờ kết thúc bị trùng hoặc khuyết khi đổi giờ mùa. Hãy chọn giờ khác.");
-                    if(!end.atZone(zone).toInstant().isAfter(local.atZone(zone).toInstant()))throw new BusinessValidationException("Giờ kết thúc phải sau giờ bắt đầu.");
-                }
-            }
+            WeddingEventRules.validatePublication(shared.path("events"), mainZone);
         }catch(java.time.DateTimeException invalid){throw new BusinessValidationException("Ngày, giờ hoặc múi giờ sự kiện không hợp lệ.");}
     }
 

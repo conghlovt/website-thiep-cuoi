@@ -1,0 +1,2 @@
+const fs=require('node:fs'),path=require('node:path'),base=require('../../114-lovea-editor-v2/browser-checks/browser.cjs');
+exports.connect=async()=>{const b=await base.connect();b.shot=async name=>{const dir=path.join(__dirname,'screens');fs.mkdirSync(dir,{recursive:true});const r=await b.send('Page.captureScreenshot',{format:'png',fromSurface:true});fs.writeFileSync(path.join(dir,name+'.png'),Buffer.from(r.data,'base64'))};return b};

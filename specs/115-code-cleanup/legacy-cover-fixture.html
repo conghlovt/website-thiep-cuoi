@@ -1,0 +1,14 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>QA legacy cover</title><body style="margin:0"><div id="root"></div><script type="module">
+import React from 'react';
+import {createRoot} from 'react-dom/client';
+import {ChineseLuxuryInvitation} from '/src/features/invitation/ChineseLuxuryInvitation.tsx';
+import {INITIAL_EDITOR_DATA} from '/src/features/editor/editorConstants.ts';
+import '/src/styles/tokens.css';
+const originalSet=window.setTimeout.bind(window),originalClear=window.clearTimeout.bind(window);
+window.__qaTimers=new Set();
+window.setTimeout=(fn,delay,...args)=>{let id;id=originalSet(()=>{window.__qaTimers.delete(id);fn(...args)},delay);if(delay===1000)window.__qaTimers.add(id);return id};
+window.clearTimeout=id=>{window.__qaTimers.delete(id);return originalClear(id)};
+const data={...INITIAL_EDITOR_DATA,groomFullName:'Chú rể QA',brideFullName:'Cô dâu QA',groomShortName:'Nam QA',brideShortName:'Nữ QA',date:'2050-05-20',time:'12:00',heroPhoto:'',groomPhoto:'',bridePhoto:'',galleryImages:[],showPhotos:false,showGallery:false,showBank:false,bankAccounts:[],showRsvp:false,showGuestbook:false,showCountdown:false,ceremonies:[],timelineEvents:[],customOverrides:{},musicTrackId:''};
+function Fixture(){const [skip,setSkip]=React.useState(false),[mounted,setMounted]=React.useState(true);window.__qaSetSkip=setSkip;window.__qaSetMounted=setMounted;return React.createElement('div',{style:{maxWidth:500,margin:'auto'}},mounted?React.createElement(ChineseLuxuryInvitation,{data,skipCover:skip}):null)}
+createRoot(document.getElementById('root')).render(React.createElement(Fixture));
+</script></body></html>

@@ -1,0 +1,141 @@
+ M .gitignore
+ M THIEP_CUOI_ONL/be/pom.xml
+ M THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/common/config/SecurityConfig.java
+ M THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/common/exception/GlobalExceptionHandler.java
+ M THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/guest/controller/GuestController.java
+ M THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/guest/entity/GuestEntity.java
+ M THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/guest/service/GuestService.java
+ M THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/invitation/controller/WeddingInvitationController.java
+ M THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/invitation/dto/InvitationResponse.java
+ M THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/invitation/dto/SaveInvitationRequest.java
+ M THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/invitation/entity/WeddingInvitationEntity.java
+ M THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/invitation/mapper/WeddingInvitationMapper.java
+ M THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/invitation/repository/WeddingInvitationRepository.java
+ M THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/invitation/service/WeddingInvitationService.java
+ M THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/media/controller/MediaController.java
+ M THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/media/service/MediaService.java
+ M THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/rsvp/controller/RsvpController.java
+ M THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/rsvp/dto/GuestResponseDto.java
+ M THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/rsvp/dto/SubmitRsvpRequest.java
+ M THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/rsvp/entity/GuestResponseEntity.java
+ M THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/rsvp/repository/GuestResponseRepository.java
+ M THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/rsvp/service/RsvpService.java
+ M THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/template/entity/WeddingTemplateEntity.java
+ M THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/template/service/WeddingTemplateService.java
+ M THIEP_CUOI_ONL/be/src/main/resources/application.yml
+ M THIEP_CUOI_ONL/be/src/test/java/vn/thiepcuoi/auth/oauth/OAuthSecurityFlowTest.java
+ M THIEP_CUOI_ONL/be/src/test/java/vn/thiepcuoi/invitation/service/WeddingInvitationServiceTest.java
+ M THIEP_CUOI_ONL/be/src/test/java/vn/thiepcuoi/media/service/MediaServiceTest.java
+ M THIEP_CUOI_ONL/be/src/test/java/vn/thiepcuoi/rsvp/OwnerRsvpSecurityTest.java
+ M THIEP_CUOI_ONL/be/start-local.ps1
+ D THIEP_CUOI_ONL/fe/README.md
+ M THIEP_CUOI_ONL/fe/web/.gitignore
+ M THIEP_CUOI_ONL/fe/web/package-lock.json
+ M THIEP_CUOI_ONL/fe/web/package.json
+ M THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/DashboardEngagement.tsx
+ M THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/dashboardData.ts
+ M THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/CineLoveEditorPage.tsx
+ M THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/DESIGN.md
+ M THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorToolbar.tsx
+ M THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveAutosave.ts
+ M THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveCanvasBridge.ts
+ M THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveSaveSupport.ts
+ M THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveTypes.ts
+ M THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editor-workspace.css
+ M THIEP_CUOI_ONL/fe/web/src/features/invitation/ChineseLuxuryInvitation.tsx
+ M THIEP_CUOI_ONL/fe/web/src/features/invitation/legacyTemplatePreparation.ts
+ M THIEP_CUOI_ONL/fe/web/src/features/invitation/sourceOpening.ts
+ M THIEP_CUOI_ONL/fe/web/src/features/invitation/templateDomSync.ts
+ M THIEP_CUOI_ONL/fe/web/src/features/invitation/weddingCoverV5.ts
+ M THIEP_CUOI_ONL/fe/web/src/pages/InvitationViewPage.tsx
+ M THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts
+ M THIEP_CUOI_ONL/fe/web/src/services/invitationService.ts
+ M THIEP_CUOI_ONL/fe/web/src/services/rsvpService.ts
+ M THIEP_CUOI_ONL/fe/web/vite.config.ts
+ D THIEP_CUOI_ONL/start-admin.bat
+ D THIEP_CUOI_ONL/start-all.bat
+ D THIEP_CUOI_ONL/start-backend.bat
+ D THIEP_CUOI_ONL/start-frontend.bat
+ M graphify-out/.graphify_analysis.json
+ M graphify-out/.graphify_partition_cache.json
+ M graphify-out/graph.html
+ M graphify-out/graph.json
+ M graphify-out/manifest.json
+?? THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/common/exception/RevisionConflictException.java
+?? THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/guest/controller/PublicGuestController.java
+?? THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/guest/dto/PublicGuestResponse.java
+?? THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/invitation/dto/InvitationDraftSnapshot.java
+?? THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/invitation/dto/InvitationRevisionResponse.java
+?? THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/invitation/dto/PublishInvitationRequest.java
+?? THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/invitation/entity/InvitationRevisionEntity.java
+?? THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/invitation/repository/InvitationRevisionRepository.java
+?? THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/invitation/service/InvitationRevisionStore.java
+?? THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/invitation/service/InvitationVersions.java
+?? THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/media/dto/MediaAssetResponse.java
+?? THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/media/entity/
+?? THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/media/repository/
+?? THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/media/service/MediaFiles.java
+?? THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/media/service/MediaReadTokens.java
+?? THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/rsvp/dto/ModerateWishRequest.java
+?? THIEP_CUOI_ONL/be/src/main/java/vn/thiepcuoi/template/config/EditorManifestInitializer.java
+?? THIEP_CUOI_ONL/be/src/main/resources/db/migration/V12__separate_invitation_versions.sql
+?? THIEP_CUOI_ONL/be/src/main/resources/db/migration/V13__owned_media_library.sql
+?? THIEP_CUOI_ONL/be/src/main/resources/db/migration/V14__template_editor_manifests.sql
+?? THIEP_CUOI_ONL/be/src/main/resources/db/migration/V15__invitation_revision_history.sql
+?? THIEP_CUOI_ONL/be/src/main/resources/db/migration/V16__invitation_engagement_settings.sql
+?? THIEP_CUOI_ONL/be/src/test/java/vn/thiepcuoi/common/
+?? THIEP_CUOI_ONL/be/src/test/java/vn/thiepcuoi/guest/
+?? THIEP_CUOI_ONL/be/src/test/java/vn/thiepcuoi/invitation/service/EditorDatabaseFlowTest.java
+?? THIEP_CUOI_ONL/be/src/test/java/vn/thiepcuoi/invitation/service/InvitationDraftSnapshotTest.java
+?? THIEP_CUOI_ONL/be/src/test/java/vn/thiepcuoi/invitation/service/InvitationEventValidationTest.java
+?? THIEP_CUOI_ONL/be/src/test/java/vn/thiepcuoi/invitation/service/InvitationVersionSafetyTest.java
+?? THIEP_CUOI_ONL/be/src/test/java/vn/thiepcuoi/rsvp/RsvpPolicyTest.java
+?? THIEP_CUOI_ONL/be/src/test/java/vn/thiepcuoi/template/WeddingTemplatePaginationTest.java
+?? THIEP_CUOI_ONL/fe/web/public/screenshots/editor-v2-report.html
+?? THIEP_CUOI_ONL/fe/web/public/screenshots/editor-v2/
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorCloudConflict.tsx
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorCloudHistory.tsx
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorCoupleFields.tsx
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorEngagementPanel.tsx
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorEventBinding.tsx
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorEventsPanel.tsx
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorGuestsPanel.tsx
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorGuidedNavigation.tsx
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorGuidedPanels.tsx
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorMediaLibrary.tsx
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorNativeMediaControls.tsx
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorNodeMotion.tsx
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorPreviewViewport.tsx
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorPublishReview.tsx
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorToast.tsx
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editor-native-controls.css
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorBindings.ts
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorCloudRecord.ts
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorCountdown.ts
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorEvents.ts
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorFieldCatalog.ts
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorGuestGreeting.ts
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorHistory.ts
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorManifest.ts
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorMedia.ts
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorRecovery.ts
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorRoute.ts
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorStorage.ts
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorTextOverflow.ts
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editorValidation.ts
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/nodeMotionRuntime.ts
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/useEditorAccountScope.ts
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/useEditorDocument.ts
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/useEditorTemplateManifest.ts
+?? THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/useEditorWorkspace.ts
+?? THIEP_CUOI_ONL/fe/web/src/features/invitation/PublicInvitationEngagement.tsx
+?? THIEP_CUOI_ONL/fe/web/src/features/invitation/public-engagement.css
+?? THIEP_CUOI_ONL/fe/web/src/features/invitation/publishedEngagement.ts
+?? THIEP_CUOI_ONL/fe/web/src/services/guestService.ts
+?? THIEP_CUOI_ONL/fe/web/tooling/editorManifestPlugin.d.ts
+?? THIEP_CUOI_ONL/fe/web/tooling/editorManifestPlugin.js
+?? THIEP_CUOI_ONL/shared/
+?? specs/112-editor-ui-hardening/
+?? specs/113-editor-minimal/
+?? specs/114-lovea-editor-v2/
+?? specs/115-code-cleanup/

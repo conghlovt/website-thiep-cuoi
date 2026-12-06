@@ -1,0 +1,146 @@
+﻿[
+    {
+        "path":  ".tmp-editor-audit/.tmp-screens-chrome-profile",
+        "status":  "verified-dry-run",
+        "filesRemoved":  0,
+        "bytesRemoved":  0,
+        "filesBefore":  735,
+        "bytesBefore":  159402139
+    },
+    {
+        "path":  ".tmp-editor-responsive/profile-chrome-profile",
+        "status":  "verified-dry-run",
+        "filesRemoved":  0,
+        "bytesRemoved":  0,
+        "filesBefore":  537,
+        "bytesBefore":  108681093
+    },
+    {
+        "path":  "scripts/__pycache__",
+        "status":  "verified-dry-run",
+        "filesRemoved":  0,
+        "bytesRemoved":  0,
+        "filesBefore":  1,
+        "bytesBefore":  941
+    },
+    {
+        "path":  "specs/111-codebase-cleanup/browser-checks/.tmp-screens-chrome-profile",
+        "status":  "verified-dry-run",
+        "filesRemoved":  0,
+        "bytesRemoved":  0,
+        "filesBefore":  972,
+        "bytesBefore":  310428833
+    },
+    {
+        "path":  "specs/111-codebase-cleanup/browser-checks/.tmp-screens-edge-profile",
+        "status":  "verified-dry-run",
+        "filesRemoved":  0,
+        "bytesRemoved":  0,
+        "filesBefore":  1271,
+        "bytesBefore":  178668320
+    },
+    {
+        "path":  "specs/112-editor-ui-hardening/browser-checks/.tmp-capture-chrome-profile",
+        "status":  "verified-dry-run",
+        "filesRemoved":  0,
+        "bytesRemoved":  0,
+        "filesBefore":  441,
+        "bytesBefore":  113068474
+    },
+    {
+        "path":  "specs/112-editor-ui-hardening/browser-checks/.tmp-data-truth-chrome-profile",
+        "status":  "verified-dry-run",
+        "filesRemoved":  0,
+        "bytesRemoved":  0,
+        "filesBefore":  834,
+        "bytesBefore":  221448647
+    },
+    {
+        "path":  "specs/112-editor-ui-hardening/browser-checks/.tmp-editor-chrome-profile",
+        "status":  "verified-dry-run",
+        "filesRemoved":  0,
+        "bytesRemoved":  0,
+        "filesBefore":  868,
+        "bytesBefore":  182339512
+    },
+    {
+        "path":  "specs/112-editor-ui-hardening/browser-checks/.tmp-editor-edge-profile",
+        "status":  "verified-dry-run",
+        "filesRemoved":  0,
+        "bytesRemoved":  0,
+        "filesBefore":  1140,
+        "bytesBefore":  155370324
+    },
+    {
+        "path":  "specs/112-editor-ui-hardening/browser-checks/.tmp-editor-loading-chrome-profile",
+        "status":  "verified-dry-run",
+        "filesRemoved":  0,
+        "bytesRemoved":  0,
+        "filesBefore":  587,
+        "bytesBefore":  131394846
+    },
+    {
+        "path":  "specs/112-editor-ui-hardening/browser-checks/.tmp-independent-editor-chrome-profile",
+        "status":  "verified-dry-run",
+        "filesRemoved":  0,
+        "bytesRemoved":  0,
+        "filesBefore":  805,
+        "bytesBefore":  177412768
+    },
+    {
+        "path":  "specs/112-editor-ui-hardening/browser-checks/.tmp-independent-editor-edge-profile",
+        "status":  "verified-dry-run",
+        "filesRemoved":  0,
+        "bytesRemoved":  0,
+        "filesBefore":  1559,
+        "bytesBefore":  194654104
+    },
+    {
+        "path":  "specs/113-editor-minimal/browser-checks/.tmp-minimal-chrome-profile",
+        "status":  "verified-dry-run",
+        "filesRemoved":  0,
+        "bytesRemoved":  0,
+        "filesBefore":  886,
+        "bytesBefore":  194812825
+    },
+    {
+        "path":  "specs/113-editor-minimal/browser-checks/.tmp-minimal-edge-profile",
+        "status":  "verified-dry-run",
+        "filesRemoved":  0,
+        "bytesRemoved":  0,
+        "filesBefore":  1464,
+        "bytesBefore":  199503784
+    },
+    {
+        "path":  "specs/113-editor-minimal/browser-checks/.tmp-minimal-loading-chrome-profile",
+        "status":  "verified-dry-run",
+        "filesRemoved":  0,
+        "bytesRemoved":  0,
+        "filesBefore":  588,
+        "bytesBefore":  131122374
+    },
+    {
+        "path":  "specs/113-editor-minimal/browser-checks/.tmp-truth-chrome-profile",
+        "status":  "verified-dry-run",
+        "filesRemoved":  0,
+        "bytesRemoved":  0,
+        "filesBefore":  733,
+        "bytesBefore":  238583902
+    },
+    {
+        "path":  "specs/114-lovea-editor-v2/browser-checks/.tmp-editor-v2-chrome-profile",
+        "status":  "verified-dry-run",
+        "filesRemoved":  0,
+        "bytesRemoved":  0,
+        "filesBefore":  1914,
+        "bytesBefore":  573576633
+    },
+    {
+        "path":  "specs/114-lovea-editor-v2/browser-checks/.tmp-editor-v2-edge-profile",
+        "status":  "verified-dry-run",
+        "filesRemoved":  0,
+        "bytesRemoved":  0,
+        "filesBefore":  2507,
+        "bytesBefore":  802058010
+    }
+]

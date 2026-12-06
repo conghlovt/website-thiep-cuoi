@@ -184,9 +184,18 @@ export function ChineseLuxuryInvitation({
   guestName,
   skipCover = false,
 }: ChineseLuxuryInvitationProps) {
-  const [opened, setOpened] = useState(skipCover);
-  const [coverGone, setCoverGone] = useState(skipCover);
+  const [coverPhase, setCoverPhase] = useState<'closed' | 'opening' | 'open'>(skipCover ? 'open' : 'closed');
+  // Once bypassed, keep the cover open even if the prop is later removed.
+  if (skipCover && coverPhase !== 'open') setCoverPhase('open');
+  const opened = coverPhase !== 'closed';
+  const coverGone = coverPhase === 'open';
   useReveal();
+
+  useEffect(() => {
+    if (coverPhase !== 'opening') return;
+    const timer = window.setTimeout(() => setCoverPhase('open'), 1000);
+    return () => window.clearTimeout(timer);
+  }, [coverPhase]);
 
   /* --- Dynamic theme palette based on selected template --- */
   const themeStyles: CSSProperties = useMemo(() => {
@@ -298,18 +307,11 @@ export function ChineseLuxuryInvitation({
   }, []);
 
   const handleOpen = () => {
-    setOpened(true);
-    window.setTimeout(() => setCoverGone(true), 1000);
+    if (coverPhase !== 'closed') return;
+    setCoverPhase('opening');
     const a = audioRef.current;
     if (a) a.play().then(() => setPlaying(true)).catch(() => undefined);
   };
-
-  useEffect(() => {
-    if (skipCover) {
-      setOpened(true);
-      setCoverGone(true);
-    }
-  }, [skipCover]);
 
   const isTraditional = !template?.styleCategory || template.styleCategory === 'TRADITIONAL';
   const initials = `${data.groomShortName?.[0] || 'H'} · ${data.brideShortName?.[0] || 'V'}`;

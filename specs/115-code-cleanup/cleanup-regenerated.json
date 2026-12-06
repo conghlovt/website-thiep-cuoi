@@ -1,0 +1,112 @@
+﻿[
+    {
+        "path":  ".tmp-editor-audit/.tmp-screens-chrome-profile",
+        "status":  "already-absent",
+        "filesRemoved":  0,
+        "bytesRemoved":  0
+    },
+    {
+        "path":  ".tmp-editor-responsive/profile-chrome-profile",
+        "status":  "already-absent",
+        "filesRemoved":  0,
+        "bytesRemoved":  0
+    },
+    {
+        "path":  "scripts/__pycache__",
+        "status":  "removed",
+        "filesRemoved":  1,
+        "bytesRemoved":  941,
+        "filesBefore":  1,
+        "bytesBefore":  941
+    },
+    {
+        "path":  "specs/111-codebase-cleanup/browser-checks/.tmp-screens-chrome-profile",
+        "status":  "already-absent",
+        "filesRemoved":  0,
+        "bytesRemoved":  0
+    },
+    {
+        "path":  "specs/111-codebase-cleanup/browser-checks/.tmp-screens-edge-profile",
+        "status":  "already-absent",
+        "filesRemoved":  0,
+        "bytesRemoved":  0
+    },
+    {
+        "path":  "specs/112-editor-ui-hardening/browser-checks/.tmp-capture-chrome-profile",
+        "status":  "already-absent",
+        "filesRemoved":  0,
+        "bytesRemoved":  0
+    },
+    {
+        "path":  "specs/112-editor-ui-hardening/browser-checks/.tmp-data-truth-chrome-profile",
+        "status":  "already-absent",
+        "filesRemoved":  0,
+        "bytesRemoved":  0
+    },
+    {
+        "path":  "specs/112-editor-ui-hardening/browser-checks/.tmp-editor-chrome-profile",
+        "status":  "already-absent",
+        "filesRemoved":  0,
+        "bytesRemoved":  0
+    },
+    {
+        "path":  "specs/112-editor-ui-hardening/browser-checks/.tmp-editor-edge-profile",
+        "status":  "already-absent",
+        "filesRemoved":  0,
+        "bytesRemoved":  0
+    },
+    {
+        "path":  "specs/112-editor-ui-hardening/browser-checks/.tmp-editor-loading-chrome-profile",
+        "status":  "already-absent",
+        "filesRemoved":  0,
+        "bytesRemoved":  0
+    },
+    {
+        "path":  "specs/112-editor-ui-hardening/browser-checks/.tmp-independent-editor-chrome-profile",
+        "status":  "already-absent",
+        "filesRemoved":  0,
+        "bytesRemoved":  0
+    },
+    {
+        "path":  "specs/112-editor-ui-hardening/browser-checks/.tmp-independent-editor-edge-profile",
+        "status":  "already-absent",
+        "filesRemoved":  0,
+        "bytesRemoved":  0
+    },
+    {
+        "path":  "specs/113-editor-minimal/browser-checks/.tmp-minimal-chrome-profile",
+        "status":  "already-absent",
+        "filesRemoved":  0,
+        "bytesRemoved":  0
+    },
+    {
+        "path":  "specs/113-editor-minimal/browser-checks/.tmp-minimal-edge-profile",
+        "status":  "already-absent",
+        "filesRemoved":  0,
+        "bytesRemoved":  0
+    },
+    {
+        "path":  "specs/113-editor-minimal/browser-checks/.tmp-minimal-loading-chrome-profile",
+        "status":  "already-absent",
+        "filesRemoved":  0,
+        "bytesRemoved":  0
+    },
+    {
+        "path":  "specs/113-editor-minimal/browser-checks/.tmp-truth-chrome-profile",
+        "status":  "already-absent",
+        "filesRemoved":  0,
+        "bytesRemoved":  0
+    },
+    {
+        "path":  "specs/114-lovea-editor-v2/browser-checks/.tmp-editor-v2-chrome-profile",
+        "status":  "already-absent",
+        "filesRemoved":  0,
+        "bytesRemoved":  0
+    },
+    {
+        "path":  "specs/114-lovea-editor-v2/browser-checks/.tmp-editor-v2-edge-profile",
+        "status":  "already-absent",
+        "filesRemoved":  0,
+        "bytesRemoved":  0
+    }
+]

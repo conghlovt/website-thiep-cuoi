@@ -1,0 +1,146 @@
+﻿[
+    {
+        "path":  ".tmp-editor-audit/.tmp-screens-chrome-profile",
+        "status":  "removed",
+        "filesRemoved":  735,
+        "bytesRemoved":  159402139,
+        "filesBefore":  735,
+        "bytesBefore":  159402139
+    },
+    {
+        "path":  ".tmp-editor-responsive/profile-chrome-profile",
+        "status":  "removed",
+        "filesRemoved":  537,
+        "bytesRemoved":  108681093,
+        "filesBefore":  537,
+        "bytesBefore":  108681093
+    },
+    {
+        "path":  "scripts/__pycache__",
+        "status":  "removed",
+        "filesRemoved":  1,
+        "bytesRemoved":  941,
+        "filesBefore":  1,
+        "bytesBefore":  941
+    },
+    {
+        "path":  "specs/111-codebase-cleanup/browser-checks/.tmp-screens-chrome-profile",
+        "status":  "removed",
+        "filesRemoved":  972,
+        "bytesRemoved":  310428833,
+        "filesBefore":  972,
+        "bytesBefore":  310428833
+    },
+    {
+        "path":  "specs/111-codebase-cleanup/browser-checks/.tmp-screens-edge-profile",
+        "status":  "removed",
+        "filesRemoved":  1271,
+        "bytesRemoved":  178668320,
+        "filesBefore":  1271,
+        "bytesBefore":  178668320
+    },
+    {
+        "path":  "specs/112-editor-ui-hardening/browser-checks/.tmp-capture-chrome-profile",
+        "status":  "removed",
+        "filesRemoved":  441,
+        "bytesRemoved":  113068474,
+        "filesBefore":  441,
+        "bytesBefore":  113068474
+    },
+    {
+        "path":  "specs/112-editor-ui-hardening/browser-checks/.tmp-data-truth-chrome-profile",
+        "status":  "removed",
+        "filesRemoved":  834,
+        "bytesRemoved":  221448647,
+        "filesBefore":  834,
+        "bytesBefore":  221448647
+    },
+    {
+        "path":  "specs/112-editor-ui-hardening/browser-checks/.tmp-editor-chrome-profile",
+        "status":  "removed",
+        "filesRemoved":  868,
+        "bytesRemoved":  182339512,
+        "filesBefore":  868,
+        "bytesBefore":  182339512
+    },
+    {
+        "path":  "specs/112-editor-ui-hardening/browser-checks/.tmp-editor-edge-profile",
+        "status":  "removed",
+        "filesRemoved":  1140,
+        "bytesRemoved":  155370324,
+        "filesBefore":  1140,
+        "bytesBefore":  155370324
+    },
+    {
+        "path":  "specs/112-editor-ui-hardening/browser-checks/.tmp-editor-loading-chrome-profile",
+        "status":  "removed",
+        "filesRemoved":  587,
+        "bytesRemoved":  131394846,
+        "filesBefore":  587,
+        "bytesBefore":  131394846
+    },
+    {
+        "path":  "specs/112-editor-ui-hardening/browser-checks/.tmp-independent-editor-chrome-profile",
+        "status":  "removed",
+        "filesRemoved":  805,
+        "bytesRemoved":  177412768,
+        "filesBefore":  805,
+        "bytesBefore":  177412768
+    },
+    {
+        "path":  "specs/112-editor-ui-hardening/browser-checks/.tmp-independent-editor-edge-profile",
+        "status":  "removed",
+        "filesRemoved":  1559,
+        "bytesRemoved":  194654104,
+        "filesBefore":  1559,
+        "bytesBefore":  194654104
+    },
+    {
+        "path":  "specs/113-editor-minimal/browser-checks/.tmp-minimal-chrome-profile",
+        "status":  "removed",
+        "filesRemoved":  886,
+        "bytesRemoved":  194812825,
+        "filesBefore":  886,
+        "bytesBefore":  194812825
+    },
+    {
+        "path":  "specs/113-editor-minimal/browser-checks/.tmp-minimal-edge-profile",
+        "status":  "removed",
+        "filesRemoved":  1464,
+        "bytesRemoved":  199503784,
+        "filesBefore":  1464,
+        "bytesBefore":  199503784
+    },
+    {
+        "path":  "specs/113-editor-minimal/browser-checks/.tmp-minimal-loading-chrome-profile",
+        "status":  "removed",
+        "filesRemoved":  588,
+        "bytesRemoved":  131122374,
+        "filesBefore":  588,
+        "bytesBefore":  131122374
+    },
+    {
+        "path":  "specs/113-editor-minimal/browser-checks/.tmp-truth-chrome-profile",
+        "status":  "removed",
+        "filesRemoved":  733,
+        "bytesRemoved":  238583902,
+        "filesBefore":  733,
+        "bytesBefore":  238583902
+    },
+    {
+        "path":  "specs/114-lovea-editor-v2/browser-checks/.tmp-editor-v2-chrome-profile",
+        "status":  "removed",
+        "filesRemoved":  1916,
+        "bytesRemoved":  575862834,
+        "filesBefore":  1916,
+        "bytesBefore":  575862834
+    },
+    {
+        "path":  "specs/114-lovea-editor-v2/browser-checks/.tmp-editor-v2-edge-profile",
+        "status":  "removed",
+        "filesRemoved":  2666,
+        "bytesRemoved":  803487424,
+        "filesBefore":  2666,
+        "bytesBefore":  803487424
+    }
+]

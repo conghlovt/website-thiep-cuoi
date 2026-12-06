@@ -1,0 +1,68 @@
+{
+  "passed": 13,
+  "total": 13,
+  "checks": [
+    {
+      "name": "Real published snapshot retains event metadata and hidden recoverable data",
+      "passed": true
+    },
+    {
+      "name": "Calendar chooses first visible event in display order",
+      "passed": true,
+      "evidence": {
+        "id": "ceremony",
+        "title": "Lễ thành hôn: Thu Phương & Minh Hải",
+        "start": "20300101T010000Z",
+        "end": "20300101T023000Z",
+        "location": "Nhà lễ",
+        "description": "Cùng chung vui",
+        "timezone": "Asia/Tokyo"
+      }
+    },
+    {
+      "name": "ICS and Google carry the exact same end time and description",
+      "passed": true
+    },
+    {
+      "name": "Anonymous RSVP rejects a hidden published event",
+      "passed": true
+    },
+    {
+      "name": "Rejected hidden event creates no response",
+      "passed": true
+    },
+    {
+      "name": "Visible published event receives an actual RSVP acknowledgement",
+      "passed": true
+    },
+    {
+      "name": "Draft-only visibility changes cannot expose hidden event to guests",
+      "passed": true
+    },
+    {
+      "name": "Draft-only hiding cannot reject the previously published visible event",
+      "passed": true
+    },
+    {
+      "name": "Real mobile RSVP shows only visible events in their display order",
+      "passed": true
+    },
+    {
+      "name": "Hidden active event is not silently selected in RSVP",
+      "passed": true
+    },
+    {
+      "name": "Mobile event picker does not overflow the dialog",
+      "passed": true
+    },
+    {
+      "name": "Draft changes preserve frozen public event content",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime error",
+      "passed": true,
+      "evidence": []
+    }
+  ]
+}

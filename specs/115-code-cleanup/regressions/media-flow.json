@@ -1,0 +1,95 @@
+{
+  "checks": [
+    {
+      "name": "Real media empty state renders",
+      "passed": true
+    },
+    {
+      "name": "Upload replaces only image URL, preserving frame settings",
+      "passed": true,
+      "evidence": {
+        "nodeId": "lloojEpatD",
+        "type": "photo",
+        "imageUrl": "/api/v1/media/6e9bee2c-8c53-4362-a440-3fe351012412/content"
+      }
+    },
+    {
+      "name": "Owned library contains real optimized file",
+      "passed": true,
+      "evidence": {
+        "w": 1024,
+        "h": 1536,
+        "bytes": 1578184
+      }
+    },
+    {
+      "name": "Draft media is private without read capability",
+      "passed": true
+    },
+    {
+      "name": "Signed preview loads with no-store and nosniff",
+      "passed": true
+    },
+    {
+      "name": "Server rejects forged image content",
+      "passed": true
+    },
+    {
+      "name": "Reload renews private image read capability",
+      "passed": true
+    },
+    {
+      "name": "Media sheet fits mobile without outer overflow",
+      "passed": true,
+      "evidence": {
+        "w": 390,
+        "sw": 390,
+        "h": 844,
+        "sh": 844,
+        "dialog": {
+          "x": 8,
+          "y": 8,
+          "width": 374,
+          "height": 828,
+          "top": 8,
+          "right": 382,
+          "bottom": 836,
+          "left": 8
+        }
+      }
+    },
+    {
+      "name": "Server blocks deleting referenced image",
+      "passed": true
+    },
+    {
+      "name": "Owner can publish owned media",
+      "passed": true,
+      "evidence": 200
+    },
+    {
+      "name": "Published media reads without private token",
+      "passed": true
+    },
+    {
+      "name": "Another owner cannot resolve private asset",
+      "passed": true
+    },
+    {
+      "name": "Another owner cannot save foreign media reference",
+      "passed": true,
+      "evidence": 403
+    },
+    {
+      "name": "Unpublishing revokes anonymous image access",
+      "passed": true
+    },
+    {
+      "name": "No runtime errors",
+      "passed": true,
+      "evidence": []
+    }
+  ],
+  "passed": 15,
+  "total": 15
+}

@@ -1,0 +1,73 @@
+{
+  "passed": 11,
+  "total": 11,
+  "checks": [
+    {
+      "name": "Tray hover keeps iframe and visually marks one slot",
+      "passed": true,
+      "evidence": {
+        "sameHooks": true,
+        "changed": [],
+        "hovered": true,
+        "sameFrame": true
+      }
+    },
+    {
+      "name": "Tray hover no longer updates the whole editor hooks",
+      "passed": true,
+      "evidence": {
+        "sameHooks": true,
+        "changed": [],
+        "hovered": true,
+        "sameFrame": true
+      }
+    },
+    {
+      "name": "Private tray thumbnail decodes after replacement",
+      "passed": true,
+      "evidence": {
+        "decoded": true,
+        "canonicalReference": true
+      }
+    },
+    {
+      "name": "Only canonical media reference is saved",
+      "passed": true
+    },
+    {
+      "name": "Editor fits mobile after tray extraction",
+      "passed": true
+    },
+    {
+      "name": "Legacy cover initially remains closed",
+      "passed": true
+    },
+    {
+      "name": "skipCover latch survives true to false transition",
+      "passed": true
+    },
+    {
+      "name": "Legacy cover uses original exit class",
+      "passed": true
+    },
+    {
+      "name": "Opening duration remains one second",
+      "passed": true,
+      "evidence": {
+        "elapsedMs": 1029
+      }
+    },
+    {
+      "name": "Unmount clears the opening timer",
+      "passed": true,
+      "evidence": {
+        "pending": 0
+      }
+    },
+    {
+      "name": "No browser runtime error",
+      "passed": true,
+      "evidence": []
+    }
+  ]
+}
