@@ -1,10 +1,24 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { checkCatalogs, readFrontendCatalog, syncBackendCatalog, writeCatalogs } from './catalog-files.mjs'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const rootDir = path.resolve(__dirname, '..')
 const publicDir = path.join(rootDir, 'fe/web', 'public')
+
+const modes = ['--sync-catalog', '--check-catalog', '--sync-covers'].filter(flag => process.argv.includes(flag))
+if (modes.length > 1) throw new Error('Choose only one catalog operation')
+if (modes[0] === '--check-catalog') {
+  const result = checkCatalogs(rootDir)
+  console.log(result.equal ? `Catalogs match (${result.count} templates)` : 'Frontend and backend catalogs differ; run npm run catalog:sync from the app root')
+  process.exit(result.equal ? 0 : 1)
+}
+if (modes[0] === '--sync-catalog') {
+  const count = syncBackendCatalog(rootDir)
+  console.log(`Synchronized ${count} templates from the reviewed frontend catalog to backend`)
+  process.exit(0)
+}
 
 const retiredSlugs = new Set(JSON.parse(fs.readFileSync(path.join(rootDir, 'fe/web/src/services/retiredTemplateSlugs.json'), 'utf8')))
 
@@ -60,11 +74,8 @@ function applyCoverCatalogUpdates(items) {
 
 // Update only the existing cover entries, preserving all other curated catalog data.
 if (process.argv.includes('--sync-covers')) {
-  for (const relative of ['fe/web/src/services/fullTemplateCatalog.json', 'be/src/main/resources/data/fullTemplateCatalog.json']) {
-    const destination = path.join(rootDir, relative)
-    const items = JSON.parse(fs.readFileSync(destination, 'utf8'))
-    fs.writeFileSync(destination, JSON.stringify(applyCoverCatalogUpdates(items), null, 2), 'utf8')
-  }
+  const { items } = readFrontendCatalog(rootDir)
+  writeCatalogs(rootDir, applyCoverCatalogUpdates(items))
   console.log('Synchronized replacement covers in frontend and backend catalogs')
   process.exit(0)
 }
@@ -145,6 +156,10 @@ function decodeHtmlEntities(str) {
 }
 
 const catalog = []
+const frontendPath = path.join(rootDir, 'fe/web/src/services/fullTemplateCatalog.json')
+const curatedById = new Map(fs.existsSync(frontendPath)
+  ? readFrontendCatalog(rootDir).items.map(item => [item.id, item])
+  : [])
 
 // Quét tất cả mẫu CineLove (188 mẫu)
 if (fs.existsSync(cineloveTemplatesDir)) {
@@ -231,7 +246,7 @@ if (fs.existsSync(cineloveTemplatesDir)) {
     const style = inferStyle(`${name} ${description} ${tags.join(' ')}`, genre)
     const { colorTag, primaryColor, accentColor } = inferColorInfo(`${name} ${description}`)
 
-    catalog.push({
+    const generated = {
       id: `cl-${slug}`,
       code,
       slug: `cl-${slug}`,
@@ -260,7 +275,9 @@ if (fs.existsSync(cineloveTemplatesDir)) {
       hasRsvp: true,
       hasQrGift: true,
       isFeatured: eventType === 'WEDDING' && clIndex > 140 && clIndex <= 156,
-    })
+    }
+    // Fill new source entries without discarding reviewed names, taxonomy or custom metadata.
+    catalog.push({ ...generated, ...curatedById.get(generated.id) })
     clIndex++
   }
 }
@@ -272,10 +289,9 @@ catalog.sort((a, b) => {
   return b.viewsCount - a.viewsCount
 })
 
-const outPath = path.join(rootDir, 'fe/web', 'src', 'services', 'fullTemplateCatalog.json')
-fs.writeFileSync(outPath, JSON.stringify(applyCoverCatalogUpdates(catalog), null, 2), 'utf8')
+writeCatalogs(rootDir, applyCoverCatalogUpdates(catalog))
 
 const clCount = catalog.filter((t) => t.source === 'CINELOVE').length
 const weddingCount = catalog.filter((t) => t.eventType === 'WEDDING').length
-console.log(`Đã tạo danh mục đầy đủ: tổng ${catalog.length} mẫu (CineLove: ${clCount}, Thiệp cưới: ${weddingCount}) -> ${outPath}`)
+console.log(`Đã tạo danh mục đầy đủ cho frontend và backend: tổng ${catalog.length} mẫu (CineLove: ${clCount}, Thiệp cưới: ${weddingCount})`)
 

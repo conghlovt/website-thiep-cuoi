@@ -13,6 +13,6 @@ Các module `auth`, `user`, `invitation`, `template`, `guest`, `rsvp`, `media`, 
 
 `src/main/resources/application.yml` cấu hình ứng dụng; `db/migration` chứa migration Flyway. Biến môi trường: `DB_URL`, `DB_USER`, `DB_PASSWORD`, `SERVER_PORT`, `CORS_ALLOWED_ORIGINS`, `JWT_SECRET`, `UPLOAD_DIR`. Bật PostgreSQL từ app root: `docker compose up -d postgres`.
 
-`uploads/` chứa media, `target/` là đầu ra Maven. Catalog backend ở `src/main/resources/data/fullTemplateCatalog.json`; cần đồng bộ file này khi sinh lại catalog frontend.
+`uploads/` chứa media, `target/` là đầu ra Maven. Catalog chuẩn là `../fe/web/src/services/fullTemplateCatalog.json`; bản backend ở `src/main/resources/data/fullTemplateCatalog.json` phải giống nguyên byte. Từ app root, chạy `npm run catalog:sync` để đồng bộ từ bản FE đã review, `npm run catalog:check` để kiểm tra mà không ghi file, và `npm run test:catalog` để chạy kiểm thử. Lệnh sync không tái sinh metadata hoặc sửa database đã seed; initializer chỉ dùng JSON khi chưa có template.
 
 Cổng local mặc định: API `8093`, PostgreSQL `127.0.0.1:15433` (database `wedding_invitation`). Frontend dùng `5183`, admin dùng `5184`; CORS trong `application.yml` và cấu hình MVC dùng chung danh sách origin. Các biến môi trường đã đặt sẽ ghi đè giá trị mặc định này.

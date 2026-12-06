@@ -1,0 +1,20 @@
+[
+  {
+    "name": "workspace-tests",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "stderr": ""
+  },
+  {
+    "name": "integrity-default",
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "stderr": ""
+  },
+  {
+    "name": "integrity-strict",
+    "exitCode": 1,
+    "expectedExitCode": 1,
+    "stderr": ""
+  }
+]

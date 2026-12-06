@@ -1,0 +1,39 @@
+{
+  "archives": 5,
+  "catalogDemos": 157,
+  "catalogsEqual": true,
+  "strictHistory": false,
+  "historicalArtifacts": [
+    {
+      "destination": "reference-assets/archives/chungdoi.com.zip",
+      "available": false,
+      "reason": "ChungDoi was removed from the current archive manifest and from the product; original bytes are unavailable in this checkout.",
+      "evidence": "Commit fcf5c7dce223f16f125537b4cb6dcda5a4f18c39 removed this manifest entry; be/src/main/resources/db/migration/V3__remove_chungdoi_templates.sql; specs/078-prune-template-catalog/report.md."
+    },
+    {
+      "destination": "tools/investigation",
+      "available": false,
+      "reason": "One-off investigation evidence recorded in cleanup004; absent since feature078, not an application runtime or build directory. No tracked original is available to restore.",
+      "evidence": "specs/004-repository-cleanup/operations.json; specs/078-prune-template-catalog/report.md; specs/110-fe-be-restructure/verification.vi.md."
+    },
+    {
+      "destination": "tools/investigation/reference/mehappy_rules.css",
+      "available": false,
+      "reason": "Unreferenced historical stylesheet per the original cleanup record; not active product CSS. Original bytes are unavailable.",
+      "evidence": "specs/004-repository-cleanup/operations.json; specs/078-prune-template-catalog/report.md; specs/110-fe-be-restructure/verification.vi.md."
+    },
+    {
+      "destination": "tools/investigation/baselines/20261111",
+      "available": false,
+      "reason": "Historical pre-fix regression evidence, not a generated or live product directory. Original evidence is unavailable and must not be reconstructed as an empty placeholder.",
+      "evidence": "specs/004-repository-cleanup/operations.json; specs/078-prune-template-catalog/report.md; specs/110-fe-be-restructure/verification.vi.md."
+    }
+  ],
+  "warnings": [
+    "Historical artifact unavailable: reference-assets/archives/chungdoi.com.zip",
+    "Historical artifact unavailable: tools/investigation",
+    "Historical artifact unavailable: tools/investigation/reference/mehappy_rules.css",
+    "Historical artifact unavailable: tools/investigation/baselines/20261111"
+  ],
+  "failures": []
+}

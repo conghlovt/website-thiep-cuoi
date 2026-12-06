@@ -19,9 +19,9 @@ Luồng chính: route FE → page/feature → service → controller BE → serv
 
 `components` chứa phần dùng chung; editor và renderer ở feature tương ứng. Backend giữ logic nghiệp vụ trong service, request/response trong DTO, persistence trong entity/repository theo domain.
 
-Nguồn ZIP ở `../../reference-assets/archives`; spec hiện hành ở `../../specs`; lịch sử điều tra ở `../../tools/investigation`. `fe/web/dist`, `be/target`, `tests/artifacts` là đầu ra tự sinh. `data_pg5433`, `be/uploads`, Docker volume `pgdata` là các vị trí dữ liệu riêng theo cấu hình thực tế.
+Năm ZIP nguồn CineLove hiện hành ở `../../reference-assets/archives`, được kiểm tra theo `manifest.json`; spec hiện hành ở `../../specs`. Bản ghi cleanup cũ có tham chiếu `../../tools/investigation` và ZIP ChungDoi nhưng các tư liệu này không còn trong checkout. Chính sách `../../reference-assets/retention-policy.json` ghi rõ từng mục lịch sử, lý do và nguồn đối chiếu; không tạo lại bằng placeholder. `fe/web/dist`, `be/target`, `tests/artifacts` là đầu ra tự sinh. `data_pg5433`, `be/uploads`, Docker volume `pgdata` là các vị trí dữ liệu riêng theo cấu hình thực tế.
 
-Review bằng build FE, Maven test, kiểm tra workspace và regression trình duyệt. Từ workspace root chạy `python scripts/verify-workspace.py`; xem README FE/BE và QA để biết các lệnh còn lại. `specs/` trong app lưu đặc tả lịch sử, không hợp nhất ghi đè với `../../specs/`.
+Review bằng build FE, Maven test, kiểm tra workspace và regression trình duyệt. Từ workspace root chạy `python -B scripts/verify-workspace.py`: tài sản hiện hành phải đạt, tư liệu lịch sử thiếu vẫn hiện rõ trong `warnings`. Thêm `--strict-history` khi kiểm toán yêu cầu đầy đủ tư liệu gốc; hiện chế độ đó báo đúng bốn mục thiếu. Tệp lịch sử nếu có vẫn phải đúng checksum. Xem README FE/BE và QA để biết các lệnh còn lại. `specs/` trong app lưu đặc tả lịch sử, không hợp nhất ghi đè với `../../specs/`.
 
 Thư mục quản trị độc lập ở `fe/admin`. Xem [mapping, lệnh và quy trình review/rollback](fe-be-restructure.md). Công cụ đọc đường dẫn trong các manifest lịch sử qua `workspace-paths.json` và adapter Python/Node; không viết lại dữ liệu lịch sử.
 

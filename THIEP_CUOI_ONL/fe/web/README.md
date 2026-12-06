@@ -27,7 +27,9 @@ Vite prepares template HTML for both dev and production; review tooling/legacyTe
 
 Local dev/preview: http://localhost:5183. The `/api/v1` and `/uploads` proxies target http://127.0.0.1:8093. Dev and preview share this port; run one at a time.
 
-The catalog tool at ../../scripts/build-full-catalog.mjs writes curated catalogs; review its changes deliberately. The backend catalog is at ../../be/src/main/resources/data/fullTemplateCatalog.json. Existing FE/BE catalog differences are recorded in the migration report; relocation does not regenerate data. Legacy template assets remain runtime inputs, including dynamically referenced files.
+The reviewed `src/services/fullTemplateCatalog.json` is the canonical catalog. From the app root (`THIEP_CUOI_ONL`), run `npm run catalog:sync` to copy its exact bytes to `be/src/main/resources/data/fullTemplateCatalog.json`, and `npm run catalog:check` to detect drift without writing files. Syncing does not regenerate entries, modify template HTML/manifests or update an already seeded database.
+
+The tool at `../../scripts/build-full-catalog.mjs` can discover entries from source HTML; it preserves reviewed frontend fields for existing IDs and writes both catalogs from one serialized buffer. Its `--sync-covers` mode updates cover metadata from the frontend catalog and also writes both copies. Review generated changes deliberately. Run `npm run test:catalog` from the app root for sync/drift regression tests. Legacy template assets remain runtime inputs, including dynamically referenced files.
 
 See [architecture](../../docs/architecture.md) and [layout QA](../../tests/layout-qa/README.md).
 

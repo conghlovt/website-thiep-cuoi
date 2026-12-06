@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "description": "Current archive requirements are in archives/manifest.json. Exact legacy cleanup records below remain auditable without requiring obsolete investigation assets in an active checkout.",
+  "historicalArtifacts": [
+    {
+      "source": "THIEP_CUOI_ONL/chungdoi.com.zip",
+      "destination": "reference-assets/archives/chungdoi.com.zip",
+      "sha256": "c96a56d511a8e4576f3677208a7b9950c8fa453ef63386de7a051ba58cd3bde4",
+      "reason": "ChungDoi was removed from the current archive manifest and from the product; original bytes are unavailable in this checkout.",
+      "evidence": "Commit fcf5c7dce223f16f125537b4cb6dcda5a4f18c39 removed this manifest entry; be/src/main/resources/db/migration/V3__remove_chungdoi_templates.sql; specs/078-prune-template-catalog/report.md."
+    },
+    {
+      "source": "scratch",
+      "destination": "tools/investigation",
+      "sha256": null,
+      "reason": "One-off investigation evidence recorded in cleanup004; absent since feature078, not an application runtime or build directory. No tracked original is available to restore.",
+      "evidence": "specs/004-repository-cleanup/operations.json; specs/078-prune-template-catalog/report.md; specs/110-fe-be-restructure/verification.vi.md."
+    },
+    {
+      "source": "mehappy_rules.css",
+      "destination": "tools/investigation/reference/mehappy_rules.css",
+      "sha256": "5163fc47e2e747f1aa8bc0b23c9a9f8ffae9124830f99a196e879bde63775186",
+      "reason": "Unreferenced historical stylesheet per the original cleanup record; not active product CSS. Original bytes are unavailable.",
+      "evidence": "specs/004-repository-cleanup/operations.json; specs/078-prune-template-catalog/report.md; specs/110-fe-be-restructure/verification.vi.md."
+    },
+    {
+      "source": "THIEP_CUOI_ONL/backup_regression_20261111",
+      "destination": "tools/investigation/baselines/20261111",
+      "sha256": null,
+      "reason": "Historical pre-fix regression evidence, not a generated or live product directory. Original evidence is unavailable and must not be reconstructed as an empty placeholder.",
+      "evidence": "specs/004-repository-cleanup/operations.json; specs/078-prune-template-catalog/report.md; specs/110-fe-be-restructure/verification.vi.md."
+    }
+  ]
+}
