@@ -61,4 +61,8 @@ QR/share dùng route của đúng mẫu. Copy lỗi luôn có thông báo và li
 
 ## Do's and Don'ts
 
+## Guestbook in invitation documents
+
+Guestbook surfaces inherit the template's response-button hue, darkened to meet 4.5:1 for white labels. The template's thank-you lettering may be used for the heading at 56–80px when its glyph proportions require it; otherwise Georgia at 32–48px. This belongs to the invitation artwork, separate from the Lovea workspace controls. Body/input text is 16px, labels14px and demo notice13px. Neutral supporting colors: ink `#352d30`, secondary `#67545f`, field border `#c7bcc2`, placeholder `#73616b`, error `#981732`, separators `#eee7ec`, scroll thumb `#bca8b4`, track `#faf7f9`, panel border `#ded5db`, white surfaces. At 460px available content width the guestbook has two columns; narrower documents stack the form and messages. Floating wishes show one approved message at a time, with a persistent dismiss control; mobile truncates the message above the response toolbar.
+
 Giữ thiết kế nguyên bản và chỉ mở thiệp theo thao tác đã có. Không tạo video/cursor mô phỏng. Không tăng số lượt thích bằng fallback giả, không hứa trial/ảnh vô hạn khi chưa có dữ liệu. Không coi viewport/touch mô phỏng là kiểm thử thiết bị vật lý.

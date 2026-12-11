@@ -39,6 +39,12 @@ public class GuestEntity {
     @Column(name = "open_count", nullable = false)
     private int openCount;
 
+    @Column(name = "link_revoked_at")
+    private Instant linkRevokedAt;
+
+    @Column(name = "last_opened_at")
+    private Instant lastOpenedAt;
+
     @Column(name = "created_at", nullable = false, updatable = false)
     private Instant createdAt;
 
@@ -131,6 +137,11 @@ public class GuestEntity {
     public void setOpenCount(int openCount) {
         this.openCount = openCount;
     }
+
+    public Instant getLinkRevokedAt() { return linkRevokedAt; }
+    public void setLinkRevokedAt(Instant linkRevokedAt) { this.linkRevokedAt = linkRevokedAt; }
+    public Instant getLastOpenedAt() { return lastOpenedAt; }
+    public void setLastOpenedAt(Instant lastOpenedAt) { this.lastOpenedAt = lastOpenedAt; }
 
     public Instant getCreatedAt() {
         return createdAt;

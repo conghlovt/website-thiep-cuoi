@@ -461,6 +461,19 @@ export function installArchivedInteractions(doc: Document): void {
     });
     synchronize();
   });
+  // Archived custom forms have no React handlers or native radio group names.
+  // Reconnect the existing controls without replacing their template layout.
+  doc.querySelectorAll<HTMLFormElement>('.custom-form form').forEach((form, index) => {
+    const id = form.closest('[data-node-id]')?.getAttribute('data-node-id') || String(index);
+    const fields = source.nodes?.[id]?.props.fields;
+    const radios = [...form.querySelectorAll<HTMLInputElement>('input[type="radio"]')];
+    for (const radio of radios) {
+      if (radio.name) continue;
+      const field = Array.isArray(fields) ? fields.find(field => field && typeof field === 'object' && 'options' in field && Array.isArray(field.options) && field.options.some((option: unknown) => option && typeof option === 'object' && 'value' in option && option.value === radio.value)) : undefined;
+      radio.name = `lovea-custom-${id}-${field && typeof field === 'object' && 'id' in field ? String(field.id) : 'attendance'}`;
+    }
+    form.querySelectorAll<HTMLElement>('input,textarea,select,button,label').forEach(control => { control.style.pointerEvents = 'auto'; });
+  });
   doc.querySelectorAll<HTMLButtonElement>('.rsvp-form-container button[aria-haspopup="dialog"]').forEach(triggerBtn => {
     if (triggerBtn.dataset.clRsvpBound === 'true') return;
     triggerBtn.dataset.clRsvpBound = 'true';
@@ -1182,67 +1195,6 @@ export function installArchivedInteractions(doc: Document): void {
     wrapper.addEventListener('pointerleave', startAutoPlay);
     setActivePhoto(0);
     startAutoPlay();
-  });
-
-  // Shared fallback Gift Modal for PluginQrBox nodes that lack native QR/modal handlers in standalone/guest previews.
-  doc.querySelectorAll<HTMLElement>('.qr-box-component').forEach(qrBox => {
-    const outer = qrBox.closest<HTMLElement>('[data-node-id]');
-    if (outer?.hasAttribute('data-cl-dirty') || qrBox.querySelector('[data-cl-gift-card]') || qrBox.dataset.clQrFallbackBound === 'true') return;
-    qrBox.dataset.clQrFallbackBound = 'true';
-    qrBox.style.cursor = 'pointer';
-    qrBox.style.pointerEvents = 'auto';
-    if (!qrBox.hasAttribute('role')) qrBox.setAttribute('role', 'button');
-    if (!qrBox.hasAttribute('tabindex')) qrBox.tabIndex = 0;
-    if (!qrBox.getAttribute('aria-label')) qrBox.setAttribute('aria-label', 'Mở hộp quà mừng cưới');
-    const openFallbackGiftModal = () => {
-      const isEditor = Boolean(
-        doc.body?.classList.contains('cl-editor-mode') ||
-        doc.getElementById('root-page-container')?.classList.contains('cl-editor-active') ||
-        doc.getElementById('lovea-studio-editor-styles')
-      );
-      if (isEditor || doc.getElementById('cinelove-gift-qr-modal') || doc.getElementById('lovea-gift-qr-modal-overlay') || doc.querySelector('[data-cl-gift-modal]')) return;
-      const overlay = doc.createElement('div');
-      overlay.dataset.clGiftModal = 'true';
-      overlay.setAttribute('role', 'dialog');
-      overlay.setAttribute('aria-modal', 'true');
-      overlay.setAttribute('aria-label', 'Hộp quà mừng cưới');
-      overlay.style.cssText = 'position:fixed;inset:0;z-index:999999;background:rgba(18,12,10,0.68);backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;padding:16px;font-family:"Be Vietnam Pro",Arial,sans-serif;';
-      overlay.innerHTML = `
-        <div style="width:100%;max-width:410px;background:#fffdf9;border:1.5px solid rgba(196,154,92,0.55);border-radius:18px;padding:20px 18px 18px;box-shadow:0 20px 48px rgba(0,0,0,0.28);position:relative;color:#2b2320;text-align:center;">
-          <button type="button" data-cl-gift-close="true" aria-label="Đóng hộp mừng cưới" style="position:absolute;top:12px;right:12px;width:30px;height:30px;border-radius:50%;border:1px solid #e2d8ce;background:#fff;color:#4a3f3a;font-size:16px;cursor:pointer;display:grid;place-items:center;">×</button>
-          <div style="font:700 17px/1.3 'Be Vietnam Pro',Arial,sans-serif;color:#7d2125;margin-bottom:4px;">Hộp Quà Mừng Cưới</div>
-          <div style="font:400 12.5px/1.45 'Be Vietnam Pro',Arial,sans-serif;color:#6c5c55;margin-bottom:14px;">Quét mã QR để gửi lời chúc &amp; tấm lòng đến cô dâu chú rể</div>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
-            <div style="background:#fdf6f0;border:1px solid rgba(196,154,92,0.45);border-radius:12px;padding:10px 6px;">
-              <img src="/legacy/cinelove/assets/qr-demo-groom.svg" alt="QR Chú rể" style="width:100%;max-width:136px;aspect-ratio:1/1;background:#fff;padding:6px;border-radius:8px;box-sizing:border-box;display:block;margin:0 auto 8px;"/>
-              <div style="font:600 11.5px/1.3 'Be Vietnam Pro',Arial,sans-serif;color:#5a171a;white-space:nowrap;">Mừng cưới Chú rể</div>
-            </div>
-            <div style="background:#fdf6f0;border:1px solid rgba(196,154,92,0.45);border-radius:12px;padding:10px 6px;">
-              <img src="/legacy/cinelove/assets/qr-demo-bride.svg" alt="QR Cô dâu" style="width:100%;max-width:136px;aspect-ratio:1/1;background:#fff;padding:6px;border-radius:8px;box-sizing:border-box;display:block;margin:0 auto 8px;"/>
-              <div style="font:600 11.5px/1.3 'Be Vietnam Pro',Arial,sans-serif;color:#5a171a;white-space:nowrap;">Mừng cưới Cô dâu</div>
-            </div>
-          </div>
-        </div>
-      `;
-      const onKeyDown = (ke: KeyboardEvent) => { if (ke.key === 'Escape') closeModal(); };
-      const closeModal = () => {
-        doc.removeEventListener('keydown', onKeyDown);
-        overlay.remove();
-      };
-      overlay.addEventListener('click', ev => {
-        const targetEl = ev.target && typeof (ev.target as HTMLElement).closest === 'function' ? (ev.target as HTMLElement) : null;
-        if (ev.target === overlay || targetEl?.closest('[data-cl-gift-close]')) closeModal();
-      });
-      doc.addEventListener('keydown', onKeyDown);
-      doc.body.append(overlay);
-    };
-    qrBox.addEventListener('click', () => { doc.defaultView?.setTimeout(openFallbackGiftModal, 0); });
-    qrBox.addEventListener('keydown', (ev: KeyboardEvent) => {
-      if (ev.key === 'Enter' || ev.key === ' ') {
-        ev.preventDefault();
-        qrBox.click();
-      }
-    });
   });
 
   // Ensure background/particle videos autoplay silently without getting paused by browser policy.

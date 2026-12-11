@@ -1,3 +1,4 @@
+import { createDefaultPageSettings } from '../features/lovea-editor/loveaAutosave';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useParams, useSearchParams } from 'react-router-dom';
 import type { LoveaNodeOverride, LoveaPageSettings } from '../features/lovea-editor/loveaTypes';
@@ -29,6 +30,8 @@ import { applyEditorGuestGreeting } from '../features/lovea-editor/editorGuestGr
 import { disposeEditorCountdown } from '../features/lovea-editor/editorCountdown';
 import { PublicInvitationEngagement } from '../features/invitation/PublicInvitationEngagement';
 import { installInvitationSurround, resolveInvitationSurround } from '../features/invitation/invitationSurround';
+import { usePublicInvitationBranding } from '../services/usePublicPlatform';
+import { installPublicLoveaBrand } from '../features/invitation/publicLoveaBrand';
 
 function safeParse(json?: string | null): Partial<InvitationEditorData> | null {
   if (!json) return null;
@@ -38,6 +41,12 @@ function safeParse(json?: string | null): Partial<InvitationEditorData> | null {
   } catch {
     return null;
   }
+}
+
+function publicLoadError(error: unknown): 'missing' | 'unavailable' | 'network' {
+  if (!(error instanceof ApiError)) return 'network';
+  if (error.status === 403 || error.status === 410) return 'unavailable';
+  return error.status === 404 ? 'missing' : 'network';
 }
 
 /** The retired structured editor has its own renderer. Never show an untouched
@@ -58,7 +67,7 @@ function readPublishedCanvas(editorData?: string) {
   try {
     const value = JSON.parse(editorData);
     if (!isLoveaCanvasEngine(value?.engine) || !value.settings || !value.designState) return null;
-    return { settings: value.settings as LoveaPageSettings, designState: value.designState as Record<string, LoveaNodeOverride>, sourceTemplateId: typeof value.sourceTemplateId === 'string' ? value.sourceTemplateId : undefined, templateCode: typeof value.templateCode === 'string' ? value.templateCode : undefined };
+    return { settings: value.settings as LoveaPageSettings, designState: value.designState as Record<string, LoveaNodeOverride>, sourceTemplateId: typeof value.sourceTemplateId === 'string' ? value.sourceTemplateId : undefined, templateCode: typeof value.templateCode === 'string' ? value.templateCode : undefined, manifestVersion: typeof value.manifestVersion === 'string' ? value.manifestVersion : undefined };
   } catch {
     return null;
   }
@@ -109,9 +118,10 @@ function mergeFromDto(dto: WeddingInvitationDto): InvitationEditorData {
 
 export function InvitationViewPage() {
   const { slug } = useParams<{ slug: string }>();
+  const { data: branding } = usePublicInvitationBranding(slug);
   const [params] = useSearchParams();
   const [dto, setDto] = useState<WeddingInvitationDto | null>(null);
-  const [loadError, setLoadError] = useState<'missing' | 'network' | null>(null);
+  const [loadError, setLoadError] = useState<'missing' | 'unavailable' | 'network' | null>(null);
   const [retryRevision, setRetryRevision] = useState(0);
   const [serverTemplateId, setServerTemplateId] = useState<string>();
   const [loadedSlug, setLoadedSlug] = useState<string>();
@@ -126,6 +136,7 @@ export function InvitationViewPage() {
   const publicRequestKey = `${slug || ''}:${guestToken}:${retryRevision}`;
   const canvasReadinessKey = slug ? publicRequestKey : `${params}:${retryRevision}`;
   const isIframeReady = readyCanvasKey === canvasReadinessKey;
+  useEffect(()=>{const doc=iframeRef.current?.contentDocument;if(!isIframeReady||!doc)return;return installPublicLoveaBrand(doc,branding?.watermarkText)},[isIframeReady,branding?.watermarkText]);
   const publishedCanvas = useMemo(() => readPublishedCanvas(dto?.editorData), [dto?.editorData]);
   const publicFormat = slug && dto ? publishedFormat(dto.editorData) : undefined;
 
@@ -194,7 +205,7 @@ export function InvitationViewPage() {
             if (!alive) return;
             setRecipient(context.greeting);
           } catch (error) {
-            if (alive) { setDto(null); setLoadError(error instanceof ApiError && [404,410].includes(error.status) ? 'missing' : 'network'); }
+            if (alive) { setDto(null); setLoadError(publicLoadError(error)); }
             return;
           }
         } else setRecipient(undefined);
@@ -205,7 +216,7 @@ export function InvitationViewPage() {
         const resolved = direct || await resolvePublicTemplate(res.templateId, controller.signal);
         if (alive) setServerTemplateId(resolved?.id);
       })
-      .catch(error => { if (alive) { setDto(null); setLoadError(error instanceof ApiError && [404,410].includes(error.status) ? 'missing' : 'network'); } })
+      .catch(error => { if (alive) { setDto(null); setLoadError(publicLoadError(error)); } })
       .finally(() => { window.clearTimeout(timeout); if (alive) setLoadedSlug(publicRequestKey); });
     return () => {
       alive = false;
@@ -363,13 +374,16 @@ export function InvitationViewPage() {
   }
 
   if (slug && !dto) {
+    if (loadError === 'unavailable') return <PublicRouteState standalone title="Thiệp hiện không khả dụng" description="Thiệp có thể đã hết thời gian sử dụng hoặc đường dẫn riêng đã thay đổi. Vui lòng liên hệ người gửi để được hỗ trợ." />;
     return <PublicRouteState standalone title={loadError === 'network' ? 'Chưa tải được thiệp' : 'Không tìm thấy thiệp'} description={loadError === 'network' ? 'Kết nối chưa sẵn sàng. Vui lòng thử lại để mở đúng thiệp từ đường dẫn của bạn.' : 'Đường dẫn này không tồn tại hoặc thiệp chưa được công khai. Hãy kiểm tra lại đường dẫn với người gửi.'} onRetry={loadError === 'network' ? () => setRetryRevision(value => value + 1) : undefined} />;
   }
   if (slug && !template) return <PublicRouteState standalone title="Chưa mở được mẫu thiệp" description="Chưa xác định được mẫu tương ứng với thiệp này. Vui lòng thử lại hoặc kiểm tra với người gửi." onRetry={() => setRetryRevision(value => value + 1)} />;
   if (publicFormat === 'unsupported') return <PublicRouteState standalone title="Chưa đọc được dữ liệu thiệp" description="Dữ liệu đã lưu chưa tương thích. Vui lòng liên hệ người gửi để kiểm tra lại bản thiệp; nội dung đã lưu vẫn được giữ nguyên." />;
 
   const mode = params.get('mode');
-  const activeDemoUrl = template?.demoUrl;
+  const watermark = dto && branding?.watermarkText ? <footer className="bg-[#fff8ef] px-3 py-3 text-center text-xs text-[#790c24]"><a href="/">{branding.watermarkText}</a></footer> : null;
+  const activeDemoUrl = publishedCanvas?.manifestVersion?.startsWith('admin-v1-') && template?.demoUrl.includes('/document')
+    ? template.demoUrl.replace(/version=\d+/, `version=${publishedCanvas.manifestVersion.slice(9)}`) : template?.demoUrl;
   if (canvasErrorKey === canvasReadinessKey) return <PublicRouteState standalone title="Chưa tải được nội dung thiệp" description="Mẫu gốc chưa sẵn sàng. Hãy thử tải lại để xem đúng nội dung đã xuất bản." onRetry={() => setRetryRevision(value => value + 1)} />;
 
   if (activeDemoUrl && (slug ? publicFormat === 'canvas' : mode !== 'react')) {
@@ -408,20 +422,24 @@ export function InvitationViewPage() {
           onLoad={handleIframeLoad}
           onError={() => setCanvasErrorKey(canvasReadinessKey)}
         />
-        {dto && publishedCanvas && <PublicInvitationEngagement key={`${dto.id}:${retryRevision}`} settings={publishedCanvas.settings} invitationId={dto.id} guestToken={guestToken || undefined} recipient={guestName} iframe={iframeRef} ready={isIframeReady} />}
+        {<PublicInvitationEngagement key={`${dto?.id || template?.id}:${retryRevision}`} settings={publishedCanvas?.settings || { ...createDefaultPageSettings(template!), rsvpEnabled: data.showRsvp, wishesEnabled: data.showGuestbook }} invitationId={dto?.id} demo={!dto} guestToken={guestToken || undefined} recipient={guestName} iframe={iframeRef} ready={isIframeReady} />}
       </div>
     );
   }
 
   return (
+    <>
     <ChineseLuxuryInvitation
       key={dto?.id || template?.id}
       data={data}
       template={template}
       invitationId={dto?.id}
+      guestToken={guestToken || undefined}
       lunarDateLabel={dto?.lunarDateLabel}
       musicUrl={dto?.musicUrl}
       guestName={guestName}
     />
+    {watermark}
+    </>
   );
 }

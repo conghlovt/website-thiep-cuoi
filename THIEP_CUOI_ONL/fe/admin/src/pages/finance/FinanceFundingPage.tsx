@@ -1,9 +1,11 @@
+import { TablePager, useTablePage, exportRecordRows } from '../../components/ui/TablePager';
 import { useMemo, useState, type FormEvent } from 'react';
-import { Plus, Trash2, X } from 'lucide-react';
+import { Plus, X } from 'lucide-react';
 import { useAdminStore } from '../../store/AdminStoreContext';
 import { formatShortDate, formatVnd } from '../../utils/formatters';
 import { SubNavTabs } from '../../components/layout/SubNavTabs';
 import { StatusBadge } from '../../components/ui/StatusBadge';
+import { ReasonAction } from '../../components/ui/ReasonAction';
 
 const FINANCE_TABS = [
   { to: '/admin/finance', label: 'Tổng quan dòng tiền', end: true },
@@ -17,9 +19,10 @@ export function FinanceFundingPage() {
   const [title, setTitle] = useState('');
   const [type, setType] = useState<'CAPITAL_IN' | 'CAPITAL_RETURN'>('CAPITAL_IN');
   const [amount, setAmount] = useState('');
-  const [date, setDate] = useState('2026-12-02');
+  const [date, setDate] = useState(() => new Date().toLocaleDateString('en-CA'));
   const [source, setSource] = useState('Tài khoản cá nhân — Chủ sở hữu');
   const [note, setNote] = useState('');
+  const [evidence, setEvidence] = useState(''), [reason, setReason] = useState(''), [requestId, setRequestId] = useState(() => crypto.randomUUID());
   const [formError, setFormError] = useState('');
 
   const summary = useMemo(() => {
@@ -29,30 +32,35 @@ export function FinanceFundingPage() {
     const totalReturn = state.fundings
       .filter((f) => f.type === 'CAPITAL_RETURN')
       .reduce((s, f) => s + f.amountVnd, 0);
-    const remainingCapital = Math.max(0, totalIn - totalReturn);
+    const remainingCapital = totalIn - totalReturn;
     return { totalIn, totalReturn, remainingCapital };
   }, [state.fundings]);
 
-  const handleSubmit = (e: FormEvent) => {
+  const page = useTablePage(state.fundings, '');
+
+  const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
     const num = Number(amount);
     if (!title.trim()) {
       setFormError('Vui lòng nhập nội dung đợt góp hoặc hoàn vốn.');
       return;
     }
-    if (!Number.isFinite(num) || num <= 0) {
+    if (!Number.isSafeInteger(num) || num <= 0) {
       setFormError('Số tiền phải lớn hơn 0.');
       return;
     }
     setFormError('');
-    addFunding({
+    const saved = await addFunding({
       title: title.trim(),
       type,
       amountVnd: num,
       date,
       source: source.trim() || 'Chủ sở hữu',
       note: note.trim() || 'Ghi nhận thủ công',
+      evidence, reason, requestId,
     });
+    if (!saved) return;
+    setEvidence(''); setReason(''); setRequestId(crypto.randomUUID());
     setTitle('');
     setAmount('');
     setNote('');
@@ -107,9 +115,11 @@ export function FinanceFundingPage() {
 
         {showForm ? (
           <form onSubmit={handleSubmit} className="pb-5 glass-border-b grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 items-end">
+            <label className="text-xs font-semibold">Chứng từ nguồn vốn<input required maxLength={2000} value={evidence} onChange={event => setEvidence(event.target.value)} className="glass-input block w-full mt-1 px-3 py-2 text-sm" /></label>
+            <label className="text-xs font-semibold">Lý do ghi nhận<input required maxLength={1000} value={reason} onChange={event => setReason(event.target.value)} className="glass-input block w-full mt-1 px-3 py-2 text-sm" /></label>
             <div>
-              <label className="block text-xs font-medium mb-1">Loại giao dịch</label>
-              <select
+              <label htmlFor="field-financefundingpage-1" className="block text-xs font-medium mb-1">Loại giao dịch</label>
+              <select id="field-financefundingpage-1"
                 value={type}
                 onChange={(e) => setType(e.target.value as 'CAPITAL_IN' | 'CAPITAL_RETURN')}
                 className="glass-input w-full px-3 py-2 text-sm"
@@ -120,8 +130,8 @@ export function FinanceFundingPage() {
             </div>
 
             <div className="lg:col-span-2">
-              <label className="block text-xs font-medium mb-1">Tiêu đề đợt vốn</label>
-              <input
+              <label htmlFor="field-financefundingpage-2" className="block text-xs font-medium mb-1">Tiêu đề đợt vốn</label>
+              <input id="field-financefundingpage-2"
                 type="text"
                 value={title}
                 onChange={(e) => setTitle(e.target.value)}
@@ -131,8 +141,8 @@ export function FinanceFundingPage() {
             </div>
 
             <div>
-              <label className="block text-xs font-medium mb-1">Số tiền (VND)</label>
-              <input
+              <label htmlFor="field-financefundingpage-3" className="block text-xs font-medium mb-1">Số tiền (VND)</label>
+              <input id="field-financefundingpage-3"
                 type="number"
                 value={amount}
                 onChange={(e) => setAmount(e.target.value)}
@@ -194,7 +204,7 @@ export function FinanceFundingPage() {
               </tr>
             </thead>
             <tbody className="glass-divide">
-              {state.fundings.map((fun) => (
+              {page.items.map((fun) => (
                 <tr key={fun.id} className="glass-row-hover">
                   <td className="py-3.5 pr-4">
                     <div className="font-semibold">{fun.title}</div>
@@ -216,14 +226,7 @@ export function FinanceFundingPage() {
                     {formatVnd(fun.amountVnd)}
                   </td>
                   <td className="py-3.5 pl-3 text-right">
-                    <button
-                      type="button"
-                      onClick={() => deleteFunding(fun.id)}
-                      className="glass-btn-secondary h-8 w-8 inline-flex items-center justify-center cursor-pointer"
-                      aria-label={`Xóa bản ghi vốn ${fun.title}`}
-                    >
-                      <Trash2 className="h-3.5 w-3.5" />
-                    </button>
+                    <ReasonAction label="Đảo bản ghi vốn" onConfirm={reason => deleteFunding(fun.id, reason)} />
                   </td>
                 </tr>
               ))}
@@ -231,6 +234,7 @@ export function FinanceFundingPage() {
           </table>
         </div>
       </section>
+      <TablePager page={page} fileName="lovea-FinanceFundingPage" exportRows={exportRecordRows(state.fundings)} />
     </div>
   );
 }

@@ -1,9 +1,11 @@
+import { TablePager, useTablePage, exportRecordRows } from '../../components/ui/TablePager';
 import { useMemo, useState } from 'react';
 import { useAdminStore } from '../../store/AdminStoreContext';
 import { formatDateTime, formatVnd } from '../../utils/formatters';
 import { SubNavTabs } from '../../components/layout/SubNavTabs';
 import { StatusBadge } from '../../components/ui/StatusBadge';
 import { GlassSegmented } from '../../components/ui/GlassSegmented';
+import type { FinanceLedgerEntry } from '../../types/admin';
 
 const FINANCE_TABS = [
   { to: '/admin/finance', label: 'Tổng quan dòng tiền', end: true },
@@ -13,7 +15,7 @@ const FINANCE_TABS = [
 
 export function FinanceOverviewPage() {
   const { state } = useAdminStore();
-  const [ledgerType, setLedgerType] = useState<'ALL' | 'REVENUE' | 'REFUND' | 'PAYMENT_FEE'>('ALL');
+  const [ledgerType, setLedgerType] = useState<'ALL' | FinanceLedgerEntry['type']>('ALL');
 
   const summary = useMemo(() => {
     const collectedRevenue = state.ledgerEntries
@@ -55,13 +57,15 @@ export function FinanceOverviewPage() {
     return state.ledgerEntries.filter((e) => e.type === ledgerType);
   }, [ledgerType, state.ledgerEntries]);
 
+  const page = useTablePage(filteredLedger, ledgerType);
+
   return (
     <div className="space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
           <h1 className="text-[1.75rem] font-bold leading-tight">Tài chính</h1>
           <p className="mt-0.5 text-xs" style={{ color: 'var(--lg-ink-muted)' }}>
-            Dữ liệu mẫu minh họa lưu cục bộ
+            Sổ thu chi từ dữ liệu đã ghi nhận
           </p>
         </div>
 
@@ -143,6 +147,10 @@ export function FinanceOverviewPage() {
               { id: 'REVENUE', label: 'Tiền thu' },
               { id: 'REFUND', label: 'Hoàn tiền' },
               { id: 'PAYMENT_FEE', label: 'Phí thanh toán' },
+              { id: 'EXPENSE', label: 'Chi phí' },
+              { id: 'CAPITAL_IN', label: 'Góp vốn' },
+              { id: 'CAPITAL_RETURN', label: 'Hoàn vốn' },
+              { id: 'REVERSAL', label: 'Đảo bút toán' },
             ]}
           />
         </div>
@@ -158,8 +166,8 @@ export function FinanceOverviewPage() {
               </tr>
             </thead>
             <tbody className="glass-divide">
-              {filteredLedger.map((entry) => {
-                const isCredit = entry.type === 'REVENUE';
+              {page.items.map((entry) => {
+                const isCredit = entry.cashDirection !== undefined ? entry.cashDirection > 0 : ['REVENUE', 'CAPITAL_IN'].includes(entry.type);
                 return (
                   <tr key={entry.id} className="glass-row-hover">
                     <td className="py-3.5 pr-4">
@@ -175,7 +183,7 @@ export function FinanceOverviewPage() {
                             ? 'Thu bán hàng'
                             : entry.type === 'REFUND'
                               ? 'Hoàn tiền'
-                              : 'Phí thanh toán'
+                              : entry.type === 'PAYMENT_FEE' ? 'Phí thanh toán' : entry.type === 'EXPENSE' ? 'Chi phí' : entry.type === 'CAPITAL_IN' ? 'Góp vốn' : entry.type === 'CAPITAL_RETURN' ? 'Hoàn vốn' : 'Đảo bản ghi'
                         }
                         tone={entry.type === 'REVENUE' ? 'success' : entry.type === 'REFUND' ? 'danger' : 'warning'}
                       />
@@ -197,6 +205,7 @@ export function FinanceOverviewPage() {
           </table>
         </div>
       </section>
+      <TablePager page={page} fileName="lovea-FinanceOverviewPage" exportRows={exportRecordRows(filteredLedger)} />
     </div>
   );
 }

@@ -1,207 +1,199 @@
-import { useEffect, useRef, useState } from 'react';
-import { Play } from 'lucide-react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { Pause, Play, RotateCcw } from 'lucide-react';
 import type { WeddingTemplate } from '../../types/domain';
-import { TemplatePreviewMessages } from './TemplatePreviewMessages';
-import { installDemoFormGuard } from '../../features/invitation/demoFormGuard';
-import { PREVIEW_MESSAGES_STYLE } from '../../features/invitation/previewMessagesConfig';
+import type { PreviewPhase } from './card-preview/cardPreviewCoordinator';
+import type { TemplatePreviewMetadata } from './templatePreviewMetadata';
+import { PublicInvitationEngagement } from '../../features/invitation/PublicInvitationEngagement';
+import { createDefaultPageSettings } from '../../features/lovea-editor/loveaAutosave';
+import './card-preview/card-preview.css';
 
-/** A disposable catalog preview; never shares the full-screen demo player. */
-export function TemplateCardLivePreview({ template, mode = 'card' }: {
-  template: WeddingTemplate;
-  mode?: 'card' | 'detail';
+/** Same source document and opening engine as the editor and published invitation. */
+export function TemplateCardLivePreview({ template, mode = 'card', active = true, onPhaseChange, onMetadata }: {
+  template: WeddingTemplate; mode?: 'card' | 'detail'; active?: boolean;
+  onPhaseChange?: (phase: PreviewPhase) => void;
+  onMetadata?: (value: TemplatePreviewMetadata) => void;
 }) {
-  const [armed, setArmed] = useState(false);
-  const [ready, setReady] = useState(false);
-  const [loadFailed, setLoadFailed] = useState(false);
+  const viewport = useRef<HTMLDivElement>(null);
+  const engagementFrame = useRef<HTMLIFrameElement>(null);
+  const engagementSettings = useMemo(() => ({ ...createDefaultPageSettings(template), showBottomToolbar: mode === 'detail' }), [template, mode]);
   const cleanup = useRef<(() => void) | null>(null);
-  const disposed = useRef(false);
-  const [playing, setPlaying] = useState(() => mode === 'card' && !window.matchMedia('(prefers-reduced-motion: reduce)').matches);
-  const [coverOpened, setCoverOpened] = useState(false);
-  const playingRef = useRef(playing);
-  const openPreview = useRef<(() => void) | null>(null);
-  useEffect(() => { playingRef.current = playing; }, [playing]);
+  const generation = useRef(0);
+  const activeRef = useRef(active);
+  const notify = useRef(onPhaseChange);
+  useEffect(() => { notify.current = onPhaseChange; }, [onPhaseChange]);
+  const control = useRef<{ update: () => void; open: () => void } | null>(null);
+  const [phase, setPhase] = useState<PreviewPhase>('LOADING');
+  const [ready, setReady] = useState(false);
+  const [attempt, setAttempt] = useState(0);
+  const [playing, setPlaying] = useState(false);
+  const playingRef = useRef(false);
+  const change = (next: PreviewPhase) => { setPhase(next); notify.current?.(next); };
+  const dispose = useCallback(() => { generation.current++; cleanup.current?.(); control.current = null; }, []);
+
+  useEffect(() => { activeRef.current = active; control.current?.update(); }, [active]);
+  useEffect(() => { playingRef.current = playing; control.current?.update(); }, [playing]);
   useEffect(() => {
-    disposed.current = false;
-    const timer = window.setTimeout(() => setArmed(true), 180);
-    return () => {
-      disposed.current = true;
-      window.clearTimeout(timer);
-      cleanup.current?.();
-    };
-  }, []);
+    const element = viewport.current!;
+    const resize = () => element.style.setProperty('--card-preview-scale', String(Math.max(1, element.clientWidth) / 500));
+    resize(); const observer = new ResizeObserver(resize); observer.observe(element);
+    return () => { observer.disconnect(); dispose(); };
+  }, [dispose]);
+  useEffect(() => {
+    const timeout = window.setTimeout(() => {
+      if (!control.current) { setPhase('ERROR'); notify.current?.('ERROR'); }
+    }, 15000);
+    return () => clearTimeout(timeout);
+  }, [attempt]);
 
   const initialize = async (frame: HTMLIFrameElement) => {
+    const version = ++generation.current;
+    cleanup.current?.(); control.current = null;
     const doc = frame.contentDocument;
-    if (!doc?.defaultView) return;
-    const runtime = await import('../../features/invitation/templateDomSync');
-    if (disposed.current || !frame.isConnected || frame.contentDocument !== doc) return;
-    cleanup.current?.();
+    if (!doc?.defaultView || !doc.querySelector('#root-page-container,[data-autoscroll-root],[data-cd-scroll-container],.node')) throw Error('Không tải được tài liệu thiệp.');
+    const [runtime, opening, guard] = await Promise.all([
+      import('../../features/invitation/templateDomSync'),
+      import('../../features/invitation/sourceOpening'),
+      import('../../features/invitation/demoFormGuard'),
+    ]);
+    if (version !== generation.current || !frame.isConnected || frame.contentDocument !== doc) return;
     runtime.cleanTemplateWatermarks(doc);
-    if (mode === 'card' && runtime.hasFullscreenOpeningOverlay(doc)) {
-      runtime.dismissFullscreenOpeningImmediately(doc);
-    } else {
-      runtime.restoreEnvelope(doc);
-    }
-    if (mode === 'card' && doc.querySelector<HTMLElement>('[data-v5-cover]')?.hidden === false) {
-      // Deliberate covers can reject automatic opening. Keep the interior poster
-      // instead of exposing their closed cover or weakening the visitor guard.
-      doc.querySelectorAll<HTMLMediaElement>('audio,video').forEach(media => { media.muted = true; media.pause(); });
-      setLoadFailed(true);
-      return;
-    }
-    const revealCleanup = runtime.setupLoveaCinematicReveals(doc, false, template.originalSlug, mode === 'card');
+    runtime.restoreEnvelope(doc);
+    const releaseReveals = runtime.setupLoveaCinematicReveals(doc, false, template.originalSlug, mode === 'card');
+    const releaseForms = guard.installDemoFormGuard(doc);
     const root = runtime.getTemplateScrollRoot(doc);
-    if (!root) { revealCleanup(); throw new Error('Missing preview scroll root'); }
-    doc.querySelectorAll('audio,video').forEach(media => {
-      const player = media as HTMLMediaElement;
-      if (player instanceof doc.defaultView!.HTMLAudioElement && player.getAttribute('src')) {
-        const source = new URL(player.src, frame.src || window.location.href);
-        if (source.hostname === 'assets.cinelove.me' && source.pathname.startsWith('/mp3/')) {
-          player.src = `/legacy/cinelove/_external/assets.cinelove.me${source.pathname}`;
-        }
-      }
-      player.muted = true;
-      player.pause();
-    });
-    if (root instanceof doc.defaultView.HTMLElement) {
-      root.style.setProperty('overflow-y', 'auto', 'important');
-      root.style.setProperty('scroll-behavior', 'auto', 'important');
-    }
+    root.style.setProperty('scroll-behavior', 'auto', 'important');
+    root.style.setProperty('overflow-anchor', 'none', 'important');
     root.scrollTop = 0;
-    let position = 0;
-    let lastWrittenTop = 0;
-    let last = 0;
-    let animation = 0;
-    let started = performance.now();
-    let opened = false;
-    const open = () => {
-      if (opened) {
-        position = root.scrollTop;
-        lastWrittenTop = position;
-        setPlaying(true);
-        return;
-      }
-      opened = true;
-      if (mode === 'detail') doc.documentElement.dataset.clWantAudio = 'true';
-      runtime.triggerOpenEnvelope(doc);
-      if (mode === 'detail') runtime.setTemplateAudioMuted(doc, false);
-      started = performance.now();
-      setCoverOpened(true);
-      setPlaying(!window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    const style = doc.createElement('style');
+    style.textContent = 'html[data-live-preview-paused="true"] *{animation-play-state:paused!important}';
+    doc.head.append(style);
+    const mute = () => doc.querySelectorAll<HTMLMediaElement>('audio,video').forEach(media => { media.muted = true; media.pause(); });
+    const mediaStarted = () => { if (mode === 'card') mute(); };
+    if (mode === 'card') { mute(); doc.addEventListener('play', mediaStarted, true); }
+    let raf = 0, last = 0, position = 0, disposed = false, opened = false, openingStarted = false, visible = true;
+    let cancelOpening = () => {};
+    const motion = matchMedia('(prefers-reduced-motion: reduce)');
+    const pausedAnimations = new Set<Animation>();
+    const cancel = () => { cancelAnimationFrame(raf); raf = 0; last = 0; };
+    const canPlay = () => opened && visible && !document.hidden && !motion.matches && (mode === 'card' ? activeRef.current : playingRef.current);
+    const tick = (now: number) => {
+      raf = 0;
+      if (disposed || !canPlay()) return;
+      const bottom = Math.max(0, root.scrollHeight - root.clientHeight);
+      const scale = Math.max(.1, viewport.current!.clientWidth / 500);
+      position = Math.min(bottom, position + (last ? Math.min(now - last, 50) : 0) * .05 / scale);
+      root.scrollTop = position; last = now;
+      if (position >= bottom - 1) { change('COMPLETED'); setPlaying(false); return; }
+      raf = requestAnimationFrame(tick);
     };
-    openPreview.current = open;
-    const openingCleanup = mode === 'detail'
-      ? runtime.bindOpeningAndAutoScroll(doc, open) : () => {};
-    const formCleanup = mode === 'detail' ? installDemoFormGuard(doc) : () => {};
-    const pauseForInput = () => { if (mode === 'detail') setPlaying(false); };
-    doc.addEventListener('wheel', pauseForInput, { passive: true });
-    doc.addEventListener('touchstart', pauseForInput, { passive: true });
-    doc.addEventListener('pointerdown', pauseForInput, { passive: true });
-    const pauseForKey = (event: KeyboardEvent) => {
-      if (['ArrowDown', 'ArrowUp', 'PageDown', 'PageUp', 'Home', 'End', ' '].includes(event.key)) pauseForInput();
-    };
-    doc.addEventListener('keydown', pauseForKey);
-    const pauseForForm = (event: Event) => {
-      if ((event.target as Element)?.matches('input,textarea,select')) pauseForInput();
-    };
-    doc.addEventListener('focusin', pauseForForm);
-    const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
-    const stopForMotion = () => { if (motion.matches) setPlaying(false); };
-    motion.addEventListener('change', stopForMotion);
-    const step = (now: number) => {
-      if (disposed.current) return;
-      const bounds = frame.getBoundingClientRect();
-      const visible = !document.hidden && bounds.bottom > 0 && bounds.top < window.innerHeight;
-      if (playingRef.current && visible && last && now - started > (mode === 'detail' ? 1500 : 260)) {
-        if (mode === 'detail' && Math.abs(root.scrollTop - lastWrittenTop) > 12) {
-          position = root.scrollTop;
-          lastWrittenTop = position;
-          setPlaying(false);
-        } else {
-          // Keep roughly the same invitation-space speed at each card width.
-          const widthScale = Math.min(1, bounds.width / 500);
-          position += Math.min(now - last, 64) / 1000 * (mode === 'detail' ? 90 : 340) * widthScale;
-          root.scrollTop = position;
-          lastWrittenTop = root.scrollTop;
-        }
+    const update = () => {
+      cancel();
+      if (disposed || !opened) return;
+      const running = canPlay();
+      doc.documentElement.dataset.livePreviewPaused = String(!running);
+      if (running) {
+        pausedAnimations.forEach(animation => { if (animation.playState === 'paused') animation.play(); });
+        pausedAnimations.clear();
       } else {
-        position = root.scrollTop;
-        lastWrittenTop = position;
+        doc.getAnimations().forEach(animation => {
+          if (animation.playState === 'running') { pausedAnimations.add(animation); animation.pause(); }
+        });
       }
-      last = now;
-      if (playingRef.current && root.scrollTop + root.clientHeight >= root.scrollHeight - 1) {
-        setPlaying(false);
-      }
-      animation = requestAnimationFrame(step);
+      if (!running) { if (mode === 'card') mute(); return; }
+      position = root.scrollTop; raf = requestAnimationFrame(tick);
     };
-    animation = requestAnimationFrame(step);
+    const open = () => {
+      if (openingStarted) return;
+      openingStarted = true; change('OPENING');
+      delete doc.documentElement.dataset.livePreviewPaused;
+      // Dispatch the template's existing opening action. Never dismiss its artwork.
+      const generated = doc.querySelector<HTMLElement>('.core-cover');
+      if (generated) {
+        const complete = () => { if (disposed || opened) return; opened = true; change('OPENED'); setPlaying(!motion.matches); update(); };
+        const finished = (event: TransitionEvent) => { if (event.target === generated && event.propertyName === 'transform') complete(); };
+        generated.addEventListener('transitionend', finished);
+        cancelOpening = () => generated.removeEventListener('transitionend', finished);
+        generated.click();
+        if (motion.matches || doc.defaultView!.getComputedStyle(generated).transitionDuration === '0s') complete();
+      } else {
+        // The visitor already activated this card before its lazy document loaded.
+        // Forward that action to the source CTA, including covers that reject
+        // automatic v5:open requests during initialization.
+        const sourceAction = doc.querySelector<HTMLElement>('[data-v5-cover] .v5-open, [data-cl-collection-cover]');
+        if (sourceAction) sourceAction.click();
+        else runtime.triggerOpenEnvelope(doc);
+        cancelOpening = opening.waitForSourceOpeningComplete(doc, () => {
+          if (disposed) return;
+          opened = true; change('OPENED'); setPlaying(!motion.matches); update();
+        });
+      }
+      if (mode === 'card') mute();
+    };
+    const pause = () => { if (opened) { setPlaying(false); if (mode === 'card') notify.current?.('PAUSED'); } };
+    const pauseOnForm = (event: Event) => { if ((event.target as Element)?.matches('input,textarea,select,button')) pause(); };
+    const pauseOnKey = (event: KeyboardEvent) => { if (['ArrowDown', 'ArrowUp', 'PageDown', 'PageUp', 'Home', 'End', ' '].includes(event.key)) pause(); };
+    const visibility = () => { if (document.hidden) pause(); update(); };
+    const reduced = () => { if (motion.matches) pause(); update(); };
+    const step = () => {
+      if (!opened || disposed) return;
+      cancel(); root.scrollTop = Math.min(Math.max(0, root.scrollHeight - root.clientHeight), root.scrollTop + root.clientHeight * .72);
+      position = root.scrollTop;
+    };
+    const owner = viewport.current?.closest('[data-card-preview]');
+    owner?.addEventListener('card-preview-step', step);
+    const intersection = new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; if (!visible) pause(); update(); });
+    intersection.observe(frame);
+    document.addEventListener('visibilitychange', visibility);
+    motion.addEventListener('change', reduced);
+    doc.addEventListener('wheel', pause, { passive: true });
+    doc.addEventListener('touchstart', pause, { passive: true });
+    doc.addEventListener('pointerdown', pause, { passive: true });
+    doc.addEventListener('focusin', pauseOnForm);
+    doc.addEventListener('keydown', pauseOnKey);
+    control.current = { update, open };
     cleanup.current = () => {
-      doc.querySelectorAll<HTMLMediaElement>('audio,video').forEach(media => { media.pause(); });
-      cancelAnimationFrame(animation);
-      revealCleanup();
-      openingCleanup();
-      formCleanup();
-      openPreview.current = null;
-      doc.removeEventListener('wheel', pauseForInput);
-      doc.removeEventListener('touchstart', pauseForInput);
-      doc.removeEventListener('pointerdown', pauseForInput);
-      doc.removeEventListener('keydown', pauseForKey);
-      doc.removeEventListener('focusin', pauseForForm);
-      motion.removeEventListener('change', stopForMotion);
+      disposed = true; cancel(); cancelOpening(); intersection.disconnect(); releaseReveals(); releaseForms(); mute(); style.remove();
+      document.removeEventListener('visibilitychange', visibility); motion.removeEventListener('change', reduced);
+      doc.removeEventListener('play', mediaStarted, true); doc.removeEventListener('wheel', pause); doc.removeEventListener('touchstart', pause); doc.removeEventListener('pointerdown', pause);
+      doc.removeEventListener('focusin', pauseOnForm); doc.removeEventListener('keydown', pauseOnKey);
+      owner?.removeEventListener('card-preview-step', step);
     };
+    // Decode only the visible cover resources; the source keeps its lazy interior loading.
+    await Promise.race([Promise.all([doc.fonts.ready.catch(() => {}), ...Array.from(doc.images).filter(image => {
+      const bounds = image.getBoundingClientRect(); return bounds.width > 0 && bounds.height > 0 && bounds.top < root.clientHeight;
+    }).slice(0, 8).map(image => image.decode().catch(() => {}))]), new Promise(resolve => doc.defaultView!.setTimeout(resolve, 2000))]);
+    if (disposed || version !== generation.current) return;
+    if (mode === 'detail' && onMetadata) {
+      const metadata = await import('./templatePreviewMetadata');
+      if (disposed || version !== generation.current) return;
+      onMetadata(metadata.readTemplatePreviewMetadata(doc));
+    }
     setReady(true);
+    if (mode === 'card') open();
   };
-
-  const loadingCover = <div role="status" data-preview-cover-loading
-    className="absolute inset-0 grid place-items-center bg-[#f9f1ef] px-6 text-center text-xs text-rose-900/70">
-    {loadFailed ? 'Không tải được bìa thiệp. Hãy đóng và mở lại.' : 'Đang tải bìa thiệp…'}
-  </div>;
-  if (!armed) return mode === 'detail' ? loadingCover : null;
-  const preview = <iframe
-    src={template.demoUrl}
-    title={`Cuộn xem mẫu ${template.name}`}
-    allow={mode === 'detail' ? 'autoplay' : undefined}
-    aria-hidden={mode === 'card' ? true : undefined}
-    tabIndex={mode === 'card' ? -1 : 0}
-    onLoad={event => {
-      void initialize(event.currentTarget).catch(() => {
-        cleanup.current?.();
-        if (!disposed.current) {
-          setReady(false);
-          setLoadFailed(true);
-        }
-      });
-    }}
-    onError={() => {
-      cleanup.current?.();
-      if (!disposed.current) {
-        setReady(false);
-        setLoadFailed(true);
-      }
-    }}
-    className={`${mode === 'card' ? 'pointer-events-none' : ''} absolute inset-0 h-full w-full border-0 bg-white transition-opacity duration-150 ${ready ? 'opacity-100' : 'opacity-0'}`}
-  />;
-  if (mode === 'card') return loadFailed ? null : preview;
-  return <div className="absolute inset-0 isolate flex flex-col overflow-hidden rounded-[inherit]" data-detail-preview style={PREVIEW_MESSAGES_STYLE}
-    onWheelCapture={() => { if (coverOpened) setPlaying(false); }}
-    onFocusCapture={event => {
-      if (coverOpened && (event.target as Element).matches('input,textarea,select')) setPlaying(false);
-    }}
-    onPointerDownCapture={event => {
-      if (coverOpened && !(event.target as Element).closest('[data-preview-play]')) setPlaying(false);
-    }}>
-    <div className="relative min-h-0 flex-1">
-      {!ready && loadingCover}
-      {preview}
-      {!coverOpened && <button type="button" disabled={!ready} onClick={() => openPreview.current?.()}
-        aria-label="Chạm để mở thiệp xem trước"
-        className="absolute inset-0 z-10 cursor-pointer border-0 bg-transparent focus-visible:outline-2 focus-visible:outline-offset-[-3px] focus-visible:outline-rose-400 disabled:cursor-wait" />}
-      <TemplatePreviewMessages key={template.id} templateId={template.id} active={coverOpened} />
-      {coverOpened && !playing && <button type="button" onClick={() => openPreview.current?.()} data-preview-play
-        aria-label="Tiếp tục xem trước" title="Tiếp tục xem thiệp"
-        className="preview-liquid-glass preview-liquid-glass--rose absolute top-3 left-3 z-30 flex h-10 w-10 items-center justify-center rounded-full text-white shadow-lg">
-        <Play className="ml-0.5 h-4 w-4 fill-current" />
+  const fail = () => { cleanup.current?.(); control.current = null; setReady(false); change('ERROR'); };
+  const toggle = () => {
+    if (phase === 'LOADING') { if (ready) control.current?.open(); return; }
+    if (phase === 'COMPLETED') { setReady(false); setPlaying(false); change('LOADING'); setAttempt(value => value + 1); }
+    else if (phase === 'OPENED' || phase === 'PAUSED' || phase === 'PREVIEWING') setPlaying(value => !value);
+    else control.current?.open();
+  };
+  return <div ref={viewport} className={`card-interior-viewport ${mode === 'detail' ? 'card-live-detail' : ''}`} data-ready={ready} data-live-preview-phase={phase}>
+    {phase !== 'ERROR' && <iframe ref={engagementFrame} key={attempt} src={template.demoUrl} title={`Xem thiệp ${template.name}`} sandbox="allow-scripts allow-same-origin"
+      aria-hidden={mode === 'card' ? true : undefined} tabIndex={mode === 'card' ? -1 : 0}
+      className="card-interior-frame" data-card-preview-frame={template.originalSlug}
+      onLoad={event => { void initialize(event.currentTarget).catch(fail); }} onError={fail} />}
+    {!ready && <span className="card-preview-status" role={phase === 'ERROR' ? 'alert' : 'status'}>
+      {phase === 'ERROR' ? 'Chưa tải được thiệp. Chạm để thử lại.' : 'Đang tải bìa thiệp…'}
+      {phase === 'ERROR' && mode === 'detail' && <button type="button" onClick={() => { change('LOADING'); setAttempt(value => value + 1); }}>Thử lại</button>}
+    </span>}
+    {mode === 'detail' && ready && <>
+      {phase === 'LOADING' && <button type="button" className="card-preview-trigger" aria-label="Chạm để mở thiệp xem trước" onClick={toggle} />}
+      {phase !== 'LOADING' && phase !== 'OPENING' && <button type="button" className="card-live-transport" onClick={toggle} aria-label={playing ? 'Tạm dừng xem trước' : 'Tiếp tục xem trước'}>
+        {phase === 'COMPLETED' ? <RotateCcw size={18} /> : playing ? <Pause size={18} /> : <Play size={18} />}
       </button>}
-    </div>
+
+    </>}
+    <PublicInvitationEngagement key={attempt} settings={engagementSettings} iframe={engagementFrame} ready={ready && active} floating={mode !== 'detail'} demo />
   </div>;
 }

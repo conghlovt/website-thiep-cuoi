@@ -65,7 +65,8 @@ public class AuthService {
         UserEntity user = userRepository.findByEmail(email)
                 .orElseThrow(() -> new BusinessValidationException("Email hoặc mật khẩu không chính xác"));
 
-        if (!passwordEncoder.matches(request.password(), user.getPasswordHash())) {
+        if (!passwordEncoder.matches(request.password(), user.getPasswordHash())
+                || !user.canAuthenticate()) {
             throw new BusinessValidationException("Email hoặc mật khẩu không chính xác");
         }
 

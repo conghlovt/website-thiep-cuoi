@@ -1,9 +1,14 @@
 import { Suspense, lazy, useEffect, useState, type ReactNode } from 'react';
 import { BrowserRouter, Navigate, Route, Routes, useLocation, useNavigate, useParams } from 'react-router-dom';
+import { cardPreviewCoordinator } from '../../components/common/card-preview/cardPreviewCoordinator';
+import { getStoredToken } from '../../services/apiClient';
+import { rememberTemplate } from '../../services/templateSelection';
+import { useEditorAccountScope } from '../../features/lovea-editor/useEditorAccountScope';
 import { Footer } from '../../components/layout/Footer';
 import { Header } from '../../components/layout/Header';
 import { HomePage } from '../../pages/HomePage';
 import { WEDDING_TEMPLATES } from '../../services/catalogData';
+import { getAllTemplates, loadPublicTemplateCatalog } from '../../services/catalogService';
 import type { WeddingTemplate } from '../../types/domain';
 import { PublicRouteState } from '../../components/common/PublicRouteState';
 import '../../styles/lovea-public-system.css';
@@ -28,6 +33,7 @@ const TemplatesPage = lazy(() =>
   import('../../pages/TemplatesPage').then((m) => ({ default: m.TemplatesPage }))
 );
 const PlansPage = lazy(() => import('../../features/marketing/pages/PlansPage').then(m => ({default: m.PlansPage})));
+const CheckoutPage = lazy(() => import('../../features/marketing/pages/CheckoutPage').then(m => ({default: m.CheckoutPage})));
 const CatalogPage = lazy(() => import('../../features/marketing/pages/CatalogPage').then(m => ({default: m.CatalogPage})));
 const AboutPage = lazy(() => import('../../features/marketing/pages/AboutPage').then(m => ({default: m.AboutPage})));
 const SupportPage = lazy(() => import('../../features/marketing/pages/SupportPage').then(m => ({default: m.SupportPage})));
@@ -46,9 +52,6 @@ const LoveaEditorPage = lazy(() =>
     default: m.LoveaEditorPage,
   }))
 );
-const MyPagesPage = lazy(() =>
-  import('../../pages/MyPagesPage').then((m) => ({ default: m.MyPagesPage }))
-);
 const AccountDashboard = lazy(() => import('../../features/account-dashboard/AccountDashboard').then(module => ({ default: module.AccountDashboard })));
 const TemplateFeedPreviewPage = lazy(() =>
   import('../../pages/TemplateFeedPreviewPage').then((m) => ({
@@ -65,13 +68,25 @@ function RouteLoadingFallback() {
   );
 }
 
+function AuthenticatedEditor({ children }: { children: ReactNode }) {
+  const scope = useEditorAccountScope();
+  const { templateId } = useParams<{ templateId?: string }>();
+  useEffect(() => { if (templateId) rememberTemplate(templateId); }, [templateId]);
+  return scope === 'guest' || scope === 'invalid-session' ? <Navigate to="/dang-nhap" replace /> : children;
+}
+
 function CatalogTemplateRoute({ children }: { children: ReactNode }) {
   const { slug, templateId } = useParams<{ slug?: string; templateId?: string }>();
   const location = useLocation();
+  const [catalog, setCatalog] = useState<'loading' | 'ready' | 'error'>('loading');
+  const [attempt, setAttempt] = useState(0);
   const raw = (slug || templateId || new URLSearchParams(location.search).get('template') || '').trim().toLowerCase();
+  useEffect(() => { if(!raw)return;let active = true; loadPublicTemplateCatalog(true).then(() => { if (active) setCatalog('ready'); }).catch(() => { if (active) setCatalog('error'); }); return () => { active = false; }; }, [attempt,raw]);
   if (!raw) return children;
+  if (catalog === 'loading') return <RouteLoadingFallback />;
+  if (catalog === 'error') return <div role="alert" className="p-8 text-center"><p>Chưa tải được kho mẫu.</p><button type="button" onClick={() => { setCatalog('loading'); setAttempt(value => value + 1); }}>Thử lại</button></div>;
   const normalized = raw.replace(/^(?:c|cl-?)0*(\d+)$/, (_, number: string) => `thiep-cuoi-${Number(number)}`);
-  const exists = WEDDING_TEMPLATES.some(template =>
+  const exists = getAllTemplates().some(template =>
     [template.id, template.slug, template.originalSlug, template.code, template.rawCode, template.referenceCode]
       .some(value => value?.toLowerCase() === raw || value?.toLowerCase() === normalized),
   );
@@ -81,28 +96,35 @@ function CatalogTemplateRoute({ children }: { children: ReactNode }) {
 function AppContent() {
   const navigate = useNavigate();
   const location = useLocation();
+  useEffect(() => { cardPreviewCoordinator.stopAll(); }, [location.pathname]);
   const publicVariant = location.pathname === '/ve-lovea' ? 'about' : 'default';
   const isAccountPage = ['/dang-nhap', '/dang-ky'].includes(location.pathname);
   const [previewTemplate, setPreviewTemplate] = useState<WeddingTemplate | null>(null);
-  const [autoPlayDemoVideo, setAutoPlayDemoVideo] = useState<boolean>(false);
+  const [autoPlayLivePreview, setAutoPlayLivePreview] = useState<boolean>(false);
+  const [, refreshCatalog] = useState(0);
+  useEffect(() => { let active = true; loadPublicTemplateCatalog().then(() => { if (active) refreshCatalog(value => value + 1); }).catch(() => { /* Catalog routes expose their own retry state. */ }); return () => { active = false; }; }, []);
 
   const handleSelectTemplate = (template?: WeddingTemplate) => {
     const tpl =
       template ??
       WEDDING_TEMPLATES.find((t) => t.source === 'LOVEA') ??
       WEDDING_TEMPLATES[0];
+    cardPreviewCoordinator.stopAll();
     setPreviewTemplate(null);
-    setAutoPlayDemoVideo(false);
-    navigate(`/editor-template/${tpl.id}`);
+    setAutoPlayLivePreview(false);
+    rememberTemplate(tpl.id);
+    navigate(getStoredToken() ? `/editor-template/${tpl.id}` : '/dang-nhap');
   };
 
   const handlePreviewTemplate = (tpl: WeddingTemplate) => {
-    setAutoPlayDemoVideo(false);
+    cardPreviewCoordinator.stopAll();
+    setAutoPlayLivePreview(false);
     setPreviewTemplate(tpl);
   };
 
-  const handleOpenVideoDemo = (tpl: WeddingTemplate) => {
-    setAutoPlayDemoVideo(true);
+  const handleOpenLivePreview = (tpl: WeddingTemplate) => {
+    cardPreviewCoordinator.stopAll();
+    setAutoPlayLivePreview(true);
     setPreviewTemplate(tpl);
   };
 
@@ -110,6 +132,7 @@ function AppContent() {
     <>
       <ScrollToTop />
       <Routes>
+        <Route path="/pages" element={<Navigate to="/dashboard/invitations" replace />} />
         <Route path="/dashboard/*" element={<Suspense fallback={<RouteLoadingFallback />}><AccountDashboard /></Suspense>} />
         {/* 1. Trang thiệp cưới công khai (/thiep/:slug) — hiển thị toàn màn hình */}
         <Route
@@ -135,7 +158,7 @@ function AppContent() {
           element={
             <CatalogTemplateRoute>
               <Suspense fallback={<RouteLoadingFallback />}>
-                <LoveaEditorPage />
+                <AuthenticatedEditor><LoveaEditorPage /></AuthenticatedEditor>
               </Suspense>
             </CatalogTemplateRoute>
           }
@@ -143,15 +166,17 @@ function AppContent() {
         <Route
           path="/editor/:pageId"
           element={
+            <CatalogTemplateRoute>
             <Suspense fallback={<RouteLoadingFallback />}>
-              <LoveaEditorPage />
+              <AuthenticatedEditor><LoveaEditorPage /></AuthenticatedEditor>
             </Suspense>
+            </CatalogTemplateRoute>
           }
         />
 
         {/* Tương thích các đường dẫn cũ */}
         <Route path="/tao-thiep" element={<Navigate to="/mau-thiep" replace />} />
-        <Route path="/edit/:slug" element={<Navigate to="/pages" replace />} />
+        <Route path="/edit/:slug" element={<Navigate to="/dashboard/invitations" replace />} />
 
         {/* 3. Xem trước mẫu chuẩn Lovea Feed Layout (?layout=feed) */}
         <Route
@@ -190,7 +215,7 @@ function AppContent() {
           path="*"
           element={
             <div className="lovea-public-shell flex min-h-screen flex-col">
-              <Header variant={publicVariant} onOpenQuickCreator={() => navigate('/pages')} />
+              <Header variant={publicVariant} onOpenQuickCreator={() => navigate('/dashboard/invitations')} />
 
               <main id="lovea-main" style={{ minHeight: publicVariant === 'about' || isAccountPage ? 'auto' : '100svh' }} className="flex-1">
                 <Suspense fallback={publicVariant === 'about' ? <div role="status" aria-label="Đang tải trang Về Lovea" style={{ minHeight: '100svh', background: '#3b050e' }} /> : <RouteLoadingFallback />}>
@@ -201,11 +226,12 @@ function AppContent() {
                         <HomePage
                           onPreviewTemplate={handlePreviewTemplate}
                           onSelectTemplate={handleSelectTemplate}
-                          onVideoDemo={handleOpenVideoDemo}
+                          onLivePreview={handleOpenLivePreview}
                         />
                       }
                     />
                     <Route path="/ve-lovea" element={<AboutPage />} />
+                    <Route path="/thanh-toan" element={<CheckoutPage />} />
                     <Route path="/ho-tro" element={<SupportPage />} />
                     <Route path="/dang-nhap" element={<AccountPage key="login" mode="login" />} />
                     <Route path="/dang-ky" element={<AccountPage key="register" mode="register" />} />
@@ -216,11 +242,10 @@ function AppContent() {
                         <TemplatesPage
                           onPreviewTemplate={handlePreviewTemplate}
                           onSelectTemplate={handleSelectTemplate}
-                          onVideoDemo={handleOpenVideoDemo}
+                          onLivePreview={handleOpenLivePreview}
                         />
                       }
                     />
-                    <Route path="/pages" element={<MyPagesPage />} />
                     <Route
                       path="/bang-gia"
                       element={
@@ -245,12 +270,12 @@ function AppContent() {
 
               {/* Modal Demo Thiệp Cưới Thực Tế */}
               {previewTemplate && <Suspense fallback={<RouteLoadingFallback />}><InvitationDemoModal
-                key={`${previewTemplate.id}:${autoPlayDemoVideo}`}
+                key={`${previewTemplate.id}:${autoPlayLivePreview}`}
                 template={previewTemplate}
-                initialPlayMotionDemo={autoPlayDemoVideo}
+                initialPlayMotionDemo={autoPlayLivePreview}
                 onClose={() => {
                   setPreviewTemplate(null);
-                  setAutoPlayDemoVideo(false);
+                  setAutoPlayLivePreview(false);
                 }}
                 onSelectTemplate={(tpl) => handleSelectTemplate(tpl)}
               /></Suspense>}

@@ -16,6 +16,13 @@ import java.util.UUID;
 @Entity
 @Table(name = "wedding_invitations")
 public class WeddingInvitationEntity {
+    @Column(name="admin_archived",nullable=false)
+    private boolean adminArchived;
+    @Column(name="admin_publish_error",length=1000)
+    private String adminPublishError;
+    public boolean isAdminArchived(){return adminArchived;}
+    public void setAdminArchived(boolean value){adminArchived=value;}
+    public void setAdminPublishError(String value){adminPublishError=value;}
     @Column(nullable = false)
     private int documentSchemaVersion = 1;
     public int getDocumentSchemaVersion(){return documentSchemaVersion;}

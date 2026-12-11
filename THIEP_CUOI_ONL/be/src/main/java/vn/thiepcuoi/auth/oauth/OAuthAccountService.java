@@ -102,6 +102,7 @@ public class OAuthAccountService {
     @Transactional(readOnly = true)
     public AuthResponse complete(UUID userId) {
         UserEntity user = users.findById(userId).orElseThrow(() -> error("session_expired"));
+        if (!user.canAuthenticate()) throw error("session_expired");
         String token = jwt.generateToken(user.getId(), user.getEmail(), user.getRole());
         return AuthResponse.of(token, jwt.getExpirationMs(), auth.toUserResponse(user));
     }

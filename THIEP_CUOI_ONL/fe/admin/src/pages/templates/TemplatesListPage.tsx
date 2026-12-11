@@ -1,9 +1,10 @@
+import { TablePager, useTablePage, exportRecordRows } from '../../components/ui/TablePager';
 import { useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Copy, Eye, EyeOff, LayoutGrid, List, Plus, Search } from 'lucide-react';
 import { useAdminStore } from '../../store/AdminStoreContext';
-import { OPENING_EFFECT_LABELS } from '../../data/seedData';
-import type { PlanCode, TemplateStatus } from '../../types/admin';
+import { OPENING_EFFECT_LABELS } from '../../data/templateConstants';
+import type { TemplateStatus } from '../../types/admin';
 import { formatDateTime, formatNumber } from '../../utils/formatters';
 import { StatusBadge } from '../../components/ui/StatusBadge';
 import { EmptyState } from '../../components/ui/EmptyState';
@@ -12,17 +13,16 @@ import { GlassSegmented } from '../../components/ui/GlassSegmented';
 export function TemplatesListPage() {
   const { state, toggleTemplateStatus, duplicateTemplate } = useAdminStore();
   const navigate = useNavigate();
+  const [reason, setReason] = useState('');
 
   const [query, setQuery] = useState('');
   const [statusFilter, setStatusFilter] = useState<'ALL' | TemplateStatus>('ALL');
-  const [tierFilter, setTierFilter] = useState<'ALL' | PlanCode>('ALL');
   const [viewMode, setViewMode] = useState<'TABLE' | 'GRID'>('TABLE');
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     return state.templates.filter((tpl) => {
       if (statusFilter !== 'ALL' && tpl.status !== statusFilter) return false;
-      if (tierFilter !== 'ALL' && tpl.tier !== tierFilter) return false;
       if (!q) return true;
       return (
         tpl.name.toLowerCase().includes(q) ||
@@ -31,7 +31,7 @@ export function TemplatesListPage() {
         tpl.styleLabel.toLowerCase().includes(q)
       );
     });
-  }, [query, state.templates, statusFilter, tierFilter]);
+  }, [query, state.templates, statusFilter]);
 
   const statusCounts = useMemo(
     () => ({
@@ -43,8 +43,11 @@ export function TemplatesListPage() {
     [state.templates]
   );
 
+  const page = useTablePage(filtered, query + statusFilter);
+
   return (
     <div className="space-y-5">
+      <label className="block text-xs font-semibold">Lý do xuất bản/ẩn/nhân bản mẫu<input value={reason} onChange={event => setReason(event.target.value)} maxLength={1000} className="glass-input block w-full mt-2 px-3 py-2 text-sm" /></label>
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h1 className="text-[1.75rem] font-bold leading-tight">Mẫu thiệp</h1>
 
@@ -100,17 +103,6 @@ export function TemplatesListPage() {
               ]}
             />
 
-            <select
-              aria-label="Lọc theo hạng gói"
-              value={tierFilter}
-              onChange={(e) => setTierFilter(e.target.value as 'ALL' | PlanCode)}
-              className="glass-input px-3 py-1.5 text-xs font-medium cursor-pointer"
-            >
-              <option value="ALL">Mọi hạng gói</option>
-              <option value="FREE">FREE</option>
-              <option value="BASIC">BASIC</option>
-              <option value="PREMIUM">PREMIUM</option>
-            </select>
           </div>
         </div>
 
@@ -122,7 +114,6 @@ export function TemplatesListPage() {
             onAction={() => {
               setQuery('');
               setStatusFilter('ALL');
-              setTierFilter('ALL');
             }}
           />
         ) : viewMode === 'TABLE' ? (
@@ -131,7 +122,6 @@ export function TemplatesListPage() {
               <thead>
                 <tr className="glass-border-b text-xs font-medium" style={{ color: 'var(--lg-ink-muted)' }}>
                   <th className="py-3 pr-4">Mẫu thiệp</th>
-                  <th className="py-3 px-3">Hạng gói</th>
                   <th className="py-3 px-3">Hiệu ứng mở bìa</th>
                   <th className="py-3 px-3">Trạng thái</th>
                   <th className="py-3 px-3 text-right">Lượt dùng</th>
@@ -140,7 +130,7 @@ export function TemplatesListPage() {
                 </tr>
               </thead>
               <tbody className="glass-divide">
-                {filtered.map((tpl) => {
+                {page.items.map((tpl) => {
                   const statusTone =
                     tpl.status === 'PUBLISHED' ? 'success' : tpl.status === 'HIDDEN' ? 'neutral' : 'warning';
                   const statusLabel =
@@ -165,7 +155,6 @@ export function TemplatesListPage() {
                           </div>
                         </div>
                       </td>
-                      <td className="py-3.5 px-3 text-xs font-medium">{tpl.tier}</td>
                       <td className="py-3.5 px-3 text-xs" style={{ color: 'var(--lg-ink-secondary)' }}>
                         {OPENING_EFFECT_LABELS[tpl.openingEffect.type]}
                       </td>
@@ -187,7 +176,8 @@ export function TemplatesListPage() {
                             type="button"
                             aria-label={tpl.status === 'PUBLISHED' ? `Ẩn mẫu ${tpl.name}` : `Xuất bản mẫu ${tpl.name}`}
                             title={tpl.status === 'PUBLISHED' ? 'Ẩn mẫu' : 'Xuất bản mẫu'}
-                            onClick={() => toggleTemplateStatus(tpl.id)}
+                            disabled={!reason.trim()}
+                            onClick={() => { void toggleTemplateStatus(tpl.id, reason); }}
                             className="glass-btn-secondary h-8 w-8 inline-flex items-center justify-center cursor-pointer"
                           >
                             {tpl.status === 'PUBLISHED' ? (
@@ -200,8 +190,9 @@ export function TemplatesListPage() {
                             type="button"
                             aria-label={`Nhân bản mẫu ${tpl.name}`}
                             title="Nhân bản mẫu"
-                            onClick={() => {
-                              const copy = duplicateTemplate(tpl.id);
+                            onClick={async () => {
+                              if (!reason.trim()) return;
+                              const copy = await duplicateTemplate(tpl.id, reason);
                               if (copy) navigate(`/admin/templates/${copy.id}`);
                             }}
                             className="glass-btn-secondary h-8 w-8 inline-flex items-center justify-center cursor-pointer"
@@ -218,7 +209,7 @@ export function TemplatesListPage() {
           </div>
         ) : (
           <div className="mt-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {filtered.map((tpl) => {
+            {page.items.map((tpl) => {
               const statusTone =
                 tpl.status === 'PUBLISHED' ? 'success' : tpl.status === 'HIDDEN' ? 'neutral' : 'warning';
               const statusLabel =
@@ -240,7 +231,6 @@ export function TemplatesListPage() {
                   >
                     <div className="flex items-center justify-between text-xs font-code">
                       <span>{tpl.code}</span>
-                      <span>{tpl.tier}</span>
                     </div>
                     <div className="text-center font-semibold text-base" style={{ color: tpl.cover.primaryColor }}>
                       {tpl.cover.sampleGroom} & {tpl.cover.sampleBride}
@@ -266,7 +256,8 @@ export function TemplatesListPage() {
                         <button
                           type="button"
                           aria-label={tpl.status === 'PUBLISHED' ? `Ẩn mẫu ${tpl.name}` : `Xuất bản mẫu ${tpl.name}`}
-                          onClick={() => toggleTemplateStatus(tpl.id)}
+                          disabled={!reason.trim()}
+                          onClick={() => { void toggleTemplateStatus(tpl.id, reason); }}
                           className="glass-btn-secondary h-8 w-8 inline-flex items-center justify-center cursor-pointer"
                         >
                           {tpl.status === 'PUBLISHED' ? (
@@ -278,8 +269,9 @@ export function TemplatesListPage() {
                         <button
                           type="button"
                           aria-label={`Nhân bản mẫu ${tpl.name}`}
-                          onClick={() => {
-                            const copy = duplicateTemplate(tpl.id);
+                          onClick={async () => {
+                            if (!reason.trim()) return;
+                            const copy = await duplicateTemplate(tpl.id, reason);
                             if (copy) navigate(`/admin/templates/${copy.id}`);
                           }}
                           className="glass-btn-secondary h-8 w-8 inline-flex items-center justify-center cursor-pointer"
@@ -295,6 +287,7 @@ export function TemplatesListPage() {
           </div>
         )}
       </section>
+      <TablePager page={page} fileName="lovea-TemplatesListPage" exportRows={exportRecordRows(filtered)} />
     </div>
   );
 }

@@ -28,7 +28,7 @@ export function Header({ onOpenQuickCreator, variant = "default" }: HeaderProps)
   const isCatalog = location.pathname === "/mau-thiep";
   const isHome = location.pathname === "/";
   const isAccount = location.pathname === "/dang-nhap" || location.pathname === "/dang-ky";
-  const hasDarkHero = ["/", "/mau-thiep", "/ve-lovea", "/bang-gia", "/ho-tro", "/huong-dan", "/phap-ly", "/pages"].includes(location.pathname) || location.pathname.startsWith("/mau-thiep/");
+  const hasDarkHero = ["/", "/mau-thiep", "/ve-lovea", "/bang-gia", "/ho-tro", "/huong-dan", "/phap-ly"].includes(location.pathname) || location.pathname.startsWith("/mau-thiep/");
   const header = useRef<HTMLElement>(null);
   useEffect(() => {
     if (!hasDarkHero || !header.current) return;
@@ -193,7 +193,7 @@ export function Header({ onOpenQuickCreator, variant = "default" }: HeaderProps)
                   onOpenQuickCreator();
                 }}
               >
-                Nháp trên thiết bị <ArrowRight size={16} />
+                Thiệp của tôi <ArrowRight size={16} />
               </button>
               <button
                 onClick={() => {

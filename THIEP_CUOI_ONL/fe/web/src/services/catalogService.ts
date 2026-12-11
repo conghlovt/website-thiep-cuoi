@@ -2,24 +2,21 @@ import {
   CUSTOMER_REVIEWS,
   FAQ_ITEMS,
   GUIDE_ARTICLES,
-  PRICING_COMPARISON_ROWS,
-  PRICING_PLANS,
   WEDDING_TEMPLATES,
   LOVEA_TEMPLATES,
 } from './catalogData';
 import { sameLoveaTemplateSource } from '../utils/loveaIdentity';
+import { loadPublicTemplateCatalog, publishedTemplates } from './publicTemplateRegistry';
+export { loadPublicTemplateCatalog } from './publicTemplateRegistry';
 import type {
   CustomerReview,
   FaqItem,
   GuideArticle,
-  PricingFeatureComparisonRow,
-  PricingPlan,
   TemplateColorCategory,
   TemplateEventCategory,
   TemplateEventSubCategory,
   TemplateOpeningEffectType,
   TemplateOpeningFilter,
-  TemplatePlanTier,
   TemplateSourceBrand,
   TemplateStyleCategory,
   TemplateSubStyle,
@@ -39,7 +36,6 @@ export interface TemplateFilterParams {
   eventSubType?: TemplateEventSubCategory;
   style?: TemplateStyleCategory;
   subStyle?: TemplateSubStyle;
-  tier?: TemplatePlanTier;
   opening?: TemplateOpeningFilter;
   openingEffectType?: TemplateOpeningEffectType;
   colorTag?: TemplateColorCategory;
@@ -70,7 +66,6 @@ export function filterTemplates(params: TemplateFilterParams = {}): WeddingTempl
     eventSubType = 'ALL',
     style = 'ALL',
     subStyle = 'ALL',
-    tier = 'ALL',
     opening = 'ALL',
     openingEffectType = 'ALL',
     colorTag = 'ALL',
@@ -81,13 +76,12 @@ export function filterTemplates(params: TemplateFilterParams = {}): WeddingTempl
 
   const normalizedKeyword = keyword.trim().toLowerCase();
 
-  const results = WEDDING_TEMPLATES.filter((tpl) => {
+  const results = publishedTemplates().filter((tpl) => {
     const matchSource = source === 'ALL' || sameLoveaTemplateSource(tpl.source, source);
     const matchEvent = eventType === 'ALL' || tpl.eventType === eventType;
     const matchEventSub = eventSubType === 'ALL' || tpl.eventSubType === eventSubType;
     const matchStyle = style === 'ALL' || tpl.styleCategory === style;
     const matchSubStyle = subStyle === 'ALL' || tpl.subStyle === subStyle;
-    const matchTier = tier === 'ALL' || tpl.tier === tier;
     const matchOpening =
       opening === 'ALL' ||
       (opening === 'WITH_OPENING' ? tpl.hasEnvelopeEffect : !tpl.hasEnvelopeEffect);
@@ -97,7 +91,7 @@ export function filterTemplates(params: TemplateFilterParams = {}): WeddingTempl
     const matchColor = colorLabel === 'ALL' || tpl.colorLabel === colorLabel;
     const matchKeyword =
       !normalizedKeyword ||
-      searchFields.get(tpl.id)!.some(field => field.includes(normalizedKeyword));
+      (searchFields.get(tpl.id) || [tpl.name, tpl.code, tpl.slug, tpl.styleLabel].map(value => value.toLowerCase())).some(field => field.includes(normalizedKeyword));
 
     return (
       matchSource &&
@@ -105,7 +99,6 @@ export function filterTemplates(params: TemplateFilterParams = {}): WeddingTempl
       matchEventSub &&
       matchStyle &&
       matchSubStyle &&
-      matchTier &&
       matchOpening &&
       matchOpeningType &&
       matchColorTag &&
@@ -135,35 +128,29 @@ export function filterTemplates(params: TemplateFilterParams = {}): WeddingTempl
 
 /** Retain the asynchronous service contract for existing callers. */
 export async function fetchTemplates(params: TemplateFilterParams = {}): Promise<WeddingTemplate[]> {
+  await loadPublicTemplateCatalog();
   return filterTemplates(params);
 }
 
 export function getAllTemplates(): WeddingTemplate[] {
-  return WEDDING_TEMPLATES;
+  return publishedTemplates();
 }
 
 export function getFeaturedTemplates(): WeddingTemplate[] {
-  return WEDDING_TEMPLATES.filter(
+  return publishedTemplates().filter(
     (t) => t.source === 'LOVEA' && t.eventType === 'WEDDING'
   ).slice(0, 12);
 }
 
 export function getTemplateCounts() {
-  const total = WEDDING_TEMPLATES.length;
-  const lovea = WEDDING_TEMPLATES.filter((t) => t.source === 'LOVEA').length;
-  const wedding = WEDDING_TEMPLATES.filter((t) => t.eventType === 'WEDDING').length;
-  const birthday = WEDDING_TEMPLATES.filter((t) => t.eventType === 'BIRTHDAY').length;
-  const graduation = WEDDING_TEMPLATES.filter((t) => t.eventType === 'GRADUATION').length;
-  const event = WEDDING_TEMPLATES.filter((t) => t.eventType === 'EVENT').length;
+  const templates = publishedTemplates();
+  const total = templates.length;
+  const lovea = templates.filter((t) => t.source === 'LOVEA').length;
+  const wedding = templates.filter((t) => t.eventType === 'WEDDING').length;
+  const birthday = templates.filter((t) => t.eventType === 'BIRTHDAY').length;
+  const graduation = templates.filter((t) => t.eventType === 'GRADUATION').length;
+  const event = templates.filter((t) => t.eventType === 'EVENT').length;
   return { total, lovea, wedding, birthday, graduation, event };
-}
-
-export function getPricingPlans(): PricingPlan[] {
-  return PRICING_PLANS;
-}
-
-export function getPricingComparisonRows(): PricingFeatureComparisonRow[] {
-  return PRICING_COMPARISON_ROWS;
 }
 
 export function getCustomerReviews(): CustomerReview[] {

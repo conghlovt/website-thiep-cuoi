@@ -1,7 +1,8 @@
+import { LegacyInvitationGuestbook } from './LegacyInvitationGuestbook';
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type CSSProperties, type FormEvent, type ReactNode } from 'react';
-import { CalendarDays, ChevronLeft, ChevronRight, Clock, Copy, Check, Heart, MapPin, Music2, Send, VolumeX, X } from 'lucide-react';
-import { WEDDING_MUSIC_TRACKS, buildVietQrUrl, type InvitationEditorData } from '../editor/editorConstants';
-import { rsvpService, type PublicWishItem } from '../../services/rsvpService';
+import { CalendarDays, ChevronLeft, ChevronRight, Clock, Heart, MapPin, Music2, Send, VolumeX, X } from 'lucide-react';
+import { WEDDING_MUSIC_TRACKS, type InvitationEditorData } from '../editor/editorConstants';
+import { rsvpService } from '../../services/rsvpService';
 import type { WeddingTemplate } from '../../types/domain';
 import {
   CloudOrnament,
@@ -24,6 +25,7 @@ export interface ChineseLuxuryInvitationProps {
   musicUrl?: string;
   guestName?: string;
   skipCover?: boolean;
+  guestToken?: string;
 }
 
 const TemplateStyleContext = createContext<{ styleCategory: string; initials: string }>({
@@ -179,6 +181,7 @@ export function ChineseLuxuryInvitation({
   data,
   template,
   invitationId,
+  guestToken,
   lunarDateLabel,
   musicUrl,
   guestName,
@@ -382,12 +385,9 @@ export function ChineseLuxuryInvitation({
           <Letter data={data} left={left} right={right} partyDate={partyDate} />
           {data.showCountdown && partyDate && <Countdown target={partyDate} />}
 
-          {/* Hộp mừng cưới & Mã VietQR */}
-          {data.showBank && data.bankAccounts && data.bankAccounts.length > 0 && (
-            <BankGiftSection data={data} />
-          )}
 
-          {data.showRsvp && <Rsvp data={data} invitationId={invitationId} defaultName={guestName} />}
+          {data.showRsvp && <Rsvp data={data} invitationId={invitationId} defaultName={guestName} guestToken={guestToken} />}
+          {data.showGuestbook && <LegacyInvitationGuestbook invitationId={invitationId} guestToken={guestToken} recipient={guestName} />}
           <ThankYou data={data} left={left} right={right} photo={photos[photos.length - 1] || heroPhoto} />
         </div>
       </div>
@@ -862,81 +862,7 @@ function Countdown({ target }: { target: Date }) {
 }
 
 /* =================================================================== */
-function BankGiftSection({ data }: { data: InvitationEditorData }) {
-  const [copiedId, setCopiedId] = useState<string | null>(null);
-
-  const handleCopy = (id: string, text: string) => {
-    navigator.clipboard?.writeText(text);
-    setCopiedId(id);
-    setTimeout(() => setCopiedId(null), 2000);
-  };
-
-  return (
-    <section className="relative px-5 py-14 text-center">
-      <SectionTitle sub="Gửi gắm lời chúc phúc & món quà mừng">
-        {data.giftBoxTitle || 'HỘP MỪNG CƯỚI'}
-      </SectionTitle>
-
-      <div className="space-y-4">
-        {data.bankAccounts.map((acc, i) => {
-          const qrUrl = buildVietQrUrl(acc.bankBin, acc.accountNumber, acc.accountName);
-          const isCopied = copiedId === acc.id;
-          return (
-            <Reveal key={acc.id} delay={i * 120} className="cl-card p-5 text-center">
-              <span className="cl-serif text-xs font-bold tracking-[0.15em] text-[#D6AD60] uppercase">
-                {acc.label || 'Mừng cưới'}
-              </span>
-
-              {qrUrl && (
-                <div className="mx-auto my-3 flex justify-center">
-                  <div className="rounded-xl border border-[#D6AD60]/40 bg-white p-2 shadow-inner">
-                    <img
-                      src={qrUrl}
-                      alt={`VietQR ${acc.bankName}`}
-                      className="h-44 w-44 object-contain"
-                    />
-                  </div>
-                </div>
-              )}
-
-              <p className="cl-serif text-sm font-semibold text-[#F3D9A4]">
-                {acc.bankName}
-              </p>
-              <div className="mt-1 flex items-center justify-center gap-2">
-                <span className="font-mono text-base font-bold tracking-wider text-[#FFF8ED]">
-                  {acc.accountNumber}
-                </span>
-                <button
-                  type="button"
-                  onClick={() => handleCopy(acc.id, acc.accountNumber)}
-                  className="rounded-md border border-[#D6AD60]/50 bg-[#D6AD60]/20 px-2 py-0.5 text-[11px] font-medium text-[#F3D9A4] hover:bg-[#D6AD60]/30 transition cursor-pointer flex items-center gap-1"
-                >
-                  {isCopied ? (
-                    <>
-                      <Check className="h-3 w-3 text-emerald-400" />
-                      <span>Đã chép</span>
-                    </>
-                  ) : (
-                    <>
-                      <Copy className="h-3 w-3" />
-                      <span>Sao chép</span>
-                    </>
-                  )}
-                </button>
-              </div>
-              <p className="cl-serif mt-1 text-xs uppercase tracking-wide text-[#F3D9A4]/80">
-                Chủ TK: {acc.accountName}
-              </p>
-            </Reveal>
-          );
-        })}
-      </div>
-    </section>
-  );
-}
-
-/* =================================================================== */
-function Rsvp({ data, invitationId, defaultName }: { data: InvitationEditorData; invitationId?: string; defaultName?: string }) {
+function Rsvp({ data, invitationId, defaultName, guestToken }: { data: InvitationEditorData; invitationId?: string; defaultName?: string; guestToken?: string }) {
   const { styleCategory, initials } = useContext(TemplateStyleContext);
   const isTraditional = !styleCategory || styleCategory === 'TRADITIONAL';
   const [name, setName] = useState(defaultName ?? '');
@@ -945,13 +871,7 @@ function Rsvp({ data, invitationId, defaultName }: { data: InvitationEditorData;
   const [wish, setWish] = useState('');
   const [state, setState] = useState<'idle' | 'sending' | 'done' | 'error'>('idle');
   const [error, setError] = useState('');
-  const [wishes, setWishes] = useState<PublicWishItem[]>([]);
   const max = data.rsvpMaxGuestCount || 10;
-
-  useEffect(() => {
-    if (!invitationId || !data.showGuestbook) return;
-    rsvpService.getPublicWishes(invitationId).then(setWishes).catch(() => undefined);
-  }, [invitationId, data.showGuestbook]);
 
   const submit = async (e: FormEvent) => {
     e.preventDefault();
@@ -959,22 +879,20 @@ function Rsvp({ data, invitationId, defaultName }: { data: InvitationEditorData;
       setError('Vui lòng nhập tên của bạn');
       return;
     }
+    if (!invitationId) { setError('B?n xem th?: ph?n h?i kh?ng ???c l?u.'); return; }
     setError('');
     setState('sending');
     try {
       if (invitationId) {
         const res = await rsvpService.submitRsvp({
           invitationId,
+          guestToken,
           respondentName: name.trim(),
           attendanceStatus: status,
           attendeeCount: status === 'ATTENDING' ? count : 0,
           wishMessage: wish.trim() || undefined,
         });
-        if (res && 'id' in res && res.wishMessage) setWishes((w) => [res, ...w]);
-      } else {
-        await new Promise((r) => setTimeout(r, 600));
-        if (wish.trim())
-          setWishes((w) => [{ id: String(Date.now()), invitationId: '', respondentName: name.trim(), attendanceStatus: status, attendeeCount: count, wishMessage: wish.trim(), isWishPublic: true, createdAt: new Date().toISOString() }, ...w]);
+        void res;
       }
       setState('done');
     } catch (err) {
@@ -1044,19 +962,6 @@ function Rsvp({ data, invitationId, defaultName }: { data: InvitationEditorData;
         )}
       </Reveal>
 
-      {data.showGuestbook && wishes.length > 0 && (
-        <Reveal className="mt-8">
-          <p className="cl-serif mb-3 text-center text-sm tracking-[0.25em] text-[#D6AD60]">SỔ LỜI CHÚC</p>
-          <div className="cl-scroll-none max-h-72 space-y-3 overflow-y-auto">
-            {wishes.filter((w) => w.wishMessage).map((w) => (
-              <div key={w.id} className="rounded-2xl border border-[#D6AD60]/30 bg-[#65000F]/40 px-4 py-3">
-                <p className="cl-serif font-bold text-[#F3D9A4]">{w.respondentName}</p>
-                <p className="mt-1 text-[13px] leading-relaxed text-[#F3D9A4]/80">{w.wishMessage}</p>
-              </div>
-            ))}
-          </div>
-        </Reveal>
-      )}
     </section>
   );
 }

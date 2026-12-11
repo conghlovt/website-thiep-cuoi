@@ -2,8 +2,10 @@ import fs from 'node:fs'
 import path from 'node:path'
 import type { Connect, Plugin } from 'vite'
 import { prepareLoveaPreviewHtml } from '../src/features/invitation/legacyTemplatePreparation.js'
+import { resolveCleanTemplateImageUrl } from '../src/features/invitation/templateCleanImages.js'
 import type { SourceTemplate } from '../src/features/invitation/sourceTemplateTypes.js'
 import { PreparedTemplateCache } from './preparedTemplateCache.js'
+import { canonicalLoveaAssetPath } from '../src/utils/loveaAssetPath.js'
 import { ARCHIVED_TEMPLATE_PREFIX, LOVEA_TEMPLATE_PREFIX, createLoveaDetailRedirect, resolveLoveaTemplatePath, withArchivedTemplateBase } from './templateUrlAliases.js'
 
 export function legacyTemplatesMiddlewarePlugin(projectRoot: string): Plugin {
@@ -34,7 +36,7 @@ export function legacyTemplatesMiddlewarePlugin(projectRoot: string): Plugin {
     const parsed = JSON.parse(fs.readFileSync(source, 'utf-8')) as SourceTemplate
     if (parsed?.media) {
       parsed.media = Object.fromEntries(
-        Object.entries(parsed.media).filter(([, local]) => {
+        Object.entries(parsed.media).map(([key, local]) => [key, local ? resolveCleanTemplateImageUrl(local) : local] as const).filter(([, local]) => {
           if (!local) return false
           const diskPath = path.join(publicDir, local.split('?')[0].replace(/^\/+/, ''))
           return isPublicFile(diskPath)
@@ -110,6 +112,13 @@ export function legacyTemplatesMiddlewarePlugin(projectRoot: string): Plugin {
         return
       }
       if (loveaAlias) pathname = loveaAlias
+      const canonicalAsset = canonicalLoveaAssetPath(pathname)
+      if (canonicalAsset !== pathname && isPublicFile(path.join(publicDir, canonicalAsset))) {
+        res.statusCode = 302
+        res.setHeader('Location', canonicalAsset + parsed.search)
+        res.end()
+        return
+      }
       // Retired internal setup guides must not fall back to the public SPA.
       if (pathname === '/screenshots/lovea-account-setup.html' || pathname === '/screenshots/lovea-oauth-setup.md') {
         res.statusCode = 410
@@ -121,6 +130,14 @@ export function legacyTemplatesMiddlewarePlugin(projectRoot: string): Plugin {
       if (isGoogleCredentialsPath(pathname) || !isInsideDirectory(publicDir, path.join(publicDir, pathname.replace(/^\/+/, '')))) {
         res.statusCode = 403
         res.end('Forbidden')
+        return
+      }
+
+      const replacement = resolveCleanTemplateImageUrl(pathname)
+      if (replacement !== pathname && replacement.startsWith('/') && isPublicFile(path.join(publicDir, replacement))) {
+        res.statusCode = 302
+        res.setHeader('Location', replacement)
+        res.end()
         return
       }
 

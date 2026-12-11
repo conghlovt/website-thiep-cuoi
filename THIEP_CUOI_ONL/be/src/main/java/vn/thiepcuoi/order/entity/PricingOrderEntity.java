@@ -52,7 +52,7 @@ public class PricingOrderEntity {
             this.paymentStatus = "PENDING";
         }
         if (this.transactionRef == null) {
-            this.transactionRef = "TC" + System.currentTimeMillis() + (int)(Math.random() * 1000);
+            this.transactionRef = "TC" + this.id.toString().replace("-", "");
         }
         Instant now = Instant.now();
         this.createdAt = now;

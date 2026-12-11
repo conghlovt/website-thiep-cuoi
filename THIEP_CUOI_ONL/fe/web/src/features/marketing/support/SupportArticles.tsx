@@ -7,7 +7,7 @@ import { SUPPORT_TOPICS } from './supportCopy';
 export type SupportArticleLoad = { status: 'loading' } | { status: 'error' } | { status: 'ready'; articles: GuideArticle[] };
 const thumbnails: Record<string, { src: string; alt: string }> = {
   'guide-1': { src: '/media/lovea/support/process-editor.webp', alt: 'Trình chỉnh sửa Lovea hiện tại với bảng nội dung và thiệp mẫu' },
-  'guide-2': { src: '/images/covers/v5/CL122/photo.webp', alt: 'Cặp đôi dưới vòm hoa trắng trong thiệp mẫu Lovea' },
+  'guide-2': { src: '/images/covers/v5/L122/photo.webp', alt: 'Cặp đôi dưới vòm hoa trắng trong thiệp mẫu Lovea' },
   'guide-3': { src: '/media/lovea/support/article-rsvp.webp', alt: 'Mục xác nhận tham dự trong thiệp mẫu Lovea' },
   'guide-4': { src: '/media/lovea/about-reference/audience-couple.webp', alt: 'Cặp đôi trong không gian lễ cưới với hoa trắng' },
   'guide-5': { src: '/media/lovea/about-reference/audience-creator.webp', alt: 'Viết lời mời trên giấy cưới màu kem' },

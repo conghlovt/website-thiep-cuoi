@@ -134,10 +134,10 @@ export function LegalPage() {
                 4. Chính sách thanh toán, hoàn tiền và hủy dịch vụ
               </h2>
               <p>
-                <strong>Giá và kích hoạt dịch vụ:</strong> Mức giá các gói Free (0đ), Basic (199.000đ) và Premium (299.000đ) đã bao gồm đầy đủ thuế phí. Dịch vụ được kích hoạt tự động ngay sau khi giao dịch thanh toán thành công.
+                <strong>Giá và kích hoạt dịch vụ:</strong> Các mức giá 0đ, 199.000đ và 299.000đ đã bao gồm đầy đủ thuế phí. Dịch vụ được kích hoạt tự động ngay sau khi giao dịch thanh toán thành công.
               </p>
               <p>
-                <strong>Điều kiện nâng cấp:</strong> Khi nâng cấp từ Basic lên Premium, bạn chỉ cần thanh toán phần chênh lệch và toàn bộ dữ liệu thiệp, khách mời, đường dẫn đã gửi được giữ nguyên.
+                <strong>Điều kiện nâng cấp:</strong> Khi nâng cấp lên mức dịch vụ cao hơn, bạn chỉ cần thanh toán phần chênh lệch và toàn bộ dữ liệu thiệp, khách mời, đường dẫn đã gửi được giữ nguyên.
               </p>
               <p>
                 <strong>Chính sách hoàn tiền:</strong> Hoàn tiền 100% trong vòng 07 ngày nếu hệ thống gặp lỗi kỹ thuật khiến thiệp không thể xuất bản hoặc xảy ra giao dịch thanh toán trùng lặp. Thời gian xử lý hoàn tiền từ 01 - 03 ngày làm việc.

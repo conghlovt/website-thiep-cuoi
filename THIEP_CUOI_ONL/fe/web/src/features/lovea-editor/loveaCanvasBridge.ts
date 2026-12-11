@@ -1,4 +1,6 @@
 import { getLoveaSourceTemplateElement } from '../../utils/loveaIdentity';
+import { weddingPhotoRole } from './weddingPhotoRoles';
+import reviewedWeddingPhotos from './reviewedWeddingPhotos.json';
 import { resolveEditorImageUrl, resolveEditorDesignImages } from './editorMedia';
 import { eventBoundSharedData } from './editorBindings';
 import { syncEditorCountdown } from './editorCountdown';
@@ -9,8 +11,12 @@ import { sourceNameRole } from './editorFieldCatalog';
 import { setSourceOpening, waitForSourceOpeningComplete } from '../invitation/sourceOpening';
 import { applySourceTemplate, getSourceTemplate } from '../invitation/sourceTemplateRuntime';
 import { syncBespokeEntryCoverNames } from '../invitation/bespokeEntryCovers';
+import { sourceCoupleNames } from './sourceCoupleNames';
+import reviewedCoupleFields from './reviewedCoupleFields.json';
+import { splitCoupleText } from './coupleText';
 import {
   cleanTemplateWatermarks,
+  detectTemplateSlugFromDoc,
   setupLoveaCinematicReveals,
   triggerNodeReveal,
   checkTemplateScrollReveals,
@@ -29,7 +35,6 @@ export {
 };
 import type {
   LoveaAnimationPreset,
-  LoveaBankAccount,
   LoveaFieldBinding,
   LoveaNodeMeta,
   LoveaNodeOverride,
@@ -179,10 +184,12 @@ export function cropToBackgroundStyle(crop?: LoveaPhotoCrop): {
   if (!crop) {
     return { bgPosition: '50% 50%', bgSize: 'cover' };
   }
+  if (crop.fit === 'contain' && crop.zoom <= 1.02) return { bgPosition: '50% 50%', bgSize: 'contain' };
   const xPct = Math.round(Math.min(1, Math.max(0, crop.x ?? 0.5)) * 100);
   const yPct = Math.round(Math.min(1, Math.max(0, crop.y ?? 0.5)) * 100);
   const zoom = Math.min(2.5, Math.max(1, crop.zoom ?? 1));
-  const bgSize = zoom <= 1.02 ? 'cover' : `${Math.round(zoom * 100)}%`;
+  const base = crop.imageAspect && crop.frameAspect ? Math.max(1, crop.imageAspect / crop.frameAspect) : 1;
+  const bgSize = zoom <= 1.02 ? 'cover' : `${Math.round(base * zoom * 100)}%`;
   return {
     bgPosition: `${xPct}% ${yPct}%`,
     bgSize,
@@ -208,51 +215,6 @@ export function downloadWeddingIcsFile(sharedData?: LoveaSharedData): boolean {
   anchor.click(); anchor.remove();
   window.setTimeout(() => URL.revokeObjectURL(url), 1000);
   return true;
-}
-
-const VIETQR_BANK_MAP: Record<string, string> = {
-  vietcombank: 'VCB',
-  vcb: 'VCB',
-  techcombank: 'TCB',
-  tcb: 'TCB',
-  mbbank: 'MB',
-  mb: 'MB',
-  'mb bank': 'MB',
-  acb: 'ACB',
-  bidv: 'BIDV',
-  vietinbank: 'ICB',
-  ctg: 'ICB',
-  tpbank: 'TPB',
-  vpbank: 'VPB',
-  agribank: 'VBA',
-  sacombank: 'STB',
-  vib: 'VIB',
-  hdbank: 'HDB',
-  shb: 'SHB',
-  seabank: 'SEAB',
-  msb: 'MSB',
-  ocb: 'OCB',
-  eximbank: 'EIB',
-  lpbank: 'LPB',
-};
-
-export function getBankQrImageUrl(acc: LoveaBankAccount): string {
-  if (acc.qrImageUrl && acc.qrImageUrl.trim()) {
-    return acc.qrImageUrl.trim();
-  }
-  const cleanBank = (acc.bankName || '').trim().toLowerCase();
-  const bankCode =
-    VIETQR_BANK_MAP[cleanBank] ||
-    Object.entries(VIETQR_BANK_MAP).find(([k]) => cleanBank.includes(k))?.[1] ||
-    acc.bankName.trim().replace(/\s+/g, '');
-  const cleanAccNo = (acc.accountNumber || '').trim().replace(/\s+/g, '');
-  const cleanHolder = (acc.accountHolder || '').trim();
-  if (bankCode && /^\d{4,30}$/.test(cleanAccNo) && cleanHolder && !['0123456789', '9876543210'].includes(cleanAccNo)) {
-    return `https://img.vietqr.io/image/${encodeURIComponent(bankCode)}-${encodeURIComponent(
-      cleanAccNo
-    )}-compact2.png?accountName=${encodeURIComponent(cleanHolder)}${acc.transferNote?.trim() ? `&addInfo=${encodeURIComponent(acc.transferNote.trim())}` : ''}`;
-  }
-  return '';
 }
 
 export function buildGoogleMapsUrls(
@@ -508,6 +470,7 @@ export function getNodeElements(doc: Document, nodeId: string): {
 const originalCalendarMarkup = new WeakMap<HTMLElement, string>();
 const originalNodeMetadata = new WeakMap<HTMLElement, LoveaNodeMeta>();
 const originalVideoSources = new WeakMap<HTMLVideoElement,string | null>();
+const originalEnvelopePhotos = new WeakMap<HTMLImageElement, { src: string | null; position: string; fit: string }>();
 const originalCountdownStyles = new WeakMap<HTMLElement,string | null>();
 function annotateSourceCalendar(calendar: HTMLElement) {
   calendar.querySelectorAll<HTMLElement>('.one-body > div, .two-date > div, .template-three > div').forEach(cell => {
@@ -761,172 +724,11 @@ export function updateCalendarElementDOM(
 /**
  * Hiển thị Popup Hộp Quà Mừng Cưới (Mã QR Cô Dâu & Chú Rể) ngay bên trong thiệp
  */
-function escapeMarkup(value: string): string { return value.replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]!)); }
-
-export function openLoveaGiftQrModal(
-  doc: Document,
-  settings?: LoveaPageSettings
-): void {
-  const win = doc.defaultView;
-  if (!win) return;
-  const frame = win.frameElement;
-  const hostFocus = frame?.ownerDocument.activeElement;
-  const previousFocus = (hostFocus && hostFocus !== frame ? hostFocus : doc.activeElement) as HTMLElement | null;
-  const existing = doc.getElementById(GIFT_MODAL_ID);
-  if (existing) {
-    existing.remove();
-  }
-
-  const accounts: LoveaBankAccount[] = settings?.qrBankAccounts || [];
-  if (!accounts.length) return;
-
-  const overlay = doc.createElement('div');
-  overlay.id = GIFT_MODAL_ID;
-  overlay.setAttribute('role', 'dialog');
-  overlay.setAttribute('aria-modal', 'true');
-  overlay.setAttribute('aria-label', 'Hộp quà mừng cưới');
-  overlay.style.cssText = `
-    position: fixed;
-    inset: 0;
-    z-index: 999999;
-    background: rgba(15, 23, 42, 0.72);
-    backdrop-filter: blur(4px);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 14px;
-    font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
-  `;
-
-  const cardsHtml = accounts
-    .map((acc) => {
-      const qrImg = escapeMarkup(sanitizeCssImageUrl(resolveEditorImageUrl(getBankQrImageUrl(acc)), doc) || '');
-      const roleTitle =
-        acc.role === 'groom' ? '🤵 Mừng cưới Chú Rể / Nhà Trai' : '👰 Mừng cưới Cô Dâu / Nhà Gái';
-      const badgeColor = acc.role === 'groom' ? '#1e3a8a' : '#e11d48';
-      const badgeBg = acc.role === 'groom' ? '#eff6ff' : '#fff1f2';
-
-      return `
-        <div style="border: 1.5px solid #fecdd3; border-radius: 18px; background: #ffffff; padding: 14px; text-align: center; box-shadow: 0 6px 18px rgba(225, 29, 72, 0.06);">
-          <div style="display: inline-block; background: ${badgeBg}; color: ${badgeColor}; font-size: 11px; font-weight: 700; padding: 4px 12px; border-radius: 999px; margin-bottom: 10px;">
-            ${roleTitle}
-          </div>
-          <div style="width: 176px; height: 176px; margin: 0 auto 10px; border-radius: 14px; border: 1px solid #f1f5f9; background: #fff; padding: 6px; display: flex; align-items: center; justify-content: center;">
-            <img src="${qrImg}" alt="${roleTitle}" style="width: 160px; height: 160px; max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 8px; display: block;" />
-          </div>
-          <div style="font-size: 13px; font-weight: 800; color: #111827; text-transform: uppercase;">
-            ${escapeMarkup(acc.accountHolder || 'CHỦ TÀI KHOẢN')}
-          </div>
-          <div style="font-size: 12px; font-weight: 600; color: #4b5563; margin-top: 2px;">
-            Ngân hàng: <strong style="color: #e11d48;">${escapeMarkup(acc.bankName || 'Ngân hàng')}</strong>
-          </div>
-          <div style="font-size: 13px; font-weight: 800; font-family: monospace; color: #111827; background: #f8fafc; border: 1px dashed #cbd5e1; border-radius: 10px; padding: 6px 10px; margin-top: 6px;">
-            STK: ${escapeMarkup(acc.accountNumber || '---')}
-          </div>
-          ${acc.transferNote?.trim() ? `<p style="font-size:12px;line-height:1.6;margin:10px 0;overflow-wrap:anywhere">Nội dung chuyển khoản: <strong>${escapeMarkup(acc.transferNote)}</strong></p>` : ''}
-          <div style="display: flex; gap: 6px; justify-content: center; margin-top: 8px;">
-            <button
-              type="button"
-              data-copy-stk="${escapeMarkup(acc.accountNumber || '')}"
-              style="flex: 1; background: #e11d48; color: #ffffff; border: none; border-radius: 10px; padding: 7px 10px; font-size: 11px; font-weight: 700; cursor: pointer;"
-            >
-              📋 Sao chép STK
-            </button>
-            <a
-              href="${qrImg}"
-              target="_blank"
-              rel="noopener noreferrer"
-              style="background: #f1f5f9; color: #334155; text-decoration: none; border-radius: 10px; padding: 7px 10px; font-size: 11px; font-weight: 700; display: inline-flex; align-items: center;"
-            >
-              🔍 Mở ảnh QR
-            </a>
-          </div>
-        </div>
-      `;
-    })
-    .join('');
-
-  overlay.innerHTML = `
-    <div style="width: 100%; max-width: 440px; max-height: 90vh; overflow-y: auto; background: #fffafb; border-radius: 24px; border: 2px solid #fecdd3; box-shadow: 0 25px 60px rgba(0,0,0,0.35); padding: 18px; position: relative;">
-      <button
-        type="button"
-        data-close-gift-modal="1"
-        aria-label="Đóng hộp mừng cưới"
-        style="position: absolute; top: 12px; right: 12px; width: 32px; height: 32px; border-radius: 999px; border: 1px solid #e2e8f0; background: #ffffff; color: #475569; font-size: 15px; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: center;"
-      >
-        ✕
-      </button>
-      <div style="text-align: center; padding-right: 20px; margin-bottom: 14px;">
-        <div style="display: inline-flex; align-items: center; gap: 6px; background: #ffe4e6; color: #e11d48; font-size: 11px; font-weight: 800; padding: 4px 12px; border-radius: 999px;">
-          🎁 HỘP QUÀ MỪNG CƯỚI
-        </div>
-        <h3 style="margin: 6px 0 3px; font-size: 17px; font-weight: 800; color: #111827;">
-          Gửi Quà Mừng Tới Cô Dâu & Chú Rể
-        </h3>
-        <p style="margin: 0; font-size: 11px; color: #64748b; line-height: 1.4;">
-          Quét mã QR bằng ứng dụng ngân hàng hoặc sao chép số tài khoản bên dưới
-        </p>
-      </div>
-      <div style="display: grid; grid-template-columns: 1fr; gap: 12px;">
-        ${cardsHtml}
-      </div>
-    </div>
-  `;
-
-  let copyTimer: number | undefined;
-  const close = () => { if (copyTimer !== undefined) win.clearTimeout(copyTimer); overlay.remove(); if (previousFocus?.isConnected) previousFocus.focus({ preventScroll: true }); };
-  overlay.addEventListener('click', async (ev) => {
-    const target = ev.target as HTMLElement | null;
-    if (!target) return;
-    if (target === overlay || target.closest('[data-close-gift-modal]')) {
-      close();
-      return;
-    }
-    const copyBtn = target.closest<HTMLElement>('[data-copy-stk]');
-    if (copyBtn) {
-      const stk = copyBtn.getAttribute('data-copy-stk') || '';
-      const origText = copyBtn.textContent;
-      let status = overlay.querySelector<HTMLElement>('[data-gift-copy-status]');
-      if (!status) { status = doc.createElement('p'); status.dataset.giftCopyStatus = 'true'; status.style.cssText = 'font:12px/1.5 system-ui;margin:12px 0 0;text-align:center;overflow-wrap:anywhere'; overlay.firstElementChild?.append(status); }
-      try {
-        if (!stk || !win.navigator.clipboard) throw new Error('Clipboard unavailable');
-        await win.navigator.clipboard.writeText(stk);
-        if (!overlay.isConnected) return;
-        copyBtn.textContent = 'Đã sao chép STK'; status.setAttribute('role', 'status'); status.textContent = 'Đã sao chép số tài khoản.';
-      } catch {
-        if (!overlay.isConnected) return;
-        status.setAttribute('role', 'alert'); status.textContent = 'Trình duyệt chưa cho phép sao chép. Bạn có thể chọn và sao chép số tài khoản phía trên.';
-      }
-      if (copyTimer !== undefined) win.clearTimeout(copyTimer);
-      copyTimer = win.setTimeout(() => {
-        copyBtn.textContent = origText;
-      }, 1800);
-    }
-  });
-
-  overlay.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape') { event.preventDefault(); close(); return; }
-    if (event.key !== 'Tab') return;
-    const controls = Array.from(overlay.querySelectorAll<HTMLElement>('button, a[href], input, select, textarea, [tabindex="0"]'));
-    const first = controls[0], last = controls[controls.length - 1];
-    if (event.shiftKey && doc.activeElement === first) { event.preventDefault(); last?.focus(); }
-    else if (!event.shiftKey && doc.activeElement === last) { event.preventDefault(); first?.focus(); }
-  });
-  overlay.querySelectorAll('img').forEach(image => image.addEventListener('error', () => { image.alt = 'Chưa tải được mã QR. Vui lòng kiểm tra tài khoản hoặc tải lại.'; image.removeAttribute('src'); }, { once: true }));
-  overlay.querySelectorAll<HTMLElement>('button,a').forEach(control => { control.style.minHeight = '44px'; });
-  const closeButton = overlay.querySelector<HTMLElement>('[data-close-gift-modal]');
-  if (closeButton) { closeButton.style.width = '44px'; closeButton.style.height = '44px'; }
-  doc.body.appendChild(overlay);
-  overlay.querySelector<HTMLElement>('[data-close-gift-modal]')?.focus();
+/** Legacy document compatibility: gifting is retired and never opens a modal. */
+export function openLoveaGiftQrModal(doc: Document, _settings?: LoveaPageSettings): void {
+  doc.querySelectorAll('.qr-box-component,[data-cl-gift-modal],#lovea-gift-qr-modal-overlay').forEach(node=>node.remove());
 }
 
-/**
- * Bơm CSS hỗ trợ chế độ Editor và Guest View:
- * - Chống lỗi `.component-hovered { position: relative }` của Lovea làm nhảy phần tử `position: absolute`
- * - Bỏ khóa `pointer-events: none` trên các thẻ chữ `[contenteditable]`, Lịch cưới, Hộp quà QR và Bản đồ
- * - Trong Editor: Mặc định khóa `Animation = paused` để canvas đứng yên khi sửa chữ; cho phép bật `Xem hiệu ứng`
- * - Hỗ trợ `@media (prefers-reduced-motion: reduce)` và chế độ giảm tải trên thiết bị yếu (`reduceMotionOnLowEnd`)
- */
 export function injectLoveaEditorStyles(
   doc: Document,
   isEditorMode: boolean,
@@ -967,7 +769,7 @@ export function injectLoveaEditorStyles(
           if (override.crop) {
             const cropStyles = cropToBackgroundStyle(override.crop);
             pos = `background-position: ${cropStyles.bgPosition} !important;`;
-            size = `background-size: ${cropStyles.bgSize} !important;`;
+            size = `background-size: ${cropStyles.bgSize} !important;background-repeat:no-repeat!important;`;
           } else {
             if (override.bgPosition) pos = `background-position: ${override.bgPosition} !important;`;
             if (override.bgSize) size = `background-size: ${override.bgSize} !important;`;
@@ -1397,15 +1199,32 @@ interface ReviewedEditorSource {
   dateNodeIds: Set<string>;
   dateParts: Map<string, 'day' | 'month' | 'year'>;
   combinedNameNodeIds: Set<string>;
+  combinedBrideFirst?: Map<string, boolean>;
   brideFirst: boolean;
 }
 
 const reviewedSources = new WeakMap<LoveaNodeMeta[], ReviewedEditorSource>();
 
+function linkRepeatedCoupleText(nodes: LoveaNodeMeta[], bride: string | undefined, groom: string | undefined, roles: Map<string, boolean>) {
+  if (!bride || !groom || bride === groom) return;
+  const normalize = (value: string) => value.normalize('NFC').replace(/\s+/g, ' ').trim().toLocaleLowerCase('vi');
+  const matches = (candidate: string, name: string) => {
+    const text = normalize(candidate), full = normalize(name);
+    return text === full || (text.split(' ').length >= 2 && full.endsWith(` ${text}`));
+  };
+  for (const node of nodes) {
+    if (node.type !== 'text' || roles.has(node.nodeId)) continue;
+    const parts = splitCoupleText(node.defaultText || '');
+    if (parts.length !== 3) continue;
+    if (matches(parts[0], bride) && matches(parts[2], groom)) roles.set(node.nodeId, true);
+    else if (matches(parts[0], groom) && matches(parts[2], bride)) roles.set(node.nodeId, false);
+  }
+}
+
 export function reviewedCompositeBindings(nodes: LoveaNodeMeta[]) {
   const source = reviewedSources.get(nodes);
   return source ? [...source.combinedNameNodeIds].map(nodeId => ({ nodeId,
-    fields: source.brideFirst ? ['brideName', 'groomName'] as const : ['groomName', 'brideName'] as const,
+    fields: (source.combinedBrideFirst?.get(nodeId) ?? source.brideFirst) ? ['brideName', 'groomName'] as const : ['groomName', 'brideName'] as const,
     separator: '&',
   })) : [];
 }
@@ -1430,23 +1249,37 @@ function parseReviewedWeddingDate(value: string): string | undefined {
 }
 
 function readReviewedEditorSource(doc: Document, nodes: LoveaNodeMeta[], overrides: Record<string, LoveaNodeOverride> = {}): ReviewedEditorSource | undefined {
-  const profile = getWeddingCoverV5(getSourceTemplate(doc)?.slug || '');
+  const profile = getWeddingCoverV5(getSourceTemplate(doc)?.slug || detectTemplateSlugFromDoc(doc));
   if (!profile) {
+    const separateRoles = sourceCoupleNames(nodes);
+    const reviewedFields = (reviewedCoupleFields as Record<string, Record<string, 'brideName' | 'groomName' | 'coupleBrideFirst' | 'coupleGroomFirst'>>)[getSourceTemplate(doc)?.slug || detectTemplateSlugFromDoc(doc)];
+    const combinedBrideFirst = new Map<string, boolean>();
+    for (const [id, field] of Object.entries(reviewedFields || {})) if (nodes.some(node => node.nodeId === id && node.type === 'text')) {
+      if (field === 'brideName' || field === 'groomName') separateRoles.set(id, field);
+      else combinedBrideFirst.set(id, field === 'coupleBrideFirst');
+    }
     const explicit = nodes.flatMap(node => {
       const value = sourceNameRole(node.defaultText || '');
       const text = overrides[node.nodeId]?.text;
-      return value ? [{ ...value, name: text === undefined ? value.name : sourceNameRole(text)?.name || text.trim(), id: node.nodeId }] : [];
+      const field = separateRoles.get(node.nodeId);
+      if (combinedBrideFirst.has(node.nodeId)) {
+        const parts = splitCoupleText(text ?? node.defaultText ?? '');
+        if (parts.length === 3) return [0, 2].map(index => ({ field: ((index === 0) === combinedBrideFirst.get(node.nodeId) ? 'brideName' : 'groomName') as 'brideName' | 'groomName', name: parts[index].trim(), id: node.nodeId }));
+      }
+      return value ? [{ ...value, name: text === undefined ? value.name : sourceNameRole(text)?.name || text.trim(), id: node.nodeId }] : field ? [{ field, name: (text ?? node.defaultText ?? '').replace(/^[\s|]+/u, ''), id: node.nodeId }] : [];
     });
     if (!explicit.length) return undefined;
-    const bride = explicit.find(item => item.field === 'brideName')?.name, groom = explicit.find(item => item.field === 'groomName')?.name;
-    const nameBindings = new Map<string, 'brideName' | 'groomName'>(explicit.map(item => [item.id, item.field]));
+    const fullNames = [...explicit].sort((a, b) => b.name.length - a.name.length);
+    const bride = fullNames.find(item => item.field === 'brideName')?.name, groom = fullNames.find(item => item.field === 'groomName')?.name;
+    const nameBindings = new Map<string, 'brideName' | 'groomName'>(explicit.filter(item => !combinedBrideFirst.has(item.id)).map(item => [item.id, item.field]));
     const normalize = (value: string) => value.normalize('NFC').trim().toLocaleLowerCase('vi');
     for (const node of nodes) {
       const text = normalize(node.defaultText || '');
       if (bride && text === normalize(bride)) nameBindings.set(node.nodeId, 'brideName');
       if (groom && text === normalize(groom)) nameBindings.set(node.nodeId, 'groomName');
     }
-    return { bride, groom, nameBindings, dateNodeIds: new Set(), dateParts: new Map(), combinedNameNodeIds: new Set(), brideFirst: false };
+    linkRepeatedCoupleText(nodes, bride, groom, combinedBrideFirst);
+    return { bride, groom, nameBindings, dateNodeIds: new Set(), dateParts: new Map(), combinedNameNodeIds: new Set(combinedBrideFirst.keys()), combinedBrideFirst, brideFirst: false };
   }
   const read = (id: string) => {
     const { textEditableEl, componentEl } = getNodeElements(doc, id);
@@ -1480,13 +1313,16 @@ function readReviewedEditorSource(doc: Document, nodes: LoveaNodeMeta[], overrid
     } catch { /* The reviewed date text remains the fallback. */ }
   }
   const combinedNameNodeIds = new Set(profile.nameNodes.length === 1 && names.length === 2 ? profile.nameNodes : []);
+  const combinedBrideFirst = new Map([...combinedNameNodeIds].map(id => [id, Boolean(profile.brideFirst)]));
+  linkRepeatedCoupleText(nodes, bride, groom, combinedBrideFirst);
+  combinedBrideFirst.forEach((_, id) => combinedNameNodeIds.add(id));
   const weddingDate = parseReviewedWeddingDate(dateText);
   if (weddingDate) for (const node of nodes) {
     const raw = (node.defaultText || '').trim();
     // Exact repeats of the reviewed date are aliases. Story sentences and different event dates remain unresolved.
     if (/^\d{1,2}[./-]\d{1,2}[./-]\d{4}$/.test(raw) && parseReviewedWeddingDate(raw) === weddingDate) dateNodeIds.add(node.nodeId);
   }
-  return { bride, groom, weddingDate, nameBindings, dateNodeIds, dateParts, combinedNameNodeIds, brideFirst: Boolean(profile.brideFirst) };
+  return { bride, groom, weddingDate, nameBindings, dateNodeIds, dateParts, combinedNameNodeIds, combinedBrideFirst, brideFirst: Boolean(profile.brideFirst) };
 }
 
 export function scanLoveaNodes(doc: Document): LoveaNodeMeta[] {
@@ -1597,6 +1433,13 @@ export function scanLoveaNodes(doc: Document): LoveaNodeMeta[] {
     }
 
     if (type === 'photo' && photoBgEl) {
+      const source = getSourceTemplate(doc);
+      const props = source?.nodes[nodeId]?.props;
+      const sourceSlug = source?.slug || detectTemplateSlugFromDoc(doc);
+      const profile = getWeddingCoverV5(sourceSlug);
+      meta.photoRole = outerEl.hasAttribute('data-cl-qr-photo') ? 'decoration'
+        : weddingPhotoRole(nodeId, outerEl.dataset.photoRole || props?.photoRole || props?.semanticRole
+          || (reviewedWeddingPhotos as Record<string, Record<string, string>>)[sourceSlug]?.[nodeId], profile?.photoNodes);
       const computed = doc.defaultView?.getComputedStyle(photoBgEl);
       meta.defaultImageUrl = extractUrlFromBgImage(
         photoBgEl.style.backgroundImage || computed?.backgroundImage
@@ -1672,6 +1515,11 @@ function enrichNodesWithSemanticBindings(sortedNodes: LoveaNodeMeta[], reviewed?
     if (node.type === 'photo') {
       photoCounter += 1;
       node.photoSlotIndex = photoCounter;
+      if (node.photoRole === 'cover-couple') {
+        node.label = 'Ảnh cặp đôi trên bìa';
+        node.sectionLabel = 'Bìa thiệp';
+        continue;
+      }
       if (!node.label.startsWith('📱 Ảnh mã QR')) {
         node.label =
           photoCounter === 1
@@ -1820,9 +1668,10 @@ export function sharedDataFromNodeEdit(nodes: LoveaNodeMeta[], nodeId: string, o
   if (override.binding === null || override.text === undefined) return null;
   const reviewed = reviewedSources.get(nodes);
   if (reviewed?.combinedNameNodeIds.has(nodeId)) {
-    const names = override.text.split(/\s*(?:&|\+)\s*/);
-    if (names.length !== 2) return null;
-    return { brideName: names[reviewed.brideFirst ? 0 : 1].trim(), groomName: names[reviewed.brideFirst ? 1 : 0].trim() };
+    const parts = splitCoupleText(override.text);
+    if (parts.length !== 3) return null;
+    const brideFirst = reviewed.combinedBrideFirst?.get(nodeId) ?? reviewed.brideFirst;
+    return { brideName: parts[brideFirst ? 0 : 2].trim(), groomName: parts[brideFirst ? 2 : 0].trim() };
   }
   const meta = nodes.find(node => node.nodeId === nodeId);
   const binding = override.binding ?? meta?.fieldBinding;
@@ -1877,10 +1726,10 @@ export function formatBoundTextForNode(
     case 'brideShortName': case 'groomShortName': case 'brideFatherName': case 'brideMotherName': case 'groomFatherName': case 'groomMotherName': case 'invitationText': case 'loveStory':
       return sharedData[binding] || '';
     case 'groomName':
-      return (sourceNameRole(orig)?.prefix || '') + (isAllUpper ? sharedData.groomName.toUpperCase() : sharedData.groomName);
+      return (sourceNameRole(orig)?.prefix || orig.match(/^[\s|]+(?=\p{L})/u)?.[0] || '') + (isAllUpper ? sharedData.groomName.toUpperCase() : sharedData.groomName);
 
     case 'brideName':
-      return (sourceNameRole(orig)?.prefix || '') + (isAllUpper ? sharedData.brideName.toUpperCase() : sharedData.brideName);
+      return (sourceNameRole(orig)?.prefix || orig.match(/^[\s|]+(?=\p{L})/u)?.[0] || '') + (isAllUpper ? sharedData.brideName.toUpperCase() : sharedData.brideName);
 
     case 'dayOfWeek': {
       if (/\b(monday|tuesday|wednesday|thursday|friday|saturday|sunday)\b/i.test(orig)) {
@@ -2011,12 +1860,12 @@ export function synchronizeSharedDataToOverrides(
   const reviewed = reviewedSources.get(nodes);
   for (const node of nodes) {
     if (reviewed?.combinedNameNodeIds.has(node.nodeId) && nextOverrides[node.nodeId]?.binding !== null) {
-      const parts = (nextOverrides[node.nodeId]?.text ?? node.defaultText ?? '').split(/(\s*(?:&|\+)\s*)/);
+      const parts = splitCoupleText(nextOverrides[node.nodeId]?.text ?? node.defaultText ?? '');
       let changed = false;
       if (parts.length === 3) {
         for (const [binding, next] of [['brideName', sharedData.brideName], ['groomName', sharedData.groomName]] as const) {
           if (!fieldsToSync || fieldsToSync.includes(binding)) {
-            const index = (binding === 'brideName') === reviewed.brideFirst ? 0 : 2;
+            const index = (binding === 'brideName') === (reviewed.combinedBrideFirst?.get(node.nodeId) ?? reviewed.brideFirst) ? 0 : 2;
             parts[index] = next;
             changed = true;
           }
@@ -2412,26 +2261,9 @@ function syncFloatingGuestWidgets(
   const showToolbar = isEditorMode || settings?.showBottomToolbar !== false;
 
   // Luôn gắn sự kiện click vào mọi .qr-box-component có sẵn trên mẫu thiệp để mở Popup QR Cô Dâu Chú Rể
-  const qrBoxes = doc.querySelectorAll<HTMLElement>('.qr-box-component');
-  qrBoxes.forEach((box) => {
-    if (!originalQrDisplays.has(box)) originalQrDisplays.set(box, { value: box.style.getPropertyValue('display'), priority: box.style.getPropertyPriority('display') });
-    const id = box.closest<HTMLElement>('[data-node-id]')?.dataset.nodeId;
-    const allowed = (isEditorMode || (settings?.giftEnabled === true && settings.giftConfirmed === true && !!settings.qrBankAccounts.length)) && !(id && designState[id]?.hidden);
-    box.hidden = !allowed;
-    box.tabIndex = allowed ? 0 : -1; box.setAttribute('role', 'button'); box.setAttribute('aria-haspopup', 'dialog');
-    if (!allowed) { box.style.setProperty('display', 'none', 'important'); box.onclick = null; box.onkeydown = null; return; }
-    const original = originalQrDisplays.get(box)!;
-    if (original.value) box.style.setProperty('display', original.value, original.priority); else box.style.removeProperty('display');
-    box.style.cursor = 'pointer';
-    box.title = 'Nhấp để mở Hộp quà mừng cưới (Mã QR Cô Dâu & Chú Rể)';
-    box.onclick = (ev) => {
-      ev.stopPropagation();
-      openLoveaGiftQrModal(doc, settings);
-    };
-    box.onkeydown = event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); event.stopPropagation(); box.click(); } };
-  });
+  doc.querySelectorAll('.qr-box-component').forEach(box=>box.remove());
+  void designState;
 
-  // Gắn nút "📅 Thêm vào Lịch" bên dưới Lịch cưới (.calendar.componentBOX) khi bật đồng bộ nút nhắc lịch
   const showAddCal =
     showToolbar &&
     settings?.showAddToCalendarButton !== false &&
@@ -2493,6 +2325,31 @@ export function applyDesignStateToCanvas(
   doc.documentElement.dataset.loveaScrollController = 'host';
   designState = resolveEditorDesignImages(designState);
   applySourceTemplate(doc);
+  // Repair older drafts that saved the shared names before their source fields were linked.
+  const personalizedNames = settings?.sharedData?.personalizedFields?.filter(field => field === 'brideName' || field === 'groomName');
+  if (personalizedNames?.length && settings?.sharedData) {
+    designState = synchronizeSharedDataToOverrides(nodesMeta || scanLoveaNodes(doc), designState, settings.sharedData, personalizedNames);
+  }
+  // Archived inline envelopes keep their own structure and opening animation.
+  // A reviewed cover photo slot updates only the photograph inside the letter.
+  const sourceSlug = getSourceTemplate(doc)?.slug || detectTemplateSlugFromDoc(doc);
+  const reviewedPhotos = (reviewedWeddingPhotos as Record<string, Record<string, string>>)[sourceSlug];
+  const coverPhotoId = Object.entries(reviewedPhotos || {}).find(([, role]) => role === 'cover-couple')?.[0];
+  const coverPhoto = coverPhotoId ? designState[coverPhotoId] : undefined;
+  doc.querySelectorAll<HTMLImageElement>('.animated-envelope-component .letter-image').forEach(image => {
+    if (!originalEnvelopePhotos.has(image)) originalEnvelopePhotos.set(image, { src: image.getAttribute('src'), position: image.style.objectPosition, fit: image.style.objectFit });
+    const original = originalEnvelopePhotos.get(image)!;
+    const url = coverPhoto?.imageUrl && sanitizeCssImageUrl(coverPhoto.imageUrl, doc);
+    if (url) {
+      image.src = url;
+      image.style.objectFit = coverPhoto?.crop?.fit === 'contain' ? 'contain' : original.fit;
+      image.style.objectPosition = coverPhoto?.crop ? cropToBackgroundStyle(coverPhoto.crop).bgPosition : coverPhoto?.bgPosition || original.position;
+    } else {
+      if (original.src !== null) image.setAttribute('src', original.src);
+      image.style.objectPosition = original.position;
+      image.style.objectFit = original.fit;
+    }
+  });
 
   // 1. Khôi phục các phần tử đã từng chỉnh sửa (data-cl-dirty="1") nhưng vừa được Undo / Reset
   const dirtyElements = Array.from(doc.querySelectorAll<HTMLElement>('[data-cl-dirty="1"]'));
@@ -2641,6 +2498,7 @@ export function applyDesignStateToCanvas(
         const { bgPosition, bgSize } = cropToBackgroundStyle(override.crop);
         photoBgEl.style.backgroundPosition = bgPosition;
         photoBgEl.style.backgroundSize = bgSize;
+        photoBgEl.style.backgroundRepeat = 'no-repeat';
       } else {
         if (override.bgPosition) {
           photoBgEl.style.backgroundPosition = override.bgPosition;
@@ -2730,7 +2588,7 @@ export function applyDesignStateToCanvas(
 
   const sd = settings?.sharedData;
   const v5 = doc.querySelector('[data-v5-cover]');
-  const v5Profile = getWeddingCoverV5(getSourceTemplate(doc)?.slug || '');
+  const v5Profile = getWeddingCoverV5(getSourceTemplate(doc)?.slug || detectTemplateSlugFromDoc(doc));
   const originalSource = readReviewedEditorSource(doc, nodesMeta || []);
   const linkedOverrides = Object.fromEntries(Object.entries(designState).filter(([, node]) => node.binding !== null));
   const editedSource = readReviewedEditorSource(doc, nodesMeta || [], linkedOverrides);

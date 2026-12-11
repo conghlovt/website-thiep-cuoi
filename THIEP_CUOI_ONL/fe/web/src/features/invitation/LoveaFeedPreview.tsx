@@ -1,3 +1,7 @@
+import { SaveTemplateButton } from '../../components/common/SaveTemplateButton';
+import { displayTemplateCode } from '../../utils/displayTemplateCode';
+import { PublicInvitationEngagement } from './PublicInvitationEngagement';
+import { createDefaultPageSettings } from '../lovea-editor/loveaAutosave';
 import React, { useState, useEffect, useRef, useCallback, useMemo, useId } from 'react';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { useMediaQuery } from '../../hooks/useMediaQuery';
@@ -39,6 +43,7 @@ export function LoveaFeedPreview({
   isModal = true,
   closeLabel = 'Quay lại kho mẫu',
 }: LoveaFeedPreviewProps) {
+  const engagementSettings = useMemo(() => createDefaultPageSettings(template), [template]);
   const [activeTab, setActiveTab] = useState<'wishes' | 'phone'>('wishes');
   const compact = useMediaQuery('(max-width: 1023px)');
   const [panelOpen, setPanelOpen] = useState(false);
@@ -213,17 +218,6 @@ export function LoveaFeedPreview({
   };
 
   const shareUrl = `${window.location.origin}/template/${encodeURIComponent(template.originalSlug || template.slug || template.id)}/preview`;
-  const handleShare = async () => {
-    try {
-      if (!navigator.clipboard) throw new Error('Clipboard unavailable');
-      await navigator.clipboard.writeText(shareUrl);
-      showToast('Đã sao chép liên kết xem mẫu.');
-    } catch {
-      openPanel('phone');
-      showToast('Chưa sao chép được. Bạn có thể chọn liên kết trong phần thông tin mẫu.');
-    }
-  };
-
   const handleScrollUp = () => {
     const iframe = iframeRef.current;
     if (!iframe?.contentDocument) return;
@@ -271,7 +265,7 @@ export function LoveaFeedPreview({
 
       <header className="feed-mobile-toolbar">
         <button type="button" onClick={onClose || (() => window.location.assign('/mau-thiep'))} aria-label={closeLabel}><ArrowLeft size={20} aria-hidden="true" /></button>
-        <h1>{template.referenceCode && `${template.referenceCode} · `}{template.name}</h1>
+        <h1>{template.referenceCode && `${displayTemplateCode(template.referenceCode)} · `}{template.name}</h1>
         {onSelectTemplate && <button type="button" className="feed-mobile-select" onClick={() => onSelectTemplate(template)}>Dùng mẫu<ArrowRight size={16} aria-hidden="true" /></button>}
       </header>
 
@@ -305,7 +299,8 @@ export function LoveaFeedPreview({
             height="119"
             loading="eager"
           />
-          <h1 className="feedLayout_infoTitle__srkTO">{template.referenceCode && `${template.referenceCode} · `}{template.name}</h1>
+          <h1 className="feedLayout_infoTitle__srkTO">{template.referenceCode && `${displayTemplateCode(template.referenceCode)} · `}{template.name}</h1>
+          <SaveTemplateButton key={template.id} template={template} />
           <p className="feedLayout_infoDesc__WayYb">
             {template.description ||
               'Mẫu thiệp cưới trang nhã, hiện đại. Tích hợp đếm ngược, bản đồ Google Maps, lời chúc tương tác và phong bì mở tự động.'}
@@ -369,6 +364,7 @@ export function LoveaFeedPreview({
                 allow="autoplay; fullscreen"
                 onLoad={handleIframeLoad}
               />
+              <PublicInvitationEngagement key={template.id} settings={engagementSettings} iframe={iframeRef} ready={isIframeReady} demo />
             </div>
           </div>
 
@@ -476,32 +472,7 @@ export function LoveaFeedPreview({
               <span className="feedLayout_railLabel__teHXs">Quà mừng</span>
             </button>
 
-            {/* Nút Chia sẻ link thiệp */}
-            <button
-              type="button"
-              onClick={handleShare}
-              className="feedLayout_railAction__ChcBD"
-              aria-label="Chia sẻ"
-            >
-              <span className="feedLayout_railIcon__6eBqk">
-                <svg
-                  width="22"
-                  height="22"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  aria-hidden="true"
-                >
-                  <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8" />
-                  <path d="m16 6-4-4-4 4" />
-                  <path d="M12 2v13" />
-                </svg>
-              </span>
-              <span className="feedLayout_railLabel__teHXs">Chia sẻ</span>
-            </button>
+
 
             {/* Nút Xem mã QR điện thoại */}
             <button
@@ -700,7 +671,7 @@ export function LoveaFeedPreview({
               <label className="feed-share-field">Liên kết xem mẫu<input aria-label="Liên kết xem mẫu" readOnly value={shareUrl} onFocus={event => event.currentTarget.select()} /></label>
               <button
                 type="button"
-                onClick={handleShare}
+                onClick={async () => { try { await navigator.clipboard.writeText(shareUrl); showToast('Đã sao chép liên kết xem mẫu.'); } catch { showToast('Chưa sao chép được. Bạn có thể chọn liên kết bên dưới.'); } }}
                 className="feedLayout_copyBtn__FyuBY"
               >
                 <svg

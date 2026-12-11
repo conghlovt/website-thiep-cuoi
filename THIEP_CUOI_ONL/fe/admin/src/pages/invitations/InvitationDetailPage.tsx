@@ -21,6 +21,7 @@ export function InvitationDetailPage() {
   const invitation = state.invitations.find((inv) => inv.id === id);
   const [slugInput, setSlugInput] = useState(invitation?.slug || '');
   const [statusInput, setStatusInput] = useState<InvitationStatus>(invitation?.status || 'DRAFT');
+  const [reason, setReason] = useState('');
 
   useEffect(() => {
     if (invitation) {
@@ -44,7 +45,7 @@ export function InvitationDetailPage() {
   }
 
   const customer = state.customers.find((c) => c.id === invitation.customerId);
-  const template = state.templates.find((t) => t.id === invitation.templateId) || state.templates[0];
+  const template = state.templates.find((t) => t.id === invitation.templateId);
   const order = state.orders.find((o) => o.id === invitation.orderId);
 
   const publicUrl = publicInvitationUrl(state.settings.general.publicDomain, invitation.slug);
@@ -76,9 +77,9 @@ export function InvitationDetailPage() {
 
         <button
           type="button"
-          onClick={() => {
-            navigator.clipboard?.writeText(publicUrl).catch(() => undefined);
-            notify('Đã sao chép đường dẫn công khai của thiệp', 'info');
+          onClick={async () => {
+            try { await navigator.clipboard.writeText(publicUrl); notify('Đã sao chép đường dẫn công khai của thiệp', 'info'); }
+            catch { notify('Chưa sao chép được. Hãy sao chép đường dẫn thủ công.', 'warning'); }
           }}
           className="glass-btn-secondary inline-flex items-center gap-1.5 px-4 py-2 text-sm cursor-pointer"
         >
@@ -110,7 +111,7 @@ export function InvitationDetailPage() {
               <div className="flex flex-wrap items-center gap-2">
                 <button
                   type="button"
-                  onClick={() => fixAndRepublishInvitation(invitation.id, slugInput)}
+                  onClick={() => { if (!reason.trim()) { notify('Nhập lý do hỗ trợ trước khi xuất bản lại.', 'warning'); return; } void fixAndRepublishInvitation(invitation.id, slugInput, reason); }}
                   className="glass-btn-primary inline-flex items-center gap-1.5 px-4 py-2 text-xs cursor-pointer"
                 >
                   <Wrench className="h-3.5 w-3.5" />
@@ -118,7 +119,7 @@ export function InvitationDetailPage() {
                 </button>
               </div>
             </div>
-          ) : (
+          ) : invitation.status === 'PUBLISHED' ? (
             <div
               className="rounded-xl p-4 flex items-center justify-between gap-3"
               style={{ backgroundColor: 'var(--lg-success-tint)' }}
@@ -131,15 +132,15 @@ export function InvitationDetailPage() {
                 </div>
               </div>
             </div>
-          )}
+          ) : null}
 
           {/* Edit slug & status */}
           <div>
             <h2 className="text-lg font-semibold mb-3">Đường dẫn & Trạng thái xuất bản</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label className="block text-xs font-semibold mb-1.5">Đường dẫn (Slug)</label>
-                <input
+                <label htmlFor="field-invitationdetailpage-1" className="block text-xs font-semibold mb-1.5">Đường dẫn (Slug)</label>
+                <input id="field-invitationdetailpage-1"
                   type="text"
                   value={slugInput}
                   onChange={(e) => setSlugInput(e.target.value)}
@@ -147,24 +148,25 @@ export function InvitationDetailPage() {
                 />
               </div>
               <div>
-                <label className="block text-xs font-semibold mb-1.5">Trạng thái thiệp</label>
-                <select
+                <label htmlFor="field-invitationdetailpage-2" className="block text-xs font-semibold mb-1.5">Trạng thái thiệp</label>
+                <select id="field-invitationdetailpage-2"
                   value={statusInput}
                   onChange={(e) => setStatusInput(e.target.value as InvitationStatus)}
                   className="glass-input w-full px-3.5 py-2 text-sm"
                 >
                   <option value="PUBLISHED">Đã xuất bản</option>
                   <option value="DRAFT">Bản nháp</option>
-                  <option value="PUBLISH_ERROR">Lỗi xuất bản</option>
                   <option value="ARCHIVED">Đã lưu trữ</option>
                 </select>
               </div>
             </div>
+            <label className="block mt-4 text-xs font-semibold">Lý do hỗ trợ/thay đổi<input className="glass-input block w-full mt-2 px-3 py-2 text-sm" required value={reason} onChange={event => setReason(event.target.value)} maxLength={1000} /></label>
             <div className="mt-4">
               <button
                 type="button"
                 onClick={() =>
                   updateInvitation(invitation.id, {
+                    reason,
                     slug: slugInput.trim() || invitation.slug,
                     status: statusInput,
                     publishError: statusInput === 'PUBLISHED' ? undefined : invitation.publishError,
@@ -216,9 +218,9 @@ export function InvitationDetailPage() {
                   Mẫu thiệp áp dụng
                 </dt>
                 <dd className="mt-1 font-semibold">
-                  <Link to={`/admin/templates/${template.id}`} className="hover:underline" style={{ color: 'var(--lg-ink)' }}>
+                  {template ? <Link to={`/admin/templates/${template.id}`} className="hover:underline" style={{ color: 'var(--lg-ink)' }}>
                     {template.name} ({template.code})
-                  </Link>
+                  </Link> : 'Không có mẫu liên kết'}
                 </dd>
               </div>
 
@@ -262,7 +264,7 @@ export function InvitationDetailPage() {
               Hiển thị theo dữ liệu cặp đôi và mẫu đang chọn.
             </p>
           </div>
-          <LiveInvitationStage
+          {template ? <LiveInvitationStage
             template={template}
             overrideCouple={{
               groomName: invitation.groomName,
@@ -270,7 +272,7 @@ export function InvitationDetailPage() {
               weddingDate: formatShortDate(invitation.weddingDate),
               venueName: invitation.venueName,
             }}
-          />
+          /> : <p className="text-sm text-center" style={{ color: 'var(--lg-ink-muted)' }}>Không có mẫu liên kết để xem trước.</p>}
         </aside>
       </div>
     </div>

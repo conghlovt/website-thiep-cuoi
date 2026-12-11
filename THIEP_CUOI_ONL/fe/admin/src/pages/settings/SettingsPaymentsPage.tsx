@@ -13,6 +13,7 @@ const SETTINGS_TABS = [
 export function SettingsPaymentsPage() {
   const { state, updatePaymentSettings } = useAdminStore();
   const [form, setForm] = useState(state.settings.payments);
+  const [reason, setReason] = useState('');
 
   useEffect(() => {
     setForm(state.settings.payments);
@@ -20,7 +21,7 @@ export function SettingsPaymentsPage() {
 
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
-    updatePaymentSettings(form);
+    void updatePaymentSettings({ ...form, reason });
   };
 
   return (
@@ -37,19 +38,21 @@ export function SettingsPaymentsPage() {
       </div>
 
       <form onSubmit={handleSubmit} className="glass-panel p-5 sm:p-6 space-y-6 max-w-4xl">
+        <label className="block text-xs font-semibold">Lý do thay đổi<input required value={reason} onChange={event => setReason(event.target.value)} className="glass-input block w-full mt-2 px-3 py-2 text-sm" maxLength={1000} /></label>
         <div>
           <div className="flex items-center justify-between gap-3 mb-4">
             <h2 className="text-lg font-semibold">Tài khoản nhận chuyển khoản VietQR</h2>
             <StatusBadge
-              label={form.sepayEnabled ? 'Đối soát tự động đang bật' : 'Đối soát thủ công'}
+              label={form.sepayEnabled ? 'Tiếp nhận webhook SePay đã cấu hình' : 'Đối soát thủ công'}
               tone={form.sepayEnabled ? 'success' : 'warning'}
             />
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <label className="block text-xs font-semibold">Mã BIN ngân hàng (6 số)<input pattern="[0-9]{6}" maxLength={6} required={form.sepayEnabled} value={form.bankBin || ''} onChange={event => setForm(previous => ({ ...previous, bankBin: event.target.value.replace(/\D/g, '') }))} className="glass-input block w-full mt-2 px-3 py-2 text-sm" /></label>
             <div>
-              <label className="block text-xs font-semibold mb-1.5">Ngân hàng thụ hưởng</label>
-              <input
+              <label htmlFor="field-settingspaymentspage-1" className="block text-xs font-semibold mb-1.5">Ngân hàng thụ hưởng</label>
+              <input id="field-settingspaymentspage-1"
                 type="text"
                 value={form.bankName}
                 onChange={(e) => setForm((f) => ({ ...f, bankName: e.target.value }))}
@@ -58,8 +61,8 @@ export function SettingsPaymentsPage() {
             </div>
 
             <div>
-              <label className="block text-xs font-semibold mb-1.5">Số tài khoản</label>
-              <input
+              <label htmlFor="field-settingspaymentspage-2" className="block text-xs font-semibold mb-1.5">Số tài khoản</label>
+              <input id="field-settingspaymentspage-2"
                 type="text"
                 value={form.accountNumber}
                 onChange={(e) => setForm((f) => ({ ...f, accountNumber: e.target.value }))}
@@ -68,8 +71,8 @@ export function SettingsPaymentsPage() {
             </div>
 
             <div>
-              <label className="block text-xs font-semibold mb-1.5">Tên chủ tài khoản</label>
-              <input
+              <label htmlFor="field-settingspaymentspage-3" className="block text-xs font-semibold mb-1.5">Tên chủ tài khoản</label>
+              <input id="field-settingspaymentspage-3"
                 type="text"
                 value={form.accountHolder}
                 onChange={(e) => setForm((f) => ({ ...f, accountHolder: e.target.value }))}
@@ -78,8 +81,8 @@ export function SettingsPaymentsPage() {
             </div>
 
             <div>
-              <label className="block text-xs font-semibold mb-1.5">Tiền tố nội dung chuyển khoản</label>
-              <input
+              <label htmlFor="field-settingspaymentspage-4" className="block text-xs font-semibold mb-1.5">Tiền tố nội dung chuyển khoản</label>
+              <input id="field-settingspaymentspage-4"
                 type="text"
                 value={form.transferPrefix}
                 onChange={(e) => setForm((f) => ({ ...f, transferPrefix: e.target.value }))}
@@ -103,8 +106,8 @@ export function SettingsPaymentsPage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
             <div className="sm:col-span-2">
-              <label className="block text-xs font-semibold mb-1.5">Đường dẫn Webhook nhận giao dịch</label>
-              <input
+              <label htmlFor="field-settingspaymentspage-5" className="block text-xs font-semibold mb-1.5">Đường dẫn Webhook nhận giao dịch</label>
+              <input id="field-settingspaymentspage-5"
                 type="url"
                 value={form.webhookUrl}
                 onChange={(e) => setForm((f) => ({ ...f, webhookUrl: e.target.value }))}
@@ -113,8 +116,8 @@ export function SettingsPaymentsPage() {
             </div>
 
             <div>
-              <label className="block text-xs font-semibold mb-1.5">Phí cổng thanh toán (%)</label>
-              <input
+              <label htmlFor="field-settingspaymentspage-6" className="block text-xs font-semibold mb-1.5">Phí cổng thanh toán (%)</label>
+              <input id="field-settingspaymentspage-6"
                 type="number"
                 step="0.1"
                 min={0}
@@ -129,8 +132,8 @@ export function SettingsPaymentsPage() {
           </div>
 
           <div className="max-w-xs">
-            <label className="block text-xs font-semibold mb-1.5">Thời hạn hỗ trợ hoàn tiền (ngày)</label>
-            <input
+            <label htmlFor="field-settingspaymentspage-7" className="block text-xs font-semibold mb-1.5">Thời hạn hỗ trợ hoàn tiền (ngày)</label>
+            <input id="field-settingspaymentspage-7"
               type="number"
               min={1}
               max={60}

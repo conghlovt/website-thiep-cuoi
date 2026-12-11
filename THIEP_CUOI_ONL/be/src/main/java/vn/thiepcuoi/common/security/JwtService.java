@@ -41,7 +41,15 @@ public class JwtService {
 
     public UUID extractUserId(String token) {
         Claims claims = parseClaims(token);
-        return UUID.fromString(claims.getSubject());
+        String subject = claims.getSubject();
+        if (subject == null || subject.length() != 36) {
+            throw new IllegalArgumentException("Invalid account identity");
+        }
+        UUID userId = UUID.fromString(subject);
+        if (!userId.toString().equalsIgnoreCase(subject)) {
+            throw new IllegalArgumentException("Invalid account identity");
+        }
+        return userId;
     }
 
     public boolean validateToken(String token) {

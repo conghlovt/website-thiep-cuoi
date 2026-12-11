@@ -26,14 +26,13 @@ public class WeddingTemplateController {
             @RequestParam(required = false) String source,
             @RequestParam(required = false) String eventType,
             @RequestParam(required = false) String style,
-            @RequestParam(required = false) String tier,
             @RequestParam(required = false) String color,
             @RequestParam(required = false) String keyword,
             @RequestParam(defaultValue = "0") int page,
             @RequestParam(defaultValue = "24") int size
     ) {
         PagedResponse<WeddingTemplateResponse> result = templateService.getTemplates(
-                source, eventType, style, tier, color, keyword, page, size
+                source, eventType, style, color, keyword, page, size
         );
         return ResponseEntity.ok(ApiResponse.ok(result, "Lấy danh sách mẫu thiệp thành công"));
     }

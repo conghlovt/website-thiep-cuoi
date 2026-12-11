@@ -60,6 +60,8 @@ Nhãn công cụ 12px, dữ liệu quan trọng 14–16px; input mobile16px đ�
 
 ## Layout
 
+Mobile đến600px: thanh công cụ chính nằm cuối màn hình, cuộn ngang tự nhiên; nút sửa chữ, thay ảnh, hồ sơ cưới, lịch, bìa, nhạc, khách mời, đổi mẫu và cài đặt dùng chung hành vi với desktop. Bảng nội dung/thuộc tính mở thành bottom sheet có nút đóng44px, focus và Escape của `<dialog>`, tối đa76dvh và safe-area. Các nút nổi mở xem trước/cài đặt; màn hình thấp520px ẩn nút nổi. Top toolbar giữ xem trước/lưu/xuất bản; không tải lại iframe khi mở bảng.
+
 Từ1200px: hai sidebar, canvas ở giữa.1200–1439px: rail64 + nội dung280 + inspector300px. Dưới1200px: năm thao tác chính luôn hiện; mỗi lần chỉ mở một bảng `<dialog>` bên cạnh. Bảng có vùng cuộn riêng. Màn hình thấp520px ẩn lối tắt ảnh và gợi ý; công cụ ảnh vẫn ở Nội dung. Thanh điều khiển cuộn ngang bằng thao tác gốc của trình duyệt.
 
 Canvas giữ hệ tọa độ500px, `iframe/ref/key` hiện có. ResizeObserver đo vùng khả dụng, scale mặc định vừa chiều rộng; phóng to chủ động dùng cuộn trong workspace. Mở bảng/resize không tải lại tài liệu thiệp.
@@ -77,6 +79,19 @@ Form và thanh điều khiển dùng viền nhẹ. Chỉ dialog/popover dùng b�
 Toolbar có tên thiệp, lựa chọn, xem trước, lưu, xuất bản và live status. Native dialog giữ focus, hỗ trợ Escape và trả focus; preview cùng nguồn xử lý Escape cả khi focus nằm trong iframe. File input dùng `sr-only`, có tên và focus trên nhãn. Tool/theme có trạng thái chọn.
 
 Lưu trên thiết bị, xác nhận máy chủ và phiên bản xuất bản là ba trạng thái riêng. Chỉ phản hồi hợp lệ từ máy chủ mới tăng syncedRevision. Checklist cho biết đã có dữ liệu, không chứng nhận tên/ngày đúng. Xuất bản trong menu trạng thái cũng đi qua xác nhận API.
+
+### Thay ảnh nhanh và khách mời120
+
+Thay ảnh nhanh nằm đầu công cụ Ảnh & nội dung: cặp thumbnail ảnh cũ/mới, tên tệp và
+select vị trí. Chỉ một hành động Áp dụng cho cả lượt; lỗi/hủy giữ toàn bộ ảnh cũ. Tiến độ
+upload và trạng thái đồng bộ máy chủ là hai thông tin khác nhau. Không thêm modal chọn
+ảnh hoặc thay bố cục/animation trong iframe.
+
+Khách mời dùng chế độ Nhập bằng tay/Nhập tệp CSV. Preview liệt kê lỗi/trùng theo dòng
+trước khi xác nhận tạo. Danh sách có tìm kiếm, link read-only, copy, export và menu tác vụ
+44px. Thu hồi/cấp lại/xóa cần xác nhận ngay tại hàng; không mở modal lồng trong panel.
+Thiệp chưa xuất bản giải thích điều kiện và khóa copy/export. Copy/export không tự đánh
+dấu đã gửi. Nút Tạo link theo khách mời sau xuất bản mở đúng panel cả ở mobile.
 
 ## Do's and Don'ts
 
@@ -113,3 +128,12 @@ Thanh demo nằm cùng luồng bố cục và tiếp tục hiện khi tạm dừ
 Surround rộng dùng màu đơn hoặc gradient đã xác thực từ cover/source đang tải, rồi palette V5 đã đối chiếu, catalog và neutral. Không dùng URL hoặc ảnh nền mới. Cùng helper phục vụ editor preview, trang thiệp public và LoveaFeedPreview; quy tắc surround của shell/iframe cùng ngưỡng 601px. Trong iframe chỉ html/body nhận nền, không sửa root, nội dung, ảnh, font, animation hoặc thiết kế mobile của mẫu. Feed chỉ nhận nền chính và foreground cục bộ đủ tương phản với các điểm màu gradient; layout/source/key giữ nguyên.
 
 Nguồn đặc tả và kiểm tra: `specs/118-responsive-invitation-preview/`. Kết quả nghiệm thu lấy từ bằng chứng thực tế do đợt kiểm tra ghi lại; phần này không xác nhận số lượng bài kiểm tra hoặc thiết bị đã đạt.
+
+
+## Editor132 responsive refinement
+
+The document identity groups the editable title and truthful save state in one block. Desktop inspector is collapsed until the visitor selects an item or opens Customize; its close control returns focus to the toolbar. Existing iframe/ref/key stay mounted while panels, mode and viewport change. Left content remains visible on desktop; below1200px one native panel opens at a time.
+
+Mobile main tools are Content, Photos, Calendar, Music and More. More keeps text, cover/effects, guests, RSVP/wishes, templates, settings and preview; layer/history actions retain their account entitlements. A selected item exposes Edit Details above the tool strip. Inputs remain16px in compact panels, primary controls44px or larger; save status remains visible in landscape. Redundant cover-open success toasts do not obscure the canvas dock.
+
+Preview recipient controls use an inline native details disclosure; replay/presentation, source link, real device sizes and transport stay available. Short landscape suppresses floating demo wish decoration to protect the preview area; the invitation guestbook is preserved. Scoped implementation: editor-refinement.css. Verification: specs/132-editor-responsive-refinement.

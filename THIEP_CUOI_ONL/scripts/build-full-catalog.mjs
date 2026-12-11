@@ -71,7 +71,7 @@ function applyCoverCatalogUpdates(items) {
       ? [profile.catalogOpeningType, profile.catalogOpeningLabel]
       : profile.coverDesign ? designEffects[profile.coverDesign] : effects[profile.effect]
     if (!effect) throw new Error(`Unknown cover effect: ${profile.effect}`)
-    const thumbnail = `/images/covers/v5/${profile.code}/preview.jpg`
+    const thumbnail = `/images/covers/v5/${profile.code.replace(/^CL(?=\d)/, 'L')}/preview.jpg`
     if (!fs.existsSync(path.join(publicDir, thumbnail))) throw new Error(`Missing cover preview: ${thumbnail}`)
     item.thumbnailUrl = thumbnail
     item.hasEnvelope = true
@@ -192,7 +192,6 @@ if (fs.existsSync(archivedTemplatesDir)) {
     let genre = 'Thiệp cưới'
     let viewsCount = 15000
     let likesCount = 500
-    let isFree = false
 
     const ldMatches = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g) || []
     for (const ldBlock of ldMatches) {
@@ -204,7 +203,6 @@ if (fs.existsSync(archivedTemplatesDir)) {
           if (parsed.identifier) code = parsed.identifier
           if (parsed.description) description = parsed.description
           if (parsed.genre) genre = parsed.genre
-          if (typeof parsed.isAccessibleForFree === 'boolean') isFree = parsed.isAccessibleForFree
           if (Array.isArray(parsed.interactionStatistic)) {
             for (const stat of parsed.interactionStatistic) {
               if (stat.interactionType?.includes('ViewAction')) viewsCount = Number(stat.userInteractionCount) || viewsCount
@@ -215,19 +213,6 @@ if (fs.existsSync(archivedTemplatesDir)) {
       } catch {
         // Bỏ qua block lỗi
       }
-    }
-
-    // Tìm gói dịch vụ (Miễn phí / Gói Basic / Gói Pro / Gói VIP)
-    let tierLabel = isFree ? 'Miễn phí' : 'Gói Basic'
-    const badgeMatch = html.match(/class="Display_badge__[^"]*">([^<]+)<\/span>/)
-    if (badgeMatch) {
-      tierLabel = decodeHtmlEntities(badgeMatch[1])
-    }
-    let tier = 'BASIC'
-    if (tierLabel.toLowerCase().includes('miễn phí') || isFree) {
-      tier = 'FREE'
-    } else if (tierLabel.toLowerCase().includes('pro') || tierLabel.toLowerCase().includes('vip') || tierLabel.toLowerCase().includes('premium')) {
-      tier = 'PREMIUM'
     }
 
     // Tìm poster local
@@ -267,8 +252,6 @@ if (fs.existsSync(archivedTemplatesDir)) {
       eventType,
       genreLabel,
       style,
-      tier,
-      tierLabel,
       primaryColor,
       accentColor,
       colorTag,

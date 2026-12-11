@@ -1,19 +1,19 @@
 import { useCallback, useState } from 'react';
 import { editorOwnerScope } from './editorStorage';
 
-export type EditorTool = 'quick' | 'photos' | 'calendar_events' | 'audio' | 'qrgift' | 'text' | 'layers' | 'templates' | 'backups' | 'cover' | 'review' | 'publish' | 'guests' | 'engagement';
+export type EditorTool = 'quick' | 'photos' | 'calendar_events' | 'audio' | 'text' | 'layers' | 'templates' | 'backups' | 'cover' | 'review' | 'publish' | 'guests' | 'engagement';
 export const GUIDED_STEPS = [
   { id: 'couple', title: 'Cặp đôi', description: 'Tên, gia đình và lời mời', tool: 'quick' },
   { id: 'events', title: 'Lịch & địa điểm', description: 'Ngày, giờ và các sự kiện', tool: 'calendar_events' },
   { id: 'content', title: 'Ảnh & nội dung', description: 'Chọn ảnh và sửa câu chuyện', tool: 'photos' },
   { id: 'cover', title: 'Bìa & hiệu ứng', description: 'Trải nghiệm mở thiệp', tool: 'cover' },
-  { id: 'utilities', title: 'Nhạc & tiện ích', description: 'Âm nhạc, lịch và mừng cưới', tool: 'audio' },
+  { id: 'utilities', title: 'Nhạc & tiện ích', description: 'Âm nhạc và lịch cưới', tool: 'audio' },
   { id: 'review', title: 'Kiểm tra', description: 'Xem thiệp như khách mời', tool: 'review' },
   { id: 'publish', title: 'Xuất bản', description: 'Kiểm tra và chia sẻ liên kết', tool: 'publish' },
 ] as const;
 interface WorkspacePreferences { advanced: boolean; step: number; tool: EditorTool }
 const DEFAULTS: WorkspacePreferences = { advanced: false, step: 0, tool: 'quick' };
-const TOOLS = new Set<string>([...GUIDED_STEPS.map(step => step.tool), 'qrgift', 'text', 'layers', 'templates', 'backups', 'guests', 'engagement']);
+const TOOLS = new Set<string>([...GUIDED_STEPS.map(step => step.tool), 'text', 'layers', 'templates', 'backups', 'guests', 'engagement']);
 function read(key: string): WorkspacePreferences {
   try {
     const value = JSON.parse(localStorage.getItem(key) || 'null');
@@ -34,7 +34,7 @@ export function useEditorWorkspace(pageId?: string) {
   }), [key, pageId]);
   const setTool = useCallback((tool: EditorTool) => {
     const index = GUIDED_STEPS.findIndex(step => step.tool === tool);
-    update({ tool, ...(index >= 0 ? { step: index } : tool === 'qrgift' ? { step: 4 } : tool === 'text' ? { step: 2 } : {}) });
+    update({ tool, ...(index >= 0 ? { step: index } : tool === 'text' ? { step: 2 } : {}) });
   }, [update]);
   const setStep = useCallback((step: number) => {
     const index = Math.max(0, Math.min(GUIDED_STEPS.length - 1, step));

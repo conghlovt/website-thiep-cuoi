@@ -10,6 +10,7 @@ export interface ApiErrorPayload {
   data: null;
   message: string;
   timestamp: string;
+  code?: string;
 }
 
 class ApiError extends Error {
@@ -77,9 +78,11 @@ export async function requestApi<T>(
 
   if (!response.ok) {
     let errorMessage = `Yêu cầu thất bại với mã lỗi HTTP ${response.status}`;
+    let details: ApiErrorPayload | undefined;
     if (isJson) {
       try {
         const errorData = (await response.json()) as ApiErrorPayload;
+        details = errorData;
         if (errorData.message) {
           errorMessage = errorData.message;
         }
@@ -87,7 +90,7 @@ export async function requestApi<T>(
         // Fallback to generic message
       }
     }
-    throw new ApiError(errorMessage, response.status);
+    throw new ApiError(errorMessage, response.status, details);
   }
 
   if (!isJson) {

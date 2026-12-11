@@ -3,6 +3,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { ArrowRight, Eye, EyeOff, ShieldCheck, LoaderCircle } from "lucide-react";
 import { authService } from "../../../services/authService";
 import { ApiError } from "../../../services/apiClient";
+import { accountReturnPath } from "../../../services/billingService";
 import { LoveaImage } from "../LoveaImage";
 import { notifyAccountSession } from "../useAccountSession";
 import { usePublicMetadata } from "../usePublicMetadata";
@@ -40,7 +41,7 @@ function AccountPanel({ mode }: { mode: AccountMode }) {
       const response = register ? await authService.register(email, password, fullName) : await authService.login(email, password);
       if (!response?.token || !response.user) throw new Error("Chưa nhận được xác nhận từ máy chủ. Vui lòng thử lại.");
       notifyAccountSession();
-      if (mounted.current) navigate("/dashboard", { replace: true });
+      if (mounted.current) navigate(accountReturnPath(), { replace: true });
     } catch (reason) {
       if (!mounted.current) return;
       const message = reason instanceof ApiError
@@ -82,7 +83,7 @@ export function AccountPage({ mode }: { mode: AccountMode }) {
   usePublicMetadata(mode === "register" ? "Tạo tài khoản Lovea" : "Đăng nhập vào Lovea", mode === "register" ? "/dang-ky" : "/dang-nhap", "Bắt đầu tạo thiệp và quản lý lời mời của bạn trên Lovea.");
   return <div className="lovea-marketing lovea-public-page lovea-account-page">
     <section className="lovea-account-scene" aria-label="Tài khoản Lovea">
-      <div className="lovea-account-photo"><LoveaImage src="/images/covers/v5/CL122/photo.webp" alt="Cặp đôi trong ngày cưới dưới vòm hoa trắng" width="1024" height="1536" loading="lazy" decoding="async" /><div className="account-photo-caption">Kể câu chuyện tình yêu<br /><em>theo cách của bạn.</em></div></div>
+      <div className="lovea-account-photo"><LoveaImage src="/images/covers/v5/L122/photo.webp" alt="Cặp đôi trong ngày cưới dưới vòm hoa trắng" width="1024" height="1536" loading="lazy" decoding="async" /><div className="account-photo-caption">Kể câu chuyện tình yêu<br /><em>theo cách của bạn.</em></div></div>
       <AccountPanel key={mode} mode={mode} />
     </section>
   </div>;

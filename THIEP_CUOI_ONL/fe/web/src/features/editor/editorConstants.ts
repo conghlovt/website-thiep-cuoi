@@ -488,11 +488,6 @@ export function formatDurationSeconds(sec: number): string {
   return `${m}:${String(s).padStart(2, '0')}`;
 }
 
-export function buildVietQrUrl(bankBin: string, accountNumber: string, accountName: string): string {
-  if (!bankBin || !accountNumber) return '';
-  return `https://img.vietqr.io/image/${bankBin}-${encodeURIComponent(accountNumber.trim())}-compact2.png?accountName=${encodeURIComponent(accountName.trim().toUpperCase())}`;
-}
-
 export const INITIAL_EDITOR_DATA: InvitationEditorData = {
   customEventHeadingEnabled: false,
   eventHeading: 'TRÂN TRỌNG BÁO TIN\nLỄ THÀNH HÔN CỦA CON CHÚNG TÔI',

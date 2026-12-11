@@ -1,67 +1,44 @@
-export type PreviewPhase = 'idle' | 'queued' | 'active' | 'returning';
-type Clock = { set: (run: () => void, delay: number) => unknown; clear: (timer: unknown) => void };
+export type PreviewPhase = 'CLOSED' | 'LOADING' | 'OPENING' | 'OPENED' | 'PREVIEWING' | 'PAUSED' | 'COMPLETED' | 'RESETTING' | 'ERROR';
 
-/** One moving preview lease for the whole catalog, including duplicated rails. */
-export function createCardPreviewCoordinator(clock: Clock = {
-  set: (run, delay) => globalThis.setTimeout(run, delay),
-  clear: (timer) => globalThis.clearTimeout(timer as ReturnType<typeof setTimeout>),
-}) {
+/** A single live document lease, shared by the catalog and duplicated marquee rows. */
+export function createCardPreviewCoordinator() {
   let owner: string | null = null;
-  let queued: string | null = null;
-  let phase: PreviewPhase = 'idle';
-  let timer: unknown;
+  let phase: PreviewPhase = 'CLOSED';
   const registered = new Set<string>();
   const listeners = new Set<() => void>();
-  const emit = () => listeners.forEach((listener) => listener());
-  const clear = () => { if (timer !== undefined) clock.clear(timer); timer = undefined; };
-  const promote = () => {
-    clear();
-    // Separate commits: the old frame is removed before a successor can mount.
-    timer = clock.set(() => {
-      timer = undefined;
-      if (!queued || !registered.has(queued)) { queued = null; emit(); return; }
-      owner = queued; queued = null; phase = 'active'; emit();
-    }, 0);
-  };
-  const finish = () => {
-    clear(); owner = null; phase = 'idle'; emit();
-    if (queued) promote();
-  };
-  const returning = () => {
-    clear(); phase = 'returning'; emit(); timer = clock.set(finish, 180);
+  const emit = () => listeners.forEach(listener => listener());
+  const reset = () => {
+    if (!owner) return;
+    phase = 'RESETTING'; emit();
+    owner = null; phase = 'CLOSED'; emit();
   };
   return {
     subscribe(listener: () => void) { listeners.add(listener); return () => { listeners.delete(listener); }; },
     register(id: string) { registered.add(id); },
-    phase(id: string): PreviewPhase { return owner === id ? phase : queued === id ? 'queued' : 'idle'; },
-    snapshot() { return { owner, queued, phase }; },
+    phase(id: string): PreviewPhase { return owner === id ? phase : 'CLOSED'; },
+    snapshot() { return { owner, phase }; },
     request(id: string) {
       if (!registered.has(id)) return;
-      if (owner === id) {
-        if (phase === 'returning') { clear(); queued = null; phase = 'active'; emit(); }
+      if (owner === id && phase !== 'ERROR' && phase !== 'COMPLETED') {
+        if (phase === 'PAUSED') { phase = 'PREVIEWING'; emit(); }
         return;
       }
-      if (!owner) {
-        clear(); owner = id; queued = null; phase = 'active'; emit();
-        return;
-      }
-      queued = id;
-      // A new target takes priority over the old card's exit. Do not add an
-      // artificial 180ms wait to every switch; keep the empty-owner commit.
-      finish();
+      reset(); owner = id; phase = 'LOADING'; emit();
     },
-    stop(id: string, immediate = false) {
-      if (queued === id) { queued = null; emit(); }
-      if (owner !== id) return;
-      if (immediate) finish();
-      else if (phase !== 'returning') returning();
+    transition(id: string, next: PreviewPhase) {
+      if (owner !== id || phase === 'ERROR') return;
+      const allowed: Partial<Record<PreviewPhase, PreviewPhase[]>> = {
+        LOADING: ['OPENING', 'ERROR'], OPENING: ['OPENED', 'ERROR'],
+        OPENED: ['PREVIEWING', 'PAUSED', 'ERROR'],
+        PREVIEWING: ['PAUSED', 'COMPLETED', 'ERROR'], PAUSED: ['PREVIEWING', 'COMPLETED', 'ERROR'],
+      };
+      if (!allowed[phase]?.includes(next)) return;
+      phase = next; emit();
     },
-    dispose(id: string) {
-      registered.delete(id);
-      if (queued === id) queued = null;
-      if (owner === id) finish(); else emit();
-    },
+    pause(id: string) { if (owner === id && phase === 'PREVIEWING') { phase = 'PAUSED'; emit(); } },
+    stop(id: string, _immediate = false) { if (owner === id) reset(); },
+    stopAll: reset,
+    dispose(id: string) { registered.delete(id); if (owner === id) reset(); },
   };
 }
-
 export const cardPreviewCoordinator = createCardPreviewCoordinator();

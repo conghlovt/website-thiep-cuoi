@@ -1,3 +1,4 @@
+import { installL53Envelope } from './l53Envelope';
 import {getWeddingCoverV5,installWeddingCoverV5} from './weddingCoverV5';
 import type { SourceNode, SourceTemplate } from './sourceTemplateTypes';
 import { resolveCleanTemplateImageUrl } from './templateCleanImages';
@@ -182,6 +183,7 @@ export function applySourceTemplate(doc: Document): void {
   if (hasCollectionEntryCover(source.slug)) installCollectionEntryCover(doc, source.slug, v5);
   else if (v5) installWeddingCoverV5(doc, v5);
   else installBespokeEntryCover(doc, source.slug);
+  installL53Envelope(doc, source.slug);
   brandLoveaTemplateDefaults(doc);
   installArchivedInteractions(doc);
 }

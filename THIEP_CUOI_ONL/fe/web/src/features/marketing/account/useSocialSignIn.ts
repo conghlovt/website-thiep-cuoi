@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState, type RefObject } from "react";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import { authService, type OAuthProvider, type OAuthProviderId } from "../../../services/authService";
 import { notifyAccountSession } from "../useAccountSession";
+import { accountReturnPath } from "../../../services/billingService";
 
 const callbackMessages: Record<string, string> = {
   access_denied: "Bạn đã hủy đăng nhập. Bạn có thể thử lại hoặc dùng email.",
@@ -46,7 +47,7 @@ export function useSocialSignIn(errorRef: RefObject<HTMLDivElement | null>) {
       return () => cancelAnimationFrame(frame);
     }
     void authService.exchangeOAuth().then(() => {
-      if (active) { notifyAccountSession(); navigate("/dashboard", { replace: true }); }
+      if (active) { notifyAccountSession(); navigate(accountReturnPath(), { replace: true }); }
     }).catch(() => {
       if (!active) return;
       setError(callbackMessages.session_expired);

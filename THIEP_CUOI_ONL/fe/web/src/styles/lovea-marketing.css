@@ -787,62 +787,6 @@
   align-items: center;
   color: white;
 }
-.lovea-process {
-  display: flex;
-  gap: 42px;
-  align-items: center;
-  padding-block: 35px;
-}
-.lovea-process h2 {
-  font-size: 27px;
-  flex: 0 0 255px;
-}
-.lovea-process ol {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  flex: 1;
-  gap: 24px;
-}
-.lovea-process li {
-  position: relative;
-  display: flex;
-  align-items: center;
-  flex-direction: column;
-  gap: 11px;
-  text-align: center;
-  padding-inline: 8px;
-}
-.lovea-process li > span {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 50%;
-  height: 32px;
-  width: 32px;
-  background: #7a1027;
-  color: #fff;
-  font-size: 14px;
-  font-family:
-    Lovea Display,
-    Georgia,
-    serif;
-}
-.lovea-process li > strong {
-  font-size: 12px;
-  max-width: 130px;
-  font-weight: 500;
-  line-height: 1.6;
-}
-.lovea-process li > svg {
-  position: absolute;
-  right: -22px;
-  top: 7px;
-  color: #7a1027;
-  stroke-width: 1.2;
-}
 
 .lovea-pricing-band {
   background: #f5ebe6;
@@ -1371,13 +1315,6 @@
     min-height: 64px;
     padding: 9px;
   }
-  .lovea-process {
-    gap: 26px;
-  }
-  .lovea-process h2 {
-    flex-basis: 220px;
-    font-size: 25px;
-  }
   .lovea-pricing-layout {
     grid-template-columns: 1fr;
   }
@@ -1648,22 +1585,6 @@
   }
   .lovea-opening-proof strong {
     font-size: 29px;
-  }
-  .lovea-process {
-    display: block;
-    padding-block: 33px;
-  }
-  .lovea-process h2 {
-    margin-bottom: 24px;
-  }
-  .lovea-process h2 br {
-    display: none;
-  }
-  .lovea-process ol {
-    gap: 18px;
-  }
-  .lovea-process li > strong {
-    font-size: 12px;
   }
   .lovea-pricing-cards {
     gap: 14px;
@@ -2000,29 +1921,6 @@
   .lovea-opening-proof > span > span {
     font-size: 12px;
   }
-  .lovea-process h2 {
-    font-size: 27px;
-    margin-bottom: 25px;
-  }
-  .lovea-process ol {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 25px 24px;
-  }
-  .lovea-process li {
-    gap: 9px;
-  }
-  .lovea-process li > strong {
-    max-width: none;
-    font-size: 12px;
-  }
-  .lovea-process li > svg {
-    right: -20px;
-    top: 9px;
-    width: 17px;
-  }
-  .lovea-process li:nth-child(2) > svg {
-    display: none;
-  }
   .lovea-pricing-intro {
     display: block;
   }
@@ -2248,37 +2146,6 @@
   }
 }
 /* Motion serves the scene and control states; sections never wait to be revealed. */
-.lovea-process { align-items: flex-start; }
-.lovea-process-body { flex: 1; min-width: 0; }
-.lovea-step {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 9px;
-  width: 100%;
-  min-height: 72px;
-  padding: 0 4px 8px;
-  border: 0;
-  border-radius: 8px;
-  background: transparent;
-  color: var(--lovea-muted);
-  cursor: pointer;
-}
-.lovea-step > span {
-  display: grid;
-  place-items: center;
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  background: var(--lovea-blush);
-  color: var(--lovea-wine);
-  transition: background-color 180ms, color 180ms;
-}
-.lovea-step > strong { font-size: 12px; font-weight: 500; line-height: 1.6; }
-.lovea-step[aria-expanded="true"] { color: var(--lovea-wine); }
-.lovea-step[aria-expanded="true"] > span { background: var(--lovea-wine); color: #fff; }
-.lovea-step-detail { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--lovea-border); min-height: 100px; }
-.lovea-step-detail p { margin: 0 0 6px; font-size: 14px; max-width: 65ch; }
 .lovea-faq summary > span { transition: transform 180ms ease; }
 @supports (interpolate-size: allow-keywords) {
   .lovea-faq details { interpolate-size: allow-keywords; }
@@ -2291,15 +2158,8 @@
 @media (hover: hover) and (pointer: fine) {
   .lovea-button:hover > svg, .lovea-text-link:hover > svg { translate: 3px 0; }
   .lovea-template-visual:hover .lovea-template-open > svg { translate: 2px -2px; }
-  .lovea-step:hover { background: var(--lovea-blush); }
 }
 .lovea-button:active { scale: .99; }
-@media (max-width: 767px) {
-  .lovea-process { flex-direction: column; gap: 22px; }
-  .lovea-process h2 { flex-basis: auto; }
-  .lovea-process-body { width: 100%; }
-  .lovea-step-detail { min-height: 140px; }
-}
 @media (prefers-reduced-motion: reduce) {
   .lovea-marketing *,
   .lovea-header *,

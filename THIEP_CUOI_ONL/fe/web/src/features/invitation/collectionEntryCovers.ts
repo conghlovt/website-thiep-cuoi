@@ -60,7 +60,7 @@ export function installCollectionEntryCover(doc: Document, slug: string, binding
   const panels = clips.map((clip, index) => {
     const panel = doc.createElement('div');
     panel.className = 'cl-collection-panel';
-    panel.style.backgroundImage = `url("/images/entry-covers/${config.code}/background.webp")`;
+    panel.style.backgroundImage = `url("/images/entry-covers/${config.code.replace(/^CL(?=\d)/, 'L')}/background.webp")`;
     panel.style.clipPath = clip;
     panel.style.transformOrigin = config.effect === 'album' ? '0% 50%' : index === 0 ? '0% 50%' : '100% 50%';
     stage.appendChild(panel);

@@ -37,7 +37,6 @@ public class WeddingTemplateService {
             String source,
             String eventType,
             String style,
-            String tier,
             String color,
             String keyword,
             int page,
@@ -62,7 +61,6 @@ public class WeddingTemplateService {
                 sourceFilter == null ? null : TemplateBrand.canonicalSource(sourceFilter),
                 normalizeFilter(eventType),
                 normalizeFilter(style),
-                normalizeFilter(tier),
                 normalizeFilter(color),
                 pattern,
                 pageable

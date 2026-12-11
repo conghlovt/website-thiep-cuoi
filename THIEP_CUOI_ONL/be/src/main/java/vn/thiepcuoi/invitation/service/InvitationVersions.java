@@ -51,6 +51,21 @@ public class InvitationVersions {
         validateUrls(document);
     }
 
+    public boolean requiresExternalMusic(String editorData) {
+        if (editorData == null || editorData.isBlank()) return false;
+        String url = parse(editorData).path("settings").path("audioUrl").asText("").strip();
+        return !url.isEmpty() && !BUILT_IN_MUSIC.contains(url);
+    }
+
+    private static final java.util.Set<String> BUILT_IN_MUSIC = java.util.Set.of(
+        "/audio/em-dong-y-i-do.mp3", "/audio/hon-ca-yeu-duc-phuc.mp3", "/audio/cau-hon-van-mai-huong.mp3",
+        "/audio/ngay-minh-chung-doi.mp3", "/audio/mot-nha-da-lab.mp3", "/audio/50-nam-ve-sau.mp3",
+        "/audio/mot-doi.mp3", "/audio/la-anh.mp3", "/audio/beautiful-in-white.mp3", "/audio/perfect-ed-sheeran.mp3",
+        "/audio/you-are-the-reason.mp3", "/audio/cant-help-falling-in-love-kina-grannis.mp3", "/audio/my-love-westlife.mp3",
+        "/audio/i-do-911.mp3", "/audio/nothings-going-to-change-my-love-for-you.mp3", "/audio/grow-old-with-you.mp3",
+        "/audio/photograph.mp3", "/audio/thinking-out-loud.mp3", "/audio/ordinary-alex-warren.mp3",
+        "/audio/i-think-they-call-this-love-cover.mp3", "/audio/cuoi-thoi-masew.mp3", "/audio/xung-doi-cuoi-thoi.mp3");
+
     public void validateUrl(String value) {
         if (value == null || value.isBlank()) return;
         String normalized = value.strip().toLowerCase(Locale.ROOT);
@@ -89,10 +104,7 @@ public class InvitationVersions {
         }
         var template = templates.findById(entity.getTemplateId())
                 .orElseThrow(() -> new BusinessValidationException("Mẫu thiệp không còn tồn tại."));
-        {
-            var owner = users.findById(entity.getUserId()).orElseThrow(() -> new AccessDeniedException("Không tìm thấy chủ sở hữu."));
-            if (rank(owner.getPlanTier()) < rank(template.getTier())) throw new AccessDeniedException("Gói hiện tại chưa có quyền xuất bản mẫu này.");
-        }
+        users.findById(entity.getUserId()).orElseThrow(() -> new AccessDeniedException("Không tìm thấy chủ sở hữu."));
         validateDraft(entity.getEditorData());
         validateMediaOwnership(entity.getEditorData(),entity.getUserId());
         if (entity.getEditorData() == null) return; // Legacy non-canvas invitations retain their existing data model.
@@ -105,18 +117,6 @@ public class InvitationVersions {
         if(!settings.path("rsvpDeadline").asText("").isBlank()) {
             try { java.time.LocalDate.parse(settings.path("rsvpDeadline").asText()); }
             catch(java.time.DateTimeException invalid){throw new BusinessValidationException("Thời hạn RSVP chưa hợp lệ.");}
-        }
-        if(settings.path("giftEnabled").asBoolean(false) && settings.path("qrBankAccounts").isEmpty())throw new BusinessValidationException("Thêm tài khoản của bạn hoặc tắt mừng cưới trước khi xuất bản.");
-        if (!isDisabled(settings.path("giftEnabled")) && settings.path("qrBankAccounts").isArray() && !settings.path("qrBankAccounts").isEmpty()) {
-            if (!settings.path("giftConfirmed").asBoolean(false)) throw new BusinessValidationException("Cần xác nhận tài khoản mừng cưới của bạn; không xuất bản tài khoản mẫu.");
-            for (JsonNode account : settings.path("qrBankAccounts")) {
-                String number = account.path("accountNumber").asText("");
-                if(account.path("transferNote").asText("").length()>25)throw new BusinessValidationException("Nội dung chuyển khoản tối đa 25 ký tự.");
-                if (blank(account.path("accountHolder").asText()) || blank(account.path("bankName").asText()) ||
-                        !number.matches("[0-9]{4,30}") || number.equals("0123456789") || number.equals("9876543210")) {
-                    throw new BusinessValidationException("Thông tin tài khoản mừng cưới chưa hợp lệ hoặc còn dữ liệu mẫu.");
-                }
-            }
         }
         var personalized = new java.util.HashSet<String>();
         for (var field : settings.path("sharedData").path("personalizedFields")) personalized.add(field.asText());
@@ -136,11 +136,41 @@ public class InvitationVersions {
         return editorData!=null && CanvasDocumentEngine.isSupported(parse(editorData).path("engine").asText());
     }
 
+    public boolean requiresAdvancedCustomization(String editorData) {
+        if(editorData==null)return false;
+        var settings=parse(editorData).path("settings");
+        return settings.path("advancedCustomization").asBoolean(false)
+            || settings.path("advancedPersonalization").asBoolean(false);
+    }
+
+    public boolean requiresAdvancedCustomization(String editorData, String previousData) {
+        if(requiresAdvancedCustomization(editorData))return true;
+        if(editorData==null)return false;
+        var next=parse(editorData).path("designState");
+        var previous=previousData==null?json.createObjectNode():parse(previousData).path("designState");
+        for(var entry:next.properties()) {
+            var old=previous.path(entry.getKey());
+            // Geometry/layer controls belong to advanced editing. Existing saved geometry
+            // remains editable for text/photo changes without retroactively removing it.
+            for(String key:java.util.List.of("left","top","width","height","opacity","hidden"))
+                if(entry.getValue().has(key)&&!entry.getValue().path(key).equals(old.path(key)))return true;
+        }
+        return false;
+    }
+
     private void validateManifest(vn.thiepcuoi.template.entity.WeddingTemplateEntity template, JsonNode doc, WeddingInvitationEntity entity, boolean confirmWarnings) {
         if(doc.path("schemaVersion").asInt()!=2 || !CanvasDocumentEngine.isSupported(doc.path("engine").asText())) throw new BusinessValidationException("Bản nháp cần cấu trúc Editor V2. Hãy mở lại trình chỉnh sửa.");
         if(template.getEditorManifest()==null || template.getEditorManifestVersion()==null) throw new BusinessValidationException("Cấu trúc mẫu chưa sẵn sàng. Bản nháp được giữ nguyên.");
         var manifest=parse(template.getEditorManifest());
-        if(!template.getEditorManifestVersion().equals(doc.path("manifestVersion").asText()) ||
+        String expectedVersion=template.getEditorManifestVersion();
+        String requestedVersion=doc.path("manifestVersion").asText();
+        if(template.isAdminGenerated() && requestedVersion.matches("admin-v1-[0-9]{1,12}")) {
+            long revision=Long.parseLong(requestedVersion.substring("admin-v1-".length()));
+            var config=templates.publishedAdminConfig(template.getId(),revision).orElseThrow(()->new BusinessValidationException("Phiên bản mẫu gốc không tồn tại. Bản nháp được giữ nguyên."));
+            manifest=vn.thiepcuoi.admin.core.AdminTemplateConfig.manifest(json,parse(config),template.getId(),revision);
+            expectedVersion=requestedVersion;
+        }
+        if(!expectedVersion.equals(requestedVersion) ||
                 !manifest.path("templateId").asText().equals(doc.path("sourceTemplateId").asText())) throw new BusinessValidationException("Phiên bản mẫu đã đổi. Hãy tải cấu trúc mới trước khi xuất bản.");
         var declared=new java.util.HashMap<String,String>();
         for(var node:manifest.path("nodes"))declared.put(node.path("id").asText(),node.path("type").asText());
@@ -181,9 +211,7 @@ public class InvitationVersions {
         value.remove("publishedSnapshot");
         if (response.editorData() != null) {
             JsonNode document = parse(response.editorData());
-            if (isDisabled(document.path("settings").path("giftEnabled")) && document.path("settings") instanceof ObjectNode settings) {
-                settings.set("qrBankAccounts", json.createArrayNode());
-            }
+            disableRetiredFeatures(document);
             value.put("editorData", json.writeValueAsString(document));
         }
         return json.writeValueAsString(value);
@@ -197,6 +225,11 @@ public class InvitationVersions {
         value.put("isPublished", true);
         value.put("viewCount", entity.getViewCount() + 1);
         value.put("draftRevision", entity.getPublishedRevision() == null ? 0 : entity.getPublishedRevision());
+        if(value.path("editorData").isString()) {
+            var document=parse(value.path("editorData").asText());
+            disableRetiredFeatures(document);
+            value.put("editorData",json.writeValueAsString(document));
+        }
         return json.treeToValue(value, InvitationResponse.class);
     }
 
@@ -208,13 +241,13 @@ public class InvitationVersions {
         }
         catch (RuntimeException failure) { throw new BusinessValidationException("Dữ liệu chỉnh sửa không phải JSON hợp lệ."); }
     }
-    private static boolean isDisabled(JsonNode node) { return node.isBoolean() && !node.asBoolean(); }
-    private static boolean blank(String value) { return value == null || value.isBlank(); }
-    private static int rank(String tier) {
-        return switch (tier == null ? "FREE" : tier.toUpperCase(Locale.ROOT)) {
-            case "BASIC" -> 1;
-            case "PREMIUM", "PARTNER", "PRO", "STUDIO" -> 2;
-            default -> 0;
-        };
+    private void disableRetiredFeatures(JsonNode document) {
+        if(document.path("settings") instanceof ObjectNode settings) {
+            settings.put("giftEnabled",false);
+            settings.set("qrBankAccounts",json.createArrayNode());
+            settings.remove("invitationPassword");
+            settings.remove("invitationQrCode");
+        }
     }
+    private static boolean blank(String value) { return value == null || value.isBlank(); }
 }

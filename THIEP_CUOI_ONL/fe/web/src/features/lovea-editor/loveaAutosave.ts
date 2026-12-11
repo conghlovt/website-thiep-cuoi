@@ -1,9 +1,11 @@
+import { randomUuid } from '../../utils/randomUuid';
 import { editorBackupPrefix, editorOwnerScope, editorPagesKey } from './editorStorage';
 import { LOVEA_CANVAS_ENGINE } from '../../utils/loveaIdentity';
 import { WEDDING_TEMPLATES } from '../../services/catalogData';
 import { findWeddingTemplate } from '../../services/templateIdentity';
 import { invitationService } from '../../services/invitationService';
 import { ApiError, getStoredToken } from '../../services/apiClient';
+import { accountPackageService, canFeature } from '../../services/accountPackageService';
 import { cloudInvitationRecord } from './editorCloudRecord';
 import { weddingEventInstant } from './editorEvents';
 import { isBackendIdentifier, resolveSaveTemplateId, SaveTemplateUnavailableError } from './loveaSaveSupport';
@@ -20,7 +22,7 @@ export const BACKUP_TTL_MS = 604800000; // 7 ngày = 604,800,000 ms
 export const MAX_BACKUPS_PER_PAGE = 3;  // Giới hạn tối đa 3 bản sao lưu / pageId (Khắc phục rủi ro P1)
 export const AUTOSAVE_INTERVAL_MS = 30000; // 30 giây
 const localRuntime = globalThis as typeof globalThis & { __loveaEditorWriterId?: string };
-const localWriterId = localRuntime.__loveaEditorWriterId ??= crypto.randomUUID();
+const localWriterId = localRuntime.__loveaEditorWriterId ??= randomUuid();
 const ownServerAcks = new Map<string, { backendId: string; serverRevision: number; syncedRevision: number }>();
 
 function generateSlug(name: string): string {
@@ -157,6 +159,7 @@ export function getLoveaPageBySlug(slug: string): LoveaPageRecord | null {
  * Nếu đã có bản nháp vừa khởi tạo từ cùng templateId ở revision 1 (chưa sửa gì), tái sử dụng để tránh rác khi F5.
  */
 export function createOrGetDraftFromTemplate(templateId: string): LoveaPageRecord {
+  if (!getStoredToken()) throw new Error('Đăng nhập trước khi tạo thiệp.');
   const template = resolveLoveaTemplate(templateId);
   const pages = loadAllLoveaPages();
 
@@ -413,9 +416,10 @@ async function saveSnapshot(snapshot: LoveaPageRecord, token: string | null, per
     const expectedRevision = ownAck || snapshot.serverRevision !== undefined
       ? Math.max(ownAck?.serverRevision ?? 0, snapshot.serverRevision ?? 0) : undefined;
     if (backendId && !Number.isSafeInteger(expectedRevision)) return failure('conflict', 'Cần tải phiên bản máy chủ trước khi lưu tiếp. Bản nháp trên thiết bị vẫn được giữ.');
+    const entitlement=await accountPackageService.get();
     const payload = {
       templateId, expectedRevision,
-      slug: snapshot.settings.customSlug,
+      slug: canFeature(entitlement,'invitation.slug.custom')||backendId?snapshot.settings.customSlug:undefined,
       groomName: snapshot.settings.sharedData?.groomName || '',
       brideName: snapshot.settings.sharedData?.brideName || '',
       weddingDate: saveDate(snapshot),

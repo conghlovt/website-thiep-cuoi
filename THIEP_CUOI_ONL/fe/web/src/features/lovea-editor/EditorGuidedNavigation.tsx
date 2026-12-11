@@ -6,7 +6,7 @@ export function EditorGuidedNavigation({ step, onStep, onEdit, compact }: {
 }) {
   return <nav className="editor-guided-nav" aria-label="Các bước tạo thiệp">
     {!compact ? <ol>{GUIDED_STEPS.map((item, index) => <li key={item.id}>
-      <button type="button" aria-current={step === index ? 'step' : undefined} onClick={() => onStep(index)}>
+      <button type="button" aria-current={step === index ? 'step' : undefined} title={item.description} onClick={() => onStep(index)}>
         <span>{index + 1}</span><span>{item.title}</span>
       </button>
     </li>)}</ol> : <>

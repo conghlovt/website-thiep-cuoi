@@ -1,6 +1,7 @@
+import { displayTemplateCode } from '../../utils/displayTemplateCode';
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, Pause, Play } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { ShowcaseVisual } from "../../components/common/ShowcaseVisual";
 import type { WeddingTemplate } from "../../types/domain";
 import { useWallInteraction } from "./useWallInteraction";
@@ -8,14 +9,19 @@ import "../../styles/lovea-template-rails.css";
 
 export function LoveaCollections({
   templates,
+  loading = false,
+  error,
+  onRetry,
   onPreview,
   onSelect,
 }: {
   templates: WeddingTemplate[];
+  loading?: boolean;
+  error?: string;
+  onRetry?: () => void;
   onPreview: (template: WeddingTemplate) => void;
   onSelect: (template: WeddingTemplate) => void;
 }) {
-  const [paused, setPaused] = useState(false);
   const [running, setRunning] = useState(false);
   const section = useRef<HTMLElement>(null);
   useWallInteraction(section);
@@ -45,7 +51,7 @@ export function LoveaCollections({
       id="bo-suu-tap"
       className="lovea-template-wall"
       data-lovea-region="R04"
-      data-paused={paused}
+      data-paused={false}
       data-running={running}
       aria-labelledby="lovea-collection-title"
     >
@@ -56,30 +62,14 @@ export function LoveaCollections({
             <br />
             <em>Muôn cách kể chuyện.</em>
           </h2>
-          <p className="lovea-wall-motion-copy">
-            {templates.length} mẫu thiệp, mỗi mẫu một câu chuyện. Rê chuột để
-            xem nội dung chuyển động.
-          </p>
-          <p className="lovea-wall-manual-copy">
-            {templates.length} mẫu thiệp. Vuốt hoặc cuộn ngang để khám phá. Chọn
-            một mẫu để xem demo.
-          </p>
         </div>
         <div className="lovea-wall-actions">
-          <button
-            className="lovea-wall-pause"
-            aria-pressed={paused}
-            onClick={() => setPaused(!paused)}
-          >
-            {paused ? <Play size={17} /> : <Pause size={17} />}
-            {paused ? "Tiếp tục chuyển động" : "Dừng chuyển động"}
-          </button>
           <Link className="lovea-text-link" to="/mau-thiep">
             Xem tất cả mẫu <ArrowRight size={16} />
           </Link>
         </div>
       </div>
-      <div className="lovea-wall-rows">
+      {loading ? <p className="lovea-container" role="status">Đang tải mẫu thiệp…</p> : error ? <div className="lovea-container" role="alert"><p>{error}</p><button type="button" className="lovea-button" onClick={onRetry}>Thử lại</button></div> : !templates.length ? <p className="lovea-container" role="status">Chưa có mẫu thiệp để hiển thị.</p> : <div className="lovea-wall-rows">
         {rows.map((row, rowIndex) => (
           <div
             className="lovea-wall-row"
@@ -110,11 +100,11 @@ export function LoveaCollections({
                         onPreview={() => onPreview(template)}
                       />
                       <div className="lovea-wall-item-footer">
-                        <span>{template.referenceCode || template.code}</span>
+                        <span>{displayTemplateCode(template.referenceCode || template.code)}</span>
                         <button
                           tabIndex={copy === 1 ? -1 : 0}
                           onClick={() => onSelect(template)}
-                          aria-label={`Dùng mẫu ${template.referenceCode || template.code}`}
+                          aria-label={`Dùng mẫu ${displayTemplateCode(template.referenceCode || template.code)}`}
                         >
                           Dùng mẫu <ArrowRight size={14} />
                         </button>
@@ -126,11 +116,7 @@ export function LoveaCollections({
             </div>
           </div>
         ))}
-      </div>
-      <p className="lovea-wall-hint lovea-container">
-        Trên điện thoại, vuốt ngang để khám phá, chạm vào mẫu để xem nội dung
-        cuộn. Chọn “Xem thông tin mẫu” để mở chi tiết; bìa xuất hiện trong demo.
-      </p>
+      </div>}
     </section>
   );
 }

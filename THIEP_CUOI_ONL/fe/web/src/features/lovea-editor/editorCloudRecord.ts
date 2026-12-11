@@ -1,4 +1,5 @@
-import { getAllTemplates } from '../../services/catalogService';
+import { WEDDING_TEMPLATES } from '../../services/catalogData';
+import { loadPublicTemplateCatalog } from '../../services/publicTemplateRegistry';
 import { isLoveaCanvasEngine, sameLoveaTemplateSource } from '../../utils/loveaIdentity';
 import { requestApi } from '../../services/apiClient';
 import type { WeddingInvitationDto } from '../../services/invitationService';
@@ -36,7 +37,7 @@ export function readCanvas(editorData?: string): CanvasSnapshot | null {
 
 export function templateFor(...ids: Array<string | undefined>) {
   const wanted = new Set(ids.filter((id): id is string => typeof id === 'string' && !!id.trim()).map(id => id.trim().toLowerCase()));
-  return getAllTemplates().find(template => template.eventType === 'WEDDING' && [template.id, template.code, template.slug, template.originalSlug, template.rawCode, template.referenceCode].some(id => id && wanted.has(id.toLowerCase())));
+  return WEDDING_TEMPLATES.find(template => template.eventType === 'WEDDING' && [template.id, template.code, template.slug, template.originalSlug, template.rawCode, template.referenceCode].some(id => id && wanted.has(id.toLowerCase())));
 }
 
 let backendTemplates: Promise<Map<string, WeddingTemplate>> | null = null;
@@ -64,6 +65,7 @@ export function getBackendTemplateMap(): Promise<Map<string, WeddingTemplate>> {
 
 /** Decode the complete owned draft. A public snapshot is decoded separately and never substitutes for a missing draft. */
 export async function cloudInvitationRecord(server: WeddingInvitationDto, pageId?: string): Promise<LoveaPageRecord> {
+  await loadPublicTemplateCatalog();
   const canvas = readCanvas(server.editorData);
   if (!canvas || !Number.isSafeInteger(server.draftRevision)) throw new Error('Dữ liệu bản nháp trên máy chủ chưa tương thích.');
   const template = templateFor(canvas.sourceTemplateId, canvas.templateCode) || (await getBackendTemplateMap()).get(server.templateId);
@@ -75,7 +77,10 @@ export async function cloudInvitationRecord(server: WeddingInvitationDto, pageId
   return {
     pageId: pageId || canvas.pageId, schemaVersion: canvas.schemaVersion, manifestVersion: canvas.manifestVersion,
     backendId: server.id, ownerId: server.userId, serverRevision: server.draftRevision, serverPublishedRevision: server.publishedRevision,
-    sourceTemplateId: template.id, templateCode: template.code, templateName: template.name, demoUrl: template.demoUrl, thumbnailUrl: template.thumbnailUrl,
+    sourceTemplateId: template.id, templateCode: template.code, templateName: template.name,
+    demoUrl: canvas.manifestVersion?.startsWith('admin-v1-') && template.demoUrl.includes('/document')
+      ? template.demoUrl.replace(/version=\d+/, `version=${canvas.manifestVersion.slice(9)}`) : template.demoUrl,
+    thumbnailUrl: template.thumbnailUrl,
     sourceDefaultsPending: false, localRevision: canvas.revision, syncedRevision: canvas.revision,
     designState: canvas.designState, settings: { ...canvas.settings, customSlug: server.slug, status: server.isPublished ? 'published' : server.publishedRevision != null ? 'expired' : 'draft' },
     publishedRevision: published?.revision ?? null, publishedSourceTemplateId: published?.sourceTemplateId, publishedTemplateCode: published?.templateCode,

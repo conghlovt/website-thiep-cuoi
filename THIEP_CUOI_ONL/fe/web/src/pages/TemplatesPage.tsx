@@ -32,7 +32,6 @@ import type {
   TemplateEventSubCategory,
   TemplateOpeningEffectType,
   TemplateOpeningFilter,
-  TemplatePlanTier,
   TemplateStyleCategory,
   TemplateSubStyle,
   WeddingTemplate,
@@ -41,14 +40,9 @@ import type {
 interface TemplatesPageProps {
   onPreviewTemplate: (template: WeddingTemplate) => void;
   onSelectTemplate: (template: WeddingTemplate) => void;
-  onVideoDemo?: (template: WeddingTemplate) => void;
+  onLivePreview?: (template: WeddingTemplate) => void;
 }
 
-const TIER_LABELS: Record<Exclude<TemplatePlanTier, 'ALL'>, string> = {
-  FREE: 'Miễn phí',
-  BASIC: 'Cơ bản',
-  PREMIUM: 'VIP',
-};
 
 const OPENING_TABS: { value: TemplateOpeningFilter; param: string; label: string }[] = [
   { value: 'ALL', param: '', label: 'Tất cả' },
@@ -65,7 +59,7 @@ const SORT_OPTIONS: { value: TemplateSortOption; label: string }[] = [
   { value: 'NAME', label: 'Tên A - Z' },
 ];
 
-const PAGE_SIZE = 24;
+const PAGE_SIZE = 12;
 
 function parseEventSubParam(raw: string | null): TemplateEventSubCategory {
   if (raw && EVENT_SUB_CATEGORY_OPTIONS.some((opt) => opt.value === raw)) {
@@ -118,11 +112,6 @@ function parseOpeningTypeParam(
   return 'ALL';
 }
 
-function parseTierParam(raw: string | null): TemplatePlanTier {
-  if (raw === 'FREE' || raw === 'BASIC' || raw === 'PREMIUM') return raw;
-  return 'ALL';
-}
-
 function countByKey<T extends string>(
   items: WeddingTemplate[],
   getter: (item: WeddingTemplate) => T
@@ -138,7 +127,7 @@ function countByKey<T extends string>(
 function TemplateCollectionPage({
   onPreviewTemplate,
   onSelectTemplate,
-  onVideoDemo,
+  onLivePreview,
   collection,
 }: TemplatesPageProps & { collection: TemplateCollection }) {
   const sourceFilter = collection.source;
@@ -159,7 +148,6 @@ function TemplateCollectionPage({
   const colorFilter = parseColorParam(searchParams.get('color'));
   const openingFilter = parseOpeningParam(searchParams.get('opening'));
   const openingTypeFilter = parseOpeningTypeParam(searchParams.get('openingType'), openingFilter);
-  const tierFilter = parseTierParam(searchParams.get('tier'));
 
   const [sortBy, setSortBy] = useState<TemplateSortOption>('DEFAULT');
   const [keyword, setKeyword] = useState<string>(() => searchParams.get('q') || '');
@@ -175,7 +163,6 @@ function TemplateCollectionPage({
     colorFilter,
     openingFilter,
     openingTypeFilter,
-    tierFilter,
     keyword,
     sortBy,
   ]);
@@ -202,7 +189,6 @@ function TemplateCollectionPage({
     const ssSet = new Set(items.map((t) => t.subStyle));
     const colSet = new Set(items.map((t) => t.colorTag));
     const otSet = new Set(items.map((t) => t.openingEffectType));
-    const tierSet = new Set(items.map((t) => t.tier));
 
     return {
       eventSubs: EVENT_SUB_CATEGORY_OPTIONS.filter((opt) => evSet.has(opt.value)),
@@ -210,7 +196,6 @@ function TemplateCollectionPage({
       subStyles: SUB_STYLE_OPTIONS.filter((opt) => ssSet.has(opt.value)),
       colors: COLOR_CATEGORY_OPTIONS.filter((opt) => colSet.has(opt.value)),
       openingTypes: OPENING_EFFECT_TYPE_OPTIONS.filter((opt) => otSet.has(opt.value)),
-      tiers: (['FREE', 'BASIC', 'PREMIUM'] as const).filter((t) => tierSet.has(t)),
     };
   }, [collection.templates]);
 
@@ -224,7 +209,6 @@ function TemplateCollectionPage({
       colorTag: colorFilter,
       opening: openingFilter,
       openingEffectType: openingTypeFilter,
-      tier: tierFilter,
       keyword,
     };
 
@@ -242,7 +226,6 @@ function TemplateCollectionPage({
       opening: 'WITH_OPENING',
       openingEffectType: 'ALL',
     });
-    const forTier = filterTemplates({ ...baseParams, tier: 'ALL' });
 
     const withOpeningCount = forOpening.filter((t) => t.hasEnvelopeEffect).length;
     return {
@@ -259,8 +242,6 @@ function TemplateCollectionPage({
       openingWithout: forOpening.length - withOpeningCount,
       openingTypeTotal: forOpeningType.length,
       openingType: countByKey(forOpeningType, (t) => t.openingEffectType),
-      tierTotal: forTier.length,
-      tier: countByKey(forTier, (t) => t.tier),
     };
   }, [
     sourceFilter,
@@ -270,7 +251,6 @@ function TemplateCollectionPage({
     colorFilter,
     openingFilter,
     openingTypeFilter,
-    tierFilter,
     keyword,
   ]);
 
@@ -284,7 +264,6 @@ function TemplateCollectionPage({
         colorTag: colorFilter,
         opening: openingFilter,
         openingEffectType: openingTypeFilter,
-        tier: tierFilter,
         keyword,
         sortBy,
       }),
@@ -296,7 +275,6 @@ function TemplateCollectionPage({
       colorFilter,
       openingFilter,
       openingTypeFilter,
-      tierFilter,
       keyword,
       sortBy,
     ]
@@ -384,12 +362,6 @@ function TemplateCollectionPage({
     });
   };
 
-  const handleSelectTier = (value: TemplatePlanTier) => {
-    updateQueryParams((next) => {
-      if (value === 'ALL') next.delete('tier');
-      else next.set('tier', value);
-    });
-  };
 
   const handleResetFilters = () => {
     setSortBy('DEFAULT');
@@ -464,13 +436,6 @@ function TemplateCollectionPage({
       key: 'openingType',
       label: `Kiểu mở: ${opt?.label || openingTypeFilter}`,
       onClear: () => handleSelectOpeningType('ALL'),
-    });
-  }
-  if (tierFilter !== 'ALL') {
-    activeFilterChips.push({
-      key: 'tier',
-      label: `Gói: ${TIER_LABELS[tierFilter]}`,
-      onClear: () => handleSelectTier('ALL'),
     });
   }
   if (keyword.trim() !== '') {
@@ -615,7 +580,7 @@ function TemplateCollectionPage({
               </span>
               {collectionFacets.eventSubs.length <= 1 && (
                 <span className="hidden lg:inline-block rounded-full bg-gray-100 px-2.5 py-0.5 text-[11px] text-gray-600">
-                  100% Thiệp cưới · Miễn phí · Có phong bì mở thiệp
+                  100% Thiệp cưới · Có phong bì mở thiệp
                 </span>
               )}
             </div>
@@ -629,44 +594,6 @@ function TemplateCollectionPage({
                 <Sparkles className="h-3 w-3 fill-current" />
                 Gợi ý
               </button>
-
-              {collectionFacets.tiers.length > 1 && (
-                <div
-                  className="inline-flex shrink-0 items-center rounded-full border border-gray-200 bg-gray-50/70 p-0.5 text-xs"
-                  role="radiogroup"
-                  aria-label="Lọc theo gói dịch vụ"
-                >
-                  <button
-                    type="button"
-                    data-tier-filter="ALL"
-                    onClick={() => handleSelectTier('ALL')}
-                    className={`rounded-full px-2.5 py-1 font-medium transition-all cursor-pointer ${
-                      tierFilter === 'ALL' ? 'bg-[#161616] text-white shadow-xs' : 'text-gray-600 hover:text-gray-900'
-                    }`}
-                  >
-                    Tất cả ({facetCounts.tierTotal})
-                  </button>
-                  {collectionFacets.tiers.map((tierVal) => {
-                    const isSelected = tierFilter === tierVal;
-                    const c = facetCounts.tier.get(tierVal) ?? 0;
-                    return (
-                      <button
-                        key={tierVal}
-                        type="button"
-                        data-tier-filter={tierVal}
-                        onClick={() => handleSelectTier(tierVal)}
-                        className={`rounded-full px-2.5 py-1 font-medium transition-all cursor-pointer ${
-                          isSelected
-                            ? 'bg-[#161616] text-white shadow-xs'
-                            : 'text-gray-600 hover:text-gray-900'
-                        }`}
-                      >
-                        {TIER_LABELS[tierVal]} ({c})
-                      </button>
-                    );
-                  })}
-                </div>
-              )}
 
               <div className="relative shrink-0">
                 <select
@@ -695,7 +622,7 @@ function TemplateCollectionPage({
                   type="text"
                   value={keyword}
                   onChange={(e) => setKeyword(e.target.value)}
-                  placeholder="Tìm theo mã mẫu (CL-042, CD-61), tên, phong cách hoặc dịp..."
+                  placeholder="Tìm theo mã mẫu (L-042, CD-61), tên, phong cách hoặc dịp..."
                   autoFocus
                   className="h-8 w-full rounded-lg border border-transparent bg-white pr-8 pl-8 text-xs sm:text-sm text-gray-900 placeholder:text-gray-400 focus:border-[#e54153] focus:outline-none"
                 />
@@ -1032,7 +959,7 @@ function TemplateCollectionPage({
                 template={template}
                 onPreview={onPreviewTemplate}
                 onSelect={onSelectTemplate}
-                onVideoDemo={onVideoDemo}
+                onLivePreview={onLivePreview}
               />
             ))}
           </div>

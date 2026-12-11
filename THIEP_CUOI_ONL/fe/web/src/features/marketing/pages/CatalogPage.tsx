@@ -1,25 +1,23 @@
 import { useNavigate, useSearchParams } from "react-router-dom";
+import { useEffect, useState } from "react";
 import {
-  ArrowRight,
-  Eye,
   Search,
   ChevronLeft,
   ChevronRight,
 } from "lucide-react";
-import { getAllTemplates } from "../../../services/catalogService";
+import { getAllTemplates, loadPublicTemplateCatalog } from "../../../services/catalogService";
 import type { WeddingTemplate } from "../../../types/domain";
-import { ShowcaseVisual } from "../../../components/common/ShowcaseVisual";
+import { CatalogTemplateVisual } from "../catalog/CatalogTemplateVisual";
 import "../../../styles/lovea-template-rails.css";
 import { PublicClosing } from "./PublicPageParts";
 import { usePublicMetadata } from "../usePublicMetadata";
 import { CatalogCinematicHero } from "../catalog/CatalogCinematicHero";
 import { CatalogDiscoveryControls, CatalogResultsToolbar } from "../catalog/CatalogDiscoveryControls";
 import "../../../styles/lovea-catalog-compact.css";
+import { useCatalogFavorites } from '../catalog/useCatalogFavorites';
 
-const templates = getAllTemplates().filter(
-  (template) => template.eventType === "WEDDING",
-);
 const unique = (
+  templates: WeddingTemplate[],
   key: "styleCategory" | "colorTag" | "openingEffectType",
   label: "styleLabel" | "colorLabel" | "openingEffectLabel",
 ) => [
@@ -30,9 +28,6 @@ const unique = (
     ]),
   ).entries(),
 ];
-const styles = unique("styleCategory", "styleLabel"),
-  colors = unique("colorTag", "colorLabel"),
-  effects = unique("openingEffectType", "openingEffectLabel");
 const normalize = (text: string) =>
   text
     .normalize("NFD")
@@ -40,16 +35,24 @@ const normalize = (text: string) =>
     .replace(/đ/g, "d")
     .replace(/Đ/g, "D")
     .toLocaleLowerCase("vi");
-const PAGE_SIZE = 18;
-const normalizeCode = (text: string) => normalize(text).replace(/[\s_-]/g, "").replace(/^cl0*(\d+)$/, "cl$1");
+const PAGE_SIZE = 12;
+const normalizeCode = (text: string) => normalize(text).replace(/[\s_-]/g, "").replace(/^(?:cl|l)0*(\d+)$/, "cl$1");
 
 export function CatalogPage({
-  onSelectTemplate,
+  onSelectTemplate: _onSelectTemplate,
   onPreviewTemplate,
 }: {
   onSelectTemplate: (template: WeddingTemplate) => void;
   onPreviewTemplate: (template: WeddingTemplate) => void;
 }) {
+  const [catalogState, setCatalogState] = useState<'loading' | 'ready' | 'error'>('loading');
+  const [attempt, setAttempt] = useState(0);
+  const favorites = useCatalogFavorites();
+  useEffect(() => { let active = true; loadPublicTemplateCatalog(true).then(() => { if (active) setCatalogState('ready'); }).catch(() => { if (active) setCatalogState('error'); }); return () => { active = false; }; }, [attempt]);
+  const templates = getAllTemplates().filter(template => template.eventType === 'WEDDING');
+  const styles = unique(templates, "styleCategory", "styleLabel"),
+    colors = unique(templates, "colorTag", "colorLabel"),
+    effects = unique(templates, "openingEffectType", "openingEffectLabel");
   usePublicMetadata(
     "Khám phá mẫu thiệp cưới online",
     "/mau-thiep",
@@ -57,6 +60,7 @@ export function CatalogPage({
   );
   const navigate = useNavigate();
   const [params, setParams] = useSearchParams();
+  const pageSize = PAGE_SIZE;
   const q = params.get("q") || "";
   const known = (key: string, choices: [string, string][]) =>
     choices.some(([value]) => value === params.get(key))
@@ -81,6 +85,7 @@ export function CatalogPage({
   const codeKeyword = normalizeCode(q.trim());
   const filtered = templates.filter(
     (template) =>
+      (params.get('favorites') !== 'true' || favorites.slugs.includes(template.originalSlug)) &&
       (!style || template.styleCategory === style) &&
       (!color || template.colorTag === color) &&
       (!effect || template.openingEffectType === effect) &&
@@ -106,18 +111,20 @@ export function CatalogPage({
           a.name.localeCompare(b.name, "vi")
         : b.usageCount - a.usageCount,
   );
-  const pageCount = Math.max(1, Math.ceil(sorted.length / PAGE_SIZE));
+  const pageCount = Math.max(1, Math.ceil(sorted.length / pageSize));
   const requested = Number(params.get("page") || 1);
   const page = Number.isFinite(requested)
     ? Math.max(1, Math.min(pageCount, Math.floor(requested)))
     : 1;
-  const visible = sorted.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
+  const visible = sorted.slice((page - 1) * pageSize, page * pageSize);
   const go = (value: number) => {
     update("page", String(value));
     document
       .getElementById("lovea-catalog-results")
       ?.scrollIntoView({ behavior: "instant", block: "start" });
   };
+  if (catalogState === 'loading') return <div role="status" className="p-12 text-center">Đang tải kho mẫu…</div>;
+  if (catalogState === 'error') return <div role="alert" className="p-12 text-center"><p>Chưa tải được kho mẫu. Kiểm tra kết nối và thử lại.</p><button type="button" onClick={() => { setCatalogState('loading'); setAttempt(value => value + 1); }}>Thử lại</button></div>;
   return (
     <div className="lovea-marketing lovea-public-page lovea-catalog-page">
       <CatalogCinematicHero query={q} style={style} onQuery={value => update("q", value)} onStyle={value => update("style", value)} />
@@ -125,40 +132,24 @@ export function CatalogPage({
         <div id="lovea-catalog-results" className="catalog-discovery-layout">
           <CatalogDiscoveryControls styles={styles} colors={colors} effects={effects} style={style} color={color} effect={effect} query={q} update={update} reset={() => setParams({})} />
           <div className="catalog-results-panel">
+            <nav className="catalog-favorite-tabs" aria-label="Bộ sưu tập mẫu">
+              <button type="button" aria-pressed={params.get('favorites') !== 'true'} onClick={() => update('favorites', '')}>Tất cả mẫu</button>
+              <button type="button" aria-pressed={params.get('favorites') === 'true'} onClick={() => update('favorites', 'true')}>Yêu thích ({favorites.slugs.length})</button>
+            </nav>
+            {params.get('favorites') === 'true' && !favorites.signedIn && <p>Đăng nhập để xem và lưu mẫu yêu thích. <button type="button" onClick={() => navigate('/dang-nhap')}>Đăng nhập</button></p>}
+            {favorites.error && <p role="alert">{favorites.error} <button type="button" onClick={favorites.retry}>Thử tải lại</button></p>}
             <CatalogResultsToolbar sort={sort} count={filtered.length} update={update} />
         <div className="lovea-catalog-grid">
           {visible.map((template) => (
             <article className="lovea-catalog-card lovea-catalog-portrait" key={template.id}>
-              <ShowcaseVisual template={template} onPreview={() => onPreviewTemplate(template)} onSelect={() => onSelectTemplate(template)} />
-              <div>
-                <span className="lovea-catalog-code">
-                  {template.referenceCode || template.code}
-                </span>
-                <h2>{template.name}</h2>
-                <p>
-                  {template.styleLabel} · {template.colorLabel}
-                </p>
-                <div className="lovea-catalog-actions">
-                  <button
-                    onClick={() =>
-                      navigate(`/template/${template.originalSlug}/preview`)
-                    }
-                  >
-                    <Eye size={15} />
-                    Xem trước
-                  </button>
-                  <button onClick={() => onSelectTemplate(template)}>
-                    Dùng mẫu <ArrowRight size={15} />
-                  </button>
-                </div>
-              </div>
+              <CatalogTemplateVisual template={template} onView={() => onPreviewTemplate(template)} />
             </article>
           ))}
         </div>
         {!visible.length && (
           <div className="lovea-empty" role="status">
             <Search size={32} />
-            <h2>Chưa tìm thấy mẫu phù hợp</h2>
+            <h2>{params.get('favorites') === 'true' ? 'Chưa có mẫu yêu thích phù hợp' : 'Chưa tìm thấy mẫu phù hợp'}</h2>
             <p>Thử một từ khóa khác hoặc bỏ bớt điều kiện lọc.</p>
             <button className="lovea-button" onClick={() => setParams({})}>
               Xóa bộ lọc

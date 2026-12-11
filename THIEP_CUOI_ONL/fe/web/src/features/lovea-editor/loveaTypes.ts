@@ -28,6 +28,9 @@ export type LoveaFieldBinding =
   | 'map';
 
 export interface LoveaPhotoCrop {
+  fit?: 'cover' | 'contain';
+  imageAspect?: number;
+  frameAspect?: number;
   /** Tọa độ lấy nét ngang chuẩn hóa (0..1, mặc định 0.5 = 50%) */
   x: number;
   /** Tọa độ lấy nét dọc chuẩn hóa (0..1, mặc định 0.5 = 50%) */
@@ -87,6 +90,8 @@ export type LoveaAnimationPreset =
   | 'none';
 
 export interface LoveaNodeMeta {
+  /** Verified source role; unknown/decorative images stay out of quick replacement. */
+  photoRole?: import('./weddingPhotoRoles').WeddingPhotoRole;
   nodeId: string;
   type: LoveaNodeType;
   label: string;

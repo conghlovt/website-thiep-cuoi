@@ -1,4 +1,5 @@
-export type PlanCode = 'FREE' | 'BASIC' | 'PREMIUM';
+export type PlanCode = 'FREE' | 'BASIC' | 'VIP' | 'PREMIUM';
+export type SalePlanCode = Exclude<PlanCode, 'PREMIUM'>;
 
 export type TemplateStatus = 'PUBLISHED' | 'HIDDEN' | 'DRAFT';
 
@@ -38,13 +39,13 @@ export interface TemplateLayoutSection {
 }
 
 export interface AdminTemplate {
+  sourceProtected?: boolean;
   id: string;
   code: string;
   slug: string;
   name: string;
   source: 'LOVEA';
   styleLabel: string;
-  tier: PlanCode;
   status: TemplateStatus;
   isFeatured: boolean;
   usageCount: number;
@@ -77,11 +78,13 @@ export interface AdminTemplate {
     repeatOnScroll: boolean;
   };
   updatedAt: string;
+  version?: number;
 }
 
 export type InvitationStatus = 'PUBLISHED' | 'DRAFT' | 'PUBLISH_ERROR' | 'ARCHIVED';
 
 export interface CustomerInvitation {
+  draftRevision?: number;
   id: string;
   customerId: string;
   templateId: string;
@@ -103,12 +106,17 @@ export interface CustomerInvitation {
   wishesCount: number;
   createdAt: string;
   updatedAt: string;
+  version?: number;
 }
 
-export type OrderStatus = 'PENDING' | 'PAID' | 'REFUNDED' | 'CANCELLED';
+export type OrderStatus = 'PENDING' | 'PAID' | 'FAILED' | 'EXPIRED' | 'REVIEW_REQUIRED' | 'PARTIALLY_REFUNDED' | 'REFUNDED' | 'CANCELLED';
 export type PaymentChannel = 'VIETQR' | 'SEPAY_AUTO' | 'MANUAL_BANK';
 
 export interface AdminOrder {
+  planSnapshot?: AdminPlan | null;
+  receiverAccount?: string;
+  paymentEvidence?: string;
+  refunds?: { id: string; amountVnd: number; reason: string; transactionRef: string; evidence: string; createdAt: string; recordedAt?: string }[];
   id: string;
   orderCode: string;
   customerId: string;
@@ -130,6 +138,7 @@ export interface AdminOrder {
 }
 
 export interface AdminCustomer {
+  accountStatus?: 'ACTIVE' | 'LOCKED' | 'DISABLED';
   id: string;
   fullName: string;
   phone: string;
@@ -148,22 +157,35 @@ export interface AdminPlan {
   priceVnd: number;
   originalPriceVnd?: number;
   storageDuration: string;
-  maxPhotos: number;
+  maxPhotos?: number;
   maxInvitations: number;
-  maxViews: number;
-  templateAccess: string;
-  isPopular: boolean;
-  removeWatermark: boolean;
-  customMusic: boolean;
-  giftQrEnabled: boolean;
-  rsvpExport: boolean;
-  features: string[];
+  maxViews?: number;
+  templateAccess?: string;
+  isPopular?: boolean;
+  removeWatermark?: boolean;
+  customMusic?: boolean;
+  giftQrEnabled?: boolean;
+  rsvpExport?: boolean;
+  features: string[] | Record<string, boolean>;
+  publicFeatures?: string[];
+  maxGuests?: number | null;
+  durationUnit?: 'HOURS' | 'CALENDAR_YEARS' | 'UNLIMITED';
+  durationValue?: number | null;
+  active?: boolean;
+  recommended?: boolean;
+  displayOrder?: number;
+  cta?: string;
+  version?: number;
+  policyVersion?: number;
 }
 
 export interface FinanceLedgerEntry {
+  recordedAt?: string;
   id: string;
   orderId?: string;
-  type: 'REVENUE' | 'REFUND' | 'PAYMENT_FEE';
+  type: 'REVENUE' | 'REFUND' | 'PAYMENT_FEE' | 'EXPENSE' | 'CAPITAL_IN' | 'CAPITAL_RETURN' | 'REVERSAL';
+  cashDirection?: number;
+  reversesEntryId?: string;
   label: string;
   amountVnd: number;
   createdAt: string;
@@ -180,6 +202,9 @@ export interface OperatingExpense {
   date: string;
   status: 'PAID' | 'SCHEDULED';
   note: string;
+  reason?: string;
+  evidence?: string;
+  requestId?: string;
 }
 
 export interface CapitalFunding {
@@ -190,6 +215,9 @@ export interface CapitalFunding {
   date: string;
   source: string;
   note: string;
+  reason?: string;
+  evidence?: string;
+  requestId?: string;
 }
 
 export interface AdminSessionDevice {
@@ -220,6 +248,9 @@ export interface AdminSettings {
     maintenanceMode: boolean;
   };
   payments: {
+    bankBin?: string;
+    sepayConfigured?: boolean;
+    receiverConfigured?: boolean;
     bankName: string;
     accountNumber: string;
     accountHolder: string;

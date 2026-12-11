@@ -6,12 +6,12 @@ export const loveaMedia = {
   },
   cover: {
     status: "available",
-    src: "/images/covers/v5/CL122/preview.jpg",
+    src: "/images/covers/v5/L122/preview.jpg",
     alt: "Bìa thiệp Hà Nhi và Mạnh Đạt, ngày 28 tháng 12 năm 2026",
   },
   couple: {
     status: "available",
-    src: "/images/covers/v5/CL122/photo.webp",
+    src: "/images/covers/v5/L122/photo.webp",
     alt: "Cặp đôi bên vòm hoa trắng trong mẫu CL122",
   },
   editor: {

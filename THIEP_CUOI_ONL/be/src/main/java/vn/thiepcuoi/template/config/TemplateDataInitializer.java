@@ -72,7 +72,6 @@ public class TemplateDataInitializer implements CommandLineRunner {
                     e.setStyleCategory(n.path("styleCategory").asText("MINIMALIST"));
                     e.setColorCode(n.path("colorCode").asText("#8b5e5e"));
                     e.setColorLabel(n.path("colorLabel").asText("Đỏ"));
-                    e.setTier(n.path("tier").asText("FREE"));
                     e.setThumbnailUrl(n.path("thumbnailUrl").asText(""));
                     e.setPreviewUrl(n.path("demoUrl").asText(""));
                     e.setNew(n.path("isNew").asBoolean(false));

@@ -12,6 +12,7 @@ const SETTINGS_TABS = [
 export function SettingsGeneralPage() {
   const { state, updateGeneralSettings } = useAdminStore();
   const [form, setForm] = useState(state.settings.general);
+  const [reason, setReason] = useState('');
 
   useEffect(() => {
     setForm(state.settings.general);
@@ -19,7 +20,7 @@ export function SettingsGeneralPage() {
 
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
-    updateGeneralSettings(form);
+    void updateGeneralSettings({ ...form, reason });
   };
 
   return (
@@ -36,12 +37,13 @@ export function SettingsGeneralPage() {
       </div>
 
       <form onSubmit={handleSubmit} className="glass-panel p-5 sm:p-6 space-y-6 max-w-4xl">
+        <label className="block text-xs font-semibold">Lý do thay đổi<input required value={reason} onChange={event => setReason(event.target.value)} className="glass-input block w-full mt-2 px-3 py-2 text-sm" maxLength={1000} /></label>
         <div>
           <h2 className="text-lg font-semibold mb-4">Nhận diện & Tên miền xuất bản</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label className="block text-xs font-semibold mb-1.5">Tên thương hiệu</label>
-              <input
+              <label htmlFor="field-settingsgeneralpage-1" className="block text-xs font-semibold mb-1.5">Tên thương hiệu</label>
+              <input id="field-settingsgeneralpage-1"
                 type="text"
                 value={form.brandName}
                 onChange={(e) => setForm((f) => ({ ...f, brandName: e.target.value }))}
@@ -50,8 +52,8 @@ export function SettingsGeneralPage() {
             </div>
 
             <div>
-              <label className="block text-xs font-semibold mb-1.5">Tên miền xuất bản thiệp mặc định</label>
-              <input
+              <label htmlFor="field-settingsgeneralpage-2" className="block text-xs font-semibold mb-1.5">Tên miền xuất bản thiệp mặc định</label>
+              <input id="field-settingsgeneralpage-2"
                 type="text"
                 value={form.publicDomain}
                 onChange={(e) => setForm((f) => ({ ...f, publicDomain: e.target.value }))}
@@ -60,8 +62,8 @@ export function SettingsGeneralPage() {
             </div>
 
             <div className="sm:col-span-2">
-              <label className="block text-xs font-semibold mb-1.5">Khẩu hiệu (Tagline)</label>
-              <input
+              <label htmlFor="field-settingsgeneralpage-3" className="block text-xs font-semibold mb-1.5">Khẩu hiệu (Tagline)</label>
+              <input id="field-settingsgeneralpage-3"
                 type="text"
                 value={form.tagline}
                 onChange={(e) => setForm((f) => ({ ...f, tagline: e.target.value }))}
@@ -75,8 +77,8 @@ export function SettingsGeneralPage() {
           <h2 className="text-lg font-semibold mb-4">Kênh hỗ trợ & Watermark</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label className="block text-xs font-semibold mb-1.5">Hotline / Zalo hỗ trợ</label>
-              <input
+              <label htmlFor="field-settingsgeneralpage-4" className="block text-xs font-semibold mb-1.5">Hotline / Zalo hỗ trợ</label>
+              <input id="field-settingsgeneralpage-4"
                 type="text"
                 value={form.supportPhone}
                 onChange={(e) => setForm((f) => ({ ...f, supportPhone: e.target.value }))}
@@ -85,8 +87,8 @@ export function SettingsGeneralPage() {
             </div>
 
             <div>
-              <label className="block text-xs font-semibold mb-1.5">Email chăm sóc khách hàng</label>
-              <input
+              <label htmlFor="field-settingsgeneralpage-5" className="block text-xs font-semibold mb-1.5">Email chăm sóc khách hàng</label>
+              <input id="field-settingsgeneralpage-5"
                 type="email"
                 value={form.supportEmail}
                 onChange={(e) => setForm((f) => ({ ...f, supportEmail: e.target.value }))}
@@ -95,8 +97,8 @@ export function SettingsGeneralPage() {
             </div>
 
             <div>
-              <label className="block text-xs font-semibold mb-1.5">Liên kết Zalo OA</label>
-              <input
+              <label htmlFor="field-settingsgeneralpage-6" className="block text-xs font-semibold mb-1.5">Liên kết Zalo OA</label>
+              <input id="field-settingsgeneralpage-6"
                 type="url"
                 value={form.zaloOaUrl}
                 onChange={(e) => setForm((f) => ({ ...f, zaloOaUrl: e.target.value }))}
@@ -105,8 +107,8 @@ export function SettingsGeneralPage() {
             </div>
 
             <div>
-              <label className="block text-xs font-semibold mb-1.5">Nội dung watermark gói Miễn phí</label>
-              <input
+              <label htmlFor="field-settingsgeneralpage-7" className="block text-xs font-semibold mb-1.5">Nội dung watermark gói Miễn phí</label>
+              <input id="field-settingsgeneralpage-7"
                 type="text"
                 value={form.freeWatermarkText}
                 onChange={(e) => setForm((f) => ({ ...f, freeWatermarkText: e.target.value }))}

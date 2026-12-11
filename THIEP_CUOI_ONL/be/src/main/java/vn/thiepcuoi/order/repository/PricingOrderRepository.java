@@ -11,6 +11,8 @@ import java.util.UUID;
 @Repository
 public interface PricingOrderRepository extends JpaRepository<PricingOrderEntity, UUID> {
 
+    Optional<PricingOrderEntity> findByIdAndUserId(UUID id, UUID userId);
+
     List<PricingOrderEntity> findByUserIdOrderByCreatedAtDesc(UUID userId);
 
     Optional<PricingOrderEntity> findByTransactionRef(String transactionRef);

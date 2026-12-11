@@ -1,13 +1,12 @@
 import {
   getAllTemplates,
   getGuideArticles,
-  getPricingPlans,
 } from "../../services/catalogService";
 
 const weddingTemplates = getAllTemplates().filter(
   (template) => template.eventType === "WEDDING",
 );
-const featuredSlugs = [
+export const featuredSlugs = [
   "thiep-cuoi-122",
   "thiep-cuoi-66",
   "thiep-cuoi-74",
@@ -20,7 +19,6 @@ export const loveaTemplates = featuredSlugs.flatMap((slug) => {
 export const loveaHeroTemplate = loveaTemplates[0] ?? weddingTemplates[0];
 export const loveaAllTemplates = weddingTemplates;
 export const loveaTemplateCount = weddingTemplates.length;
-export const loveaPlans = getPricingPlans();
 export const loveaGuides = ["guide-5", "guide-4", "guide-3"].flatMap((id) => {
   const article = getGuideArticles().find((item) => item.id === id);
   return article ? [article] : [];
@@ -37,7 +35,7 @@ export const loveaFaqs = [
   {
     question: "Tôi có thể bắt đầu miễn phí không?",
     answer:
-      "Có. Bạn có thể chọn mẫu thuộc gói Free và thử chỉnh sửa. Các quyền lợi, giới hạn và giá nâng cấp được ghi đầy đủ ở trang Bảng giá.",
+      "Có. Bạn có thể chọn mẫu thiệp và thử chỉnh sửa. Các quyền lợi, giới hạn và giá nâng cấp được ghi đầy đủ ở trang Bảng giá.",
   },
   {
     question: "Tôi có cần biết thiết kế không?",

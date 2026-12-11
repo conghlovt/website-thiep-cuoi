@@ -28,6 +28,7 @@ export function installDemoFormGuard(doc: Document): () => void {
 
   const prepareForms = () => {
     doc.querySelectorAll<HTMLFormElement>('form').forEach(form => {
+      if (form.closest('[data-lovea-guestbook]')) return;
       if (!original.has(form)) {
         original.set(form, form.noValidate);
       }
@@ -63,6 +64,7 @@ export function installDemoFormGuard(doc: Document): () => void {
 
   const blocked = (event: Event) => {
     const target = event.target as Element | null;
+    if (target?.closest('[data-lovea-guestbook]')) return;
     const form = target?.closest<HTMLFormElement>('form') || null;
     if (isDialogForm(form)) return;
     if (event.type === 'click') {

@@ -1,103 +1,84 @@
-import { useCallback, useEffect, useId, useRef, useSyncExternalStore } from 'react';
+import { useCallback, useEffect, useId, useRef, useState, useSyncExternalStore } from 'react';
 import type { FocusEvent, MouseEvent, PointerEvent } from 'react';
 import { cardPreviewCoordinator as coordinator } from './cardPreviewCoordinator';
-import { prepareStrip, prepareVisibleCard, getStripDocument } from './cardPreviewAssets';
+import type { PreviewPhase } from './cardPreviewCoordinator';
 import type { WeddingTemplate } from '../../../types/domain';
 
-export function useCardPreview<T extends HTMLElement = HTMLDivElement>(template: Pick<WeddingTemplate, 'originalSlug'>, hoverIntent = false) {
+export function useCardPreview<T extends HTMLElement = HTMLDivElement>(_template: Pick<WeddingTemplate, 'originalSlug'>, hoverIntent = false) {
   const id = useId();
   const ref = useRef<T>(null);
   const setElement = useCallback((element: T | null) => { ref.current = element; }, []);
-  const input = useRef('mouse');
-  const touchActive = useRef(false);
-  const phase = useSyncExternalStore(coordinator.subscribe, () => coordinator.phase(id), () => 'idle');
-  const requested = phase !== 'idle';
+  const gesture = useRef<{ x: number; y: number } | null>(null);
+  const manualPause = useRef(false);
+  const hovering = useRef(false);
+  const [previewKey, setPreviewKey] = useState(0);
+  const phase = useSyncExternalStore(coordinator.subscribe, () => coordinator.phase(id), () => 'CLOSED');
+  const requested = phase !== 'CLOSED' && phase !== 'RESETTING';
   useEffect(() => { coordinator.register(id); return () => coordinator.dispose(id); }, [id]);
   useEffect(() => {
     const element = ref.current;
-    if (element) return prepareVisibleCard(element, template.originalSlug);
-  }, [template.originalSlug]);
-  useEffect(() => {
-    const element = ref.current;
-    if (!hoverIntent || !element) return;
-    const intent = () => {
-      touchActive.current = false;
-      if (getStripDocument(template.originalSlug)) prepareStrip(template.originalSlug, 0, true);
-      coordinator.request(id);
-    };
-    const cancel = () => coordinator.stop(id, true);
+    if (!element) return;
+    const intent = () => { if (!manualPause.current && coordinator.phase(id) === 'PAUSED') coordinator.request(id); };
+    const cancel = () => coordinator.pause(id);
     element.addEventListener('card-preview-intent', intent);
     element.addEventListener('card-preview-cancel', cancel);
-    return () => {
-      element.removeEventListener('card-preview-intent', intent);
-      element.removeEventListener('card-preview-cancel', cancel);
-    };
-  }, [id, hoverIntent, template.originalSlug]);
+    return () => { element.removeEventListener('card-preview-intent', intent); element.removeEventListener('card-preview-cancel', cancel); };
+  }, [id]);
   useEffect(() => {
     const element = ref.current;
     if (!requested || !element) return;
-    const observer = new IntersectionObserver(([entry]) => { if (!entry.isIntersecting) coordinator.stop(id, true); });
-    observer.observe(element);
-    const hidden = () => { if (document.hidden) coordinator.stop(id, true); };
-    const outside = (event: globalThis.PointerEvent) => {
-      if (!element.contains(event.target as Node)) coordinator.stop(id);
-    };
-    const escape = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') {
-        coordinator.stop(id);
-        element.querySelector<HTMLButtonElement>('.card-preview-trigger')?.focus({ preventScroll: true });
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) {
+        const state = coordinator.phase(id);
+        if (state === 'LOADING' || state === 'OPENING') coordinator.stop(id);
+        else coordinator.pause(id);
       }
+    });
+    observer.observe(element);
+    const hidden = () => { if (document.hidden) coordinator.pause(id); };
+    const escape = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') { coordinator.stop(id); element.querySelector<HTMLButtonElement>('.card-preview-trigger')?.focus({ preventScroll: true }); }
     };
     document.addEventListener('visibilitychange', hidden);
-    document.addEventListener('pointerdown', outside, true);
     document.addEventListener('keydown', escape);
-    return () => {
-      observer.disconnect();
-      document.removeEventListener('visibilitychange', hidden);
-      document.removeEventListener('pointerdown', outside, true);
-      document.removeEventListener('keydown', escape);
-    };
+    return () => { observer.disconnect(); document.removeEventListener('visibilitychange', hidden); document.removeEventListener('keydown', escape); };
   }, [id, requested]);
   const stop = () => {
     coordinator.stop(id);
-    if (ref.current?.contains(document.activeElement)) ref.current.querySelector<HTMLButtonElement>('.card-preview-trigger')?.focus({ preventScroll: true });
+    ref.current?.querySelector<HTMLButtonElement>('.card-preview-trigger')?.focus({ preventScroll: true });
   };
   const toggle = () => {
-    touchActive.current = true;
-    if (phase === 'idle' || phase === 'returning') coordinator.request(id);
-    else stop();
+    if (phase === 'PREVIEWING') { manualPause.current = true; coordinator.pause(id); }
+    else {
+      if (phase === 'COMPLETED') setPreviewKey(value => value + 1);
+      manualPause.current = false; coordinator.request(id);
+    }
   };
+  const onPhaseChange = useCallback((next: PreviewPhase) => {
+    coordinator.transition(id, next);
+    if (next === 'OPENED') {
+      const paused = document.hidden || manualPause.current || matchMedia('(prefers-reduced-motion: reduce)').matches
+        || (matchMedia('(hover: hover) and (pointer: fine)').matches && !hovering.current);
+      coordinator.transition(id, paused ? 'PAUSED' : 'PREVIEWING');
+    }
+  }, [id]);
   return {
-    setElement, phase, requested, stop,
-    mounted: phase === 'active' || phase === 'returning',
-    running: phase === 'active',
+    setElement, phase, requested, stop, toggle, onPhaseChange, previewKey,
+    mounted: requested && phase !== 'ERROR', running: phase === 'PREVIEWING',
     onPointerEnter(event: PointerEvent) {
-      if (hoverIntent) return;
-      if (event.pointerType === 'mouse' && matchMedia('(hover: hover)').matches) {
-        touchActive.current = false;
-        if (getStripDocument(template.originalSlug)) prepareStrip(template.originalSlug, 0, true);
-        coordinator.request(id);
-      }
+      if (event.pointerType === 'mouse') { hovering.current = true; if (!hoverIntent && !manualPause.current && phase === 'PAUSED') coordinator.request(id); }
     },
-    onPointerLeave(event: PointerEvent) {
-      if (event.pointerType !== 'touch' && !touchActive.current) stop();
-    },
-    onPointerDownCapture(event: PointerEvent) { input.current = event.pointerType; },
-    onPointerCancel(event: PointerEvent) { if (event.pointerType !== 'mouse') coordinator.stop(id, true); },
-    onFocusCapture(event: FocusEvent) {
-      if (phase !== 'idle') return;
-      if ((event.target as HTMLElement).matches(':focus-visible') && ref.current?.closest('.lovea-wall-row')) {
-        const rect = ref.current.getBoundingClientRect();
-        if (rect.left < 0 || rect.right > innerWidth || rect.top < 80 || rect.bottom > innerHeight) ref.current.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'instant' });
-      }
-    },
-    onBlurCapture(event: FocusEvent) {
-      if (!event.currentTarget.contains(event.relatedTarget as Node | null)) stop();
-    },
-    activate(event: MouseEvent, openInformation: () => void) {
+    onPointerLeave(event: PointerEvent) { if (event.pointerType === 'mouse') { hovering.current = false; coordinator.pause(id); } },
+    onPointerDownCapture(event: PointerEvent) { gesture.current = { x: event.clientX, y: event.clientY }; },
+    onPointerCancel() { gesture.current = null; coordinator.pause(id); },
+    onFocusCapture(_event: FocusEvent) {},
+    onBlurCapture(event: FocusEvent) { if (!event.currentTarget.contains(event.relatedTarget as Node | null)) coordinator.pause(id); },
+    activate(event: MouseEvent, _openInformation: () => void) {
       event.stopPropagation();
-      if (event.detail === 0 || input.current === 'touch' || input.current === 'pen' || matchMedia('(hover: none)').matches) toggle();
-      else { stop(); openInformation(); }
+      if (event.detail === 0) hovering.current = true;
+      const start = gesture.current; gesture.current = null;
+      if (event.detail && start && Math.hypot(event.clientX - start.x, event.clientY - start.y) > 8) return;
+      if (phase !== 'LOADING' && phase !== 'OPENING') toggle();
     },
     step() { ref.current?.dispatchEvent(new Event('card-preview-step')); },
   };

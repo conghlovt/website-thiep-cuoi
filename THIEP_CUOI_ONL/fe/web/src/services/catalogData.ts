@@ -6,13 +6,10 @@ import type {
   CustomerReview,
   FaqItem,
   GuideArticle,
-  PricingFeatureComparisonRow,
-  PricingPlan,
   TemplateColorCategory,
   TemplateEventCategory,
   TemplateEventSubCategory,
   TemplateOpeningEffectType,
-  TemplatePlanTier,
   TemplateSourceBrand,
   TemplateStyleCategory,
   TemplateSubStyle,
@@ -33,8 +30,6 @@ interface RawCatalogItem {
   style: string;
   subStyle: Exclude<TemplateSubStyle, 'ALL'>;
   subStyleLabel: string;
-  tier: Exclude<TemplatePlanTier, 'ALL'>;
-  tierLabel: string;
   primaryColor: string;
   accentColor: string;
   colorTag: Exclude<TemplateColorCategory, 'ALL'>;
@@ -241,8 +236,6 @@ export const WEDDING_TEMPLATES: WeddingTemplate[] = rawItems
       colorCode: item.primaryColor,
       colorLabel,
       accentColor: item.accentColor,
-      tier: item.tier,
-      tierLabel: item.tierLabel,
       thumbnailUrl: catalogImages[item.thumbnailUrl] || item.thumbnailUrl,
       showcaseUrl: catalogImages[item.showcaseUrl] || item.showcaseUrl,
       demoUrl: item.demoUrl,
@@ -262,158 +255,6 @@ export const WEDDING_TEMPLATES: WeddingTemplate[] = rawItems
   });
 
 export const LOVEA_TEMPLATES = WEDDING_TEMPLATES;
-
-export const PRICING_PLANS: PricingPlan[] = [
-  {
-    code: 'FREE',
-    name: 'Free',
-    badge: 'Dùng thử miễn phí',
-    subtitle: 'Dành cho các cặp đôi muốn trải nghiệm trình thiết kế và tạo thiệp nhanh chóng.',
-    priceVnd: 0,
-    storageDuration: '6 tháng',
-    maxPhotos: 10,
-    maxInvitations: 1,
-    maxViews: 300,
-    templateAccess: 'Các mẫu Miễn phí trong kho thiệp',
-    isPopular: false,
-    features: [
-      'Trình thiết kế thiệp trực quan, dễ dùng trên điện thoại',
-      'Đổi mẫu tự do không cần nhập lại thông tin',
-      'Thư viện nhạc nền đám cưới phổ biến',
-      'Hiển thị đếm ngược, lịch trình & bản đồ Google Maps',
-      'Gửi link hoặc mã QR qua Zalo, Messenger không giới hạn',
-    ],
-  },
-  {
-    code: 'BASIC',
-    name: 'Basic',
-    badge: 'Lựa chọn phổ biến nhất',
-    subtitle: 'Phù hợp cho hầu hết các cặp đôi muốn thiệp cưới chỉn chu, quản lý RSVP & mừng cưới.',
-    priceVnd: 199000,
-    storageDuration: '2 năm',
-    maxPhotos: 50,
-    maxInvitations: 3,
-    maxViews: 10000,
-    templateAccess: 'Mẫu Miễn phí + Mẫu Basic',
-    isPopular: true,
-    features: [
-      'Bao gồm toàn bộ tính năng gói Free',
-      'Xóa hoàn toàn dòng chữ watermark chân trang',
-      'Hộp mừng cưới tinh tế (Tự động tạo mã VietQR ngân hàng)',
-      'Sổ lưu bút lời chúc & xác nhận tham dự (RSVP) trực tuyến',
-      'Thống kê chi tiết số khách đi / vắng để chốt bàn tiệc',
-      'Hỗ trợ hiển thị song ngữ song song (Việt - Anh / Hoa / Hàn...)',
-    ],
-  },
-  {
-    code: 'PREMIUM',
-    name: 'Premium',
-    badge: 'Cao cấp & Toàn diện',
-    subtitle: 'Giải pháp đặc biệt với toàn bộ 188+ mẫu độc quyền và cá nhân hóa tên từng vị khách mời.',
-    priceVnd: 299000,
-    storageDuration: '5 năm',
-    maxPhotos: 100,
-    maxInvitations: 5,
-    maxViews: 50000,
-    templateAccess: 'Mở khóa TẤT CẢ 188+ mẫu thiết kế độc quyền',
-    isPopular: false,
-    features: [
-      'Bao gồm toàn bộ tính năng gói Basic',
-      'Mỗi khách mời 1 đường dẫn riêng, tự động in tên & vai vế lên phong bì',
-      'Theo dõi trạng thái khách đã mở xem thiệp bao nhiêu lần',
-      'Tải lên nhạc nền kỷ niệm riêng & font chữ tùy chỉnh',
-      'Đầy đủ hiệu ứng mở màn: Phong bì 3D, Cửa trượt Hỷ, Photobooth, Điện ảnh',
-      'Đội ngũ hỗ trợ chỉnh sửa 1-1 phản hồi dưới 1 phút',
-    ],
-  },
-];
-
-export const PRICING_COMPARISON_ROWS: PricingFeatureComparisonRow[] = [
-  {
-    featureName: 'Số lượng thiệp / website được tạo (Nhà Trai / Nhà Gái / Báo Hỷ)',
-    category: 'LIMITS',
-    freeValue: '1 thiệp',
-    basicValue: '3 thiệp',
-    premiumValue: '5 thiệp',
-  },
-  {
-    featureName: 'Thời hạn lưu trữ và truy cập thiệp',
-    category: 'LIMITS',
-    freeValue: '6 tháng',
-    basicValue: '2 năm',
-    premiumValue: '5 năm',
-  },
-  {
-    featureName: 'Số lượng ảnh cưới chất lượng cao tải lên',
-    category: 'LIMITS',
-    freeValue: '10 ảnh',
-    basicValue: '50 ảnh',
-    premiumValue: '100 ảnh',
-  },
-  {
-    featureName: 'Số lượt khách mở xem thiệp tối đa',
-    category: 'LIMITS',
-    freeValue: '300 lượt',
-    basicValue: '10.000 lượt',
-    premiumValue: '50.000 lượt',
-  },
-  {
-    featureName: 'Kho mẫu thiệp được sử dụng (188+ mẫu Lovea)',
-    category: 'DESIGN',
-    freeValue: 'Mẫu Miễn phí',
-    basicValue: 'Miễn phí + Basic',
-    premiumValue: 'Toàn bộ 188+ mẫu',
-  },
-  {
-    featureName: 'Đổi mẫu thiệp không mất thông tin đã nhập',
-    category: 'DESIGN',
-    freeValue: true,
-    basicValue: true,
-    premiumValue: true,
-  },
-  {
-    featureName: 'Tắt dòng chữ Watermark chân trang',
-    category: 'DESIGN',
-    freeValue: false,
-    basicValue: true,
-    premiumValue: true,
-  },
-  {
-    featureName: 'Hỗ trợ thiệp cưới Song Ngữ hiển thị song song',
-    category: 'DESIGN',
-    freeValue: false,
-    basicValue: true,
-    premiumValue: true,
-  },
-  {
-    featureName: 'Tải lên nhạc nền riêng & Font chữ cá nhân',
-    category: 'DESIGN',
-    freeValue: false,
-    basicValue: false,
-    premiumValue: true,
-  },
-  {
-    featureName: 'Hộp mừng cưới QR Ngân hàng & Sổ lưu bút lời chúc',
-    category: 'GUEST_RSVP',
-    freeValue: false,
-    basicValue: true,
-    premiumValue: true,
-  },
-  {
-    featureName: 'Khách mời xác nhận tham dự (RSVP), số người đi cùng & xe đưa đón',
-    category: 'GUEST_RSVP',
-    freeValue: true,
-    basicValue: true,
-    premiumValue: true,
-  },
-  {
-    featureName: 'Tên khách mời tự động trên phong bì & Theo dõi số lần khách mở thiệp',
-    category: 'GUEST_RSVP',
-    freeValue: false,
-    basicValue: false,
-    premiumValue: true,
-  },
-];
 
 export const CUSTOMER_REVIEWS: CustomerReview[] = [
   {

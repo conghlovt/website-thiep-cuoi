@@ -13,6 +13,7 @@ import vn.thiepcuoi.guest.repository.GuestRepository;
 import vn.thiepcuoi.common.exception.BusinessValidationException;
 import vn.thiepcuoi.invitation.entity.WeddingInvitationEntity;
 import vn.thiepcuoi.invitation.service.WeddingEventRules;
+import vn.thiepcuoi.plan.PlanEntitlementService;
 import tools.jackson.databind.ObjectMapper;
 import tools.jackson.databind.JsonNode;
 
@@ -31,15 +32,17 @@ public class RsvpService {
     private final WeddingInvitationRepository invitationRepository;
     private final GuestRepository guests;
     private final ObjectMapper json;
+    private final PlanEntitlementService plans;
 
     public RsvpService(
             GuestResponseRepository responseRepository,
-            WeddingInvitationRepository invitationRepository, GuestRepository guests, ObjectMapper json
+            WeddingInvitationRepository invitationRepository, GuestRepository guests, ObjectMapper json,PlanEntitlementService plans
     ) {
         this.responseRepository = responseRepository;
         this.invitationRepository = invitationRepository;
         this.guests = guests;
         this.json = json;
+        this.plans = plans;
     }
 
     @Transactional
@@ -114,11 +117,15 @@ public class RsvpService {
         UUID guestId = null;
         String token = request.guestToken();
         if (token != null && !token.isBlank()) {
+            var invitation=invitationRepository.findById(request.invitationId())
+                .orElseThrow(()->new ResourceNotFoundException("Không tìm thấy thiệp cưới."));
+            plans.requirePublic(invitation.getUserId());
+            plans.requireFeature(invitation.getUserId(),"guest.link.personal");
             if (!GUEST_TOKEN.matcher(token).matches()) {
                 throw new ResourceNotFoundException("Link khách mời không còn hợp lệ.");
             }
             guestId = guests.findByInviteToken(token)
-                    .filter(guest -> guest.getInvitationId().equals(request.invitationId()))
+                    .filter(guest -> guest.getInvitationId().equals(request.invitationId()) && guest.getLinkRevokedAt() == null)
                     .orElseThrow(() -> new ResourceNotFoundException("Link khách mời không còn hợp lệ."))
                     .getId();
         }
@@ -138,7 +145,7 @@ public class RsvpService {
                 .toList();
     }
 
-    @Transactional(readOnly = true)
+    @Transactional
     public List<PublicWishDto> getPublicWishes(UUID invitationId) {
         var settings=publishedSettings(requirePublished(invitationId));
         if(!settings.path("wishesEnabled").asBoolean(true))return List.of();
@@ -150,8 +157,10 @@ public class RsvpService {
 
     private WeddingInvitationEntity requirePublished(UUID invitationId) {
         if(invitationId==null)throw new BusinessValidationException("Thiếu mã thiệp cưới.");
-        return invitationRepository.findById(invitationId).filter(WeddingInvitationEntity::isPublished)
+        var invitation=invitationRepository.findById(invitationId).filter(WeddingInvitationEntity::isPublished)
                 .orElseThrow(() -> new ResourceNotFoundException("Thiệp chưa được công khai hoặc đã ngừng xuất bản."));
+        plans.requirePublic(invitation.getUserId());
+        return invitation;
     }
 
     private JsonNode publishedSettings(WeddingInvitationEntity invitation) {

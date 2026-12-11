@@ -8,7 +8,6 @@ export type TemplateStyleCategory =
   | 'MODERN'
   | 'ARTISTIC';
 
-export type TemplatePlanTier = 'ALL' | 'FREE' | 'BASIC' | 'PREMIUM';
 
 export type TemplateSourceBrand = 'ALL' | 'LOVEA';
 
@@ -98,8 +97,6 @@ export interface WeddingTemplate {
   colorCode: string;
   colorLabel: string;
   accentColor: string;
-  tier: Exclude<TemplatePlanTier, 'ALL'>;
-  tierLabel: string;
   thumbnailUrl: string;
   showcaseUrl: string;
   demoUrl: string;
@@ -124,29 +121,6 @@ export interface WeddingTemplate {
     venueAddress: string;
     quote: string;
   };
-}
-
-export interface PricingPlan {
-  code: 'FREE' | 'BASIC' | 'PREMIUM';
-  name: string;
-  badge?: string;
-  subtitle: string;
-  priceVnd: number;
-  storageDuration: string;
-  maxPhotos: number;
-  maxInvitations: number;
-  maxViews: number;
-  templateAccess: string;
-  isPopular: boolean;
-  features: string[];
-}
-
-export interface PricingFeatureComparisonRow {
-  featureName: string;
-  category: 'LIMITS' | 'DESIGN' | 'GUEST_RSVP';
-  freeValue: string | boolean;
-  basicValue: string | boolean;
-  premiumValue: string | boolean;
 }
 
 export interface CustomerReview {

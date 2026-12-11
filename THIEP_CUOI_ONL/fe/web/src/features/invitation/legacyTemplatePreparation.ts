@@ -1,3 +1,4 @@
+import { installL53Envelope } from './l53Envelope.js'
 import {getWeddingCoverV5,installWeddingCoverV5} from './weddingCoverV5.js'
 import { TEMPLATE_FONT_FACES } from './fonts/templateFontRegistry.js'
 import { TEMPLATE_ENVELOPE_DEFAULTS } from './templateEnvelopeDefaults.js'
@@ -12,6 +13,7 @@ import { hasCollectionEntryCover, installCollectionEntryCover } from './collecti
 import { replayOpeningHero } from './heroOpeningMotion.js'
 import { brandLoveaPreviewHead } from './loveaPreviewMetadata.js'
 import { brandLoveaTemplateDefaults } from './loveaTemplateBrand.js'
+import { removeTemplateProviderBrand } from './templateProviderBrand.js'
 
 export function prepareLoveaPreviewHtml(html: string, templateSlug: string, source?: SourceTemplate): string {
   // Galleries and material interactions read media again after the initial HTML
@@ -583,9 +585,9 @@ export function prepareLoveaPreviewHtml(html: string, templateSlug: string, sour
   const collection = hasCollectionEntryCover(templateSlug)
   const v5 = collection ? undefined : profile
   const coverScript = collection ? `<script>(${installCollectionEntryCover.toString()})(document,${JSON.stringify(templateSlug)},${JSON.stringify(profile)});</script>` : v5 ? `<script>(${installWeddingCoverV5.toString()})(document,${JSON.stringify(v5)});</script>` : ''
-  const repairs = `<script>(${installArchivedInteractions.toString()})(document);(${applyC42Presentation.toString()})(document,${JSON.stringify(templateSlug)});(${applyTemplateLayoutCorrections.toString()})(document,${JSON.stringify(templateSlug)});${v5 ? '' : `(${installBespokeEntryCover.toString()})(document,${JSON.stringify(templateSlug)});`}(function(){var replay=${replayOpeningHero.toString()};var collectionActivated=false;function run(){if(!document.querySelector('[data-cl-animation-bound]'))replay(document);}document.addEventListener('cl:entry-cover-activate',function(){collectionActivated=true;run();});document.addEventListener('cl:cover-open',function(){if(!collectionActivated)run();});document.addEventListener('cl:cover-close',function(){collectionActivated=false;});if(!document.querySelector('.slr-root,.photobooth-opening,.opening-envelope-splash,.envelope-container,.animated-envelope-component,.card-opening-container,.canvas-sliding-door,.ip-opening-container,.animated-image-overlay,[data-cl-entry-cover]')){document.addEventListener('pointerdown',run,{once:true});function key(event){if(event.key==='Enter'||event.key===' '){run();document.removeEventListener('keydown',key);}}document.addEventListener('keydown',key);}})();</script>`
-  const brandDefaults = `<script>(${brandLoveaTemplateDefaults.toString()})(document);</script>`
+  const repairs = `<script>(${installL53Envelope.toString()})(document,${JSON.stringify(templateSlug)});(${installArchivedInteractions.toString()})(document);(${applyC42Presentation.toString()})(document,${JSON.stringify(templateSlug)});(${applyTemplateLayoutCorrections.toString()})(document,${JSON.stringify(templateSlug)});${v5 ? '' : `(${installBespokeEntryCover.toString()})(document,${JSON.stringify(templateSlug)});`}(function(){var replay=${replayOpeningHero.toString()};var collectionActivated=false;function run(){if(!document.querySelector('[data-cl-animation-bound]'))replay(document);}document.addEventListener('cl:entry-cover-activate',function(){collectionActivated=true;run();});document.addEventListener('cl:cover-open',function(){if(!collectionActivated)run();});document.addEventListener('cl:cover-close',function(){collectionActivated=false;});if(!document.querySelector('.slr-root,.photobooth-opening,.opening-envelope-splash,.envelope-container,.animated-envelope-component,.card-opening-container,.canvas-sliding-door,.ip-opening-container,.animated-image-overlay,[data-cl-entry-cover]')){document.addEventListener('pointerdown',run,{once:true});function key(event){if(event.key==='Enter'||event.key===' '){run();document.removeEventListener('keydown',key);}}document.addEventListener('keydown',key);}})();</script>`
+  const brandDefaults = `<script>(${removeTemplateProviderBrand.toString()})(document);(${brandLoveaTemplateDefaults.toString()})(document);</script>`
   const prepared = html.replace('</body>', `${fontStyles}${sourceImageData}${coverScript}${brandDefaults}${enhancer}${repairs}</body>`)
-  const coverImage = profile?.code ? `/images/covers/v5/${profile.code}/preview.jpg` : undefined
+  const coverImage = profile?.code ? `/images/covers/v5/${profile.code.replace(/^CL(?=\d)/, 'L')}/preview.jpg` : undefined
   return brandLoveaPreviewHead(prepared, templateSlug, coverImage)
 }

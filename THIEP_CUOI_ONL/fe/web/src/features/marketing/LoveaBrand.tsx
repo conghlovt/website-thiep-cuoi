@@ -1,4 +1,7 @@
+import { usePublicSettings } from '../../services/usePublicPlatform';
+
 export function LoveaBrand({ inverted = false }: { inverted?: boolean }) {
+  const { data: settings } = usePublicSettings();
   return (
     <span className={`lovea-brand${inverted ? " lovea-brand--inverted" : ""}`}>
       <svg viewBox="0 0 32 30" aria-hidden="true" fill="none">
@@ -9,7 +12,7 @@ export function LoveaBrand({ inverted = false }: { inverted?: boolean }) {
           strokeLinejoin="round"
         />
       </svg>
-      <span>Lovea</span>
+      <span>{settings?.brandName || 'Lovea'}</span>
     </span>
   );
 }

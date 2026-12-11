@@ -3,22 +3,20 @@ import type { LoveaNodeMeta, LoveaNodeOverride, LoveaSharedData } from './loveaT
 import { selectedWeddingEvent } from './editorEvents';
 import './editor-native-controls.css';
 
-export function EditorNativeCountdown({ node, shared, onChange, onOpenEvents }: {
-  node: LoveaNodeMeta; shared: LoveaSharedData;
+export function EditorNativeCountdown({ shared, onChange, onOpenEvents }: {
+  shared: LoveaSharedData;
   onChange: (patch: Partial<LoveaSharedData>) => void; onOpenEvents: () => void;
 }) {
   const event = selectedWeddingEvent(shared);
   return <section className="editor-native-control" aria-label="Đếm ngược trên mẫu gốc">
     <h3>Đếm ngược trên thiệp</h3>
-    <p>Giữ kiểu chữ, bố cục và chuyển động của khối đếm ngược gốc.</p>
-    <p>Mốc gốc: {node.defaultCountdownDate || 'Chưa có ngày'} {node.defaultCountdownTime || ''}</p>
     {shared.events.length > 0 && <label>Sự kiện đếm ngược<select value={event?.id || ''} onChange={e => onChange({ activeEventId: e.target.value })}>
       {shared.events.map(item => <option key={item.id} value={item.id}>{item.title || 'Sự kiện chưa đặt tên'}</option>)}
     </select></label>}
-    <p>Mốc đồng bộ: {event?.date || 'Chưa có ngày'} · {event?.time || 'Chưa có giờ'}. Dùng cùng sự kiện với nhắc lịch.</p>
+    <p>{shared.syncCountdown === false ? 'Đang dùng ngày của mẫu.' : event?.date && event.time ? `Đếm đến ${event.date.split('-').reverse().join('/')} lúc ${event.time}` : 'Chọn ngày và giờ để bật đếm ngược.'}</p>
     <div className="editor-native-actions">
-      <button type="button" onClick={() => onChange({ syncCountdown: true })}>Đồng bộ sự kiện</button>
-      <button type="button" onClick={() => onChange({ syncCountdown: false })}>Giữ mốc gốc</button>
+      <button type="button" aria-pressed={shared.syncCountdown === true} onClick={() => onChange({ syncCountdown: true })}>Dùng ngày sự kiện</button>
+      <button type="button" aria-pressed={shared.syncCountdown === false} onClick={() => onChange({ syncCountdown: false })}>Giữ ngày mẫu</button>
       <button type="button" onClick={onOpenEvents}>Chỉnh ngày, giờ</button>
     </div>
   </section>;

@@ -4,11 +4,13 @@ import { LoveaBrand } from "../../features/marketing/LoveaBrand";
 import { AboutFooter } from "../../features/marketing/about/AboutFooter";
 import { AccountFooter } from "../../features/marketing/account/AccountFooter";
 import { HomeReferenceFooter } from "../../features/marketing/home/HomeReferenceFooter";
+import { usePublicSettings } from "../../services/usePublicPlatform";
 const copyrightYear = new Date().getFullYear();
 
 export function Footer({ variant = "default" }: { variant?: "default" | "about" | "account" }) {
   const location = useLocation();
-  if (location.pathname === "/") return <HomeReferenceFooter />;
+  const { data: settings } = usePublicSettings();
+  if (location.pathname === "/") return <HomeReferenceFooter settings={settings} />;
   if (variant === "account") return <AccountFooter />;
   if (variant === "about") return <AboutFooter />;
   const top = () =>
@@ -26,17 +28,13 @@ export function Footer({ variant = "default" }: { variant?: "default" | "about" 
             <Link to="/" onClick={top} aria-label="Lovea — Trang chủ">
               <LoveaBrand inverted />
             </Link>
-            <p>
-              Lời mời chân thành,
-              <br />
-              cho những khoảnh khắc đáng nhớ.
-            </p>
+            <p>{settings?.tagline || 'Lời mời chân thành, cho những khoảnh khắc đáng nhớ.'}</p>
           </div>
           <div>
             <h2>Sản phẩm</h2>
             <Link to="/mau-thiep">Mẫu thiệp cưới</Link>
             <Link to="/bang-gia">Bảng giá</Link>
-            <Link to="/pages">Thiệp của tôi</Link>
+            <Link to="/dashboard/invitations">Thiệp của tôi</Link>
           </div>
           <div>
             <h2>Về Lovea</h2>
@@ -50,6 +48,9 @@ export function Footer({ variant = "default" }: { variant?: "default" | "about" 
             <Link to="/huong-dan">Hướng dẫn sử dụng</Link>
             <Link to="/ho-tro">Trung tâm hỗ trợ</Link>
             <Link to="/phap-ly">Điều khoản & chính sách</Link>
+            {settings?.supportPhone && <a href={`tel:${settings.supportPhone.replace(/[^\d+]/g, '')}`}>{settings.supportPhone}</a>}
+            {settings?.supportEmail && <a href={`mailto:${settings.supportEmail}`}>{settings.supportEmail}</a>}
+            {settings?.zaloOaUrl && <a href={settings.zaloOaUrl} target="_blank" rel="noopener noreferrer">Zalo hỗ trợ</a>}
           </div>
           <div className="lovea-footer-start">
             <h2>Bắt đầu cùng Lovea</h2>

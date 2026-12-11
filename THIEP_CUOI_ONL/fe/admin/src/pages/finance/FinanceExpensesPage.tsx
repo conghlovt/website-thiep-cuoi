@@ -1,10 +1,12 @@
+import { TablePager, useTablePage, exportRecordRows } from '../../components/ui/TablePager';
 import { useMemo, useState, type FormEvent } from 'react';
-import { Plus, Trash2, X } from 'lucide-react';
+import { Plus, X } from 'lucide-react';
 import { useAdminStore } from '../../store/AdminStoreContext';
 import type { ExpenseCategory } from '../../types/admin';
 import { formatShortDate, formatVnd } from '../../utils/formatters';
 import { SubNavTabs } from '../../components/layout/SubNavTabs';
 import { StatusBadge } from '../../components/ui/StatusBadge';
+import { ReasonAction } from '../../components/ui/ReasonAction';
 
 const FINANCE_TABS = [
   { to: '/admin/finance', label: 'Tổng quan dòng tiền', end: true },
@@ -26,8 +28,10 @@ export function FinanceExpensesPage() {
   const [title, setTitle] = useState('');
   const [category, setCategory] = useState<ExpenseCategory>('INFRASTRUCTURE');
   const [amount, setAmount] = useState('');
-  const [date, setDate] = useState('2026-12-02');
+  const [date, setDate] = useState(() => new Date().toLocaleDateString('en-CA'));
   const [note, setNote] = useState('');
+  const [expenseStatus, setExpenseStatus] = useState<'PAID' | 'SCHEDULED'>('PAID');
+  const [evidence, setEvidence] = useState(''), [reason, setReason] = useState(''), [requestId, setRequestId] = useState(() => crypto.randomUUID());
   const [formError, setFormError] = useState('');
 
   const totals = useMemo(() => {
@@ -38,26 +42,31 @@ export function FinanceExpensesPage() {
     return { paid, scheduled };
   }, [state.expenses]);
 
-  const handleSubmit = (e: FormEvent) => {
+  const page = useTablePage(state.expenses, '');
+
+  const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
     const num = Number(amount);
     if (!title.trim()) {
       setFormError('Vui lòng nhập tên khoản chi phí.');
       return;
     }
-    if (!Number.isFinite(num) || num <= 0) {
+    if (!Number.isSafeInteger(num) || num <= 0) {
       setFormError('Số tiền chi phí phải lớn hơn 0.');
       return;
     }
     setFormError('');
-    addExpense({
+    const saved = await addExpense({
       title: title.trim(),
       category,
       amountVnd: num,
       date,
-      status: 'PAID',
+      status: expenseStatus,
       note: note.trim() || 'Ghi nhận từ cổng quản trị',
+      evidence, reason, requestId,
     });
+    if (!saved) return;
+    setEvidence(''); setReason(''); setRequestId(crypto.randomUUID());
     setTitle('');
     setAmount('');
     setNote('');
@@ -104,9 +113,12 @@ export function FinanceExpensesPage() {
 
         {showForm ? (
           <form onSubmit={handleSubmit} className="pb-5 glass-border-b grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 items-end">
+            <label className="text-xs font-semibold">Trạng thái chi<select value={expenseStatus} onChange={event => setExpenseStatus(event.target.value as 'PAID' | 'SCHEDULED')} className="glass-input block w-full mt-1 px-3 py-2 text-sm"><option value="PAID">Đã chi</option><option value="SCHEDULED">Dự kiến</option></select></label>
+            <label className="text-xs font-semibold">Chứng từ chi phí<input required={expenseStatus === 'PAID'} maxLength={2000} value={evidence} onChange={event => setEvidence(event.target.value)} className="glass-input block w-full mt-1 px-3 py-2 text-sm" /></label>
+            <label className="text-xs font-semibold">Lý do ghi nhận<input required maxLength={1000} value={reason} onChange={event => setReason(event.target.value)} className="glass-input block w-full mt-1 px-3 py-2 text-sm" /></label>
             <div className="lg:col-span-2">
-              <label className="block text-xs font-medium mb-1">Tên khoản chi</label>
-              <input
+              <label htmlFor="field-financeexpensespage-1" className="block text-xs font-medium mb-1">Tên khoản chi</label>
+              <input id="field-financeexpensespage-1"
                 type="text"
                 value={title}
                 onChange={(e) => setTitle(e.target.value)}
@@ -116,8 +128,8 @@ export function FinanceExpensesPage() {
             </div>
 
             <div>
-              <label className="block text-xs font-medium mb-1">Danh mục</label>
-              <select
+              <label htmlFor="field-financeexpensespage-2" className="block text-xs font-medium mb-1">Danh mục</label>
+              <select id="field-financeexpensespage-2"
                 value={category}
                 onChange={(e) => setCategory(e.target.value as ExpenseCategory)}
                 className="glass-input w-full px-3 py-2 text-sm"
@@ -131,8 +143,8 @@ export function FinanceExpensesPage() {
             </div>
 
             <div>
-              <label className="block text-xs font-medium mb-1">Số tiền (VND)</label>
-              <input
+              <label htmlFor="field-financeexpensespage-3" className="block text-xs font-medium mb-1">Số tiền (VND)</label>
+              <input id="field-financeexpensespage-3"
                 type="number"
                 value={amount}
                 onChange={(e) => setAmount(e.target.value)}
@@ -185,7 +197,7 @@ export function FinanceExpensesPage() {
               </tr>
             </thead>
             <tbody className="glass-divide">
-              {state.expenses.map((exp) => (
+              {page.items.map((exp) => (
                 <tr key={exp.id} className="glass-row-hover">
                   <td className="py-3.5 pr-4">
                     <div className="font-semibold">{exp.title}</div>
@@ -198,30 +210,13 @@ export function FinanceExpensesPage() {
                     {formatShortDate(exp.date)}
                   </td>
                   <td className="py-3.5 px-3">
-                    <button
-                      type="button"
-                      onClick={() => toggleExpenseStatus(exp.id)}
-                      className="cursor-pointer"
-                      title="Bấm để đổi trạng thái chi"
-                    >
-                      <StatusBadge
-                        label={exp.status === 'PAID' ? 'Đã chi' : 'Dự kiến'}
-                        tone={exp.status === 'PAID' ? 'success' : 'warning'}
-                      />
-                    </button>
+                    <StatusBadge label={exp.status === 'PAID' ? 'Đã chi' : 'Dự kiến'} tone={exp.status === 'PAID' ? 'success' : 'warning'} />{exp.status === 'SCHEDULED' && <ReasonAction label="Ghi nhận đã chi" requireEvidence onConfirm={(reason, evidence) => toggleExpenseStatus(exp.id, reason, evidence)} />}
                   </td>
                   <td className="py-3.5 px-3 text-right font-semibold tabular-nums whitespace-nowrap">
                     {formatVnd(exp.amountVnd)}
                   </td>
                   <td className="py-3.5 pl-3 text-right">
-                    <button
-                      type="button"
-                      onClick={() => deleteExpense(exp.id)}
-                      className="glass-btn-secondary h-8 w-8 inline-flex items-center justify-center cursor-pointer"
-                      aria-label={`Xóa khoản chi ${exp.title}`}
-                    >
-                      <Trash2 className="h-3.5 w-3.5" />
-                    </button>
+                    <ReasonAction label={exp.status === 'PAID' ? 'Đảo khoản chi' : 'Hủy dự kiến'} onConfirm={reason => deleteExpense(exp.id, reason)} />
                   </td>
                 </tr>
               ))}
@@ -229,6 +224,7 @@ export function FinanceExpensesPage() {
           </table>
         </div>
       </section>
+      <TablePager page={page} fileName="lovea-FinanceExpensesPage" exportRows={exportRecordRows(state.expenses)} />
     </div>
   );
 }

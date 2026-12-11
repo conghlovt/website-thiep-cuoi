@@ -15,11 +15,10 @@ import {
   DEFAULT_LAYOUT_SECTIONS,
   OPENING_EFFECT_LABELS,
   SCROLL_EFFECT_LABELS,
-} from '../../data/seedData';
+} from '../../data/templateConstants';
 import type {
   AdminTemplate,
   OpeningEffectType,
-  PlanCode,
   ScrollEffectPreset,
   TemplateCoverLayout,
 } from '../../types/admin';
@@ -32,13 +31,12 @@ type EditorTab = 'COVER' | 'IMAGES' | 'LAYOUT' | 'MOTION';
 
 function createBlankTemplate(): AdminTemplate {
   return {
-    id: `tpl-${Date.now()}`,
-    code: `CD-NEW-${Math.floor(10 + Math.random() * 89)}`,
+    id: '',
+    code: '',
     slug: 'mau-thiep-moi',
     name: 'Mẫu thiệp mới',
     source: 'LOVEA',
     styleLabel: 'Lãng mạn & Thanh lịch',
-    tier: 'BASIC',
     status: 'DRAFT',
     isFeatured: false,
     usageCount: 0,
@@ -56,10 +54,7 @@ function createBlankTemplate(): AdminTemplate {
       sampleDate: 'Chủ Nhật · 24.01.2027',
       sampleVenue: 'Trung tâm Tiệc cưới White Palace, TP.HCM',
     },
-    demoImages: [
-      { id: 'img-new-1', label: 'Bìa chính Studio', palette: ['#c81e45', '#fbcfe8'], aspect: 'portrait' },
-      { id: 'img-new-2', label: 'Khoảnh khắc ngoại cảnh', palette: ['#9f1239', '#fde68a'], aspect: 'portrait' },
-    ],
+    demoImages: [],
     layoutSections: DEFAULT_LAYOUT_SECTIONS.map((s) => ({ ...s })),
     openingEffect: {
       type: 'ENVELOPE',
@@ -80,7 +75,7 @@ function createBlankTemplate(): AdminTemplate {
 export function TemplateEditorPage() {
   const { id } = useParams<{ id: string }>();
   const isNew = !id;
-  const { state, saveTemplate, notify } = useAdminStore();
+  const { state, saveTemplate, notify, uploadImage } = useAdminStore();
   const navigate = useNavigate();
 
   const existing = id ? state.templates.find((t) => t.id === id) : undefined;
@@ -90,6 +85,7 @@ export function TemplateEditorPage() {
   const [activeTab, setActiveTab] = useState<EditorTab>('COVER');
   const [newImageLabel, setNewImageLabel] = useState('');
   const [newImageUrl, setNewImageUrl] = useState('');
+  const [reason, setReason] = useState('');
 
   useEffect(() => {
     if (isNew) {
@@ -97,7 +93,8 @@ export function TemplateEditorPage() {
     } else if (existing) {
       setDraft(structuredClone(existing));
     }
-  }, [id, isNew, existing]);
+  // A workspace refresh (including an image upload) must not erase an unsaved draft.
+  }, [id, isNew]);
 
   if (!isNew && !existing) {
     return (
@@ -113,14 +110,16 @@ export function TemplateEditorPage() {
     );
   }
 
-  const handleSave = (nextStatus?: AdminTemplate['status']) => {
+  const handleSave = async (nextStatus?: AdminTemplate['status']) => {
+    if (!reason.trim()) { notify('Nhập lý do tạo hoặc thay đổi mẫu thiệp.', 'warning'); return; }
     const finalSlug = draft.slug.trim() || slugifyVietnamese(draft.name) || 'mau-thiep';
     const payload: AdminTemplate = {
       ...draft,
       slug: finalSlug,
       status: nextStatus ?? draft.status,
     };
-    const saved = saveTemplate(payload);
+    const saved = await saveTemplate(payload, isNew, reason);
+    if (!saved) return;
     if (isNew) {
       navigate(`/admin/templates/${saved.id}`, { replace: true });
     } else {
@@ -139,32 +138,16 @@ export function TemplateEditorPage() {
     setDraft((prev) => ({ ...prev, layoutSections: reordered }));
   };
 
-  const handleUploadLocalDemo = (e: ChangeEvent<HTMLInputElement>) => {
-    const file = e.target.files?.[0];
-    if (!file) return;
-    const reader = new FileReader();
-    reader.onload = () => {
-      const dataUrl = typeof reader.result === 'string' ? reader.result : '';
-      if (!dataUrl) return;
-      setDraft((prev) => ({
-        ...prev,
-        demoImages: [
-          ...prev.demoImages,
-          {
-            id: `img-${Date.now()}`,
-            label: file.name.replace(/\.[^.]+$/, ''),
-            url: dataUrl,
-            palette: [prev.cover.primaryColor, prev.cover.secondaryColor],
-            aspect: 'portrait',
-          },
-        ],
-      }));
-      notify('Đã thêm ảnh demo từ máy vào xem trước');
-    };
-    reader.readAsDataURL(file);
+  const handleUploadLocalDemo = async (event: ChangeEvent<HTMLInputElement>) => {
+    const file = event.target.files?.[0]; if (!file) return;
+    if (!['image/jpeg', 'image/png'].includes(file.type) || file.size > 8 * 1024 * 1024) { notify('Chọn ảnh JPEG hoặc PNG tối đa 8 MB.', 'warning'); event.target.value = ''; return; }
+    const uploaded = await uploadImage(file); event.target.value = '';
+    if (!uploaded) return;
+    setDraft(previous => ({ ...previous, demoImages: [...previous.demoImages, { id: uploaded.id, label: file.name.replace(/\.[^.]+$/, ''), url: uploaded.url, palette: [previous.cover.primaryColor, previous.cover.secondaryColor], aspect: 'portrait' }] }));
   };
 
   const handleAddImageByUrl = () => {
+    if (!/^https?:\/\//i.test(newImageUrl.trim())) { notify('Nhập URL ảnh http hoặc https hợp lệ.', 'warning'); return; }
     const label = newImageLabel.trim() || `Ảnh demo #${draft.demoImages.length + 1}`;
     setDraft((prev) => ({
       ...prev,
@@ -187,6 +170,8 @@ export function TemplateEditorPage() {
 
   return (
     <div className="space-y-6">
+      <label className="block text-sm font-semibold">Lý do thay đổi mẫu<input required maxLength={1000} value={reason} onChange={event => setReason(event.target.value)} className="glass-input block w-full mt-2 px-3 py-2 text-sm" /></label>
+      {draft.sourceProtected && <p className="text-sm" style={{ color: 'var(--lg-ink-secondary)' }}>Mẫu nguồn cố định: có thể sửa thông tin trong kho mẫu. Tạo mẫu mới để thay ảnh, bố cục và hiệu ứng.</p>}
       {/* Header Bar */}
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div className="flex items-center gap-3 min-w-0">
@@ -228,7 +213,7 @@ export function TemplateEditorPage() {
         <div className="flex flex-wrap items-center gap-2">
           <button
             type="button"
-            onClick={() => handleSave(draft.status === 'PUBLISHED' ? 'HIDDEN' : 'PUBLISHED')}
+            onClick={() => { void handleSave(draft.status === 'PUBLISHED' ? 'HIDDEN' : 'PUBLISHED'); }}
             className="glass-btn-secondary inline-flex items-center gap-1.5 px-4 py-2 text-sm cursor-pointer"
           >
             {draft.status === 'PUBLISHED' ? (
@@ -244,7 +229,7 @@ export function TemplateEditorPage() {
 
           <button
             type="button"
-            onClick={() => handleSave()}
+            onClick={() => { void handleSave(); }}
             className="glass-btn-primary inline-flex items-center gap-1.5 px-5 py-2 text-sm cursor-pointer"
           >
             <Save className="h-4 w-4" />
@@ -255,7 +240,7 @@ export function TemplateEditorPage() {
 
       {/* Studio Split: Left Config + Right Live Preview */}
       <div className="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
-        <section className="xl:col-span-7 glass-panel p-5 sm:p-6">
+        <section className="xl:col-span-7 glass-panel p-5 sm:p-6 min-w-0">
           {/* Sub-tabs inside editor */}
           <div className="pb-4 glass-border-b">
             <GlassSegmented
@@ -271,13 +256,14 @@ export function TemplateEditorPage() {
             />
           </div>
 
+          <fieldset disabled={Boolean(draft.sourceProtected) && activeTab !== 'COVER'} className="min-w-0 border-0 p-0 m-0">
           {/* Tab 1: Cover & Metadata */}
           {activeTab === 'COVER' ? (
             <div className="mt-5 space-y-5">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-xs font-semibold mb-1.5">Tên mẫu thiệp</label>
-                  <input
+                  <label htmlFor="field-templateeditorpage-1" className="block text-xs font-semibold mb-1.5">Tên mẫu thiệp</label>
+                  <input id="field-templateeditorpage-1"
                     type="text"
                     value={draft.name}
                     onChange={(e) => {
@@ -293,8 +279,8 @@ export function TemplateEditorPage() {
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold mb-1.5">Mã mẫu</label>
-                  <input
+                  <label htmlFor="field-templateeditorpage-2" className="block text-xs font-semibold mb-1.5">Mã mẫu</label>
+                  <input id="field-templateeditorpage-2"
                     type="text"
                     value={draft.code}
                     onChange={(e) => setDraft((p) => ({ ...p, code: e.target.value }))}
@@ -303,8 +289,8 @@ export function TemplateEditorPage() {
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold mb-1.5">Đường dẫn (Slug)</label>
-                  <input
+                  <label htmlFor="field-templateeditorpage-3" className="block text-xs font-semibold mb-1.5">Đường dẫn (Slug)</label>
+                  <input id="field-templateeditorpage-3"
                     type="text"
                     value={draft.slug}
                     onChange={(e) => setDraft((p) => ({ ...p, slug: e.target.value }))}
@@ -312,22 +298,10 @@ export function TemplateEditorPage() {
                   />
                 </div>
 
-                <div>
-                  <label className="block text-xs font-semibold mb-1.5">Hạng gói áp dụng</label>
-                  <select
-                    value={draft.tier}
-                    onChange={(e) => setDraft((p) => ({ ...p, tier: e.target.value as PlanCode }))}
-                    className="glass-input w-full px-3.5 py-2 text-sm"
-                  >
-                    <option value="FREE">Miễn phí (FREE)</option>
-                    <option value="BASIC">Cơ bản (BASIC)</option>
-                    <option value="PREMIUM">Cao cấp (PREMIUM)</option>
-                  </select>
-                </div>
 
                 <div>
-                  <label className="block text-xs font-semibold mb-1.5">Phong cách</label>
-                  <input
+                  <label htmlFor="field-templateeditorpage-5" className="block text-xs font-semibold mb-1.5">Phong cách</label>
+                  <input id="field-templateeditorpage-5"
                     type="text"
                     value={draft.styleLabel}
                     onChange={(e) => setDraft((p) => ({ ...p, styleLabel: e.target.value }))}
@@ -336,8 +310,9 @@ export function TemplateEditorPage() {
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold mb-1.5">Kiểu bố cục bìa</label>
-                  <select
+                  <label htmlFor="field-templateeditorpage-6" className="block text-xs font-semibold mb-1.5">Kiểu bố cục bìa</label>
+                  <select id="field-templateeditorpage-6"
+                    disabled={Boolean(draft.sourceProtected)}
                     value={draft.cover.layoutVariant}
                     onChange={(e) =>
                       setDraft((p) => ({
@@ -377,6 +352,7 @@ export function TemplateEditorPage() {
                       />
                       <input
                         type="color"
+                        disabled={Boolean(draft.sourceProtected)}
                         aria-label={swatch.label}
                         value={swatch.value}
                         onChange={(e) =>
@@ -399,11 +375,13 @@ export function TemplateEditorPage() {
               </div>
 
               <div className="pt-4 border-t space-y-4" style={{ borderColor: 'var(--lg-hairline)' }}>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4"><label className="text-xs font-semibold">Ngày cưới mẫu<input disabled={Boolean(draft.sourceProtected)} maxLength={200} value={draft.cover.sampleDate} onChange={event => setDraft(previous => ({ ...previous, cover: { ...previous.cover, sampleDate: event.target.value } }))} className="glass-input block w-full mt-2 px-3 py-2 text-sm" /></label><label className="text-xs font-semibold">Địa điểm mẫu<input disabled={Boolean(draft.sourceProtected)} maxLength={255} value={draft.cover.sampleVenue} onChange={event => setDraft(previous => ({ ...previous, cover: { ...previous.cover, sampleVenue: event.target.value } }))} className="glass-input block w-full mt-2 px-3 py-2 text-sm" /></label><label className="text-xs font-semibold">Tiêu đề trên bìa<input disabled={Boolean(draft.sourceProtected)} maxLength={200} value={draft.cover.badgeText} onChange={event => setDraft(previous => ({ ...previous, cover: { ...previous.cover, badgeText: event.target.value } }))} className="glass-input block w-full mt-2 px-3 py-2 text-sm" /></label></div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-semibold mb-1.5">Tên chú rể mẫu</label>
-                    <input
+                    <label htmlFor="field-templateeditorpage-7" className="block text-xs font-semibold mb-1.5">Tên chú rể mẫu</label>
+                    <input id="field-templateeditorpage-7"
                       type="text"
+                      disabled={Boolean(draft.sourceProtected)}
                       value={draft.cover.sampleGroom}
                       onChange={(e) =>
                         setDraft((p) => ({ ...p, cover: { ...p.cover, sampleGroom: e.target.value } }))
@@ -412,9 +390,10 @@ export function TemplateEditorPage() {
                     />
                   </div>
                   <div>
-                    <label className="block text-xs font-semibold mb-1.5">Tên cô dâu mẫu</label>
-                    <input
+                    <label htmlFor="field-templateeditorpage-8" className="block text-xs font-semibold mb-1.5">Tên cô dâu mẫu</label>
+                    <input id="field-templateeditorpage-8"
                       type="text"
+                      disabled={Boolean(draft.sourceProtected)}
                       value={draft.cover.sampleBride}
                       onChange={(e) =>
                         setDraft((p) => ({ ...p, cover: { ...p.cover, sampleBride: e.target.value } }))
@@ -425,9 +404,10 @@ export function TemplateEditorPage() {
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold mb-1.5">Lời chào trên bìa mở màn</label>
-                  <input
+                  <label htmlFor="field-templateeditorpage-9" className="block text-xs font-semibold mb-1.5">Lời chào trên bìa mở màn</label>
+                  <input id="field-templateeditorpage-9"
                     type="text"
+                    disabled={Boolean(draft.sourceProtected)}
                     value={draft.cover.envelopeGreeting}
                     onChange={(e) =>
                       setDraft((p) => ({ ...p, cover: { ...p.cover, envelopeGreeting: e.target.value } }))
@@ -459,7 +439,7 @@ export function TemplateEditorPage() {
                 <label className="glass-btn-secondary inline-flex items-center gap-2 px-3.5 py-2 text-xs cursor-pointer">
                   <ImagePlus className="h-4 w-4" />
                   Tải ảnh từ máy
-                  <input type="file" accept="image/*" onChange={handleUploadLocalDemo} className="hidden" />
+                  <input type="file" accept="image/jpeg,image/png" onChange={handleUploadLocalDemo} className="hidden" />
                 </label>
               </div>
 
@@ -593,8 +573,8 @@ export function TemplateEditorPage() {
                 <h2 className="text-base font-semibold mb-3">Hiệu ứng mở bìa</h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-semibold mb-1.5">Loại hiệu ứng mở màn</label>
-                    <select
+                    <label htmlFor="field-templateeditorpage-10" className="block text-xs font-semibold mb-1.5">Loại hiệu ứng mở màn</label>
+                    <select id="field-templateeditorpage-10"
                       value={draft.openingEffect.type}
                       onChange={(e) =>
                         setDraft((p) => ({
@@ -613,8 +593,8 @@ export function TemplateEditorPage() {
                   </div>
 
                   <div>
-                    <label className="block text-xs font-semibold mb-1.5">Nhãn nút mở thiệp</label>
-                    <input
+                    <label htmlFor="field-templateeditorpage-11" className="block text-xs font-semibold mb-1.5">Nhãn nút mở thiệp</label>
+                    <input id="field-templateeditorpage-11"
                       type="text"
                       value={draft.openingEffect.ctaLabel}
                       onChange={(e) =>
@@ -670,8 +650,8 @@ export function TemplateEditorPage() {
                 <h2 className="text-base font-semibold mb-3">Hiệu ứng cuộn trang</h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-semibold mb-1.5">Kiểu hiệu ứng cuộn</label>
-                    <select
+                    <label htmlFor="field-templateeditorpage-12" className="block text-xs font-semibold mb-1.5">Kiểu hiệu ứng cuộn</label>
+                    <select id="field-templateeditorpage-12"
                       value={draft.scrollEffect.preset}
                       onChange={(e) =>
                         setDraft((p) => ({
@@ -729,6 +709,7 @@ export function TemplateEditorPage() {
               </div>
             </div>
           ) : null}
+          </fieldset>
         </section>
 
         {/* Sticky Live Preview Stage */}

@@ -1,9 +1,11 @@
+import { TablePager, useTablePage, exportRecordRows } from '../../components/ui/TablePager';
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Search } from 'lucide-react';
 import { useAdminStore } from '../../store/AdminStoreContext';
 import type { PlanCode } from '../../types/admin';
 import { formatVnd } from '../../utils/formatters';
+import { verifiedCustomerSpend } from '../../utils/customerPayments';
 import { EmptyState } from '../../components/ui/EmptyState';
 import { GlassSegmented } from '../../components/ui/GlassSegmented';
 
@@ -24,6 +26,8 @@ export function CustomersListPage() {
       );
     });
   }, [planFilter, query, state.customers]);
+
+  const page = useTablePage(filtered, query + planFilter);
 
   return (
     <div className="space-y-5">
@@ -83,11 +87,9 @@ export function CustomersListPage() {
                 </tr>
               </thead>
               <tbody className="glass-divide">
-                {filtered.map((cus) => {
+                {page.items.map((cus) => {
                   const cusInvitations = state.invitations.filter((i) => i.customerId === cus.id);
-                  const totalSpent = state.orders
-                    .filter((o) => o.customerId === cus.id && o.paymentStatus === 'PAID')
-                    .reduce((sum, o) => sum + o.amountVnd, 0);
+                  const totalSpent = verifiedCustomerSpend(state.orders.filter(order => order.customerId === cus.id));
 
                   return (
                     <tr key={cus.id} className="glass-row-hover">
@@ -124,6 +126,7 @@ export function CustomersListPage() {
           </div>
         )}
       </section>
+      <TablePager page={page} fileName="lovea-CustomersListPage" exportRows={exportRecordRows(filtered)} />
     </div>
   );
 }

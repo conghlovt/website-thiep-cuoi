@@ -16,14 +16,16 @@ public interface WeddingTemplateRepository extends JpaRepository<WeddingTemplate
     Optional<WeddingTemplateEntity> findByCode(String code);
     Optional<WeddingTemplateEntity> findByOriginalSlug(String originalSlug);
     Optional<WeddingTemplateEntity> findFirstByOrderByCreatedAtAscIdAsc();
+    Optional<WeddingTemplateEntity> findFirstByAdminStatusOrderByCreatedAtAscIdAsc(String status);
+    @Query(value="SELECT config::text FROM admin_template_versions WHERE template_id=:id AND version=:version AND published=true",nativeQuery=true)
+    Optional<String> publishedAdminConfig(@Param("id") UUID id,@Param("version")long version);
 
     @Query("""
             SELECT t FROM WeddingTemplateEntity t
-            WHERE (:source IS NULL OR t.source = :source
+            WHERE t.adminStatus = 'PUBLISHED' AND (:source IS NULL OR t.source = :source
                    OR (:source = 'LOVEA' AND t.source IN ('CINELOVE', 'CHUNGDOI')))
               AND (:eventType IS NULL OR t.eventType = :eventType)
               AND (:style IS NULL OR t.styleCategory = :style)
-              AND (:tier IS NULL OR t.tier = :tier)
               AND (:color IS NULL OR t.colorLabel = :color)
               AND (CAST(:pattern AS string) IS NULL OR LOWER(t.name) LIKE CAST(:pattern AS string)
                    OR LOWER(t.code) LIKE CAST(:pattern AS string)
@@ -33,7 +35,6 @@ public interface WeddingTemplateRepository extends JpaRepository<WeddingTemplate
             @Param("source") String source,
             @Param("eventType") String eventType,
             @Param("style") String style,
-            @Param("tier") String tier,
             @Param("color") String color,
             @Param("pattern") String pattern,
             Pageable pageable

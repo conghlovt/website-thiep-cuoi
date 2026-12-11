@@ -87,8 +87,13 @@ export function getOrderStatusMeta(
       return { label: 'Chờ thanh toán', tone: 'warning' };
     case 'REFUNDED':
       return { label: 'Đã hoàn tiền', tone: 'info' };
+    case 'PARTIALLY_REFUNDED':
+      return { label: 'Đã hoàn một phần', tone: 'info' };
     case 'CANCELLED':
       return { label: 'Đã hủy', tone: 'neutral' };
+    case 'EXPIRED': return { label: 'Đã hết hạn', tone: 'neutral' };
+    case 'FAILED': return { label: 'Chưa thành công', tone: 'danger' };
+    case 'REVIEW_REQUIRED': return { label: 'Cần đối soát', tone: 'warning' };
   }
 }
 

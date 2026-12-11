@@ -1,3 +1,4 @@
+import { displayTemplateCode } from '../../utils/displayTemplateCode';
 import { useState } from 'react';
 import { getStoredToken } from '../../services/apiClient';
 import { invitationService } from '../../services/invitationService';
@@ -14,7 +15,7 @@ export function EditorCloudConflict({ page, getCurrent, onResolved }: { page: Lo
       try { const dto = await invitationService.getInvitationById(page.backendId!); const record = await cloudInvitationRecord(dto, page.pageId); if (token === getStoredToken()) setRemote(record); }
       catch (reason) { setError(reason instanceof Error ? reason.message : 'Chưa tải được bản máy chủ.'); } finally { setBusy(false); }
     }}>{busy ? 'Đang đối chiếu…' : 'Đối chiếu hai bản'}</button> : <>
-      <dl><div><dt>Trên thiết bị</dt><dd>{page.templateCode} · {page.settings.sharedData?.brideName} &amp; {page.settings.sharedData?.groomName} · {page.settings.sharedData?.weddingDate}</dd></div><div><dt>Máy chủ #{remote.serverRevision}</dt><dd>{remote.templateCode} · {remote.settings.sharedData?.brideName} &amp; {remote.settings.sharedData?.groomName} · {remote.settings.sharedData?.weddingDate}</dd></div></dl>
+      <dl><div><dt>Trên thiết bị</dt><dd>{displayTemplateCode(page.templateCode)} · {page.settings.sharedData?.brideName} &amp; {page.settings.sharedData?.groomName} · {page.settings.sharedData?.weddingDate}</dd></div><div><dt>Máy chủ #{remote.serverRevision}</dt><dd>{displayTemplateCode(remote.templateCode)} · {remote.settings.sharedData?.brideName} &amp; {remote.settings.sharedData?.groomName} · {remote.settings.sharedData?.weddingDate}</dd></div></dl>
       <div className="editor-native-actions">{[false, true].map(copy => <button key={String(copy)} type="button" disabled={busy} onClick={async () => {
         setBusy(true); setError('');
         try { const result = await loadLatestLoveaCloudDraft(page, copy, getCurrent); onResolved(result.page, result.copy); }

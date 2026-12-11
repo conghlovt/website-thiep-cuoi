@@ -1,6 +1,7 @@
 import { WEDDING_TEMPLATES } from './catalogData';
 import { requestApi } from './apiClient';
 import type { WeddingTemplate } from '../types/domain';
+import { loadPublicTemplateCatalog } from './publicTemplateRegistry';
 
 type IndexedTemplate = { template: WeddingTemplate; order: number };
 const templatesByAlias = new Map<string, IndexedTemplate[]>();
@@ -26,11 +27,13 @@ export function findWeddingTemplate(identifier?: string, source?: string): Weddi
     // Preserve catalog-first precedence even when different aliases collide.
     if (match && (!first || match.order < first.order)) first = match;
   }
-  return first?.template;
+  return first?.template || WEDDING_TEMPLATES.find(template => (!source || template.source === source)
+    && [template.id, template.slug, template.code].some(value => value.toLowerCase() === raw));
 }
 
 /** The public detail endpoint accepts slugs, not database UUIDs. */
 export async function resolvePublicTemplate(identifier: string, signal?: AbortSignal): Promise<WeddingTemplate | undefined> {
+  await loadPublicTemplateCatalog();
   const local = findWeddingTemplate(identifier);
   if (local) return local;
   for (let page = 0; page < 20; page += 1) {

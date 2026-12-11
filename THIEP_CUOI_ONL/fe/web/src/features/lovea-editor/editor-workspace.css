@@ -1,4 +1,5 @@
 .lovea-editor-workspace{--editor-wine:#790c24;--editor-paper:#fff8ef;--editor-line:#e8e0d9;--editor-ink:#302826;--editor-muted:#73645e;--editor-toolbar-height:92px;height:100dvh!important;min-height:0;font-family:Inter,system-ui,sans-serif;color:var(--editor-ink);background:#f7f5f3}
+.editor-mobile-tools{display:none}
 .lovea-editor-workspace :is(button,a,input,textarea,select):focus-visible,.editor-options-popover :is(button,input):focus-visible{outline:2px solid #790c24;outline-offset:3px}
 .editor-toolbar{display:grid;grid-template-columns:minmax(200px,1fr) auto;align-items:center;gap:6px 24px;padding:9px 20px 7px;flex:none;position:relative;z-index:30;background:#fff;border-bottom:1px solid var(--editor-line)}
 .editor-toolbar-identity{display:flex;align-items:center;gap:10px;min-width:0;max-width:560px}
@@ -250,3 +251,21 @@
 .editor-events-panel p{font-size:12px;line-height:1.6;color:var(--editor-muted);overflow-wrap:anywhere}
 .editor-events-panel :is(button,summary):focus-visible{outline:2px solid var(--editor-wine);outline-offset:2px}
 @media(max-width:1199px){.editor-events-panel :is(select,textarea){font-size:16px}}
+
+/* Mobile follows the supplied reference: fixed chrome, native horizontal tools and bottom sheets. */
+@media(max-width:600px){
+  .editor-toolbar-actions{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .editor-toolbar-actions>button:nth-child(-n+2){display:none}
+  .editor-mobile-tools{display:flex;flex:none;gap:4px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:#bda99c transparent;padding:7px 8px calc(7px + env(safe-area-inset-bottom));border-top:1px solid var(--editor-line);background:#fff;z-index:25}
+  .editor-mobile-tools button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;flex:0 0 70px;min-height:52px;padding:5px 3px;border:0;border-radius:8px;background:transparent;color:var(--editor-muted);font:500 11px/1.3 Inter,system-ui,sans-serif;cursor:pointer}
+  .editor-mobile-tools button[aria-pressed=true]{background:#f5e8dc;color:#790c24}
+  .editor-panel-compact[open],.editor-panel-compact.editor-panel-right[open]{inset:auto 0 0;margin:0;width:100%;height:min(76dvh,760px);max-height:calc(100dvh - 70px);border-radius:16px 16px 0 0;padding-bottom:env(safe-area-inset-bottom)}
+  .editor-panel-heading{position:relative;padding-top:15px}
+  .editor-panel-heading::before{content:'';position:absolute;top:6px;left:calc(50% - 18px);width:36px;height:4px;border-radius:2px;background:#bda99c}
+  .editor-panel-compact .editor-library-rail{display:none}
+  .editor-panel-compact .editor-library-content{width:100%!important}
+  .editor-toast{bottom:calc(86px + env(safe-area-inset-bottom))}
+}
+@media(max-width:600px) and (max-height:520px){.editor-mobile-tools{padding-block:3px}.editor-mobile-tools button{min-height:44px;flex-direction:row;flex-basis:100px}}
+
+.editor-share-local-notice{margin:14px 0;padding:12px;border:1px solid #dec6a7;border-radius:8px;background:#fff8eb;color:#75512d;font:13px/1.6 Inter,system-ui,sans-serif}

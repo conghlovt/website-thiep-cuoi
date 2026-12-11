@@ -10,6 +10,7 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.RequestParam;
 import vn.thiepcuoi.common.response.ApiResponse;
 import vn.thiepcuoi.order.dto.CreateOrderRequest;
 import vn.thiepcuoi.order.dto.OrderResponse;
@@ -17,6 +18,7 @@ import vn.thiepcuoi.order.service.OrderService;
 
 import java.util.List;
 import java.util.UUID;
+import java.util.Map;
 
 @RestController
 @RequestMapping("/api/v1/orders")
@@ -33,30 +35,33 @@ public class OrderController {
             @AuthenticationPrincipal UUID userId,
             @Valid @RequestBody CreateOrderRequest req
     ) {
-        // Nếu chưa đăng nhập, dùng UUID mặc định của khách vãng lai
-        UUID effectiveUserId = userId != null ? userId : UUID.fromString("00000000-0000-0000-0000-000000000001");
-        OrderResponse order = orderService.createOrder(effectiveUserId, req);
+        OrderResponse order = orderService.createOrder(userId, req);
         return ResponseEntity.status(HttpStatus.CREATED)
                 .body(ApiResponse.ok(order, "Tạo đơn hàng thanh toán thành công"));
     }
 
     @GetMapping("/{id}")
-    public ResponseEntity<ApiResponse<OrderResponse>> getOrder(@PathVariable UUID id) {
-        OrderResponse order = orderService.getOrderById(id);
+    public ResponseEntity<ApiResponse<OrderResponse>> getOrder(
+            @AuthenticationPrincipal UUID userId, @PathVariable UUID id) {
+        OrderResponse order = orderService.getOrderById(userId, id);
         return ResponseEntity.ok(ApiResponse.ok(order, "Lấy thông tin đơn hàng thành công"));
     }
 
     @GetMapping("/my-orders")
     public ResponseEntity<ApiResponse<List<OrderResponse>>> getMyOrders(@AuthenticationPrincipal UUID userId) {
-        UUID effectiveUserId = userId != null ? userId : UUID.fromString("00000000-0000-0000-0000-000000000001");
-        List<OrderResponse> orders = orderService.getMyOrders(effectiveUserId);
+        List<OrderResponse> orders = orderService.getMyOrders(userId);
         return ResponseEntity.ok(ApiResponse.ok(orders, "Lấy danh sách đơn hàng thành công"));
     }
 
-    @PostMapping("/{id}/confirm-mock")
-    public ResponseEntity<ApiResponse<OrderResponse>> confirmOrderMock(@PathVariable UUID id) {
-        OrderResponse order = orderService.confirmOrderMock(id);
-        return ResponseEntity.ok(ApiResponse.ok(order, "Xác nhận thanh toán đơn hàng thành công"));
+    @GetMapping("/quote")
+    public ResponseEntity<ApiResponse<Map<String,Object>>> quote(@AuthenticationPrincipal UUID userId,@RequestParam String planCode) {
+        return ResponseEntity.ok(ApiResponse.ok(orderService.quote(userId,planCode), "Đã tính giá thanh toán."));
     }
+
+    @PostMapping("/{id}/cancel")
+    public ResponseEntity<ApiResponse<OrderResponse>> cancel(@AuthenticationPrincipal UUID userId,@PathVariable UUID id) {
+        return ResponseEntity.ok(ApiResponse.ok(orderService.cancel(userId,id), "Đã cập nhật đơn hàng."));
+    }
+
 }
 

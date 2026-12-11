@@ -14,6 +14,13 @@ import java.util.UUID;
 @Entity
 @Table(name = "wedding_templates")
 public class WeddingTemplateEntity {
+    @Column(name="admin_status",nullable=false)
+    private String adminStatus="PUBLISHED";
+    public String getAdminStatus(){return adminStatus;}
+    public void setAdminStatus(String value){adminStatus=value;}
+    @Column(name="admin_generated",nullable=false)
+    private boolean adminGenerated;
+    public boolean isAdminGenerated(){return adminGenerated;}
 
     @Id
     @Column(name = "id", nullable = false, updatable = false)
@@ -36,9 +43,6 @@ public class WeddingTemplateEntity {
 
     @Column(name = "color_label", nullable = false, length = 60)
     private String colorLabel;
-
-    @Column(name = "tier", nullable = false, length = 30)
-    private String tier;
 
     @Column(name = "thumbnail_url", nullable = false, length = 500)
     private String thumbnailUrl;
@@ -192,14 +196,6 @@ public class WeddingTemplateEntity {
 
     public void setColorLabel(String colorLabel) {
         this.colorLabel = colorLabel;
-    }
-
-    public String getTier() {
-        return tier;
-    }
-
-    public void setTier(String tier) {
-        this.tier = tier;
     }
 
     public String getThumbnailUrl() {

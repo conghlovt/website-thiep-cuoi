@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Calendar, Heart, MapPin, Music, Pause, Play, RotateCcw, Sparkles } from 'lucide-react';
 import type { AdminTemplate } from '../../types/admin';
-import { OPENING_EFFECT_LABELS, SCROLL_EFFECT_LABELS } from '../../data/seedData';
+import { OPENING_EFFECT_LABELS, SCROLL_EFFECT_LABELS } from '../../data/templateConstants';
 import { getReadableTextOnHex } from '../../utils/formatters';
 
 interface LiveInvitationStageProps {
@@ -331,9 +331,9 @@ export function LiveInvitationStage({ template, overrideCouple }: LiveInvitation
                       <div
                         className="mt-3 h-28 w-full rounded-lg flex items-end p-2.5 text-left text-xs font-medium text-white overflow-hidden"
                         style={{
-                          background: template.demoImages[0].url
-                            ? `url(${template.demoImages[0].url}) center/cover`
-                            : `linear-gradient(135deg, ${template.demoImages[0].palette[0]}, ${template.demoImages[0].palette[1]})`,
+                          background: template.demoImages[0]?.url
+                            ? `url(${template.demoImages[0]?.url}) center/cover`
+                            : `linear-gradient(135deg, ${(template.demoImages[0]?.palette[0] || template.cover.primaryColor)}, ${(template.demoImages[0]?.palette[1] || template.cover.secondaryColor)})`,
                         }}
                       >
                         <span className="rounded bg-black/75 px-2 py-0.5">{template.demoImages[0].label}</span>

@@ -14,7 +14,7 @@ export const SUPPORT_ARTICLE_KEYWORDS: Readonly<Record<string, readonly string[]
 };
 
 export const SUPPORT_FAQS = [
-  { id: 'free', question: 'Tạo thiệp cưới online tại đây có miễn phí không?', answer: 'Bạn có thể bắt đầu với gói Free 0đ và những mẫu miễn phí. Xem Bảng giá để đối chiếu lựa chọn hiện có trước khi quyết định gói phù hợp.' },
+  { id: 'free', question: 'Tạo thiệp cưới online tại đây có miễn phí không?', answer: 'Bạn có thể bắt đầu với lựa chọn 0đ và những mẫu phù hợp. Xem Bảng giá để đối chiếu lựa chọn hiện có trước khi quyết định gói phù hợp.' },
   { id: 'editing', question: 'Tôi có thể chỉnh sửa thông tin hoặc đổi mẫu sau khi đã xuất bản và gửi link cho khách không?', answer: 'Có. Chỉnh sửa bản nháp, xem trước rồi bấm Xuất bản lại để cập nhật thiệp tại đường dẫn đã gửi. Khi đổi mẫu, hệ thống giữ thông tin chung và tạo bản sao lưu; bạn cần kiểm tra lại chữ, ảnh và bố cục trên mẫu mới.' },
   { id: 'sharing', question: 'Làm sao để gửi thiệp cho khách mời? Khách có cần cài ứng dụng không?', answer: 'Sao chép đường dẫn hoặc mã QR của thiệp và gửi qua ứng dụng bạn thường sử dụng. Khách mở bằng trình duyệt trên điện thoại hoặc máy tính, không cần cài Lovea. Hãy kiểm tra bản đã xuất bản trước khi gửi.' },
   { id: 'responses', question: 'Làm sao tôi biết ai đã xác nhận tham dự (RSVP) và ai đã mở xem thiệp?', answer: 'Mở Phản hồi tham dự trong tài khoản để xem các xác nhận và số người đi cùng. Tổng quan có tổng lượt xem thiệp; hiện chưa có giao diện xác định chính xác từng người đã mở thiệp. Không suy ra việc tham dự chỉ từ lượt xem.' },

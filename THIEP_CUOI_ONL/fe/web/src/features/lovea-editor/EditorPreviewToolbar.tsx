@@ -1,4 +1,4 @@
-import { ExternalLink, Monitor, Pause, Play, RefreshCw, RotateCcw, Smartphone, Square, Tablet, Volume2, VolumeX, X } from 'lucide-react';
+import { ChevronDown, ExternalLink, Monitor, Pause, Play, RefreshCw, RotateCcw, Smartphone, Square, Tablet, UserRound, Volume2, VolumeX, X } from 'lucide-react';
 
 export type PreviewDevice = 'mobile' | 'tablet' | 'desktop';
 interface PreviewToolbarProps {
@@ -24,10 +24,13 @@ export function EditorPreviewToolbar(p: PreviewToolbarProps) {
       </div>
       <button className="editor-preview-close" type="button" onClick={p.onClose} aria-label="Đóng xem trước" title="Đóng xem trước"><X size={21} aria-hidden="true" /></button>
     </header>
-    <div className="editor-preview-recipient">
-      <label htmlFor="editor-preview-guest">Khách xem thử</label><input id="editor-preview-guest" value={p.guestName} maxLength={150} placeholder={p.guestPlaceholder} onChange={event => p.onGuestName(event.target.value)} aria-describedby="editor-preview-sandbox-note" />
-      <span id="editor-preview-sandbox-note">Lời chúc &amp; RSVP chỉ xem thử</span>
-    </div>
+    <details className="editor-preview-recipient">
+      <summary><UserRound size={16} aria-hidden="true" /><span>Khách xem thử</span><strong title={p.guestName || p.guestPlaceholder}>{p.guestName || p.guestPlaceholder}</strong><small>Chỉ xem thử</small><ChevronDown size={16} aria-hidden="true" /></summary>
+      <div className="editor-preview-recipient-fields">
+        <label htmlFor="editor-preview-guest">Tên khách trên thiệp</label><input id="editor-preview-guest" value={p.guestName} maxLength={150} placeholder={p.guestPlaceholder} onChange={event => p.onGuestName(event.target.value)} aria-describedby="editor-preview-sandbox-note" />
+        <span id="editor-preview-sandbox-note">Lời chúc &amp; RSVP chỉ xem thử, không tạo phản hồi thật.</span>
+      </div>
+    </details>
   </>;
 }
 

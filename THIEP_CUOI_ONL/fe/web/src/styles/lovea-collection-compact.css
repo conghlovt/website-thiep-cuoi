@@ -8,7 +8,7 @@
 .lovea-collection-compact section[aria-label='Bộ lọc chi tiết 5 chiều'] button,
 .lovea-collection-compact [data-opening-filter] { min-height: 40px; border-color: #d9baa6; padding: 7px 11px; background: #fff8ef; color: #684337; font-size: 12px; line-height: 1.4; box-shadow: none; }
 .lovea-collection-compact section[aria-label='Bộ lọc chi tiết 5 chiều'] button[class*='h-8'][class*='w-8'] { min-width: 40px; padding: 8px; }
-.lovea-collection-compact :is([data-event-sub-filter],[data-style-filter],[data-substyle-filter],[data-color-filter],[data-tier-filter],[data-opening-type-filter]):is([class*='bg-indigo-50'],[class*='bg-amber-50'],[class*='bg-rose-50'],[class*='bg-[#e54153]/10'],[class*='bg-gray-900'],[class*='bg-[#161616]']),
+.lovea-collection-compact :is([data-event-sub-filter],[data-style-filter],[data-substyle-filter],[data-color-filter],[data-opening-type-filter]):is([class*='bg-indigo-50'],[class*='bg-amber-50'],[class*='bg-rose-50'],[class*='bg-[#e54153]/10'],[class*='bg-gray-900'],[class*='bg-[#161616]']),
 .lovea-collection-compact [data-opening-filter][aria-checked='true'] { border-color: #790c24; background: #790c24; color: #fff8ef; }
 .lovea-collection-compact section[aria-label='Bộ lọc chi tiết 5 chiều'] button:hover { border-color: #790c24; }
 .lovea-collection-compact [data-filter-group] > div:first-child,

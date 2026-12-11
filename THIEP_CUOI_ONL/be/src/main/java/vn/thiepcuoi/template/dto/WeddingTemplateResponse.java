@@ -14,7 +14,6 @@ public record WeddingTemplateResponse(
         String styleCategory,
         String colorCode,
         String colorLabel,
-        String tier,
         String thumbnailUrl,
         String previewUrl,
         boolean isNew,

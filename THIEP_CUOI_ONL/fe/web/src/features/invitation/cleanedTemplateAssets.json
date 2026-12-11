@@ -5806,7 +5806,7 @@
     "crops": {}
   },
   "templates/assets/9afa4639-e512-4490-8a28-def233513413/bdaf8e79-7b8e-40ea-8e84-862e5549b02d": {
-    "url": "/legacy/cinelove/inpainted/5e88c01de83ae2ad9c536380.png",
+    "url": "/images/repairs/l08/hero-face-v2.png",
     "crops": {}
   },
   "templates/assets/9afa4639-e512-4490-8a28-def233513413/c9d774bf-4ab0-4ba5-b04e-54f91774e5c0": {
@@ -5818,7 +5818,7 @@
     "crops": {}
   },
   "templates/assets/9afa4639-e512-4490-8a28-def233513413/ff9ea3e3-227b-4156-b671-000cfabb24e0": {
-    "url": "/legacy/cinelove/inpainted/8b56bf9adf8c5e717277bc01.png",
+    "url": "/images/repairs/l08/cover-face-v2.png",
     "crops": {}
   },
   "templates/assets/9b34e155-78fc-4123-88c7-9f03fa8c6928/4f881f6b-5488-4b50-ac6e-4137479ef5ad": {
@@ -10145,44 +10145,44 @@
     "crops": {}
   },
   "/legacy/cinelove/restored/886291fa-0b1d-4006-b5d0-316839e9c488/3de1501a-feb3-40a4-bacd-9d802efb707a-crop-3_228_1018_1590.svg": {
-    "url": "/images/covers/v5/CL74/photo-clean-crop-3_228_1018_1590.svg",
+    "url": "/images/covers/v5/L74/photo-clean-crop-3_228_1018_1590.svg",
     "crops": {}
   },
   "/legacy/cinelove/restored/886291fa-0b1d-4006-b5d0-316839e9c488/3de1501a-feb3-40a4-bacd-9d802efb707a-crop-57_143_463_463.svg": {
-    "url": "/images/covers/v5/CL74/photo-clean-crop-57_143_463_463.svg",
+    "url": "/images/covers/v5/L74/photo-clean-crop-57_143_463_463.svg",
     "crops": {}
   },
   "templates/assets/886291fa-0b1d-4006-b5d0-316839e9c488/3de1501a-feb3-40a4-bacd-9d802efb707a": {
-    "url": "/images/covers/v5/CL74/photo-clean.png",
+    "url": "/images/covers/v5/L74/photo-clean.png",
     "crops": {
-      "3,228,1018,1590": "/images/covers/v5/CL74/photo-clean-crop-3_228_1018_1590.svg",
-      "57,143,463,463": "/images/covers/v5/CL74/photo-clean-crop-57_143_463_463.svg"
+      "3,228,1018,1590": "/images/covers/v5/L74/photo-clean-crop-3_228_1018_1590.svg",
+      "57,143,463,463": "/images/covers/v5/L74/photo-clean-crop-57_143_463_463.svg"
     }
   },
   "/legacy/cinelove/restored/886291fa-0b1d-4006-b5d0-316839e9c488/3de1501a-feb3-40a4-bacd-9d802efb707a.jpg": {
-    "url": "/images/covers/v5/CL74/photo-clean.png",
+    "url": "/images/covers/v5/L74/photo-clean.png",
     "crops": {}
   },
   "/legacy/cinelove/restored/886291fa-0b1d-4006-b5d0-316839e9c488/8b9a5e90-6480-4663-bf47-9189435f576e.jpg": {
-    "url": "/images/covers/v5/CL74/veil-clean.png",
+    "url": "/images/covers/v5/L74/veil-clean.png",
     "crops": {}
   },
   "templates/assets/886291fa-0b1d-4006-b5d0-316839e9c488/8b9a5e90-6480-4663-bf47-9189435f576e": {
-    "url": "/images/covers/v5/CL74/veil-clean.png",
+    "url": "/images/covers/v5/L74/veil-clean.png",
     "crops": {}
   },
   "/legacy/cinelove/restored/886291fa-0b1d-4006-b5d0-316839e9c488/db399b56-31ba-4ab7-af5a-6eadaa45acee.jpg": {
-    "url": "/images/covers/v5/CL74/seated-clean.png",
+    "url": "/images/covers/v5/L74/seated-clean.png",
     "crops": {}
   },
   "/legacy/cinelove/restored/886291fa-0b1d-4006-b5d0-316839e9c488/db399b56-31ba-4ab7-af5a-6eadaa45acee-crop-182_0_730_1095.svg": {
-    "url": "/images/covers/v5/CL74/seated-clean-182_0_730_1095.svg",
+    "url": "/images/covers/v5/L74/seated-clean-182_0_730_1095.svg",
     "crops": {}
   },
   "templates/assets/886291fa-0b1d-4006-b5d0-316839e9c488/db399b56-31ba-4ab7-af5a-6eadaa45acee": {
-    "url": "/images/covers/v5/CL74/seated-clean.png",
+    "url": "/images/covers/v5/L74/seated-clean.png",
     "crops": {
-      "182,0,730,1095": "/images/covers/v5/CL74/seated-clean-182_0_730_1095.svg"
+      "182,0,730,1095": "/images/covers/v5/L74/seated-clean-182_0_730_1095.svg"
     }
   },
   "/legacy/cinelove/inpainted/3730817ce07b2b6f427d8c8e-crop-15_55_688_1008.svg": {
@@ -11214,6 +11214,18 @@
   },
   "https://assets.cinelove.me/templates/assets/14f273ca-871c-46c4-9abc-3b2b75586ef0/7d40381c-7fa6-4542-bae7-ebc4a6e0ba06.jpg": {
     "url": "/images/covers/cleaned/batch084/view-2733.svg",
+    "crops": {}
+  },
+  "/legacy/cinelove/inpainted/8b56bf9adf8c5e717277bc01.png": {
+    "url": "/images/repairs/l08/cover-face-v2.png",
+    "crops": {}
+  },
+  "/images/covers/v5/L08/photo.png": {
+    "url": "/images/repairs/l08/cover-face-v2.png",
+    "crops": {}
+  },
+  "/legacy/cinelove/inpainted/5e88c01de83ae2ad9c536380.png": {
+    "url": "/images/repairs/l08/hero-face-v2.png",
     "crops": {}
   }
 }

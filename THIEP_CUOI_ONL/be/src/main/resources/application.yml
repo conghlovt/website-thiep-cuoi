@@ -30,11 +30,17 @@ server:
     session:
       timeout: 10m
       cookie:
+        name: LOVEA_SESSION
         http-only: true
         same-site: lax
         secure: ${OAUTH_COOKIE_SECURE:false}
 
 app:
+  admin:
+    allowed-origins: ${ADMIN_ALLOWED_ORIGINS:http://localhost:5184,http://127.0.0.1:5184}
+    cookie-secure: ${ADMIN_COOKIE_SECURE:true}
+    mfa:
+      key: ${ADMIN_MFA_KEY:}
   oauth:
     frontend-url: ${OAUTH_FRONTEND_URL:http://localhost:5183}
     callback-origin: ${OAUTH_CALLBACK_ORIGIN:${OAUTH_FRONTEND_URL:http://localhost:5183}}

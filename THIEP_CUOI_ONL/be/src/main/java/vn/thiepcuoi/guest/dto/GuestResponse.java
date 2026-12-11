@@ -13,20 +13,27 @@ public record GuestResponse(
         String groupName,
         String inviteToken,
         boolean isSent,
-        int openCount,
-        Instant createdAt
+        Integer openCount,
+        Instant createdAt,
+        Instant linkRevokedAt,
+        Instant lastOpenedAt
 ) {
     public static GuestResponse fromEntity(GuestEntity entity) {
+        return fromEntity(entity,true);
+    }
+    public static GuestResponse fromEntity(GuestEntity entity,boolean personalLinks) {
         return new GuestResponse(
                 entity.getId(),
                 entity.getInvitationId(),
                 entity.getGuestName(),
                 entity.getSalutation(),
-                entity.getGroupName(),
-                entity.getInviteToken(),
+                null,
+                personalLinks ? entity.getInviteToken() : null,
                 entity.isSent(),
-                entity.getOpenCount(),
-                entity.getCreatedAt()
+                personalLinks ? entity.getOpenCount() : null,
+                entity.getCreatedAt(),
+                personalLinks ? entity.getLinkRevokedAt() : null,
+                personalLinks ? entity.getLastOpenedAt() : null
         );
     }
 }

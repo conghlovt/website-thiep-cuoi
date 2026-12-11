@@ -138,6 +138,8 @@ export function dismissFullscreenOpeningImmediately(doc: Document): void {
 export function setSourceOpening(doc: Document, open: boolean): void {
   const win = doc.defaultView;
   if (!win) return;
+  const nativeEnvelope = doc.querySelector<HTMLElement>('[data-l53-envelope]');
+  if (nativeEnvelope) { nativeEnvelope.dispatchEvent(new win.CustomEvent(open ? 'lovea:envelope-open' : 'lovea:envelope-close')); return; }
   const cover = doc.querySelector('[data-v5-cover]');
   if (cover) {
     cover.dispatchEvent(new win.CustomEvent(open ? 'v5:open' : 'v5:close'));

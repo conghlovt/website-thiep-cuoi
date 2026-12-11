@@ -13,6 +13,12 @@ public interface WeddingInvitationRepository extends JpaRepository<WeddingInvita
 
     Optional<WeddingInvitationEntity> findByIdAndUserId(UUID id, UUID userId);
 
+    @org.springframework.data.jpa.repository.Lock(jakarta.persistence.LockModeType.PESSIMISTIC_WRITE)
+    @org.springframework.data.jpa.repository.Query("select i from WeddingInvitationEntity i where i.id = :id and i.userId = :owner")
+    Optional<WeddingInvitationEntity> findOwnedForGuestUpdate(
+            @org.springframework.data.repository.query.Param("id") UUID id,
+            @org.springframework.data.repository.query.Param("owner") UUID owner);
+
     List<WeddingInvitationEntity> findAllByUserIdOrderByUpdatedAtDesc(UUID userId);
 
     boolean existsBySlug(String slug);

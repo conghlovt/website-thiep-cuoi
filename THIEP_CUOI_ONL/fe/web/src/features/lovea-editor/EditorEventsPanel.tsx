@@ -1,3 +1,4 @@
+import { randomUuid } from '../../utils/randomUuid';
 import { ArrowDown, ArrowUp, Eye, EyeOff, Plus, Trash2 } from 'lucide-react';
 import type { LoveaSharedData } from './loveaTypes';
 import { moveWeddingEvent, orderedWeddingEvents, selectedWeddingEvent, weddingLunarLabel, WEDDING_TIMEZONE } from './editorEvents';
@@ -9,8 +10,8 @@ export function EditorEventsPanel({ shared, onChange }: { shared: LoveaSharedDat
   const active = selectedWeddingEvent(shared)?.id;
   const update = (id: string, patch: Partial<typeof events[number]>) => onChange({ events: events.map(event => event.id === id ? { ...event, ...patch } : event) });
   return <section className="editor-events-panel" aria-label="Các sự kiện độc lập">
-    <h3>Lịch của từng sự kiện</h3><p>Mỗi sự kiện có ngày, giờ và địa điểm riêng. Mặc định giờ Việt Nam (UTC+7); âm lịch theo lịch Việt Nam.</p>
-    <label>Múi giờ chính<input list="editor-timezones" value={shared.timezone || WEDDING_TIMEZONE} onChange={event => onChange({ timezone: event.target.value })} placeholder="Asia/Ho_Chi_Minh" /></label>
+    <h3>Sự kiện khác</h3>
+    <label>Múi giờ<input list="editor-timezones" value={shared.timezone || WEDDING_TIMEZONE} onChange={event => onChange({ timezone: event.target.value })} placeholder="Asia/Ho_Chi_Minh" /></label>
     <datalist id="editor-timezones">{[WEDDING_TIMEZONE, 'Asia/Tokyo', 'Asia/Seoul', 'Asia/Singapore', 'Australia/Sydney', 'Europe/Paris', 'Europe/London', 'America/New_York', 'America/Los_Angeles', 'UTC'].map(zone => <option key={zone} value={zone} />)}</datalist>
     {events.map((event, index) => <fieldset key={event.id}><legend>{event.title || `Sự kiện ${index + 1}`}</legend>
       <div className="editor-event-utilities">
@@ -39,6 +40,6 @@ export function EditorEventsPanel({ shared, onChange }: { shared: LoveaSharedDat
       {event.isVisible === false && <p>Sự kiện và các mục đã liên kết đang ẩn; khách không thể chọn sự kiện này trong RSVP. Dữ liệu vẫn được giữ.</p>}
       <div className="editor-event-actions"><label className="editor-event-check"><input type="radio" name="calendar-event" disabled={event.isVisible === false} checked={active === event.id} onChange={() => onChange({ activeEventId: event.id })} />Dùng cho lịch & đếm ngược</label><button type="button" aria-label={`Xóa sự kiện ${event.title}`} onClick={() => onChange({ events: events.filter(item => item.id !== event.id), ...(active === event.id ? { activeEventId: events.find(item => item.id !== event.id && item.isVisible !== false)?.id || 'main' } : {}) })}><Trash2 size={16} /></button></div>
     </fieldset>)}
-    <button type="button" className="editor-event-add" onClick={() => { const id = crypto.randomUUID(); onChange({ events: [...events, { id, title: '', date: shared.weddingDate, time: '', venue: '', address: '', eventType: 'custom', displayOrder: Math.max(-1, ...events.map((event, index) => event.displayOrder ?? index)) + 1, isVisible: true, syncWithMainDate: true, timezone: shared.timezone || WEDDING_TIMEZONE }], ...(!events.some(event => event.isVisible !== false) ? { activeEventId: id } : {}) }); }}><Plus size={16} />Thêm sự kiện</button>
+    <button type="button" className="editor-event-add" onClick={() => { const id = randomUuid(); onChange({ events: [...events, { id, title: '', date: shared.weddingDate, time: '', venue: '', address: '', eventType: 'custom', displayOrder: Math.max(-1, ...events.map((event, index) => event.displayOrder ?? index)) + 1, isVisible: true, syncWithMainDate: true, timezone: shared.timezone || WEDDING_TIMEZONE }], ...(!events.some(event => event.isVisible !== false) ? { activeEventId: id } : {}) }); }}><Plus size={16} />Thêm sự kiện</button>
   </section>;
 }

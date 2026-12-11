@@ -1,3 +1,4 @@
+import { TablePager, useTablePage, exportRecordRows } from '../../components/ui/TablePager';
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Copy, Search } from 'lucide-react';
@@ -38,11 +39,13 @@ export function InvitationsListPage() {
     });
   }, [query, state.customers, state.invitations, statusFilter]);
 
-  const copyPublicUrl = (slug: string) => {
+  const copyPublicUrl = async (slug: string) => {
     const fullUrl = publicInvitationUrl(state.settings.general.publicDomain, slug);
-    navigator.clipboard?.writeText(fullUrl).catch(() => undefined);
-    notify(`Đã sao chép đường dẫn /${slug}`, 'info');
+    try { await navigator.clipboard.writeText(fullUrl); notify(`Đã sao chép đường dẫn /${slug}`, 'info'); }
+    catch { notify('Chưa sao chép được. Hãy sao chép đường dẫn thủ công.', 'warning'); }
   };
+
+  const page = useTablePage(filtered, query + statusFilter);
 
   return (
     <div className="space-y-5">
@@ -101,7 +104,7 @@ export function InvitationsListPage() {
                 </tr>
               </thead>
               <tbody className="glass-divide">
-                {filtered.map((inv) => {
+                {page.items.map((inv) => {
                   const order = state.orders.find((o) => o.id === inv.orderId);
                   const { tone: statusTone, label: statusLabel } = getInvitationStatusMeta(inv.status);
 
@@ -168,6 +171,7 @@ export function InvitationsListPage() {
           </div>
         )}
       </section>
+      <TablePager page={page} fileName="lovea-InvitationsListPage" exportRows={exportRecordRows(filtered)} />
     </div>
   );
 }

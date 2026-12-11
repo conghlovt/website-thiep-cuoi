@@ -1,5 +1,6 @@
+import { TablePager, useTablePage, exportRecordRows } from '../../components/ui/TablePager';
 import { useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { Check, Search } from 'lucide-react';
 import { useAdminStore } from '../../store/AdminStoreContext';
 import type { OrderStatus } from '../../types/admin';
@@ -9,12 +10,13 @@ import { EmptyState } from '../../components/ui/EmptyState';
 import { GlassSegmented } from '../../components/ui/GlassSegmented';
 
 export function OrdersListPage() {
-  const { state, confirmOrderPayment } = useAdminStore();
+  const { state } = useAdminStore();
+  const navigate = useNavigate();
   const [query, setQuery] = useState('');
   const [statusFilter, setStatusFilter] = useState<'ALL' | OrderStatus>('ALL');
 
   const counts = useMemo(() => {
-    const paid = state.orders.filter((o) => o.paymentStatus === 'PAID').length;
+    const paid = state.orders.filter((o) => ['PAID', 'PARTIALLY_REFUNDED'].includes(o.paymentStatus)).length;
     const pending = state.orders.filter((o) => o.paymentStatus === 'PENDING').length;
     const refunded = state.orders.filter((o) => o.paymentStatus === 'REFUNDED').length;
     const cancelled = state.orders.filter((o) => o.paymentStatus === 'CANCELLED').length;
@@ -24,7 +26,7 @@ export function OrdersListPage() {
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     return state.orders.filter((ord) => {
-      if (statusFilter !== 'ALL' && ord.paymentStatus !== statusFilter) return false;
+      if (statusFilter !== 'ALL' && ord.paymentStatus !== statusFilter && !(statusFilter === 'PAID' && ord.paymentStatus === 'PARTIALLY_REFUNDED')) return false;
       if (!q) return true;
       const customer = state.customers.find((c) => c.id === ord.customerId);
       return (
@@ -35,6 +37,8 @@ export function OrdersListPage() {
       );
     });
   }, [query, state.customers, state.orders, statusFilter]);
+
+  const page = useTablePage(filtered, query + statusFilter);
 
   return (
     <div className="space-y-5">
@@ -63,6 +67,9 @@ export function OrdersListPage() {
             onChange={setStatusFilter}
             options={[
               { id: 'ALL', label: `Tất cả (${state.orders.length})` },
+              { id: 'REVIEW_REQUIRED', label: 'Cần đối soát' },
+              { id: 'EXPIRED', label: 'Hết hạn' },
+              { id: 'FAILED', label: 'Không thành công' },
               { id: 'PENDING', label: `Chờ tiền (${counts.pending})` },
               { id: 'PAID', label: `Đã thu (${counts.paid})` },
               { id: 'REFUNDED', label: `Đã hoàn (${counts.refunded})` },
@@ -97,7 +104,7 @@ export function OrdersListPage() {
                 </tr>
               </thead>
               <tbody className="glass-divide">
-                {filtered.map((ord) => {
+                {page.items.map((ord) => {
                   const customer = state.customers.find((c) => c.id === ord.customerId);
                   const invitation = state.invitations.find((i) => i.id === ord.invitationId);
                   const { tone: statusTone, label: statusLabel } = getOrderStatusMeta(
@@ -157,7 +164,7 @@ export function OrdersListPage() {
                           {ord.paymentStatus === 'PENDING' ? (
                             <button
                               type="button"
-                              onClick={() => confirmOrderPayment(ord.id)}
+                              onClick={() => navigate(`/admin/orders/${ord.id}`)}
                               className="glass-btn-soft inline-flex items-center gap-1 px-3 py-1.5 text-xs cursor-pointer"
                             >
                               <Check className="h-3.5 w-3.5" />
@@ -177,6 +184,7 @@ export function OrdersListPage() {
           </div>
         )}
       </section>
+      <TablePager page={page} fileName="lovea-OrdersListPage" exportRows={exportRecordRows(filtered)} />
     </div>
   );
 }

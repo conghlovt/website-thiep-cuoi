@@ -1,17 +1,27 @@
 {
   "name": "frontend",
   "private": true,
+  "overrides": {
+    "exceljs": {
+      "unzipper": "0.12.5",
+      "uuid": "11.1.1"
+    }
+  },
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "start": "node tooling/servePublishedSite.mjs",
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview"
   },
   "dependencies": {
+    "@mediapipe/tasks-vision": "1.3.0",
     "@nghiavuive/lunar_date_vi": "2.0.1",
     "@tailwindcss/vite": "^4.3.4",
+    "exceljs": "^4.4.0",
+    "html-to-image": "^1.11.13",
     "lucide-react": "^1.67.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",

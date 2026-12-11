@@ -7,6 +7,7 @@
 import { applyPerTemplateAnimations, checkPerTemplateScrollReveals } from './animations/animationEngine';
 import { ensureTemplateFonts, getTemplateFontState } from './fonts/templateFontLoader';
 import type { TemplateImageOverrides } from './templateCleanImages';
+import { removeTemplateProviderBrand } from './templateProviderBrand';
 import { applySourceTemplate, getSourceTemplate } from './sourceTemplateRuntime';
 import { LOVEA_OPENING_TRIGGERS, dismissFullscreenOpeningImmediately, hasFullscreenOpeningOverlay, setSourceOpening, waitForSourceOpeningComplete } from './sourceOpening';
 
@@ -81,6 +82,7 @@ export function stripLegacyBrandTextNodes(doc: Document): void {
 export function cleanTemplateWatermarks(doc: Document) {
   if (!doc || !doc.body) return;
   applySourceTemplate(doc);
+  removeTemplateProviderBrand(doc);
   stripLegacyBrandTextNodes(doc);
   const fontsReady = ensureTemplateFonts(doc);
 

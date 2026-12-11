@@ -11,17 +11,24 @@ import {
   getOrderStatusMeta,
 } from '../../utils/formatters';
 import { StatusBadge } from '../../components/ui/StatusBadge';
+import type { PlanCode } from '../../types/admin';
+import { hasVerifiedPayment, verifiedCustomerSpend } from '../../utils/customerPayments';
+import { CustomerPackagePanel } from './CustomerPackagePanel';
 
 export function CustomerDetailPage() {
   const { id } = useParams<{ id: string }>();
-  const { state, updateCustomerNotes } = useAdminStore();
+  const { state, updateCustomerNotes, updateCustomer,adjustPackage } = useAdminStore();
 
   const customer = state.customers.find((c) => c.id === id);
   const [notes, setNotes] = useState(customer?.notes || '');
+  const [noteReason, setNoteReason] = useState('');
+  const [reason, setReason] = useState(''), [nextPlan, setNextPlan] = useState<PlanCode|''>(customer&&['FREE','BASIC','VIP'].includes(customer.currentPlan)?customer.currentPlan:'');
+  const [packageConfirmed,setPackageConfirmed]=useState(false);
 
   useEffect(() => {
     if (customer) setNotes(customer.notes);
   }, [customer]);
+  useEffect(() => { if (customer) setNextPlan(['FREE','BASIC','VIP'].includes(customer.currentPlan)?customer.currentPlan:''); }, [customer?.id, customer?.currentPlan]);
 
   if (!customer) {
     return (
@@ -36,14 +43,13 @@ export function CustomerDetailPage() {
 
   const invitations = state.invitations.filter((i) => i.customerId === customer.id);
   const orders = state.orders.filter((o) => o.customerId === customer.id);
-  const totalSpent = orders
-    .filter((o) => o.paymentStatus === 'PAID')
-    .reduce((sum, o) => sum + o.amountVnd, 0);
+  const totalSpent = verifiedCustomerSpend(orders);
+  const unverified = orders.filter(order => ['PAID', 'PARTIALLY_REFUNDED', 'REFUNDED'].includes(order.paymentStatus) && !hasVerifiedPayment(order)).length;
 
   return (
     <div className="space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-4">
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-3 min-w-0">
           <Link
             to="/admin/customers"
             aria-label="Quay về danh sách khách hàng"
@@ -51,7 +57,7 @@ export function CustomerDetailPage() {
           >
             <ArrowLeft className="h-4 w-4" />
           </Link>
-          <div>
+          <div className="min-w-0">
             <div className="flex flex-wrap items-center gap-2.5">
               <h1 className="text-xl sm:text-[1.75rem] font-bold leading-snug break-words">{customer.fullName}</h1>
               <StatusBadge
@@ -59,7 +65,7 @@ export function CustomerDetailPage() {
                 tone={customer.currentPlan === 'PREMIUM' ? 'accent' : customer.currentPlan === 'BASIC' ? 'info' : 'neutral'}
               />
             </div>
-            <p className="mt-0.5 text-sm tabular-nums" style={{ color: 'var(--lg-ink-secondary)' }}>
+            <p className="mt-0.5 text-sm tabular-nums break-all" style={{ color: 'var(--lg-ink-secondary)' }}>
               {customer.phone} · {customer.email} · Ngày cưới {customer.weddingDateLabel}
             </p>
           </div>
@@ -84,9 +90,10 @@ export function CustomerDetailPage() {
             </div>
           </dl>
 
+          {unverified > 0 && <p className="text-sm" style={{ color: 'var(--lg-ink-secondary)' }}>Có {unverified} đơn lịch sử chưa có chứng từ đối soát, chưa tính vào tổng đã thu.</p>}
           <div>
-            <label className="block text-xs font-semibold mb-1.5">Ghi chú chăm sóc khách hàng (nội bộ)</label>
-            <textarea
+            <label htmlFor="field-customerdetailpage-1" className="block text-xs font-semibold mb-1.5">Ghi chú chăm sóc khách hàng (nội bộ)</label>
+            <textarea id="field-customerdetailpage-1"
               rows={4}
               value={notes}
               onChange={(e) => setNotes(e.target.value)}
@@ -94,13 +101,16 @@ export function CustomerDetailPage() {
             />
             <button
               type="button"
-              onClick={() => updateCustomerNotes(customer.id, notes)}
+              disabled={!noteReason.trim()}
+              onClick={() => { void updateCustomerNotes(customer.id, notes, noteReason); }}
               className="glass-btn-primary mt-3 inline-flex items-center gap-1.5 px-4 py-2 text-sm cursor-pointer"
             >
               <Save className="h-4 w-4" />
               Lưu ghi chú
             </button>
+            <label className="block mt-3 text-xs font-semibold">Lý do lưu ghi chú<input value={noteReason} onChange={event => setNoteReason(event.target.value)} required maxLength={1000} className="glass-input block w-full mt-2 px-3 py-2 text-sm" /></label>
           </div>
+          <form className="pt-5 glass-border-t space-y-4" onSubmit={async event => { event.preventDefault(); if (packageConfirmed && nextPlan && await adjustPackage(customer.id, { action: 'ACTIVATE', planCode: nextPlan, reason, confirmed: true })) { setReason('');setPackageConfirmed(false); } }}><h2 className="text-lg font-semibold">Hỗ trợ tài khoản khách hàng</h2><p className="text-xs" style={{ color: 'var(--lg-ink-secondary)' }}>Trạng thái: {customer.accountStatus || 'Chưa ghi nhận'}. Điều chỉnh quyền sử dụng cần lý do và được ghi lịch sử.</p><label className="block text-xs font-semibold">Lý do hỗ trợ<input required maxLength={1000} value={reason} onChange={event => setReason(event.target.value)} className="glass-input block w-full mt-2 px-3 py-2 text-sm" /></label><label className="block text-xs font-semibold">Gói cấp quyền<select value={nextPlan} onChange={event => setNextPlan(event.target.value as PlanCode)} className="glass-input block w-full mt-2 px-3 py-2 text-sm"><option value="" disabled>Chọn gói cấp mới</option>{state.plans.filter(plan=>['FREE','BASIC','VIP'].includes(plan.code)).map(plan => <option key={plan.code} value={plan.code}>{plan.name}</option>)}</select></label><label className="block text-xs"><input type="checkbox" checked={packageConfirmed} onChange={e=>setPackageConfirmed(e.target.checked)}/> Tôi xác nhận điều chỉnh quyền sử dụng; thao tác này không ghi nhận khoản thanh toán.</label><div className="flex flex-wrap gap-2"><button disabled={!packageConfirmed||!nextPlan||reason.trim().length<5} className="glass-btn-primary px-3 py-2 text-xs">Cập nhật quyền sử dụng</button><button type="button" className="glass-btn-secondary px-3 py-2 text-xs" disabled={!reason.trim()} onClick={() => { void updateCustomer(customer.id, 'status', { accountStatus: customer.accountStatus === 'ACTIVE' ? 'LOCKED' : 'ACTIVE', reason }); }}>{customer.accountStatus === 'ACTIVE' ? 'Khóa tài khoản' : 'Mở khóa tài khoản'}</button></div></form>
         </section>
 
         <section className="lg:col-span-7 glass-panel p-5 sm:p-6 space-y-6">
@@ -145,7 +155,7 @@ export function CustomerDetailPage() {
             <h2 className="text-lg font-semibold mb-3">Lịch sử đơn hàng ({orders.length})</h2>
             {orders.length === 0 ? (
               <p className="text-sm" style={{ color: 'var(--lg-ink-muted)' }}>
-                Khách hàng đang sử dụng gói miễn phí, chưa có đơn phát sinh.
+                Chưa có đơn hàng được ghi nhận cho khách hàng này.
               </p>
             ) : (
               <div className="glass-divide">
@@ -157,13 +167,13 @@ export function CustomerDetailPage() {
                       to={`/admin/orders/${ord.id}`}
                       className="py-3 flex items-center justify-between gap-3 glass-row-hover rounded-lg px-2"
                     >
-                      <div>
-                        <div className="font-code font-semibold text-sm">{ord.orderCode}</div>
+                      <div className="min-w-0">
+                        <div className="font-code font-semibold text-sm break-all">{ord.orderCode}</div>
                         <div className="text-xs tabular-nums" style={{ color: 'var(--lg-ink-muted)' }}>
                           Gói {ord.planCode} · {formatDateTime(ord.createdAt)}
                         </div>
                       </div>
-                      <div className="flex flex-col items-end gap-0.5 tabular-nums">
+                      <div className="flex flex-col items-end gap-0.5 tabular-nums shrink-0">
                         <div className="font-semibold text-sm">{formatVnd(ord.amountVnd)}</div>
                         <StatusBadge label={ordStatus.label} tone={ordStatus.tone} />
                       </div>
@@ -175,6 +185,7 @@ export function CustomerDetailPage() {
           </div>
         </section>
       </div>
+      <CustomerPackagePanel userId={customer.id} />
     </div>
   );
 }

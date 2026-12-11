@@ -10,7 +10,7 @@ import { GlassSegmented } from '../../components/ui/GlassSegmented';
 type TriageFilter = 'ALL' | 'PAYMENT' | 'PUBLISH_ERROR' | 'REFUND';
 
 export function OverviewPage() {
-  const { state, confirmOrderPayment, fixAndRepublishInvitation } = useAdminStore();
+  const { state } = useAdminStore();
   const navigate = useNavigate();
   const [triageFilter, setTriageFilter] = useState<TriageFilter>('ALL');
 
@@ -23,7 +23,7 @@ export function OverviewPage() {
     [state.invitations]
   );
   const refundRequests = useMemo(
-    () => state.orders.filter((o) => o.paymentStatus === 'PAID' && o.refundRequested),
+    () => state.orders.filter((o) => ['PAID', 'PARTIALLY_REFUNDED'].includes(o.paymentStatus) && o.refundRequested),
     [state.orders]
   );
 
@@ -60,7 +60,7 @@ export function OverviewPage() {
         <div>
           <h1 className="text-[1.75rem] font-bold leading-tight">Tổng quan</h1>
           <p className="mt-0.5 text-xs" style={{ color: 'var(--lg-ink-muted)' }}>
-            Dữ liệu mẫu lưu cục bộ trên trình duyệt
+            Dữ liệu từ máy chủ Lovea
           </p>
         </div>
 
@@ -79,7 +79,7 @@ export function OverviewPage() {
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
           <div className="lg:border-r lg:pr-5" style={{ borderColor: 'var(--lg-hairline)' }}>
             <div className="text-xs" style={{ color: 'var(--lg-ink-muted)' }}>
-              Doanh thu ròng tháng
+              Doanh thu ròng đã ghi nhận
             </div>
             <div className="mt-1 text-lg sm:text-xl font-bold tabular-nums whitespace-nowrap">
               {formatVnd(metrics.netRevenue)}
@@ -136,7 +136,7 @@ export function OverviewPage() {
         {totalTriage === 0 ? (
           <EmptyState
             title="Không còn việc tồn đọng"
-            description="Tất cả đơn VietQR đã đối soát và mọi thiệp khách đang hoạt động bình thường."
+            description="Không có đơn chờ thanh toán hoặc lỗi xuất bản được ghi nhận."
             actionLabel="Mở danh sách mẫu thiệp"
             onAction={() => navigate('/admin/templates')}
           />
@@ -176,7 +176,7 @@ export function OverviewPage() {
                       <td className="py-3.5 pl-3 text-right whitespace-nowrap">
                         <button
                           type="button"
-                          onClick={() => confirmOrderPayment(order.id)}
+                          onClick={() => navigate(`/admin/orders/${order.id}`)}
                           className="glass-btn-soft inline-flex items-center gap-1.5 px-3 py-1.5 text-xs cursor-pointer"
                         >
                           <Check className="h-3.5 w-3.5" />
@@ -209,12 +209,7 @@ export function OverviewPage() {
                       <td className="py-3.5 pl-3 text-right whitespace-nowrap">
                         <button
                           type="button"
-                          onClick={() =>
-                            fixAndRepublishInvitation(
-                              inv.id,
-                              inv.publishError?.code === 'ERR_SLUG_CONFLICT' ? `${inv.slug}-2027` : undefined
-                            )
-                          }
+                          onClick={() => navigate(`/admin/invitations/${inv.id}`)}
                           className="glass-btn-soft inline-flex items-center gap-1.5 px-3 py-1.5 text-xs cursor-pointer"
                         >
                           <Wrench className="h-3.5 w-3.5" />

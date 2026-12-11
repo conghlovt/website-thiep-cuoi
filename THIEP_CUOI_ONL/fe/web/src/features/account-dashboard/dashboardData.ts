@@ -1,3 +1,4 @@
+import { randomUuid } from '../../utils/randomUuid';
 import { getStoredToken } from '../../services/apiClient';
 import { invitationService, type WeddingInvitationDto } from '../../services/invitationService';
 import { getLoveaPageById, loadAllLoveaPages, upsertLoveaPage } from '../lovea-editor/loveaAutosave';
@@ -84,7 +85,7 @@ export async function restoreDashboardInvitation(item: DashboardInvitation): Pro
   const latest = loadAllLoveaPages();
   const alreadyRestored = latest.find(page => page.backendId === server.id);
   if (alreadyRestored) return `/editor/${encodeURIComponent(alreadyRestored.pageId)}`;
-  const pageId = latest.some(page => page.pageId === canvas.pageId) ? `cl_restore_${crypto.randomUUID()}` : canvas.pageId;
+  const pageId = latest.some(page => page.pageId === canvas.pageId) ? `cl_restore_${randomUuid()}` : canvas.pageId;
   const restored = await cloudInvitationRecord(server, pageId);
   if (getStoredToken() !== token) throw new Error('Tài khoản đã thay đổi. Vui lòng mở lại danh sách thiệp.');
   const persisted = upsertLoveaPage(restored);

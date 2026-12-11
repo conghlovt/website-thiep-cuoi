@@ -36,6 +36,9 @@ public class UserEntity {
     @Column(name = "role", nullable = false, length = 30)
     private String role;
 
+    @Column(name = "account_status", nullable = false, length = 20)
+    private String accountStatus = "ACTIVE";
+
     @Column(name = "plan_tier", nullable = false, length = 30)
     private String planTier;
 
@@ -120,6 +123,18 @@ public class UserEntity {
 
     public void setRole(String role) {
         this.role = role;
+    }
+
+    public String getAccountStatus() {
+        return accountStatus;
+    }
+
+    public void setAccountStatus(String accountStatus) {
+        this.accountStatus = accountStatus;
+    }
+
+    public boolean canAuthenticate() {
+        return "ACTIVE".equals(accountStatus) && ("OWNER".equals(role) || "USER".equals(role));
     }
 
     public String getPlanTier() {

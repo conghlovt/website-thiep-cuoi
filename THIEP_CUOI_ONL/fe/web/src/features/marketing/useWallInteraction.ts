@@ -21,7 +21,7 @@ export function useWallInteraction(section: RefObject<HTMLElement | null>) {
       timer = undefined;
       candidate = null;
     };
-    const stopPreviews = () => root.querySelectorAll<HTMLElement>('[data-card-preview]:not([data-card-preview="idle"])')
+    const stopPreviews = () => root.querySelectorAll<HTMLElement>('[data-card-preview]:not([data-card-preview="CLOSED"])')
       .forEach(card => card.dispatchEvent(new Event('card-preview-cancel')));
     const scroll = (event: Event) => {
       blockedUntil = performance.now() + SCROLL_SETTLE;
@@ -63,7 +63,7 @@ export function useWallInteraction(section: RefObject<HTMLElement | null>) {
         cancelIntent();
         return;
       }
-      if (candidate === card || card.dataset.cardPreview !== 'idle') return;
+      if (candidate === card || card.dataset.cardPreview !== 'PAUSED') return;
       cancelIntent();
       candidate = card;
       timer = setTimeout(() => {

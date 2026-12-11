@@ -1,0 +1,175 @@
+{
+  "provider": "Google Fonts",
+  "stylesheet": "https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap",
+  "license": "SIL Open Font License 1.1",
+  "fonts": [
+    {
+      "filename": "be-vietnam-pro-400-vietnamese.woff2",
+      "family": "Be Vietnam Pro",
+      "weight": "400",
+      "subset": "vietnamese",
+      "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVPSTAyLFyeg_IDWvOJmVES_Hw4BXoKZA.woff2"
+    },
+    {
+      "filename": "be-vietnam-pro-400-latin-ext.woff2",
+      "family": "Be Vietnam Pro",
+      "weight": "400",
+      "subset": "latin-ext",
+      "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVPSTAyLFyeg_IDWvOJmVES_Hw5BXoKZA.woff2"
+    },
+    {
+      "filename": "be-vietnam-pro-400-latin.woff2",
+      "family": "Be Vietnam Pro",
+      "weight": "400",
+      "subset": "latin",
+      "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVPSTAyLFyeg_IDWvOJmVES_Hw3BXo.woff2"
+    },
+    {
+      "filename": "be-vietnam-pro-500-vietnamese.woff2",
+      "family": "Be Vietnam Pro",
+      "weight": "500",
+      "subset": "vietnamese",
+      "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVMSTAyLFyeg_IDWvOJmVES_HTEJm86Rb0bcw.woff2"
+    },
+    {
+      "filename": "be-vietnam-pro-500-latin-ext.woff2",
+      "family": "Be Vietnam Pro",
+      "weight": "500",
+      "subset": "latin-ext",
+      "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVMSTAyLFyeg_IDWvOJmVES_HTEJm87Rb0bcw.woff2"
+    },
+    {
+      "filename": "be-vietnam-pro-500-latin.woff2",
+      "family": "Be Vietnam Pro",
+      "weight": "500",
+      "subset": "latin",
+      "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVMSTAyLFyeg_IDWvOJmVES_HTEJm81Rb0.woff2"
+    },
+    {
+      "filename": "be-vietnam-pro-600-vietnamese.woff2",
+      "family": "Be Vietnam Pro",
+      "weight": "600",
+      "subset": "vietnamese",
+      "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVMSTAyLFyeg_IDWvOJmVES_HToIW86Rb0bcw.woff2"
+    },
+    {
+      "filename": "be-vietnam-pro-600-latin-ext.woff2",
+      "family": "Be Vietnam Pro",
+      "weight": "600",
+      "subset": "latin-ext",
+      "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVMSTAyLFyeg_IDWvOJmVES_HToIW87Rb0bcw.woff2"
+    },
+    {
+      "filename": "be-vietnam-pro-600-latin.woff2",
+      "family": "Be Vietnam Pro",
+      "weight": "600",
+      "subset": "latin",
+      "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVMSTAyLFyeg_IDWvOJmVES_HToIW81Rb0.woff2"
+    },
+    {
+      "filename": "be-vietnam-pro-700-vietnamese.woff2",
+      "family": "Be Vietnam Pro",
+      "weight": "700",
+      "subset": "vietnamese",
+      "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVMSTAyLFyeg_IDWvOJmVES_HSMIG86Rb0bcw.woff2"
+    },
+    {
+      "filename": "be-vietnam-pro-700-latin-ext.woff2",
+      "family": "Be Vietnam Pro",
+      "weight": "700",
+      "subset": "latin-ext",
+      "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVMSTAyLFyeg_IDWvOJmVES_HSMIG87Rb0bcw.woff2"
+    },
+    {
+      "filename": "be-vietnam-pro-700-latin.woff2",
+      "family": "Be Vietnam Pro",
+      "weight": "700",
+      "subset": "latin",
+      "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVMSTAyLFyeg_IDWvOJmVES_HSMIG81Rb0.woff2"
+    },
+    {
+      "filename": "jetbrains-mono-400-cyrillic-ext.woff2",
+      "family": "JetBrains Mono",
+      "weight": "400",
+      "subset": "cyrillic-ext",
+      "source": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx3cwhsk.woff2"
+    },
+    {
+      "filename": "jetbrains-mono-400-cyrillic.woff2",
+      "family": "JetBrains Mono",
+      "weight": "400",
+      "subset": "cyrillic",
+      "source": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxTcwhsk.woff2"
+    },
+    {
+      "filename": "jetbrains-mono-400-greek.woff2",
+      "family": "JetBrains Mono",
+      "weight": "400",
+      "subset": "greek",
+      "source": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxPcwhsk.woff2"
+    },
+    {
+      "filename": "jetbrains-mono-400-vietnamese.woff2",
+      "family": "JetBrains Mono",
+      "weight": "400",
+      "subset": "vietnamese",
+      "source": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx_cwhsk.woff2"
+    },
+    {
+      "filename": "jetbrains-mono-400-latin-ext.woff2",
+      "family": "JetBrains Mono",
+      "weight": "400",
+      "subset": "latin-ext",
+      "source": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx7cwhsk.woff2"
+    },
+    {
+      "filename": "jetbrains-mono-400-latin.woff2",
+      "family": "JetBrains Mono",
+      "weight": "400",
+      "subset": "latin",
+      "source": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwg.woff2"
+    },
+    {
+      "filename": "jetbrains-mono-500-cyrillic-ext.woff2",
+      "family": "JetBrains Mono",
+      "weight": "500",
+      "subset": "cyrillic-ext",
+      "source": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx3cwhsk.woff2"
+    },
+    {
+      "filename": "jetbrains-mono-500-cyrillic.woff2",
+      "family": "JetBrains Mono",
+      "weight": "500",
+      "subset": "cyrillic",
+      "source": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxTcwhsk.woff2"
+    },
+    {
+      "filename": "jetbrains-mono-500-greek.woff2",
+      "family": "JetBrains Mono",
+      "weight": "500",
+      "subset": "greek",
+      "source": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxPcwhsk.woff2"
+    },
+    {
+      "filename": "jetbrains-mono-500-vietnamese.woff2",
+      "family": "JetBrains Mono",
+      "weight": "500",
+      "subset": "vietnamese",
+      "source": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx_cwhsk.woff2"
+    },
+    {
+      "filename": "jetbrains-mono-500-latin-ext.woff2",
+      "family": "JetBrains Mono",
+      "weight": "500",
+      "subset": "latin-ext",
+      "source": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx7cwhsk.woff2"
+    },
+    {
+      "filename": "jetbrains-mono-500-latin.woff2",
+      "family": "JetBrains Mono",
+      "weight": "500",
+      "subset": "latin",
+      "source": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwg.woff2"
+    }
+  ]
+}

@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { isQuickWeddingPhoto } from './weddingPhotoRoles';
 import { ChevronDown, Image as ImageIcon } from 'lucide-react';
 import type { LoveaNodeMeta, LoveaNodeOverride } from './loveaTypes';
 import { resolveEditorImageUrl } from './editorMedia';
@@ -12,7 +13,7 @@ interface EditorPhotoTrayProps {
 
 export function EditorPhotoTray({ nodes, designState, selectedNodeId, onSelectNode }: EditorPhotoTrayProps) {
   const [hoveredSlotNodeId, setHoveredSlotNodeId] = useState<string | null>(null);
-  const photos = nodes.filter(node => node.type === 'photo');
+  const photos = nodes.filter(isQuickWeddingPhoto);
   if (photos.length === 0) return null;
 
   return (
@@ -26,8 +27,8 @@ export function EditorPhotoTray({ nodes, designState, selectedNodeId, onSelectNo
           {photos
             .map((photoNode, idx) => {
               const slotNum = photoNode.photoSlotIndex || idx + 1;
-              const isCover = slotNum === 1;
-              const slotTitle = isCover ? 'Ảnh bìa' : `Ảnh ${String(slotNum).padStart(2, '0')}`;
+              const isCover = photoNode.photoRole === 'cover-couple';
+              const slotTitle = isCover ? 'Ảnh bìa' : photoNode.label || `Ảnh ${String(slotNum).padStart(2, '0')}`;
               const isSelected = selectedNodeId === photoNode.nodeId;
               const isHovered = hoveredSlotNodeId === photoNode.nodeId;
               const overrideImg = designState[photoNode.nodeId]?.imageUrl;

@@ -1,8 +1,13 @@
+import { displayTemplateCode } from '../../utils/displayTemplateCode';
+import { publicSiteUrl } from '../../utils/publicSiteUrl';
+import { isLocalShareUrl } from '../../utils/siteOrigin';
 import React, { useCallback, useEffect, useLayoutEffect, useId, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { equalDesignState, expandDateBindings, sharedPatchBindings } from './editorBindings';
 import { EditorPhotoTray } from './EditorPhotoTray';
 import { EditorMediaLibrary } from './EditorMediaLibrary';
+import { EditorQuickPhotos } from './EditorQuickPhotos';
+import { replaceQuickPhotos } from './quickPhotoReplacement';
 import { editorMediaIds, hydrateEditorMedia, migrateBase64Media, resolveEditorImageUrl, uploadEditorMedia } from './editorMedia';
 import { EditorEventsPanel } from './EditorEventsPanel';
 import { EditorEventBinding } from './EditorEventBinding';
@@ -34,6 +39,8 @@ import { useEditorAccountScope } from './useEditorAccountScope';
 import { useEditorTemplateManifest } from './useEditorTemplateManifest';
 import { useEditorDocument } from './useEditorDocument';
 import { EditorToolbar } from './EditorToolbar';
+import { EditorMobileTools } from './EditorMobileTools';
+import { canFeature, useAccountPackage } from '../../services/accountPackageService';
 import { EditorPanel } from './EditorPanel';
 import { EditorModal } from './EditorModal';
 import { adoptGuestEditorCopy, hasGuestEditorPage, hasLegacyEditorPage, recoverLegacyEditorCopy } from './editorRecovery';
@@ -43,6 +50,7 @@ import { EditorToast } from './EditorToast';
 import { useEditorViewport } from './useEditorViewport';
 import './editor-workspace.css';
 import './editor-preview.css';
+import './editor-refinement.css';
 import {
   AlertTriangle,
   AlignCenter,
@@ -62,10 +70,7 @@ import {
   ExternalLink,
   Eye,
   EyeOff,
-  FolderKanban,
-  Gift,
   Heart,
-  Trash2,
   History,
   Image as ImageIcon,
   Layers,
@@ -106,7 +111,6 @@ import {
 } from '../invitation/templateDomSync';
 import { WEDDING_TEMPLATES } from '../../services/catalogData';
 import type { WeddingTemplate } from '../../types/domain';
-import { generateQrSvgDataUrl } from '../../utils/qrCode';
 import {
   AUTOSAVE_INTERVAL_MS,
   createDefaultSharedData,
@@ -128,12 +132,10 @@ import {
   deriveWeddingDateFields,
   downloadWeddingIcsFile,
   extractInitialSharedDataFromNodes,
-  getBankQrImageUrl,
   getNodeElements,
   highlightSelectedNodeOnCanvas,
   injectLoveaEditorStyles,
   isLikelyAddressOrMapNode,
-  openLoveaGiftQrModal,
   scanLoveaNodes,
   scrollCanvasPosition,
   scrollCanvasToNode,
@@ -457,6 +459,8 @@ export function LoveaEditorPage() {
 }
 
 function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
+  const packageRights=useAccountPackage();
+  const [exporting,setExporting]=useState(false);
   const previewToolsId = useId();
   const { templateId, pageId } = useParams<{ templateId?: string; pageId?: string }>();
   const navigate = useNavigate();
@@ -475,7 +479,8 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
   const [nodes, setNodes] = useState<LoveaNodeMeta[]>([]);
   const [selectedNodeId, setSelectedNodeId] = useState<string | null>(null);
   const workspace = useEditorWorkspace(page?.pageId);
-  const { tool: leftTab, setTool: setLeftTab, advanced: isAdvancedMode, setAdvanced: setIsAdvancedMode } = workspace;
+  const { tool: leftTab, setTool: setLeftTab, advanced: savedAdvancedMode, setAdvanced: setIsAdvancedMode } = workspace;
+  const isAdvancedMode=savedAdvancedMode&&canFeature(packageRights.package,'invitation.customization.advanced');
   const [rightTab, setRightTab] = useState<RightInspectorTab>('node');
   const [layerFilter, setLayerFilter] = useState<'all' | 'text' | 'photo'>('all');
   const [searchQuery, setSearchQuery] = useState<string>('');
@@ -485,6 +490,7 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
   const [zoom, setZoom] = useState<number>(0.92);
   const [autoFit, setAutoFit] = useState(true);
   const [activePanel, setActivePanel] = useState<'library' | 'inspector' | null>(null);
+  const [desktopInspectorOpen, setDesktopInspectorOpen] = useState(false);
   const { compact, rootRef, toolbarRef, viewportRef, size: workspaceSize } = useEditorViewport(page?.pageId);
   const canvasScale = autoFit ? Math.min(zoom, Math.max(.2, (workspaceSize.width - 8) / 500)) : zoom;
   const canvasHeight = Math.max(360, (workspaceSize.height - 4) / canvasScale);
@@ -710,11 +716,17 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
 
   // 1. Khởi tạo hoặc nạp dữ liệu Page theo Route (/editor-template/:templateId hoặc /editor/:pageId)
   useEffect(() => {
+    // Keep the document already opened in this workspace across its canonical
+    // route change. Another tab/storage failure must not turn it into a cloud
+    // lookup and discard the in-memory draft.
+    const opened = pageRef.current;
+    if (!templateId && opened && pageId === opened.pageId && opened.ownerId === accountScope) return;
     let active = true;
     loadEditorRoute(templateId, pageId).then(draft => {
       if (!active) return;
       setRouteError(null); setPage(draft); setBackups(getLocalBackupsForPage(draft.pageId));
-      if (templateId || pageId !== draft.pageId) navigate(`/editor/${draft.pageId}`, { replace: true });
+      if (draft.localPersistenceError) setSaveError(draft.localPersistenceError);
+      if (!draft.localPersistenceError && (templateId || pageId !== draft.pageId)) navigate(`/editor/${draft.pageId}`, { replace: true });
     }).catch(error => { if (active) { setPage(null); setRouteError(error instanceof Error ? error.message : 'Chưa tải được bản nháp.'); } });
     return () => { active = false; };
   }, [templateId, pageId, accountScope, navigate, setPage]);
@@ -1136,7 +1148,6 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
         scanned,
         () => {
           setIsEnvelopeOpen(true);
-          triggerToast('✉️ Đã mở phong bì — Bạn có thể chạm vào bất kỳ chữ/ảnh nào để sửa');
         }
       );
       setIsEditorCanvasReady(true);
@@ -1167,7 +1178,7 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
       },
       onSelectNode: (nodeId) => {
         setSelectedNodeId(nodeId);
-        setRightTab('node');
+        setRightTab('node'); setDesktopInspectorOpen(true);
         highlightSelectedNodeOnCanvas(doc, nodeId);
       },
       onInlineTextChange: (nodeId, newText) => {
@@ -1175,7 +1186,7 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
       },
       onDoubleClickTextNode: (nodeId, anchorRect) => {
         setSelectedNodeId(nodeId);
-        setRightTab('node');
+        setRightTab('node'); setDesktopInspectorOpen(true);
         setInlineEditBox({
           nodeId,
           top: anchorRect.top,
@@ -1216,21 +1227,27 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
           triggerToast(`Đã đánh dấu trái tim ngày cưới vào ngày ${clickedDay}`);
         }
       },
-      onQrGiftBoxClick: () => {
-        setLeftTab('qrgift');
-        setRightTab('node');
-        const latestPage = pageRef.current;
-        if (latestPage) {
-          openLoveaGiftQrModal(doc, latestPage.settings);
-        }
-        triggerToast('Đã mở Hộp quà mừng cưới (Mã QR Cô Dâu & Chú Rể)');
-      },
       onEnvelopeOpen: () => {
         setIsEnvelopeOpen(true);
-        triggerToast('✉️ Đã mở phong bì — Bạn có thể chạm vào bất kỳ chữ/ảnh nào để sửa');
       },
     });
   }, [isAnimationPlaying, isEnvelopeOpen, triggerToast, updateNodeOverride, updateSharedData, setPage, setLeftTab]);
+
+  // Archived templates can keep window.load pending on external maps/media even
+  // after their editable document is complete. Bootstrap from the actual canvas
+  // instead of leaving a usable invitation hidden behind the loading screen.
+  useEffect(() => {
+    if (!page?.pageId || isEditorCanvasReady) return;
+    const started = Date.now();
+    const timer = window.setInterval(() => {
+      const doc = iframeRef.current?.contentDocument;
+      if (doc?.querySelector('#root-page-container [data-node-id]')) {
+        window.clearInterval(timer);
+        handleCanvasLoad();
+      } else if (Date.now() - started >= 20000) window.clearInterval(timer);
+    }, 150);
+    return () => window.clearInterval(timer);
+  }, [canvasSourceKey, canvasLoadAttempt, page?.pageId, isEditorCanvasReady, handleCanvasLoad]);
 
   useEffect(() => {
     const doc = iframeRef.current?.contentDocument;
@@ -1257,7 +1274,7 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
 
   const handleSelectAndFocusNode = useCallback((nodeId: string) => {
     setSelectedNodeId(nodeId);
-    setRightTab('node');
+    setRightTab('node'); setDesktopInspectorOpen(true);
     const doc = iframeRef.current?.contentDocument;
     if (doc) {
       highlightSelectedNodeOnCanvas(doc, nodeId);
@@ -1277,7 +1294,7 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
   const handleLocateValidation = (target: EditorValidationIssue['target'], nodeId?: string) => {
     setShowPublishReview(false);
     if (nodeId) { handleSelectAndFocusNode(nodeId); if (compact) setActivePanel('inspector'); }
-    else if (target === 'settings') { setRightTab('page'); if (compact) setActivePanel('inspector'); }
+    else if (target === 'settings') { setRightTab('page'); setDesktopInspectorOpen(true); if (compact) setActivePanel('inspector'); }
     else handleOpenLibrary(target);
   };
 
@@ -1292,11 +1309,6 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
         toggleLoveaEnvelope(doc, false);
       }
     }
-    triggerToast(
-      nextOpen
-        ? 'Đã mở phong bì — Bạn có thể chạm vào bất kỳ chữ/ảnh nào để sửa'
-        : 'Đã đóng phong bì — Bạn có thể chỉnh sửa mặt ngoài phong bì'
-    );
   };
 
   // Bật / Tắt Video Demo trực tiếp trên Canvas của Editor
@@ -1533,6 +1545,7 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
 
   const handleRestoreBackup = (entry: LoveaLocalBackupEntry) => {
     if (!page) return;
+    if(!canFeature(packageRights.package,'version.restore')) {setSaveError('Khôi phục phiên bản dành cho VIP. Nội dung đang sửa vẫn được giữ nguyên.');return;}
     try {
       const restored = restoreLoveaBackup(page, entry);
       setPage(restored);
@@ -1644,32 +1657,6 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
     }
   };
 
-  const handleBankQrFileUpload = async (accIdx: number, e: React.ChangeEvent<HTMLInputElement>) => {
-    const file = e.target.files?.[0];
-    e.target.value = '';
-    const source = pageRef.current, bank = source?.settings.qrBankAccounts[accIdx];
-    if (!file || !source || !bank) return;
-    const key = `bank:${bank.id}`, request = Symbol(key);
-    photoUploadRequestsRef.current.set(key, request);
-    try {
-      const asset = await uploadEditorMedia(file);
-      if (!asset.contentType.startsWith('image/')) throw new Error('Mã QR cần là tệp ảnh.');
-      const current = pageRef.current;
-      if (photoUploadRequestsRef.current.get(key) !== request || current?.pageId !== source.pageId || current.ownerId !== source.ownerId) return;
-      if (!current.settings.qrBankAccounts.some(account => account.id === bank.id)) return;
-      updatePageSettings({ qrBankAccounts: current.settings.qrBankAccounts.map(account => account.id === bank.id ? { ...account, qrImageUrl: asset.url } : account) });
-      triggerToast('Đã lưu ảnh QR vào thư viện riêng. Hãy kiểm tra và xác nhận lại tài khoản.');
-    } catch (error) { triggerToast(error instanceof Error ? error.message : 'Chưa tải được mã QR. Ảnh cũ được giữ nguyên.'); }
-    finally { if (photoUploadRequestsRef.current.get(key) === request) photoUploadRequestsRef.current.delete(key); }
-  };
-
-  const handleOpenGiftModalOnCanvas = useCallback(() => {
-    const doc = iframeRef.current?.contentDocument;
-    if (doc && pageRef.current) {
-      openLoveaGiftQrModal(doc, pageRef.current.settings);
-    }
-  }, []);
-
   const selectedNodeMeta = useMemo(
     () => nodes.find((n) => n.nodeId === selectedNodeId) || null,
     [nodes, selectedNodeId]
@@ -1706,30 +1693,26 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
     const chapters = [
       {
         id: 'cover',
-        title: '1. Mở đầu & Tên Cô Dâu Chú Rể',
-        subtitle: 'Lời chào, tên cặp đôi & ngày trọng đại trên trang bìa',
+        title: 'Mở đầu',
         items: filterByKeyword(editableNodes.filter((n) => n.top <= maxTop * 0.22)),
       },
       {
         id: 'ceremony',
-        title: '2. Thông tin Gia đình & Lễ Cưới',
-        subtitle: 'Thời gian, địa điểm tổ chức & thông tin hai bên gia đình',
+        title: 'Gia đình & lễ cưới',
         items: filterByKeyword(
           editableNodes.filter((n) => n.top > maxTop * 0.22 && n.top <= maxTop * 0.5)
         ),
       },
       {
         id: 'story',
-        title: '3. Chuyện tình yêu & Album ảnh cưới',
-        subtitle: 'Khoảnh khắc kỷ niệm ngọt ngào của hai bạn',
+        title: 'Chuyện tình & ảnh cưới',
         items: filterByKeyword(
           editableNodes.filter((n) => n.top > maxTop * 0.5 && n.top <= maxTop * 0.78)
         ),
       },
       {
         id: 'rsvp',
-        title: '4. Lời cảm ơn & Hẹn gặp khách mời',
-        subtitle: 'Lời nhắn cuối thiệp & xác nhận tham dự',
+        title: 'Lời cảm ơn & phản hồi',
         items: filterByKeyword(editableNodes.filter((n) => n.top > maxTop * 0.78)),
       },
     ];
@@ -1794,8 +1777,7 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
   }
 
   const publishedSlug = page.publishedSettings?.customSlug || page.settings.customSlug;
-  const publicUrl = `${window.location.origin}/thiep/${publishedSlug}`;
-  const qrShareUrl = generateQrSvgDataUrl(publicUrl);
+  const publicUrl = publicSiteUrl(`/thiep/${encodeURIComponent(publishedSlug)}`);
 
   const viewportBgClass =
     studioTheme === 'dark'
@@ -1809,7 +1791,7 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
     : 100;
 
   return (
-    <div ref={rootRef} className="lovea-editor-workspace flex h-screen w-full flex-col overflow-hidden bg-white text-gray-900" data-compact={compact}>
+    <div ref={rootRef} className="lovea-editor-workspace flex h-screen w-full flex-col overflow-hidden bg-white text-gray-900" data-compact={compact} data-inspector-open={desktopInspectorOpen}>
       {/* ===================================================================== */}
       {/* THÔNG BÁO VI TƯƠNG TÁC (DELIGHT TOAST - KHỐI 4 WHIMSY INJECTOR)       */}
       {/* ===================================================================== */}
@@ -1820,26 +1802,26 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
       {/* ===================================================================== */}
       <EditorToolbar toolbarRef={toolbarRef} title={page.settings.pageName} customizedCount={customizedCount}
         onTitleChange={value => updatePageSettings({ pageName: value })}
-        templateCode={page.templateCode} advanced={isAdvancedMode} onMode={() => setIsAdvancedMode(!isAdvancedMode)}
-        compact={compact} activePanel={activePanel}
-        onPanel={panel => setActivePanel(current => current === panel ? null : panel)}
+        templateCode={page.templateCode} advanced={isAdvancedMode} onMode={() => {if(!isAdvancedMode&&!canFeature(packageRights.package,'invitation.customization.advanced')){triggerToast('Tùy chỉnh nâng cao dành cho VIP. Bạn vẫn có thể sửa nội dung, ảnh và đổi mẫu.');return;}setIsAdvancedMode(!isAdvancedMode)}}
+        compact={compact} activePanel={compact ? activePanel : desktopInspectorOpen ? 'inspector' : null}
+        onPanel={panel => { if (compact) setActivePanel(current => current === panel ? null : panel); else { if (!desktopInspectorOpen && !selectedNodeId) setRightTab('page'); setDesktopInspectorOpen(value => !value); } }}
         saving={isSaving} error={!!saveError} status={<>
           {saveBadgeState === 'SYNCED_SERVER' && (
             <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50/90 px-3 py-1 text-xs font-semibold text-emerald-700">
               <CheckCircle2 className="h-3.5 w-3.5 text-emerald-600" />
-              Đã đồng bộ máy chủ (Rev #{page.syncedRevision})
+              Đã lưu vào tài khoản
             </span>
           )}
           {saveBadgeState === 'SAVED_LOCAL_ONLY' && (
             <span className="inline-flex items-center gap-1.5 rounded-full border border-blue-200 bg-blue-50/90 px-3 py-1 text-xs font-semibold text-blue-700">
               <Cloud className="h-3.5 w-3.5 text-blue-600" />
-              Đã lưu trên thiết bị · Chưa đồng bộ (Rev #{page.localRevision})
+              Đã lưu trên thiết bị · Chưa đồng bộ
             </span>
           )}
           {saveBadgeState === 'UNSAVED_CHANGES' && (
             <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-200 bg-amber-50/90 px-3 py-1 text-xs font-semibold text-amber-700">
               <Clock className="h-3.5 w-3.5 text-amber-600" />
-              Đang chỉnh sửa (Rev #{page.localRevision})
+              Có thay đổi chưa lưu
             </span>
           )}
           {saveBadgeState === 'SAVING' && (
@@ -1861,6 +1843,8 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
         theme={studioTheme} onTheme={setStudioTheme}
         onSave={() => { void handleManualOrAutoSave(true); }} onPublish={() => { void handlePublish(); }}
         onPreview={() => openDraftPreview()}
+        exporting={exporting}
+        onExport={canFeature(packageRights.package,'invitation.export.image')?()=>{void(async()=>{if(!page.backendId){setSaveError('Lưu thiệp vào tài khoản trước khi tải ảnh.');return;}const doc=iframeRef.current?.contentDocument;if(!doc)return;setExporting(true);try{const{exportInvitationImage}=await import('./editorImageExport');await exportInvitationImage(page.backendId,doc);triggerToast('Đã tải thiệp dạng ảnh.');}catch(error){setSaveError(error instanceof Error?error.message:'Chưa xuất được ảnh.')}finally{setExporting(false)}})()}:undefined}
         onDemo={() => openDraftPreview(true)}
       />
 
@@ -1924,7 +1908,7 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
         {/* ----------------------------------------------------------------- */}
         {/* VÙNG 1: THANH CÔNG CỤ BÊN TRÁI (5 MỤC CHÍNH + CHẾ ĐỘ NÂNG CAO)       */}
         {/* ----------------------------------------------------------------- */}
-        <EditorPanel id="editor-library-panel" title="Nội dung thiệp" side="left" compact={compact} open={activePanel === 'library'} onDismiss={() => setActivePanel(null)} className="editor-library-panel flex h-full shrink-0 border-r border-gray-200 bg-white">
+        <EditorPanel id="editor-library-panel" title={leftTab === 'calendar_events' ? 'Lịch & địa điểm' : leftTab === 'photos' ? 'Ảnh & nội dung' : 'Nội dung thiệp'} side="left" compact={compact} open={activePanel === 'library'} onDismiss={() => setActivePanel(null)} className="editor-library-panel flex h-full shrink-0 border-r border-gray-200 bg-white">
           <div className="editor-library-shell" data-mode={isAdvancedMode ? 'advanced' : 'guided'}>
           {/* Cột Icon 5 mục mặc định: Thông tin · Ảnh · Lịch & sự kiện · Âm nhạc · Tiện ích */}
           <div className="editor-library-rail flex w-[76px] flex-col items-center justify-between border-r border-gray-100 bg-[#fcfafa] py-3 px-1.5" role="group" aria-label="Công cụ chỉnh thiệp">
@@ -1940,14 +1924,13 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
                     badge: 'Đồng bộ',
                   },
                   { id: 'audio' as const, icon: Music, label: 'Âm nhạc', badge: '' },
-                  { id: 'qrgift' as const, icon: Gift, label: 'Tiện ích', badge: '' },
                   { id: 'guests' as const, icon: Users, label: 'Khách mời', badge: '' },
                   { id: 'engagement' as const, icon: Heart, label: 'Phản hồi', badge: '' },
+                  { id: 'templates' as const, icon: LayoutGrid, label: 'Đổi mẫu', badge: '' },
+                  ...(canFeature(packageRights.package,'version.history')?[{ id:'backups' as const,icon:History,label:'Phiên bản',badge:'' }]:[]),
                   ...(isAdvancedMode
                     ? [
                         { id: 'layers' as const, icon: Layers, label: 'Các lớp', badge: 'Pro' },
-                        { id: 'templates' as const, icon: LayoutGrid, label: 'Đổi mẫu', badge: '' },
-                        { id: 'backups' as const, icon: History, label: 'Khôi phục', badge: '' },
                       ]
                     : []),
                 ]
@@ -1979,6 +1962,7 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
               aria-pressed={isAdvancedMode}
               onClick={() => {
                 const next = !isAdvancedMode;
+                if(next&&!canFeature(packageRights.package,'invitation.customization.advanced')){triggerToast('Tùy chỉnh nâng cao dành cho VIP. Các thao tác chỉnh sửa cơ bản vẫn hoạt động.');return;}
                 setIsAdvancedMode(next);
                 if (!next && (leftTab === 'layers' || leftTab === 'templates' || leftTab === 'backups')) {
                   setLeftTab('quick');
@@ -2043,19 +2027,7 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
             {/* =============================================================== */}
             {leftTab === 'calendar_events' && (
               <div className="flex h-full flex-col overflow-hidden">
-                <div className="border-b border-gray-100 px-3.5 py-3">
-                  <div className="flex items-center justify-between">
-                    <h2 className="text-xs font-extrabold uppercase tracking-wider text-[#e11d48]">
-                      🗓️ Lịch cưới & Sự kiện
-                    </h2>
-                    <span className="rounded-full bg-rose-50 px-2 py-0.5 text-[10px] font-bold text-[#e11d48]">
-                      Nguồn dữ liệu gốc
-                    </span>
-                  </div>
-                  <p className="mt-0.5 text-[11px] text-gray-500">
-                    Đổi ngày 1 lần — Bìa, lịch tháng, đếm ngược & nhắc lịch tự động tính lại cùng lúc
-                  </p>
-                </div>
+                {!compact && <div className="border-b border-gray-100 px-3.5 py-3"><h2 className="text-xs font-extrabold uppercase tracking-wider text-[#e11d48]">Lịch & địa điểm</h2></div>}
 
                 <div className="flex-1 space-y-3.5 overflow-y-auto p-3">
                   {(() => {
@@ -2070,18 +2042,9 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
                       <>
                         {/* KHỐI 1: CHỌN NGÀY CƯỚI GỐC & TỰ ĐỘNG SUY RA THỨ / THÁNG */}
                         <div className="editor-shared-fields space-y-3">
-                          <div className="flex items-center justify-between">
-                            <span className="text-xs font-extrabold text-[#e11d48]">
-                              1. Ngày cưới chính (Trường gốc)
-                            </span>
-                            <span className="rounded-full bg-emerald-50 px-2 py-0.5 text-[9px] font-bold text-emerald-700">
-                              Chống lệch thứ/ngày
-                            </span>
-                          </div>
-
                           <div>
                             <label htmlFor="editor-wedding-date" className="block text-[11px] font-bold text-gray-700">
-                              Chọn ngày cưới trên lịch:
+                              Ngày cưới
                             </label>
                             <input
                               type="date"
@@ -2097,49 +2060,26 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
                                 updateSharedData(
                                   { weddingDate: newDate },
                                   ['weddingDate', 'dayOfWeek', 'calendar'],
-                                  `Đã đồng bộ ngày ${newDerived.slashFormat} (${newDerived.dayOfWeekVi}) trên toàn thiệp!`
+                                  `Đã cập nhật ngày cưới: ${newDerived.slashFormat}.`
                                 );
                               }}
                               className="mt-1 w-full rounded-xl border border-gray-200 bg-white px-3 py-2 text-xs font-bold text-gray-900 shadow-2xs focus:border-[#e11d48] focus:outline-none"
                             />
                           </div>
 
-                          {/* BẢNG TỰ ĐỘNG TÍNH TOÁN DẪN XUẤT (READ-ONLY DERIVED PILLS) */}
-                          <div className="rounded-xl border border-rose-100 bg-white/90 p-2.5 space-y-1.5">
-                            <div className="text-[10px] font-bold uppercase tracking-wider text-gray-400">
-                              ⚡ Hệ thống tự động tính & đồng bộ:
-                            </div>
-                            <div className="flex flex-wrap gap-1.5">
-                              <span className="rounded-lg bg-rose-50 px-2 py-1 text-[11px] font-extrabold text-[#e11d48]">
-                                {derived.dayOfWeekVi}
-                              </span>
-                              <span className="rounded-lg bg-rose-50 px-2 py-1 text-[11px] font-extrabold text-[#e11d48]">
-                                {derived.slashFormat}
-                              </span>
-                              <span className="rounded-lg bg-gray-100 px-2 py-1 text-[11px] font-bold text-gray-700">
-                                {derived.enCoverFormat}
-                              </span>
-                              <span className="rounded-lg bg-gray-100 px-2 py-1 text-[11px] font-bold text-gray-700">
-                                Lịch: Thg {derived.month}/{derived.year} (Khoanh {derived.day})
-                              </span>
-                            </div>
-                            <p className="mt-2 text-xs leading-relaxed text-gray-600">{weddingLunarLabel(shared.weddingDate) ? `Âm lịch Việt Nam: ${weddingLunarLabel(shared.weddingDate)}` : shared.weddingDate ? 'Âm lịch chưa hỗ trợ ngày này. Ngày dương trên thiệp được giữ nguyên.' : 'Chọn ngày để xem âm lịch Việt Nam.'}</p>
-                            <p className="text-[10px] text-gray-500">
-                              ✓ Không cho sửa nhầm thứ độc lập với ngày, đảm bảo 100% khớp lịch.
-                            </p>
-                          </div>
+                          {shared.weddingDate && <p className="text-xs text-gray-600">{derived.dayOfWeekVi}, {derived.slashFormat}{weddingLunarLabel(shared.weddingDate) && ` · Âm lịch: ${weddingLunarLabel(shared.weddingDate)}`}</p>}
                         </div>
 
                         {/* KHỐI 2: KHUNG GIỜ LỄ & TIỆC */}
                         <div className="rounded-2xl border border-gray-200 bg-white p-3 shadow-2xs space-y-2.5">
                           <span className="text-xs font-bold text-gray-800">
-                            2. Khung giờ đón khách & Khai tiệc
+                            Giờ tổ chức
                           </span>
 
                           <div className="editor-event-times grid grid-cols-2 gap-2">
                             <div>
                               <label htmlFor="editor-ceremony-time" className="block text-[10px] font-bold text-gray-600">
-                                ⏰ Giờ đón khách / Lễ
+                                Giờ đón khách / lễ
                               </label>
                               <input
                                 type="time"
@@ -2157,7 +2097,7 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
                             </div>
                             <div>
                               <label htmlFor="editor-reception-time" className="block text-[10px] font-bold text-gray-600">
-                                🥂 Giờ khai tiệc rượu
+                                Giờ khai tiệc
                               </label>
                               <input
                                 type="time"
@@ -2179,12 +2119,12 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
                         {/* KHỐI 3: ĐỊA ĐIỂM & BẢN ĐỒ CHỈ ĐƯỜNG */}
                         <div className="rounded-2xl border border-gray-200 bg-white p-3 shadow-2xs space-y-2.5">
                           <span className="text-xs font-bold text-gray-800">
-                            3. Địa điểm tổ chức & Bản đồ chỉ đường
+                            Địa điểm
                           </span>
 
                           <div>
                             <label htmlFor="editor-venue-name" className="block text-[10px] font-bold text-gray-600">
-                              Tên Trung tâm tiệc cưới / Tư gia
+                              Tên địa điểm
                             </label>
                             <input
                               type="text"
@@ -2203,7 +2143,7 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
 
                           <div>
                             <label htmlFor="editor-venue-address" className="block text-[10px] font-bold text-gray-600">
-                              Địa chỉ chi tiết (Hiện trên thiệp & Google Calendar)
+                              Địa chỉ
                             </label>
                             <input
                               type="text"
@@ -2222,7 +2162,7 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
 
                           <div>
                             <label htmlFor="editor-map-url" className="block text-[10px] font-bold text-gray-600">
-                              Đường link Google Maps chỉ đường
+                              Link Google Maps
                             </label>
                             <div className="mt-0.5 flex items-center gap-1.5">
                               <input
@@ -2236,6 +2176,7 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
                                 className="min-w-0 flex-1 rounded-xl border border-gray-200 bg-white px-2.5 py-1.5 text-xs font-medium text-gray-900 focus:border-[#e11d48] focus:outline-none"
                               />
                               <a
+                                aria-label="Mở Google Maps"
                                 href={
                                   buildGoogleMapsUrls(
                                     shared.mapUrl || page.settings.mapUrl,
@@ -2245,9 +2186,9 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="inline-flex shrink-0 items-center gap-1 rounded-xl bg-[#e11d48] px-2.5 py-1.5 text-[11px] font-bold text-white shadow-2xs hover:bg-rose-700"
-                                title="Mở thử link Google Maps"
+                                title="Mở bản đồ"
                               >
-                                <span>Thử</span>
+                                <span>Mở</span>
                                 <ExternalLink className="h-3 w-3" />
                               </a>
                             </div>
@@ -2257,7 +2198,7 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
                         {/* KHỐI 4: TÙY CHỌN ĐỒNG BỘ TOÀN CỤC */}
                         <div className="rounded-2xl border border-rose-100 bg-rose-50/30 p-3 space-y-2">
                           <span className="text-xs font-bold text-gray-800">
-                            4. Tùy chọn đồng bộ dữ liệu
+                            Tùy chọn hiển thị
                           </span>
 
                           <label className="flex cursor-pointer items-center justify-between text-xs font-semibold text-gray-700">
@@ -2285,7 +2226,7 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
                           </label>
 
                           <label className="flex cursor-pointer items-center justify-between text-xs font-semibold text-gray-700">
-                            <span>Đồng bộ nút thêm vào Lịch cho khách</span>
+                            <span>Hiện nút thêm vào lịch</span>
                             <input
                               type="checkbox"
                               checked={page.settings.showAddToCalendarButton !== false}
@@ -2300,12 +2241,10 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
                         </div>
 
                         <EditorEventsPanel shared={shared} onChange={patch => updateSharedData(patch)} />
-                        {nodes.filter(node => node.type === 'countdown').map(node => <EditorNativeCountdown key={node.nodeId} node={node} shared={shared} onChange={updateSharedData} onOpenEvents={() => document.querySelector('.editor-events-panel')?.scrollIntoView({ block: 'nearest' })} />)}
+                        {nodes.filter(node => node.type === 'countdown').map(node => <EditorNativeCountdown key={node.nodeId} shared={shared} onChange={updateSharedData} onOpenEvents={() => document.querySelector('.editor-events-panel')?.scrollIntoView({ block: 'nearest' })} />)}
                         {/* KHỐI 5: HÀNH ĐỘNG THỬ NGHIỆM TIỆN ÍCH LỊCH (ADD TO CALENDAR & ICS) */}
                         <div className="space-y-2">
-                          <span className="text-[11px] font-bold text-gray-700">
-                            Tiện ích lịch dành cho khách mời:
-                          </span>
+                          <span className="text-[11px] font-bold text-gray-700">Xem thử lịch</span>
                           <div className="grid grid-cols-2 gap-2">
                             <button
                               type="button"
@@ -2343,7 +2282,7 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
                             className="flex w-full items-center justify-center gap-1.5 rounded-xl bg-rose-50 py-2.5 text-xs font-bold text-[#e11d48] ring-1 ring-rose-200 transition hover:bg-rose-100"
                           >
                             <Calendar className="h-4 w-4" />
-                            <span>👉 Cuộn đến Tờ Lịch trên thiệp</span>
+                            <span>Đến lịch trên thiệp</span>
                           </button>
                         )}
                       </>
@@ -2358,19 +2297,13 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
             {/* =============================================================== */}
             {leftTab === 'quick' && (
               <div className="flex h-full flex-col overflow-hidden">
-                <div className="border-b border-gray-100 px-3.5 py-2.5">
+                {!compact && <div className="border-b border-gray-100 px-3.5 py-2.5">
                   <div className="flex items-center justify-between">
                     <h2 className="text-xs font-extrabold uppercase tracking-wider text-[#e11d48]">
                       Nội dung thiệp
                     </h2>
-                    <span className="rounded-full bg-rose-50 px-2 py-0.5 text-[10px] font-semibold text-[#e11d48]">
-                      {nodes.filter((n) => n.type === 'text' || n.type === 'photo').length} mục
-                    </span>
                   </div>
-                  <p className="mt-0.5 text-[11px] text-gray-500">
-                    Chỉnh thông tin chung hoặc mở từng phần bên dưới.
-                  </p>
-                </div>
+                </div>}
 
                 <div className="flex-1 space-y-3.5 overflow-y-auto p-3">
                   {/* KHỐI ĐỒNG BỘ TÊN CÔ DÂU & CHÚ RỂ TOÀN THIỆP (SINGLE SOURCE OF TRUTH) */}
@@ -2387,7 +2320,7 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
                         </div>
                         {templateManifest?.manifest && !(['brideName', 'groomName'] as const).every(field =>
                           templateManifest.manifest!.semanticFields.includes(field) || Object.values(page.designState).some(node => node.binding === field)) &&
-                          <p className="text-xs leading-relaxed text-[#70504b]" role="status">Mẫu này có ô tên chưa liên kết. Chọn đúng ô chữ trên thiệp, rồi gắn nguồn Cô dâu hoặc Chú rể trong bảng Mục đang chọn trước khi đổi tên hàng loạt.</p>}
+                          <details className="editor-binding-help"><summary>Có ô tên chưa liên kết <ChevronDown size={14} aria-hidden="true" /></summary><p>Chọn ô tên trên thiệp, mở Tùy chỉnh → Chi tiết và gắn nguồn Cô dâu hoặc Chú rể trước khi đổi tên hàng loạt.</p></details>}
 
                         <div className="grid grid-cols-2 gap-2">
                           <div>
@@ -2470,7 +2403,7 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
                   {storyChapters.map((chapter) => (
                     <details key={chapter.id} className="editor-content-section" open={Boolean(searchQuery.trim())}>
                       <summary className="editor-section-summary">
-                        <span><span className="editor-section-title">{chapter.title.replace(/^\d+\.\s*/, '')}</span><span className="editor-section-description">{chapter.subtitle}</span></span>
+                        <span className="editor-section-title">{chapter.title.replace(/^\d+\.\s*/, '')}</span>
                         <span className="editor-section-count">{chapter.items.length}</span>
                         <ChevronDown size={16} aria-hidden="true" />
                       </summary>
@@ -2641,48 +2574,6 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
                                   placeholder="Hoặc dán link Google Maps (https://maps.app.goo.gl/...)"
                                   className="w-full rounded-lg border border-gray-200 bg-white px-2.5 py-1.5 text-xs text-gray-900"
                                 />
-                              </div>
-                            );
-                          }
-
-                          if (node.type === 'qrgift') {
-                            return (
-                              <div
-                                key={node.nodeId}
-                                onClick={() => {
-                                  handleSelectAndFocusNode(node.nodeId);
-                                  handleOpenGiftModalOnCanvas();
-                                }}
-                                className={`pt-2 first:pt-0 flex cursor-pointer items-center justify-between gap-2 rounded-xl border border-rose-200 bg-rose-50/50 p-2.5 transition ${
-                                  isSelected ? 'ring-2 ring-[#e11d48]' : 'hover:bg-rose-50'
-                                }`}
-                              >
-                                <div className="flex items-center gap-2.5">
-                                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#e11d48] text-white shadow-2xs">
-                                    <Gift className="h-5 w-5" />
-                                  </span>
-                                  <div>
-                                    <p className="text-xs font-bold text-gray-900">
-                                      Hộp quà mừng cưới trên thiệp
-                                    </p>
-                                    <p className="text-[11px] font-semibold text-[#e11d48]">
-                                      💝 Chứa mã QR Cô Dâu & Chú Rể
-                                    </p>
-                                  </div>
-                                </div>
-                                <button
-                                  type="button"
-                                  aria-label={`Xem và sửa mã QR: ${node.label}`}
-                                  aria-pressed={isSelected}
-                                  onClick={(e) => {
-                                    e.stopPropagation();
-                                    handleOpenNodeInspector(node.nodeId);
-                                    handleOpenGiftModalOnCanvas();
-                                  }}
-                                  className="shrink-0 rounded-lg bg-white px-2.5 py-1 text-[11px] font-bold text-[#e11d48] shadow-2xs"
-                                >
-                                  Xem & Sửa QR →
-                                </button>
                               </div>
                             );
                           }
@@ -2874,15 +2765,20 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
             {/* =============================================================== */}
             {leftTab === 'photos' && (
               <div className="flex h-full flex-col overflow-hidden">
-                <div className="border-b border-gray-100 px-3.5 py-3">
-                  <h2 className="text-xs font-bold uppercase tracking-wider text-gray-800">
-                    📸 Album & Khung ảnh ({nodes.filter((n) => n.type === 'photo').length} ảnh)
-                  </h2>
-                  <p className="mt-0.5 text-[11px] text-gray-500">
-                    Ảnh tải lên sẽ tự động lồng khít vào khung & mặt nạ nghệ thuật của mẫu
-                  </p>
-                </div>
+                {!compact && <div className="border-b border-gray-100 px-3.5 py-3"><h2 className="text-xs font-bold uppercase tracking-wider text-gray-800">Ảnh & nội dung</h2></div>}
                 <div className="flex-1 space-y-3 overflow-y-auto p-3">
+                  <EditorQuickPhotos key={`${page.pageId}:${page.sourceTemplateId}`} scope={{ pageId: page.pageId, sourceTemplateId: page.sourceTemplateId }} nodes={nodes} designState={page.designState} disabled={photoUploadPending}
+                    onSelect={handleSelectAndFocusNode} onCommit={(scope, replacements) => {
+                      setPage(current => {
+                        if (!current) throw new Error('Thiệp đang mở không còn khả dụng.');
+                        const next = replaceQuickPhotos(current, scope, replacements, nodesRef.current);
+                        if (next === current) return current;
+                        upsertLoveaPage(next); scheduleLocalBackup(next); notifyOtherTabs(next);
+                        const doc = iframeRef.current?.contentDocument;
+                        if (doc) applyDesignStateToCanvas(doc, next.designState, next.settings, true, nodesRef.current);
+                        return next;
+                      });
+                    }} />
                   {nodes.filter(node => node.type === 'video').map(node => <EditorNativeVideo key={node.nodeId} node={node} override={page.designState[node.nodeId]} onChange={patch => updateNodeOverride(node.nodeId, { type: 'video', ...patch })} />)}
                   {photoUploadPending && <p role="status" className="editor-media-hint">Đang tải ảnh vào thư viện… Ảnh hiện tại được giữ đến khi tải xong.</p>}
                   {photoUploadMessage && <p role="alert" className="editor-media-error">{photoUploadMessage}</p>}
@@ -2908,7 +2804,7 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
                       } catch (error) { triggerToast(error instanceof Error ? error.message : 'Chưa chuyển ảnh. Bản nháp cũ được giữ nguyên.'); }
                       finally { setMigratingMedia(false); }
                     }}>{migratingMedia ? 'Đang chuyển ảnh…' : 'Chuyển ảnh nhúng vào thư viện'}</button>}
-                  {nodes
+                  <details className="editor-photo-individual"><summary>Thay từng ảnh</summary><div className="space-y-3 pt-3">{nodes
                     .filter((n) => n.type === 'photo')
                     .map((node, idx) => {
                       const currentImg =
@@ -2982,7 +2878,7 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
                           </div>
                         </div>
                       );
-                    })}
+                    })}</div></details>
                 </div>
               </div>
             )}
@@ -3006,12 +2902,13 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
                   </p>
                 </div>
 
-                <nav className="editor-utility-links" aria-label="Tiện ích thiệp"><button type="button" onClick={() => setLeftTab('qrgift')}>Mừng cưới</button><button type="button" onClick={() => setLeftTab('guests')}>Khách mời</button><button type="button" onClick={() => setLeftTab('engagement')}>RSVP & lời chúc</button><button type="button" onClick={() => setLeftTab('calendar_events')}>Lịch & đếm ngược</button></nav>
+                <nav className="editor-utility-links" aria-label="Tiện ích thiệp"><button type="button" onClick={() => setLeftTab('guests')}>Khách mời</button><button type="button" onClick={() => setLeftTab('engagement')}>RSVP & lời chúc</button><button type="button" onClick={() => setLeftTab('calendar_events')}>Lịch & đếm ngược</button></nav>
                 <button type="button" className="editor-media-more" onClick={() => updatePageSettings({ audioKey: 'template-default', audioTitle: 'Theo mẫu gốc', audioUrl: '' })}>Dùng nhạc theo mẫu gốc</button>
-                <EditorMediaLibrary kind="audio" protectedUrls={new Set([...protectedMediaUrls, page.settings.audioUrl])} onUse={asset => {
+                {canFeature(packageRights.package, 'media.music.external') ? <EditorMediaLibrary kind="audio" protectedUrls={new Set([...protectedMediaUrls, page.settings.audioUrl])} onUse={asset => {
+                  if (!canFeature(packageRights.package, 'media.music.external')) { triggerToast('Nhạc tải lên dành cho gói VIP.'); return; }
                   updatePageSettings({ audioKey: `uploaded-${asset.id}`, audioTitle: asset.fileName, audioUrl: asset.url });
                   triggerToast('Đã chọn tệp nhạc của bạn.');
-                }} />
+                }} /> : <div className="editor-music-upgrade"><p>Nhạc riêng dành cho VIP</p><p>Nâng cấp để dùng nhạc tải lên. Bạn vẫn có thể chọn nhạc có sẵn bên dưới.</p><Link to="/bang-gia">Xem gói VIP</Link></div>}
                 {/* Phân loại thể loại nhạc */}
                 <label className="editor-audio-search">Tìm bài hát<input type="search" value={audioQuery} onChange={event => setAudioQuery(event.target.value)} placeholder="Nhập tên bài hát" /></label>
                 <div className="flex flex-wrap gap-1.5">
@@ -3231,144 +3128,6 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
             {/* =============================================================== */}
             {/* TAB 5: HỘP MỪNG CƯỚI QR (VIETQR + TẢI ẢNH QR CÔ DÂU CHÚ RỂ)     */}
             {/* =============================================================== */}
-            {leftTab === 'qrgift' && (
-              <div className="flex h-full flex-col overflow-y-auto p-3.5 space-y-4">
-                <div>
-                  <h2 className="text-xs font-bold uppercase tracking-wider text-gray-800">
-                    💝 Hộp mừng cưới QR Cô Dâu & Chú Rể
-                  </h2>
-                  <p className="mt-0.5 text-[11px] text-gray-500">
-                    Khi khách mời nhấp vào Hộp quà trên thiệp, mã QR của cả Chú Rể & Cô Dâu sẽ hiện ra
-                  </p>
-                  <button
-                    type="button"
-                    onClick={handleOpenGiftModalOnCanvas}
-                    className="mt-2.5 flex w-full items-center justify-center gap-1.5 rounded-xl bg-gradient-to-r from-[#e11d48] to-[#ff007a] py-2.5 text-xs font-bold text-white shadow-xs transition hover:brightness-105"
-                  >
-                    <Gift className="h-4 w-4" />
-                    <span>🎁 Mở xem Hộp quà QR ngay trên thiệp</span>
-                  </button>
-                </div>
-
-                <div className="editor-gift-safety">
-                  <label><input type="checkbox" checked={page.settings.giftEnabled === true} onChange={event => updatePageSettings({ giftEnabled: event.target.checked })} />Hiển thị mừng cưới với khách mời</label>
-                  <p>Mặc định tắt. Chỉ bật sau khi thêm tài khoản của bạn.</p>
-                  <label><input type="checkbox" checked={page.settings.giftConfirmed === true} onChange={event => updatePageSettings({ giftConfirmed: event.target.checked })} />Tôi đã kiểm tra tên ngân hàng, chủ tài khoản và số tài khoản.</label>
-                </div>
-                <div className="editor-native-actions">{(['groom', 'bride'] as const).filter(role => !page.settings.qrBankAccounts.some(account => account.role === role)).map(role => <button key={role} type="button" onClick={() => updatePageSettings({ qrBankAccounts: [...page.settings.qrBankAccounts, { id: crypto.randomUUID(), role, bankName: '', accountHolder: '', accountNumber: '' }] })}>Thêm tài khoản {role === 'groom' ? 'chú rể' : 'cô dâu'}</button>)}</div>
-                {page.settings.qrBankAccounts.map((acc, idx) => {
-                  const previewQrUrl = getBankQrImageUrl(acc);
-                  return (
-                    <div
-                      key={acc.id}
-                      className="space-y-2.5 rounded-2xl border border-rose-100 bg-rose-50/30 p-3.5"
-                    >
-                      <div className="flex items-center justify-between">
-                        <span className="inline-block rounded-full bg-[#e11d48] px-3 py-0.5 text-[11px] font-bold text-white">
-                          {acc.role === 'groom' ? '🤵 Nhà Trai / Chú Rể' : '👰 Nhà Gái / Cô Dâu'}
-                        </span>
-                        <button type="button" className="editor-remove-bank" aria-label={`Xóa tài khoản ${acc.role === 'groom' ? 'chú rể' : 'cô dâu'}`} onClick={() => updatePageSettings({ qrBankAccounts: page.settings.qrBankAccounts.filter(bank => bank.id !== acc.id) })}><Trash2 size={16} /></button>
-                        {acc.qrImageUrl && (
-                          <button
-                            type="button"
-                            onClick={() => {
-                              const list = [...page.settings.qrBankAccounts];
-                              list[idx] = { ...acc, qrImageUrl: undefined };
-                              updatePageSettings({ qrBankAccounts: list });
-                              triggerToast('Đã chuyển về mã VietQR tự động');
-                            }}
-                            className="text-[10px] font-semibold text-gray-500 hover:text-[#e11d48]"
-                          >
-                            Dùng VietQR tự động
-                          </button>
-                        )}
-                      </div>
-
-                      <div className="editor-bank-qr-preview flex items-center gap-3 rounded-xl border border-gray-200 bg-white p-2.5">
-                        {previewQrUrl ? <img
-                          src={resolveEditorImageUrl(previewQrUrl)}
-                          alt={acc.accountHolder}
-                          className="h-20 w-20 shrink-0 rounded-lg border border-gray-100 object-contain"
-                        /> : <span className="editor-bank-placeholder">Chưa có QR</span>}
-                        <div className="min-w-0 flex-1 space-y-1.5">
-                          <p className="text-[11px] font-bold text-gray-800">
-                            {acc.qrImageUrl ? 'Ảnh QR tải lên từ máy' : 'Mã VietQR tự động theo STK'}
-                          </p>
-                          <label className="inline-flex cursor-pointer items-center gap-1 rounded-lg bg-rose-50 px-2.5 py-1.5 text-[11px] font-bold text-[#e11d48] ring-1 ring-rose-200 transition hover:bg-rose-100 focus-within:ring-2 focus-within:ring-rose-700 focus-within:ring-offset-2">
-                            <Upload className="h-3 w-3" />
-                            <span>Tải ảnh QR của bạn</span>
-                            <input
-                              type="file"
-                              accept="image/*"
-                              aria-label={`Tải ảnh QR tài khoản ${idx + 1}`}
-                              onChange={(e) => handleBankQrFileUpload(idx, e)}
-                              className="sr-only"
-                            />
-                          </label>
-                        </div>
-                      </div>
-
-                      <div>
-                        <label htmlFor={`editor-bank-name-${idx}`} className="block text-[11px] font-semibold text-gray-600">
-                          Tên Ngân hàng (VD: Vietcombank, MB, Techcombank)
-                        </label>
-                        <input
-                          type="text"
-                          id={`editor-bank-name-${idx}`}
-                          aria-label={`Tên ngân hàng tài khoản ${idx + 1}`}
-                          value={acc.bankName}
-                          onChange={(e) => {
-                            const list = [...page.settings.qrBankAccounts];
-                            list[idx] = { ...acc, bankName: e.target.value };
-                            updatePageSettings({ qrBankAccounts: list });
-                          }}
-                          className="mt-1 w-full rounded-xl border border-gray-200 bg-white px-3 py-1.5 text-xs font-medium"
-                        />
-                      </div>
-                      <div>
-                        <label htmlFor={`editor-bank-number-${idx}`} className="block text-[11px] font-semibold text-gray-600">
-                          Số tài khoản
-                        </label>
-                        <input
-                          type="text"
-                          id={`editor-bank-number-${idx}`}
-                          aria-label={`Số tài khoản ngân hàng ${idx + 1}`}
-                          value={acc.accountNumber}
-                          onChange={(e) => {
-                            const list = [...page.settings.qrBankAccounts];
-                            list[idx] = { ...acc, accountNumber: e.target.value };
-                            updatePageSettings({ qrBankAccounts: list });
-                          }}
-                          className="mt-1 w-full rounded-xl border border-gray-200 bg-white px-3 py-1.5 text-xs font-mono font-bold"
-                        />
-                      </div>
-                      <div>
-                        <label htmlFor={`editor-bank-holder-${idx}`} className="block text-[11px] font-semibold text-gray-600">
-                          Họ tên Chủ tài khoản (Viết hoa không dấu)
-                        </label>
-                        <input
-                          type="text"
-                          id={`editor-bank-holder-${idx}`}
-                          aria-label={`Họ tên chủ tài khoản ${idx + 1}`}
-                          value={acc.accountHolder}
-                          onChange={(e) => {
-                            const list = [...page.settings.qrBankAccounts];
-                            list[idx] = { ...acc, accountHolder: e.target.value };
-                            updatePageSettings({ qrBankAccounts: list });
-                          }}
-                          className="mt-1 w-full rounded-xl border border-gray-200 bg-white px-3 py-1.5 text-xs font-semibold uppercase"
-                        />
-                      </div>
-                      <label className="editor-native-control">Nội dung chuyển khoản
-                        <input aria-label={`Nội dung chuyển khoản ${idx + 1}`} maxLength={25} value={acc.transferNote || ''} onChange={event => updatePageSettings({ qrBankAccounts: page.settings.qrBankAccounts.map(bank => bank.id === acc.id ? { ...bank, transferNote: event.target.value } : bank) })} />
-                        <span className="editor-media-hint">Tối đa 25 ký tự. Mã QR tải lên được giữ nguyên; nội dung này được hiển thị bên cạnh mã.</span>
-                      </label>
-                    </div>
-                  );
-                })}
-              </div>
-            )}
-
             {/* =============================================================== */}
             {/* TAB 6: ĐỔI MẪU THIỆP (CÓ CẢNH BÁO & CHECKPOINT SAO LƯU P1)       */}
             {/* =============================================================== */}
@@ -3411,10 +3170,10 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
                           />
                         </div>
                         <div className="p-2 text-center">
-                          {tpl.referenceCode && <p className="text-[11px] font-bold text-rose-700">{tpl.referenceCode}</p>}
+                          {tpl.referenceCode && <p className="text-[11px] font-bold text-rose-700">{displayTemplateCode(tpl.referenceCode)}</p>}
                           <p className="truncate text-[11px] font-bold text-gray-800">{tpl.name}</p>
                           <span className="text-[10px] font-medium text-[#e11d48]">
-                            {isCurrent ? '✓ Mẫu đang dùng' : `Dùng mẫu #${tpl.code}`}
+                            {isCurrent ? '✓ Mẫu đang dùng' : `Dùng mẫu #${displayTemplateCode(tpl.code)}`}
                           </span>
                         </div>
                       </button>
@@ -3595,14 +3354,6 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
         <main
           className={`editor-canvas-workspace relative flex flex-1 flex-col items-center justify-between overflow-hidden transition-colors duration-300 ${viewportBgClass}`}
         >
-          {/* Thanh hướng dẫn thân thiện phía trên Canvas */}
-          <div className="editor-canvas-hint z-10 mt-2.5 flex items-center gap-2 rounded-full border border-black/5 bg-white/95 px-4 py-1.5 text-xs text-gray-700 shadow-sm backdrop-blur-md">
-            <Sparkles className="h-3.5 w-3.5 text-[#e11d48]" />
-            <span>
-              {compact ? 'Chọn chữ hoặc ảnh, rồi mở Thuộc tính để sửa.' : 'Chọn chữ hoặc ảnh để sửa. Nhấp đúp vào chữ để gõ trực tiếp.'}
-            </span>
-          </div>
-
           {/* Khung Canvas 500px chuẩn kiến trúc Lovea */}
           <div ref={viewportRef} className="editor-canvas-scroll flex w-full flex-1 items-start justify-center overflow-y-auto py-3">
             <div className="editor-canvas-placement" style={{ width: 500 * canvasScale, height: canvasHeight * canvasScale }}>
@@ -3966,20 +3717,6 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
                 )}
               </button>
 
-              {/* Nút mở nhanh Hộp quà QR Cô Dâu & Chú Rể ngay trên thiệp */}
-              <button
-                type="button"
-                onClick={() => {
-                  setLeftTab('qrgift');
-                  handleOpenGiftModalOnCanvas();
-                }}
-                className="inline-flex items-center gap-1 rounded-full bg-rose-50 px-2.5 py-1 font-bold text-[#e11d48] hover:bg-rose-100"
-                title="Xem & sửa Hộp quà mã QR Cô Dâu Chú Rể trên thiệp"
-              >
-                <Gift className="h-3.5 w-3.5" />
-                <span className="editor-tool-label">Hộp quà QR</span>
-              </button>
-
               <div className="h-4 w-[1px] bg-gray-200" />
 
               {/* Cuộn nhanh lên đầu / cuối thiệp */}
@@ -4046,7 +3783,7 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
         {/* ----------------------------------------------------------------- */}
         {/* VÙNG 3: BẢNG TÙY CHỈNH THÔNG MINH BÊN PHẢI (SMART CONTEXT PANEL)    */}
         {/* ----------------------------------------------------------------- */}
-        <EditorPanel id="editor-inspector-panel" title="Thuộc tính và cài đặt" side="right" compact={compact} open={activePanel === 'inspector'} onDismiss={() => setActivePanel(null)} className="editor-inspector-panel flex h-full w-[345px] shrink-0 flex-col border-l border-gray-200 bg-white">
+        <EditorPanel id="editor-inspector-panel" title="Thuộc tính và cài đặt" side="right" compact={compact} collapsible open={compact ? activePanel === 'inspector' : desktopInspectorOpen} onDismiss={() => { setActivePanel(null); setDesktopInspectorOpen(false); if (!compact) toolbarRef.current?.querySelector<HTMLButtonElement>('.editor-inspector-toggle')?.focus({ preventScroll: true }); }} className="editor-inspector-panel flex h-full w-[345px] shrink-0 flex-col border-l border-gray-200 bg-white">
           {/* Chuyển đổi giữa Tùy chỉnh mục đang chọn & Cài đặt đường dẫn/trang */}
           <div className="editor-inspector-tabs grid grid-cols-2 border-b border-gray-200 bg-[#fcfafa] p-1.5 text-xs font-bold" role="group" aria-label="Chọn bảng thuộc tính">
             <button
@@ -4059,7 +3796,7 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
                   : 'text-gray-600 hover:text-gray-900'
               }`}
             >
-              <Type size={15} aria-hidden="true" />Mục đang chọn
+              <Type size={15} aria-hidden="true" />Chi tiết
             </button>
             <button
               type="button"
@@ -4071,7 +3808,7 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
                   : 'text-gray-600 hover:text-gray-900'
               }`}
             >
-              <Sliders size={15} aria-hidden="true" />Cài đặt & Link
+              <Sliders size={15} aria-hidden="true" />Cài đặt
             </button>
           </div>
 
@@ -4092,10 +3829,6 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
                       firstPhoto &&
                         (page.designState[firstPhoto.nodeId]?.imageUrl || firstPhoto.defaultImageUrl)
                     );
-                    const hasQr = page.settings.qrBankAccounts?.some(
-                      (a) => a.accountNumber?.trim() || a.qrImageUrl
-                    );
-
                     const checklist = [
                       {
                         title: 'Tên Cô Dâu & Chú Rể',
@@ -4137,13 +3870,6 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
                         completed: hasCover,
                         action: () => handleOpenLibrary('photos'),
                         actionLabel: 'Đổi ảnh',
-                      },
-                      {
-                        title: 'Hộp mừng cưới QR',
-                        desc: hasQr ? 'Đã có thông tin STK/QR' : 'Chưa nhập STK mừng cưới',
-                        completed: hasQr,
-                        action: () => handleOpenLibrary('qrgift'),
-                        actionLabel: 'Cài đặt QR',
                       },
                     ];
 
@@ -4215,11 +3941,6 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
                             <MapPin className="h-3.5 w-3.5" />
                             <span>Đang sửa Bản đồ Google Maps</span>
                           </>
-                        ) : selectedNodeMeta.type === 'qrgift' ? (
-                          <>
-                            <Gift className="h-3.5 w-3.5" />
-                            <span>Đang sửa Hộp quà QR Cô Dâu Chú Rể</span>
-                          </>
                         ) : (
                           <span>Thành phần trên thiệp</span>
                         )}
@@ -4247,7 +3968,7 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
                   {isAdvancedMode && <EditorNodeMotion motion={selectedOverride?.motion}
                     onChange={motion => updateNodeOverride(selectedNodeMeta.nodeId, { motion })}
                     onReplay={() => { const doc = iframeRef.current?.contentDocument; const element = doc && getNodeElements(doc, selectedNodeMeta.nodeId).outerEl; if (element) replayEditorNodeMotion(element); }} />}
-                  {selectedNodeMeta.type === 'countdown' && <EditorNativeCountdown node={selectedNodeMeta} shared={page.settings.sharedData || createDefaultSharedData()} onChange={updateSharedData} onOpenEvents={() => setLeftTab('calendar_events')} />}
+                  {selectedNodeMeta.type === 'countdown' && <EditorNativeCountdown shared={page.settings.sharedData || createDefaultSharedData()} onChange={updateSharedData} onOpenEvents={() => setLeftTab('calendar_events')} />}
                   {selectedNodeMeta.type === 'video' && <EditorNativeVideo key={selectedNodeMeta.nodeId} node={selectedNodeMeta} override={selectedOverride} onChange={patch => updateNodeOverride(selectedNodeMeta.nodeId, { type: 'video', ...patch })} />}
                   {selectedNodeMeta.type === 'text' && (
                     <>
@@ -4739,94 +4460,6 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
                   {/* ========================================================= */}
                   {/* A3. BẢNG ĐIỀU KHIỂN DÀNH CHO HỘP QUÀ MỪNG CƯỚI QR         */}
                   {/* ========================================================= */}
-                  {selectedNodeMeta.type === 'qrgift' && (
-                    <div className="space-y-3">
-                      <button
-                        type="button"
-                        onClick={handleOpenGiftModalOnCanvas}
-                        className="flex w-full items-center justify-center gap-1.5 rounded-2xl bg-gradient-to-r from-[#e11d48] to-[#ff007a] py-3 text-xs font-bold text-white shadow-sm transition hover:brightness-105"
-                      >
-                        <Gift className="h-4 w-4" />
-                        <span>🎁 Nhấp để mở Hộp quà QR trên thiệp</span>
-                      </button>
-
-                      {page.settings.qrBankAccounts.map((acc, idx) => {
-                        const qrUrl = getBankQrImageUrl(acc);
-                        return (
-                          <div
-                            key={acc.id}
-                            className="space-y-2 rounded-2xl border border-rose-100 bg-rose-50/30 p-3"
-                          >
-                            <span className="inline-block rounded-full bg-[#e11d48] px-2.5 py-0.5 text-[10px] font-bold text-white">
-                              {acc.role === 'groom'
-                                ? '🤵 Mã QR Chú Rể / Nhà Trai'
-                                : '👰 Mã QR Cô Dâu / Nhà Gái'}
-                            </span>
-                            <div className="flex items-center gap-2.5 rounded-xl border border-gray-200 bg-white p-2">
-                              <img
-                                src={qrUrl}
-                                alt={acc.accountHolder}
-                                className="h-16 w-16 shrink-0 rounded border border-gray-100 object-contain"
-                              />
-                              <div className="min-w-0 flex-1 space-y-1">
-                                <label className="inline-flex cursor-pointer items-center gap-1 rounded-lg bg-rose-50 px-2.5 py-1 text-[11px] font-bold text-[#e11d48] ring-1 ring-rose-200 hover:bg-rose-100 focus-within:ring-2 focus-within:ring-rose-700 focus-within:ring-offset-2">
-                                  <Upload className="h-3 w-3" />
-                                  <span>Tải ảnh QR</span>
-                                  <input
-                                    type="file"
-                                    accept="image/*"
-                                    aria-label={`Tải ảnh QR tài khoản ${idx + 1} trong mục đang chọn`}
-                                    onChange={(e) => handleBankQrFileUpload(idx, e)}
-                                    className="sr-only"
-                                  />
-                                </label>
-                                <p className="text-[10px] text-gray-500">
-                                  Hoặc điền STK bên dưới để tạo mã VietQR tự động
-                                </p>
-                              </div>
-                            </div>
-                            <input
-                              type="text"
-                              aria-label={`Tên ngân hàng tài khoản ${idx + 1} trong mục đang chọn`}
-                              value={acc.bankName}
-                              onChange={(e) => {
-                                const list = [...page.settings.qrBankAccounts];
-                                list[idx] = { ...acc, bankName: e.target.value };
-                                updatePageSettings({ qrBankAccounts: list });
-                              }}
-                              placeholder="Tên ngân hàng (VD: Vietcombank, MB)"
-                              className="w-full rounded-lg border border-gray-200 bg-white px-2.5 py-1.5 text-xs"
-                            />
-                            <input
-                              type="text"
-                              aria-label={`Số tài khoản ngân hàng ${idx + 1} trong mục đang chọn`}
-                              value={acc.accountNumber}
-                              onChange={(e) => {
-                                const list = [...page.settings.qrBankAccounts];
-                                list[idx] = { ...acc, accountNumber: e.target.value };
-                                updatePageSettings({ qrBankAccounts: list });
-                              }}
-                              placeholder="Số tài khoản"
-                              className="w-full rounded-lg border border-gray-200 bg-white px-2.5 py-1.5 text-xs font-mono font-bold"
-                            />
-                            <input
-                              type="text"
-                              aria-label={`Họ tên chủ tài khoản ${idx + 1} trong mục đang chọn`}
-                              value={acc.accountHolder}
-                              onChange={(e) => {
-                                const list = [...page.settings.qrBankAccounts];
-                                list[idx] = { ...acc, accountHolder: e.target.value };
-                                updatePageSettings({ qrBankAccounts: list });
-                              }}
-                              placeholder="Họ tên Chủ tài khoản"
-                              className="w-full rounded-lg border border-gray-200 bg-white px-2.5 py-1.5 text-xs font-semibold uppercase"
-                            />
-                          </div>
-                        );
-                      })}
-                    </div>
-                  )}
-
                   {/* ========================================================= */}
                   {/* B. BẢNG ĐIỀU KHIỂN DÀNH CHO KHUNG ẢNH (PHOTO INSPECTOR)   */}
                   {/* ========================================================= */}
@@ -5397,7 +5030,7 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
                       type="text"
                       id="editor-page-slug"
                     value={page.settings.customSlug}
-                    readOnly={page.serverPublishedRevision != null}
+                    readOnly={page.serverPublishedRevision != null||!canFeature(packageRights.package,'invitation.slug.custom')}
                       onChange={(e) =>
                         updatePageSettings({
                           customSlug: e.target.value
@@ -5534,18 +5167,23 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
                   </p>
                 </div>
 
-                <Link
-                  to="/pages"
-                  className="flex w-full items-center justify-center gap-2 rounded-2xl border border-gray-300 bg-white py-2.5 text-xs font-bold text-gray-800 transition hover:bg-gray-50"
-                >
-                  <FolderKanban className="h-4 w-4 text-[#e11d48]" />
-                  <span>Quản lý tất cả thiệp của tôi (/pages)</span>
-                </Link>
+
               </div>
             )}
           </div>
         </EditorPanel>
       </div>
+
+      {compact && selectedNodeMeta && !activePanel && <div className="editor-compact-selection">
+        <span>{selectedNodeMeta.label}</span>
+        <button type="button" onClick={() => handleOpenNodeInspector(selectedNodeMeta.nodeId)}><Sliders size={16} aria-hidden="true" />Chỉnh chi tiết</button>
+        <button type="button" aria-label="Bỏ chọn chi tiết" onClick={() => { setSelectedNodeId(null); setInlineEditBox(null); }}><X size={17} aria-hidden="true" /></button>
+      </div>}
+      {compact && <EditorMobileTools active={leftTab} panelOpen={activePanel === 'library'}
+        advanced={isAdvancedMode} history={canFeature(packageRights.package,'version.history')}
+        onTool={tool => { setLeftTab(tool); setActivePanel('library'); }}
+        onSettings={() => { setRightTab('page'); setActivePanel('inspector'); }}
+        onPreview={() => openDraftPreview()} />}
 
       {/* ===================================================================== */}
       {/* MODAL 1: XEM TRƯỚC (PREVIEW) KÈM CHUYỂN ĐỔI THIẾT BỊ & TÁI KHỞI ĐỘNG  */}
@@ -5555,7 +5193,7 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
           <div className="editor-preview-chrome">
             <EditorPreviewToolbar
               title={previewPage.settings.pageName}
-              status={previewPage.backendId && !hasUnsavedChanges ? `Đã đồng bộ · #${previewPage.syncedRevision}` : `Bản nháp trên thiết bị · #${previewPage.localRevision}`}
+              status={previewPage.backendId && !hasUnsavedChanges ? 'Đã lưu vào tài khoản' : 'Bản nháp trên thiết bị'}
               device={previewDevice} onDevice={setPreviewDevice} ready={!isPreviewLoading} playing={isPreviewMotionDemoPlaying} paused={hasPreviewDemoSession && !isPreviewMotionDemoPlaying && previewMotionProgress < 100}
               guestName={previewGuestName} guestPlaceholder={previewPage.settings.guestGreetingPlaceholder || 'Quý khách'}
               originalUrl={`/template/${previewTemplate?.originalSlug || previewTemplate?.slug || templateId || previewPage.templateCode || 'thiep-cuoi-39'}/preview?layout=feed`}
@@ -5567,14 +5205,14 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
             {(isPreviewMotionDemoPlaying || hasPreviewDemoSession) && <EditorPreviewTransport progress={previewMotionProgress} speed={previewMotionSpeed} muted={isPreviewMuted} playing={isPreviewMotionDemoPlaying} ready={!isPreviewLoading} onPause={previewMotionProgress === 100 ? handleReplayPreviewMotionDemo : handleTogglePreviewMotionDemo} onReplay={handleReplayPreviewMotionDemo} onSpeed={handleChangePreviewSpeed} onMute={handleTogglePreviewMute} onStop={() => { previewLoadTimersRef.current.forEach(window.clearTimeout); previewLoadTimersRef.current = []; const doc = previewIframeRef.current?.contentDocument; if (doc) stopMotionDemo(doc); setHasPreviewDemoSession(false); setIsPreviewMotionDemoPlaying(false); setPreviewMotionProgress(0); }} />}
           </div>
           <div className="editor-preview-stage" style={{ '--preview-surround': previewSurround.background } as React.CSSProperties}>
-            <EditorPreviewViewport width={previewDevice === 'mobile' ? 390 : previewDevice === 'tablet' ? 768 : 1200} overlay={isPreviewLoading && (
+            <EditorPreviewViewport width={previewDevice === 'mobile' ? 390 : previewDevice === 'tablet' ? 768 : 1200} overlay={<>{isPreviewLoading && (
               <div className="editor-load-state editor-preview-load-state">
                 {previewLoadError ? <AlertTriangle size={28} aria-hidden="true" /> : <RefreshCw size={28} aria-hidden="true" className="animate-spin" />}
                 <p role={previewLoadError ? 'alert' : 'status'} aria-live={previewLoadError ? 'assertive' : 'polite'}>{previewLoadError || (previewLoadSlow ? 'Bản xem trước đang tải lâu hơn bình thường.' : 'Đang chuẩn bị bản xem trước…')}</p>
                 {!previewLoadError && <p>Bố cục và nội dung chỉnh sửa sẽ được áp dụng khi tải xong.</p>}
                 {(previewLoadError || previewLoadSlow) && <button type="button" onClick={retryPreviewLoad}>Thử tải lại bản xem trước</button>}
               </div>
-            )}>
+            )}<PublicInvitationEngagement key={`guest-tools-${previewSessionId}`} settings={previewPage.settings} iframe={previewIframeRef} ready={!isPreviewLoading} demo recipient={previewGuestName} /></>}>
               <iframe
                 ref={previewIframeRef}
                 key={`preview-${previewSessionId}-${previewPage.pageId}`}
@@ -5686,7 +5324,6 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
             </EditorPreviewViewport>
           </div>
 
-          <PublicInvitationEngagement key={`guest-tools-${previewSessionId}`} settings={previewPage.settings} iframe={previewIframeRef} ready={!isPreviewLoading} demo recipient={previewGuestName} />
         </EditorModal>
       )}
 
@@ -5757,15 +5394,10 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
               {page.settings.pageName}
             </h3>
             <p className="mt-1 text-xs leading-relaxed text-gray-500">
-              Đường dẫn công khai đã được khóa an toàn ở Phiên bản #{page.publishedRevision}. Bạn có thể gửi đường dẫn hoặc mã QR dưới đây cho khách mời qua Zalo, Messenger hoặc in lên thiệp giấy.
+              Thiệp đã được xuất bản. Sao chép đường dẫn bên dưới để gửi đến khách mời.
             </p>
+            {isLocalShareUrl(publicUrl) && <p className="editor-share-local-notice" role="status">Link đang dùng địa chỉ nội bộ. Zalo/Messenger chưa thể truy cập để lấy ảnh xem trước. Cần chạy website trên địa chỉ HTTPS công khai để chia sẻ cho khách mời.</p>}
             {saveError && <p role="alert" className="mt-3 rounded-lg bg-red-50 p-3 text-sm text-red-800">{saveError}</p>}
-
-            <div className="my-4 flex justify-center">
-              <div className="rounded-2xl border border-rose-100 bg-white p-3 shadow-md">
-                <img src={qrShareUrl} alt="QR Thiệp cưới" className="h-40 w-40 object-contain" />
-              </div>
-            </div>
 
             <div className="flex items-center gap-2 rounded-xl border border-gray-200 bg-gray-50 p-2">
               <input
@@ -5795,16 +5427,28 @@ function LoveaEditorWorkspace({ accountScope }: { accountScope: string }) {
               </button>
             </div>
 
+            <button
+              type="button"
+              className="editor-guest-share-entry"
+              onClick={() => {
+                setShowPublishModal(false);
+                handleOpenLibrary('guests');
+              }}
+            >
+              <Users size={18} aria-hidden="true" /> Tạo link theo khách mời
+            </button>
+            <p className="editor-guest-share-hint">Nhập tên bằng tay hoặc chọn CSV của Excel để tạo link riêng cho từng người.</p>
+
             <div className="editor-dialog-actions mt-4 flex gap-2">
               <Link
-                to={`/thiep/${publishedSlug}`}
+                to={publicUrl}
                 target="_blank"
                 className="flex-1 rounded-xl border border-gray-900 bg-gray-900 py-2.5 text-center text-xs font-semibold text-white hover:bg-gray-800"
               >
                 Xem thiệp như khách mời
               </Link>
               <Link
-                to="/pages"
+                to="/dashboard/invitations"
                 className="flex-1 rounded-xl border border-gray-200 bg-gray-50 py-2.5 text-center text-xs font-semibold text-gray-700 hover:bg-gray-100"
               >
                 Quản lý danh sách thiệp

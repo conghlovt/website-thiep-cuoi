@@ -28,6 +28,7 @@
 .editor-preview-v2 .editor-preview-stage { position: relative; display: flex; flex: 1 1 0; align-items: center; justify-content: center; min-width: 0; min-height: 0; overflow: hidden; padding: 16px; background: var(--preview-surround,#f2ece4); }
 .editor-preview-v2 .editor-preview-frame { position: relative; flex: none; max-width: 100%; min-height: 0; overflow: hidden; border: 1px solid #cdbfb5; border-radius: 12px; background: var(--preview-surround,#f2ece4); box-shadow: 0 8px 24px #3028261a; }
 .editor-preview-device-content { position: relative; transform-origin: top left; overflow: hidden; background: var(--preview-surround,#f2ece4); }
+@media(min-width:601px){.editor-preview-v2 .lovea-floating-wish{top:var(--guest-anchor-top,180px)}}
 .editor-preview-v2 .editor-preview-load-state { position: absolute; inset: 0; z-index: 2; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 12px; padding: 20px; background: #fff; color: #302826; text-align: center; overflow: auto; }
 .editor-preview-v2 .editor-preview-load-state p { margin: 0; font-size: 14px; line-height: 1.5; }
 .editor-preview-v2 .editor-preview-load-state button { min-height: 44px; padding: 10px 14px; border: 1px solid var(--preview-wine); border-radius: 8px; background: var(--preview-wine); color: var(--preview-paper); font-size: 14px; }

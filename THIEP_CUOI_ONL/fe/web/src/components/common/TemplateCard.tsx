@@ -1,7 +1,8 @@
+import { displayTemplateCode } from '../../utils/displayTemplateCode';
 import { Eye, Heart, Play, Sparkles } from 'lucide-react';
 import type { WeddingTemplate } from '../../types/domain';
 import { InteriorHoverPreview } from './InteriorHoverPreview';
-import { TemplateInteriorPoster } from './TemplateInteriorPoster';
+import { TemplateCoverPoster } from './TemplateCoverPoster';
 import { useCardPreview } from './card-preview/useCardPreview';
 import { CardPreviewControls } from './card-preview/CardPreviewControls';
 import './card-preview/card-preview.css';
@@ -10,16 +11,16 @@ interface TemplateCardProps {
   template: WeddingTemplate;
   onPreview: (template: WeddingTemplate) => void;
   onSelect?: (template: WeddingTemplate) => void;
-  onVideoDemo?: (template: WeddingTemplate) => void;
+  onLivePreview?: (template: WeddingTemplate) => void;
 }
 
 export function TemplateCard({
   template,
   onPreview,
   onSelect,
-  onVideoDemo,
+  onLivePreview,
 }: TemplateCardProps) {
-  const { phase, requested, mounted, running, setElement, onPointerEnter, onPointerLeave, onPointerDownCapture, onPointerCancel, onBlurCapture, activate, stop, step } = useCardPreview(template);
+  const { phase, requested, mounted, running, onPhaseChange, toggle, previewKey, setElement, onPointerEnter, onPointerLeave, onPointerDownCapture, onPointerCancel, onBlurCapture, activate, stop, step } = useCardPreview(template);
 
   const likes = template.likesCount ?? 0;
   const views = template.viewsCount ?? 0;
@@ -42,34 +43,27 @@ export function TemplateCard({
       {/* Khung thẻ thiệp tỷ lệ 1000/1470 chuẩn ZenLove v3 */}
       <div className="relative w-full [aspect-ratio:1000/1470] overflow-hidden rounded-[14px] bg-gray-100 shadow-[0_4px_16px_rgba(0,0,0,0.07)]" data-card-preview-media>
         {/* Ảnh thiệp dài tự cuộn mượt mà khi hover */}
-        <TemplateInteriorPoster template={template}
+        <TemplateCoverPoster template={template}
           className="absolute inset-0 h-full w-full object-cover object-top"
         />
-        <button type="button" className="card-preview-trigger" aria-label={`Xem trước nội dung ${template.referenceCode || template.code}: ${template.name}`}
-          aria-pressed={requested} onClick={event => activate(event, () => onPreview(template))} />
-        {mounted && <InteriorHoverPreview template={template} active={running} />}
+        <button type="button" className="card-preview-trigger" aria-label={`Xem trước nội dung ${displayTemplateCode(template.referenceCode || template.code)}: ${template.name}`}
+          aria-pressed={requested} aria-busy={phase === 'LOADING' || phase === 'OPENING'} onClick={event => activate(event, () => onPreview(template))} />
+        {mounted && <InteriorHoverPreview key={previewKey} template={template} active={running} onPhaseChange={onPhaseChange} />}
+        {phase === 'ERROR' && <span className="card-preview-status" role="alert">Chưa tải được thiệp. Chạm để thử lại.</span>}
 
-        {/* Badges góc trên: Trái (VIP / Free / Mã số), Phải (Lượt thích & xem) */}
+        {/* Mã mẫu và thống kê xem thiệp */}
         <div className="pointer-events-none absolute inset-x-2.5 top-2.5 z-10 flex items-start justify-between gap-1" data-card-preview-badges>
-          {/* Badge loại gói */}
+          {/* Mã tham chiếu của mẫu */}
           <div className="flex flex-col gap-1 items-start">
             {template.referenceCode && <span data-template-reference={template.referenceCode}
               className="rounded-full bg-slate-900/90 px-2 py-1 text-[11px] font-bold tracking-wide text-white shadow-sm">
-              {template.referenceCode}
+              {displayTemplateCode(template.referenceCode)}
             </span>}
-            {template.tier === 'FREE' ? (
-              <span className="rounded-full bg-emerald-600/90 px-2 py-0.5 text-[10px] font-semibold text-white shadow-xs backdrop-blur-xs">
-                Miễn phí
-              </span>
-            ) : template.tier === 'PREMIUM' ? (
-              <span className="rounded-full bg-amber-500/90 px-2 py-0.5 text-[10px] font-bold text-white shadow-xs backdrop-blur-xs">
-                VIP
-              </span>
-            ) : !template.referenceCode ? (
+            {!template.referenceCode && (
               <span className="rounded-full bg-black/60 px-2 py-0.5 text-[10px] font-medium text-white shadow-xs backdrop-blur-xs">
-                #{template.code}
+                #{displayTemplateCode(template.code)}
               </span>
-            ) : null}
+            )}
 
             {template.isNew && (
               <span className="rounded-full bg-[#e54153] px-2 py-0.5 text-[10px] font-semibold text-white shadow-xs">
@@ -91,10 +85,10 @@ export function TemplateCard({
           </div>
         </div>
 
-        <CardPreviewControls active={mounted} onInformation={() => onPreview(template)} onStop={stop} onStep={step}>
+        <CardPreviewControls active={mounted} running={running} onToggle={toggle} onInformation={() => onPreview(template)} onStop={stop} onStep={step}>
           <div className="card-preview-secondary">
-            <button type="button" onClick={event => { event.stopPropagation(); stop(); (onVideoDemo || onPreview)(template); }}>
-              <Play size={12} aria-hidden="true" />Video demo
+            <button type="button" onClick={event => { event.stopPropagation(); stop(); (onLivePreview || onPreview)(template); }}>
+              <Play size={12} aria-hidden="true" />Xem thiệp
             </button>
             {onSelect && <button type="button" onClick={event => { event.stopPropagation(); stop(); onSelect(template); }}>
               <Sparkles size={12} aria-hidden="true" />{'S\u1eeda m\u1eabu'}

@@ -1,17 +1,11 @@
-import { useState } from "react";
-import { Crown } from "lucide-react";
+import { displayTemplateCode } from '../../utils/displayTemplateCode';
 import type { WeddingTemplate } from "../../types/domain";
-import { TemplateInteriorPoster } from "./TemplateInteriorPoster";
+import { TemplateCoverPoster } from "./TemplateCoverPoster";
 import { InteriorHoverPreview } from "./InteriorHoverPreview";
 import { useCardPreview } from "./card-preview/useCardPreview";
 import { CardPreviewControls } from "./card-preview/CardPreviewControls";
 import "./card-preview/card-preview.css";
 
-// These source photos are landscape. Keep both faces inside the portrait crop.
-const photoFocalPoints: Record<string, string> = {
-  "thiep-cuoi-42": "60% top",
-  "thiep-cuoi-48": "20% top",
-};
 
 export function ShowcaseVisual({
   template,
@@ -19,15 +13,16 @@ export function ShowcaseVisual({
   duplicate = false,
   onSelect,
   hoverIntent = false,
+  interior = false,
 }: {
   template: WeddingTemplate;
   onPreview: () => void;
   duplicate?: boolean;
   onSelect?: () => void;
   hoverIntent?: boolean;
+  interior?: boolean;
 }) {
-  const [posterFallback, setPosterFallback] = useState(false);
-  const { phase, requested, mounted, running, setElement, onPointerEnter, onPointerLeave, onPointerDownCapture, onPointerCancel, onBlurCapture, activate, stop, step, onFocusCapture } = useCardPreview<HTMLElement>(template, hoverIntent);
+  const { phase, requested, mounted, running, onPhaseChange, toggle, previewKey, setElement, onPointerEnter, onPointerLeave, onPointerDownCapture, onPointerCancel, onBlurCapture, activate, stop, step, onFocusCapture } = useCardPreview<HTMLElement>(template, hoverIntent);
   return (
     <figure
       ref={setElement}
@@ -41,36 +36,14 @@ export function ShowcaseVisual({
       onBlurCapture={onBlurCapture}
       onFocusCapture={onFocusCapture}
     >
-      {!posterFallback && !/\/covers\//.test(template.thumbnailUrl) ? (
-        <img
-          src={template.thumbnailUrl}
-          alt={template.name}
-          width="390"
-          height="585"
-          style={{ objectPosition: photoFocalPoints[template.originalSlug] }}
-          loading="lazy"
-          decoding="async"
-          onError={() => setPosterFallback(true)}
-        />
-      ) : (
-        <TemplateInteriorPoster template={template} />
-      )}
+      <TemplateCoverPoster template={template} interior={interior} />
       <button type="button" className="card-preview-trigger" tabIndex={duplicate ? -1 : 0}
-        aria-label={`Xem trước nội dung ${template.referenceCode || template.code}: ${template.name}`}
-        aria-pressed={requested}
+        aria-label={`Xem trước nội dung ${displayTemplateCode(template.referenceCode || template.code)}: ${template.name}`}
+        aria-pressed={requested} aria-busy={phase === 'LOADING' || phase === 'OPENING'}
         onClick={event => activate(event, onPreview)} />
-      {mounted && <InteriorHoverPreview template={template} active={running} />}
-      <span
-        className={`lovea-tier-badge${template.tier === "PREMIUM" ? " is-premium" : ""}`}
-      >
-        {template.tier === "PREMIUM" && <Crown size={13} />}
-        {template.tier === "PREMIUM"
-          ? "Premium"
-          : template.tier === "BASIC"
-            ? "Basic"
-            : "Miễn phí"}
-      </span>
-      <CardPreviewControls active={mounted} onInformation={onPreview} onStop={stop} onStep={step} duplicate={duplicate}>
+      {mounted && <InteriorHoverPreview key={previewKey} template={template} active={running} onPhaseChange={onPhaseChange} />}
+      {phase === 'ERROR' && <span className="card-preview-status" role="alert">Chưa tải được thiệp. Chạm để thử lại.</span>}
+      <CardPreviewControls active={mounted} running={running} onToggle={toggle} onInformation={onPreview} onStop={stop} onStep={step} duplicate={duplicate}>
         {onSelect && <div className="card-preview-selection"><button type="button" onClick={event => { event.stopPropagation(); stop(); onSelect(); }}>Dùng mẫu</button></div>}
       </CardPreviewControls>
     </figure>

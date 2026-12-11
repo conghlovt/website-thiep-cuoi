@@ -383,7 +383,8 @@
     "printOpening": {
       "kind": "wipe",
       "clip": "polygon(0 0,0 0,0 0,0 0)"
-    }
+    },
+    "photo_clean_url": "/images/repairs/l08/cover-face-v2.png"
   },
   "thiep-cuoi-22": {
     "code": "CL22",
@@ -775,7 +776,7 @@
       "angle": -12
     },
     "secondaryPhoto": {
-      "url": "/images/covers/v5/CL70/secondary.webp",
+      "url": "/images/covers/v5/L70/secondary.webp",
       "box": [
         765,
         600,

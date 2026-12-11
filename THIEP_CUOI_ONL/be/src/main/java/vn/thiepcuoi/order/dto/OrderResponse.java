@@ -19,22 +19,15 @@ public record OrderResponse(
         String accountNumber,
         String accountHolder,
         String transferContent,
-        Instant createdAt
+        Instant createdAt,
+        Instant expiresAt,
+        String orderType,
+        String fromPlanCode,
+        String currency
 ) {
     public static OrderResponse fromEntity(PricingOrderEntity entity) {
-        String bankCode = "MB"; // MBBank hoặc ngân hàng hỗ trợ VietQR
-        String accountNo = "0988888888";
-        String accountHolder = "CONG TY TNHH THIEP CUOI ONLINE";
-        String transferContent = entity.getTransactionRef();
-        String vietQrUrl = String.format(
-                "https://img.vietqr.io/image/%s-%s-compact2.png?amount=%s&addInfo=%s&accountName=%s",
-                bankCode,
-                accountNo,
-                entity.getAmountVnd().toPlainString(),
-                transferContent,
-                accountHolder.replace(" ", "%20")
-        );
-
+        // A receiver must be configured and verified before payment instructions are enabled.
+        // Keep the response contract but never manufacture bank details or a payable QR.
         return new OrderResponse(
                 entity.getId(),
                 entity.getUserId(),
@@ -43,12 +36,16 @@ public record OrderResponse(
                 entity.getAmountVnd(),
                 entity.getPaymentStatus(),
                 entity.getTransactionRef(),
-                vietQrUrl,
-                "MBBank (Ngân hàng Quân Đội)",
-                accountNo,
-                accountHolder,
-                transferContent,
-                entity.getCreatedAt()
+                null,
+                null,
+                null,
+                null,
+                null,
+                entity.getCreatedAt(),
+                null,
+                "PURCHASE",
+                null,
+                "VND"
         );
     }
 }

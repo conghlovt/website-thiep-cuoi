@@ -65,7 +65,9 @@ export const rsvpService = {
   },
 
   async getPublicWishes(invitationId: string, signal?: AbortSignal): Promise<PublicWishItem[]> {
-    return requestApi<PublicWishItem[]>(`/api/v1/invitations/${encodeURIComponent(invitationId)}/rsvp/public`, { signal });
+    const wishes = await requestApi<PublicWishItem[]>(`/api/v1/invitations/${encodeURIComponent(invitationId)}/rsvp/public`, { signal });
+    if (!Array.isArray(wishes)) throw new Error('Chưa đọc được lời chúc. Vui lòng thử tải lại.');
+    return wishes;
   },
 
   async getResponses(invitationId: string, signal?: AbortSignal): Promise<AccountRsvpResponse[]> {

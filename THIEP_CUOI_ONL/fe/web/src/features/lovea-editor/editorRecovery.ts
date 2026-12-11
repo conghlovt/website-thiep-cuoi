@@ -1,3 +1,4 @@
+import { randomUuid } from '../../utils/randomUuid';
 import { getStoredToken } from '../../services/apiClient';
 import { LEGACY_EDITOR_PAGES_KEY } from '../../utils/loveaIdentity';
 import { invitationService } from '../../services/invitationService';
@@ -21,11 +22,11 @@ export function adoptGuestEditorCopy(pageId: string): LoveaPageRecord {
   const source = readGuest(pageId), owner = editorOwnerScope();
   if (!source || owner === 'guest' || owner === 'invalid-session') throw new Error('Chưa có tài khoản hợp lệ để nhận bản nháp.');
   const now = new Date().toISOString();
-  const copy: LoveaPageRecord = { ...structuredClone(source), pageId: `cl_adopted_${crypto.randomUUID()}`, ownerId: owner,
+  const copy: LoveaPageRecord = { ...structuredClone(source), pageId: `cl_adopted_${randomUuid()}`, ownerId: owner,
     backendId: undefined, serverRevision: undefined, serverPublishedRevision: null,
     localRevision: 1, syncedRevision: 0, publishedRevision: null, publishedSettings: null, publishedDesignState: null,
     publishedSourceTemplateId: undefined, publishedTemplateCode: undefined,
-    settings: { ...structuredClone(source.settings), status: 'draft', customSlug: `thiep-${crypto.randomUUID().slice(0, 8)}` },
+    settings: { ...structuredClone(source.settings), status: 'draft', customSlug: `thiep-${randomUuid().slice(0, 8)}` },
     createdAt: now, updatedAt: now, lastSavedAt: null, lastBackupAt: null };
   const stored = tryUpsertLoveaPage(copy);
   if (!stored.savedLocally) throw new Error(stored.errorMessage);
@@ -50,11 +51,11 @@ export async function recoverLegacyEditorCopy(pageId: string): Promise<LoveaPage
   }
   const now = new Date().toISOString();
   const copy: LoveaPageRecord = {
-    ...structuredClone(legacy), sourceDefaultsPending: false, pageId: `cl_recovered_${crypto.randomUUID()}`, ownerId: owner,
+    ...structuredClone(legacy), sourceDefaultsPending: false, pageId: `cl_recovered_${randomUuid()}`, ownerId: owner,
     backendId: undefined, serverRevision: undefined, serverPublishedRevision: null,
     localRevision: 1, syncedRevision: 0, publishedRevision: null,
     publishedSettings: null, publishedDesignState: null, publishedSourceTemplateId: undefined, publishedTemplateCode: undefined,
-    settings: { ...structuredClone(legacy.settings), status: 'draft', customSlug: `thiep-khoi-phuc-${crypto.randomUUID().slice(0, 8)}` },
+    settings: { ...structuredClone(legacy.settings), status: 'draft', customSlug: `thiep-khoi-phuc-${randomUuid().slice(0, 8)}` },
     createdAt: now, updatedAt: now, lastSavedAt: null, lastBackupAt: null,
   };
   if (token !== getStoredToken()) throw new Error('Tài khoản đã thay đổi. Chưa khôi phục bản nháp.');

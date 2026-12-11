@@ -1,4 +1,5 @@
 import { getStoredToken, requestApi } from '../../services/apiClient';
+import { canonicalLoveaAssetPath } from '../../utils/loveaAssetPath';
 import type { LoveaNodeOverride } from './loveaTypes';
 
 export interface EditorMediaAsset {
@@ -16,7 +17,7 @@ function cacheForAccount() {
 export function rememberMediaAssets(assets: EditorMediaAsset[]): void {
   cacheForAccount(); for (const asset of assets) previews.set(asset.url, asset.previewUrl);
 }
-export function resolveEditorImageUrl(url: string): string { cacheForAccount(); return previews.get(url) || url; }
+export function resolveEditorImageUrl(url: string): string { cacheForAccount(); return previews.get(url) || canonicalLoveaAssetPath(url); }
 export function editorMediaIds(design: Record<string, LoveaNodeOverride>, extraUrls: Array<string | undefined> = []): string[] {
   return [...new Set([...Object.values(design).map(node => node.imageUrl), ...extraUrls].flatMap(url => url?.match(/^\/api\/v1\/media\/([a-f0-9-]{36})\/content$/i)?.[1] || []))];
 }
@@ -53,7 +54,7 @@ async function imageThumbnail(file: Blob): Promise<Blob> {
     return await new Promise((resolve, reject) => canvas.toBlob(blob => blob ? resolve(blob) : reject(new Error('Chưa tạo được ảnh thu nhỏ.')), 'image/png'));
   } finally { bitmap.close(); }
 }
-export async function uploadEditorMedia(file: File): Promise<EditorMediaAsset> {
+export async function uploadEditorMedia(file: File, signal?: AbortSignal): Promise<EditorMediaAsset> {
   if (!getStoredToken()) throw new Error('Vui lòng đăng nhập để tải ảnh vào thư viện riêng. Ảnh hiện tại được giữ nguyên.');
   if (!file.size || file.size > 20 * 1024 * 1024) throw new Error('Tệp phải có dung lượng tối đa 20 MB.');
   if (!['image/jpeg', 'image/png', 'image/webp', 'image/gif', 'audio/mpeg', 'audio/mp3'].includes(file.type)) throw new Error('Chọn ảnh JPG, PNG, WebP, GIF hoặc tệp MP3.');
@@ -64,7 +65,8 @@ export async function uploadEditorMedia(file: File): Promise<EditorMediaAsset> {
     catch { throw new Error('Chưa đọc được ảnh này. Hãy dùng ảnh JPG, PNG hoặc WebP hợp lệ, tối đa 40 megapixel.'); }
   }
   if (token !== getStoredToken()) throw new Error('Tài khoản đã thay đổi. Chưa tải tệp lên tài khoản khác.');
-  const asset = await requestApi<EditorMediaAsset>('/api/v1/media/upload', { method: 'POST', body: form });
+  if (signal?.aborted) throw new DOMException('Upload cancelled', 'AbortError');
+  const asset = await requestApi<EditorMediaAsset>('/api/v1/media/upload', { method: 'POST', body: form, signal });
   if (token !== getStoredToken()) throw new Error('Tài khoản đã thay đổi. Chưa thay ảnh trong thiệp.');
   rememberMediaAssets([asset]); return asset;
 }

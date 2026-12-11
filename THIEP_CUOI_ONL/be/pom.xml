@@ -92,6 +92,12 @@
             <plugin>
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-maven-plugin</artifactId>
+                <configuration>
+                    <systemPropertyVariables>
+                        <!-- Maven local run only; no private config is packaged in the JAR. -->
+                        <spring.config.additional-location>optional:file:${project.basedir}/.env[.properties]</spring.config.additional-location>
+                    </systemPropertyVariables>
+                </configuration>
             </plugin>
         </plugins>
     </build>

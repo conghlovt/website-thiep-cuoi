@@ -5,7 +5,7 @@ export interface EditorValidationIssue {
   id: string;
   severity: 'error' | 'warning';
   message: string;
-  target: 'quick' | 'photos' | 'qrgift' | 'settings' | 'calendar_events' | 'engagement' | 'text';
+  target: 'quick' | 'photos' | 'settings' | 'calendar_events' | 'engagement' | 'text';
   nodeId?: string;
 }
 
@@ -47,10 +47,5 @@ export function validateEditorPublication(page: LoveaPageRecord, semanticFields?
     else if (event.endTime && !weddingEventEndInstant({ ...event, timezone: event.timezone || shared?.timezone })) issues.push({ id: `event-end-${event.id}`, severity: 'error', message: `Giờ kết thúc của “${event.title}” chưa hợp lệ, trùng giờ bắt đầu hoặc rơi vào giờ đổi mùa.`, target: 'calendar_events' });
     if ((event.description?.length || 0) > 2000) issues.push({ id: `event-description-${event.id}`, severity: 'error', message: `Mô tả của “${event.title}” vượt quá 2000 ký tự.`, target: 'calendar_events' });
   }
-  if (page.settings.giftEnabled !== false && page.settings.qrBankAccounts.length) {
-    const validAccounts = page.settings.qrBankAccounts.every(bank => bank.bankName.trim() && bank.accountHolder.trim() && /^\d{4,30}$/.test(bank.accountNumber) && !['0123456789', '9876543210'].includes(bank.accountNumber));
-    if (!page.settings.giftConfirmed || !validAccounts) issues.push({ id: 'gift', severity: 'error', message: 'Cần kiểm tra và xác nhận tài khoản mừng cưới của bạn, hoặc tắt mừng cưới.', target: 'qrgift' });
-  }
-  if (page.settings.giftEnabled === true && !page.settings.qrBankAccounts.length) issues.push({ id: 'gift-empty', severity: 'error', message: 'Thêm tài khoản mừng cưới của bạn hoặc tắt mừng cưới.', target: 'qrgift' });
   return issues;
 }

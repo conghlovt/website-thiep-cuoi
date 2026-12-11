@@ -3,7 +3,6 @@ import { Link, NavLink } from 'react-router-dom';
 import { ArrowUpRight, BookOpen, ChevronDown, Diamond, FileHeart, Heart, LayoutDashboard, LogOut, RefreshCw, SquarePen, UserRound } from 'lucide-react';
 import type { UserProfile } from '../../services/authService';
 import { AccountAvatar } from './AccountAvatar';
-import { accountPlanLabel } from './accountLabels';
 import './account-menu.css';
 
 const menuGroups = [
@@ -42,7 +41,7 @@ export function AccountMenu({ user, onLogout, onOpen }: { user: UserProfile; onL
       <div className="account-menu-person">
         <div className="account-menu-identity"><AccountAvatar user={user} size={42} /><div><strong>{user.fullName}</strong><span className="account-menu-email">{user.email}</span></div></div>
         {user.googleLinked === true && <a className="account-menu-google" href="/oauth2/authorization/google"><RefreshCw size={14} aria-hidden="true" />Cập nhật ảnh Google</a>}
-        <div className="account-menu-plan"><span>Gói {accountPlanLabel(user.planTier)}</span><Link to="/dashboard/plans" onClick={() => setOpen(false)}>Nâng cấp <ArrowUpRight size={15} aria-hidden="true" /></Link></div>
+        <div className="account-menu-plan"><Link to="/dashboard/plans" onClick={() => setOpen(false)}>Quản lý dịch vụ <ArrowUpRight size={15} aria-hidden="true" /></Link></div>
       </div>
       <nav aria-label="Tài khoản">
         {menuGroups.map((group, index) => <div className="account-menu-group" key={index}>

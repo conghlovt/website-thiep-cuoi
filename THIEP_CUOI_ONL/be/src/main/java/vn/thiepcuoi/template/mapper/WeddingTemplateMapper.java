@@ -21,7 +21,6 @@ public class WeddingTemplateMapper {
                 entity.getStyleCategory(),
                 entity.getColorCode(),
                 entity.getColorLabel(),
-                entity.getTier(),
                 entity.getThumbnailUrl(),
                 entity.getPreviewUrl(),
                 entity.isNew(),
