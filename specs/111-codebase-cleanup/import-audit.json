@@ -1,8 +1,8 @@
 [
   {
     "app": "web",
-    "total": 169,
-    "reachable": 167,
+    "total": 264,
+    "reachable": 260,
     "parseErrors": [],
     "dynamic": [],
     "unusedDependencyCandidates": [],
@@ -16,14 +16,29 @@
         "file": "THIEP_CUOI_ONL/fe/web/src/services/retiredTemplateSlugs.json",
         "bytes": 747,
         "importedBy": []
+      },
+      {
+        "file": "THIEP_CUOI_ONL/fe/web/tooling/editorManifestPlugin.d.ts",
+        "bytes": 103,
+        "importedBy": []
+      },
+      {
+        "file": "THIEP_CUOI_ONL/fe/web/tooling/servePublishedSite.mjs",
+        "bytes": 3073,
+        "importedBy": []
       }
     ],
     "imports": {
       "THIEP_CUOI_ONL/fe/web/src/app/router/AppRouter.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/components/common/card-preview/cardPreviewCoordinator.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/templateSelection.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/useEditorAccountScope.ts",
         "THIEP_CUOI_ONL/fe/web/src/components/layout/Footer.tsx",
         "THIEP_CUOI_ONL/fe/web/src/components/layout/Header.tsx",
         "THIEP_CUOI_ONL/fe/web/src/pages/HomePage.tsx",
         "THIEP_CUOI_ONL/fe/web/src/services/catalogData.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/catalogService.ts",
         "THIEP_CUOI_ONL/fe/web/src/types/domain.ts",
         "THIEP_CUOI_ONL/fe/web/src/components/common/PublicRouteState.tsx",
         "THIEP_CUOI_ONL/fe/web/src/styles/lovea-public-system.css",
@@ -31,6 +46,7 @@
         "THIEP_CUOI_ONL/fe/web/src/components/common/InvitationDemoModal.tsx",
         "THIEP_CUOI_ONL/fe/web/src/pages/TemplatesPage.tsx",
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/pages/PlansPage.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/marketing/pages/CheckoutPage.tsx",
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/pages/CatalogPage.tsx",
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/pages/AboutPage.tsx",
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/pages/SupportPage.tsx",
@@ -38,8 +54,7 @@
         "THIEP_CUOI_ONL/fe/web/src/pages/GuidePage.tsx",
         "THIEP_CUOI_ONL/fe/web/src/pages/LegalPage.tsx",
         "THIEP_CUOI_ONL/fe/web/src/pages/InvitationViewPage.tsx",
-        "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/CineLoveEditorPage.tsx",
-        "THIEP_CUOI_ONL/fe/web/src/pages/MyPagesPage.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/LoveaEditorPage.tsx",
         "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/AccountDashboard.tsx",
         "THIEP_CUOI_ONL/fe/web/src/pages/TemplateFeedPreviewPage.tsx"
       ],
@@ -47,43 +62,28 @@
         "THIEP_CUOI_ONL/fe/web/src/app/router/AppRouter.tsx"
       ],
       "THIEP_CUOI_ONL/fe/web/src/components/common/card-preview/card-preview.css": [],
-      "THIEP_CUOI_ONL/fe/web/src/components/common/card-preview/CardInteriorRunner.tsx": [
-        "THIEP_CUOI_ONL/fe/web/src/types/domain.ts",
-        "THIEP_CUOI_ONL/fe/web/src/components/common/card-preview/card-preview.css",
-        "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateDomSync.ts"
-      ],
-      "THIEP_CUOI_ONL/fe/web/src/components/common/card-preview/cardPreviewAssets.ts": [
-        "THIEP_CUOI_ONL/fe/web/src/components/common/card-preview/interior-strips.json"
-      ],
       "THIEP_CUOI_ONL/fe/web/src/components/common/card-preview/CardPreviewControls.tsx": [],
       "THIEP_CUOI_ONL/fe/web/src/components/common/card-preview/cardPreviewCoordinator.ts": [],
-      "THIEP_CUOI_ONL/fe/web/src/components/common/card-preview/CardStripPreview.tsx": [
-        "THIEP_CUOI_ONL/fe/web/src/types/domain.ts",
-        "THIEP_CUOI_ONL/fe/web/src/components/common/card-preview/cardPreviewAssets.ts",
-        "THIEP_CUOI_ONL/fe/web/src/components/common/card-preview/card-preview.css",
-        "THIEP_CUOI_ONL/fe/web/src/components/common/card-preview/CardInteriorRunner.tsx"
-      ],
-      "THIEP_CUOI_ONL/fe/web/src/components/common/card-preview/interior-strips.json": [],
       "THIEP_CUOI_ONL/fe/web/src/components/common/card-preview/useCardPreview.ts": [
         "THIEP_CUOI_ONL/fe/web/src/components/common/card-preview/cardPreviewCoordinator.ts",
-        "THIEP_CUOI_ONL/fe/web/src/components/common/card-preview/cardPreviewAssets.ts",
+        "THIEP_CUOI_ONL/fe/web/src/components/common/card-preview/cardPreviewCoordinator.ts",
         "THIEP_CUOI_ONL/fe/web/src/types/domain.ts"
       ],
-      "THIEP_CUOI_ONL/fe/web/src/components/common/floatingPreviewWishes.css": [],
-      "THIEP_CUOI_ONL/fe/web/src/components/common/FloatingPreviewWishes.tsx": [
-        "THIEP_CUOI_ONL/fe/web/src/features/invitation/demoWishes.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/invitation/previewMessagesConfig.ts",
-        "THIEP_CUOI_ONL/fe/web/src/components/common/floatingPreviewWishes.css"
-      ],
       "THIEP_CUOI_ONL/fe/web/src/components/common/InteriorHoverPreview.tsx": [
-        "THIEP_CUOI_ONL/fe/web/src/components/common/card-preview/CardStripPreview.tsx"
+        "THIEP_CUOI_ONL/fe/web/src/types/domain.ts",
+        "THIEP_CUOI_ONL/fe/web/src/components/common/card-preview/cardPreviewCoordinator.ts",
+        "THIEP_CUOI_ONL/fe/web/src/components/common/TemplateCardLivePreview.tsx"
       ],
       "THIEP_CUOI_ONL/fe/web/src/components/common/InvitationDemoModal.tsx": [
-        "THIEP_CUOI_ONL/fe/web/src/components/common/ModalSurface.tsx",
-        "THIEP_CUOI_ONL/fe/web/src/types/domain.ts",
-        "THIEP_CUOI_ONL/fe/web/src/components/common/TemplateCardLivePreview.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/utils/displayTemplateCode.ts",
         "THIEP_CUOI_ONL/fe/web/src/utils/qrCode.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/invitation/CineLoveFeedPreview.tsx"
+        "THIEP_CUOI_ONL/fe/web/src/types/domain.ts",
+        "THIEP_CUOI_ONL/fe/web/src/components/common/ModalSurface.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/components/common/TemplateCardLivePreview.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/components/common/SaveTemplateButton.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/components/common/templatePreviewMetadata.ts",
+        "THIEP_CUOI_ONL/fe/web/src/components/common/template-details.css",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/LoveaFeedPreview.tsx"
       ],
       "THIEP_CUOI_ONL/fe/web/src/components/common/modal-surface.css": [],
       "THIEP_CUOI_ONL/fe/web/src/components/common/ModalSurface.tsx": [
@@ -94,46 +94,56 @@
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/usePublicMetadata.ts",
         "THIEP_CUOI_ONL/fe/web/src/components/common/public-route-state.css"
       ],
+      "THIEP_CUOI_ONL/fe/web/src/components/common/SaveTemplateButton.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts",
+        "THIEP_CUOI_ONL/fe/web/src/types/domain.ts"
+      ],
       "THIEP_CUOI_ONL/fe/web/src/components/common/ShowcaseVisual.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/utils/displayTemplateCode.ts",
         "THIEP_CUOI_ONL/fe/web/src/types/domain.ts",
-        "THIEP_CUOI_ONL/fe/web/src/components/common/TemplateInteriorPoster.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/components/common/TemplateCoverPoster.tsx",
         "THIEP_CUOI_ONL/fe/web/src/components/common/InteriorHoverPreview.tsx",
         "THIEP_CUOI_ONL/fe/web/src/components/common/card-preview/useCardPreview.ts",
         "THIEP_CUOI_ONL/fe/web/src/components/common/card-preview/CardPreviewControls.tsx",
         "THIEP_CUOI_ONL/fe/web/src/components/common/card-preview/card-preview.css"
       ],
-      "THIEP_CUOI_ONL/fe/web/src/components/common/template-interior-poster.css": [],
+      "THIEP_CUOI_ONL/fe/web/src/components/common/template-details.css": [],
       "THIEP_CUOI_ONL/fe/web/src/components/common/TemplateCard.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/utils/displayTemplateCode.ts",
         "THIEP_CUOI_ONL/fe/web/src/types/domain.ts",
         "THIEP_CUOI_ONL/fe/web/src/components/common/InteriorHoverPreview.tsx",
-        "THIEP_CUOI_ONL/fe/web/src/components/common/TemplateInteriorPoster.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/components/common/TemplateCoverPoster.tsx",
         "THIEP_CUOI_ONL/fe/web/src/components/common/card-preview/useCardPreview.ts",
         "THIEP_CUOI_ONL/fe/web/src/components/common/card-preview/CardPreviewControls.tsx",
         "THIEP_CUOI_ONL/fe/web/src/components/common/card-preview/card-preview.css"
       ],
       "THIEP_CUOI_ONL/fe/web/src/components/common/TemplateCardLivePreview.tsx": [
         "THIEP_CUOI_ONL/fe/web/src/types/domain.ts",
-        "THIEP_CUOI_ONL/fe/web/src/components/common/TemplatePreviewMessages.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/components/common/card-preview/cardPreviewCoordinator.ts",
+        "THIEP_CUOI_ONL/fe/web/src/components/common/templatePreviewMetadata.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/PublicInvitationEngagement.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaAutosave.ts",
+        "THIEP_CUOI_ONL/fe/web/src/components/common/card-preview/card-preview.css",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateDomSync.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/sourceOpening.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/invitation/demoFormGuard.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/invitation/previewMessagesConfig.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateDomSync.ts"
+        "THIEP_CUOI_ONL/fe/web/src/components/common/templatePreviewMetadata.ts"
       ],
-      "THIEP_CUOI_ONL/fe/web/src/components/common/TemplateInteriorPoster.tsx": [
+      "THIEP_CUOI_ONL/fe/web/src/components/common/TemplateCoverPoster.tsx": [
         "THIEP_CUOI_ONL/fe/web/src/types/domain.ts",
-        "THIEP_CUOI_ONL/fe/web/src/components/common/template-interior-poster.css",
-        "THIEP_CUOI_ONL/fe/web/src/utils/templateInterior.ts"
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/weddingCoverV5.ts"
       ],
-      "THIEP_CUOI_ONL/fe/web/src/components/common/TemplatePreviewMessages.tsx": [
-        "THIEP_CUOI_ONL/fe/web/src/features/invitation/useDemoWishes.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/invitation/demoFormGuard.ts",
-        "THIEP_CUOI_ONL/fe/web/src/components/common/FloatingPreviewWishes.tsx",
-        "THIEP_CUOI_ONL/fe/web/src/features/invitation/previewMessagesConfig.ts"
+      "THIEP_CUOI_ONL/fe/web/src/components/common/templatePreviewMetadata.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/weddingCoverV5.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateDomSync.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/reviewedWeddingPhotos.json"
       ],
       "THIEP_CUOI_ONL/fe/web/src/components/layout/Footer.tsx": [
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/LoveaBrand.tsx",
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/about/AboutFooter.tsx",
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/account/AccountFooter.tsx",
-        "THIEP_CUOI_ONL/fe/web/src/features/marketing/home/HomeReferenceFooter.tsx"
+        "THIEP_CUOI_ONL/fe/web/src/features/marketing/home/HomeReferenceFooter.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/services/usePublicPlatform.ts"
       ],
       "THIEP_CUOI_ONL/fe/web/src/components/layout/Header.tsx": [
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/LoveaBrand.tsx",
@@ -148,11 +158,9 @@
       "THIEP_CUOI_ONL/fe/web/src/features/account/AccountAvatar.tsx": [
         "THIEP_CUOI_ONL/fe/web/src/services/authService.ts"
       ],
-      "THIEP_CUOI_ONL/fe/web/src/features/account/accountLabels.ts": [],
       "THIEP_CUOI_ONL/fe/web/src/features/account/AccountMenu.tsx": [
         "THIEP_CUOI_ONL/fe/web/src/services/authService.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/account/AccountAvatar.tsx",
-        "THIEP_CUOI_ONL/fe/web/src/features/account/accountLabels.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/account/account-menu.css"
       ],
       "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/AccountDashboard.tsx": [
@@ -171,18 +179,28 @@
         "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/dashboardNavigation.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/dashboard.css"
       ],
+      "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/AccountPackagePanel.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/accountPackageService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/TechnicalSupportPanel.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/services/billingService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/marketing/loveaMarketingData.ts",
+        "THIEP_CUOI_ONL/fe/web/src/styles/lovea-billing.css"
+      ],
       "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/dashboard.css": [],
       "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/DashboardCollections.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/utils/displayTemplateCode.ts",
+        "THIEP_CUOI_ONL/fe/web/src/utils/publicSiteUrl.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/dashboardData.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/loveaMarketingData.ts"
       ],
       "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/dashboardData.ts": [
-        "THIEP_CUOI_ONL/fe/web/src/services/catalogService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/utils/randomUuid.ts",
         "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts",
         "THIEP_CUOI_ONL/fe/web/src/services/invitationService.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveAutosave.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveTypes.ts",
-        "THIEP_CUOI_ONL/fe/web/src/types/domain.ts"
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaAutosave.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorCloudRecord.ts"
       ],
       "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/DashboardEngagement.tsx": [
         "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/useDashboardData.ts"
@@ -193,73 +211,39 @@
       "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/dashboardNavigation.ts": [],
       "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/DashboardOverview.tsx": [
         "THIEP_CUOI_ONL/fe/web/src/services/authService.ts",
-        "THIEP_CUOI_ONL/fe/web/src/services/catalogService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/AccountPackagePanel.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/InvitationAnalyticsPanel.tsx",
         "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/dashboardData.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/useDashboardData.ts"
       ],
       "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/DashboardSettings.tsx": [
-        "THIEP_CUOI_ONL/fe/web/src/services/catalogService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/TechnicalSupportPanel.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/services/accountPackageService.ts",
         "THIEP_CUOI_ONL/fe/web/src/services/authService.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/dashboardData.ts"
+        "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/dashboardData.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/AccountPackagePanel.tsx"
       ],
       "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/DashboardSidebar.tsx": [
         "THIEP_CUOI_ONL/fe/web/src/services/authService.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/LoveaBrand.tsx",
         "THIEP_CUOI_ONL/fe/web/src/features/account/AccountAvatar.tsx",
-        "THIEP_CUOI_ONL/fe/web/src/features/account/accountLabels.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/dashboardNavigation.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/InvitationAnalyticsPanel.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/accountPackageService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/dashboardData.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/TechnicalSupportPanel.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts"
       ],
       "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/useDashboardData.ts": [
         "THIEP_CUOI_ONL/fe/web/src/services/invitationService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/utils/loveaIdentity.ts",
         "THIEP_CUOI_ONL/fe/web/src/services/rsvpService.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveAutosave.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaAutosave.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/dashboardData.ts"
       ],
-      "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveAutosave.ts": [
-        "THIEP_CUOI_ONL/fe/web/src/services/catalogData.ts",
-        "THIEP_CUOI_ONL/fe/web/src/services/templateIdentity.ts",
-        "THIEP_CUOI_ONL/fe/web/src/services/invitationService.ts",
-        "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveSaveSupport.ts",
-        "THIEP_CUOI_ONL/fe/web/src/types/domain.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveTypes.ts"
-      ],
-      "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveCanvasBridge.ts": [
-        "THIEP_CUOI_ONL/fe/web/src/features/invitation/weddingCoverV5.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/invitation/sourceOpening.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/invitation/sourceTemplateRuntime.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/invitation/bespokeEntryCovers.ts",
-        "THIEP_CUOI_ONL/fe/web/src/utils/qrCode.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateDomSync.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/invitation/fonts/templateFontLoader.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateCleanImages.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveTypes.ts"
-      ],
-      "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/CineLoveEditorPage.tsx": [
-        "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorToolbar.tsx",
-        "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorPanel.tsx",
-        "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorModal.tsx",
-        "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/useEditorViewport.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editor-workspace.css",
-        "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateDomSync.ts",
-        "THIEP_CUOI_ONL/fe/web/src/services/catalogData.ts",
-        "THIEP_CUOI_ONL/fe/web/src/types/domain.ts",
-        "THIEP_CUOI_ONL/fe/web/src/utils/qrCode.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveAutosave.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveCanvasBridge.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveTypes.ts"
-      ],
-      "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveSaveSupport.ts": [
-        "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts",
-        "THIEP_CUOI_ONL/fe/web/src/services/catalogData.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveTypes.ts"
-      ],
-      "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveTypes.ts": [],
-      "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/editor-workspace.css": [],
-      "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorModal.tsx": [],
-      "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorPanel.tsx": [],
-      "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/EditorToolbar.tsx": [],
-      "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/useEditorViewport.ts": [],
       "THIEP_CUOI_ONL/fe/web/src/features/editor/editorConstants.ts": [
         "THIEP_CUOI_ONL/fe/web/src/types/domain.ts"
       ],
@@ -286,26 +270,15 @@
       "THIEP_CUOI_ONL/fe/web/src/features/invitation/bespokeEntryCovers.ts": [],
       "THIEP_CUOI_ONL/fe/web/src/features/invitation/chinese-luxury.css": [],
       "THIEP_CUOI_ONL/fe/web/src/features/invitation/ChineseLuxuryInvitation.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/LegacyInvitationGuestbook.tsx",
         "THIEP_CUOI_ONL/fe/web/src/features/editor/editorConstants.ts",
         "THIEP_CUOI_ONL/fe/web/src/services/rsvpService.ts",
         "THIEP_CUOI_ONL/fe/web/src/types/domain.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/invitation/Ornaments.tsx",
         "THIEP_CUOI_ONL/fe/web/src/features/invitation/chinese-luxury.css"
       ],
-      "THIEP_CUOI_ONL/fe/web/src/features/invitation/cineLoveFeedLayout.css": [],
-      "THIEP_CUOI_ONL/fe/web/src/features/invitation/CineLoveFeedPreview.tsx": [
-        "THIEP_CUOI_ONL/fe/web/src/hooks/useMediaQuery.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/invitation/PreviewSidePanel.tsx",
-        "THIEP_CUOI_ONL/fe/web/src/types/domain.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateDomSync.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/invitation/cineLoveFeedLayout.css",
-        "THIEP_CUOI_ONL/fe/web/src/features/invitation/useDemoWishes.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/invitation/previewMessagesConfig.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/invitation/demoFormGuard.ts",
-        "THIEP_CUOI_ONL/fe/web/src/utils/qrCode.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveCanvasBridge.ts"
-      ],
       "THIEP_CUOI_ONL/fe/web/src/features/invitation/cleanedTemplateAssets.json": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/invitation/collectionEntryCovers.ts": [],
       "THIEP_CUOI_ONL/fe/web/src/features/invitation/demoFormGuard.ts": [
         "THIEP_CUOI_ONL/fe/web/src/features/invitation/previewMessagesConfig.ts"
       ],
@@ -321,7 +294,23 @@
       "THIEP_CUOI_ONL/fe/web/src/features/invitation/heirloomEntryProfiles.json": [],
       "THIEP_CUOI_ONL/fe/web/src/features/invitation/heroOpeningMotion.ts": [],
       "THIEP_CUOI_ONL/fe/web/src/features/invitation/illustratedEntryProfiles.json": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/invitation/invitation-guestbook.css": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/invitation/InvitationGuestbook.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/services/rsvpService.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/invitation/invitationSurround.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/sourceTemplateRuntime.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/weddingCoverV5.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/invitation/l53Envelope.ts": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/invitation/LegacyInvitationGuestbook.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/InvitationGuestbook.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/services/rsvpService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/invitation-guestbook.css",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/public-engagement.css"
+      ],
       "THIEP_CUOI_ONL/fe/web/src/features/invitation/legacyTemplatePreparation.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/l53Envelope.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/invitation/weddingCoverV5.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/invitation/fonts/templateFontRegistry.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateEnvelopeDefaults.ts",
@@ -332,8 +321,32 @@
         "THIEP_CUOI_ONL/fe/web/src/features/invitation/archivedTemplateRepairs.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateLayoutCorrections.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/invitation/bespokeEntryCovers.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/invitation/heroOpeningMotion.ts"
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/collectionEntryCovers.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/heroOpeningMotion.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/loveaPreviewMetadata.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/loveaTemplateBrand.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateProviderBrand.ts"
       ],
+      "THIEP_CUOI_ONL/fe/web/src/features/invitation/loveaFeedLayout.css": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/invitation/LoveaFeedPreview.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/components/common/SaveTemplateButton.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/utils/displayTemplateCode.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/PublicInvitationEngagement.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaAutosave.ts",
+        "THIEP_CUOI_ONL/fe/web/src/hooks/useMediaQuery.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/PreviewSidePanel.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/types/domain.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateDomSync.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/loveaFeedLayout.css",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/useDemoWishes.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/previewMessagesConfig.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/demoFormGuard.ts",
+        "THIEP_CUOI_ONL/fe/web/src/utils/qrCode.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/invitationSurround.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaCanvasBridge.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/invitation/loveaPreviewMetadata.ts": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/invitation/loveaTemplateBrand.ts": [],
       "THIEP_CUOI_ONL/fe/web/src/features/invitation/Ornaments.tsx": [],
       "THIEP_CUOI_ONL/fe/web/src/features/invitation/portraitEntryProfiles.json": [],
       "THIEP_CUOI_ONL/fe/web/src/features/invitation/previewMessagesConfig.ts": [
@@ -342,37 +355,69 @@
       "THIEP_CUOI_ONL/fe/web/src/features/invitation/PreviewSidePanel.tsx": [
         "THIEP_CUOI_ONL/fe/web/src/components/common/ModalSurface.tsx"
       ],
+      "THIEP_CUOI_ONL/fe/web/src/features/invitation/public-engagement.css": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/invitation/PublicInvitationEngagement.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/InvitationGuestbook.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/useGuestbookHost.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/rsvpService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/sourceOpening.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/publishedEngagement.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/demoWishes.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/demoFormGuard.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/public-engagement.css"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/invitation/publicLoveaBrand.ts": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/invitation/publishedEngagement.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/services/rsvpService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/sourceTemplateRuntime.ts"
+      ],
       "THIEP_CUOI_ONL/fe/web/src/features/invitation/quartetEntryProfiles.json": [],
       "THIEP_CUOI_ONL/fe/web/src/features/invitation/restoredTemplateAssets.json": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/invitation/retiredTemplateImages.json": [],
       "THIEP_CUOI_ONL/fe/web/src/features/invitation/signatureEntryProfiles.json": [],
       "THIEP_CUOI_ONL/fe/web/src/features/invitation/sourceOpening.ts": [
         "THIEP_CUOI_ONL/fe/web/src/features/invitation/sourceTemplateRuntime.ts"
       ],
       "THIEP_CUOI_ONL/fe/web/src/features/invitation/sourceTemplateRuntime.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/l53Envelope.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/invitation/weddingCoverV5.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/invitation/sourceTemplateTypes.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateCleanImages.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/invitation/archivedTemplateRepairs.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateLayoutCorrections.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/invitation/bespokeEntryCovers.ts"
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/bespokeEntryCovers.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/collectionEntryCovers.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/loveaTemplateBrand.ts"
       ],
       "THIEP_CUOI_ONL/fe/web/src/features/invitation/sourceTemplateTypes.ts": [],
       "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateCleanImages.ts": [
-        "THIEP_CUOI_ONL/fe/web/src/features/invitation/cleanedTemplateAssets.json"
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/cleanedTemplateAssets.json",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/retiredTemplateImages.json",
+        "THIEP_CUOI_ONL/fe/web/src/utils/loveaAssetPath.ts"
       ],
       "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateDomSync.ts": [
         "THIEP_CUOI_ONL/fe/web/src/features/invitation/animations/animationEngine.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/invitation/fonts/templateFontLoader.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateCleanImages.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateProviderBrand.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/invitation/sourceTemplateRuntime.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/invitation/sourceOpening.ts"
       ],
       "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateEnvelopeDefaults.ts": [],
       "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateImagePolicy.json": [],
       "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateLayoutCorrections.ts": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateProviderBrand.ts": [],
       "THIEP_CUOI_ONL/fe/web/src/features/invitation/useDemoWishes.ts": [
         "THIEP_CUOI_ONL/fe/web/src/features/invitation/demoWishes.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/invitation/previewMessagesConfig.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/invitation/useGuestbookHost.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateDomSync.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/invitationSurround.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/sourceTemplateRuntime.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/invitation-guestbook.css"
       ],
       "THIEP_CUOI_ONL/fe/web/src/features/invitation/weddingCoverV5.ts": [
         "THIEP_CUOI_ONL/fe/web/src/features/invitation/weddingCoverV5Profiles.json",
@@ -388,6 +433,326 @@
         "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateCleanImages.ts"
       ],
       "THIEP_CUOI_ONL/fe/web/src/features/invitation/weddingCoverV5Profiles.json": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/coupleText.ts": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editor-guests.css": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editor-native-controls.css": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editor-preview.css": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editor-quick-photos.css": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editor-refinement.css": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editor-workspace.css": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorBindings.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorCloudConflict.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/utils/displayTemplateCode.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/invitationService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorCloudRecord.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaAutosave.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editor-native-controls.css"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorCloudHistory.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/invitationService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorCloudRecord.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaAutosave.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editor-native-controls.css",
+        "THIEP_CUOI_ONL/fe/web/src/services/accountPackageService.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorCloudRecord.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/services/catalogData.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/publicTemplateRegistry.ts",
+        "THIEP_CUOI_ONL/fe/web/src/utils/loveaIdentity.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/invitationService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/types/domain.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorCountdown.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorEvents.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorCoupleFields.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorFieldCatalog.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorEngagementPanel.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/rsvpService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editor-native-controls.css"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorEventBinding.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorEvents.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorEvents.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorEventsPanel.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/utils/randomUuid.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorEvents.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorFieldCatalog.ts": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorGuestGreeting.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/bespokeEntryCovers.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorGuestsPanel.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/utils/publicSiteUrl.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/guestService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/accountPackageService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/guestExcel.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editor-guests.css"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorGuidedNavigation.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/useEditorWorkspace.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorGuidedPanels.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/useEditorWorkspace.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorValidation.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/accountPackageService.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorHistory.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorImageExport.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorManifest.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/utils/loveaIdentity.ts",
+        "THIEP_CUOI_ONL/fe/web/src/types/domain.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaCanvasBridge.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorMedia.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts",
+        "THIEP_CUOI_ONL/fe/web/src/utils/loveaAssetPath.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorMediaLibrary.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorMedia.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorMobileTools.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/useEditorWorkspace.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorModal.tsx": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorNativeMediaControls.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorEvents.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editor-native-controls.css"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorNodeMotion.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/nodeMotionRuntime.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorPanel.tsx": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorPhotoTray.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/weddingPhotoRoles.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorMedia.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorPreviewToolbar.tsx": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorPreviewViewport.tsx": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorPublishReview.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/utils/displayTemplateCode.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorModal.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorValidation.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorQuickPhotos.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/weddingPhotoRoles.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/faceCrop.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorMedia.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/quickPhotoReplacement.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editor-quick-photos.css"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorRecovery.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/utils/randomUuid.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts",
+        "THIEP_CUOI_ONL/fe/web/src/utils/loveaIdentity.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/invitationService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaSaveSupport.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorStorage.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaAutosave.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorRoute.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/services/authService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/accountPackageService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/templateSelection.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaAutosave.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/invitationService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/account-dashboard/dashboardData.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorStorage.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorTextOverflow.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaCanvasBridge.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorValidation.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorToast.tsx": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorToolbar.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/utils/displayTemplateCode.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/marketing/LoveaBrand.tsx"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorValidation.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorEvents.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/faceCrop.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/guestCsv.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/services/guestService.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/guestExcel.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/services/guestService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/guestCsv.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaAutosave.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/utils/randomUuid.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorStorage.ts",
+        "THIEP_CUOI_ONL/fe/web/src/utils/loveaIdentity.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/catalogData.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/templateIdentity.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/invitationService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/accountPackageService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorCloudRecord.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorEvents.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaSaveSupport.ts",
+        "THIEP_CUOI_ONL/fe/web/src/types/domain.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaCanvasBridge.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/utils/loveaIdentity.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/weddingPhotoRoles.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/reviewedWeddingPhotos.json",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorMedia.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorBindings.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorCountdown.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/nodeMotionRuntime.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorEvents.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/weddingCoverV5.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorFieldCatalog.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/sourceOpening.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/sourceTemplateRuntime.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/bespokeEntryCovers.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/sourceCoupleNames.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/reviewedCoupleFields.json",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/coupleText.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateDomSync.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/fonts/templateFontLoader.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateCleanImages.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/LoveaEditorPage.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/utils/displayTemplateCode.ts",
+        "THIEP_CUOI_ONL/fe/web/src/utils/publicSiteUrl.ts",
+        "THIEP_CUOI_ONL/fe/web/src/utils/siteOrigin.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorBindings.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorPhotoTray.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorMediaLibrary.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorQuickPhotos.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/quickPhotoReplacement.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorMedia.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorEventsPanel.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorEventBinding.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/useEditorWorkspace.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorGuidedNavigation.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorGuidedPanels.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorGuestsPanel.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorCoupleFields.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorFieldCatalog.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorRoute.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorValidation.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorTextOverflow.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorNodeMotion.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorNativeMediaControls.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorCloudHistory.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorCloudConflict.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorEngagementPanel.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/PublicInvitationEngagement.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorPreviewViewport.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorPreviewToolbar.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/invitationSurround.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorGuestGreeting.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/nodeMotionRuntime.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorCountdown.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/demoFormGuard.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorEvents.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/useEditorAccountScope.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/useEditorTemplateManifest.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/useEditorDocument.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorToolbar.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorMobileTools.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/services/accountPackageService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorPanel.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorModal.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorRecovery.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorStorage.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorPublishReview.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/EditorToast.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/useEditorViewport.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editor-workspace.css",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editor-preview.css",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editor-refinement.css",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateDomSync.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/catalogData.ts",
+        "THIEP_CUOI_ONL/fe/web/src/types/domain.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaAutosave.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaCanvasBridge.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorImageExport.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaSaveSupport.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts",
+        "THIEP_CUOI_ONL/fe/web/src/utils/loveaIdentity.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/catalogData.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/nodeMotionRuntime.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/nodeMotionRuntime.ts": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/quickPhotoReplacement.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/weddingPhotoRoles.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/reviewedCoupleFields.json": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/reviewedWeddingPhotos.json": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/sourceCoupleNames.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/useEditorAccountScope.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorStorage.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/useEditorDocument.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorHistory.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/useEditorTemplateManifest.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorManifest.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaAutosave.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/useEditorViewport.ts": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/useEditorWorkspace.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorStorage.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/weddingPhotoRoles.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts"
+      ],
       "THIEP_CUOI_ONL/fe/web/src/features/marketing/about/AboutBrandSections.tsx": [
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/LoveaImage.tsx",
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/about/AboutCinematicHero.tsx"
@@ -413,26 +778,43 @@
       ],
       "THIEP_CUOI_ONL/fe/web/src/features/marketing/account/useSocialSignIn.ts": [
         "THIEP_CUOI_ONL/fe/web/src/services/authService.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/marketing/useAccountSession.ts"
+        "THIEP_CUOI_ONL/fe/web/src/features/marketing/useAccountSession.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/billingService.ts"
       ],
       "THIEP_CUOI_ONL/fe/web/src/features/marketing/catalog/CatalogCinematicHero.tsx": [
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/catalog/useCatalogCinema.ts",
         "THIEP_CUOI_ONL/fe/web/src/styles/lovea-catalog-cinema.css"
       ],
       "THIEP_CUOI_ONL/fe/web/src/features/marketing/catalog/CatalogDiscoveryControls.tsx": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/marketing/catalog/CatalogTemplateVisual.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/types/domain.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateCleanImages.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/marketing/catalog/originalCatalogCovers.json"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/marketing/catalog/originalCatalogCovers.json": [],
       "THIEP_CUOI_ONL/fe/web/src/features/marketing/catalog/useCatalogCinema.ts": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/marketing/catalog/useCatalogFavorites.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts"
+      ],
       "THIEP_CUOI_ONL/fe/web/src/features/marketing/home/HomeReferenceFooter.tsx": [
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/LoveaBrand.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/services/usePublicPlatform.ts",
         "THIEP_CUOI_ONL/fe/web/src/styles/lovea-home-reference.css"
       ],
       "THIEP_CUOI_ONL/fe/web/src/features/marketing/home/HomeReferenceSections.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/utils/displayTemplateCode.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/LoveaImage.tsx",
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/loveaMarketingData.ts",
-        "THIEP_CUOI_ONL/fe/web/src/styles/lovea-home-reference-sections.css"
+        "THIEP_CUOI_ONL/fe/web/src/types/domain.ts",
+        "THIEP_CUOI_ONL/fe/web/src/styles/lovea-home-reference-sections.css",
+        "THIEP_CUOI_ONL/fe/web/src/services/usePublicPlatform.ts"
       ],
       "THIEP_CUOI_ONL/fe/web/src/features/marketing/home/useHomeReferenceMotion.ts": [],
-      "THIEP_CUOI_ONL/fe/web/src/features/marketing/LoveaBrand.tsx": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/marketing/LoveaBrand.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/services/usePublicPlatform.ts"
+      ],
       "THIEP_CUOI_ONL/fe/web/src/features/marketing/LoveaCollections.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/utils/displayTemplateCode.ts",
         "THIEP_CUOI_ONL/fe/web/src/components/common/ShowcaseVisual.tsx",
         "THIEP_CUOI_ONL/fe/web/src/types/domain.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/useWallInteraction.ts",
@@ -447,7 +829,6 @@
         "THIEP_CUOI_ONL/fe/web/src/services/catalogService.ts"
       ],
       "THIEP_CUOI_ONL/fe/web/src/features/marketing/loveaMediaManifest.ts": [],
-      "THIEP_CUOI_ONL/fe/web/src/features/marketing/LoveaProcess.tsx": [],
       "THIEP_CUOI_ONL/fe/web/src/features/marketing/pages/AboutPage.tsx": [
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/about/AboutCinematicHero.tsx",
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/about/AboutBrandSections.tsx",
@@ -460,6 +841,7 @@
       "THIEP_CUOI_ONL/fe/web/src/features/marketing/pages/AccountPage.tsx": [
         "THIEP_CUOI_ONL/fe/web/src/services/authService.ts",
         "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/billingService.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/LoveaImage.tsx",
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/useAccountSession.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/usePublicMetadata.ts",
@@ -471,20 +853,32 @@
       "THIEP_CUOI_ONL/fe/web/src/features/marketing/pages/CatalogPage.tsx": [
         "THIEP_CUOI_ONL/fe/web/src/services/catalogService.ts",
         "THIEP_CUOI_ONL/fe/web/src/types/domain.ts",
-        "THIEP_CUOI_ONL/fe/web/src/components/common/ShowcaseVisual.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/marketing/catalog/CatalogTemplateVisual.tsx",
         "THIEP_CUOI_ONL/fe/web/src/styles/lovea-template-rails.css",
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/pages/PublicPageParts.tsx",
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/usePublicMetadata.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/catalog/CatalogCinematicHero.tsx",
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/catalog/CatalogDiscoveryControls.tsx",
-        "THIEP_CUOI_ONL/fe/web/src/styles/lovea-catalog-compact.css"
+        "THIEP_CUOI_ONL/fe/web/src/styles/lovea-catalog-compact.css",
+        "THIEP_CUOI_ONL/fe/web/src/features/marketing/catalog/useCatalogFavorites.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/marketing/pages/CheckoutPage.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/services/billingService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/accountPackageService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/marketing/useAccountSession.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/marketing/loveaMarketingData.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/marketing/usePublicMetadata.ts",
+        "THIEP_CUOI_ONL/fe/web/src/styles/lovea-billing.css"
       ],
       "THIEP_CUOI_ONL/fe/web/src/features/marketing/pages/PlansPage.tsx": [
-        "THIEP_CUOI_ONL/fe/web/src/services/catalogService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/billingService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/accountPackageService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/usePublicPlatform.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/marketing/useAccountSession.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/loveaMarketingData.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/marketing/publicCatalogCopy.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/pages/PublicPageParts.tsx",
-        "THIEP_CUOI_ONL/fe/web/src/features/marketing/usePublicMetadata.ts"
+        "THIEP_CUOI_ONL/fe/web/src/features/marketing/usePublicMetadata.ts",
+        "THIEP_CUOI_ONL/fe/web/src/styles/lovea-billing.css"
       ],
       "THIEP_CUOI_ONL/fe/web/src/features/marketing/pages/PublicPageParts.tsx": [
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/LoveaImage.tsx",
@@ -493,16 +887,47 @@
         "THIEP_CUOI_ONL/fe/web/src/styles/lovea-pages.css"
       ],
       "THIEP_CUOI_ONL/fe/web/src/features/marketing/pages/SupportPage.tsx": [
-        "THIEP_CUOI_ONL/fe/web/src/services/catalogService.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/marketing/LoveaImage.tsx",
-        "THIEP_CUOI_ONL/fe/web/src/features/marketing/LoveaProcess.tsx",
-        "THIEP_CUOI_ONL/fe/web/src/features/marketing/pages/PublicPageParts.tsx",
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/usePublicMetadata.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/marketing/publicCatalogCopy.ts"
+        "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/SupportHero.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/SupportTopics.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/SupportProcess.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/SupportArticles.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/SupportFaq.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/supportCopy.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/supportSearch.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/useSupportMotion.ts",
+        "THIEP_CUOI_ONL/fe/web/src/styles/lovea-support-reference.css",
+        "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/loadSupportArticles.ts"
       ],
       "THIEP_CUOI_ONL/fe/web/src/features/marketing/publicCatalogCopy.ts": [
         "THIEP_CUOI_ONL/fe/web/src/services/catalogService.ts"
       ],
+      "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/loadSupportArticles.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/services/catalogService.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/SupportArticles.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/types/domain.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/marketing/LoveaImage.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/supportCopy.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/supportCopy.ts": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/SupportFaq.tsx": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/SupportHero.tsx": [],
+      "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/SupportProcess.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/features/marketing/LoveaImage.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/supportProcessData.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/supportProcessData.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/services/catalogData.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/supportSearch.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/types/domain.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/supportCopy.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/SupportTopics.tsx": [
+        "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/supportCopy.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/features/marketing/support/useSupportMotion.ts": [],
       "THIEP_CUOI_ONL/fe/web/src/features/marketing/useAccountSession.ts": [
         "THIEP_CUOI_ONL/fe/web/src/services/authService.ts"
       ],
@@ -530,13 +955,15 @@
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/home/HomeReferenceSections.tsx",
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/home/useHomeReferenceMotion.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/loveaMarketingData.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/catalogService.ts",
         "THIEP_CUOI_ONL/fe/web/src/styles/lovea-marketing.css",
         "THIEP_CUOI_ONL/fe/web/src/styles/lovea-home-reference.css"
       ],
       "THIEP_CUOI_ONL/fe/web/src/pages/InvitationViewPage.tsx": [
-        "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveAutosave.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveTypes.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveCanvasBridge.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaAutosave.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaTypes.ts",
+        "THIEP_CUOI_ONL/fe/web/src/utils/loveaIdentity.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/loveaCanvasBridge.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/invitation/ChineseLuxuryInvitation.tsx",
         "THIEP_CUOI_ONL/fe/web/src/features/editor/editorConstants.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateDomSync.ts",
@@ -544,22 +971,23 @@
         "THIEP_CUOI_ONL/fe/web/src/services/invitationService.ts",
         "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts",
         "THIEP_CUOI_ONL/fe/web/src/components/common/PublicRouteState.tsx",
-        "THIEP_CUOI_ONL/fe/web/src/services/templateIdentity.ts"
+        "THIEP_CUOI_ONL/fe/web/src/services/templateIdentity.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/guestService.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorGuestGreeting.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/lovea-editor/editorCountdown.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/PublicInvitationEngagement.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/invitationSurround.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/usePublicPlatform.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/publicLoveaBrand.ts"
       ],
       "THIEP_CUOI_ONL/fe/web/src/pages/LegalPage.tsx": [
         "THIEP_CUOI_ONL/fe/web/src/features/marketing/pages/PublicPageParts.tsx",
         "THIEP_CUOI_ONL/fe/web/src/hooks/usePageMetadata.ts"
       ],
-      "THIEP_CUOI_ONL/fe/web/src/pages/MyPagesPage.tsx": [
-        "THIEP_CUOI_ONL/fe/web/src/features/marketing/pages/PublicPageParts.tsx",
-        "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveAutosave.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/cinelove-editor/cineLoveTypes.ts",
-        "THIEP_CUOI_ONL/fe/web/src/hooks/usePageMetadata.ts"
-      ],
       "THIEP_CUOI_ONL/fe/web/src/pages/TemplateFeedPreviewPage.tsx": [
         "THIEP_CUOI_ONL/fe/web/src/services/catalogData.ts",
         "THIEP_CUOI_ONL/fe/web/src/services/templateIdentity.ts",
-        "THIEP_CUOI_ONL/fe/web/src/features/invitation/CineLoveFeedPreview.tsx",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/LoveaFeedPreview.tsx",
         "THIEP_CUOI_ONL/fe/web/src/types/domain.ts"
       ],
       "THIEP_CUOI_ONL/fe/web/src/pages/TemplatesPage.tsx": [
@@ -571,25 +999,44 @@
         "THIEP_CUOI_ONL/fe/web/src/services/catalogService.ts",
         "THIEP_CUOI_ONL/fe/web/src/types/domain.ts"
       ],
+      "THIEP_CUOI_ONL/fe/web/src/services/accountPackageService.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts"
+      ],
       "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts": [],
       "THIEP_CUOI_ONL/fe/web/src/services/authService.ts": [
         "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts"
       ],
+      "THIEP_CUOI_ONL/fe/web/src/services/billingService.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/services/templateSelection.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts"
+      ],
       "THIEP_CUOI_ONL/fe/web/src/services/catalogData.ts": [
         "THIEP_CUOI_ONL/fe/web/src/services/fullTemplateCatalog.json",
+        "THIEP_CUOI_ONL/fe/web/src/utils/loveaIdentity.ts",
         "THIEP_CUOI_ONL/fe/web/src/services/catalogImageUrls.json",
-        "THIEP_CUOI_ONL/fe/web/src/services/cineLoveTemplateReferences.json",
+        "THIEP_CUOI_ONL/fe/web/src/services/loveaTemplateReferences.json",
         "THIEP_CUOI_ONL/fe/web/src/types/domain.ts"
       ],
       "THIEP_CUOI_ONL/fe/web/src/services/catalogImageUrls.json": [],
       "THIEP_CUOI_ONL/fe/web/src/services/catalogService.ts": [
         "THIEP_CUOI_ONL/fe/web/src/services/catalogData.ts",
+        "THIEP_CUOI_ONL/fe/web/src/utils/loveaIdentity.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/publicTemplateRegistry.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/publicTemplateRegistry.ts",
         "THIEP_CUOI_ONL/fe/web/src/types/domain.ts"
       ],
-      "THIEP_CUOI_ONL/fe/web/src/services/cineLoveTemplateReferences.json": [],
       "THIEP_CUOI_ONL/fe/web/src/services/fullTemplateCatalog.json": [],
+      "THIEP_CUOI_ONL/fe/web/src/services/guestService.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts",
+        "THIEP_CUOI_ONL/fe/web/src/utils/publicSiteUrl.ts"
+      ],
       "THIEP_CUOI_ONL/fe/web/src/services/invitationService.ts": [
         "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/services/loveaTemplateReferences.json": [],
+      "THIEP_CUOI_ONL/fe/web/src/services/publicTemplateRegistry.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/services/catalogData.ts",
+        "THIEP_CUOI_ONL/fe/web/src/types/domain.ts"
       ],
       "THIEP_CUOI_ONL/fe/web/src/services/retiredTemplateSlugs.json": [],
       "THIEP_CUOI_ONL/fe/web/src/services/rsvpService.ts": [
@@ -598,12 +1045,18 @@
       "THIEP_CUOI_ONL/fe/web/src/services/templateIdentity.ts": [
         "THIEP_CUOI_ONL/fe/web/src/services/catalogData.ts",
         "THIEP_CUOI_ONL/fe/web/src/services/apiClient.ts",
-        "THIEP_CUOI_ONL/fe/web/src/types/domain.ts"
+        "THIEP_CUOI_ONL/fe/web/src/types/domain.ts",
+        "THIEP_CUOI_ONL/fe/web/src/services/publicTemplateRegistry.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/src/services/templateSelection.ts": [],
+      "THIEP_CUOI_ONL/fe/web/src/services/usePublicPlatform.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/services/billingService.ts"
       ],
       "THIEP_CUOI_ONL/fe/web/src/styles/lovea-about-footer.css": [],
       "THIEP_CUOI_ONL/fe/web/src/styles/lovea-about-reference.css": [],
       "THIEP_CUOI_ONL/fe/web/src/styles/lovea-account-compact.css": [],
       "THIEP_CUOI_ONL/fe/web/src/styles/lovea-account-header.css": [],
+      "THIEP_CUOI_ONL/fe/web/src/styles/lovea-billing.css": [],
       "THIEP_CUOI_ONL/fe/web/src/styles/lovea-catalog-cinema.css": [],
       "THIEP_CUOI_ONL/fe/web/src/styles/lovea-catalog-compact.css": [],
       "THIEP_CUOI_ONL/fe/web/src/styles/lovea-collection-compact.css": [],
@@ -614,36 +1067,106 @@
       "THIEP_CUOI_ONL/fe/web/src/styles/lovea-public-system.css": [],
       "THIEP_CUOI_ONL/fe/web/src/styles/lovea-public-world.css": [],
       "THIEP_CUOI_ONL/fe/web/src/styles/lovea-reference-header.css": [],
+      "THIEP_CUOI_ONL/fe/web/src/styles/lovea-support-reference.css": [],
       "THIEP_CUOI_ONL/fe/web/src/styles/lovea-template-rails.css": [],
       "THIEP_CUOI_ONL/fe/web/src/styles/tokens.css": [],
       "THIEP_CUOI_ONL/fe/web/src/types/domain.ts": [],
+      "THIEP_CUOI_ONL/fe/web/src/utils/displayTemplateCode.ts": [],
+      "THIEP_CUOI_ONL/fe/web/src/utils/loveaAssetPath.ts": [],
+      "THIEP_CUOI_ONL/fe/web/src/utils/loveaIdentity.ts": [],
+      "THIEP_CUOI_ONL/fe/web/src/utils/publicSiteUrl.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/utils/siteOrigin.ts"
+      ],
       "THIEP_CUOI_ONL/fe/web/src/utils/qrCode.ts": [],
-      "THIEP_CUOI_ONL/fe/web/src/utils/templateInterior.ts": [
-        "THIEP_CUOI_ONL/fe/web/src/types/domain.ts"
+      "THIEP_CUOI_ONL/fe/web/src/utils/randomUuid.ts": [],
+      "THIEP_CUOI_ONL/fe/web/src/utils/siteOrigin.ts": [],
+      "THIEP_CUOI_ONL/fe/web/tooling/editorManifestPlugin.d.ts": [],
+      "THIEP_CUOI_ONL/fe/web/tooling/editorManifestPlugin.js": [],
+      "THIEP_CUOI_ONL/fe/web/tooling/invitationSharePlugin.ts": [
+        "THIEP_CUOI_ONL/fe/web/src/utils/siteOrigin.ts"
       ],
       "THIEP_CUOI_ONL/fe/web/tooling/legacyTemplatesPlugin.ts": [
         "THIEP_CUOI_ONL/fe/web/src/features/invitation/legacyTemplatePreparation.ts",
+        "THIEP_CUOI_ONL/fe/web/src/features/invitation/templateCleanImages.ts",
         "THIEP_CUOI_ONL/fe/web/src/features/invitation/sourceTemplateTypes.ts",
-        "THIEP_CUOI_ONL/fe/web/tooling/preparedTemplateCache.ts"
+        "THIEP_CUOI_ONL/fe/web/tooling/preparedTemplateCache.ts",
+        "THIEP_CUOI_ONL/fe/web/src/utils/loveaAssetPath.ts",
+        "THIEP_CUOI_ONL/fe/web/tooling/templateUrlAliases.ts"
       ],
       "THIEP_CUOI_ONL/fe/web/tooling/preparedTemplateCache.ts": [],
+      "THIEP_CUOI_ONL/fe/web/tooling/servePublishedSite.mjs": [
+        "THIEP_CUOI_ONL/fe/web/tooling/invitationSharePlugin.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/web/tooling/templateUrlAliases.ts": [],
       "THIEP_CUOI_ONL/fe/web/vite.config.ts": [
-        "THIEP_CUOI_ONL/fe/web/tooling/legacyTemplatesPlugin.ts"
+        "THIEP_CUOI_ONL/fe/web/tooling/legacyTemplatesPlugin.ts",
+        "THIEP_CUOI_ONL/fe/web/tooling/editorManifestPlugin.js",
+        "THIEP_CUOI_ONL/fe/web/tooling/invitationSharePlugin.ts"
       ]
     }
   },
   {
     "app": "admin",
-    "total": 33,
-    "reachable": 33,
+    "total": 49,
+    "reachable": 49,
     "parseErrors": [],
     "dynamic": [],
     "unusedDependencyCandidates": [],
     "unreachable": [],
     "imports": {
       "THIEP_CUOI_ONL/fe/admin/src/App.tsx": [
+        "THIEP_CUOI_ONL/fe/admin/src/features/auth/AdminAuthApp.tsx"
+      ],
+      "THIEP_CUOI_ONL/fe/admin/src/components/layout/AdminShell.tsx": [
+        "THIEP_CUOI_ONL/fe/admin/src/store/AdminStoreContext.tsx",
+        "THIEP_CUOI_ONL/fe/admin/src/features/auth/AdminAuthContext.tsx",
+        "THIEP_CUOI_ONL/fe/admin/src/components/layout/AdminShellFrame.tsx"
+      ],
+      "THIEP_CUOI_ONL/fe/admin/src/components/layout/AdminShellFrame.tsx": [
+        "THIEP_CUOI_ONL/fe/admin/src/components/layout/SidebarNav.tsx"
+      ],
+      "THIEP_CUOI_ONL/fe/admin/src/components/layout/SidebarNav.tsx": [],
+      "THIEP_CUOI_ONL/fe/admin/src/components/layout/SubNavTabs.tsx": [],
+      "THIEP_CUOI_ONL/fe/admin/src/components/preview/LiveInvitationStage.tsx": [
+        "THIEP_CUOI_ONL/fe/admin/src/types/admin.ts",
+        "THIEP_CUOI_ONL/fe/admin/src/data/templateConstants.ts",
+        "THIEP_CUOI_ONL/fe/admin/src/utils/formatters.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/admin/src/components/ui/ConfirmInline.tsx": [],
+      "THIEP_CUOI_ONL/fe/admin/src/components/ui/EmptyState.tsx": [],
+      "THIEP_CUOI_ONL/fe/admin/src/components/ui/GlassSegmented.tsx": [],
+      "THIEP_CUOI_ONL/fe/admin/src/components/ui/ReasonAction.tsx": [],
+      "THIEP_CUOI_ONL/fe/admin/src/components/ui/StatusBadge.tsx": [],
+      "THIEP_CUOI_ONL/fe/admin/src/components/ui/TablePager.tsx": [],
+      "THIEP_CUOI_ONL/fe/admin/src/data/planFeatures.ts": [],
+      "THIEP_CUOI_ONL/fe/admin/src/data/templateConstants.ts": [
+        "THIEP_CUOI_ONL/fe/admin/src/types/admin.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/admin/src/features/auth/admin-auth.css": [],
+      "THIEP_CUOI_ONL/fe/admin/src/features/auth/adminAuthApi.ts": [],
+      "THIEP_CUOI_ONL/fe/admin/src/features/auth/AdminAuthApp.tsx": [
+        "THIEP_CUOI_ONL/fe/admin/src/features/auth/AdminAuthContext.tsx",
+        "THIEP_CUOI_ONL/fe/admin/src/features/auth/adminAuthApi.ts",
+        "THIEP_CUOI_ONL/fe/admin/src/features/auth/OwnerWorkspace.tsx",
+        "THIEP_CUOI_ONL/fe/admin/src/features/auth/admin-auth.css"
+      ],
+      "THIEP_CUOI_ONL/fe/admin/src/features/auth/AdminAuthContext.tsx": [
+        "THIEP_CUOI_ONL/fe/admin/src/features/auth/adminAuthApi.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/admin/src/features/auth/OwnerAccountControls.tsx": [
+        "THIEP_CUOI_ONL/fe/admin/src/features/auth/AdminAuthContext.tsx",
+        "THIEP_CUOI_ONL/fe/admin/src/features/auth/adminAuthApi.ts",
+        "THIEP_CUOI_ONL/fe/admin/src/store/AdminStoreContext.tsx"
+      ],
+      "THIEP_CUOI_ONL/fe/admin/src/features/auth/OwnerSecurityPage.tsx": [
+        "THIEP_CUOI_ONL/fe/admin/src/features/auth/AdminAuthContext.tsx",
+        "THIEP_CUOI_ONL/fe/admin/src/features/auth/adminAuthApi.ts",
+        "THIEP_CUOI_ONL/fe/admin/src/features/auth/OwnerAccountControls.tsx"
+      ],
+      "THIEP_CUOI_ONL/fe/admin/src/features/auth/OwnerWorkspace.tsx": [
         "THIEP_CUOI_ONL/fe/admin/src/store/AdminStoreContext.tsx",
         "THIEP_CUOI_ONL/fe/admin/src/components/layout/AdminShell.tsx",
+        "THIEP_CUOI_ONL/fe/admin/src/components/layout/SubNavTabs.tsx",
         "THIEP_CUOI_ONL/fe/admin/src/pages/overview/OverviewPage.tsx",
         "THIEP_CUOI_ONL/fe/admin/src/pages/templates/TemplatesListPage.tsx",
         "THIEP_CUOI_ONL/fe/admin/src/pages/templates/TemplateEditorPage.tsx",
@@ -660,25 +1183,8 @@
         "THIEP_CUOI_ONL/fe/admin/src/pages/finance/FinanceFundingPage.tsx",
         "THIEP_CUOI_ONL/fe/admin/src/pages/settings/SettingsGeneralPage.tsx",
         "THIEP_CUOI_ONL/fe/admin/src/pages/settings/SettingsPaymentsPage.tsx",
-        "THIEP_CUOI_ONL/fe/admin/src/pages/settings/SettingsSecurityPage.tsx"
-      ],
-      "THIEP_CUOI_ONL/fe/admin/src/components/layout/AdminShell.tsx": [
-        "THIEP_CUOI_ONL/fe/admin/src/store/AdminStoreContext.tsx",
-        "THIEP_CUOI_ONL/fe/admin/src/components/layout/SidebarNav.tsx"
-      ],
-      "THIEP_CUOI_ONL/fe/admin/src/components/layout/SidebarNav.tsx": [],
-      "THIEP_CUOI_ONL/fe/admin/src/components/layout/SubNavTabs.tsx": [],
-      "THIEP_CUOI_ONL/fe/admin/src/components/preview/LiveInvitationStage.tsx": [
-        "THIEP_CUOI_ONL/fe/admin/src/types/admin.ts",
-        "THIEP_CUOI_ONL/fe/admin/src/data/seedData.ts",
-        "THIEP_CUOI_ONL/fe/admin/src/utils/formatters.ts"
-      ],
-      "THIEP_CUOI_ONL/fe/admin/src/components/ui/ConfirmInline.tsx": [],
-      "THIEP_CUOI_ONL/fe/admin/src/components/ui/EmptyState.tsx": [],
-      "THIEP_CUOI_ONL/fe/admin/src/components/ui/GlassSegmented.tsx": [],
-      "THIEP_CUOI_ONL/fe/admin/src/components/ui/StatusBadge.tsx": [],
-      "THIEP_CUOI_ONL/fe/admin/src/data/seedData.ts": [
-        "THIEP_CUOI_ONL/fe/admin/src/types/admin.ts"
+        "THIEP_CUOI_ONL/fe/admin/src/features/auth/OwnerSecurityPage.tsx",
+        "THIEP_CUOI_ONL/fe/admin/src/features/auth/AdminAuthContext.tsx"
       ],
       "THIEP_CUOI_ONL/fe/admin/src/main.tsx": [
         "THIEP_CUOI_ONL/fe/admin/src/App.tsx",
@@ -687,36 +1193,53 @@
       "THIEP_CUOI_ONL/fe/admin/src/pages/customers/CustomerDetailPage.tsx": [
         "THIEP_CUOI_ONL/fe/admin/src/store/AdminStoreContext.tsx",
         "THIEP_CUOI_ONL/fe/admin/src/utils/formatters.ts",
-        "THIEP_CUOI_ONL/fe/admin/src/components/ui/StatusBadge.tsx"
+        "THIEP_CUOI_ONL/fe/admin/src/components/ui/StatusBadge.tsx",
+        "THIEP_CUOI_ONL/fe/admin/src/types/admin.ts",
+        "THIEP_CUOI_ONL/fe/admin/src/utils/customerPayments.ts",
+        "THIEP_CUOI_ONL/fe/admin/src/pages/customers/CustomerPackagePanel.tsx"
+      ],
+      "THIEP_CUOI_ONL/fe/admin/src/pages/customers/CustomerPackagePanel.tsx": [
+        "THIEP_CUOI_ONL/fe/admin/src/features/auth/adminAuthApi.ts",
+        "THIEP_CUOI_ONL/fe/admin/src/store/AdminStoreContext.tsx",
+        "THIEP_CUOI_ONL/fe/admin/src/utils/formatters.ts"
       ],
       "THIEP_CUOI_ONL/fe/admin/src/pages/customers/CustomersListPage.tsx": [
+        "THIEP_CUOI_ONL/fe/admin/src/components/ui/TablePager.tsx",
         "THIEP_CUOI_ONL/fe/admin/src/store/AdminStoreContext.tsx",
         "THIEP_CUOI_ONL/fe/admin/src/types/admin.ts",
         "THIEP_CUOI_ONL/fe/admin/src/utils/formatters.ts",
+        "THIEP_CUOI_ONL/fe/admin/src/utils/customerPayments.ts",
         "THIEP_CUOI_ONL/fe/admin/src/components/ui/EmptyState.tsx",
         "THIEP_CUOI_ONL/fe/admin/src/components/ui/GlassSegmented.tsx"
       ],
       "THIEP_CUOI_ONL/fe/admin/src/pages/finance/FinanceExpensesPage.tsx": [
+        "THIEP_CUOI_ONL/fe/admin/src/components/ui/TablePager.tsx",
         "THIEP_CUOI_ONL/fe/admin/src/store/AdminStoreContext.tsx",
         "THIEP_CUOI_ONL/fe/admin/src/types/admin.ts",
         "THIEP_CUOI_ONL/fe/admin/src/utils/formatters.ts",
         "THIEP_CUOI_ONL/fe/admin/src/components/layout/SubNavTabs.tsx",
-        "THIEP_CUOI_ONL/fe/admin/src/components/ui/StatusBadge.tsx"
+        "THIEP_CUOI_ONL/fe/admin/src/components/ui/StatusBadge.tsx",
+        "THIEP_CUOI_ONL/fe/admin/src/components/ui/ReasonAction.tsx"
       ],
       "THIEP_CUOI_ONL/fe/admin/src/pages/finance/FinanceFundingPage.tsx": [
-        "THIEP_CUOI_ONL/fe/admin/src/store/AdminStoreContext.tsx",
-        "THIEP_CUOI_ONL/fe/admin/src/utils/formatters.ts",
-        "THIEP_CUOI_ONL/fe/admin/src/components/layout/SubNavTabs.tsx",
-        "THIEP_CUOI_ONL/fe/admin/src/components/ui/StatusBadge.tsx"
-      ],
-      "THIEP_CUOI_ONL/fe/admin/src/pages/finance/FinanceOverviewPage.tsx": [
+        "THIEP_CUOI_ONL/fe/admin/src/components/ui/TablePager.tsx",
         "THIEP_CUOI_ONL/fe/admin/src/store/AdminStoreContext.tsx",
         "THIEP_CUOI_ONL/fe/admin/src/utils/formatters.ts",
         "THIEP_CUOI_ONL/fe/admin/src/components/layout/SubNavTabs.tsx",
         "THIEP_CUOI_ONL/fe/admin/src/components/ui/StatusBadge.tsx",
-        "THIEP_CUOI_ONL/fe/admin/src/components/ui/GlassSegmented.tsx"
+        "THIEP_CUOI_ONL/fe/admin/src/components/ui/ReasonAction.tsx"
+      ],
+      "THIEP_CUOI_ONL/fe/admin/src/pages/finance/FinanceOverviewPage.tsx": [
+        "THIEP_CUOI_ONL/fe/admin/src/components/ui/TablePager.tsx",
+        "THIEP_CUOI_ONL/fe/admin/src/store/AdminStoreContext.tsx",
+        "THIEP_CUOI_ONL/fe/admin/src/utils/formatters.ts",
+        "THIEP_CUOI_ONL/fe/admin/src/components/layout/SubNavTabs.tsx",
+        "THIEP_CUOI_ONL/fe/admin/src/components/ui/StatusBadge.tsx",
+        "THIEP_CUOI_ONL/fe/admin/src/components/ui/GlassSegmented.tsx",
+        "THIEP_CUOI_ONL/fe/admin/src/types/admin.ts"
       ],
       "THIEP_CUOI_ONL/fe/admin/src/pages/invitations/InvitationDetailPage.tsx": [
+        "THIEP_CUOI_ONL/fe/admin/src/utils/adminBrand.ts",
         "THIEP_CUOI_ONL/fe/admin/src/store/AdminStoreContext.tsx",
         "THIEP_CUOI_ONL/fe/admin/src/types/admin.ts",
         "THIEP_CUOI_ONL/fe/admin/src/utils/formatters.ts",
@@ -724,12 +1247,14 @@
         "THIEP_CUOI_ONL/fe/admin/src/components/preview/LiveInvitationStage.tsx"
       ],
       "THIEP_CUOI_ONL/fe/admin/src/pages/invitations/InvitationsListPage.tsx": [
+        "THIEP_CUOI_ONL/fe/admin/src/components/ui/TablePager.tsx",
         "THIEP_CUOI_ONL/fe/admin/src/store/AdminStoreContext.tsx",
         "THIEP_CUOI_ONL/fe/admin/src/types/admin.ts",
         "THIEP_CUOI_ONL/fe/admin/src/utils/formatters.ts",
         "THIEP_CUOI_ONL/fe/admin/src/components/ui/StatusBadge.tsx",
         "THIEP_CUOI_ONL/fe/admin/src/components/ui/EmptyState.tsx",
-        "THIEP_CUOI_ONL/fe/admin/src/components/ui/GlassSegmented.tsx"
+        "THIEP_CUOI_ONL/fe/admin/src/components/ui/GlassSegmented.tsx",
+        "THIEP_CUOI_ONL/fe/admin/src/utils/adminBrand.ts"
       ],
       "THIEP_CUOI_ONL/fe/admin/src/pages/orders/OrderDetailPage.tsx": [
         "THIEP_CUOI_ONL/fe/admin/src/store/AdminStoreContext.tsx",
@@ -738,6 +1263,7 @@
         "THIEP_CUOI_ONL/fe/admin/src/components/ui/ConfirmInline.tsx"
       ],
       "THIEP_CUOI_ONL/fe/admin/src/pages/orders/OrdersListPage.tsx": [
+        "THIEP_CUOI_ONL/fe/admin/src/components/ui/TablePager.tsx",
         "THIEP_CUOI_ONL/fe/admin/src/store/AdminStoreContext.tsx",
         "THIEP_CUOI_ONL/fe/admin/src/types/admin.ts",
         "THIEP_CUOI_ONL/fe/admin/src/utils/formatters.ts",
@@ -752,11 +1278,23 @@
         "THIEP_CUOI_ONL/fe/admin/src/components/ui/EmptyState.tsx",
         "THIEP_CUOI_ONL/fe/admin/src/components/ui/GlassSegmented.tsx"
       ],
+      "THIEP_CUOI_ONL/fe/admin/src/pages/plans/PackageMetrics.tsx": [
+        "THIEP_CUOI_ONL/fe/admin/src/features/auth/adminAuthApi.ts",
+        "THIEP_CUOI_ONL/fe/admin/src/utils/formatters.ts"
+      ],
       "THIEP_CUOI_ONL/fe/admin/src/pages/plans/PlanDetailPage.tsx": [
         "THIEP_CUOI_ONL/fe/admin/src/store/AdminStoreContext.tsx",
-        "THIEP_CUOI_ONL/fe/admin/src/types/admin.ts"
+        "THIEP_CUOI_ONL/fe/admin/src/types/admin.ts",
+        "THIEP_CUOI_ONL/fe/admin/src/data/planFeatures.ts"
       ],
       "THIEP_CUOI_ONL/fe/admin/src/pages/plans/PlansListPage.tsx": [
+        "THIEP_CUOI_ONL/fe/admin/src/pages/plans/PackageMetrics.tsx",
+        "THIEP_CUOI_ONL/fe/admin/src/pages/plans/SupportTicketQueue.tsx",
+        "THIEP_CUOI_ONL/fe/admin/src/store/AdminStoreContext.tsx",
+        "THIEP_CUOI_ONL/fe/admin/src/utils/formatters.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/admin/src/pages/plans/SupportTicketQueue.tsx": [
+        "THIEP_CUOI_ONL/fe/admin/src/features/auth/adminAuthApi.ts",
         "THIEP_CUOI_ONL/fe/admin/src/store/AdminStoreContext.tsx",
         "THIEP_CUOI_ONL/fe/admin/src/utils/formatters.ts"
       ],
@@ -769,15 +1307,9 @@
         "THIEP_CUOI_ONL/fe/admin/src/components/layout/SubNavTabs.tsx",
         "THIEP_CUOI_ONL/fe/admin/src/components/ui/StatusBadge.tsx"
       ],
-      "THIEP_CUOI_ONL/fe/admin/src/pages/settings/SettingsSecurityPage.tsx": [
-        "THIEP_CUOI_ONL/fe/admin/src/store/AdminStoreContext.tsx",
-        "THIEP_CUOI_ONL/fe/admin/src/utils/formatters.ts",
-        "THIEP_CUOI_ONL/fe/admin/src/components/layout/SubNavTabs.tsx",
-        "THIEP_CUOI_ONL/fe/admin/src/components/ui/StatusBadge.tsx"
-      ],
       "THIEP_CUOI_ONL/fe/admin/src/pages/templates/TemplateEditorPage.tsx": [
         "THIEP_CUOI_ONL/fe/admin/src/store/AdminStoreContext.tsx",
-        "THIEP_CUOI_ONL/fe/admin/src/data/seedData.ts",
+        "THIEP_CUOI_ONL/fe/admin/src/data/templateConstants.ts",
         "THIEP_CUOI_ONL/fe/admin/src/types/admin.ts",
         "THIEP_CUOI_ONL/fe/admin/src/utils/formatters.ts",
         "THIEP_CUOI_ONL/fe/admin/src/components/ui/StatusBadge.tsx",
@@ -785,8 +1317,9 @@
         "THIEP_CUOI_ONL/fe/admin/src/components/preview/LiveInvitationStage.tsx"
       ],
       "THIEP_CUOI_ONL/fe/admin/src/pages/templates/TemplatesListPage.tsx": [
+        "THIEP_CUOI_ONL/fe/admin/src/components/ui/TablePager.tsx",
         "THIEP_CUOI_ONL/fe/admin/src/store/AdminStoreContext.tsx",
-        "THIEP_CUOI_ONL/fe/admin/src/data/seedData.ts",
+        "THIEP_CUOI_ONL/fe/admin/src/data/templateConstants.ts",
         "THIEP_CUOI_ONL/fe/admin/src/types/admin.ts",
         "THIEP_CUOI_ONL/fe/admin/src/utils/formatters.ts",
         "THIEP_CUOI_ONL/fe/admin/src/components/ui/StatusBadge.tsx",
@@ -794,11 +1327,21 @@
         "THIEP_CUOI_ONL/fe/admin/src/components/ui/GlassSegmented.tsx"
       ],
       "THIEP_CUOI_ONL/fe/admin/src/store/AdminStoreContext.tsx": [
-        "THIEP_CUOI_ONL/fe/admin/src/data/seedData.ts",
+        "THIEP_CUOI_ONL/fe/admin/src/features/auth/AdminAuthContext.tsx",
+        "THIEP_CUOI_ONL/fe/admin/src/features/auth/adminAuthApi.ts",
         "THIEP_CUOI_ONL/fe/admin/src/types/admin.ts"
       ],
-      "THIEP_CUOI_ONL/fe/admin/src/styles/liquid-glass.css": [],
+      "THIEP_CUOI_ONL/fe/admin/src/styles/fonts.css": [],
+      "THIEP_CUOI_ONL/fe/admin/src/styles/liquid-glass.css": [
+        "THIEP_CUOI_ONL/fe/admin/src/styles/fonts.css"
+      ],
       "THIEP_CUOI_ONL/fe/admin/src/types/admin.ts": [],
+      "THIEP_CUOI_ONL/fe/admin/src/utils/adminBrand.ts": [
+        "THIEP_CUOI_ONL/fe/admin/src/types/admin.ts"
+      ],
+      "THIEP_CUOI_ONL/fe/admin/src/utils/customerPayments.ts": [
+        "THIEP_CUOI_ONL/fe/admin/src/types/admin.ts"
+      ],
       "THIEP_CUOI_ONL/fe/admin/src/utils/formatters.ts": [
         "THIEP_CUOI_ONL/fe/admin/src/types/admin.ts"
       ],

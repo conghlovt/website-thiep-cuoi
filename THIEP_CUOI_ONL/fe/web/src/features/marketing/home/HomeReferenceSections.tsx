@@ -108,7 +108,7 @@ export function HomeReferencePricing() {
         <div className="lovea-home-ref-price-top"><h3><Icon size={22} aria-hidden="true" />{plan.name}</h3>{plan.recommended && <span className="lovea-home-ref-price-badge">Khuyên dùng</span>}</div>
         <p>{plan.subtitle}</p>
         <strong className="lovea-home-ref-price-amount">{formatVnd(plan.priceVnd)}</strong>
-        <ul><li><Check size={16} aria-hidden="true" />{plan.maxInvitations} thiệp cưới online</li><li><Check size={16} aria-hidden="true" />{plan.maxGuests==null?'Không giới hạn khách mời':`Tối đa ${plan.maxGuests} khách mời`}</li><li><Check size={16} aria-hidden="true" />{plan.storageDuration}</li></ul>
+        <ul><li><Check size={16} aria-hidden="true" />{plan.maxInvitations} thiệp cưới được xuất bản</li><li><Check size={16} aria-hidden="true" />{plan.maxGuests==null?'Không giới hạn khách mời':`Tối đa ${plan.maxGuests} khách mời`}</li><li><Check size={16} aria-hidden="true" />{plan.storageDuration}</li></ul>
         <Link className={`lovea-home-ref-button${plan.code === 'BASIC' ? ' lovea-home-ref-button-light' : plan.code === 'FREE' ? ' lovea-home-ref-button-paper' : ''}`} to={plan.code === 'FREE' ? '/mau-thiep' : `/bang-gia?plan=${plan.code}`}>{plan.code === 'FREE' ? 'Tạo thiệp miễn phí' : `Chọn gói ${plan.name}`}<ArrowRight size={15} aria-hidden="true" /></Link>
       </article>;
     })}</div>

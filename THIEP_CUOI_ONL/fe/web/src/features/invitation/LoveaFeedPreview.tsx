@@ -113,7 +113,7 @@ export function LoveaFeedPreview({
   }, []);
 
   const handleIframeLoad = useCallback(
-    (e: React.SyntheticEvent<HTMLIFrameElement>) => {
+    async (e: React.SyntheticEvent<HTMLIFrameElement>) => {
       try {
         if (e.currentTarget !== iframeRef.current) return;
         const doc = e.currentTarget.contentDocument;
@@ -122,6 +122,9 @@ export function LoveaFeedPreview({
           cleanTemplateWatermarks(doc);
           const cleanupAnimations = setupLoveaCinematicReveals(doc, false, template.originalSlug || template.slug || template.id);
           const cleanupDemoForms = installDemoFormGuard(doc);
+          const { bindLoveaGiftQrInteractions } = await import('../lovea-editor/loveaCanvasBridge');
+          if (iframeRef.current?.contentDocument !== doc) return;
+          bindLoveaGiftQrInteractions(doc, engagementSettings);
 
           // Bắt sự kiện lăn chuột trên iframe để luôn cuộn trơn tru container thiệp
           const handleWheel = (ev: WheelEvent) => {
@@ -203,7 +206,7 @@ export function LoveaFeedPreview({
         }
       } catch {}
     },
-    [currentScope, handleOpenInvitation, initialPlayMotionDemo, template]
+    [currentScope, engagementSettings, handleOpenInvitation, initialPlayMotionDemo, template]
   );
 
   const handleLike = () => {
@@ -252,6 +255,7 @@ export function LoveaFeedPreview({
   return (
     <div
       className={`feedLayout_feed__jIIvL ${isModal ? 'fixed inset-0 z-50' : 'relative w-full h-screen'}`}
+      data-lovea-feed-preview=""
       role={isModal ? 'dialog' : undefined}
       aria-modal={isModal || undefined}
       aria-label={`Xem trước mẫu ${template.name}`}
@@ -352,19 +356,21 @@ export function LoveaFeedPreview({
                   role="status"
                   className="pointer-events-none absolute inset-0 z-10 grid place-items-center bg-[#f9f1ef] text-xs text-rose-900/70"
                 >
-                  Đang chuẩn bị thiệp…
+                  {cardPreviewImage && <img src={cardPreviewImage} alt="" className="absolute inset-0 h-full w-full object-contain" />}
+                  <span className="relative rounded-lg bg-white/95 px-3 py-2">Đang chuẩn bị thiệp…</span>
                 </div>
               )}
               <iframe
                 ref={iframeRef}
                 key={template.id}
+                data-lovea-feed-preview-frame=""
                 src={template.demoUrl}
                 title={`Xem trước mẫu ${template.name}`}
                 className={`h-full w-full border-0 bg-white transition-opacity duration-150 ${isIframeReady ? 'opacity-100' : 'opacity-0'}`}
                 allow="autoplay; fullscreen"
                 onLoad={handleIframeLoad}
               />
-              <PublicInvitationEngagement key={template.id} settings={engagementSettings} iframe={iframeRef} ready={isIframeReady} demo />
+              <PublicInvitationEngagement key={`engagement-${template.id}`} settings={engagementSettings} iframe={iframeRef} ready={isIframeReady} demo />
             </div>
           </div>
 
@@ -429,50 +435,6 @@ export function LoveaFeedPreview({
               </span>
               <span className="feedLayout_railLabel__teHXs">{wishes.length}</span>
             </button>
-
-            {/* Nút Hộp quà mừng cưới */}
-            <button
-              type="button"
-              onClick={() => {
-                const doc = iframeRef.current?.contentDocument;
-                if (!doc) return;
-                stopMotionDemo(doc);
-                const gift = doc.querySelector<HTMLElement>('[data-cl-gift-card], .qr-box-component');
-                if (gift) {
-                  gift.click();
-                  return;
-                }
-                // Reuse the invitation's existing gift dialog rather than
-                // directing visitors to the unrelated phone-preview tab.
-                void import('../lovea-editor/loveaCanvasBridge').then(({ openLoveaGiftQrModal }) => {
-                  if (iframeRef.current?.contentDocument === doc) openLoveaGiftQrModal(doc);
-                });
-              }}
-              className="feedLayout_railAction__ChcBD"
-              aria-label="Quà mừng"
-            >
-              <span className="feedLayout_railIcon__6eBqk">
-                <svg
-                  width="22"
-                  height="22"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  aria-hidden="true"
-                >
-                  <rect x="3" y="8" width="18" height="4" rx="1" />
-                  <path d="M12 8v13" />
-                  <path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7" />
-                  <path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5" />
-                </svg>
-              </span>
-              <span className="feedLayout_railLabel__teHXs">Quà mừng</span>
-            </button>
-
-
 
             {/* Nút Xem mã QR điện thoại */}
             <button

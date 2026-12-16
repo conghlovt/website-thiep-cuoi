@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "url": "http://localhost:5184/admin/login",
+  "account": "lovea.owner@gmail.test",
+  "passwordAccepted": true,
+  "state": "MFA_SETUP_REQUIRED",
+  "mfaEnrolledByAgent": false,
+  "pendingSessionLoggedOut": true,
+  "localCookie": {
+    "httpOnly": true,
+    "sameSite": "Strict",
+    "secure": false,
+    "path": "/api/v1"
+  }
+}

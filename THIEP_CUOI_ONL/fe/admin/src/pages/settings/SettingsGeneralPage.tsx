@@ -20,7 +20,9 @@ export function SettingsGeneralPage() {
 
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
-    void updateGeneralSettings({ ...form, reason });
+    const zalo = form.zaloOaUrl.trim();
+    const zaloOaUrl = /^0\d{9}$/.test(zalo) ? 'https://zalo.me/' + zalo : zalo;
+    void updateGeneralSettings({ ...form, zaloOaUrl, reason });
   };
 
   return (
@@ -37,7 +39,7 @@ export function SettingsGeneralPage() {
       </div>
 
       <form onSubmit={handleSubmit} className="glass-panel p-5 sm:p-6 space-y-6 max-w-4xl">
-        <label className="block text-xs font-semibold">Lý do thay đổi<input required value={reason} onChange={event => setReason(event.target.value)} className="glass-input block w-full mt-2 px-3 py-2 text-sm" maxLength={1000} /></label>
+        <label className="block text-xs font-semibold">Lý do thay đổi<input required value={reason} onChange={event => setReason(event.target.value)} className="glass-input block w-full mt-2 px-3 py-2 text-sm" maxLength={500} /></label>
         <div>
           <h2 className="text-lg font-semibold mb-4">Nhận diện & Tên miền xuất bản</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -77,7 +79,7 @@ export function SettingsGeneralPage() {
           <h2 className="text-lg font-semibold mb-4">Kênh hỗ trợ & Watermark</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label htmlFor="field-settingsgeneralpage-4" className="block text-xs font-semibold mb-1.5">Hotline / Zalo hỗ trợ</label>
+              <label htmlFor="field-settingsgeneralpage-4" className="block text-xs font-semibold mb-1.5">Số điện thoại hỗ trợ</label>
               <input id="field-settingsgeneralpage-4"
                 type="text"
                 value={form.supportPhone}
@@ -97,9 +99,11 @@ export function SettingsGeneralPage() {
             </div>
 
             <div>
-              <label htmlFor="field-settingsgeneralpage-6" className="block text-xs font-semibold mb-1.5">Liên kết Zalo OA</label>
+              <label htmlFor="field-settingsgeneralpage-6" className="block text-xs font-semibold mb-1.5">Số điện thoại hoặc liên kết Zalo</label>
               <input id="field-settingsgeneralpage-6"
-                type="url"
+                type="text"
+                placeholder="https://zalo.me/…"
+                maxLength={255}
                 value={form.zaloOaUrl}
                 onChange={(e) => setForm((f) => ({ ...f, zaloOaUrl: e.target.value }))}
                 className="glass-input w-full px-3.5 py-2 text-sm"
@@ -128,6 +132,7 @@ export function SettingsGeneralPage() {
           </label>
         </div>
 
+        <p className="text-sm">Sau khi lưu, trang đang mở sẽ tự cập nhật trong khoảng 30 giây hoặc khi người xem quay lại trang.</p>
         <div className="pt-4 border-t flex justify-end" style={{ borderColor: 'var(--lg-hairline)' }}>
           <button type="submit" className="glass-btn-primary inline-flex items-center gap-1.5 px-5 py-2.5 text-sm cursor-pointer">
             <Save className="h-4 w-4" />

@@ -34,17 +34,17 @@ class TemplateBrandCompatibilityTest {
 
     @Test void oldSourceFiltersAliasToLoveaWhileAllAndUnknownFiltersKeepTheirMeaning() {
         var repository = mock(WeddingTemplateRepository.class);
-        when(repository.searchTemplates(any(), any(), any(), any(), any(), any(), any())).thenReturn(Page.empty());
+        when(repository.searchTemplates(any(), any(), any(), any(), any(), any())).thenReturn(Page.empty());
         var service = new WeddingTemplateService(repository, new WeddingTemplateMapper());
         for (String source : List.of("LOVEA", "CINELOVE", "CHUNGDOI", " cinelove ")) {
-            service.getTemplates(source, null, null, null, null, null, 0, 10);
+            service.getTemplates(source, null, null, null, null, 0, 10);
         }
-        verify(repository, times(4)).searchTemplates(eq("LOVEA"), isNull(), isNull(), isNull(), isNull(), isNull(), any());
+        verify(repository, times(4)).searchTemplates(eq("LOVEA"), isNull(), isNull(), isNull(), isNull(), any());
         for (String source : Arrays.asList(null, "", "ALL")) {
-            service.getTemplates(source, null, null, null, null, null, 0, 10);
+            service.getTemplates(source, null, null, null, null, 0, 10);
         }
-        verify(repository, times(3)).searchTemplates(isNull(), isNull(), isNull(), isNull(), isNull(), isNull(), any());
-        service.getTemplates("CUSTOM", null, null, null, null, null, 0, 10);
-        verify(repository).searchTemplates(eq("CUSTOM"), isNull(), isNull(), isNull(), isNull(), isNull(), any());
+        verify(repository, times(3)).searchTemplates(isNull(), isNull(), isNull(), isNull(), isNull(), any());
+        service.getTemplates("CUSTOM", null, null, null, null, 0, 10);
+        verify(repository).searchTemplates(eq("CUSTOM"), isNull(), isNull(), isNull(), isNull(), any());
     }
 }

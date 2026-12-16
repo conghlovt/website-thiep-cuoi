@@ -1,0 +1,16 @@
+{
+  "checks": [
+    "real document auto-scroll",
+    "desktop leave pauses without resetting",
+    "hover resumes same position",
+    "manual pause survives hover",
+    "switch revokes old preview",
+    "hidden tab pauses",
+    "reduced motion: manual scroll only",
+    "mobile swipe does not open a card",
+    "mobile tap opens and plays",
+    "mobile explicit pause",
+    "quick preview releases card lease"
+  ],
+  "exceptions": []
+}

@@ -1,0 +1,59 @@
+{
+  "method": "Playwright glyph-center hit testing in editor, mocked account and blocked writes; overlays/animation can hide content, so results require visual confirmation.",
+  "rows": [
+    {
+      "code": "C39",
+      "results": [
+        {
+          "name": "4iUUKV2OvO",
+          "photo": "EsomhfHvfG",
+          "status": "measured",
+          "all": 33,
+          "covered": 9,
+          "hit": [
+            "DIV",
+            "DIV",
+            "DIV"
+          ],
+          "rect": {
+            "w": 296.553466796875,
+            "h": 329.666015625
+          },
+          "font": "40px",
+          "scroll": 285,
+          "html": "<div style=\"height: auto; width: 100%; min-width: 20px; color: rgb(22, 21, 21); font-size: 40px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: normal; font-family: Aquarelle; text-align: center; line-height: normal; letter-spacing: 0px; text-transform: none; text-decoration: none; font-style: normal; pointer-events: auto; overflow: hidden; word-break: break-word; white-space: pre-wrap;\" contenteditable=\"false\" data-cl-orig-style=\"height: auto; width: 100%; min-width: 20px; color: rgb(22, 21, 21); font-size: 40px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: normal; font-family: Aquarelle; text-align: center; line-height: normal; letter-spacing: 0px; text-transform: none; text-decoration: none; font-style: normal; pointer-events: none; overflow: hidden; word-break: break-word; white-space: pre-wrap;\" data-cl-orig-text=\"Minh Trí\">Nguyen Duc Chien Cong Nguyen Hoang Minh</div>"
+        }
+      ],
+      "extra": [
+        "[{\"schemaVersion\":2,\"sourceDefaultsPending\":false,\"pageId\":\"cl_mxmoqgje_liyq\",\"sourceTemplateId\":\"cl-thiep-cuoi-39\",\"templateCode\":\"C39\",\"templateName\":\"Thiệp cưới hoa hồng đỏ Our Love Story\",\"demoUrl\":\"/templates/lovea/thiep-cuoi-39/preview.html\",\"thumbnailUrl\":\"/images/covers/v5/L39/preview.jpg\",\"localRevision\":3,\"syncedRevision\":0,\"publishedRevision\":null,\"designState\":{\"4iUUKV2OvO\":{\"nodeId\":\"4iUUKV2OvO\",\"type\":\"text\",\"text\":\"Nguyen Duc Chien Cong Nguyen Hoang Minh\"},\"6yzbZEBvXW\":{\"nodeId\":\"6yzbZEBvXW\",\"type\":\"text\",\"text\":\"Nguyen Duc Chien Cong Nguyen Hoang Minh\"},\"sGapmhP4N1\":{\"nodeId\":\"sGapmhP4N1\",\"type\":\"text\",\"text\":\"Nguyen Thi Bao Ngoc Khanh Phuong Anh\"},\"PkcSU4zHst\":{\"nodeId\":\"PkcSU4zHst\",\"type\":\"text\",\"text\":\"Nguyen Thi Bao Ngoc Khanh Phuong Anh\"}},\"publishedDesignState\":null,\"settings\":{\"pageName\":\"Thiệp cưới - Thiệp cưới hoa hồng đỏ Our Love Story\",\"customSlug\":\"thiep-cuoi-hoa-hong-do-our-love-story-pqs2\",\"status\":\"draft\",\"audioKey\":\"template-default\",\"audioTitle\":\"Theo mẫu gốc\",\"audioUrl\":\"\",\"autoScroll\":true,\"scrollSpeed\":1,\"showBottomToolbar\":true,\"openingEffect\":\"envelope\",\"snowflakeEffect\":\"none\",\"animationPreset\":\"template-default\",\"reduceMotionOnLowEnd\":false,\"showAddToCalendarButton\":true,\"rsvpEnabled\":true,\"wishesEnabled\":true,\"wishModeration\":false,\"guestGreetingPlaceholder\":\"Bạn và Người thương\",\"venueAddress\":\"\",\"mapUrl\":\"\",\"sharedData\":{\"groomName\":\"Nguyen Duc Chien Cong Nguyen Hoang Minh\",\"brideName\":\"Nguyen Thi Bao Ngoc Khanh Phuong Anh\",\"weddingDate\":\"2026-12-15\",\"ceremonyTime\":\"\",\"receptionTime\":\"\",\"venueName\":\"\",\"venueAddress\":\"\",\"mapUrl\":\"\",\"syncDateEverywhere\":true,\"syncCountdown\":true,\"syncAddToCalendar\":true,\"activeEventId\":\"reception\",\"events\":[],\"personalizedFields\":[\"groomName\",\"brideName\"]},\"qrBankAccounts\":[],\"giftEnabled\":false,\"giftConfirmed\":false},\"publishedSettings\":null,\"createdAt\":\"2026-12-14T03:00:28.346Z\",\"updatedAt\":\"2026-12-14T03:00:29.463Z\",\"lastSavedAt\":\"2026-12-14T03:00:28.346Z\",\"lastBackupAt\":\"2026-12-14T03:00:29.463Z\",\"localWriterId\":\"0928ca56-ecf2-4fcb-9ac1-94e93b60c54b\",\"ownerId\":\"00000000-0000-4000-8000-000000000132\",\"manifestVersion\":\"source-v2-adc7b43f\"}]"
+      ]
+    },
+    {
+      "code": "C157",
+      "results": [
+        {
+          "name": "VkW9ekpSSU",
+          "photo": "dYhSWUDpTR",
+          "status": "measured",
+          "all": 33,
+          "covered": 14,
+          "hit": [
+            "DIV",
+            "DIV",
+            "DIV"
+          ],
+          "rect": {
+            "w": 188.234375,
+            "h": 38.25
+          },
+          "font": "12px",
+          "scroll": 38,
+          "html": "<div style=\"height: auto; width: 100%; min-width: 20px; color: rgb(34, 34, 34); font-size: 12px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: normal; font-family: &quot;Times New Normal&quot;; text-align: left; line-height: 1.6; letter-spacing: 1px; text-transform: none; text-decoration: none; font-style: normal; pointer-events: auto; overflow: hidden; word-break: normal; white-space: normal; overflow-wrap: anywhere;\" contenteditable=\"false\" data-cl-orig-style=\"height: auto; width: 100%; min-width: 20px; color: rgb(34, 34, 34); font-size: 20px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: normal; font-family: &quot;Times New Normal&quot;; text-align: left; line-height: 1.6; letter-spacing: 1px; text-transform: none; text-decoration: none; font-style: normal; pointer-events: none; overflow: hidden; word-break: break-word; white-space: normal;\" data-cl-orig-text=\"Mãn Tiểu Nhãn\">Nguyen Duc Chien Cong Nguyen Hoang Minh</div>"
+        }
+      ],
+      "extra": [
+        "[{\"schemaVersion\":2,\"sourceDefaultsPending\":false,\"pageId\":\"cl_mxmoqgjl_tqwx\",\"sourceTemplateId\":\"cl-thiep-cuoi-157\",\"templateCode\":\"C157\",\"templateName\":\"Thiệp cưới bài đăng voan hoa trắng\",\"demoUrl\":\"/templates/lovea/thiep-cuoi-157/preview.html?cover=avant-1\",\"thumbnailUrl\":\"/images/covers/v5/L157/preview.jpg\",\"localRevision\":3,\"syncedRevision\":0,\"publishedRevision\":null,\"designState\":{\"VkW9ekpSSU\":{\"nodeId\":\"VkW9ekpSSU\",\"type\":\"text\",\"text\":\"Nguyen Duc Chien Cong Nguyen Hoang Minh\"},\"7TgeuaebSD\":{\"nodeId\":\"7TgeuaebSD\",\"type\":\"text\",\"text\":\"Nguyen Thi Bao Ngoc Khanh Phuong Anh\"}},\"publishedDesignState\":null,\"settings\":{\"pageName\":\"Thiệp cưới - Thiệp cưới bài đăng voan hoa trắng\",\"customSlug\":\"thiep-cuoi-bai-dang-voan-hoa-trang-oqb5\",\"status\":\"draft\",\"audioKey\":\"template-default\",\"audioTitle\":\"Theo mẫu gốc\",\"audioUrl\":\"\",\"autoScroll\":true,\"scrollSpeed\":1,\"showBottomToolbar\":true,\"openingEffect\":\"envelope\",\"snowflakeEffect\":\"none\",\"animationPreset\":\"template-default\",\"reduceMotionOnLowEnd\":false,\"showAddToCalendarButton\":true,\"rsvpEnabled\":true,\"wishesEnabled\":true,\"wishModeration\":false,\"guestGreetingPlaceholder\":\"Bạn và Người thương\",\"venueAddress\":\"\",\"mapUrl\":\"\",\"sharedData\":{\"groomName\":\"Nguyen Duc Chien Cong Nguyen Hoang Minh\",\"brideName\":\"Nguyen Thi Bao Ngoc Khanh Phuong Anh\",\"weddingDate\":\"2026-05-29\",\"ceremonyTime\":\"\",\"receptionTime\":\"\",\"venueName\":\"\",\"venueAddress\":\"\",\"mapUrl\":\"\",\"syncDateEverywhere\":true,\"syncCountdown\":true,\"syncAddToCalendar\":true,\"activeEventId\":\"reception\",\"events\":[],\"personalizedFields\":[\"groomName\",\"brideName\"]},\"qrBankAccounts\":[],\"giftEnabled\":false,\"giftConfirmed\":false},\"publishedSettings\":null,\"createdAt\":\"2026-12-14T03:00:28.353Z\",\"updatedAt\":\"2026-12-14T03:00:29.580Z\",\"lastSavedAt\":\"2026-12-14T03:00:28.353Z\",\"lastBackupAt\":\"2026-12-14T03:00:29.580Z\",\"localWriterId\":\"de1e0bbb-dfc6-4d17-bda3-cabfa70ebb90\",\"ownerId\":\"00000000-0000-4000-8000-000000000132\",\"manifestVersion\":\"source-v2-22a5fb88\"}]"
+      ]
+    }
+  ]
+}

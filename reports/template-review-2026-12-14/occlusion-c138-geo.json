@@ -1,0 +1,67 @@
+{
+  "method": "Playwright glyph-center hit testing in editor, mocked account and blocked writes; overlays/animation can hide content, so results require visual confirmation.",
+  "rows": [
+    {
+      "code": "C138",
+      "results": [
+        {
+          "name": "5z3UIndkmc",
+          "photo": "D6PRBgrPQM",
+          "status": "measured",
+          "all": 64,
+          "covered": 0,
+          "hit": [],
+          "rect": {
+            "w": 498,
+            "h": 25.703125
+          },
+          "font": "17.2051px",
+          "outerStyle": "position: absolute; top: 87.02px; left: 0px; width: 500px; height: auto; z-index: 9; cursor: default; transform: rotate(0deg);",
+          "photoStyle": "position: absolute; top: 191.86px; left: 0px; width: 500px; height: 581px; z-index: 123; cursor: default; transform: rotate(0deg);",
+          "width": 500,
+          "scrollWidth": 500,
+          "scroll": 26,
+          "html": "<div style=\"height: auto; width: 100%; min-width: 20px; color: rgb(125, 31, 42); font-size: 17.2051px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: normal; font-family: &quot;High Spirited&quot;; text-align: center; line-height: 1.5; letter-spacing: 0px; text-transform: none; text-decoration: none; font-style: normal; pointer-events: auto; overflow: hidden; word-break: normal; white-space: normal; overflow-wrap: anywhere;\" contenteditable=\"false\" data-cl-orig-style=\"height: auto; width: 100%; min-width: 20px; color: rgb(125, 31, 42); font-size: 53px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: normal; font-family: &quot;High Spirited&quot;; text-align: center; line-height: 1.5; letter-spacing: 0px; text-transform: none; text-decoration: none; font-style: normal; pointer-events: none; overflow: hidden; word-break: break-word; white-space: normal;\" data-cl-orig-text=\"Mạnh Đức &amp; Hà Nhi\">Nguyen Duc Chien Cong Nguyen Hoang Minh &amp; Nguyen Thi Bao Ngoc Khanh Phuong Anh</div>"
+        },
+        {
+          "name": "UIb3ADLSHK",
+          "photo": "_yuOIdTPP0",
+          "status": "measured",
+          "all": 64,
+          "covered": 0,
+          "hit": [],
+          "rect": {
+            "w": 498,
+            "h": 25.703125
+          },
+          "font": "17.2051px",
+          "outerStyle": "position: absolute; top: 1110.47px; left: 0px; width: 500px; height: auto; z-index: 30; cursor: default; transform: rotate(0deg);",
+          "photoStyle": "position: absolute; top: 1203.24px; left: 255.81px; width: 231.017px; height: 349.884px; z-index: 128; cursor: default; transform: rotate(0deg);",
+          "width": 500,
+          "scrollWidth": 500,
+          "scroll": 26,
+          "html": "<div style=\"height: auto; width: 100%; min-width: 20px; color: rgb(125, 31, 42); font-size: 17.2051px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: normal; font-family: &quot;High Spirited&quot;; text-align: center; line-height: 1.5; letter-spacing: 0px; text-transform: none; text-decoration: none; font-style: normal; pointer-events: auto; overflow: hidden; word-break: normal; white-space: normal; overflow-wrap: anywhere;\" contenteditable=\"false\" data-cl-orig-style=\"height: auto; width: 100%; min-width: 20px; color: rgb(125, 31, 42); font-size: 53px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: normal; font-family: &quot;High Spirited&quot;; text-align: center; line-height: 1.5; letter-spacing: 0px; text-transform: none; text-decoration: none; font-style: normal; pointer-events: none; overflow: hidden; word-break: break-word; white-space: normal;\" data-cl-orig-text=\"Mạnh Đức &amp; Hà Nhi\">Nguyen Duc Chien Cong Nguyen Hoang Minh &amp; Nguyen Thi Bao Ngoc Khanh Phuong Anh</div>"
+        },
+        {
+          "name": "UIb3ADLSHK",
+          "photo": "dbxhMv4xWD",
+          "status": "measured",
+          "all": 64,
+          "covered": 0,
+          "hit": [],
+          "rect": {
+            "w": 498,
+            "h": 25.703125
+          },
+          "font": "17.2051px",
+          "outerStyle": "position: absolute; top: 1110.47px; left: 0px; width: 500px; height: auto; z-index: 30; cursor: default; transform: rotate(0deg);",
+          "photoStyle": "position: absolute; top: 1203.49px; left: 11.63px; width: 233px; height: 349px; z-index: 129; cursor: default; transform: rotate(0deg);",
+          "width": 500,
+          "scrollWidth": 500,
+          "scroll": 26,
+          "html": "<div style=\"height: auto; width: 100%; min-width: 20px; color: rgb(125, 31, 42); font-size: 17.2051px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: normal; font-family: &quot;High Spirited&quot;; text-align: center; line-height: 1.5; letter-spacing: 0px; text-transform: none; text-decoration: none; font-style: normal; pointer-events: auto; overflow: hidden; word-break: normal; white-space: normal; overflow-wrap: anywhere;\" contenteditable=\"false\" data-cl-orig-style=\"height: auto; width: 100%; min-width: 20px; color: rgb(125, 31, 42); font-size: 53px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: normal; font-family: &quot;High Spirited&quot;; text-align: center; line-height: 1.5; letter-spacing: 0px; text-transform: none; text-decoration: none; font-style: normal; pointer-events: none; overflow: hidden; word-break: break-word; white-space: normal;\" data-cl-orig-text=\"Mạnh Đức &amp; Hà Nhi\">Nguyen Duc Chien Cong Nguyen Hoang Minh &amp; Nguyen Thi Bao Ngoc Khanh Phuong Anh</div>"
+        }
+      ]
+    }
+  ]
+}

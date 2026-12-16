@@ -1,3 +1,4 @@
+import { usePublicSettings } from '../../../services/usePublicPlatform';
 import { useNavigate, useSearchParams } from "react-router-dom";
 import { useEffect, useState } from "react";
 import {
@@ -123,11 +124,15 @@ export function CatalogPage({
       .getElementById("lovea-catalog-results")
       ?.scrollIntoView({ behavior: "instant", block: "start" });
   };
+  const { data: settings } = usePublicSettings();
   if (catalogState === 'loading') return <div role="status" className="p-12 text-center">Đang tải kho mẫu…</div>;
   if (catalogState === 'error') return <div role="alert" className="p-12 text-center"><p>Chưa tải được kho mẫu. Kiểm tra kết nối và thử lại.</p><button type="button" onClick={() => { setCatalogState('loading'); setAttempt(value => value + 1); }}>Thử lại</button></div>;
   return (
     <div className="lovea-marketing lovea-public-page lovea-catalog-page">
       <CatalogCinematicHero query={q} style={style} onQuery={value => update("q", value)} onStyle={value => update("style", value)} />
+      {settings?.maintenanceMode && <p role="status" className="lovea-container py-4 text-center">
+        Tạo thiệp mới đang bảo trì. Bạn vẫn có thể xem mẫu và mở các thiệp đã xuất bản.
+      </p>}
       <section className="lovea-container lovea-page-section lovea-catalog" aria-label={q ? `Kết quả mẫu thiệp cho ${q}` : "Danh sách mẫu thiệp"}>
         <div id="lovea-catalog-results" className="catalog-discovery-layout">
           <CatalogDiscoveryControls styles={styles} colors={colors} effects={effects} style={style} color={color} effect={effect} query={q} update={update} reset={() => setParams({})} />

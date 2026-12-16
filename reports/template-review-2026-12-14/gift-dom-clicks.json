@@ -1,0 +1,699 @@
+{
+  "method": "DOM click; no real payment or server writes",
+  "results": [
+    {
+      "code": "C44",
+      "result": {
+        "gifts": 1,
+        "dialogs": 0,
+        "images": []
+      }
+    },
+    {
+      "code": "C39",
+      "result": {
+        "gifts": 1,
+        "dialogs": 0,
+        "images": []
+      }
+    },
+    {
+      "code": "C47",
+      "result": {
+        "gifts": 1,
+        "dialogs": 1,
+        "images": [
+          {
+            "src": "/images/covers/v5/L47/paper.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L47/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:5183/images/covers/v5/L47/original.webp",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L47/overlay.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L47/blank.svg",
+            "loaded": true
+          }
+        ]
+      }
+    },
+    {
+      "code": "C46",
+      "result": {
+        "gifts": 1,
+        "dialogs": 1,
+        "images": [
+          {
+            "src": "/images/covers/v5/L46/paper.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L46/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "/legacy/cinelove/inpainted/64bd51c0707975aae87a3195.webp",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L46/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L46/blank.svg",
+            "loaded": true
+          }
+        ]
+      }
+    },
+    {
+      "code": "C157",
+      "result": {
+        "gifts": 1,
+        "dialogs": 1,
+        "images": [
+          {
+            "src": "/images/covers/v5/L157/paper.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L157/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:5183/images/covers/v5/L157/photo.webp",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L157/overlay.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L157/blank.svg",
+            "loaded": true
+          }
+        ]
+      }
+    },
+    {
+      "code": "C56",
+      "result": {
+        "gifts": 1,
+        "dialogs": 0,
+        "images": []
+      }
+    },
+    {
+      "code": "C53",
+      "result": {
+        "gifts": 1,
+        "dialogs": 0,
+        "images": []
+      }
+    },
+    {
+      "code": "C48",
+      "result": {
+        "gifts": 1,
+        "dialogs": 0,
+        "images": []
+      }
+    },
+    {
+      "code": "C52",
+      "result": {
+        "gifts": 1,
+        "dialogs": 0,
+        "images": []
+      }
+    },
+    {
+      "code": "C49",
+      "result": {
+        "gifts": 1,
+        "dialogs": 1,
+        "images": [
+          {
+            "src": "/images/covers/v5/L49/paper-background.jpg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L49/frame-layer.png",
+            "loaded": true
+          },
+          {
+            "src": "/legacy/cinelove/inpainted/c6bac54962348a7a04acefa2.webp",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L49/decoration.png",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L49/button-layer.png",
+            "loaded": true
+          }
+        ]
+      }
+    },
+    {
+      "code": "C-XANH",
+      "result": {
+        "gifts": 2,
+        "dialogs": 0,
+        "images": []
+      }
+    },
+    {
+      "code": "C60",
+      "result": {
+        "gifts": 1,
+        "dialogs": 1,
+        "images": [
+          {
+            "src": "/images/covers/v5/L60/background.jpg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L60/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L60/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L60/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L60/blank.svg",
+            "loaded": true
+          }
+        ]
+      }
+    },
+    {
+      "code": "C57",
+      "result": {
+        "gifts": 1,
+        "dialogs": 1,
+        "images": [
+          {
+            "src": "/images/covers/v5/L57/paper.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L57/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "/legacy/cinelove/inpainted/4bc42093d1953f41fd3e05ab.webp",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L57/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L57/blank.svg",
+            "loaded": true
+          }
+        ]
+      }
+    },
+    {
+      "code": "C41",
+      "result": {
+        "gifts": 1,
+        "dialogs": 0,
+        "images": []
+      }
+    },
+    {
+      "code": "C43",
+      "result": {
+        "gifts": 1,
+        "dialogs": 0,
+        "images": []
+      }
+    },
+    {
+      "code": "C114",
+      "result": {
+        "gifts": 1,
+        "dialogs": 0,
+        "images": []
+      }
+    },
+    {
+      "code": "C69",
+      "result": {
+        "gifts": 1,
+        "dialogs": 0,
+        "images": []
+      }
+    },
+    {
+      "code": "C79",
+      "result": {
+        "gifts": 2,
+        "dialogs": 1,
+        "images": [
+          {
+            "src": "/images/covers/v5/L79/paper.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L79/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "/legacy/cinelove/inpainted/3a7162b2f5b673c236f83284.webp",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L79/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L79/blank.svg",
+            "loaded": true
+          }
+        ]
+      }
+    },
+    {
+      "code": "C73",
+      "result": {
+        "gifts": 1,
+        "dialogs": 0,
+        "images": []
+      }
+    },
+    {
+      "code": "C71",
+      "result": {
+        "gifts": 1,
+        "dialogs": 1,
+        "images": [
+          {
+            "src": "/images/covers/v5/L71/paper.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L71/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/cleaned/batch071/asset-0049.png",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L71/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L71/blank.svg",
+            "loaded": true
+          }
+        ]
+      }
+    },
+    {
+      "code": "C100",
+      "result": {
+        "gifts": 2,
+        "dialogs": 0,
+        "images": []
+      }
+    },
+    {
+      "code": "C88",
+      "result": {
+        "gifts": 1,
+        "dialogs": 0,
+        "images": []
+      }
+    },
+    {
+      "code": "C72",
+      "result": {
+        "gifts": 1,
+        "dialogs": 1,
+        "images": [
+          {
+            "src": "/images/covers/v5/L72/paper.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L72/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:5183/images/covers/v5/L72/photo.webp",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L72/overlay.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L72/blank.svg",
+            "loaded": true
+          }
+        ]
+      }
+    },
+    {
+      "code": "C58",
+      "result": {
+        "gifts": 1,
+        "dialogs": 1,
+        "images": [
+          {
+            "src": "/images/covers/v5/L58/paper.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L58/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:5183/images/covers/v5/L58/original-still.jpg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L58/overlay.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L58/blank.svg",
+            "loaded": true
+          }
+        ]
+      }
+    },
+    {
+      "code": "C98",
+      "result": {
+        "gifts": 2,
+        "dialogs": 0,
+        "images": []
+      }
+    },
+    {
+      "code": "C77",
+      "result": {
+        "gifts": 1,
+        "dialogs": 1,
+        "images": [
+          {
+            "src": "/images/covers/v5/L77/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L77/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "/legacy/cinelove/inpainted/6f7e0c51037b377cd5681ccb.webp",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L77/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L77/blank.svg",
+            "loaded": true
+          }
+        ]
+      }
+    },
+    {
+      "code": "C59",
+      "result": {
+        "gifts": 1,
+        "dialogs": 1,
+        "images": [
+          {
+            "src": "/images/covers/v5/L59/edition.webp",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L59/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L59/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L59/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L59/blank.svg",
+            "loaded": true
+          }
+        ]
+      }
+    },
+    {
+      "code": "C97",
+      "result": {
+        "gifts": 1,
+        "dialogs": 0,
+        "images": []
+      }
+    },
+    {
+      "code": "C117",
+      "result": {
+        "gifts": 1,
+        "dialogs": 0,
+        "images": []
+      }
+    },
+    {
+      "code": "C148",
+      "result": {
+        "gifts": 1,
+        "dialogs": 1,
+        "images": [
+          {
+            "src": "/images/covers/v5/L148/paper.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L148/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:5183/images/covers/v5/L148/photo.webp",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L148/overlay.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L148/blank.svg",
+            "loaded": true
+          }
+        ]
+      }
+    },
+    {
+      "code": "CL-2",
+      "result": {
+        "gifts": 1,
+        "dialogs": 1,
+        "images": [
+          {
+            "src": "/images/covers/v5/L51/paper.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L51/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "/legacy/cinelove/restored/e9dd236f-f89f-4c77-a1c1-9c75807857f5/4b87713c-bc5e-465d-8e29-98983f0e1a65.jpg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L51/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L51/blank.svg",
+            "loaded": true
+          }
+        ]
+      }
+    },
+    {
+      "code": "C123",
+      "result": {
+        "gifts": 1,
+        "dialogs": 0,
+        "images": []
+      }
+    },
+    {
+      "code": "C136",
+      "result": {
+        "gifts": 1,
+        "dialogs": 1,
+        "images": [
+          {
+            "src": "/images/covers/v5/L136/paper.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L136/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/cleaned/batch071/asset-0151.png",
+            "loaded": true
+          },
+          {
+            "src": "/legacy/cinelove/restored/04cb279a-8bfb-42d4-b4c6-9931aadac969/008be85a-f04c-479a-93d8-12037e574395.png",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L136/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L136/blank.svg",
+            "loaded": true
+          }
+        ]
+      }
+    },
+    {
+      "code": "C127",
+      "result": {
+        "gifts": 1,
+        "dialogs": 0,
+        "images": []
+      }
+    },
+    {
+      "code": "C122",
+      "result": {
+        "gifts": 1,
+        "dialogs": 1,
+        "images": [
+          {
+            "src": "/images/covers/v5/L122/paper.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L122/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "/legacy/cinelove/inpainted/3c528ae8fb03906fe6900dec.webp",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L122/overlay.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L122/blank.svg",
+            "loaded": true
+          }
+        ]
+      }
+    },
+    {
+      "code": "CL-1",
+      "result": {
+        "gifts": 1,
+        "dialogs": 1,
+        "images": [
+          {
+            "src": "/images/covers/v5/L45/paper.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L45/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "http://127.0.0.1:5183/images/covers/v5/L45/photo.jpg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L45/overlay.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L45/blank.svg",
+            "loaded": true
+          }
+        ]
+      }
+    },
+    {
+      "code": "C146",
+      "result": {
+        "gifts": 1,
+        "dialogs": 1,
+        "images": [
+          {
+            "src": "/images/covers/v5/L146/paper.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L146/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "/legacy/cinelove/inpainted/9195a14cfac52bf56d67fe86.webp",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L146/blank.svg",
+            "loaded": true
+          },
+          {
+            "src": "/images/covers/v5/L146/blank.svg",
+            "loaded": true
+          }
+        ]
+      }
+    },
+    {
+      "code": "C159",
+      "result": {
+        "gifts": 1,
+        "dialogs": 0,
+        "images": []
+      }
+    },
+    {
+      "code": "C141",
+      "result": {
+        "gifts": 1,
+        "dialogs": 0,
+        "images": []
+      }
+    }
+  ]
+}

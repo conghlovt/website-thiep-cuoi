@@ -1,3 +1,4 @@
+import { PublicContacts } from '../../../components/common/ContactLinks';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { ArrowRight, ShieldCheck } from 'lucide-react';
@@ -59,6 +60,10 @@ export function SupportPage() {
     <section className="support-wrap support-faq-layout" id="support-faq" aria-labelledby="support-faq-title" data-support-region="faq">
       <div className="support-section-heading" data-support-reveal><h2 id="support-faq-title">Câu hỏi thường gặp</h2><p>Những giải đáp trước khi bắt đầu.</p><img className="support-faq-illustration" src="/media/lovea/ivory-stationery.webp" width="1774" height="887" alt="" loading="lazy" aria-hidden="true" /></div>
       <SupportFaq items={SUPPORT_FAQS} />
+    </section>
+    <section className="support-wrap py-6" aria-labelledby="support-contact">
+      <h2 id="support-contact" className="text-xl font-semibold">Liên hệ Lovea</h2>
+      <PublicContacts />
     </section>
     <section className="support-wrap support-policy" aria-labelledby="support-policy-title" data-support-region="policy" data-support-reveal>
       <ShieldCheck size={32} strokeWidth={1.5} aria-hidden="true" /><div><h2 id="support-policy-title">Cần tìm hiểu về tài khoản?</h2><p>Đọc chính sách trước khi đăng ký, hoặc trở lại cẩm nang để xem hướng dẫn chi tiết.</p></div><Link className="support-button support-button-outline" to="/phap-ly">Điều khoản &amp; bảo mật <ArrowRight size={17} aria-hidden="true" /></Link>

@@ -16,7 +16,7 @@ import static org.mockito.Mockito.*;
 class GuestOwnershipTest {
     final GuestRepository guests=mock(GuestRepository.class);
     final WeddingInvitationRepository invitations=mock(WeddingInvitationRepository.class);
-    final GuestService service=new GuestService(guests,invitations);
+    final GuestService service=new GuestService(guests,invitations,mock(vn.thiepcuoi.plan.PlanEntitlementService.class));
     @Test void missingOwnerCannotReadGuestList(){assertThrows(AuthenticationException.class,()->service.getGuests(null,UUID.randomUUID()));verifyNoInteractions(guests,invitations);}
     @Test void wrongOwnerCannotReadGuestList(){assertThrows(ResourceNotFoundException.class,()->service.getGuests(UUID.randomUUID(),UUID.randomUUID()));verifyNoInteractions(guests);}
     @Test void wrongOwnerCannotAddGuest(){assertThrows(ResourceNotFoundException.class,()->service.createGuest(UUID.randomUUID(),UUID.randomUUID(),new CreateGuestRequest("Guest","Bạn",null)));verifyNoInteractions(guests);}
@@ -37,6 +37,7 @@ class GuestOwnershipTest {
         var invitation=new WeddingInvitationEntity();invitation.setId(UUID.randomUUID());invitation.setPublished(true);
         var guest=new GuestEntity();guest.setInvitationId(invitation.getId());guest.setGuestName("Guest <safe>");guest.setSalutation("Bạn");
         when(invitations.findBySlug("slug")).thenReturn(Optional.of(invitation));when(guests.findByInviteToken("opaque-token-12345678901234567890")).thenReturn(Optional.of(guest));
+        when(guests.recordOpen(any(),anyString(),any())).thenReturn(1);
         var response=service.resolvePublicGuest("slug","opaque-token-12345678901234567890");
         assertEquals("Bạn Guest <safe>",response.greeting());assertEquals(3,response.getClass().getRecordComponents().length);
     }

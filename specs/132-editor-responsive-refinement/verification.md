@@ -1,0 +1,9 @@
+Editor132 verification
+
+Desktop/laptop: 1440x960 and 1280x800. Tablet: 1024x768 and 768x900. Mobile: 390x844 and 320x740. Short landscape: 844x390. All tested layouts have no document horizontal overflow, visible save status and primary actions >=44px. Inspector starts collapsed on desktop; header toggle and actual canvas selection open it; closing returns focus to the toggle. Compact selection exposes a native property panel. Tablet advanced panels stay within their native dialog width; input fonts16px.
+
+Functional browser checks: title edit/undo/redo; seven guided steps; advanced/basic switching without iframe replacement; native panels; mobile More menu with engagement, layers/history and settings; actual canvas selection at desktop/mobile. Preview retains real390/768/1200px iframe viewports across device choices with zero reloads, recipient editing, presentation transport, and stable iframe identity across responsive resizing. Free advanced customization remains gated; publishing still opens review. Save error from a blocked UI-fixture API write is visible, without a false synced state.
+
+Build and lint pass (existing unrelated lint warnings remain). Impeccable layout detector: empty finding array for toolbar. Screenshots visually inspected for workspace, mobile property sheet, preview, tablet and short landscape. Browser APIs were mocked for isolated QA and mutation requests were blocked; no live publication or customer data writes were performed. Existing media, native RSVP API and publication implementation unchanged.
+
+Legacy mobile floating shortcuts and redundant cover-open toast copy were removed. Desktop settings/inspector can be disclosed on demand. Mobile retains four main tools plus More and a contextual Edit Details control. Compact landscape hides only floating demo wish decoration; guestbook remains in the invitation. No new raster imagery or invitation artwork changes.

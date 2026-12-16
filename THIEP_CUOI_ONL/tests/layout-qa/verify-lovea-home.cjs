@@ -151,7 +151,7 @@ const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
   await until(`location.pathname==='/template/thiep-cuoi-149/preview'`);
   checks.push('Real horizontal swipe selects one card; no autoplay; selected CL149 preview opens correct route');
 
-  await send('Network.setBlockedURLs', { urls: ['*images/covers/v5/CL122/*'] });
+  await send('Network.setBlockedURLs', { urls: ['*images/covers/v5/L122/*'] });
   await send('Network.setCacheDisabled', { cacheDisabled: true });
   await visit('/'); await until(`document.querySelectorAll('.lovea-image-fallback').length>=2`);
   assert.ok(await run(`!!document.querySelector('.lovea-cinema-hero .lovea-button')`));

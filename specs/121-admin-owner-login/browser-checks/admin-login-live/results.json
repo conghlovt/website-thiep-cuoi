@@ -1,0 +1,193 @@
+{
+  "passed": true,
+  "network": "real HTTP API + disposable PostgreSQL schema; no route mocks",
+  "viewports": [
+    1440,
+    390
+  ],
+  "checks": [
+    {
+      "name": "Real anonymous session protects dashboard; desktop login renders without private API read; axe0",
+      "passed": true
+    },
+    {
+      "name": "Password → real enrollment → locally computed RFC6238 TOTP → one-time recovery acknowledgement → database dashboard",
+      "passed": true
+    },
+    {
+      "name": "Browser receives separate HttpOnly SameSite=Strict scoped cookie; no auth/MFA/recovery values persisted in web storage",
+      "passed": true
+    },
+    {
+      "name": "Real cookie survives reload, dashboard reads persisted session, recovery list does not reappear",
+      "passed": true
+    },
+    {
+      "name": "Real session list shows current session",
+      "passed": true
+    },
+    {
+      "name": "Mobile390 authenticates with one-use recovery code against real API, dashboard fits, axe0; explicit DEV preview opens only after authentication",
+      "passed": true
+    },
+    {
+      "name": "Desktop confirms and revokes mobile session; revalidation unmounts active DEV preview and returns mobile to login",
+      "passed": true
+    },
+    {
+      "name": "Recovery code cannot be reused; second unused recovery code authenticates",
+      "passed": true
+    },
+    {
+      "name": "Desktop and mobile logout from DEV preview are confirmed by real API, unmount simulated workspace and stay anonymous after reload",
+      "passed": true
+    }
+  ],
+  "apiResponses": [
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/login",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/mfa/enroll",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/mfa/verify",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/dashboard",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/dashboard",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/sessions",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/dashboard",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/login",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/mfa/recover",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/dashboard",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/sessions",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/dashboard",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/sessions/:id",
+      "method": "DELETE",
+      "status": 204
+    },
+    {
+      "path": "/api/v1/admin/sessions",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/login",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/mfa/recover",
+      "method": "POST",
+      "status": 401
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/mfa/recover",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/dashboard",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/logout",
+      "method": "POST",
+      "status": 204
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/logout",
+      "method": "POST",
+      "status": 204
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    }
+  ]
+}

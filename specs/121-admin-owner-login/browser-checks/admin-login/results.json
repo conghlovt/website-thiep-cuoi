@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "Protected deep route redirects to labelled keyboard-ready login, no private read; axe0",
+      "passed": true
+    },
+    {
+      "name": "Wrong credentials show server error without authenticated UI",
+      "passed": true
+    },
+    {
+      "name": "Pending Owner session cannot load dashboard; enrollment/incorrect OTP states work",
+      "passed": true
+    },
+    {
+      "name": "Recovery codes shown once/downloadable with required acknowledgement; mobile fits; safe intended route retained",
+      "passed": true
+    },
+    {
+      "name": "Authenticated landing uses API numbers; no auth/MFA/recovery data in storage; mobile axe0",
+      "passed": true
+    },
+    {
+      "name": "Session list and explicit confirmed revocation use CSRF request and confirmed result",
+      "passed": true
+    },
+    {
+      "name": "Failed logout-all preserves authenticated state and explains retry",
+      "passed": true
+    },
+    {
+      "name": "Successful logout-all returns to login after server confirmation",
+      "passed": true
+    },
+    {
+      "name": "Existing MFA login supports recovery without redisplaying initial codes",
+      "passed": true
+    },
+    {
+      "name": "Focus revalidation clears expired/revoked session and explains reauthentication",
+      "passed": true
+    },
+    {
+      "name": "Network retry, dark mobile login and accessibility pass without runtime error",
+      "passed": true
+    }
+  ],
+  "network": "explicit frontend contract mocks",
+  "viewports": [
+    1440,
+    390
+  ]
+}

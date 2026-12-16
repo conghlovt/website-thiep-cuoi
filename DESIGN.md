@@ -160,6 +160,31 @@ Base `.glass-panel` sheets sit lightly on the studio light field with `backdrop-
 
 ## Components
 
+### Owner authentication and session security
+
+The real Owner entry at `/admin/login` keeps the Pearl/Dark Glass palette, Be Vietnam Pro
+type and existing glass controls. A single centered form progresses through password,
+Authenticator setup/challenge and one-time recovery-code saving. Visible labels, inline
+errors, busy states and keyboard focus support each step. Setup/recovery secrets remain
+in memory. The authenticated workspace reuses the original eight-section Liquid Glass
+rail, command/search topbar, mobile drawer and glass sheet composition. A store-free
+AdminShellFrame serves the real runtime, which passes its authenticated identity,
+live counters and logout actions.
+Security lives at `/admin/settings/security`, retaining `/admin/security` as an alias.
+The separate design-preview mode and entry have been removed at the user's request.
+Development and production both retain the designed frame for real data and sessions.
+
+### Persistent operations
+
+All nineteen route entries share the authenticated API workspace. Loading, empty,
+network and conflict states retain the same glass composition; a failed request never
+substitutes sample records. Evidence forms require a reason and server confirmation.
+Sensitive operations that need a fresh OTP use a focused reauthentication dialog,
+followed by an explicit retry. Template controls indicate protected imported sources;
+generated templates support cover, image, section and motion configuration. List
+exports use Excel-compatible CSV and pagination preserves the complete filtered set.
+Long order codes and names wrap within mobile panels.
+
 ### Buttons & Controls
 - **Shape:** Clean `11px` radius (`--lg-radius-control`), minimum `32px` (`h-8` / `min-h-8`) touch targets on icon buttons and pill items.
 - **Primary:** Deep Slate gradient (`#243042` → `#141b26`) with specular inner highlight and `#ffffff` text (`#f3f4f6` fill / `#111827` text in dark mode).

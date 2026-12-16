@@ -1,0 +1,43 @@
+{
+  "results": [
+    {
+      "mode": "production",
+      "width": 1440,
+      "routes": 3,
+      "demoRequests": 0,
+      "browserDataUnchanged": true,
+      "a11yViolations": 0,
+      "darkA11yViolations": 0,
+      "horizontalOverflow": false,
+      "pageErrors": 0
+    },
+    {
+      "mode": "production",
+      "width": 390,
+      "routes": 3,
+      "demoRequests": 0,
+      "browserDataUnchanged": true,
+      "a11yViolations": 0,
+      "darkA11yViolations": 0,
+      "horizontalOverflow": false,
+      "pageErrors": 0
+    },
+    {
+      "mode": "development-default",
+      "queryCannotEnableDemo": true,
+      "publicLink": true,
+      "keyboardFocus": true
+    },
+    {
+      "mode": "development-opt-in",
+      "notice": true,
+      "mockUiAvailable": true,
+      "premiumPrice": 299000
+    }
+  ],
+  "limits": [
+    "Emulated Chromium viewports; no physical mobile devices.",
+    "Dark gate rendering verified by applying the existing data-theme token selector; gate has no theme switch.",
+    "No live Owner authentication, payment, database or production deployment is exercised."
+  ]
+}

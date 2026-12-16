@@ -9,5 +9,5 @@
 - [x] Test reduced motion at 390×844; archived curtains hidden and content retains height.
 - [x] TypeScript project check succeeds.
 
-Evidence: `.impeccable/review/cl60-polish/`, `tmp/cl60-long-*.png`, `tmp/check-cl60.cjs`.
+Evidence: `.impeccable/review/l60-polish/`, `tmp/cl60-long-*.png`, `tmp/check-cl60.cjs`.
 Limits: Chromium emulation; no physical-device, Safari or synthesized swipe testing. Opening motion itself is unchanged by this typography/button refinement.

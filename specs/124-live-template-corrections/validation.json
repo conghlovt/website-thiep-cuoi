@@ -1,0 +1,30 @@
+{
+  "backend": {
+    "tests": 249,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "templateBrowser": {
+    "total": 157,
+    "passed": 157,
+    "allFontsLoaded": true,
+    "minimumSourceNodes": 39
+  },
+  "interactions": 11,
+  "errorDetailChecks": 6,
+  "coverPhoto": {
+    "changed": true,
+    "geometryPreserved": true,
+    "undo": true
+  },
+  "webAdmin": {
+    "lint": "passed",
+    "typecheck": "passed",
+    "productionBuild": "passed",
+    "webExistingLintWarnings": 12
+  },
+  "workspace": "passed",
+  "localApi": "running8093, V25/V26 applied",
+  "productionDeployed": false
+}

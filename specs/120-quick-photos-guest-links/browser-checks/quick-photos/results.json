@@ -1,0 +1,71 @@
+{
+  "note": "Browser media/network responses are stubbed; real persistence covered separately by root DB HTTP tests.",
+  "checks": [
+    {
+      "name": "Invalid file rejected before upload",
+      "passed": true
+    },
+    {
+      "name": "Explicit review maps files and swaps occupied slots without duplicate targets",
+      "passed": true
+    },
+    {
+      "name": "Second-upload failure leaves entire draft design unchanged",
+      "passed": true,
+      "evidence": {
+        "uploads": 2
+      }
+    },
+    {
+      "name": "Successful batch applies sources only after every upload succeeds",
+      "passed": true,
+      "evidence": {
+        "targets": [
+          "lloojEpatD",
+          "QlvmcXhWBF"
+        ]
+      }
+    },
+    {
+      "name": "One UI undo restores both images",
+      "passed": true
+    },
+    {
+      "name": "Cancellation leaves draft unchanged",
+      "passed": true
+    },
+    {
+      "name": "Cancel returns keyboard focus to the file control",
+      "passed": true
+    },
+    {
+      "name": "390px panel has no document overflow",
+      "passed": true,
+      "evidence": {
+        "width": 390,
+        "scroll": 390,
+        "panel": {
+          "x": 8,
+          "y": 8,
+          "width": 374,
+          "height": 828,
+          "top": 8,
+          "right": 382,
+          "bottom": 836,
+          "left": 8
+        }
+      }
+    },
+    {
+      "name": "Quick-photo panel axe A/AA scan passes",
+      "passed": true,
+      "evidence": {
+        "violations": 0
+      }
+    },
+    {
+      "name": "No browser runtime errors",
+      "passed": true
+    }
+  ]
+}

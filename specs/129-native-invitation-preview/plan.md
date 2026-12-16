@@ -1,0 +1,1 @@
+Use the existing RSVP backend, preserving published-only policy, guest token, validation and moderation. Strengthen native form mapping and errors in place; no replacement RSVP UI. Add a scoped L53 envelope runtime to both prepared HTML and editor runtime; preserve original canvas and synchronize names from native nodes. Verify browser interactions and backend RSVP tests.

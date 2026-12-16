@@ -24,7 +24,7 @@ public final class WeddingEventRules {
     public static Set<String> eventIds(JsonNode events) {
         Set<String> ids = new HashSet<>();
         for (var event : events) {
-            String id = event.path("id").asText();
+            String id = event.path("id").asString();
             if (id.isBlank() || !ids.add(id)) {
                 throw new BusinessValidationException("Mã sự kiện bị thiếu hoặc trùng nhau.");
             }
@@ -35,20 +35,20 @@ public final class WeddingEventRules {
     public static Set<String> hiddenIds(JsonNode events) {
         Set<String> ids = new HashSet<>();
         for (var event : events) {
-            if (isHidden(event)) ids.add(event.path("id").asText());
+            if (isHidden(event)) ids.add(event.path("id").asString());
         }
         return ids;
     }
 
     public static boolean hasVisibleEvent(JsonNode events, String eventId) {
         for (var event : events) {
-            if (eventId.equals(event.path("id").asText()) && !isHidden(event)) return true;
+            if (eventId.equals(event.path("id").asString()) && !isHidden(event)) return true;
         }
         return false;
     }
 
     public static boolean isHiddenBinding(JsonNode node, Set<String> hiddenIds) {
-        String eventId = node.path("eventId").asText();
+        String eventId = node.path("eventId").asString();
         return !node.path("binding").isNull() && !eventId.isBlank() && hiddenIds.contains(eventId);
     }
 
@@ -58,18 +58,18 @@ public final class WeddingEventRules {
             // Hidden, unfinished events remain recoverable without exposing them to guests.
             if (isHidden(event)) continue;
 
-            LocalDate date = LocalDate.parse(event.path("date").asText());
-            if (event.path("title").asText().isBlank()) {
+            LocalDate date = LocalDate.parse(event.path("date").asString());
+            if (event.path("title").asString().isBlank()) {
                 throw new BusinessValidationException("Sự kiện cần có tên.");
             }
-            String time = event.path("time").asText();
+            String time = event.path("time").asString();
             if (!TIME.matcher(time).matches()) {
                 throw new BusinessValidationException("Giờ sự kiện chưa hợp lệ.");
             }
-            ZoneId zone = ZoneId.of(event.path("timezone").asText(mainZone.getId()));
+            ZoneId zone = ZoneId.of(event.path("timezone").asString(mainZone.getId()));
             LocalDateTime start = LocalDateTime.of(date, LocalTime.parse(time));
             requireUnambiguousTime(start, zone, "Giờ sự kiện bị trùng hoặc khuyết khi đổi giờ mùa. Hãy chọn giờ khác.");
-            validateEndTime(event.path("endTime").asText(), start, zone);
+            validateEndTime(event.path("endTime").asString(), start, zone);
         }
     }
 
@@ -81,7 +81,7 @@ public final class WeddingEventRules {
         if (event.hasNonNull("displayOrder") && (!order.isIntegralNumber() || order.asLong() < 0 || order.asLong() > 100000)) {
             throw new BusinessValidationException("Thứ tự sự kiện chưa hợp lệ.");
         }
-        if (event.path("eventType").asText().length() > 120 || event.path("description").asText().length() > 2000) {
+        if (event.path("eventType").asString().length() > 120 || event.path("description").asString().length() > 2000) {
             throw new BusinessValidationException("Loại hoặc mô tả sự kiện vượt giới hạn.");
         }
     }

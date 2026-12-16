@@ -1,3 +1,5 @@
+import { usePublicSettings } from '../services/usePublicPlatform';
+import { PublicContacts } from '../components/common/ContactLinks';
 import { PublicDocumentHero } from "../features/marketing/pages/PublicPageParts";
 import { Link, useSearchParams } from 'react-router-dom';
 import {
@@ -22,6 +24,7 @@ const LEGAL_TABS: { key: LegalTabKey; label: string; icon: typeof Scale }[] = [
 ];
 
 export function LegalPage() {
+  const { data: settings } = usePublicSettings();
   usePageMetadata({
     title: 'Điều khoản sử dụng & Chính sách quyền riêng tư',
     description:
@@ -140,7 +143,7 @@ export function LegalPage() {
                 <strong>Điều kiện nâng cấp:</strong> Khi nâng cấp lên mức dịch vụ cao hơn, bạn chỉ cần thanh toán phần chênh lệch và toàn bộ dữ liệu thiệp, khách mời, đường dẫn đã gửi được giữ nguyên.
               </p>
               <p>
-                <strong>Chính sách hoàn tiền:</strong> Hoàn tiền 100% trong vòng 07 ngày nếu hệ thống gặp lỗi kỹ thuật khiến thiệp không thể xuất bản hoặc xảy ra giao dịch thanh toán trùng lặp. Thời gian xử lý hoàn tiền từ 01 - 03 ngày làm việc.
+                <strong>Chính sách hoàn tiền:</strong> Hoàn tiền 100%{settings?.refundWindowDays ? " trong vòng " + settings.refundWindowDays + " ngày" : " trong thời hạn ghi trên đơn hàng"} nếu hệ thống gặp lỗi kỹ thuật khiến thiệp không thể xuất bản hoặc xảy ra giao dịch thanh toán trùng lặp. Thời gian xử lý hoàn tiền từ 01 - 03 ngày làm việc.
               </p>
             </div>
           )}
@@ -164,11 +167,8 @@ export function LegalPage() {
               <h2 className="font-serif-heading text-2xl font-bold">
                 6. Thông tin liên hệ và Quy trình giải quyết khiếu nại
               </h2>
-              <p>
-                <strong>Kênh tiếp nhận hỗ trợ 24/7:</strong>
-              </p>
+              <PublicContacts />
               <ul className="list-disc pl-5 space-y-1">
-                <li>Hotline / Zalo hỗ trợ trực tuyến: 1900 6868 (Phản hồi trung bình dưới 1 phút)</li>
                 <li>Gửi yêu cầu pháp lý và quyền riêng tư tại <Link to="/ho-tro">Hỗ trợ Lovea</Link>.</li>
                 <li>Địa chỉ văn phòng: Tầng 12, Tòa nhà Sáng Tạo, Quận 1, TP. Hồ Chí Minh</li>
               </ul>

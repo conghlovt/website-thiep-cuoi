@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "checks": [
+    "Two actual owned media uploads applied through editor UI",
+    "Real invitation save/JPA persistence matches image design",
+    "Manual recipient created through actual editor/API",
+    "CSV preview and commit persisted three manual/imported recipients",
+    "Actual CSV download has Vietnamese names and personalized links",
+    "Guest panel fits390px editor dialog",
+    "Real published template page displays recipient from server token without changing native cover",
+    "No editor runtime errors"
+  ],
+  "network": "real Spring/PostgreSQL, no API mocks",
+  "viewports": [
+    1440,
+    390
+  ]
+}

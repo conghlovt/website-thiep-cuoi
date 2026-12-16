@@ -1,0 +1,203 @@
+{
+  "passed": true,
+  "origin": "http://localhost:5183",
+  "catalog": {
+    "total": 157,
+    "published": 157
+  },
+  "checks": [
+    {
+      "name": "Actual catalog API provides 157 published records",
+      "passed": true
+    },
+    {
+      "name": "Cold 1440px page hydrates two rows/157 unique published cards; 7 viewport images loaded; requested copy/control absent",
+      "passed": true
+    },
+    {
+      "name": "1440px hero sample CTA, actual count, editor/FAQ links and three story links restored",
+      "passed": true
+    },
+    {
+      "name": "1440px actual template information preview opens and dismisses",
+      "passed": true
+    },
+    {
+      "name": "Cold 390px page hydrates two rows/157 unique published cards; 2 viewport images loaded; requested copy/control absent",
+      "passed": true
+    },
+    {
+      "name": "390px hero sample CTA, actual count, editor/FAQ links and three story links restored",
+      "passed": true
+    },
+    {
+      "name": "390px actual template information preview opens and dismisses",
+      "passed": true
+    },
+    {
+      "name": "390px native CDP touch pan moves horizontal row (225px)",
+      "passed": true
+    },
+    {
+      "name": "Reduced-motion390 stops automatic travel and retains manual horizontal scrolling",
+      "passed": true
+    }
+  ],
+  "transportChecks": [
+    {
+      "passed": true,
+      "name": "Abort-only cold catalog failure shows error without local sample fallback; retry loads real API records",
+      "mechanism": "route.abort, never route.fulfill"
+    }
+  ],
+  "layouts": [
+    {
+      "label": "1440 populated wall",
+      "viewport": 1440,
+      "width": 1440
+    },
+    {
+      "label": "1440 after interactions",
+      "viewport": 1440,
+      "width": 1440
+    },
+    {
+      "label": "390 populated wall",
+      "viewport": 390,
+      "width": 390
+    },
+    {
+      "label": "390 after interactions",
+      "viewport": 390,
+      "width": 390
+    }
+  ],
+  "responses": [
+    {
+      "phase": "1440 fresh browser",
+      "path": "/api/v1/platform/config",
+      "status": 200
+    },
+    {
+      "phase": "1440 fresh browser",
+      "path": "/api/v1/platform/config",
+      "status": 200
+    },
+    {
+      "phase": "1440 fresh browser",
+      "path": "/api/v1/platform/config",
+      "status": 200
+    },
+    {
+      "phase": "1440 fresh browser",
+      "path": "/api/v1/platform/config",
+      "status": 200
+    },
+    {
+      "phase": "1440 fresh browser",
+      "path": "/api/v1/platform/plans",
+      "status": 200
+    },
+    {
+      "phase": "1440 fresh browser",
+      "path": "/api/v1/templates/admin-catalog",
+      "status": 200
+    },
+    {
+      "phase": "390 fresh browser",
+      "path": "/api/v1/platform/config",
+      "status": 200
+    },
+    {
+      "phase": "390 fresh browser",
+      "path": "/api/v1/platform/config",
+      "status": 200
+    },
+    {
+      "phase": "390 fresh browser",
+      "path": "/api/v1/platform/plans",
+      "status": 200
+    },
+    {
+      "phase": "390 fresh browser",
+      "path": "/api/v1/platform/config",
+      "status": 200
+    },
+    {
+      "phase": "390 fresh browser",
+      "path": "/api/v1/platform/config",
+      "status": 200
+    },
+    {
+      "phase": "390 fresh browser",
+      "path": "/api/v1/templates/admin-catalog",
+      "status": 200
+    },
+    {
+      "phase": "reduced motion",
+      "path": "/api/v1/platform/config",
+      "status": 200
+    },
+    {
+      "phase": "reduced motion",
+      "path": "/api/v1/platform/config",
+      "status": 200
+    },
+    {
+      "phase": "reduced motion",
+      "path": "/api/v1/platform/config",
+      "status": 200
+    },
+    {
+      "phase": "reduced motion",
+      "path": "/api/v1/platform/config",
+      "status": 200
+    },
+    {
+      "phase": "reduced motion",
+      "path": "/api/v1/platform/plans",
+      "status": 200
+    },
+    {
+      "phase": "reduced motion",
+      "path": "/api/v1/templates/admin-catalog",
+      "status": 200
+    },
+    {
+      "phase": "intentional catalog abort",
+      "path": "/api/v1/platform/config",
+      "status": 200
+    },
+    {
+      "phase": "intentional catalog abort",
+      "path": "/api/v1/platform/plans",
+      "status": 200
+    },
+    {
+      "phase": "intentional catalog abort",
+      "path": "/api/v1/platform/config",
+      "status": 200
+    },
+    {
+      "phase": "intentional catalog abort",
+      "path": "/api/v1/platform/config",
+      "status": 200
+    },
+    {
+      "phase": "intentional catalog abort",
+      "path": "/api/v1/platform/config",
+      "status": 200
+    },
+    {
+      "phase": "intentional catalog abort",
+      "path": "/api/v1/templates/admin-catalog",
+      "status": 200
+    }
+  ],
+  "errors": [],
+  "limits": [
+    "Chrome viewport/touch emulation, not a physical handset",
+    "No authenticated calls or database changes",
+    "Delayed request uses route.continue and error uses route.abort; no fulfilled fake catalog"
+  ]
+}

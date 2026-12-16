@@ -5,7 +5,7 @@
 | Responsive/keyboard/touch/AX |117/117|117/117|320,375,390,430,768,1024,1200,1440,1920 và844×390; công cụ nâng cao, checklist, demo và dock |
 | Hồi quy nghiệp vụ và dialog |53/53|53/53|503/401/offline/quota, local/cloud revision, published snapshot, Clipboard promise, Escape/focus |
 | Loading recovery |9/9| Không chạy bộ timer riêng | Network failure, Retry Enter/Space,8s chậm,20s timeout và giữ document |
-| Data truth |47/47| Không chạy bộ dữ liệu riêng |CL122/66/157/1/20, tên/vai/ngày lễ, tên ghép, sửa và tải lại, năm2029, bản nháp cũ |
+| Data truth |47/47| Không chạy bộ dữ liệu riêng |L122/66/157/1/20, tên/vai/ngày lễ, tên ghép, sửa và tải lại, năm2029, bản nháp cũ |
 
 Tổng396 assertion đạt trên các bộ trên, không có exception không bắt trong báo cáo cuối. Các bộ Chrome/Edge responsive và hồi quy đã chạy lại sau các sửa production cuối cùng. Đây là kiểm tra headless/CDP với viewport và touch tổng hợp; không đại diện cho Safari, Firefox, thiết bị vật lý hoặc OAuth/publish thật.
 

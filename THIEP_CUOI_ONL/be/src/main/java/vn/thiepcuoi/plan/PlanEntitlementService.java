@@ -8,6 +8,7 @@ import tools.jackson.core.type.TypeReference;
 import tools.jackson.databind.ObjectMapper;
 
 import java.math.BigDecimal;
+import java.nio.charset.StandardCharsets;
 import java.sql.Timestamp;
 import java.time.*;
 import java.util.*;
@@ -27,6 +28,9 @@ public class PlanEntitlementService {
         "media.photo.bulk-replace","media.album","media.music","media.video","maps.google","guest.create","analytics.rsvp.basic");
     private static final Set<String> PAID=Set.of("invitation.export.image","invitation.slug.custom","guest.import.excel","guest.export.excel","analytics.view.basic","version.history");
     private static final ZoneId CALENDAR_ZONE=ZoneId.of("Asia/Ho_Chi_Minh");
+    private static final long MAX_DRAFT_STORAGE_BYTES=512L*1024*1024;
+    private static final long DRAFT_SNAPSHOT_RESERVE_BYTES=64L*1024;
+    private static final int MAX_UNPUBLISHED_DRAFTS=200;
     private final JdbcTemplate jdbc;
     private final ObjectMapper json;
     private final Clock clock;
@@ -111,7 +115,7 @@ public class PlanEntitlementService {
     }
     @Transactional
     public Map<String,Object> account(UUID user) {
-        var plan=current(user);long used=Objects.requireNonNull(jdbc.queryForObject("SELECT count(*) FROM wedding_invitations WHERE user_id=?",Long.class,user));
+        var plan=current(user);long used=Objects.requireNonNull(jdbc.queryForObject("SELECT count(*) FROM wedding_invitations WHERE user_id=? AND is_published=true",Long.class,user));
         int limit=integer(plan.get("maxInvitations"),1);var value=new LinkedHashMap<String,Object>();
         value.put("planCode",plan.get("code"));value.put("name",plan.getOrDefault("name",plan.get("code")));
         for(String key:List.of("status","activatedAt","firstPublishedAt","expiresAt","legacyTerms"))value.put(key,plan.get(key));
@@ -129,8 +133,36 @@ public class PlanEntitlementService {
     }
     @Transactional
     public void requireCreate(UUID user) {
-        var plan=current(user);active(plan);long count=Objects.requireNonNull(jdbc.queryForObject("SELECT count(*) FROM wedding_invitations WHERE user_id=?",Long.class,user));
-        if(count>=integer(plan.get("maxInvitations"),1))throw fail(409,"INVITATION_LIMIT_REACHED","Bạn đã dùng hết số thiệp của dịch vụ hiện tại. Thiệp đã lưu vẫn được giữ nguyên.");
+        active(current(user));
+        requireDraftCapacity(user,null,null);
+    }
+    @Transactional
+    public void requireDraftCapacity(UUID user,UUID invitation,String editorData) {
+        current(user); // Acquire the account row lock so concurrent draft writes share one storage budget.
+        if(invitation==null) {
+            long drafts=Objects.requireNonNull(jdbc.queryForObject("SELECT count(*) FROM wedding_invitations WHERE user_id=? AND is_published=false",Long.class,user));
+            if(drafts>=MAX_UNPUBLISHED_DRAFTS)throw fail(409,"DRAFT_LIMIT_REACHED","Bạn đã đạt giới hạn lưu nháp kỹ thuật của tài khoản. Xóa các bản nháp không dùng để tiếp tục; giới hạn gói chỉ tính thiệp đã xuất bản.");
+        }
+        long stored=Objects.requireNonNull(jdbc.queryForObject("SELECT COALESCE((SELECT sum(octet_length(editor_data::text)) FROM wedding_invitations WHERE user_id=?),0)+COALESCE((SELECT sum(octet_length(published_snapshot::text)) FROM wedding_invitations WHERE user_id=?),0)+COALESCE((SELECT sum(r.size_bytes) FROM invitation_revisions r JOIN wedding_invitations i ON i.id=r.invitation_id WHERE i.user_id=?),0)",Long.class,user,user,user));
+        long previous=0;
+        if(invitation!=null) {
+            var bytes=jdbc.queryForList("SELECT COALESCE(octet_length(editor_data::text),0) AS bytes FROM wedding_invitations WHERE id=? AND user_id=?",invitation,user);
+            if(bytes.isEmpty())throw fail(404,"RESOURCE_OWNERSHIP_REQUIRED","Không tìm thấy thiệp của bạn.");
+            previous=((Number)bytes.getFirst().get("bytes")).longValue();
+        }
+        long next=editorData==null?previous:editorData.getBytes(StandardCharsets.UTF_8).length;
+        long snapshotReserve=Math.max(DRAFT_SNAPSHOT_RESERVE_BYTES,Math.addExact(Math.multiplyExact(next,3L),DRAFT_SNAPSHOT_RESERVE_BYTES));
+        long projected=Math.addExact(Math.max(0,stored-previous),Math.addExact(next,Math.multiplyExact(snapshotReserve,2L)));
+        if(projected>MAX_DRAFT_STORAGE_BYTES)throw fail(409,"DRAFT_STORAGE_LIMIT_REACHED","Dung lượng bản nháp của tài khoản đã gần giới hạn kỹ thuật. Xóa bản nháp hoặc nội dung không dùng rồi thử lại; đây không phải hạn mức xuất bản của gói.");
+    }
+    @Transactional
+    public void requirePublishSlot(UUID user,UUID invitation) {
+        var plan=current(user);active(plan);
+        var owned=jdbc.queryForList("SELECT is_published FROM wedding_invitations WHERE id=? AND user_id=? FOR UPDATE",invitation,user);
+        if(owned.isEmpty())throw fail(404,"RESOURCE_OWNERSHIP_REQUIRED","Không tìm thấy thiệp của bạn.");
+        if(Boolean.TRUE.equals(owned.getFirst().get("is_published")))return;
+        long published=Objects.requireNonNull(jdbc.queryForObject("SELECT count(*) FROM wedding_invitations WHERE user_id=? AND is_published=true AND id<>?",Long.class,user,invitation));
+        if(published>=integer(plan.get("maxInvitations"),1))throw fail(409,"INVITATION_LIMIT_REACHED","Bạn đã xuất bản đủ số thiệp của gói hiện tại. Hãy ngừng xuất bản một thiệp khác hoặc nâng cấp gói.");
     }
     @Transactional
     public void requireGuests(UUID user,UUID invitation,int additional) {

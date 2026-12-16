@@ -1,0 +1,20 @@
+{
+  "catalogTotal": 157,
+  "adminCatalogTotal": 157,
+  "templateTiersAbsent": true,
+  "guestBookmarks": 401,
+  "plans": [
+    {
+      "code": "FREE",
+      "priceVnd": 0
+    },
+    {
+      "code": "BASIC",
+      "priceVnd": 149000
+    },
+    {
+      "code": "VIP",
+      "priceVnd": 259000
+    }
+  ]
+}

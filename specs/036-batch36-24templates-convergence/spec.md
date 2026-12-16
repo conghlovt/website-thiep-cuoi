@@ -58,7 +58,7 @@ fonts, content, motions, and saved editor overrides.
 ## Latest user follow-up ? 2026-11-21 (supersedes earlier acceptance)
 
 - FU-001: CL082/090/147 calendars must show a complete, prominent, theme-matched weekday row.
-- FU-002: CL108/089 text must be comfortably readable at390px. CL105 bride/groom labels and portraits must form coherent groups; move Our story into an appropriate heading position and improve faint text.
+- FU-002: L108/089 text must be comfortably readable at390px. CL105 bride/groom labels and portraits must form coherent groups; move Our story into an appropriate heading position and improve faint text.
 - FU-003: CL093/065/086/160 must open smoothly without initial freeze, font/reveal jumps or sudden scrolling. CL065 date must be fully visible.
 - FU-004: CL077 must contain no CineLove watermark/brand logo, including raster and crop SVG assets; retain faces and outside pixels and register repairs.
 - FU-005: CL096 countdown needs a framed design matching its background and surrounding section.

@@ -1,0 +1,4 @@
+- [x] Inspect L53 and detail preview.
+- [x] Build scoped envelope and manual detail preview.
+- [x] Remove extra toolbar/modal and bind native forms.
+- [x] Verify desktop/mobile, API payloads, backend policies, build and graph.

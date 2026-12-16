@@ -133,6 +133,9 @@ export function prepareLoveaPreviewHtml(html: string, templateSlug: string, sour
     width: 100% !important;
     height: 100% !important;
   }
+  @media (min-width: 700px) {
+    .pc-content, #app-view-index { max-width: none !important; }
+  }
   #root-page-container {
     width: ${canvasWidth}px !important;
     min-width: ${canvasWidth}px !important;
@@ -212,12 +215,12 @@ export function prepareLoveaPreviewHtml(html: string, templateSlug: string, sour
       });
     }
 
-    // 2. Tự động co giãn #root-page-container (gốc rộng 500px) vừa khít mọi khung hình điện thoại (< 500px)
+    // 2. Scale the original canvas to the available invitation viewport.
     var currentRatio = 1;
     function applyResponsiveScale() {
       if (!pageContainer || !scrollRoot) return;
       var vw = scrollRoot.clientWidth || window.innerWidth;
-      currentRatio = Math.min(1, vw / ${canvasWidth});
+      currentRatio = vw / ${canvasWidth};
       document.documentElement.dataset.clScaling = 'true';
       pageContainer.style.zoom = String(currentRatio);
       pageContainer.style.transform = 'none';
@@ -587,7 +590,10 @@ export function prepareLoveaPreviewHtml(html: string, templateSlug: string, sour
   const coverScript = collection ? `<script>(${installCollectionEntryCover.toString()})(document,${JSON.stringify(templateSlug)},${JSON.stringify(profile)});</script>` : v5 ? `<script>(${installWeddingCoverV5.toString()})(document,${JSON.stringify(v5)});</script>` : ''
   const repairs = `<script>(${installL53Envelope.toString()})(document,${JSON.stringify(templateSlug)});(${installArchivedInteractions.toString()})(document);(${applyC42Presentation.toString()})(document,${JSON.stringify(templateSlug)});(${applyTemplateLayoutCorrections.toString()})(document,${JSON.stringify(templateSlug)});${v5 ? '' : `(${installBespokeEntryCover.toString()})(document,${JSON.stringify(templateSlug)});`}(function(){var replay=${replayOpeningHero.toString()};var collectionActivated=false;function run(){if(!document.querySelector('[data-cl-animation-bound]'))replay(document);}document.addEventListener('cl:entry-cover-activate',function(){collectionActivated=true;run();});document.addEventListener('cl:cover-open',function(){if(!collectionActivated)run();});document.addEventListener('cl:cover-close',function(){collectionActivated=false;});if(!document.querySelector('.slr-root,.photobooth-opening,.opening-envelope-splash,.envelope-container,.animated-envelope-component,.card-opening-container,.canvas-sliding-door,.ip-opening-container,.animated-image-overlay,[data-cl-entry-cover]')){document.addEventListener('pointerdown',run,{once:true});function key(event){if(event.key==='Enter'||event.key===' '){run();document.removeEventListener('keydown',key);}}document.addEventListener('keydown',key);}})();</script>`
   const brandDefaults = `<script>(${removeTemplateProviderBrand.toString()})(document);(${brandLoveaTemplateDefaults.toString()})(document);</script>`
-  const prepared = html.replace('</body>', `${fontStyles}${sourceImageData}${coverScript}${brandDefaults}${enhancer}${repairs}</body>`)
+  // Archived toolbar thumbnails on C52/C53 point to an unavailable provider logo.
+  const prepared = html
+    .replaceAll('src="../../images/logos/cinelove-logo-square.png"', 'src="/favicon.svg"')
+    .replace('</body>', `${fontStyles}${sourceImageData}${coverScript}${brandDefaults}${enhancer}${repairs}</body>`)
   const coverImage = profile?.code ? `/images/covers/v5/${profile.code.replace(/^CL(?=\d)/, 'L')}/preview.jpg` : undefined
   return brandLoveaPreviewHead(prepared, templateSlug, coverImage)
 }

@@ -174,6 +174,7 @@ export interface LoveaBankAccount {
   id: string;
   role: 'groom' | 'bride';
   bankName: string;
+  bankBin?: string;
   accountNumber: string;
   accountHolder: string;
   qrImageUrl?: string;
@@ -190,6 +191,7 @@ export interface LoveaPageSettings {
   audioTitle: string;
   audioUrl: string;
   autoScroll: boolean;
+  scrollSpeed?: number;
   showBottomToolbar: boolean;
   openingEffect: 'envelope' | 'direct';
   snowflakeEffect: 'none' | 'hearts' | 'petals' | 'sparkles';
@@ -208,6 +210,7 @@ export interface LoveaPageSettings {
   qrBankAccounts: LoveaBankAccount[];
   giftEnabled?: boolean;
   giftConfirmed?: boolean;
+  giftConfigVersion?: number;
   guestGreetingPlaceholder: string;
   venueAddress?: string;
   mapUrl?: string;

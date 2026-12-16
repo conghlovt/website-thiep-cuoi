@@ -26,7 +26,7 @@ class InvitationEventValidationTest {
         invitation.setUserId(UUID.randomUUID()); invitation.setTemplateId(UUID.randomUUID());
         invitation.setGroomName("QA Groom"); invitation.setBrideName("QA Bride");
         invitation.setWeddingDate(Instant.parse("2030-06-08T03:00:00Z")); invitation.setDocumentSchemaVersion(2);
-        var template = new WeddingTemplateEntity(); template.setTier("BASIC"); template.setEditorManifestVersion("qa-events-v1");
+        var template = new WeddingTemplateEntity(); template.setEditorManifestVersion("qa-events-v1");
         template.setEditorManifest("{\"templateId\":\"qa-events\",\"nodes\":[]}");
         when(templates.findById(invitation.getTemplateId())).thenReturn(Optional.of(template));
         var user = new UserEntity(); user.setPlanTier("PREMIUM"); when(users.findById(invitation.getUserId())).thenReturn(Optional.of(user));

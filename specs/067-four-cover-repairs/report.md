@@ -7,7 +7,7 @@
 
 Nguyên nhân lỗi cũ: ảnh và chữ di chuyển trước nhưng phần tử .v5-paper vẫn giữ nền sáng. Kiểm tra opacity của nội dung sau mở không phát hiện được lớp giấy trống giữa chuyển động. Đợt sửa này chụp và xem cả khung hình giữa chuyển động, thay vì chỉ kiểm tra trạng thái cuối.
 
-Bằng chứng trước/sau: before-motion.jpg, after-early.jpg, after-motion.jpg và screenshots/ tại các thời điểm 180/450/750/1050/1500ms. Đã xem trực tiếp ảnh chụp CL11/CL31/CL18 ở 180ms và 450ms; nội dung thật hiện ra phía sau, không còn tấm nền trắng trống phủ giữa màn hình.
+Bằng chứng trước/sau: before-motion.jpg, after-early.jpg, after-motion.jpg và screenshots/ tại các thời điểm 180/450/750/1050/1500ms. Đã xem trực tiếp ảnh chụp L11/L31/L18 ở 180ms và 450ms; nội dung thật hiện ra phía sau, không còn tấm nền trắng trống phủ giữa màn hình.
 
 Kiểm tra Chrome mô phỏng: điện thoại 390×844, desktop 1440×900 và reduced motion bằng Enter/Space. Kiểm tra bìa chờ thao tác, mở một lần, nội dung rõ, không chạy thêm fade, chuyển focus và chỉ cuộn sau khi mở. Các JSON kết quả nằm cùng thư mục. Build frontend thành công; còn cảnh báo chunk chung lớn hơn 500kB.
 

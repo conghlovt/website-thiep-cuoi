@@ -111,7 +111,7 @@ test('every active reviewed profile cover referenced by metadata exists in the a
   for (const item of catalog) {
     const profile = profiles[item.originalSlug];
     if (!profile) continue;
-    const image = path.join(app, 'fe/web/public/images/covers/v5', profile.code, 'preview.jpg');
+    const image = path.join(app, 'fe/web/public/images/covers/v5', profile.code.replace(/^CL(?=\d)/, 'L'), 'preview.jpg');
     assert.ok(fs.statSync(image).isFile(), item.originalSlug + ': actual cover preview');
     checked += 1;
   }

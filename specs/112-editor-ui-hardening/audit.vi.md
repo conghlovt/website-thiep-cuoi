@@ -54,7 +54,7 @@ Detector trước sửa trả212 mục:201 advisory và11 warning. Các warning 
 - Responsive:117/117 kiểm tra mỗi engine trong `responsive-chrome.json` / `responsive-edge.json`, bao gồm10 viewport, công cụ cơ bản/nâng cao, AX names, Enter/Space, touch tổng hợp, reduced motion, tên dài, dock và demo.
 - Hồi quy:53/53 mỗi engine trong `regression-chrome.json` / `regression-edge.json`, gồm503/401/offline/quota, local/cloud acknowledgement, snapshot xuất bản, clipboard và modal focus.
 - Loading:9/9 Chrome trong `loading-recovery-chrome.json`: lỗi mạng, Enter/Space Retry, giữ document,8s chậm,20s timeout và hồi phục.
-- Smoke template: CL1/66/157 tải thật, có ảnh và form, không overflow. Dữ liệu:47/47 Chrome trong `data-truth-results.json` trên CL122/66/157/1/20, gồm tên ghép, sửa/tải lại, ngày2029 và bảo toàn bản nháp cũ.
+- Smoke template: CL1/66/157 tải thật, có ảnh và form, không overflow. Dữ liệu:47/47 Chrome trong `data-truth-results.json` trên L122/66/157/1/20, gồm tên ghép, sửa/tải lại, ngày2029 và bảo toàn bản nháp cũ.
 - Chưa kiểm tra Firefox, WebKit/Safari, thiết bị vật lý, bàn phím ảo iOS, consent tài khoản thật, giao dịch hoặc xuất bản production. Chưa benchmark CPU/paint toàn bộ157 nội dung thiệp; không tuyên bố đã audit mọi nội dung riêng của157 mẫu.
 
 ## Lệnh kiểm tra lại

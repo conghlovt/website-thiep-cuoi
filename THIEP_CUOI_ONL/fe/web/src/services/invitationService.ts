@@ -114,7 +114,7 @@ export const invitationService = {
   },
 
   async getInvitationById(id: string): Promise<WeddingInvitationDto> {
-    return requestApi<WeddingInvitationDto>(`/api/v1/invitations/${id}`);
+    return requestApi<WeddingInvitationDto>(`/api/v1/invitations/${encodeURIComponent(id)}`);
   },
 
   async createInvitation(payload: CreateInvitationPayload): Promise<WeddingInvitationDto> {

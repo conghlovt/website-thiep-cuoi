@@ -41,7 +41,7 @@ Checkbox unchecked là công việc còn lại. `[P]` chỉ công việc có th�
 **Independent Test**: Hero → CL122; bốn thẻ → đúng mẫu và chọn mẫu tạo bản nháp theo luồng có sẵn.
 
 - [x] T008 [US2] Dựng `frontend/src/features/marketing/LoveaHero.tsx`, mockup màn hình thật CL122, tiêu đề/CTA HTML, lợi ích ba mục; loại hero cũ còn chữ. (FR-003, FR-004, FR-006)
-- [x] T009 [US2] Dựng `frontend/src/features/marketing/LoveaCollections.tsx` từ ID thật CL122/66/74/149; giữ trọn bìa, scroll-snap/nút chủ động. (FR-003, FR-005)
+- [x] T009 [US2] Dựng `frontend/src/features/marketing/LoveaCollections.tsx` từ ID thật L122/66/74/149; giữ trọn bìa, scroll-snap/nút chủ động. (FR-003, FR-005)
 - [x] T010 [US2] Dựng nhóm sáu lợi ích/tám tính năng trong `frontend/src/features/marketing/LoveaProductProof.tsx`; copy chỉ nêu chức năng đã xác nhận. (FR-003, FR-008)
 - [x] T011 [US2] Dựng quy trình bốn bước và liên kết vào luồng hiện hữu trong `LoveaProductProof.tsx`; không đổi workflow chỉ vì minh họa. (FR-003, FR-008, FR-016)
 - [x] T012 [US2] Chụp ảnh editor bằng bản nháp demo cho IMG-06; manifest pending dùng ảnh thiệp + CTA kho mẫu nếu chưa chụp được. (FR-006, FR-008)

@@ -20,7 +20,7 @@ CL87, CL96, CL17, CL19, CL60, CL52, CL77 and CL84.
 Verification: production build passed; catalog script syntax passed. All 13
 entries at mobile 390px and desktop 1280px loaded the new cover thumbnail,
 appeared in WITH_OPENING and were excluded from WITHOUT_OPENING (26 checks).
-Inspected rendered CL52/CL77 catalog screenshots. Graphify refreshed/exported.
+Inspected rendered L52/L77 catalog screenshots. Graphify refreshed/exported.
 Evidence: `tmp/catalog-cover-sync-verification.json`, `tmp/catalog-CL52-*.png`,
 `tmp/catalog-CL77-*.png`.
 

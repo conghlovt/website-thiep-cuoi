@@ -46,7 +46,7 @@ Matrix dùng320/390/768/1024/1440px. Bộ kiểm tra preview thêm1920×1080 và
 
 Đã kiểm tra: mọi chuyên mục guide; support quick/reset/empty; legal tabs/unknown; metadata; URL không tồn tại; public404/503/retry; login error/focus/giữ input; register labels; dashboard tên/email dài, dropdown/Escape, API error/retry; native Info tab/focus/scroll; form lời chúc lồng nhau; Info→Demo→Info→close; Escape từ iframe; toolbar/frame ở8kích thước; QR/wishes mobile; resize khi panel mở; clipboard success/rejected và link chọn tay; giảm chuyển động; đường về catalog khi vào preview trực tiếp.
 
-Identity checks dùng CL-122/CL122/c0122/query, editor alias, published source, UUID metadata, metadata không khớp, draft đổi mẫu sau publish, SPA đổi slug đang tải và legacy redirects. Một nhóm này dùng fixture API/nháp của profile QA riêng, không ghi database thật.
+Identity checks dùng CL-122/L122/c0122/query, editor alias, published source, UUID metadata, metadata không khớp, draft đổi mẫu sau publish, SPA đổi slug đang tải và legacy redirects. Một nhóm này dùng fixture API/nháp của profile QA riêng, không ghi database thật.
 
 ## Phạm vi màn hình
 

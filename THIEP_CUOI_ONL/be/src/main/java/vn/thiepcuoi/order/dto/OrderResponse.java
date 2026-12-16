@@ -23,7 +23,9 @@ public record OrderResponse(
         Instant expiresAt,
         String orderType,
         String fromPlanCode,
-        String currency
+        String currency,
+        Integer refundWindowDays,
+        boolean manualReview
 ) {
     public static OrderResponse fromEntity(PricingOrderEntity entity) {
         // A receiver must be configured and verified before payment instructions are enabled.
@@ -45,7 +47,9 @@ public record OrderResponse(
                 null,
                 "PURCHASE",
                 null,
-                "VND"
+                "VND",
+                null,
+                false
         );
     }
 }

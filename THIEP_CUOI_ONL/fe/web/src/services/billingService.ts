@@ -4,6 +4,8 @@ import { requestApi } from './apiClient';
 export type SalePlanCode = 'FREE' | 'BASIC' | 'VIP';
 export interface UpgradeQuote { planCode: SalePlanCode; currentPlanCode: string; amountVnd: number; originalAmountVnd: number; upgradeAmountVnd: number; orderType: string; currency: string; planVersion: number }
 export interface CustomerOrder {
+  refundWindowDays?: number | null;
+  manualReview?: boolean;
   id: string; planCode: string; amountVnd: number; paymentStatus: string; transactionRef: string;
   vietQrUrl?: string | null; bankName?: string | null; accountNumber?: string | null; accountHolder?: string | null;
   transferContent?: string | null; createdAt: string; expiresAt?: string | null; paidAt?: string | null; orderType?: string; fromPlanCode?: string; currency?: string;

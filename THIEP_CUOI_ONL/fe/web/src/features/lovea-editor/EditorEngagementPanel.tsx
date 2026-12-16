@@ -23,17 +23,22 @@ export function EditorEngagementPanel({ page, onChange, onPreview }: { page: Lov
     if (filter === 'pending') return !!item.wishMessage && item.wishStatus === 'PENDING';
     return item.attendanceStatus === filter;
   });
-  return <section className="editor-guided-panel editor-engagement-panel"><h2>Phản hồi & lời chúc</h2><p>Các tùy chọn có hiệu lực với khách sau khi xuất bản. Xem trước chỉ thử giao diện.</p>
-    <div className="editor-native-control"><h3>Xác nhận tham dự</h3>
+  return <section className="editor-guided-panel editor-engagement-panel">
+    <header className="editor-engagement-header">
+      <h2>Phản hồi &amp; lời chúc</h2>
+      <p>Thiết lập cho khách khi thiệp được xuất bản.</p>
+    </header>
+    <div className="editor-native-control editor-engagement-section"><h3>Xác nhận tham dự</h3>
       <label className="editor-event-check"><input type="checkbox" checked={settings.rsvpEnabled !== false} onChange={event => onChange({ rsvpEnabled: event.target.checked })} />Cho khách gửi RSVP</label>
-      <label>Hạn xác nhận<input type="date" value={settings.rsvpDeadline || ''} onChange={event => onChange({ rsvpDeadline: event.target.value })} /></label><p>Đến hết ngày này theo múi giờ chính của thiệp. Để trống nếu không giới hạn.</p>
+      <label>Hạn xác nhận<input type="date" value={settings.rsvpDeadline || ''} onChange={event => onChange({ rsvpDeadline: event.target.value })} /></label><p>Để trống nếu không giới hạn. Hạn tính theo múi giờ của thiệp.</p>
     </div>
-    <div className="editor-native-control"><h3>Lời chúc</h3>
+    <div className="editor-native-control editor-engagement-section"><h3>Lời chúc</h3>
       <label className="editor-event-check"><input type="checkbox" checked={settings.wishesEnabled !== false} onChange={event => onChange({ wishesEnabled: event.target.checked })} />Cho khách gửi lời chúc</label>
       <label>Tiêu đề lời chúc<input maxLength={150} value={settings.wishesTitle || ''} placeholder="Lời chúc đến hai bạn" onChange={event => onChange({ wishesTitle: event.target.value })} /></label>
       <label className="editor-event-check"><input type="checkbox" checked={!!settings.wishModeration} onChange={event => onChange({ wishModeration: event.target.checked })} />Duyệt lời chúc mới trước khi hiển thị</label>
       <button type="button" className="editor-media-more" onClick={onPreview}>Xem thử như khách mời</button>
     </div>
+    <div className="editor-engagement-responses">
     <h3>Phản hồi trong tài khoản</h3>
     {!page.backendId ? <p>Lưu thiệp vào tài khoản để quản lý phản hồi.</p> : <>
       <label>Lọc phản hồi<select value={filter} onChange={event => { setFilter(event.target.value); setLimit(20); }}><option value="all">Tất cả</option><option value="ATTENDING">Sẽ tham dự</option><option value="DECLINED">Không tham dự</option><option value="pending">Lời chúc chờ duyệt</option></select></label>
@@ -55,5 +60,6 @@ export function EditorEngagementPanel({ page, onChange, onPreview }: { page: Lov
       </li>)}</ul>}
       <div className="editor-native-actions"><button type="button" onClick={() => refresh(value => value + 1)}>Tải lại phản hồi</button>{filtered.length > limit && <button type="button" onClick={() => setLimit(value => value + 20)}>Xem thêm</button>}</div>
     </>}{error && <p role="alert" className="editor-media-error">{error}</p>}
+    </div>
   </section>;
 }

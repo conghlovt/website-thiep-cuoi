@@ -24,10 +24,12 @@ export function useGuestbookHost(doc: Document | null, enabled: boolean) {
       }
     }
     section.style.setProperty('--guest-accent', getInvitationSurroundForeground('#ffffff', accent));
-    const thanks = Object.values(getSourceTemplate(doc)?.nodes || {}).find(node => typeof node.props?.text === 'string' && /^(thank\s*you|cảm\s*ơn)$/iu.test(node.props.text.trim()));
-    if (typeof thanks?.props?.fontFamily === 'string') {
-      section.style.setProperty('--guest-heading-font', thanks.props.fontFamily);
-      section.style.setProperty('--guest-heading-size', 'clamp(56px, 14cqi, 80px)');
+    const textNodes = Object.values(getSourceTemplate(doc)?.nodes || {}).filter(node => typeof node.props?.text === 'string' && typeof node.props?.fontFamily === 'string');
+    const heading = textNodes.find(node => /^(thank\s*you|cảm\s*ơn)$/iu.test(String(node.props.text).trim()))
+      || textNodes.find(node => /wedding|wedding day|lễ cưới|thành hôn|vu quy/iu.test(String(node.props.text)));
+    if (typeof heading?.props?.fontFamily === 'string') {
+      section.style.setProperty('--guest-heading-font', heading.props.fontFamily);
+      section.style.setProperty('--guest-heading-size', 'clamp(48px, 14cqi, 68px)');
     }
     style.textContent = guestbookCss; doc.head.append(style); root.append(section);
     return () => { section.remove(); style.remove(); };

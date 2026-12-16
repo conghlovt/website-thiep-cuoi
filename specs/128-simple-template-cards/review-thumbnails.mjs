@@ -1,0 +1,3 @@
+﻿import fs from 'node:fs';
+import {resolveCleanTemplateImageUrl} from '../../THIEP_CUOI_ONL/fe/web/src/features/invitation/templateCleanImages.ts';
+const rows=JSON.parse(fs.readFileSync('THIEP_CUOI_ONL/fe/web/src/services/fullTemplateCatalog.json','utf8'));const result=rows.filter(t=>t.eventType==='WEDDING').map(t=>({id:t.id,source:t.thumbnailUrl,clean:resolveCleanTemplateImageUrl(t.thumbnailUrl)}));console.log('clean aliases',result.filter(r=>r.clean!==r.source).length,'/',result.length);console.log(result.find(r=>r.id==='cl-thiep-cuoi-42'));fs.writeFileSync('specs/128-simple-template-cards/thumbnail-review.json',JSON.stringify(result,null,2));

@@ -30,6 +30,34 @@ class OAuthAccountServiceTest {
     private final PasswordEncoder passwords = mock(PasswordEncoder.class);
     private final OAuthAccountService service = new OAuthAccountService(identities, users, passwords, mock(JwtService.class), mock(AuthService.class));
 
+    @Test void completionCannotMintTokenForLockedDeletedOrInactiveRoleAccount() {
+        var jwt = mock(JwtService.class);
+        var auth = mock(AuthService.class);
+        var completion = new OAuthAccountService(identities, users, passwords, jwt, auth);
+        var id = UUID.randomUUID();
+        var account = new UserEntity(); account.setId(id); account.setRole("USER"); account.setAccountStatus("LOCKED");
+        when(users.findById(id)).thenReturn(Optional.of(account));
+        assertEquals("session_expired", assertThrows(OAuth2AuthenticationException.class,
+                () -> completion.complete(id)).getError().getErrorCode());
+        account.setAccountStatus("ACTIVE"); account.setRole("ADMIN");
+        assertThrows(OAuth2AuthenticationException.class, () -> completion.complete(id));
+        when(users.findById(id)).thenReturn(Optional.empty());
+        assertThrows(OAuth2AuthenticationException.class, () -> completion.complete(id));
+        verifyNoInteractions(jwt, auth);
+    }
+
+    @Test void completionMintsTokenOnlyForTheCurrentActiveCustomer() {
+        var jwt = mock(JwtService.class);
+        var auth = mock(AuthService.class);
+        var completion = new OAuthAccountService(identities, users, passwords, jwt, auth);
+        var id = UUID.randomUUID();
+        var account = new UserEntity(); account.setId(id); account.setEmail("active@example.invalid"); account.setRole("USER");
+        when(users.findById(id)).thenReturn(Optional.of(account));
+        completion.complete(id);
+        verify(jwt).generateToken(id, "active@example.invalid", "USER");
+        verify(auth).toUserResponse(account);
+    }
+
     private OidcUser google(String subject, String email, boolean verified) {
         var principal = mock(OidcUser.class);
         when(principal.getSubject()).thenReturn(subject); when(principal.getEmailVerified()).thenReturn(verified);

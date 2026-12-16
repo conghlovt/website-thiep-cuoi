@@ -1,0 +1,1886 @@
+# MASTER PROMPT — LOVEA PRICING, PAYMENT & FEATURE ENTITLEMENT SYSTEM
+
+## I. VAI TRÒ VÀ MỤC TIÊU
+
+Hãy đóng vai trò Senior Full-stack Developer, Software Architect, UI/UX Designer, Database Engineer, QA Engineer và Security Engineer.
+
+Thực hiện phân tích, thiết kế, tái cấu trúc và hoàn thiện toàn bộ hệ thống bảng giá, gói dịch vụ, thanh toán và phân quyền tính năng của website thiệp cưới online Lovea.
+
+Đây là một sản phẩm SaaS thực tế, được phát triển và vận hành bởi một cá nhân. Hệ thống hiện đang trong môi trường Local Development và sẽ được triển khai lên Staging và Production sau khi hoàn thiện.
+
+Không chỉ thực hiện thay đổi giao diện trang bảng giá. Phải triển khai đồng bộ toàn bộ các luồng nghiệp vụ có liên quan.
+
+Các mục tiêu chính:
+
+- Thiết lập chính xác 3 gói dịch vụ Free, Basic và VIP.
+- Xây dựng giao diện bảng giá đẹp, chuyên nghiệp, dễ hiểu.
+- Đơn giản hóa thông tin hiển thị cho khách hàng.
+- Quản lý chi tiết quyền lợi từng gói ở Backend.
+- Đồng bộ quyền lợi với trình chỉnh sửa thiệp.
+- Đồng bộ với hệ thống tài khoản.
+- Đồng bộ với hệ thống khách mời.
+- Đồng bộ với hệ thống thanh toán SePay.
+- Đồng bộ với Admin/Owner.
+- Quản lý thời hạn sử dụng và nâng cấp gói.
+- Kiểm tra bảo mật và tính toàn vẹn dữ liệu.
+- Loại bỏ mã nguồn cũ, dư thừa hoặc không còn được sử dụng sau khi hoàn thành.
+- Đảm bảo không làm hỏng bất kỳ chức năng đang hoạt động nào.
+
+---
+
+## II. PHÂN TÍCH SOURCE CODE TRƯỚC KHI TRIỂN KHAI
+
+Trước khi sửa mã nguồn, phải kiểm tra toàn bộ repository hiện tại.
+
+Kiểm tra:
+
+1. Kiến trúc Frontend.
+2. Kiến trúc Backend.
+3. Database schema.
+4. API hiện tại.
+5. Authentication và Authorization.
+6. User Profile.
+7. Trang bảng giá.
+8. Hệ thống gói dịch vụ.
+9. Trình chỉnh sửa thiệp.
+10. Hệ thống quản lý thiệp.
+11. Hệ thống quản lý khách mời.
+12. Hệ thống xuất bản thiệp.
+13. Hệ thống tải ảnh.
+14. Hệ thống thanh toán.
+15. SePay Webhook.
+16. Quản lý đơn hàng.
+17. Admin/Owner.
+18. Route và Navigation.
+19. Shared Components.
+20. Design Tokens.
+21. Các State Management Store.
+22. Các Custom Hooks.
+23. Các Middleware và Guard.
+24. Các Service và Utility.
+25. Các thư viện đang được sử dụng.
+26. Các tính năng cũ liên quan đến bảng giá.
+
+Tìm tất cả vị trí đang sử dụng dữ liệu giá, loại gói, thời hạn và giới hạn tính năng.
+
+Không được tự ý thay đổi framework hiện tại nếu framework đó vẫn đáp ứng được yêu cầu.
+
+Không xây dựng một hệ thống mới chạy song song với hệ thống cũ.
+
+Ưu tiên tái sử dụng, chuẩn hóa và refactor những thành phần đang hoạt động tốt.
+
+Nếu dự án có ai-design-vault của textura-agency, phải đọc README và các tài liệu thiết kế liên quan trước khi thay đổi giao diện. Áp dụng nguyên tắc typography, spacing, layout, màu sắc, motion, accessibility và performance mà không tái cấu trúc dự án theo vault.
+
+---
+
+## III. CHÍNH SÁCH 3 GÓI DỊCH VỤ
+
+Chỉ sử dụng 3 gói chính thức:
+
+- FREE
+- BASIC
+- VIP
+
+Tên hiển thị:
+
+- Free
+- Basic
+- VIP
+
+Không tạo thêm gói Premium, Pro, Enterprise, Studio, Agency hoặc Partner.
+
+Nếu hệ thống cũ sử dụng Premium làm tên của gói cao cấp tương đương VIP, cần lập kế hoạch migration an toàn. Không được tự động chuyển đổi dữ liệu nếu quyền lợi hoặc giá trị giao dịch cũ không tương đương.
+
+### 3.1. FREE
+
+Giá bán: 0 VNĐ.
+
+Quyền lợi:
+
+- Sử dụng tất cả mẫu thiệp.
+- Tạo tối đa 1 thiệp.
+- Thời hạn xuất bản 3 ngày.
+- Tối đa 20 khách mời cho mỗi thiệp.
+- Đổi mẫu không giới hạn.
+- Chỉnh sửa không giới hạn.
+- Sử dụng đầy đủ hiệu ứng mở bìa.
+- Sử dụng đầy đủ animation trong thiệp.
+- Xem trước thiệp.
+- Thay ảnh nhanh hàng loạt.
+- Sử dụng album ảnh, nhạc nền và video cưới.
+- Sử dụng bản đồ Google Maps.
+- Quản lý danh sách khách mời cơ bản.
+- Xác nhận tham dự RSVP.
+- Nhận lời chúc.
+- Tự động lưu dữ liệu.
+- Xuất bản và chia sẻ đường dẫn thiệp chung.
+- Tùy chỉnh màu sắc và phông chữ trong phạm vi cơ bản.
+
+Giới hạn:
+
+- Bắt buộc hiển thị logo nhỏ Lovea trên thiệp đã xuất bản.
+- Không tải thiệp dạng ảnh.
+- Không tùy chỉnh đường dẫn thiệp.
+- Không tạo đường dẫn riêng cho từng khách mời.
+- Không tạo link khách mời hàng loạt.
+- Không nhập danh sách khách mời từ Excel.
+- Không xuất danh sách khách mời.
+- Không có thống kê lượt xem thiệp nâng cao.
+- Không có lịch sử phiên bản dành cho khách hàng.
+- Không có chức năng khôi phục phiên bản cũ dành cho khách hàng.
+- Không có dịch vụ hỗ trợ kỹ thuật theo gói.
+
+### 3.2. BASIC
+
+Giá bán: 149.000 VNĐ.
+
+Hình thức thanh toán: Thanh toán một lần.
+
+Quyền lợi:
+
+- Sử dụng tất cả mẫu thiệp.
+- Tạo tối đa 2 thiệp.
+- Thời hạn sử dụng 2 năm.
+- Không giới hạn số lượng khách mời theo gói.
+- Đổi mẫu và chỉnh sửa không giới hạn.
+- Đầy đủ hiệu ứng mở bìa và animation.
+- Không hiển thị logo Lovea.
+- Tải thiệp dạng ảnh.
+- Tùy chỉnh đường dẫn thiệp chung.
+- Nhập danh sách khách mời từ Excel.
+- Xuất danh sách khách mời.
+- Quản lý khách mời.
+- Xác nhận tham dự RSVP.
+- Thống kê lượt xem cơ bản.
+- Thống kê xác nhận tham dự cơ bản.
+- Lịch sử phiên bản có giới hạn.
+- Sử dụng toàn bộ các chức năng nội dung thiệp cơ bản.
+
+Giới hạn:
+
+- Không tạo đường dẫn cá nhân hóa cho từng khách mời.
+- Không tạo link cá nhân hóa hàng loạt.
+- Không sử dụng cá nhân hóa nâng cao.
+- Không sử dụng thống kê nâng cao.
+- Không sử dụng chức năng khôi phục phiên bản cũ dành riêng cho VIP.
+- Không có dịch vụ hỗ trợ kỹ thuật theo gói.
+
+### 3.3. VIP
+
+Giá bán: 259.000 VNĐ.
+
+Hình thức thanh toán: Thanh toán một lần.
+
+Quyền lợi:
+
+- Sử dụng toàn bộ quyền lợi của Basic.
+- Tạo tối đa 3 thiệp.
+- Thời hạn sử dụng không giới hạn trong thời gian Lovea duy trì dịch vụ.
+- Không giới hạn số lượng khách mời theo gói.
+- Không hiển thị logo Lovea.
+- Tạo đường dẫn riêng cho từng khách mời.
+- Tạo link khách mời hàng loạt.
+- Cá nhân hóa tên khách mời trên thiệp.
+- Cá nhân hóa nội dung thiệp theo các trường dữ liệu được phép.
+- Tùy chỉnh giao diện nâng cao.
+- Thống kê lượt xem nâng cao.
+- Thống kê xác nhận tham dự nâng cao.
+- Lịch sử phiên bản nâng cao.
+- Khôi phục phiên bản thiệp.
+- Hỗ trợ kỹ thuật.
+
+Không sử dụng khái niệm ưu tiên hỗ trợ, hỗ trợ ưu tiên hoặc Priority Support.
+
+Các tính năng chỉ được quảng cáo trên Production sau khi đã được triển khai và kiểm thử thành công.
+
+---
+
+## IV. DANH SÁCH TÍNH NĂNG LOẠI BỎ
+
+Loại bỏ các chức năng sau khỏi phạm vi sản phẩm:
+
+1. Mật khẩu bảo vệ thiệp.
+2. Tải thiệp dạng video.
+3. Phân cấp chất lượng ảnh tải xuống.
+4. Phân nhóm khách mời.
+5. QR Code nhận mừng cưới.
+6. Mã QR truy cập thiệp.
+7. Ưu tiên hỗ trợ.
+8. Các gói dịch vụ cũ không còn sử dụng.
+9. Các chức năng dành riêng cho Studio và Agency nếu tồn tại và không còn thuộc phạm vi sản phẩm.
+
+Kiểm tra và loại bỏ các thành phần liên quan:
+
+- Giao diện.
+- Nút bấm.
+- Form.
+- Modal.
+- Route.
+- API.
+- Controller.
+- Service.
+- Component.
+- Hook.
+- Store.
+- Permission.
+- Feature Flag.
+- Configuration.
+- Translation.
+- Mock Data.
+- Test đã lỗi thời.
+- Asset không sử dụng.
+
+Không được chỉ ẩn giao diện trong khi vẫn giữ toàn bộ chức năng cũ hoạt động không cần thiết.
+
+Đối với Database, phải kiểm tra dữ liệu thực tế, quan hệ giữa các bảng và yêu cầu migration trước khi xóa cột hoặc bảng.
+
+### Các chức năng bắt buộc giữ nguyên
+
+- QR Code thanh toán SePay.
+- Tích hợp mã QR phục vụ quy trình thanh toán.
+- Chức năng thêm video cưới vào nội dung thiệp.
+- Chức năng video demo của mẫu thiệp.
+- Chức năng xem trước thiệp.
+- Các animation của mẫu thiệp.
+- Authentication của tài khoản.
+- Cơ chế bảo mật API và dữ liệu người dùng.
+- Chức năng xuất ảnh thiệp dành cho Basic và VIP.
+
+Không được nhầm lẫn QR thanh toán với QR trong nội dung thiệp.
+
+Không được nhầm lẫn việc loại bỏ xuất video với việc loại bỏ video demo hoặc video cưới.
+
+---
+
+## V. MA TRẬN PHÂN QUYỀN NỘI BỘ
+
+Xây dựng ma trận quyền lợi tập trung tại Backend.
+
+| Feature | FREE | BASIC | VIP |
+|---|---|---|---|
+| Price | 0 | 149000 | 259000 |
+| Max Invitations | 1 | 2 | 3 |
+| Duration | 3 days | 2 calendar years | Unlimited |
+| Max Guests Per Invitation | 20 | Unlimited | Unlimited |
+| All Templates | true | true | true |
+| Template Switching | true | true | true |
+| Unlimited Editing | true | true | true |
+| Cover Animations | true | true | true |
+| Content Animations | true | true | true |
+| Preview | true | true | true |
+| Bulk Photo Replacement | true | true | true |
+| Photo Albums | true | true | true |
+| Music | true | true | true |
+| Video Upload | true | true | true |
+| Google Maps | true | true | true |
+| Guest Management | true | true | true |
+| RSVP | true | true | true |
+| Guest Wishes | true | true | true |
+| Auto Save | true | true | true |
+| Publish Invitation | true | true | true |
+| Public Invitation Link | true | true | true |
+| Show Brand Logo | true | false | false |
+| Image Export | false | true | true |
+| Custom Slug | false | true | true |
+| Excel Import | false | true | true |
+| Excel Export | false | true | true |
+| Personal Guest Link | false | false | true |
+| Bulk Guest Links | false | false | true |
+| Customization Level | BASIC | BASIC | ADVANCED |
+| View Analytics | NONE | BASIC | ADVANCED |
+| RSVP Analytics | BASIC | BASIC | ADVANCED |
+| Version History | NONE | LIMITED | ADVANCED |
+| Version Restore | false | false | true |
+| Technical Support | false | false | true |
+
+Tất cả giới hạn phải có thể quản lý tập trung.
+
+Không hardcode giá và quyền lợi ở nhiều component khác nhau.
+
+Không kiểm tra quyền bằng tên hiển thị của gói.
+
+Ưu tiên kiểm tra thông qua Plan Entitlement hoặc Feature Permission.
+
+Ví dụ tên quyền:
+
+- invitation.create
+- invitation.publish
+- invitation.export.image
+- invitation.slug.custom
+- invitation.customization.advanced
+- guest.create
+- guest.import.excel
+- guest.export.excel
+- guest.link.personal
+- guest.link.bulk
+- analytics.view.basic
+- analytics.view.advanced
+- version.history
+- version.restore
+- support.ticket.create
+
+Frontend sử dụng dữ liệu quyền lợi từ Backend để điều chỉnh giao diện.
+
+Backend là nguồn xác thực cuối cùng.
+
+---
+
+## VI. THIẾT KẾ TRANG BẢNG GIÁ DÀNH CHO KHÁCH HÀNG
+
+### 6.1. Nguyên tắc hiển thị
+
+Thiết kế theo phong cách Luxury Romantic kết hợp SaaS hiện đại của Lovea.
+
+Sử dụng hệ thống thiết kế hiện tại của website, ưu tiên Ivory, Burgundy, Champagne và các màu trung tính.
+
+Giao diện cần:
+
+- Sang trọng.
+- Dễ hiểu.
+- Có khoảng thở.
+- Không quá nhiều chữ.
+- Không hiển thị toàn bộ tính năng kỹ thuật.
+- Không sử dụng tên biến, API hoặc thuật ngữ lập trình.
+- Không làm trang bảng giá trở thành tài liệu kỹ thuật.
+- Không sử dụng hiệu ứng quá mức.
+- Không sử dụng nội dung quảng cáo sai sự thật.
+
+### 6.2. Cấu trúc trang
+
+Trang bảng giá gồm các khu vực:
+
+1. Header hiện tại của website.
+2. Hero giới thiệu bảng giá.
+3. Ba Pricing Cards.
+4. Bảng so sánh quyền lợi.
+5. Khu vực giải thích thanh toán một lần.
+6. Hướng dẫn nâng cấp gói.
+7. Câu hỏi thường gặp.
+8. CTA tạo thiệp.
+9. Footer hiện tại.
+
+Không tạo Header hoặc Footer trùng lặp.
+
+Tái sử dụng layout chung của website.
+
+### 6.3. Hero Section
+
+Eyebrow:
+
+LOVEA PRICING
+
+Tiêu đề:
+
+Lựa chọn gói thiệp dành riêng cho bạn
+
+Mô tả:
+
+Tạo thiệp cưới online mang dấu ấn riêng, dễ dàng chia sẻ niềm hạnh phúc với những người thân yêu.
+
+Thông tin bổ sung:
+
+Thanh toán một lần — Không tự động gia hạn.
+
+### 6.4. Pricing Card Free
+
+Tên: Free
+
+Mô tả: Khởi đầu câu chuyện của bạn.
+
+Giá: 0đ
+
+Chỉ hiển thị các quyền lợi chính:
+
+- Tất cả mẫu thiệp.
+- 1 thiệp cưới online.
+- Sử dụng trong 3 ngày.
+- Tối đa 20 khách mời.
+- Chỉnh sửa không giới hạn.
+- Logo nhỏ Lovea trên thiệp.
+
+CTA: Tạo thiệp miễn phí.
+
+### 6.5. Pricing Card Basic
+
+Tên: Basic
+
+Mô tả: Trọn vẹn ngày trọng đại.
+
+Giá: 149.000đ
+
+Thanh toán một lần.
+
+Hiển thị:
+
+- Tất cả mẫu thiệp.
+- 2 thiệp cưới online.
+- Sử dụng trong 2 năm.
+- Không giới hạn khách mời.
+- Quản lý khách mời và tải ảnh.
+- Không có logo Lovea.
+
+CTA: Chọn gói Basic.
+
+Làm nổi bật Basic bằng thiết kế và nhãn Khuyên dùng.
+
+Không hiển thị nhãn Phổ biến nhất nếu chưa có dữ liệu bán hàng thực tế chứng minh.
+
+### 6.6. Pricing Card VIP
+
+Tên: VIP
+
+Mô tả: Trải nghiệm cưới hoàn hảo.
+
+Giá: 259.000đ
+
+Thanh toán một lần.
+
+Hiển thị:
+
+- Toàn bộ quyền lợi Basic.
+- 3 thiệp cưới online.
+- Thời hạn không giới hạn.
+- Link riêng từng khách mời.
+- Cá nhân hóa nâng cao.
+- Hỗ trợ kỹ thuật.
+
+CTA: Chọn gói VIP.
+
+Bổ sung ghi chú về thời hạn không giới hạn trong thời gian Lovea duy trì dịch vụ.
+
+### 6.7. Bảng so sánh rút gọn
+
+Chỉ hiển thị các nhóm quyền lợi có ý nghĩa đối với quyết định mua hàng.
+
+| Tính năng | Free | Basic | VIP |
+|---|---|---|---|
+| Giá bán | 0đ | 149.000đ | 259.000đ |
+| Số lượng thiệp | 1 | 2 | 3 |
+| Thời gian sử dụng | 3 ngày | 2 năm | Không giới hạn |
+| Số lượng khách mời | 20 | Không giới hạn | Không giới hạn |
+| Tất cả mẫu thiệp | Có | Có | Có |
+| Chỉnh sửa và đổi mẫu không giới hạn | Có | Có | Có |
+| Hình ảnh, âm nhạc và hiệu ứng | Có | Có | Có |
+| Quản lý khách mời | Có | Có | Có |
+| Tải thiệp dạng ảnh | Không | Có | Có |
+| Loại bỏ logo Lovea | Không | Có | Có |
+| Link riêng từng khách mời | Không | Không | Có |
+| Cá nhân hóa nâng cao | Không | Không | Có |
+| Hỗ trợ kỹ thuật | Không | Không | Có |
+
+Không hiển thị từng dòng nhỏ như:
+
+- Tự động lưu.
+- Thông tin cô dâu.
+- Thông tin chú rể.
+- Thông tin gia đình.
+- Đếm ngược ngày cưới.
+- Từng loại animation.
+- Từng trường nhập liệu.
+- Từng quyền truy cập API.
+- Các thông số cấu hình Backend.
+
+Những tính năng này phải hoạt động bình thường nhưng được gộp thành các nhóm quyền lợi chung.
+
+Có thể sử dụng tooltip hoặc phần giải thích ngắn đối với các quyền lợi cần làm rõ.
+
+### 6.8. Responsive
+
+Desktop:
+
+- Hiển thị 3 card trên cùng một hàng.
+- Các card có chiều cao cân đối.
+- CTA được căn chỉnh thống nhất.
+- Basic được làm nổi bật vừa phải.
+
+Tablet:
+
+- Điều chỉnh kích thước card theo không gian thực tế.
+- Không để chữ và giá bị tràn.
+- Không làm mất nội dung.
+
+Mobile:
+
+- Các card hiển thị theo chiều dọc.
+- Không ép 3 card vào một hàng nhỏ.
+- Bảng so sánh có thể cuộn ngang, giữ cột tên tính năng khi phù hợp.
+- CTA dễ chạm.
+- Không tạo hiệu ứng làm giật khi cuộn trang.
+
+### 6.9. Trạng thái giao diện theo tài khoản
+
+Khách chưa đăng nhập:
+
+- Hiển thị toàn bộ 3 gói.
+- Khi chọn gói, yêu cầu đăng nhập bằng phương thức hiện có.
+- Giữ lại gói đã chọn sau khi đăng nhập.
+
+Người dùng Free:
+
+- Free: Gói hiện tại.
+- Basic: Nâng cấp 149.000đ.
+- VIP: Nâng cấp 259.000đ.
+
+Người dùng Basic còn hiệu lực:
+
+- Basic: Gói hiện tại.
+- VIP: Nâng cấp 110.000đ theo chính sách giá hiện hành.
+- Không cho phép mua nhầm lại cùng một gói.
+
+Người dùng VIP:
+
+- VIP: Gói hiện tại.
+- Không yêu cầu thanh toán lại khi không có nhu cầu mua thêm dịch vụ.
+
+Người dùng có gói hết hạn:
+
+- Hiển thị trạng thái hết hạn.
+- Cho phép gia hạn hoặc nâng cấp theo chính sách.
+- Không làm mất dữ liệu thiệp đã lưu.
+
+---
+
+## VII. KIẾN TRÚC HỆ THỐNG GÓI DỊCH VỤ
+
+Xây dựng Single Source of Truth cho gói dịch vụ.
+
+Dữ liệu giá, thời hạn, số lượng thiệp, số lượng khách mời và các quyền lợi phải xuất phát từ cùng một hệ thống cấu hình.
+
+Các thành phần logic đề xuất:
+
+- Plan Service.
+- Plan Entitlement Service.
+- Subscription hoặc User Package Service.
+- Quota Service.
+- Pricing Service.
+- Billing Service.
+- Payment Service.
+- Order Service.
+- Upgrade Service.
+- Expiration Service.
+- Feature Guard.
+- Audit Service.
+
+Đây là các module nghiệp vụ, không yêu cầu tách thành Microservices.
+
+Ưu tiên kiến trúc Modular Monolith phù hợp với dự án do một cá nhân vận hành.
+
+Không tạo thêm các lớp abstraction phức tạp nếu không thực sự cần thiết.
+
+---
+
+## VIII. DATABASE VÀ DATA MODEL
+
+Kiểm tra schema hiện tại trước khi bổ sung hoặc thay đổi bảng.
+
+Các thực thể nghiệp vụ cần được hỗ trợ:
+
+### 8.1. Plans
+
+Lưu trữ:
+
+- ID.
+- Plan Code.
+- Display Name.
+- Description.
+- Price.
+- Currency.
+- Billing Type.
+- Duration Value.
+- Duration Unit.
+- Maximum Invitations.
+- Maximum Guests.
+- Status.
+- Display Order.
+- Created At.
+- Updated At.
+
+Đối với VIP, sử dụng một cách biểu diễn rõ ràng cho thời hạn không giới hạn.
+
+Không sử dụng một ngày hết hạn giả định như năm 2099.
+
+### 8.2. Plan Features
+
+Lưu trữ:
+
+- Plan ID.
+- Feature Key.
+- Feature Value.
+- Value Type.
+- Status.
+
+Hỗ trợ các kiểu giá trị Boolean, Integer, Enum và Unlimited.
+
+### 8.3. User Packages
+
+Lưu trữ:
+
+- User ID.
+- Plan ID.
+- Plan Version.
+- Order ID.
+- Status.
+- Purchased At.
+- Activated At.
+- First Published At.
+- Expires At.
+- Previous Package ID.
+- Price Snapshot.
+- Entitlement Snapshot.
+
+Một gói dịch vụ cung cấp quyền tạo tối đa 1, 2 hoặc 3 thiệp theo gói tương ứng.
+
+Không áp dụng giá 149.000đ cho từng thiệp trong gói Basic.
+
+Không áp dụng giá 259.000đ cho từng thiệp trong gói VIP.
+
+### 8.4. Invitations
+
+Mỗi thiệp cần xác định rõ:
+
+- Chủ sở hữu.
+- Gói dịch vụ đang áp dụng.
+- Template ID.
+- Trạng thái.
+- Slug.
+- Public Identifier.
+- Created At.
+- Updated At.
+- Published At.
+- Expiration State.
+- Deleted At nếu hỗ trợ Soft Delete.
+
+### 8.5. Orders
+
+Lưu trữ:
+
+- Order ID.
+- Order Code.
+- User ID.
+- Previous Plan.
+- Target Plan.
+- Order Type.
+- Original Amount.
+- Upgrade Amount.
+- Final Amount.
+- Payment Status.
+- Created At.
+- Paid At.
+- Expired At.
+
+### 8.6. Payments
+
+Lưu trữ:
+
+- Payment ID.
+- Order ID.
+- Payment Provider.
+- Transaction Reference.
+- Expected Amount.
+- Received Amount.
+- Currency.
+- Payment Status.
+- Verified At.
+- Paid At.
+
+### 8.7. Payment Events
+
+Lưu trữ các dữ liệu cần thiết để:
+
+- Xác minh webhook.
+- Chống xử lý trùng.
+- Đối soát giao dịch.
+- Phát hiện lỗi.
+- Audit lịch sử thanh toán.
+
+Không lưu trữ dữ liệu nhạy cảm không cần thiết.
+
+Không đưa API Key hoặc Secret vào log.
+
+### 8.8. Audit Logs
+
+Theo dõi:
+
+- Thay đổi giá.
+- Thay đổi quyền lợi.
+- Nâng cấp gói.
+- Gia hạn.
+- Kích hoạt thủ công.
+- Thu hồi quyền lợi.
+- Điều chỉnh số lượng thiệp.
+- Xử lý đơn hàng.
+- Thay đổi trạng thái giao dịch.
+
+Không bắt buộc tạo tất cả bảng mới nếu Database hiện tại đã có cấu trúc tương đương.
+
+Ưu tiên migration và tái sử dụng dữ liệu hiện có.
+
+---
+
+## IX. LUỒNG QUẢN LÝ SỐ LƯỢNG THIỆP
+
+Quy định:
+
+- Free: Tối đa 1 thiệp.
+- Basic: Tối đa 2 thiệp.
+- VIP: Tối đa 3 thiệp.
+
+Mỗi thiệp được phép có:
+
+- Mẫu thiết kế riêng.
+- Ảnh cưới riêng.
+- Nhạc nền riêng.
+- Nội dung riêng.
+- Lịch trình riêng.
+- Đường dẫn xuất bản riêng.
+- Danh sách khách mời riêng.
+- Trạng thái xuất bản riêng.
+
+Kiểm tra giới hạn khi người dùng:
+
+- Tạo thiệp mới.
+- Nhân bản thiệp.
+- Tạo thiệp từ mẫu.
+- Khôi phục thiệp đã xóa.
+- Sao chép nội dung sang thiệp khác.
+
+Kiểm tra quota tại Backend trước khi tạo dữ liệu.
+
+Sử dụng Database Transaction và cơ chế locking hoặc giải pháp đồng thời tương đương để tránh tạo vượt số lượng khi gửi nhiều request cùng lúc.
+
+Hiển thị số lượng đã sử dụng trong Dashboard:
+
+- Free: 1/1 thiệp.
+- Basic: 1/2 thiệp.
+- VIP: 2/3 thiệp.
+
+Khi đạt giới hạn:
+
+- Không làm mất thiệp hiện tại.
+- Không làm mất dữ liệu đang chỉnh sửa.
+- Hiển thị thông báo rõ ràng.
+- Đề xuất nâng cấp phù hợp.
+
+Đề xuất tính quota theo số thiệp chưa bị xóa, bao gồm bản nháp và thiệp đã xuất bản.
+
+Việc xóa thiệp không được đặt lại thời hạn của gói Free hoặc tạo thêm một lượt dùng thử.
+
+Trường hợp VIP đã đạt 3 thiệp, không hiển thị nút nâng cấp sang một gói không tồn tại.
+
+---
+
+## X. LUỒNG THỜI HẠN SỬ DỤNG
+
+### 10.1. Free
+
+Cho phép tạo và chỉnh sửa bản nháp trước khi xuất bản.
+
+Thời hạn 3 ngày bắt đầu từ lần xuất bản đầu tiên của gói Free.
+
+Đề xuất sử dụng thời hạn chính xác 72 giờ kể từ thời điểm xuất bản.
+
+Không tính lại 3 ngày khi:
+
+- Đổi mẫu.
+- Chỉnh sửa thiệp.
+- Hủy xuất bản.
+- Xuất bản lại.
+- Đổi đường dẫn.
+- Xóa thiệp rồi tạo thiệp khác.
+
+Ngăn việc reset dùng thử trái với chính sách.
+
+### 10.2. Basic
+
+Thời hạn sử dụng 2 năm lịch.
+
+Đề xuất bắt đầu tính từ thời điểm kích hoạt gói sau thanh toán thành công.
+
+Tất cả thiệp thuộc cùng gói Basic sử dụng chung thời điểm hết hạn.
+
+Không tạo một thời hạn mới 2 năm riêng biệt cho mỗi thiệp được tạo sau đó.
+
+Sử dụng calendar date arithmetic, không mặc định 2 năm luôn bằng 730 ngày.
+
+Xử lý chính xác năm nhuận và timezone.
+
+### 10.3. VIP
+
+Không có thời điểm hết hạn tự động.
+
+Vẫn có thể tồn tại các trạng thái tạm khóa hoặc thu hồi theo chính sách hợp lệ của hệ thống.
+
+### 10.4. Trạng thái hết hạn
+
+Khi hết hạn:
+
+- Tạm ngừng phục vụ đường dẫn thiệp công khai.
+- Không tự động xóa nội dung.
+- Không tự động xóa ảnh hoặc dữ liệu khách mời.
+- Cho phép chủ sở hữu xem dữ liệu đã lưu.
+- Hiển thị thông báo nâng cấp hoặc gia hạn.
+- Khôi phục đường dẫn cũ sau khi kích hoạt lại.
+
+Trang hết hạn dành cho khách truy cập không được hiển thị thông tin tài khoản hoặc dữ liệu thanh toán của chủ thiệp.
+
+### 10.5. Kiểm tra hết hạn
+
+Sử dụng kết hợp:
+
+- Kiểm tra thời hạn tại Backend khi xử lý request.
+- Background Job hoặc Scheduled Job để đồng bộ trạng thái.
+- Cache Invalidation khi trạng thái thay đổi.
+
+Không phụ thuộc hoàn toàn vào Cron Job hoặc timer trên Frontend.
+
+Lưu thời điểm dưới dạng UTC và chuyển đổi khi hiển thị theo múi giờ phù hợp.
+
+---
+
+## XI. LUỒNG LOGO LOVEA
+
+Gói Free phải hiển thị logo nhỏ Lovea.
+
+Yêu cầu giao diện:
+
+- Đặt tại cuối nội dung thiệp.
+- Kích thước nhỏ.
+- Hài hòa với thiết kế.
+- Không che nội dung.
+- Không che ảnh cưới.
+- Không làm thay đổi bố cục mẫu.
+- Không ảnh hưởng animation.
+- Không chiếm toàn bộ màn hình.
+- Có thể hiển thị dòng Made with Lovea.
+- Liên kết về trang chủ Lovea.
+
+Logo phải được quản lý ở cấp độ Invitation Renderer hoặc Public Invitation Layout.
+
+Không chèn logo thủ công vào từng mẫu thiệp.
+
+Người dùng Free không được xóa logo thông qua Editor.
+
+Backend quyết định trạng thái hiển thị logo dựa trên quyền lợi gói.
+
+Sau khi nâng cấp Basic hoặc VIP:
+
+- Tự động bỏ logo.
+- Không cần tạo lại thiệp.
+- Không cần đổi đường dẫn.
+- Không yêu cầu chỉnh sửa từng template.
+- Làm mới dữ liệu cache của thiệp công khai.
+
+---
+
+## XII. TÍCH HỢP VỚI TRÌNH CHỈNH SỬA THIỆP
+
+Không giới hạn các chức năng chỉnh sửa cơ bản theo gói.
+
+Tất cả người dùng có thể:
+
+- Thay ảnh.
+- Thay tên cô dâu và chú rể.
+- Chỉnh sửa thông tin gia đình.
+- Chỉnh sửa lịch cưới.
+- Chỉnh sửa ngày giờ.
+- Chỉnh sửa địa điểm.
+- Thay đổi nhạc nền.
+- Thêm video cưới.
+- Thay đổi mẫu thiệp.
+- Chỉnh sửa nội dung.
+- Xem trước thiệp.
+- Tự động lưu.
+- Sử dụng đầy đủ animation của mẫu.
+
+Không được tạo một phiên bản template chất lượng thấp riêng cho Free.
+
+Không thay đổi animation gốc của các mẫu thiệp.
+
+Các tính năng nâng cao dành cho VIP:
+
+- Cá nhân hóa nâng cao theo dữ liệu khách mời.
+- Tùy chỉnh giao diện nâng cao trong phạm vi an toàn.
+- Lịch sử phiên bản nâng cao.
+- Khôi phục phiên bản.
+
+Khi người dùng không có quyền truy cập:
+
+- Không hiển thị quá nhiều khóa và popup quảng cáo.
+- Chỉ hiển thị nhãn VIP ở những tính năng có giá trị nâng cấp.
+- Hiển thị tooltip hoặc thông báo ngắn.
+- Cho phép tiếp tục chỉnh sửa các chức năng miễn phí.
+
+Không được làm gián đoạn thao tác lưu thiệp chỉ vì khách hàng chưa nâng cấp.
+
+Giữ nguyên trạng thái Editor khi người dùng mở cửa sổ nâng cấp rồi đóng lại.
+
+---
+
+## XIII. LUỒNG QUẢN LÝ KHÁCH MỜI
+
+### 13.1. Free
+
+- Tối đa 20 khách mời cho mỗi thiệp.
+- Thêm khách mời thủ công.
+- Chỉnh sửa khách mời.
+- Xóa khách mời.
+- Quản lý xác nhận tham dự.
+- Sử dụng đường dẫn thiệp chung.
+- Không có link riêng từng khách mời.
+- Không nhập hoặc xuất Excel.
+
+### 13.2. Basic
+
+- Không giới hạn khách mời theo gói.
+- Thêm và quản lý khách mời.
+- Nhập danh sách từ Excel.
+- Xuất danh sách khách mời.
+- Xác nhận tham dự.
+- Thống kê cơ bản.
+- Sử dụng đường dẫn thiệp chung.
+- Không có link riêng từng khách mời.
+
+### 13.3. VIP
+
+- Toàn bộ quyền lợi Basic.
+- Tạo link riêng cho từng khách mời.
+- Tự động cá nhân hóa tên khách mời.
+- Tạo link khách mời hàng loạt.
+- Sao chép link nhanh.
+- Thống kê lượt xem.
+- Thống kê xác nhận tham dự nâng cao.
+
+### 13.4. Bảo mật link khách mời
+
+Sử dụng Public Identifier hoặc token ngẫu nhiên đủ mạnh.
+
+Không đưa tên khách mời, email, số điện thoại hoặc thông tin cá nhân trực tiếp vào URL.
+
+Không sử dụng ID tuần tự dễ đoán làm cơ chế xác thực duy nhất.
+
+Backend phải kiểm tra:
+
+- Thiệp còn hiệu lực.
+- Link khách mời hợp lệ.
+- Link thuộc đúng thiệp.
+- Chủ thiệp có quyền VIP.
+- Link chưa bị thu hồi.
+
+Không cho phép truy cập dữ liệu của những khách mời khác.
+
+### 13.5. Giới hạn kỹ thuật
+
+Không giới hạn khách mời theo gói không đồng nghĩa với không có giới hạn kỹ thuật.
+
+Vẫn phải áp dụng:
+
+- Pagination.
+- Rate Limiting.
+- Batch Processing.
+- Import Validation.
+- Giới hạn dung lượng file upload.
+- Chống spam RSVP và lời chúc.
+- Chống tạo dữ liệu hàng loạt bất thường.
+
+Không áp dụng quota thương mại bí mật trái với nội dung bảng giá.
+
+---
+
+## XIV. LUỒNG MUA GÓI VÀ NÂNG CẤP
+
+### 14.1. Chính sách giá
+
+Free sang Basic: 149.000đ.
+
+Free sang VIP: 259.000đ.
+
+Basic còn hiệu lực sang VIP: 110.000đ, theo chính sách giá hiện hành.
+
+Giá nâng cấp phải được tính tại Backend.
+
+Không tin tưởng số tiền do Frontend gửi lên.
+
+Trường hợp giá gói được thay đổi trong tương lai, sử dụng chính sách nâng cấp đã được xác định rõ và lưu snapshot số tiền tại thời điểm tạo đơn hàng.
+
+### 14.2. Luồng mua gói
+
+1. Người dùng chọn gói.
+2. Kiểm tra đăng nhập.
+3. Backend kiểm tra gói hiện tại.
+4. Tính giá thanh toán.
+5. Hiển thị thông tin xác nhận.
+6. Tạo đơn hàng.
+7. Hiển thị QR thanh toán SePay.
+8. Chờ xác nhận giao dịch.
+9. Backend nhận webhook.
+10. Xác thực giao dịch.
+11. Cập nhật đơn hàng.
+12. Kích hoạt quyền lợi gói.
+13. Cập nhật quota.
+14. Cập nhật thời hạn.
+15. Cập nhật giao diện.
+16. Hiển thị thanh toán thành công.
+
+### 14.3. Nguyên tắc nâng cấp
+
+Khi nâng cấp phải giữ nguyên:
+
+- ID thiệp.
+- Đường dẫn thiệp.
+- Nội dung thiệp.
+- Template.
+- Ảnh cưới.
+- Video.
+- Âm nhạc.
+- Animation.
+- Danh sách khách mời.
+- Dữ liệu RSVP.
+- Lời chúc.
+- Thống kê đã có.
+
+Không tạo một tài khoản hoặc một bản thiệp mới để thực hiện nâng cấp.
+
+Không yêu cầu người dùng nhập lại dữ liệu.
+
+Không kích hoạt gói mới khi thanh toán chưa được xác minh.
+
+Không hỗ trợ hạ cấp tự động làm mất quyền lợi đã mua.
+
+Chính sách gia hạn, mua thêm gói và áp dụng nâng cấp cho gói Basic đã hết hạn phải được xác định riêng, không tự ý tính phí hoặc thu hồi quyền lợi.
+
+---
+
+## XV. TÍCH HỢP THANH TOÁN SEPAY
+
+Giữ SePay làm hệ thống thanh toán nếu dự án hiện tại đang sử dụng.
+
+Không tự ý đổi nhà cung cấp thanh toán.
+
+Không sử dụng API giả làm API Production.
+
+Kiểm tra tài liệu chính thức của SePay tương ứng với phương thức tích hợp đang sử dụng.
+
+### 15.1. Trạng thái đơn hàng
+
+Hỗ trợ tối thiểu:
+
+- PENDING.
+- PAID.
+- FAILED.
+- EXPIRED.
+- CANCELLED.
+- REVIEW_REQUIRED.
+
+Nếu có hoàn tiền, thiết kế trạng thái REFUNDED phù hợp với quy trình đối soát thực tế.
+
+### 15.2. Xử lý Webhook
+
+Phải kiểm tra:
+
+- Cơ chế xác thực chính thức của nhà cung cấp.
+- Mã đơn hàng.
+- Mã giao dịch.
+- Số tiền thực nhận.
+- Đơn vị tiền tệ nếu có.
+- Trạng thái thanh toán.
+- Tài khoản nhận tiền phù hợp.
+- Thông báo trùng lặp.
+- Giao dịch đến muộn.
+
+Áp dụng Idempotency để đảm bảo một giao dịch không kích hoạt quyền lợi nhiều lần.
+
+Dùng Database Transaction để cập nhật thanh toán, đơn hàng và quyền lợi một cách nhất quán.
+
+Không xác nhận thành công dựa vào thao tác bấm nút của người dùng.
+
+Không xác nhận thành công dựa vào URL redirect.
+
+Không lưu API Secret ở Frontend.
+
+### 15.3. Xử lý trường hợp bất thường
+
+- Thanh toán thiếu tiền.
+- Thanh toán thừa tiền.
+- Thanh toán sai nội dung.
+- Thanh toán sau khi đơn hết hạn.
+- Thanh toán nhiều lần.
+- Webhook bị gửi lại.
+- Webhook đến không đúng thứ tự.
+- Backend mất kết nối.
+- Người dùng đóng cửa sổ thanh toán.
+- Người dùng tải lại trang.
+- Đơn hàng đã thanh toán nhưng chưa kích hoạt gói.
+
+Các giao dịch không thể tự động đối soát an toàn phải chuyển sang trạng thái cần kiểm tra.
+
+### 15.4. Môi trường Local
+
+Hỗ trợ kiểm thử bằng:
+
+- Mock Payment Service có phân tách môi trường rõ ràng.
+- Sandbox hoặc Test Mode nếu được nhà cung cấp hỗ trợ.
+- SePay CLI nếu phù hợp.
+- Cloudflare Tunnel hoặc Ngrok khi cần nhận webhook trên localhost.
+
+Không bắt buộc deploy Production mới triển khai chức năng thanh toán.
+
+Tách cấu hình Development, Staging và Production.
+
+Không để Mock Payment kích hoạt được quyền lợi trong Production.
+
+---
+
+## XVI. DASHBOARD NGƯỜI DÙNG
+
+Bổ sung hoặc hoàn thiện khu vực quản lý gói dịch vụ trong tài khoản.
+
+Hiển thị thông tin ngắn gọn:
+
+- Gói hiện tại.
+- Trạng thái gói.
+- Số thiệp đã sử dụng.
+- Số thiệp còn lại.
+- Thời hạn sử dụng.
+- Ngày hết hạn.
+- Nút nâng cấp phù hợp.
+- Lịch sử thanh toán.
+
+Ví dụ đối với Basic:
+
+Gói Basic
+
+Đang hoạt động
+
+1/2 thiệp đã sử dụng
+
+Sử dụng đến: DD/MM/YYYY
+
+Nâng cấp VIP.
+
+Không hiển thị toàn bộ Permission Matrix cho khách hàng.
+
+Không hiển thị ID nội bộ, tên bảng Database hoặc cấu hình hệ thống.
+
+Bổ sung các trạng thái:
+
+- Loading.
+- Empty.
+- Error.
+- Active.
+- Expired.
+- Payment Pending.
+- Upgrade Success.
+
+Đồng bộ quyền lợi mới ngay sau khi Backend xác nhận thanh toán thành công.
+
+Không bắt buộc đăng xuất và đăng nhập lại để nhận quyền lợi mới.
+
+---
+
+## XVII. ADMIN/OWNER
+
+Dự án chỉ có một người quản trị và vận hành.
+
+Gộp Admin và Owner vào cùng một hệ thống quản trị phù hợp với kiến trúc phân quyền hiện tại.
+
+Không xây dựng hai Dashboard trùng lặp.
+
+Không xây dựng hệ thống dành cho Studio hoặc Agency.
+
+### 17.1. Quản lý bảng giá
+
+Admin có thể:
+
+- Xem danh sách 3 gói.
+- Chỉnh sửa giá bán.
+- Chỉnh sửa tên hiển thị.
+- Chỉnh sửa mô tả.
+- Chỉnh sửa thứ tự hiển thị.
+- Chỉnh sửa CTA.
+- Bật hoặc tắt việc bán gói.
+- Quản lý nội dung quyền lợi hiển thị công khai.
+
+### 17.2. Quản lý quyền lợi
+
+Admin có thể quản lý chi tiết:
+
+- Số lượng thiệp.
+- Thời hạn.
+- Số lượng khách mời.
+- Logo Lovea.
+- Tải ảnh.
+- Custom Slug.
+- Nhập Excel.
+- Xuất Excel.
+- Link riêng khách mời.
+- Link hàng loạt.
+- Thống kê.
+- Cá nhân hóa.
+- Lịch sử phiên bản.
+- Khôi phục phiên bản.
+- Hỗ trợ kỹ thuật.
+
+Chỉ cho phép cấu hình các Feature Key đã được hệ thống hỗ trợ.
+
+Không cho phép nhập một Feature Key tùy ý rồi coi đó là tính năng đã hoạt động.
+
+### 17.3. Quản lý người dùng
+
+Hiển thị:
+
+- Tài khoản.
+- Gói hiện tại.
+- Ngày mua.
+- Ngày kích hoạt.
+- Ngày hết hạn.
+- Số thiệp đang sử dụng.
+- Lịch sử nâng cấp.
+- Đơn hàng.
+- Trạng thái thanh toán.
+
+### 17.4. Quản lý đơn hàng
+
+Hỗ trợ:
+
+- Tìm kiếm đơn hàng.
+- Lọc theo gói.
+- Lọc theo thời gian.
+- Lọc theo trạng thái.
+- Xem chi tiết giao dịch.
+- Kiểm tra webhook.
+- Đối soát thanh toán.
+- Xử lý giao dịch bất thường.
+- Xuất báo cáo nếu phù hợp.
+
+### 17.5. Điều chỉnh gói thủ công
+
+Cho phép Admin/Owner thực hiện khi cần thiết:
+
+- Kích hoạt gói.
+- Gia hạn.
+- Nâng cấp.
+- Điều chỉnh quota.
+- Thu hồi quyền lợi trong trường hợp hợp lệ.
+
+Mọi thao tác nhạy cảm phải:
+
+- Có xác nhận.
+- Có lý do.
+- Có Audit Log.
+- Kiểm tra quyền Backend.
+- Không tự ý thay đổi lịch sử thanh toán.
+
+### 17.6. Thống kê kinh doanh
+
+Hiển thị các chỉ số phù hợp:
+
+- Tổng người dùng.
+- Số người dùng Free.
+- Số người dùng Basic.
+- Số người dùng VIP.
+- Tổng số đơn hàng.
+- Doanh thu đã xác nhận.
+- Doanh thu theo gói.
+- Tỷ lệ chuyển đổi Free sang trả phí.
+- Số lượt nâng cấp Basic sang VIP.
+- Số đơn hàng đang chờ.
+- Số giao dịch cần đối soát.
+- Số gói sắp hết hạn.
+- Số thiệp đang hoạt động.
+
+Không sử dụng dữ liệu giả để trình bày dưới dạng số liệu kinh doanh thực tế.
+
+---
+
+## XVIII. ĐỒNG BỘ CẤU HÌNH BẢNG GIÁ
+
+Phân biệt rõ hai nhóm dữ liệu:
+
+### Public Pricing Content
+
+Dữ liệu được phép hiển thị công khai:
+
+- Tên gói.
+- Giá.
+- Mô tả.
+- Quyền lợi chính.
+- CTA.
+- Thứ tự hiển thị.
+- Trạng thái bán.
+- Bảng so sánh rút gọn.
+
+### Internal Entitlements
+
+Dữ liệu phục vụ nghiệp vụ:
+
+- Feature Key.
+- Quota.
+- Permission.
+- Entitlement Snapshot.
+- Plan Version.
+- Duration Policy.
+- Internal Status.
+
+Không đưa toàn bộ cấu hình nội bộ vào Public Pricing API.
+
+Khi Admin thay đổi bảng giá:
+
+1. Validate dữ liệu.
+2. Lưu cấu hình.
+3. Tạo phiên bản gói nếu thay đổi quyền lợi thương mại.
+4. Xóa cache liên quan.
+5. Cập nhật bảng giá công khai.
+6. Áp dụng chính sách mới cho giao dịch tương lai.
+7. Giữ quyền lợi đã mua theo snapshot và chính sách hợp lệ.
+
+Không tự động giảm quyền lợi của khách hàng đã thanh toán trước đó.
+
+---
+
+## XIX. API VÀ PHÂN QUYỀN BACKEND
+
+Các nhóm API nghiệp vụ cần hỗ trợ:
+
+- Lấy bảng giá công khai.
+- Lấy gói hiện tại.
+- Lấy quyền lợi người dùng.
+- Lấy quota đã sử dụng.
+- Tạo đơn hàng.
+- Lấy báo giá nâng cấp.
+- Kiểm tra trạng thái thanh toán.
+- Nhận webhook SePay.
+- Lấy lịch sử giao dịch.
+- Kiểm tra quyền tạo thiệp.
+- Kiểm tra quyền xuất bản.
+- Kiểm tra quyền xuất ảnh.
+- Kiểm tra quyền tạo khách mời.
+- Kiểm tra quyền nhập, xuất Excel.
+- Kiểm tra quyền tạo link riêng.
+- Quản lý gói dịch vụ trong Admin.
+- Quản lý phiên bản gói.
+- Quản lý Audit Log.
+
+Đặt tên endpoint theo kiến trúc API hiện tại.
+
+Không tạo endpoint trùng với chức năng đã có.
+
+Sử dụng HTTP Status phù hợp:
+
+- 401: Chưa xác thực.
+- 403: Không có quyền sử dụng tính năng.
+- 404: Không tìm thấy tài nguyên hoặc cần che giấu tài nguyên không thuộc quyền sở hữu.
+- 409: Xung đột trạng thái hoặc vượt quota.
+- 422: Dữ liệu nghiệp vụ không hợp lệ.
+- 429: Vượt giới hạn request.
+
+Có thể sử dụng các mã lỗi nghiệp vụ tập trung:
+
+- PLAN_FEATURE_REQUIRED.
+- INVITATION_LIMIT_REACHED.
+- GUEST_LIMIT_REACHED.
+- PACKAGE_EXPIRED.
+- PAYMENT_PENDING.
+- PAYMENT_VERIFICATION_FAILED.
+- INVALID_UPGRADE.
+- RESOURCE_OWNERSHIP_REQUIRED.
+
+Frontend chuyển mã lỗi thành thông báo tiếng Việt dễ hiểu.
+
+---
+
+## XX. BẢO MẬT VÀ TOÀN VẸN DỮ LIỆU
+
+Không sử dụng Frontend làm cơ chế phân quyền duy nhất.
+
+Bắt buộc kiểm tra Backend đối với:
+
+- Tạo thiệp.
+- Xuất bản.
+- Tùy chỉnh đường dẫn.
+- Tạo khách mời.
+- Tạo link riêng.
+- Xuất ảnh.
+- Nhập Excel.
+- Xuất Excel.
+- Thống kê nâng cao.
+- Khôi phục phiên bản.
+- Hỗ trợ kỹ thuật.
+
+Chống:
+
+- Thay đổi giá thông qua DevTools.
+- Sửa Plan ID trong request.
+- Giả mạo thanh toán.
+- Tự nâng cấp gói.
+- Tạo vượt quota.
+- Truy cập thiệp người khác.
+- Truy cập khách mời của người khác.
+- IDOR/BOLA.
+- Webhook Replay.
+- Race Condition.
+- Duplicate Payment.
+- Spam Request.
+- XSS.
+- SQL Injection.
+- CSRF trong các luồng có rủi ro.
+- Upload file không hợp lệ.
+
+Áp dụng:
+
+- Input Validation.
+- Authorization Guard.
+- Ownership Validation.
+- Rate Limiting.
+- Secure Environment Variables.
+- Database Constraints.
+- Unique Constraints.
+- Transactions.
+- Idempotency.
+- Audit Logging.
+
+Không đưa bí mật thanh toán hoặc dữ liệu nội bộ nhạy cảm vào JavaScript Bundle.
+
+---
+
+## XXI. TỐI ƯU HIỆU NĂNG
+
+Trang bảng giá phải tải nhanh và không phụ thuộc vào các module Editor nặng.
+
+Áp dụng khi phù hợp:
+
+- Route-based Code Splitting.
+- Lazy Loading.
+- Cache dữ liệu bảng giá.
+- Cache Entitlement có cơ chế invalidation.
+- Request Deduplication.
+- Pagination.
+- Database Index.
+- Batch Processing.
+- Debounce.
+- Optimistic UI đối với thao tác không nhạy cảm.
+- Query Optimization.
+
+Không tải toàn bộ thư viện animation, video renderer hoặc dữ liệu mẫu thiệp chỉ để hiển thị trang bảng giá.
+
+Không sử dụng polling liên tục toàn bộ website để kiểm tra trạng thái thanh toán.
+
+Chỉ kiểm tra trạng thái đơn hàng khi cần thiết, có giới hạn và cơ chế dừng.
+
+Đảm bảo các route không liên quan không bị tăng bundle size bất hợp lý.
+
+---
+
+## XXII. SEO, GEO VÀ ACCESSIBILITY
+
+Trang bảng giá cần:
+
+- Title riêng.
+- Meta Description phù hợp.
+- Canonical URL.
+- Một H1 chính.
+- Heading Structure hợp lý.
+- Nội dung có thể được công cụ tìm kiếm đọc.
+- Giá và quyền lợi rõ ràng.
+- Liên kết nội bộ phù hợp.
+- Structured Data hợp lệ nếu đáp ứng điều kiện.
+- Không khai báo dữ liệu đánh giá giả.
+- Không khai báo giá sai với Backend.
+
+Nội dung tập trung vào:
+
+- Bảng giá thiệp cưới online.
+- Tạo thiệp cưới online miễn phí.
+- Chi phí thiệp cưới online.
+- Gói thiệp cưới online Lovea.
+- Thiệp cưới online cá nhân hóa.
+
+Không nhồi nhét từ khóa.
+
+Accessibility:
+
+- Có keyboard navigation.
+- Focus State rõ ràng.
+- Độ tương phản phù hợp.
+- Không chỉ dùng màu để phân biệt quyền lợi.
+- Screen Reader đọc được bảng so sánh.
+- Có hỗ trợ prefers-reduced-motion.
+- Không sử dụng animation làm cản trở thao tác.
+
+---
+
+## XXIII. DỌN DẸP VÀ LOẠI BỎ CODE KHÔNG CÒN SỬ DỤNG
+
+Đây là yêu cầu bắt buộc sau khi hoàn thiện hệ thống mới.
+
+Không để mã nguồn cũ và mã nguồn mới tồn tại song song một cách dư thừa.
+
+### 23.1. Kiểm tra mã nguồn chết
+
+Tìm và xử lý:
+
+- Component không được sử dụng.
+- Import không được sử dụng.
+- Export không được sử dụng.
+- Route không còn truy cập.
+- Page lỗi thời.
+- Modal lỗi thời.
+- Custom Hook không sử dụng.
+- Service cũ.
+- API endpoint đã thay thế.
+- Controller cũ.
+- Store cũ.
+- State không còn cần thiết.
+- Utility trùng lặp.
+- Constant trùng lặp.
+- CSS không sử dụng.
+- Icon không sử dụng.
+- Asset không còn tham chiếu.
+- Mock Data lỗi thời.
+- Feature Flag không còn cần thiết.
+- Translation Key lỗi thời.
+- Dependency không còn sử dụng.
+- Debug Log dư thừa.
+- File thử nghiệm tạm thời.
+
+### 23.2. Công cụ kiểm tra
+
+Nếu tương thích với stack hiện tại, sử dụng:
+
+- ESLint.
+- TypeScript Type Checking.
+- Knip.
+- Dependency Analysis.
+- Bundle Analyzer.
+- Vite hoặc công cụ build hiện tại.
+- Static Code Analysis.
+- Test Coverage.
+
+Không bắt buộc cài nhiều công cụ mới nếu dự án đã có công cụ tương đương.
+
+Không sử dụng kết quả phát hiện unused code làm lý do duy nhất để xóa file.
+
+Phải kiểm tra:
+
+- Dynamic Import.
+- Lazy Route.
+- Runtime Reference.
+- Template Registry.
+- Asset Manifest.
+- Animation Registry.
+- CSS Class động.
+- Plugin Registration.
+- Database Migration.
+- Các file được tải theo Template ID.
+
+Đặc biệt không được xóa nhầm các file của mẫu thiệp hoặc animation chỉ vì chúng không được import tĩnh.
+
+### 23.3. Dọn dẹp gói dịch vụ cũ
+
+Kiểm tra toàn bộ:
+
+- Tên gói cũ.
+- Giá bán cũ.
+- Pricing Cards cũ.
+- Bảng so sánh cũ.
+- Logic nâng cấp cũ.
+- Permission cũ.
+- Các hằng số thời hạn cũ.
+- Giới hạn khách mời cũ.
+- Các điều kiện hiển thị logo cũ.
+- Cấu hình Studio hoặc Agency không còn sử dụng.
+
+Chuẩn hóa về FREE, BASIC và VIP.
+
+Giữ lịch sử giao dịch và migration cần thiết để đảm bảo dữ liệu cũ vẫn đọc được.
+
+### 23.4. Nguyên tắc an toàn khi xóa
+
+Không xóa:
+
+- Dữ liệu khách hàng.
+- Lịch sử thanh toán.
+- Migration lịch sử cần thiết.
+- Dữ liệu thiệp.
+- Ảnh cưới.
+- Video cưới.
+- Nhạc nền.
+- Mẫu thiệp.
+- Animation.
+- Component đang được sử dụng gián tiếp.
+- API còn khách hàng hoặc hệ thống phụ thuộc.
+
+Không thực hiện reset Database để đơn giản hóa migration.
+
+Không xóa file .env hoặc cấu hình môi trường đang hoạt động.
+
+Không xóa lockfile.
+
+Sau khi gỡ dependency không sử dụng, cập nhật lockfile bằng đúng package manager hiện tại.
+
+Thực hiện từng nhóm cleanup có thể kiểm tra và rollback độc lập.
+
+---
+
+## XXIV. KIỂM THỬ TOÀN BỘ HỆ THỐNG
+
+### 24.1. Kiểm thử Free
+
+- Tạo thành công 1 thiệp.
+- Không tạo được thiệp thứ 2.
+- Tạo đủ 20 khách mời.
+- Không tạo được khách mời thứ 21.
+- Chỉnh sửa không giới hạn.
+- Đổi mẫu không giới hạn.
+- Hiển thị logo Lovea.
+- Không tải ảnh thiệp.
+- Không tạo link riêng.
+- Không truy cập API VIP.
+- Thời hạn 3 ngày hoạt động chính xác.
+- Không reset thời hạn khi xuất bản lại.
+- Không reset dùng thử khi xóa rồi tạo lại thiệp.
+
+### 24.2. Kiểm thử Basic
+
+- Thanh toán đúng 149.000đ.
+- Tạo tối đa 2 thiệp.
+- Không tạo được thiệp thứ 3.
+- Không áp dụng quota khách mời của Free.
+- Không hiển thị logo Lovea.
+- Tải thiệp dạng ảnh.
+- Nhập và xuất Excel.
+- Tùy chỉnh đường dẫn.
+- Thời hạn 2 năm chính xác.
+- Không tạo được link riêng khách mời.
+- Không truy cập chức năng VIP.
+
+### 24.3. Kiểm thử VIP
+
+- Thanh toán đúng 259.000đ.
+- Tạo tối đa 3 thiệp.
+- Không tạo được thiệp thứ 4.
+- Không hiển thị logo Lovea.
+- Không có thời hạn hết hạn tự động.
+- Tạo link riêng khách mời.
+- Tạo link hàng loạt.
+- Cá nhân hóa tên khách mời.
+- Thống kê nâng cao.
+- Khôi phục phiên bản.
+- Truy cập chức năng hỗ trợ kỹ thuật.
+
+### 24.4. Kiểm thử nâng cấp
+
+- Free sang Basic.
+- Free sang VIP.
+- Basic còn hiệu lực sang VIP.
+- Giá nâng cấp chính xác.
+- Không mất dữ liệu.
+- Không mất khách mời.
+- Không mất animation.
+- Không đổi URL ngoài ý muốn.
+- Cập nhật quota ngay sau thanh toán.
+- Xóa logo đúng thời điểm.
+- Cập nhật cache.
+- Không kích hoạt trùng.
+- Không kích hoạt khi chưa thanh toán.
+
+### 24.5. Kiểm thử thanh toán
+
+- Thanh toán thành công.
+- Thanh toán thất bại.
+- Thanh toán thiếu tiền.
+- Thanh toán thừa tiền.
+- Thanh toán sai nội dung.
+- Thanh toán trùng.
+- Webhook trùng.
+- Webhook giả mạo.
+- Đơn hàng hết hạn.
+- Mất kết nối.
+- Tải lại trang thanh toán.
+- Backend gặp lỗi trong quá trình kích hoạt gói.
+- Đối soát giao dịch.
+
+### 24.6. Kiểm thử Admin
+
+- Thay đổi giá.
+- Thay đổi nội dung bảng giá.
+- Thay đổi quyền lợi.
+- Vô hiệu hóa việc bán gói.
+- Kiểm tra lịch sử thay đổi.
+- Kiểm tra giao dịch.
+- Kiểm tra quyền Admin.
+- Kiểm tra Audit Log.
+- Không làm thay đổi trái phép quyền lợi của gói đã mua.
+
+### 24.7. Regression Testing
+
+Kiểm tra toàn bộ chức năng cũ có liên quan:
+
+- Đăng nhập.
+- Đăng xuất.
+- Trang chủ.
+- Danh sách mẫu thiệp.
+- Cửa sổ chi tiết mẫu.
+- Video demo.
+- Trình chỉnh sửa.
+- Thay ảnh nhanh.
+- Xem trước.
+- Bìa thiệp.
+- Animation.
+- Xuất bản.
+- Chia sẻ.
+- RSVP.
+- Quản lý khách mời.
+- Dashboard.
+- Admin/Owner.
+
+Kiểm thử các viewport Desktop, Tablet và Mobile.
+
+### 24.8. Kiểm thử sau cleanup
+
+Thực hiện lại:
+
+- Type Check.
+- Lint.
+- Unit Test.
+- Integration Test.
+- End-to-End Test.
+- Production Build.
+- Dependency Check.
+- Broken Import Check.
+- Broken Route Check.
+
+Không đánh dấu hoàn thành nếu build thất bại hoặc các chức năng quan trọng bị regression.
+
+---
+
+## XXV. TRÌNH TỰ TRIỂN KHAI
+
+Phase 1 — Audit source code.
+
+Phase 2 — Lập bản đồ toàn bộ chức năng liên quan.
+
+Phase 3 — Chuẩn hóa dữ liệu gói dịch vụ.
+
+Phase 4 — Database Migration.
+
+Phase 5 — Feature Entitlement System.
+
+Phase 6 — Quota và Expiration System.
+
+Phase 7 — API và Backend Guard.
+
+Phase 8 — Giao diện bảng giá.
+
+Phase 9 — Dashboard người dùng.
+
+Phase 10 — Tích hợp Editor.
+
+Phase 11 — Tích hợp quản lý khách mời.
+
+Phase 12 — Tích hợp logo Lovea.
+
+Phase 13 — Thanh toán SePay.
+
+Phase 14 — Nâng cấp gói.
+
+Phase 15 — Admin/Owner.
+
+Phase 16 — Bảo mật và tối ưu hiệu năng.
+
+Phase 17 — Kiểm thử chức năng.
+
+Phase 18 — Dọn dẹp code cũ.
+
+Phase 19 — Regression Testing.
+
+Phase 20 — Production Build và tổng kết.
+
+Không bỏ qua bước audit để sửa trực tiếp giao diện.
+
+Không thực hiện cleanup phá hủy dữ liệu trước khi hệ thống thay thế hoạt động ổn định.
+
+---
+
+## XXVI. TÀI LIỆU BÀN GIAO
+
+Sau khi triển khai, tạo tài liệu trong thư mục docs phù hợp với cấu trúc repository:
+
+1. PRICING_SYSTEM.md
+2. PLAN_ENTITLEMENTS.md
+3. PAYMENT_FLOW.md
+4. UPGRADE_FLOW.md
+5. PACKAGE_EXPIRATION.md
+6. ADMIN_PRICING_MANAGEMENT.md
+7. DATABASE_MIGRATION.md
+8. SECURITY_CHECKLIST.md
+9. TESTING_REPORT.md
+10. CODE_CLEANUP_REPORT.md
+
+Nội dung cần thể hiện:
+
+- Kiến trúc trước và sau khi triển khai.
+- Danh sách file đã sửa.
+- Danh sách file đã tạo.
+- Danh sách file đã xóa.
+- Các API đã thay đổi.
+- Các bảng Database đã thay đổi.
+- Danh sách chức năng đã hoàn thành.
+- Danh sách chức năng chưa hoàn thành.
+- Các dependency đã loại bỏ.
+- Các mã nguồn dư thừa đã loại bỏ.
+- Kết quả kiểm thử thực tế.
+- Các lỗi còn tồn tại.
+- Các rủi ro cần xử lý trước Production.
+- Hướng dẫn chạy trên localhost.
+- Hướng dẫn rollback.
+
+Không báo cáo kiểm thử thành công nếu chưa thực sự chạy kiểm thử.
+
+---
+
+## XXVII. TIÊU CHÍ HOÀN THÀNH
+
+Chỉ đánh dấu hoàn thành khi đáp ứng:
+
+- Website chỉ còn 3 gói Free, Basic và VIP.
+- Giá chính xác 0đ, 149.000đ và 259.000đ.
+- Free có 1 thiệp.
+- Basic có 2 thiệp.
+- VIP có 3 thiệp.
+- Free có thời hạn 3 ngày.
+- Basic có thời hạn 2 năm.
+- VIP không có thời hạn hết hạn tự động.
+- Free tối đa 20 khách mời mỗi thiệp.
+- Basic và VIP không giới hạn khách mời theo gói.
+- Logo Lovea chỉ bắt buộc đối với Free.
+- Link riêng từng khách mời chỉ dành cho VIP.
+- Hỗ trợ kỹ thuật theo gói chỉ dành cho VIP.
+- Không còn Priority Support.
+- Không còn QR nhận mừng cưới.
+- Không còn QR truy cập thiệp.
+- QR thanh toán SePay vẫn hoạt động.
+- Không còn xuất video thiệp.
+- Video demo và video cưới vẫn hoạt động.
+- Không còn phân nhóm khách mời.
+- Không còn mật khẩu bảo vệ thiệp.
+- Không còn phân cấp chất lượng ảnh tải xuống.
+- Giao diện bảng giá ngắn gọn, dễ hiểu.
+- Quyền lợi được kiểm tra tại Backend.
+- Thanh toán và nâng cấp được đồng bộ.
+- Admin/Owner quản lý được toàn bộ gói dịch vụ.
+- Không làm hỏng các mẫu thiệp.
+- Không làm mất animation.
+- Không làm mất dữ liệu hiện tại.
+- Không có mã nguồn cũ dư thừa đã được xác định an toàn để loại bỏ.
+- Production Build thành công.
+- Có tài liệu bàn giao và báo cáo kiểm thử.
+
+Hãy thực hiện trực tiếp trên repository hiện tại, không chỉ đưa ra lý thuyết hoặc kế hoạch.
+
+Nếu phát hiện chức năng đã tồn tại, ưu tiên tái sử dụng và hoàn thiện.
+
+Nếu phát hiện chức năng chưa tồn tại, triển khai đúng phạm vi đã xác định.
+
+Nếu có vấn đề chưa đủ dữ liệu để quyết định an toàn, ghi rõ trong báo cáo và không thực hiện thay đổi phá hủy dữ liệu.
+
+Mục tiêu cuối cùng là xây dựng một hệ thống bảng giá thực sự hoạt động, đồng bộ, dễ mở rộng, dễ bảo trì, an toàn và sẵn sàng triển khai Production.

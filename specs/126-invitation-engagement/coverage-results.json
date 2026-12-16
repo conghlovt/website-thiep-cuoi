@@ -1,0 +1,27 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "book": true,
+      "floating": true,
+      "buttons": [
+        "Xác nhận",
+        "Lời chúc"
+      ]
+    },
+    {
+      "width": 390,
+      "book": true,
+      "floating": true,
+      "buttons": [
+        "Xác nhận",
+        "Lời chúc"
+      ]
+    },
+    {
+      "legacyBook": true,
+      "legacyFloating": true
+    }
+  ],
+  "exceptions": []
+}

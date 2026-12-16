@@ -31,7 +31,7 @@ class InvitationVersionSafetyTest {
     final UserRepository users = mock(UserRepository.class);
     final InvitationVersions versions = new InvitationVersions(json, users, templates, mock(vn.thiepcuoi.media.repository.EditorMediaRepository.class));
     final InvitationRevisionStore history = mock(InvitationRevisionStore.class);
-    final WeddingInvitationService service = new WeddingInvitationService(invitations, new WeddingInvitationMapper(), templates, versions, history);
+    final WeddingInvitationService service = new WeddingInvitationService(invitations, new WeddingInvitationMapper(), templates, versions, history, mock(vn.thiepcuoi.plan.PlanEntitlementService.class));
     final UUID owner = UUID.randomUUID();
     WeddingInvitationEntity invitation;
 
@@ -51,7 +51,7 @@ class InvitationVersionSafetyTest {
         invitation.setEditorData("{\"engine\":\"CINELOVE_CANVAS_V1\",\"revision\":1,\"settings\":{\"giftEnabled\":false,\"qrBankAccounts\":[{\"accountNumber\":\"0123456789\"}]},\"designState\":{}}");
         when(invitations.findByIdAndUserId(invitation.getId(), owner)).thenReturn(Optional.of(invitation));
         when(invitations.save(any())).thenAnswer(call -> call.getArgument(0));
-        var template = new WeddingTemplateEntity(); template.setId(invitation.getTemplateId()); template.setTier("BASIC");
+        var template = new WeddingTemplateEntity(); template.setId(invitation.getTemplateId());
         when(templates.findById(template.getId())).thenReturn(Optional.of(template));
         var user = new UserEntity(); user.setPlanTier("PREMIUM");
         when(users.findById(owner)).thenReturn(Optional.of(user));
@@ -61,15 +61,17 @@ class InvitationVersionSafetyTest {
         assertThrows(ResourceNotFoundException.class, () -> service.saveDraft(UUID.randomUUID(), invitation.getId(), mock(SaveInvitationRequest.class)));
         verify(invitations, never()).save(any());
     }
-    @Test void enabledGiftWithoutAnyAccountCannotPublish() {
+    @Test void removedGiftFeatureCannotBlockPublication() {
         invitation.setEditorData("{\"engine\":\"CINELOVE_CANVAS_V1\",\"settings\":{\"giftEnabled\":true,\"giftConfirmed\":true,\"qrBankAccounts\":[]},\"designState\":{}}");
-        assertThrows(vn.thiepcuoi.common.exception.BusinessValidationException.class,()->service.publishInvitation(owner,invitation.getId(),new PublishInvitationRequest(1L,true)));
-        assertFalse(invitation.isPublished());verify(invitations,never()).save(any());
+        var published=service.publishInvitation(owner,invitation.getId(),new PublishInvitationRequest(1L,true));
+        var settings=json.readTree(json.readTree(published.publishedSnapshot()).path("editorData").asString()).path("settings");
+        assertFalse(settings.path("giftEnabled").asBoolean());
+        assertTrue(settings.path("qrBankAccounts").isEmpty());
     }
-    @Test void transferMemoMustFitTheConfiguredQrLimit() {
+    @Test void retiredGiftAccountDetailsAreNotPublished() {
         invitation.setEditorData("{\"engine\":\"CINELOVE_CANVAS_V1\",\"settings\":{\"giftEnabled\":true,\"giftConfirmed\":true,\"qrBankAccounts\":[{\"bankName\":\"QA\",\"accountHolder\":\"QA\",\"accountNumber\":\"666600001111\",\"transferNote\":\""+"x".repeat(26)+"\"}]},\"designState\":{}}");
-        assertThrows(vn.thiepcuoi.common.exception.BusinessValidationException.class,()->service.publishInvitation(owner,invitation.getId(),new PublishInvitationRequest(1L,true)));
-        verify(invitations,never()).save(any());
+        var published=service.publishInvitation(owner,invitation.getId(),new PublishInvitationRequest(1L,true));
+        assertFalse(published.publishedSnapshot().contains("666600001111"));
     }
 
     @Test void principalIsMandatoryEvenForDirectServiceCalls() {
@@ -83,10 +85,9 @@ class InvitationVersionSafetyTest {
         verify(invitations, never()).save(any());
     }
 
-    @Test void publishingFreeAccountCannotUsePaidTemplate() {
+    @Test void publishingFreeAccountCanUseEveryPublishedTemplate() {
         var free = new UserEntity(); free.setPlanTier("FREE"); when(users.findById(owner)).thenReturn(Optional.of(free));
-        assertThrows(AccessDeniedException.class, () -> service.publishInvitation(owner, invitation.getId(), new PublishInvitationRequest(1L, true)));
-        assertFalse(invitation.isPublished());
+        assertTrue(service.publishInvitation(owner, invitation.getId(), new PublishInvitationRequest(1L, true)).isPublished());
     }
 
     @Test void laterPrivateDraftNeverChangesPublicSnapshot() {
@@ -94,7 +95,7 @@ class InvitationVersionSafetyTest {
         String frozen = published.publishedSnapshot();
         var snapshot = json.readTree(frozen);
         assertFalse(snapshot.has("userId"));
-        assertTrue(json.readTree(snapshot.path("editorData").asText()).path("settings").path("qrBankAccounts").isEmpty());
+        assertTrue(json.readTree(snapshot.path("editorData").asString()).path("settings").path("qrBankAccounts").isEmpty());
         var edit = mock(SaveInvitationRequest.class);
         when(edit.expectedRevision()).thenReturn(1L); when(edit.groomName()).thenReturn("Private new groom");
         when(edit.isPublished()).thenReturn(false);

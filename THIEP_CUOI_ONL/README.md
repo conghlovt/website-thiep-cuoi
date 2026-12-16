@@ -45,8 +45,10 @@ Dev và preview dùng cùng cổng; chỉ chạy một chế độ mỗi ứng d
 
 Compose giữ tại đây, chỉ chạy PostgreSQL 16; named volume pgdata và project identity giữ nguyên. Không dùng `down -v` khi chuyển cấu trúc. Biến môi trường SERVER_PORT, DB_URL, CORS_ALLOWED_ORIGINS vẫn ưu tiên hơn giá trị mặc định.
 
-ZIP nguồn ở ../reference-assets/archives. fe/web/public/legacy là tài nguyên runtime đã có bản sửa; không giải nén lại trong migration. Catalog FE/BE có chênh lệch từ trước, không tự đồng bộ ghi đè.
+ZIP nguồn ở ../reference-assets/archives. fe/web/public/legacy là tài nguyên runtime đã có bản sửa; không giải nén lại trong migration. Catalog FE/BE hiện đã đối chiếu giống nhau với 157 mẫu; không tự đồng bộ ghi đè các sửa tài nguyên đã có.
 
 Mở [lovea.code-workspace](lovea.code-workspace) để review source theo ứng dụng. Xem [kiến trúc](docs/architecture.md), [mapping/rollback](docs/fe-be-restructure.md), [QA](tests/layout-qa/README.md), [Spec Kit](../AGENTS.md).
 
 Dọn code và tối ưu 05/12/2026: xem [những phần đã bỏ, phần được giữ và kết quả đo](docs/codebase-cleanup.md). Các công cụ audit là read-only; chỉ xóa theo manifest đã đối chiếu, không xóa tài nguyên thiệp vì thiếu import tĩnh.
+
+Gói dịch vụ 08/12/2026: [Free / Basic / VIP](docs/PRICING_SYSTEM.md), [thanh toán](docs/PAYMENT_FLOW.md), [quyền sử dụng](docs/PLAN_ENTITLEMENTS.md), [migration và rollback](docs/DATABASE_MIGRATION.md), [kết quả kiểm thử và giới hạn triển khai](docs/TESTING_REPORT.md). Giá và quyền lợi lấy từ backend; Premium chỉ giữ trong lịch sử giao dịch.

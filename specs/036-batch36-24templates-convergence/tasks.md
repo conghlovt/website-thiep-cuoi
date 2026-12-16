@@ -24,7 +24,7 @@
 
 - [x] T013 Diagnose and capture the 15 follow-up templates at both viewports.
 - [x] T014 Restore weekday rows for CL082/090/147 and frame CL096 countdown (FU001/005).
-- [x] T015 Repair CL108/089 readability and CL105 portrait labels and Our story placement (FU002).
+- [x] T015 Repair L108/089 readability and CL105 portrait labels and Our story placement (FU002).
 - [x] T016 Prevent first-touch hero replay for CL093/065/086/160 and verify the CL065 date (FU003).
 - [x] T017 Publish reviewed CL077 photo repairs and update image mappings (FU004).
 - [x] T018 Verify CL091 content visibility and retain its clear gift backdrop (FU006).

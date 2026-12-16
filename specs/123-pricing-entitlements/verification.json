@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-08",
+  "scope": "local implementation; no production deployment or real bank transfer",
+  "backend": {
+    "command": "LOVEA_DB_QA=true ./mvnw.cmd test",
+    "tests": 246,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "result": "BUILD SUCCESS",
+    "elapsed": "02:53"
+  },
+  "focusedBackend": {
+    "tests": 34,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "web": {
+    "build": "pass",
+    "lint": "0 errors; 12 warnings",
+    "auditProduction": {
+      "moderate": 5,
+      "high": 0,
+      "critical": 0
+    }
+  },
+  "admin": {
+    "build": "pass",
+    "lint": "0 errors; 0 warnings",
+    "auditProduction": {
+      "total": 0
+    }
+  },
+  "nodeTests": {
+    "guestCsv": 6,
+    "retiredImages": 1,
+    "failures": 0
+  },
+  "browserTests": [
+    "pricing-entitlements.browser.cjs",
+    "pricing-account.browser.cjs",
+    "pricing-owner.browser.cjs",
+    "pricing-http.browser.cjs",
+    "pricing-assets.browser.cjs",
+    "no-public-tier-labels.browser.cjs",
+    "template-artwork.browser.cjs"
+  ],
+  "viewports": [
+    390,
+    768,
+    1440
+  ],
+  "realHttpQa": {
+    "backendPort": 8095,
+    "schema": "pricing_live_20261208",
+    "backendStopped": true,
+    "schemaRemoved": true,
+    "responsesMocked": false
+  },
+  "workspaceIntegrity": "pass; 157 catalog demos; FE/BE catalogs equal; 4 pre-existing missing historical artifacts",
+  "graphify": "extract and HTML export complete; one TSX parser limitation verified with source reads and TypeScript build",
+  "handover": "THIEP_CUOI_ONL/docs/TESTING_REPORT.md"
+}

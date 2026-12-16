@@ -1,0 +1,93 @@
+{
+  "method": "Playwright glyph-center hit testing in editor, mocked account and blocked writes; overlays/animation can hide content, so results require visual confirmation.",
+  "rows": [
+    {
+      "code": "C61",
+      "results": [
+        {
+          "name": "fHygYzN2B6",
+          "photo": "xYo39j6aik",
+          "status": "measured",
+          "all": 64,
+          "covered": 0,
+          "hit": [],
+          "rect": {
+            "w": 400.390625,
+            "h": 78
+          },
+          "font": "30.4922px",
+          "outerStyle": "position:absolute;top:1812.13px;left:50.403px;width:402px;height:auto;z-index:0;cursor:default;transform:rotate(0deg)",
+          "photoStyle": "position: absolute; top: 1802.3px; left: 218.55px; width: 62px; height: 62px; z-index: 12; cursor: default; transform: rotate(0deg);",
+          "width": 402,
+          "scrollWidth": 402,
+          "scroll": 78,
+          "html": "<div style=\"height: auto; width: 100%; min-width: 20px; color: rgb(156, 90, 26); font-size: 30.4922px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: bold; font-family: &quot;Katty Diona&quot;; text-align: center; line-height: normal; letter-spacing: 0px; text-transform: none; text-decoration: none; font-style: normal; pointer-events: auto; overflow: hidden; word-break: normal; white-space: normal; overflow-wrap: anywhere;\" contenteditable=\"false\" data-cl-orig-style=\"height: auto; width: 100%; min-width: 20px; color: rgb(156, 90, 26); font-size: 48px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: bold; font-family: &quot;Katty Diona&quot;; text-align: center; line-height: normal; letter-spacing: 0px; text-transform: none; text-decoration: none; font-style: normal; pointer-events: none; overflow: hidden; word-break: break-word; white-space: pre-wrap;\" data-cl-orig-text=\"Văn Minh&nbsp; &nbsp;-&nbsp; &nbsp;Minh An\">Nguyen Duc Chien Cong Nguyen Hoang Minh&nbsp; &nbsp;-&nbsp; &nbsp;Nguyen Thi Bao Ngoc Khanh Phuong Anh</div>"
+        }
+      ]
+    },
+    {
+      "code": "C48",
+      "results": [
+        {
+          "name": "ZJ2fiWLKI1",
+          "photo": "6YknOcioVC",
+          "status": "measured",
+          "all": 31,
+          "covered": 1,
+          "hit": [
+            "DIV"
+          ],
+          "rect": {
+            "w": 281.265625,
+            "h": 52
+          },
+          "font": "23.5312px",
+          "outerStyle": "position:absolute;top:1208.42px;left:27.2px;width:282.4px;height:auto;z-index:2;cursor:default;transform:rotate(0deg)",
+          "photoStyle": "position: absolute; top: 1199.64px; left: 253.223px; width: 234.776px; height: 122.083px; z-index: 5; cursor: default; transform: rotate(0deg);",
+          "width": 282,
+          "scrollWidth": 282,
+          "scroll": 52,
+          "html": "<div style=\"height: auto; width: 100%; min-width: 20px; color: rgb(58, 74, 58); font-size: 23.5312px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: bold; font-family: &quot;Soul Note Display&quot;; text-align: left; line-height: normal; letter-spacing: 0px; text-transform: uppercase; text-decoration: none; font-style: normal; pointer-events: auto; overflow: hidden; word-break: normal; white-space: normal; overflow-wrap: anywhere;\" contenteditable=\"false\" data-cl-orig-style=\"height: auto; width: 100%; min-width: 20px; color: rgb(58, 74, 58); font-size: 48px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: bold; font-family: &quot;Soul Note Display&quot;; text-align: left; line-height: normal; letter-spacing: 0px; text-transform: uppercase; text-decoration: none; font-style: normal; pointer-events: none; overflow: hidden; word-break: break-word; white-space: pre-wrap;\" data-cl-orig-text=\"HẢI ĐĂNG\">NGUYEN DUC CHIEN CONG NGUYEN HOANG MINH</div>"
+        },
+        {
+          "name": "GAarz1mzC6",
+          "photo": "dbbbj-qj8W",
+          "status": "measured",
+          "all": 33,
+          "covered": 0,
+          "hit": [],
+          "rect": {
+            "w": 180.96875,
+            "h": 58
+          },
+          "font": "22.5469px",
+          "outerStyle": "position:absolute;top:3070.5px;left:295.95px;width:181.7px;height:auto;z-index:20;cursor:default;transform:rotate(0deg)",
+          "photoStyle": "position: absolute; top: 3018.33px; left: 77.2169px; width: 207.74px; height: 255.233px; z-index: 25; cursor: default; transform: rotate(348.877deg);",
+          "width": 182,
+          "scrollWidth": 182,
+          "scroll": 58,
+          "html": "<div style=\"height: auto; width: 100%; min-width: 20px; color: rgb(75, 83, 32); font-size: 22.5469px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: 500; font-family: HoaTay1; text-align: center; line-height: normal; letter-spacing: 0px; text-transform: none; text-decoration: none; font-style: normal; pointer-events: auto; overflow: hidden; word-break: normal; white-space: normal; overflow-wrap: anywhere;\" contenteditable=\"false\" data-cl-orig-style=\"height: auto; width: 100%; min-width: 20px; color: rgb(75, 83, 32); font-size: 48px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: 500; font-family: HoaTay1; text-align: center; line-height: normal; letter-spacing: 0px; text-transform: none; text-decoration: none; font-style: normal; pointer-events: none; overflow: hidden; word-break: break-word; white-space: pre-wrap;\" data-cl-orig-text=\"Hải Đăng\">Nguyen Duc Chien Cong Nguyen Hoang Minh</div>"
+        },
+        {
+          "name": "GAarz1mzC6",
+          "photo": "3vnzV4GeBs",
+          "status": "measured",
+          "all": 33,
+          "covered": 0,
+          "hit": [],
+          "rect": {
+            "w": 180.96875,
+            "h": 58
+          },
+          "font": "22.5469px",
+          "outerStyle": "position:absolute;top:3070.5px;left:295.95px;width:181.7px;height:auto;z-index:20;cursor:default;transform:rotate(0deg)",
+          "photoStyle": "position: absolute; top: 3177.19px; left: 206.5px; width: 200px; height: 149.787px; z-index: 50; cursor: default; transform: rotate(0deg);",
+          "width": 182,
+          "scrollWidth": 182,
+          "scroll": 58,
+          "html": "<div style=\"height: auto; width: 100%; min-width: 20px; color: rgb(75, 83, 32); font-size: 22.5469px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: 500; font-family: HoaTay1; text-align: center; line-height: normal; letter-spacing: 0px; text-transform: none; text-decoration: none; font-style: normal; pointer-events: auto; overflow: hidden; word-break: normal; white-space: normal; overflow-wrap: anywhere;\" contenteditable=\"false\" data-cl-orig-style=\"height: auto; width: 100%; min-width: 20px; color: rgb(75, 83, 32); font-size: 48px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: 500; font-family: HoaTay1; text-align: center; line-height: normal; letter-spacing: 0px; text-transform: none; text-decoration: none; font-style: normal; pointer-events: none; overflow: hidden; word-break: break-word; white-space: pre-wrap;\" data-cl-orig-text=\"Hải Đăng\">Nguyen Duc Chien Cong Nguyen Hoang Minh</div>"
+        }
+      ]
+    }
+  ]
+}

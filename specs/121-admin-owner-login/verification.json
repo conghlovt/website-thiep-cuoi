@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-07",
+  "feature": "121-admin-owner-login",
+  "backend": {"command": "LOVEA_DB_QA=true mvn verify", "suites": 36, "tests": 194, "failures": 0, "errors": 0, "skipped": 0, "packaged": true},
+  "admin": {"lint": true, "build": true, "productionGuard": true},
+  "webBuild": true,
+  "editorCsv": {"passed": 5, "failed": 0},
+  "mockedUi": {"passed": 11, "failed": 0},
+  "liveBrowser": {"passed": 9, "failed": 0, "apiResponses": 29, "viewports": [1440, 390], "mockedRoutes": false, "previewRevocationAndLogoutChecked": true},
+  "workspaceRestoration": {"passed": 12, "failed": 0, "routeVisits": 45, "originalPreviewRouteEntries": 19, "axeScans": 4, "axeViolations": 0, "productionPreviewChecked": true, "productionIncludesDemo": false},
+  "previewRemoval": {"removed": true, "entryDeleted": true, "developmentChecked": true, "viewports": [1440, 390], "runtimeErrors": 0, "seededModulesLoaded": 0, "authRegressionPassed": 11, "lint": true, "build": true, "productionGuard": true, "liveBackendRerunNeeded": false},
+  "workspaceIntegrity": {"exitCode": 0, "failures": 0, "preexistingHistoricalWarnings": 4},
+  "graph": {"refreshed": true, "htmlExported": true, "nodes": 3832, "edges": 10700},
+  "local": {"url": "http://localhost:5184/admin/login", "apiPort": 8093, "databaseVersion": 20, "ownerProvisioned": true, "passwordBrowserAccepted": true, "mfaEnrollmentLeftForUser": true, "pendingSmokeSessionRevoked": true},
+  "productionDeployed": false
+}

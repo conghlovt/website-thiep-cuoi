@@ -73,16 +73,22 @@ class LoveaBrandDatabaseTest {
                     statement.setString(4, "  {\"original\":\"revision evidence\",\"engine\":\"CINELOVE_CANVAS_V1\"}  ");
                     statement.executeUpdate();
                 }
-                var beforeTemplates = rows(connection, "SELECT (to_jsonb(t)-'source')::text FROM wedding_templates t ORDER BY id");
-                var beforeInvitations = rows(connection, "SELECT row_to_json(t)::text FROM wedding_invitations t ORDER BY id");
+                // V25 intentionally retires template classification; all artwork and identity fields remain unchanged.
+                String templateProjection = "SELECT (to_jsonb(t)-ARRAY['tier','source','admin_status','admin_config','admin_version','admin_published_version','admin_generated'])::text FROM wedding_templates t ORDER BY id";
+                String invitationProjection = "SELECT (to_jsonb(t)-ARRAY['admin_archived','admin_publish_error','entitlement_grant_id'])::text FROM wedding_invitations t ORDER BY id";
+                var beforeTemplates = rows(connection, templateProjection);
+                var beforeInvitations = rows(connection, invitationProjection);
                 var beforeRevisions = rows(connection, "SELECT row_to_json(t)::text FROM invitation_revisions t ORDER BY id");
-                var history = rows(connection, "SELECT version || ':' || checksum FROM flyway_schema_history WHERE success AND version IS NOT NULL ORDER BY installed_rank");
+                // Compare the migrations predating V17; later additive migrations are valid.
+                String priorMigrationHistory = "SELECT version || ':' || checksum FROM flyway_schema_history WHERE success "
+                        + "AND version IN ('1','2','3','4','5','6','7','8','9','10','11','12','13','14','15','16') ORDER BY installed_rank";
+                var history = rows(connection, priorMigrationHistory);
 
                 Flyway.configure().dataSource(url, user, password).defaultSchema(schema).schemas(schema).load().migrate();
-                assertEquals(beforeTemplates, rows(connection, "SELECT (to_jsonb(t)-'source')::text FROM wedding_templates t ORDER BY id"));
-                assertEquals(beforeInvitations, rows(connection, "SELECT row_to_json(t)::text FROM wedding_invitations t ORDER BY id"));
+                assertEquals(beforeTemplates, rows(connection, templateProjection));
+                assertEquals(beforeInvitations, rows(connection, invitationProjection));
                 assertEquals(beforeRevisions, rows(connection, "SELECT row_to_json(t)::text FROM invitation_revisions t ORDER BY id"));
-                assertEquals(history, rows(connection, "SELECT version || ':' || checksum FROM flyway_schema_history WHERE success AND version IS NOT NULL AND version <> '17' ORDER BY installed_rank"));
+                assertEquals(history, rows(connection, priorMigrationHistory));
                 assertEquals(List.of("2"), rows(connection, "SELECT count(*)::text FROM wedding_templates WHERE source='LOVEA'"));
                 assertEquals(List.of("CUSTOM"), rows(connection, "SELECT source FROM wedding_templates WHERE slug='brand-custom'"));
                 insertTemplate(connection, UUID.randomUUID(), "brand-new-default", null);
@@ -102,7 +108,7 @@ class LoveaBrandDatabaseTest {
                     assertEquals(200, response.statusCode());
                     var data = json.readTree(response.body()).path("data");
                     assertEquals(3, data.path("totalElements").asLong(), response.body());
-                    for (var item : data.path("items")) assertEquals("LOVEA", item.path("source").asText());
+                    for (var item : data.path("items")) assertEquals("LOVEA", item.path("source").asString());
                 }
             }
         } finally {

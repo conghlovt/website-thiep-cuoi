@@ -201,7 +201,7 @@ public final class OwnerSetupCommand {
         if (value == null || value.isNull()) {
             if (required) throw invalid("Email is required."); return "";
         }
-        if (!value.isString()) throw invalid("Setup text fields must be strings."); return value.asText();
+        if (!value.isString()) throw invalid("Setup text fields must be strings."); return value.asString();
     }
     private static boolean flag(JsonNode node, String field) {
         if (!node.has(field)) return false;

@@ -35,9 +35,15 @@ export function useAccountSession() {
     user,
     status,
     retry: notifyAccountSession,
-    logout: () => {
-      authService.logout();
-      notifyAccountSession();
+    logout: async (): Promise<boolean> => {
+      try {
+        await authService.logout();
+        notifyAccountSession();
+        return true;
+      } catch {
+        window.alert('Chưa thể đăng xuất an toàn. Vui lòng kiểm tra kết nối và thử lại.');
+        return false;
+      }
     },
   };
 }

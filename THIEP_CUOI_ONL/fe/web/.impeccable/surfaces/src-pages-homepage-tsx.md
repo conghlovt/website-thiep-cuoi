@@ -17,3 +17,13 @@ FORM: seed: none (pinned). Match supplied officialreference in scale, palette, s
 FINISH: inspect realrenders9widths and13regions, hashes +behavior/perfsamplesbeforeafter; shipfidelitymatrix, assetprovenance and honestremaininglimits, updateDESIGN and Graphify.
 
 Signature motion: existing dual-row remains sole continuous authoredmoment. Finite reveals only individual headings/images/cards outsidewall; never transform commonparents or cause conditionalremount. Reducedmotion preserves staticcontent and existingmanualrowsexperience.
+
+## Homepage collection fix — 08/12/2026
+
+Owner explicitly removed the R04 count/hover description, the mobile swipe/demo
+guidance and the visible pause/resume motion button. Keep the heading, “Xem tất cả
+mẫu”, two template rows, preview/select interactions and reduced-motion behavior.
+Home loads published templates asynchronously and passes the resolved catalog to
+the collection, hero links, intro count, editor preview, stories and FAQ. Pending
+or failed API reads must not become a permanent zero-template snapshot or a local
+catalog fallback; failures expose a retry action.

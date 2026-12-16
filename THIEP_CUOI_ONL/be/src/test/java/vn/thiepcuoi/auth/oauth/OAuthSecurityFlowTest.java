@@ -23,9 +23,12 @@ import org.springframework.web.util.UriComponentsBuilder;
 import vn.thiepcuoi.common.config.SecurityConfig;
 import vn.thiepcuoi.common.security.JwtAuthenticationFilter;
 import vn.thiepcuoi.common.security.JwtService;
+import vn.thiepcuoi.user.entity.UserEntity;
+import vn.thiepcuoi.user.repository.UserRepository;
 
 import java.util.List;
 import java.util.Map;
+import java.util.Optional;
 import java.util.UUID;
 import java.net.URLDecoder;
 import java.nio.charset.StandardCharsets;
@@ -48,7 +51,8 @@ class OAuthSecurityFlowTest {
             return new OAuthLoginHandlers(properties, accounts, handoff);
         }
         @Bean JwtService jwt() { return mock(JwtService.class); }
-        @Bean JwtAuthenticationFilter jwtFilter(JwtService jwt) { return new JwtAuthenticationFilter(jwt); }
+        @Bean UserRepository users() { return mock(UserRepository.class); }
+        @Bean JwtAuthenticationFilter jwtFilter(JwtService jwt, UserRepository users) { return new JwtAuthenticationFilter(jwt, users, org.mockito.Mockito.mock(vn.thiepcuoi.common.security.RevokedCustomerTokens.class)); }
         @Bean ProbeController probeController() { return new ProbeController(); }
     }
     @RestController static class ProbeController {
@@ -67,6 +71,15 @@ class OAuthSecurityFlowTest {
         mvc = MockMvcBuilders.webAppContextSetup(context).addFilters(context.getBean(FilterChainProxy.class)).build();
     }
     @AfterEach void close() { if (context != null) context.close(); }
+
+    private void authenticateBearer() {
+        UUID id = UUID.randomUUID();
+        UserEntity user = new UserEntity(); user.setId(id); user.setRole("USER");
+        var jwt = context.getBean(JwtService.class);
+        when(jwt.validateToken("valid-test-jwt")).thenReturn(true);
+        when(jwt.extractUserId("valid-test-jwt")).thenReturn(id);
+        when(context.getBean(UserRepository.class).findById(id)).thenReturn(Optional.of(user));
+    }
 
     @Test void authorizationRedirectIncludesBoundStateNonceAndConfiguredCallback() throws Exception {
         var result = mvc.perform(get("/oauth2/authorization/google")).andReturn();
@@ -123,8 +136,7 @@ class OAuthSecurityFlowTest {
         session.setAttribute(HttpSessionSecurityContextRepository.SPRING_SECURITY_CONTEXT_KEY,
                 new SecurityContextImpl(new UsernamePasswordAuthenticationToken("oauth-user", null, List.of())));
         assertEquals(401, mvc.perform(get("/api/private-oauth-test").session(session)).andReturn().getResponse().getStatus());
-        var jwt = context.getBean(JwtService.class); when(jwt.validateToken("valid-test-jwt")).thenReturn(true);
-        when(jwt.extractUserId("valid-test-jwt")).thenReturn(UUID.randomUUID());
+        authenticateBearer();
         assertEquals(200, mvc.perform(get("/api/private-oauth-test").header("Authorization", "Bearer valid-test-jwt"))
                 .andReturn().getResponse().getStatus());
     }
@@ -139,9 +151,7 @@ class OAuthSecurityFlowTest {
         assertEquals("true", preflight.getResponse().getHeader("Access-Control-Allow-Credentials"));
         assertTrue(preflight.getResponse().getHeader("Access-Control-Allow-Methods").contains("POST"));
 
-        var jwt = context.getBean(JwtService.class);
-        when(jwt.validateToken("valid-test-jwt")).thenReturn(true);
-        when(jwt.extractUserId("valid-test-jwt")).thenReturn(UUID.randomUUID());
+        authenticateBearer();
         var response = mvc.perform(get("http://127.0.0.1:8093/api/private-oauth-test")
                 .header("Origin", "https://lovea.example")
                 .header("Authorization", "Bearer valid-test-jwt")).andReturn().getResponse();
@@ -160,11 +170,11 @@ class OAuthSecurityFlowTest {
         verifyNoInteractions(context.getBean(OAuthAccountService.class));
     }
 
-    @Test void localDevelopmentOriginPatternStillWorksOutsideConfiguredPorts() throws Exception {
+    @Test void unconfiguredLocalPortCannotPassCors() throws Exception {
         var response = mvc.perform(options("http://127.0.0.1:8093/api/v1/auth/oauth/exchange")
                 .header("Origin", "http://localhost:6300")
                 .header("Access-Control-Request-Method", "POST")).andReturn().getResponse();
-        assertEquals(200, response.getStatus());
-        assertEquals("http://localhost:6300", response.getHeader("Access-Control-Allow-Origin"));
+        assertEquals(403, response.getStatus());
+        assertNull(response.getHeader("Access-Control-Allow-Origin"));
     }
 }

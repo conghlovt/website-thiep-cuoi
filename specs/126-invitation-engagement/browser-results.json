@@ -1,0 +1,146 @@
+{
+  "results": [
+    {
+      "template": 1,
+      "bride": true,
+      "groom": true,
+      "linked": 2
+    },
+    {
+      "template": 17,
+      "bride": true,
+      "groom": true,
+      "linked": 3
+    },
+    {
+      "template": 44,
+      "bride": true,
+      "groom": true,
+      "linked": 2
+    },
+    {
+      "nameSync": [
+        {
+          "id": "gGIGEA6OsO",
+          "field": "brideName",
+          "text": "Nguyễn Thanh Hà"
+        },
+        {
+          "id": "qwGJp4zhBD",
+          "field": "groomName",
+          "text": "Trần Minh Đức"
+        },
+        {
+          "id": "nH7HtbJpq4",
+          "field": "groomName",
+          "text": "Trần Minh Đức"
+        },
+        {
+          "id": "JBgwRLwkbL",
+          "field": "brideName",
+          "text": "Nguyễn Thanh Hà"
+        },
+        {
+          "id": "Z5yYxBQgzB",
+          "field": "brideName",
+          "text": "Nguyễn Thanh Hà"
+        },
+        {
+          "id": "PKNdPfREuu",
+          "field": "groomName",
+          "text": "Trần Minh Đức"
+        },
+        {
+          "id": "iPjImtIlr4",
+          "field": "brideName",
+          "text": "Nguyễn Thanh Hà"
+        },
+        {
+          "id": "vbVsmkFNC_",
+          "field": "groomName",
+          "text": "Trần Minh Đức"
+        }
+      ]
+    },
+    {
+      "previewBounds": {
+        "frame": {
+          "left": 524,
+          "right": 916,
+          "top": 163,
+          "bottom": 968
+        },
+        "tools": {
+          "left": 613.0625,
+          "right": 826.9375,
+          "top": 901,
+          "bottom": 955
+        }
+      }
+    },
+    {
+      "width": 1440
+    },
+    {
+      "width": 1440,
+      "bookWidth": 500,
+      "bookTop": 85,
+      "scrollTop": 8330,
+      "scrollHeight": 9330,
+      "clientHeight": 1000,
+      "iframeWidth": 1440,
+      "overflow": 1440,
+      "buttons": [
+        "Xác nhận",
+        "Lời chúc"
+      ],
+      "messages": 4
+    },
+    {
+      "width": 390,
+      "bookWidth": 390,
+      "bookTop": -0.25,
+      "scrollTop": 6570,
+      "scrollHeight": 7857,
+      "clientHeight": 1000,
+      "iframeWidth": 390,
+      "overflow": 390,
+      "buttons": [
+        "Xác nhận",
+        "Lời chúc"
+      ],
+      "messages": 4
+    },
+    {
+      "detection": {
+        "crop": {
+          "x": 0.5309917355371898,
+          "y": 0.5,
+          "zoom": 1,
+          "imageAspect": 0.7574850299401198,
+          "frameAspect": 0.7333333333333333
+        },
+        "faceCount": 1,
+        "detectionFailed": false
+      }
+    },
+    {
+      "payload": {
+        "needsShuttle": false,
+        "wishOnly": true,
+        "invitationId": "qa-126",
+        "guestToken": "private-guest-token",
+        "respondentName": "Người gửi thử",
+        "wishMessage": "Lời chúc chờ duyệt",
+        "attendanceStatus": "NONE",
+        "attendeeCount": 0
+      },
+      "unapprovedLeaked": false
+    },
+    {
+      "failureVisible": "Không gửi được. Hãy thử lại.",
+      "keptText": "Lời chúc thử lại"
+    }
+  ],
+  "exceptions": []
+}

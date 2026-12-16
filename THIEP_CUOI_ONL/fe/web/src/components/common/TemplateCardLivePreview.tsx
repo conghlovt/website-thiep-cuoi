@@ -1,3 +1,5 @@
+import { TemplateFrame } from './TemplateFrame';
+import { loadPreviewModules } from './previewModules';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Pause, Play, RotateCcw } from 'lucide-react';
 import type { WeddingTemplate } from '../../types/domain';
@@ -6,6 +8,8 @@ import type { TemplatePreviewMetadata } from './templatePreviewMetadata';
 import { PublicInvitationEngagement } from '../../features/invitation/PublicInvitationEngagement';
 import { createDefaultPageSettings } from '../../features/lovea-editor/loveaAutosave';
 import './card-preview/card-preview.css';
+
+const previewRootSelector = '#root-page-container,[data-autoscroll-root],[data-cd-scroll-container],.node';
 
 /** Same source document and opening engine as the editor and published invitation. */
 export function TemplateCardLivePreview({ template, mode = 'card', active = true, onPhaseChange, onMetadata }: {
@@ -45,19 +49,19 @@ export function TemplateCardLivePreview({ template, mode = 'card', active = true
     return () => clearTimeout(timeout);
   }, [attempt]);
 
+  const started = useRef<Document | null>(null);
   const initialize = async (frame: HTMLIFrameElement) => {
+    const doc = frame.contentDocument;
+    if (doc && started.current === doc) return;
+    started.current = doc;
     const version = ++generation.current;
     cleanup.current?.(); control.current = null;
-    const doc = frame.contentDocument;
-    if (!doc?.defaultView || !doc.querySelector('#root-page-container,[data-autoscroll-root],[data-cd-scroll-container],.node')) throw Error('Không tải được tài liệu thiệp.');
-    const [runtime, opening, guard] = await Promise.all([
-      import('../../features/invitation/templateDomSync'),
-      import('../../features/invitation/sourceOpening'),
-      import('../../features/invitation/demoFormGuard'),
-    ]);
+    if (!doc?.defaultView || !doc.querySelector(previewRootSelector)) throw Error('Không tải được tài liệu thiệp.');
+    const [runtime, opening, guard, bridge, metadata] = await loadPreviewModules(mode === 'detail');
     if (version !== generation.current || !frame.isConnected || frame.contentDocument !== doc) return;
     runtime.cleanTemplateWatermarks(doc);
     runtime.restoreEnvelope(doc);
+    bridge?.bindLoveaGiftQrInteractions(doc, engagementSettings);
     const releaseReveals = runtime.setupLoveaCinematicReveals(doc, false, template.originalSlug, mode === 'card');
     const releaseForms = guard.installDemoFormGuard(doc);
     const root = runtime.getTemplateScrollRoot(doc);
@@ -159,19 +163,18 @@ export function TemplateCardLivePreview({ template, mode = 'card', active = true
       owner?.removeEventListener('card-preview-step', step);
     };
     // Decode only the visible cover resources; the source keeps its lazy interior loading.
-    await Promise.race([Promise.all([doc.fonts.ready.catch(() => {}), ...Array.from(doc.images).filter(image => {
-      const bounds = image.getBoundingClientRect(); return bounds.width > 0 && bounds.height > 0 && bounds.top < root.clientHeight;
+    if (mode === 'card') await Promise.race([Promise.all([doc.fonts.ready.catch(() => {}), ...Array.from(doc.images).filter(image => {
+      const bounds = image.getBoundingClientRect(); return bounds.width > 0 && bounds.height > 0 && bounds.bottom > 0 && bounds.top < root.clientHeight;
     }).slice(0, 8).map(image => image.decode().catch(() => {}))]), new Promise(resolve => doc.defaultView!.setTimeout(resolve, 2000))]);
     if (disposed || version !== generation.current) return;
-    if (mode === 'detail' && onMetadata) {
-      const metadata = await import('./templatePreviewMetadata');
-      if (disposed || version !== generation.current) return;
-      onMetadata(metadata.readTemplatePreviewMetadata(doc));
-    }
+    if (metadata && onMetadata) onMetadata(metadata.readTemplatePreviewMetadata(doc));
     setReady(true);
     if (mode === 'card') open();
   };
   const fail = () => { cleanup.current?.(); control.current = null; setReady(false); change('ERROR'); };
+  useEffect(() => {
+    if (mode === 'detail') void loadPreviewModules(true).catch(() => {});
+  }, [mode]);
   const toggle = () => {
     if (phase === 'LOADING') { if (ready) control.current?.open(); return; }
     if (phase === 'COMPLETED') { setReady(false); setPlaying(false); change('LOADING'); setAttempt(value => value + 1); }
@@ -179,10 +182,10 @@ export function TemplateCardLivePreview({ template, mode = 'card', active = true
     else control.current?.open();
   };
   return <div ref={viewport} className={`card-interior-viewport ${mode === 'detail' ? 'card-live-detail' : ''}`} data-ready={ready} data-live-preview-phase={phase}>
-    {phase !== 'ERROR' && <iframe ref={engagementFrame} key={attempt} src={template.demoUrl} title={`Xem thiệp ${template.name}`} sandbox="allow-scripts allow-same-origin"
+    {phase !== 'ERROR' && <TemplateFrame frameRef={engagementFrame} early={mode === 'detail'} key={attempt} src={template.demoUrl} title={`Xem thiệp ${template.name}`} sandbox="allow-scripts allow-same-origin"
       aria-hidden={mode === 'card' ? true : undefined} tabIndex={mode === 'card' ? -1 : 0}
       className="card-interior-frame" data-card-preview-frame={template.originalSlug}
-      onLoad={event => { void initialize(event.currentTarget).catch(fail); }} onError={fail} />}
+      onReady={frame => { void initialize(frame).catch(fail); }} onError={fail} />}
     {!ready && <span className="card-preview-status" role={phase === 'ERROR' ? 'alert' : 'status'}>
       {phase === 'ERROR' ? 'Chưa tải được thiệp. Chạm để thử lại.' : 'Đang tải bìa thiệp…'}
       {phase === 'ERROR' && mode === 'detail' && <button type="button" onClick={() => { change('LOADING'); setAttempt(value => value + 1); }}>Thử lại</button>}
@@ -194,6 +197,6 @@ export function TemplateCardLivePreview({ template, mode = 'card', active = true
       </button>}
 
     </>}
-    <PublicInvitationEngagement key={attempt} settings={engagementSettings} iframe={engagementFrame} ready={ready && active} floating={mode !== 'detail'} demo />
+    <PublicInvitationEngagement key={`engagement-${attempt}`} settings={engagementSettings} iframe={engagementFrame} ready={ready && active} floating={mode !== 'detail'} demo />
   </div>;
 }

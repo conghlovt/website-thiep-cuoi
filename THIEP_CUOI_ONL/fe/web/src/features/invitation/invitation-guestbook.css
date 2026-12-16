@@ -7,3 +7,121 @@
 @container(max-width:360px){.invitation-guestbook{padding:32px 16px}.guestbook-messages li{padding:16px}}
 
 [data-lovea-guestbook] :where(p,label,input,textarea,li,strong,button){font-family:var(--guest-body-font,system-ui),sans-serif!important}
+
+/* A single reading column fits the invitation and keeps the form easy to use. */
+.invitation-guestbook { padding: 44px 24px 48px; }
+.invitation-guestbook header { margin-bottom: 28px; }
+.invitation-guestbook .guestbook-emblem {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin: 0 auto;
+  border: 1px solid color-mix(in srgb, var(--guest-accent, #790c24) 20%, white);
+  border-radius: 50%;
+  color: var(--guest-accent, #790c24);
+  background: #fff;
+}
+.invitation-guestbook h2 { margin: 14px 0 8px; font-size: var(--guest-heading-size, clamp(30px, 7cqi, 42px)); }
+.invitation-guestbook header p { margin: 8px 0; font-size: 14px; line-height: 1.6; }
+.guestbook-columns { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+.guestbook-columns form {
+  gap: 14px;
+  padding: 20px;
+  border: 1px solid color-mix(in srgb, var(--guest-accent, #790c24) 15%, white);
+  border-radius: 12px;
+  background: #fff;
+}
+.guestbook-columns textarea { min-height: 120px; }
+.guestbook-columns form > button { min-height: 48px; }
+.guestbook-wall { min-width: 0; }
+.guestbook-wall h3 { margin: 0 0 10px; color: #49383e; font: 600 14px/1.5 var(--guest-body-font, system-ui), sans-serif; }
+.guestbook-messages { border-radius: 12px; max-height: 420px; }
+.guestbook-messages li { padding: 16px 18px; }
+.guestbook-messages li strong { color: var(--guest-accent, #790c24); }
+@container (min-width: 700px) {
+  .invitation-guestbook { padding: 60px 40px; }
+  .guestbook-columns { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; }
+}
+@container (max-width: 360px) {
+  .invitation-guestbook { padding: 32px 16px; }
+  .guestbook-columns form { padding: 16px; }
+}
+
+/* Carry the invitation's own color and lettering into the guestbook. */
+[data-lovea-guestbook] { background: color-mix(in srgb, var(--guest-accent, #790c24) 7%, #fffdf9); }
+.invitation-guestbook { padding: 52px 24px 56px; }
+.invitation-guestbook header { max-width: 360px; margin-bottom: 28px; }
+.invitation-guestbook .guestbook-emblem { width: 42px; height: 42px; background: transparent; border-color: color-mix(in srgb, var(--guest-accent) 35%, white); }
+.invitation-guestbook h2 { margin: 14px 0 10px; font-size: var(--guest-heading-size, clamp(34px, 9cqi, 50px)); line-height: 1.15; }
+.invitation-guestbook header::after { content: ''; display: block; width: 48px; height: 1px; margin: 22px auto 0; background: var(--guest-accent); opacity: .45; }
+.guestbook-columns form { padding: 22px; border: 0; border-radius: 12px; background: color-mix(in srgb, var(--guest-accent) 2%, white); box-shadow: 0 8px 26px color-mix(in srgb, var(--guest-accent) 9%, transparent); }
+.guestbook-columns input, .guestbook-columns textarea { border-color: color-mix(in srgb, var(--guest-accent) 22%, white); background: transparent; }
+.guestbook-wall h3 { color: var(--guest-accent); }
+.guestbook-messages { background: transparent; border: 0; border-radius: 0; scrollbar-color: color-mix(in srgb, var(--guest-accent) 35%, white) transparent; }
+.guestbook-messages li { padding: 16px 0; border-color: color-mix(in srgb, var(--guest-accent) 18%, transparent); }
+.guestbook-messages > .guestbook-empty, .guestbook-messages > p { padding: 14px 0; }
+@container (max-width: 360px) { .invitation-guestbook { padding: 40px 18px 48px; } .guestbook-columns form { padding: 18px; } }
+
+/* A quiet writing surface followed by a readable collection of wishes. */
+[data-lovea-guestbook] { padding-bottom: 40px; background: color-mix(in srgb, var(--guest-accent, #790c24) 5%, #fffdfb); }
+.invitation-guestbook { padding: 48px 24px 56px; }
+.invitation-guestbook header { margin-bottom: 24px; }
+.invitation-guestbook .guestbook-emblem { width: 38px; height: 38px; border: 0; background: color-mix(in srgb, var(--guest-accent) 10%, white); }
+.invitation-guestbook .guestbook-emblem svg { width: 19px; height: 19px; }
+.invitation-guestbook h2 { margin: 12px 0 8px; }
+.invitation-guestbook header p { max-width: 310px; margin: 8px auto; font-size: 13px; }
+.invitation-guestbook .guestbook-demo { font-size: 12px; }
+.invitation-guestbook header::after { margin-top: 18px; }
+.guestbook-columns { gap: 32px; }
+.guestbook-columns form { gap: 14px; padding: 22px; background: #fff; box-shadow: 0 8px 30px color-mix(in srgb, var(--guest-accent) 8%, transparent); }
+.guestbook-columns label { color: #42383a; font-size: 13px; font-weight: 600; }
+.guestbook-columns label span { color: var(--guest-accent); }
+.guestbook-columns input, .guestbook-columns textarea { margin-top: 7px; padding: 11px 12px; border: 1px solid color-mix(in srgb, var(--guest-accent) 20%, #e4e0df); border-radius: 8px; background: color-mix(in srgb, var(--guest-accent) 2%, white); caret-color: var(--guest-accent); }
+.guestbook-columns textarea { min-height: 96px; }
+.guestbook-columns form > button { margin-top: 2px; font-size: 14px; }
+.guestbook-columns form > button:hover:not(:disabled) { filter: brightness(.92); }
+.guestbook-wall h3 { margin: 0 0 14px; font-size: 15px; }
+.guestbook-messages ul { display: grid; gap: 10px; }
+.guestbook-messages li { display: flex; gap: 12px; padding: 15px; border: 0; border-radius: 12px; background: color-mix(in srgb, var(--guest-accent) 2%, white); }
+.guestbook-messages li > div { min-width: 0; }
+.guestbook-messages li strong { display: block; color: #3e3033; font-size: 13px; }
+.guestbook-messages li p { margin-top: 4px; color: #5d5052; font-size: 13px; line-height: 1.55; }
+.guestbook-avatar { display: grid; place-items: center; flex: none; width: 34px; height: 34px; border-radius: 50%; color: var(--guest-accent); background: color-mix(in srgb, var(--guest-accent) 11%, white); font: 600 14px/1 var(--guest-body-font, system-ui), sans-serif; }
+@container (max-width: 360px) { .invitation-guestbook { padding: 40px 18px 48px; } .guestbook-columns form { padding: 18px; } }
+
+/* A light, contemporary invitation to leave a message. */
+[data-lovea-guestbook] { background: color-mix(in srgb, var(--guest-accent, #790c24) 6%, #fffdfa); }
+.invitation-guestbook { padding: 48px 24px 56px; }
+.invitation-guestbook header { max-width: 380px; margin: 0 auto 30px; text-align: center; }
+.invitation-guestbook .guestbook-emblem { width: 44px; height: 44px; margin: 0 auto 8px; color: var(--guest-accent); border: 1px solid color-mix(in srgb, var(--guest-accent) 24%, white); background: transparent; }
+.invitation-guestbook h2 { margin: 10px 0 8px; color: var(--guest-accent); font: 400 var(--guest-heading-size, clamp(38px, 9cqi, 52px))/1.2 var(--guest-heading-font, Georgia), serif; }
+.invitation-guestbook header p { max-width: 320px; margin: 8px auto; color: #5d4b50; font-size: 14px; }
+.invitation-guestbook .guestbook-demo { font-size: 12px; }
+.invitation-guestbook header::after { width: 40px; margin: 22px auto 0; background: var(--guest-accent); opacity: .4; }
+.guestbook-columns { gap: 32px; }
+.guestbook-columns form { gap: 15px; padding: 24px; border-radius: 16px; background: #fff; box-shadow: 0 10px 32px color-mix(in srgb, var(--guest-accent) 9%, transparent); }
+.guestbook-form-title { margin: 0 0 2px; color: #392b30; font: 650 17px/1.4 var(--guest-body-font, system-ui), sans-serif; }
+.guestbook-columns label { color: #44383b; font-size: 14px; }
+.guestbook-columns input, .guestbook-columns textarea { background: #fff; border-color: color-mix(in srgb, var(--guest-accent) 22%, #e4deda); caret-color: var(--guest-accent); }
+.guestbook-columns input:focus, .guestbook-columns textarea:focus { border-color: var(--guest-accent); }
+.guestbook-columns form > button { min-height: 48px; }
+.guestbook-wall h3 { display: flex; align-items: center; gap: 12px; color: #392b30; font: 650 16px/1.4 var(--guest-body-font, system-ui), sans-serif; }
+.guestbook-wall h3::after { content: ''; flex: 1; height: 1px; background: color-mix(in srgb, var(--guest-accent) 20%, transparent); }
+.guestbook-messages ul { gap: 10px; }
+.guestbook-messages li { padding: 16px; background: #fff; border-radius: 12px; }
+.guestbook-messages li strong { color: #392b30; font-size: 14px; }
+.guestbook-messages li p { color: #5d4b50; font-size: 14px; }
+.guestbook-avatar { color: var(--guest-accent); background: color-mix(in srgb, var(--guest-accent) 10%, white); }
+@container (min-width: 700px) {
+  .invitation-guestbook { padding: 60px 40px; }
+  .guestbook-columns { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: start; }
+  .guestbook-messages { max-height: 440px; }
+}
+@container (max-width: 360px) { .invitation-guestbook { padding: 38px 16px 48px; } .guestbook-columns form { padding: 20px; } }
+
+/* Some archived invitations constrain their scrolling root to phone width. */
+@media (min-width: 700px) {
+  .pc-content:has([data-lovea-guestbook]), #app-view-index:has([data-lovea-guestbook]) { width: 100% !important; max-width: none !important; }
+  .pc-content:has([data-lovea-guestbook]) #root-page-container { max-width: 500px; margin-inline: auto; }
+}

@@ -13,15 +13,19 @@ const SETTINGS_TABS = [
 export function SettingsPaymentsPage() {
   const { state, updatePaymentSettings } = useAdminStore();
   const [form, setForm] = useState(state.settings.payments);
+  const [fee, setFee] = useState(String(state.settings.payments.gatewayFeePercent));
+  const [days, setDays] = useState(String(state.settings.payments.refundWindowDays));
   const [reason, setReason] = useState('');
 
   useEffect(() => {
     setForm(state.settings.payments);
+    setFee(String(state.settings.payments.gatewayFeePercent));
+    setDays(String(state.settings.payments.refundWindowDays));
   }, [state.settings.payments]);
 
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
-    void updatePaymentSettings({ ...form, reason });
+    void updatePaymentSettings({ ...form, gatewayFeePercent: Number(fee), refundWindowDays: Number(days), reason });
   };
 
   return (
@@ -38,7 +42,7 @@ export function SettingsPaymentsPage() {
       </div>
 
       <form onSubmit={handleSubmit} className="glass-panel p-5 sm:p-6 space-y-6 max-w-4xl">
-        <label className="block text-xs font-semibold">Lý do thay đổi<input required value={reason} onChange={event => setReason(event.target.value)} className="glass-input block w-full mt-2 px-3 py-2 text-sm" maxLength={1000} /></label>
+        <label className="block text-xs font-semibold">Lý do thay đổi<input required value={reason} onChange={event => setReason(event.target.value)} className="glass-input block w-full mt-2 px-3 py-2 text-sm" maxLength={500} /></label>
         <div>
           <div className="flex items-center justify-between gap-3 mb-4">
             <h2 className="text-lg font-semibold">Tài khoản nhận chuyển khoản VietQR</h2>
@@ -94,6 +98,7 @@ export function SettingsPaymentsPage() {
 
         <div className="pt-5 border-t space-y-4" style={{ borderColor: 'var(--lg-hairline)' }}>
           <h2 className="text-lg font-semibold">Webhook tự động & Phí giao dịch</h2>
+          <p className="text-sm">Để tạo đơn VietQR, hãy điền đủ mã BIN, ngân hàng, số tài khoản và chủ tài khoản. Khi tắt SePay, quản trị viên cần kiểm tra chứng từ để xác nhận đơn mới.</p>
           <label className="inline-flex items-center gap-2.5 text-sm cursor-pointer">
             <input
               type="checkbox"
@@ -116,31 +121,30 @@ export function SettingsPaymentsPage() {
             </div>
 
             <div>
-              <label htmlFor="field-settingspaymentspage-6" className="block text-xs font-semibold mb-1.5">Phí cổng thanh toán (%)</label>
+              <label htmlFor="field-settingspaymentspage-6" className="block text-xs font-semibold mb-1.5">Phí cổng dự kiến (%)</label>
               <input id="field-settingspaymentspage-6"
                 type="number"
-                step="0.1"
+                step="0.01"
+                required
                 min={0}
                 max={10}
-                value={form.gatewayFeePercent}
-                onChange={(e) =>
-                  setForm((f) => ({ ...f, gatewayFeePercent: Number(e.target.value) || 0 }))
-                }
+                value={fee}
+                onChange={e => setFee(e.target.value)}
                 className="glass-input w-full px-3.5 py-2 text-sm tabular-nums"
               />
             </div>
           </div>
 
+          <p className="text-sm">Phí ước tính chỉ hiển thị trong quản trị. Đơn mới áp dụng tài khoản nhận, mức phí dự kiến và thời hạn hoàn tiền tại lúc tạo đơn.</p>
           <div className="max-w-xs">
             <label htmlFor="field-settingspaymentspage-7" className="block text-xs font-semibold mb-1.5">Thời hạn hỗ trợ hoàn tiền (ngày)</label>
             <input id="field-settingspaymentspage-7"
               type="number"
               min={1}
-              max={60}
-              value={form.refundWindowDays}
-              onChange={(e) =>
-                setForm((f) => ({ ...f, refundWindowDays: Number(e.target.value) || 7 }))
-              }
+              max={365}
+              required
+              value={days}
+              onChange={e => setDays(e.target.value)}
               className="glass-input w-full px-3.5 py-2 text-sm tabular-nums"
             />
           </div>

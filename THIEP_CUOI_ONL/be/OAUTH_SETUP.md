@@ -11,7 +11,7 @@
 | Google redirect URI | `http://localhost:5183/login/oauth2/code/google` |
 | Frontend sau đăng nhập | `http://localhost:5183/dang-nhap?oauth=success` |
 
-Chọn cùng hostname `localhost` cho trình duyệt, FE và BE; không trộn với `127.0.0.1`. `OAUTH_FRONTEND_URL` và `OAUTH_CALLBACK_ORIGIN` phải là origin tuyệt đối, không có path/query/fragment. Callback đi qua public origin frontend rồi Vite proxy tới backend; nó được tạo từ cấu hình, không suy ra từ Host/header do trình duyệt gửi. Vite proxy `/api`, `/oauth2` và `/login/oauth2` giúp trình duyệt chỉ dùng một public origin. Backend vẫn chạy cổng 8093.
+Chọn cùng hostname `localhost` cho trình duyệt, FE và BE; không trộn với `127.0.0.1`. `OAUTH_FRONTEND_URL` và `OAUTH_CALLBACK_ORIGIN` phải là origin tuyệt đối, không có path/query/fragment. Callback đi qua public origin frontend rồi Vite proxy tới backend; nó được tạo từ cấu hình, không suy ra từ Host/header do trình duyệt gửi. Vite proxy `/api`, `/oauth2` và `/login/oauth2` giúp trình duyệt chỉ dùng một public origin. Backend vẫn chạy cổng 8093. Cookie phiên dùng tên `LOVEA_SESSION` để tránh đụng `JSESSIONID` của ứng dụng khác trên cùng hostname `localhost` (cookie không phân biệt cổng).
 
 ## 2. Tạo khóa Google
 

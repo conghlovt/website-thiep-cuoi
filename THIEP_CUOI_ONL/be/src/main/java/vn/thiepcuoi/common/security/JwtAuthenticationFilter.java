@@ -24,10 +24,12 @@ public class JwtAuthenticationFilter extends OncePerRequestFilter {
 
     private final JwtService jwtService;
     private final UserRepository users;
+    private final RevokedCustomerTokens revokedTokens;
 
-    public JwtAuthenticationFilter(JwtService jwtService, UserRepository users) {
+    public JwtAuthenticationFilter(JwtService jwtService, UserRepository users, RevokedCustomerTokens revokedTokens) {
         this.jwtService = jwtService;
         this.users = users;
+        this.revokedTokens = revokedTokens;
     }
 
     @Override
@@ -38,7 +40,7 @@ public class JwtAuthenticationFilter extends OncePerRequestFilter {
     ) throws ServletException, IOException {
         String token = resolveToken(request);
 
-        if (StringUtils.hasText(token) && jwtService.validateToken(token)) {
+        if (StringUtils.hasText(token) && jwtService.validateToken(token) && !revokedTokens.isRevoked(token)) {
             try {
                 UUID userId = jwtService.extractUserId(token);
                 // A signed token identifies an account; current persisted state grants authority.

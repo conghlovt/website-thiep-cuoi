@@ -28,21 +28,21 @@ public class InvitationShareController {
         String image = "";
         if (invitation.editorData() != null) {
             var document = json.readTree(invitation.editorData());
-            String sharedMessage = document.path("settings").path("sharedData").path("invitationText").asText("").strip();
-            String pageName = document.path("settings").path("pageName").asText("").strip();
+            String sharedMessage = document.path("settings").path("sharedData").path("invitationText").asString("").strip();
+            String pageName = document.path("settings").path("pageName").asString("").strip();
             if (!sharedMessage.isBlank()) result.put("description", sharedMessage);
             else if (!pageName.isBlank() && pageName.equals(Objects.toString(invitation.invitationMessage(), "").strip())) {
                 // Older editor snapshots copied the page name into invitationMessage.
                 result.put("description", "Sự hiện diện của bạn là niềm vinh hạnh của gia đình chúng tôi. Xin chân thành cảm ơn!");
             }
             var qrImages = new HashSet<String>();
-            for (var bank : document.path("settings").path("qrBankAccounts")) qrImages.add(bank.path("qrImageUrl").asText());
+            for (var bank : document.path("settings").path("qrBankAccounts")) qrImages.add(bank.path("qrImageUrl").asString());
             for (var node : document.path("designState")) {
-                String url = node.path("imageUrl").asText("");
-                if ("photo".equals(node.path("type").asText()) && url.matches("^/api/v1/media/[a-fA-F0-9-]{36}/content$") && !qrImages.contains(url)) { image = url; break; }
+                String url = node.path("imageUrl").asString("");
+                if ("photo".equals(node.path("type").asString()) && url.matches("^/api/v1/media/[a-fA-F0-9-]{36}/content$") && !qrImages.contains(url)) { image = url; break; }
             }
             if (image.isEmpty()) {
-                String source = document.path("sourceTemplateId").asText("").replaceFirst("^cl-", "");
+                String source = document.path("sourceTemplateId").asString("").replaceFirst("^cl-", "");
                 if (source.matches("[a-z0-9]+(?:-[a-z0-9]+)*")) image = "/images/template-interiors/" + source + ".webp";
             }
         }

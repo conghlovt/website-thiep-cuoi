@@ -17,6 +17,8 @@ export function installCollectionEntryCover(doc: Document, slug: string, binding
   root.setAttribute('aria-label', 'Bìa thiệp cưới');
   const style = doc.createElement('style');
   style.textContent = `
+    @font-face { font-family:'Lovea Entry Serif'; font-style:normal; font-weight:400; font-display:swap; src:url('/fonts/covers/quartet-serif-v2-normal.ttf') format('truetype'); }
+    @font-face { font-family:'Lovea Entry Serif'; font-style:italic; font-weight:400; font-display:swap; src:url('/fonts/covers/quartet-serif-v2-italic.ttf') format('truetype'); }
     #cl-collection-entry-cover {
       --raw-color-entry-paper:#f8f1e7; --raw-size-entry-max:540px;
       --entry-surface:var(--raw-color-entry-paper); --entry-width:var(--raw-size-entry-max);
@@ -34,7 +36,7 @@ export function installCollectionEntryCover(doc: Document, slug: string, binding
       backface-visibility:hidden;transform-style:preserve-3d;pointer-events:none;
     }
     #cl-collection-entry-cover .cl-collection-field {
-      position:absolute;line-height:1.16;white-space:normal;overflow-wrap:anywhere;
+      position:absolute;line-height:1.16;white-space:normal;overflow-wrap:normal;word-break:normal;
       transform:translateX(-50%);text-align:center;pointer-events:none;
     }
     #cl-collection-entry-cover button {
@@ -72,7 +74,7 @@ export function installCollectionEntryCover(doc: Document, slug: string, binding
     const element = doc.createElement('div');
     element.className = 'cl-collection-field';
     element.dataset.clCoverRole = field.key;
-    element.style.cssText = `left:${field.x * 100}%;top:${field.y * 100}%;width:${field.max_width * 100}%;font-size:${field.size * 100}cqw;color:${field.color};font-family:${field.font === 'sans' ? 'Arial,sans-serif' : 'Georgia,serif'};font-style:${field.font === 'italic' ? 'italic' : 'normal'}`;
+    element.style.cssText = `left:${field.x * 100}%;top:${field.y * 100}%;width:${field.max_width * 100}%;font-size:${field.size * 100}cqw;color:${field.color};font-family:${field.font === 'sans' ? 'Arial,sans-serif' : '"Lovea Entry Serif",Georgia,serif'};font-style:${field.font === 'italic' ? 'italic' : 'normal'}`;
     element.style.transform = field.align === 'left' ? 'none' : field.align === 'right' ? 'translateX(-100%)' : 'translateX(-50%)';
     element.style.textAlign = field.align;
     // Names and dates are read from the invitation, never the artwork's demo placeholders.
@@ -170,6 +172,12 @@ export function installCollectionEntryCover(doc: Document, slug: string, binding
   hideLegacy();
   doc.body.appendChild(root);
   fit();
+  if (doc.fonts) {
+    void Promise.allSettled([
+      doc.fonts.load('16px "Lovea Entry Serif"', 'Hằng'),
+      doc.fonts.load('italic 16px "Lovea Entry Serif"', 'Hằng'),
+    ]).then(() => { if (root.isConnected) fit(); });
+  }
   const resize = new win.ResizeObserver(fit);
   resize.observe(stage);
   let opened = false;

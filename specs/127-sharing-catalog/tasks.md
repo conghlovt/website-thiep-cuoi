@@ -1,0 +1,5 @@
+- [x] Published snapshot metadata, first-response HTML integration and tests.
+- [x] Interior posters captured from real templates and catalog presentation.
+- [x] Account-backed favorites and catalog filter.
+- [x] Remove obsolete editor shortcut.
+- [x] Build/browser/backend verification and Graphify update.

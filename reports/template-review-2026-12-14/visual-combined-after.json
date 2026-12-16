@@ -1,0 +1,108 @@
+{
+  "method": "Playwright glyph-center hit testing in editor, mocked account and blocked writes; overlays/animation can hide content, so results require visual confirmation.",
+  "rows": [
+    {
+      "code": "C72",
+      "results": [
+        {
+          "name": "Y1tswAfxGk",
+          "photo": "aewgIJUS0I",
+          "status": "measured",
+          "all": 64,
+          "covered": 0,
+          "hit": []
+        }
+      ]
+    },
+    {
+      "code": "C60",
+      "results": [
+        {
+          "name": "yVBwEU9zaz",
+          "photo": "zcjdCWdlXb",
+          "status": "measured",
+          "all": 64,
+          "covered": 0,
+          "hit": []
+        }
+      ]
+    },
+    {
+      "code": "C114",
+      "results": [
+        {
+          "name": "TIXJxWpubS",
+          "photo": "7WmUUnxK7X",
+          "status": "measured",
+          "all": 64,
+          "covered": 0,
+          "hit": []
+        }
+      ]
+    },
+    {
+      "code": "C69",
+      "results": [
+        {
+          "name": "9zW6KM0txK",
+          "photo": "52xaYv5ILI",
+          "status": "measured",
+          "all": 64,
+          "covered": 0,
+          "hit": []
+        },
+        {
+          "name": "zjSmhzBVNu",
+          "photo": "7fUyLi1vEw",
+          "status": "measured",
+          "all": 64,
+          "covered": 0,
+          "hit": []
+        }
+      ]
+    },
+    {
+      "code": "C99",
+      "results": [
+        {
+          "name": "ql7uwYH98w",
+          "photo": "0u1-VARcJz",
+          "status": "measured",
+          "all": 64,
+          "covered": 0,
+          "hit": []
+        }
+      ]
+    },
+    {
+      "code": "C94",
+      "results": [
+        {
+          "name": "RspWHRY5SY",
+          "photo": "aPe79AVjro",
+          "status": "measured",
+          "all": 64,
+          "covered": 0,
+          "hit": []
+        }
+      ]
+    },
+    {
+      "code": "C118",
+      "results": [
+        {
+          "name": "XmujO2p3NY",
+          "photo": "Ywkz63zr2R",
+          "status": "measured",
+          "all": 64,
+          "covered": 4,
+          "hit": [
+            "DIV",
+            "DIV",
+            "DIV"
+          ]
+        }
+      ]
+    }
+  ]
+}

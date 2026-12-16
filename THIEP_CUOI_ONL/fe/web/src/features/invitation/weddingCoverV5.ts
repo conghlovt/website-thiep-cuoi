@@ -114,7 +114,7 @@ export function installWeddingCoverV5(doc: Document, profile?: Profile): void {
     [data-v5-cover] .v5-photo{width:100%;height:100%;display:block;object-fit:cover;object-position:var(--v5-photo-pos,center 20%);pointer-events:none}
     [data-v5-cover] img.v5-layer{pointer-events:none;object-fit:contain}
     [data-v5-cover] .v5-copy{display:flex;align-items:center;justify-content:center;line-height:1.12;text-align:center;letter-spacing:normal;overflow:hidden;pointer-events:none}
-    [data-v5-cover] .v5-copy span{display:block;max-width:100%;white-space:pre-line;overflow-wrap:break-word}
+    [data-v5-cover] .v5-copy span{display:block;max-width:100%;white-space:pre-line;overflow-wrap:normal;word-break:normal}
     [data-v5-cover] button{cursor:pointer}
     [data-v5-cover] .v5-open{pointer-events:auto;border:var(--v5-button-border,0);background:var(--v5-button-bg,transparent);box-shadow:var(--v5-button-shadow,none);border-radius:999px;padding:0 1.2em;min-height:44px;transform:translateY(calc((var(--v5-height) - max(var(--v5-height),44px))/2));transition:transform .22s ease,filter .22s ease}
     [data-v5-cover] .v5-open:hover{transform:translateY(calc((var(--v5-height) - max(var(--v5-height),44px))/2)) scale(1.03)}
@@ -448,7 +448,7 @@ export function installWeddingCoverV5(doc: Document, profile?: Profile): void {
         ? '"Segoe UI", "Be Vietnam Pro", Arial, sans-serif'
         : layer.font === 'cjk'
           ? '"Noto Serif", "Microsoft YaHei", "Times New Roman", serif'
-          : '"Times New Roman", "Noto Serif", "Palatino Linotype", serif';
+          : '"Cover Serif", "Times New Roman", serif';
     element.style.fontStyle = layer.font === 'italic' ? 'italic' : 'normal';
     element.style.fontWeight = layer.font === 'bold' ? 'bold' : 'normal';
     const label = doc.createElement('span');
@@ -590,16 +590,16 @@ export function installWeddingCoverV5(doc: Document, profile?: Profile): void {
   const update = (data: { bride?: string; groom?: string; date?: string; photo?: string; guest?: string }) => {
     for (const key of ['bride', 'groom', 'date'] as const) {
       const node = text.get(key);
-      const value = data[key]?.trim();
+      const value = data[key]?.normalize('NFC').replace(/\s+/g, ' ').trim();
       if (node && value) {
-        const target = 'editorialCover' in profile ? node.firstElementChild || node : node;
+        const target = node.firstElementChild || node;
         const dateValue = key === 'date' && 'dateLayout' in profile && profile.dateLayout === 'stacked' ? value.replace(/^(\d{1,2})[./-](\d{1,2})[./-](\d{4})$/, '$1\n$2\n$3') : value;
         target.textContent = key === 'groom' ? ('separateAmpersand' in profile ? value : `& ${value}`) : key === 'date' ? `${'datePrefix' in profile ? profile.datePrefix : 'Ngày cưới: '}${dateValue}` : value;
       }
     }
     const guestVal = data.guest?.normalize('NFC').replace(/\s+/g, ' ').trim() || 'Quý khách';
     const guestNode = text.get('guest');
-    if (guestNode && data.guest !== undefined) ('editorialCover' in profile ? guestNode.firstElementChild || guestNode : guestNode).textContent = guestVal;
+    if (guestNode && data.guest !== undefined) (guestNode.firstElementChild || guestNode).textContent = guestVal;
 
     // Guest/name-only updates must not reset an already edited photograph.
     // The bridge explicitly sends photo: undefined for an intentional reset.
@@ -1644,7 +1644,7 @@ export function installWeddingCoverV5(doc: Document, profile?: Profile): void {
   lock();
   if (deliberateQuartet) openButton?.focus({ preventScroll: true });
   new win.ResizeObserver(fit).observe(paper);
-  if (coverDesign) void doc.fonts.ready.then(fit);
+  void doc.fonts.ready.then(fit);
 
   const readNode = (id: string) => {
     const node = doc.querySelector(`[data-node-id="${id}"]`);

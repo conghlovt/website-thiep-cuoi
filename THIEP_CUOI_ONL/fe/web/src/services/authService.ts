@@ -27,6 +27,14 @@ export interface OAuthProvider {
 // same one-use server handoff, rather than racing two exchange requests.
 let oauthExchange: Promise<AuthResponse> | null = null;
 
+function storeAuthenticatedResponse(data: AuthResponse): AuthResponse {
+  if (typeof data?.token !== 'string' || !data.token.trim() || !data.user || typeof data.user.id !== 'string' || !data.user.id) {
+    throw new Error('Chưa nhận được xác nhận từ máy chủ. Vui lòng thử lại.');
+  }
+  setStoredToken(data.token);
+  return data;
+}
+
 export const authService = {
   async getOAuthProviders(signal?: AbortSignal): Promise<OAuthProvider[]> {
     const providers = await requestApi<OAuthProvider[]>('/api/v1/auth/oauth/providers', { signal });
@@ -42,11 +50,7 @@ export const authService = {
     if (!oauthExchange) {
       oauthExchange = requestApi<AuthResponse>('/api/v1/auth/oauth/exchange', {
         method: 'POST', credentials: 'include', body: '{}',
-      }).then(data => {
-        if (!data?.token || !data.user) throw new Error('Chưa nhận được xác nhận đăng nhập. Vui lòng thử lại.');
-        setStoredToken(data.token);
-        return data;
-      }).finally(() => { oauthExchange = null; });
+      }).then(storeAuthenticatedResponse).finally(() => { oauthExchange = null; });
     }
     return oauthExchange;
   },
@@ -58,10 +62,9 @@ export const authService = {
   ): Promise<AuthResponse> {
     const data = await requestApi<AuthResponse>('/api/v1/auth/register', {
       method: 'POST',
-      body: JSON.stringify({ email, password, fullName, phone }),
+      body: JSON.stringify({ email, password, fullName, phoneNumber: phone }),
     });
-    setStoredToken(data.token);
-    return data;
+    return storeAuthenticatedResponse(data);
   },
 
   async login(email: string, password: string): Promise<AuthResponse> {
@@ -69,8 +72,7 @@ export const authService = {
       method: 'POST',
       body: JSON.stringify({ email, password }),
     });
-    setStoredToken(data.token);
-    return data;
+    return storeAuthenticatedResponse(data);
   },
 
   async getCurrentUser(): Promise<UserProfile | null> {
@@ -90,8 +92,16 @@ export const authService = {
     }
   },
 
-  logout(): void {
-    setStoredToken(null);
+  async logout(): Promise<void> {
+    const token = getStoredToken();
+    if (!token) return;
+    try {
+      await requestApi<void>('/api/v1/auth/logout', { method: 'POST' });
+    } catch (error) {
+      if (!(error instanceof ApiError && error.status === 401)) throw error;
+    }
+    // Do not erase a newer account's session if it changed while logout was in flight.
+    if (getStoredToken() === token) setStoredToken(null);
   },
 
   isAuthenticated(): boolean {

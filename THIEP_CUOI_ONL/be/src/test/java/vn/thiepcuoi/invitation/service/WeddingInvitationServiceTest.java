@@ -26,7 +26,7 @@ class WeddingInvitationServiceTest {
         templates = mock(WeddingTemplateRepository.class);
         invitations = mock(WeddingInvitationRepository.class);
         service = new WeddingInvitationService(invitations,
-                mock(WeddingInvitationMapper.class), templates, mock(InvitationVersions.class), mock(InvitationRevisionStore.class));
+                mock(WeddingInvitationMapper.class), templates, mock(InvitationVersions.class), mock(InvitationRevisionStore.class), mock(vn.thiepcuoi.plan.PlanEntitlementService.class));
         template = new WeddingTemplateEntity();
         template.setId(UUID.randomUUID());
     }
@@ -66,18 +66,19 @@ class WeddingInvitationServiceTest {
     }
 
     @Test void createWithoutIdentifierUsesBoundedDefault() {
-        when(templates.findFirstByOrderByCreatedAtAscIdAsc()).thenReturn(Optional.of(template));
+        when(templates.findFirstByAdminStatusOrderByCreatedAtAscIdAsc("PUBLISHED")).thenReturn(Optional.of(template));
+        when(templates.findById(template.getId())).thenReturn(Optional.of(template));
         service.createInvitation(UUID.randomUUID(), mock(CreateInvitationRequest.class));
         verify(invitations).save(argThat(invitation -> template.getId().equals(invitation.getTemplateId())));
-        verify(templates).findFirstByOrderByCreatedAtAscIdAsc();
+        verify(templates).findFirstByAdminStatusOrderByCreatedAtAscIdAsc("PUBLISHED");
         verify(templates, never()).findAll();
     }
 
     @Test void newDraftWithoutIdentifierUsesBoundedDefault() {
-        when(templates.findFirstByOrderByCreatedAtAscIdAsc()).thenReturn(Optional.of(template));
+        when(templates.findFirstByAdminStatusOrderByCreatedAtAscIdAsc("PUBLISHED")).thenReturn(Optional.of(template));
         service.saveDraft(UUID.randomUUID(), null, mock(SaveInvitationRequest.class));
         verify(invitations).save(argThat(invitation -> template.getId().equals(invitation.getTemplateId())));
-        verify(templates).findFirstByOrderByCreatedAtAscIdAsc();
+        verify(templates).findFirstByAdminStatusOrderByCreatedAtAscIdAsc("PUBLISHED");
         verify(templates, never()).findAll();
     }
 
@@ -86,5 +87,15 @@ class WeddingInvitationServiceTest {
                 () -> service.createInvitation(UUID.randomUUID(), mock(CreateInvitationRequest.class)));
         verify(invitations, never()).save(any());
         verify(templates, never()).findAll();
+    }
+
+    @Test void hiddenTemplateCannotBeSelectedForANewCustomerInvitation() {
+        template.setAdminStatus("HIDDEN");
+        when(templates.existsById(template.getId())).thenReturn(true);
+        when(templates.findById(template.getId())).thenReturn(Optional.of(template));
+        var request=mock(CreateInvitationRequest.class);
+        when(request.templateId()).thenReturn(template.getId().toString());
+        assertThrows(BusinessValidationException.class,()->service.createInvitation(UUID.randomUUID(),request));
+        verify(invitations,never()).save(any());
     }
 }

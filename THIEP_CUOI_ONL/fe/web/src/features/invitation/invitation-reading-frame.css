@@ -1,0 +1,8 @@
+﻿.invitation-reading-frame {
+  position: relative;
+  width: 100%;
+  margin-inline: auto;
+}
+@media (min-width: 1024px) {
+  .invitation-reading-frame { width: 66.667%; }
+}

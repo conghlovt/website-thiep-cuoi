@@ -1,0 +1,496 @@
+# LOVEA — CORRECTION REQUIREMENTS: SERVICE PLANS & INTERACTIVE LIVE TEMPLATE PREVIEW
+
+## 1. Mức độ ưu tiên
+
+Các yêu cầu trong tài liệu này có mức độ ưu tiên cao hơn những yêu cầu mâu thuẫn trong các Master Prompt trước đó.
+
+Tiếp tục triển khai đầy đủ các yêu cầu về:
+
+- Thiết kế lại Mobile Editor theo hình ảnh tham khảo.
+- Thiết kế lại Desktop Editor bằng Impeccable.
+- Tối ưu Tablet Editor.
+- Sửa nhanh chữ.
+- Thay nhanh ảnh cô dâu, chú rể.
+- Thay ảnh cưới trên bìa thiệp.
+- Hồ sơ cưới và đồng bộ dữ liệu.
+- Cài đặt thiệp.
+- Thư viện mẫu thiệp.
+- Trang chi tiết mẫu.
+- Bắt buộc đăng nhập trước khi sử dụng mẫu.
+- Tối ưu hiệu năng.
+- Dọn dẹp mã nguồn.
+
+Tuy nhiên, phải điều chỉnh hệ thống phân quyền mẫu và cơ chế xem trước theo các yêu cầu dưới đây.
+
+## 2. SERVICE PLAN — HỆ THỐNG GÓI DỊCH VỤ
+
+Lovea hiện tại chỉ có 3 gói dịch vụ:
+
+- Free: 0 VNĐ.
+- Basic: 149.000 VNĐ.
+- VIP: 259.000 VNĐ.
+
+Không sử dụng Premium làm tên gói dịch vụ thay cho VIP.
+
+Các gói này chỉ dùng để xác định quyền sử dụng tính năng, giới hạn tài khoản, số lượng thiệp, thời hạn sử dụng và tiện ích theo hệ thống thanh toán hiện tại.
+
+### 2.1. Không phân loại mẫu thiệp theo gói
+
+Toàn bộ mẫu thiệp trong thư viện đều có thể được lựa chọn bởi người dùng thuộc các gói Free, Basic và VIP, tùy thuộc giới hạn tài khoản.
+
+Không triển khai:
+
+- Free Template.
+- Basic Template.
+- VIP Template.
+- Premium Template.
+- Required Plan cho từng mẫu.
+- Khóa mẫu thiệp theo gói.
+- Nhãn gói dịch vụ trên Template Card.
+- Bộ lọc mẫu thiệp theo gói.
+- Yêu cầu thanh toán chỉ vì người dùng lựa chọn một mẫu cụ thể.
+- Popup thông báo mẫu đang thuộc gói Premium hoặc VIP.
+- Logic yêu cầu nâng cấp gói chỉ để mở một mẫu thiệp.
+
+### 2.2. Kiểm tra và loại bỏ logic cũ
+
+Rà soát toàn bộ Frontend, Backend, Database Schema và Template Metadata.
+
+Nếu tồn tại các trường như:
+
+- requiredPlan
+- minimumPlan
+- templateTier
+- premiumOnly
+- isPremium
+- allowedPlans
+
+Cần kiểm tra mục đích sử dụng thực tế.
+
+Chỉ loại bỏ hoặc migration những trường và logic đang dùng để phân loại hoặc khóa mẫu thiệp theo gói.
+
+Không xóa các trường tương tự nếu chúng vẫn được sử dụng hợp lệ trong hệ thống phân quyền tính năng.
+
+Không làm mất dữ liệu người dùng hoặc lịch sử thanh toán.
+
+### 2.3. Giữ nguyên hệ thống thanh toán
+
+Giữ nguyên:
+
+- Giá các gói dịch vụ.
+- Hệ thống đơn hàng.
+- Thanh toán.
+- Lịch sử giao dịch.
+- Quyền sử dụng tính năng.
+- Giới hạn số lượng thiệp.
+- Thời hạn sử dụng.
+- Logic nâng cấp gói.
+- Quyền quản lý tài khoản.
+- Các quy tắc xuất bản đã được xác định.
+
+Không tự ý sửa bảng giá hoặc bổ sung quyền mới cho từng gói.
+
+Sử dụng một nguồn dữ liệu tập trung cho Plan Entitlements.
+
+Backend phải là nguồn xác thực quyền sử dụng cuối cùng.
+
+## 3. INTERACTIVE LIVE TEMPLATE PREVIEW
+
+Không sử dụng video demo để thay thế trải nghiệm xem trước mẫu thiệp trong phạm vi nâng cấp này.
+
+Không tạo thêm:
+
+- Video Preview Player.
+- MP4 Template Preview.
+- WebM Template Preview.
+- GIF Template Preview.
+- Video Autoplay Manager.
+- Video giả lập animation của mẫu thiệp.
+- Video render sẵn thay thế nội dung thiệp thật.
+
+Phải giữ nguyên cơ chế hiển thị thiệp và các hiệu ứng chuyển động đang tồn tại trong dự án.
+
+Nghiên cứu kỹ chức năng Hover Preview và Click-to-Open hiện tại trước khi sửa.
+
+Không viết lại chức năng đang hoạt động tốt chỉ để thay đổi giao diện.
+
+## 4. TEMPLATE CARD STATE MACHINE
+
+Xây dựng hoặc chuẩn hóa vòng đời Template Card theo các trạng thái:
+
+1. CLOSED: Hiển thị bìa thiệp.
+2. LOADING: Tải các tài nguyên cần thiết để mở thiệp.
+3. OPENING: Đang phát animation mở bìa.
+4. OPENED: Animation mở bìa hoàn thành.
+5. PREVIEWING: Đang trình diễn nội dung thiệp.
+6. PAUSED: Tạm dừng trình diễn.
+7. COMPLETED: Đã trình diễn hết nội dung.
+8. RESETTING: Khôi phục trạng thái ban đầu.
+9. ERROR: Xử lý lỗi tải hoặc render.
+
+Không cho phép animation mở bìa và auto-scroll hoạt động xung đột.
+
+Chỉ bắt đầu trình diễn nội dung sau khi animation mở bìa hoàn thành.
+
+Sử dụng callback hoàn thành animation hoặc tín hiệu từ animation engine hiện có.
+
+Không phụ thuộc hoàn toàn vào setTimeout với thời lượng cố định.
+
+Mỗi mẫu thiệp có thể có thời gian và cơ chế mở bìa khác nhau.
+
+## 5. CLICK-TO-OPEN ANIMATION
+
+Khi người dùng click hoặc chạm vào bìa thiệp:
+
+1. Xác định templateId.
+2. Tải tài nguyên cần thiết nếu chưa tải.
+3. Khởi tạo renderer của mẫu.
+4. Phát animation mở bìa nguyên bản.
+5. Chờ animation mở bìa hoàn thành.
+6. Hiển thị nội dung thật của mẫu thiệp bên trong card.
+7. Kích hoạt cơ chế Hover Scroll Preview hoặc Auto Scroll Live Preview phù hợp với thiết bị.
+
+Phải giữ nguyên từng phong cách mở bìa hiện tại, bao gồm nếu mẫu có:
+
+- Envelope opening.
+- Flip opening.
+- Gatefold opening.
+- Slide opening.
+- Pull-out invitation.
+- Layered paper opening.
+- 3D opening.
+- Curtain reveal.
+- Zoom reveal.
+- Các custom animation riêng.
+
+Không áp dụng một animation mở bìa chung cho toàn bộ thư viện.
+
+Không thay thế bìa đặc trưng của mẫu bằng một phong bì mặc định.
+
+## 6. DESKTOP HOVER PREVIEW
+
+Trên Desktop:
+
+- Hiển thị bìa thiệp ở trạng thái mặc định.
+- Người dùng click để mở thiệp.
+- Sau khi mở bìa thành công, kích hoạt cơ chế Hover Preview hiện tại.
+- Khi con trỏ nằm trong vùng card, trình diễn nội dung thiệp theo cơ chế cuộn hiện tại.
+- Khi con trỏ rời card, xử lý pause hoặc reset theo quy tắc đã có.
+- Khi quay lại card, tiếp tục hoặc phát lại phù hợp với hành vi hiện tại.
+- Không gây xung đột với thao tác cuộn trang chính.
+- Không gây thay đổi kích thước card.
+- Không làm ảnh hưởng đến các card khác.
+- Không làm ảnh hưởng đến Dual-Row Infinite Marquee đang hoạt động.
+
+Nếu hành vi Hover Preview hiện tại đã hoạt động ổn định, ưu tiên giữ nguyên thay vì thay đổi.
+
+## 7. MOBILE TOUCH PREVIEW
+
+Trên Mobile không sử dụng CSS hover làm cơ chế tương tác duy nhất.
+
+Khi người dùng chạm vào bìa thiệp:
+
+- Phát animation mở bìa.
+- Chờ hiệu ứng mở bìa hoàn tất.
+- Tự động kích hoạt trình diễn nội dung bên trong card.
+- Sử dụng hiệu ứng cuộn và animation tương đương Desktop Hover Preview.
+- Cho phép người dùng tạm dừng khi cần.
+- Không cản trở thao tác cuộn trang chính.
+- Không mở nhầm trang chi tiết khi người dùng chỉ muốn mở bìa.
+- Phân biệt thao tác tap, swipe và scroll.
+- Tạm dừng khi card không còn hiển thị trên màn hình.
+- Dừng trình diễn khi người dùng chuyển sang một mẫu khác.
+
+Không tự động mở bìa tất cả mẫu chỉ vì chúng xuất hiện trong viewport.
+
+Người dùng phải chủ động chạm vào mẫu để kích hoạt hiệu ứng mở thiệp.
+
+## 8. LIVE TEMPLATE RENDERER
+
+Sử dụng dữ liệu thật của mẫu thiệp để render nội dung.
+
+Phải giữ nguyên:
+
+- Background.
+- Hình ảnh.
+- Văn bản.
+- Font chữ.
+- Kích thước chữ.
+- Tọa độ layer.
+- Tỷ lệ.
+- Rotation.
+- Z-index.
+- Mask.
+- Clip-path.
+- Opacity.
+- Shadow.
+- Animation ID.
+- Animation duration.
+- Animation delay.
+- Animation easing.
+- Animation trigger.
+- Scroll reveal.
+- Continuous animation.
+- Parallax.
+- Particle effects.
+- Hiệu ứng mở bìa.
+- Hiệu ứng riêng của từng mẫu.
+
+Ưu tiên dùng chung renderer giữa Template Card Preview, Quick Preview, Editor Preview và Published Invitation nếu kiến trúc hiện tại cho phép.
+
+Tách các chế độ render theo mục đích sử dụng:
+
+- Card Preview Mode.
+- Quick Preview Mode.
+- Editor Mode.
+- Editor Preview Mode.
+- Published Mode.
+
+Các mode chỉ thay đổi quyền tương tác, mức độ tải tài nguyên và môi trường hiển thị.
+
+Không tạo ra các phiên bản thiết kế khác nhau làm mất sự đồng nhất của thiệp.
+
+## 9. AUTO SCROLL ENGINE
+
+Giữ nguyên cơ chế Auto Scroll hiện tại nếu đã hoạt động tốt.
+
+Nếu cần cải thiện, sử dụng requestAnimationFrame kết hợp delta time để tính toán chuyển động độc lập với tần số quét màn hình.
+
+Không dùng nhiều animation loop độc lập khi có thể quản lý tập trung.
+
+Yêu cầu:
+
+- Cuộn mượt.
+- Tốc độ ổn định.
+- Không giật khi tải ảnh.
+- Không nhảy vị trí.
+- Không cuộn vượt quá nội dung.
+- Không reset ngoài ý muốn.
+- Không làm cuộn cả trang chính.
+- Không làm thay đổi chiều cao Template Card.
+- Không bỏ qua animation khi cuộn.
+- Kích hoạt hiệu ứng xuất hiện theo đúng vùng cuộn nội bộ.
+
+Đối với Intersection Observer của scroll reveal, sử dụng đúng scroll container của card làm root khi cần thiết.
+
+Không tính toàn bộ animation trigger theo window viewport nếu nội dung đang nằm trong một card có vùng cuộn riêng.
+
+## 10. PERFORMANCE OPTIMIZATION
+
+Do hệ thống render trực tiếp nội dung thiệp thay vì sử dụng video, cần kiểm soát chặt chẽ tài nguyên.
+
+### 10.1. Khi chưa mở thiệp
+
+Chỉ tải tài nguyên bìa cần thiết.
+
+Không mount toàn bộ nội dung của tất cả mẫu thiệp ngay từ đầu.
+
+Không khởi tạo tất cả animation engine, particle system, audio và scroll listener của toàn bộ thư viện.
+
+### 10.2. Khi mở thiệp
+
+- Lazy mount renderer.
+- Tải ưu tiên tài nguyên phần mở đầu.
+- Tải dần hình ảnh theo vùng hiển thị.
+- Giữ nguyên kích thước container để tránh layout shift.
+- Chỉ khởi tạo animation cần thiết.
+- Có loading state phù hợp với thiết kế thiệp.
+
+### 10.3. Quản lý các card đang hoạt động
+
+Xây dựng Preview Controller tập trung nếu hệ thống chưa có.
+
+Mặc định đề xuất giới hạn một Live Preview hoạt động đồng thời trên Mobile.
+
+Các card còn lại hiển thị bìa hoặc trạng thái tạm dừng.
+
+Tạm dừng preview khi:
+
+- Card ra khỏi viewport.
+- Người dùng mở mẫu khác.
+- Người dùng mở Quick Preview.
+- Chuyển sang trang khác.
+- Tab trình duyệt bị ẩn.
+- Thiết bị yêu cầu reduced motion.
+
+Giải phóng observer, event listener, timer, audio và animation frame khi không còn sử dụng.
+
+Không tạo WebGL context hoặc particle system riêng cho tất cả card cùng lúc.
+
+Không thay thế hiệu ứng riêng của mẫu bằng video để xử lý vấn đề hiệu năng.
+
+## 11. QUICK PREVIEW VÀ TEMPLATE DETAIL
+
+Giữ nguyên khả năng mở cửa sổ xem trước nhanh và trang chi tiết mẫu thiệp.
+
+Thư viện mẫu không hiển thị nhãn Free, Basic hoặc VIP trên từng mẫu.
+
+Trang chi tiết mẫu không hiển thị thông tin yêu cầu gói dịch vụ riêng của mẫu.
+
+Hiển thị các thông tin thực tế:
+
+- Tên mẫu.
+- Mã mẫu.
+- Phong cách.
+- Danh mục.
+- Mô tả.
+- Lượt xem.
+- Lượt thích.
+- Lượt sử dụng.
+- Số lượng vị trí ảnh cưới có thể thay.
+- Hiệu ứng mở bìa.
+- Hiệu ứng chuyển động.
+- Âm nhạc.
+- Tiện ích có trong mẫu.
+- Nút xem thiệp.
+- Nút lưu mẫu.
+- Nút dùng thiệp.
+
+Quick Preview phải render nội dung thiệp thật.
+
+Không sử dụng video để thay thế preview.
+
+## 12. THAY ẢNH NHANH
+
+Chỉ hiển thị các vị trí hình ảnh chứa:
+
+- Cô dâu.
+- Chú rể.
+- Cô dâu và chú rể.
+- Album ảnh cưới.
+- Ảnh cặp đôi trong câu chuyện tình yêu.
+- Ảnh cô dâu, chú rể trên bìa thiệp.
+
+Không hiển thị tài nguyên trang trí trong chức năng thay ảnh nhanh.
+
+Phải phân loại hình ảnh bằng metadata hoặc semantic role có thể kiểm chứng.
+
+Khi thay ảnh:
+
+- Giữ nguyên khung ảnh.
+- Giữ nguyên bố cục.
+- Giữ nguyên layer ID.
+- Giữ nguyên mask và clip-path.
+- Giữ nguyên hiệu ứng.
+- Cho phép crop và căn chỉnh.
+- Cập nhật ngay vào Editor.
+- Cập nhật đúng trong Preview.
+- Cập nhật đúng khi xuất bản.
+
+Không làm thay đổi mẫu gốc.
+
+## 13. AUTHENTICATION GUARD
+
+Người dùng chưa đăng nhập vẫn có thể:
+
+- Xem thư viện mẫu.
+- Tìm kiếm mẫu.
+- Lọc mẫu.
+- Mở bìa thiệp.
+- Sử dụng Hover Preview.
+- Sử dụng Mobile Live Preview.
+- Xem Quick Preview.
+- Xem trang chi tiết.
+
+Khi người dùng bấm Dùng thiệp:
+
+1. Kiểm tra phiên đăng nhập.
+2. Nếu chưa đăng nhập, yêu cầu đăng nhập hoặc đăng ký.
+3. Lưu mẫu vừa lựa chọn.
+4. Hỗ trợ Google và Facebook theo hệ thống hiện tại.
+5. Sau khi xác thực thành công, kiểm tra giới hạn tài khoản.
+6. Khởi tạo thiệp cá nhân.
+7. Điều hướng trực tiếp đến Editor của mẫu vừa chọn.
+
+Không yêu cầu đăng nhập chỉ để mở bìa hoặc xem trước mẫu.
+
+Không tạo bản nháp cá nhân trước khi xác thực.
+
+Không yêu cầu nâng cấp gói chỉ vì người dùng chọn một mẫu cụ thể.
+
+Bảo vệ cả Frontend route và Backend API.
+
+## 14. UI/UX REDESIGN
+
+Mobile Editor:
+
+- Tham khảo toàn bộ hình ảnh CineLove đã cung cấp.
+- Top Toolbar cố định.
+- Bottom Toolbar cuộn ngang.
+- Floating Action Buttons.
+- Bottom Sheet.
+- Sửa nhanh chữ.
+- Thay ảnh nhanh.
+- Hồ sơ cưới.
+- Cài đặt thiệp.
+
+Desktop Editor:
+
+- Sử dụng Impeccable.
+- Tối ưu bố cục.
+- Tối ưu typography.
+- Tối ưu hierarchy.
+- Tối ưu spacing.
+- Tối ưu accessibility.
+- Tối ưu responsive.
+- Tối ưu Canvas.
+- Tối ưu Inspector Panel.
+- Tối ưu các luồng thao tác.
+
+Giữ nguyên design system Lovea và sử dụng AI Design Vault hiện tại làm tài liệu tham khảo nếu đã được tích hợp.
+
+Không thay đổi thiết kế nội dung của từng mẫu thiệp chỉ vì thay đổi UI của Editor.
+
+## 15. REGRESSION TESTING
+
+Kiểm tra toàn bộ mẫu thiệp hiện có.
+
+Bắt buộc kiểm tra:
+
+- Bìa thiệp trước và sau nâng cấp.
+- Animation mở thiệp.
+- Desktop Hover Preview.
+- Mobile Touch Preview.
+- Auto-scroll.
+- Scroll reveal.
+- Continuous animation.
+- Layer positioning.
+- Font chữ.
+- Hình ảnh.
+- Thay ảnh cưới.
+- Thay ảnh bìa.
+- Quick Preview.
+- Editor Preview.
+- Published Invitation.
+- Đăng nhập trước khi sử dụng mẫu.
+- Quyền tính năng của Free, Basic và VIP.
+- Không còn phân loại mẫu theo gói.
+- Không còn khóa mẫu theo gói.
+- Không có video thay thế Live Preview.
+- Không gây giật khi cuộn thư viện.
+- Không gây khựng Dual-Row Infinite Marquee.
+- Không gây memory leak.
+- Không tạo bản nháp trùng lặp.
+
+Nếu phát hiện regression, phải sửa nguyên nhân gốc thay vì tắt hiệu ứng.
+
+## 16. CLEAN CODE & FINAL DELIVERY
+
+Sau khi triển khai thành công:
+
+- Loại bỏ logic phân loại mẫu theo gói không còn sử dụng.
+- Loại bỏ component Video Preview không còn sử dụng trong phạm vi chức năng này.
+- Loại bỏ CSS dư thừa.
+- Loại bỏ hook, state và import dư thừa.
+- Loại bỏ route và API trùng lặp.
+- Loại bỏ dependency không còn sử dụng.
+- Không xóa tài nguyên video nếu vẫn được dùng hợp lệ ở chức năng khác.
+- Không xóa tài nguyên ảnh, animation, font hoặc template được tham chiếu động.
+
+Chạy lint, typecheck, test và production build.
+
+Báo cáo đầy đủ các file thay đổi, file bị xóa, chức năng hoàn thành, kết quả kiểm thử và vấn đề còn tồn tại.
+
+Triển khai trực tiếp trên dự án local trước khi đưa lên production.
+
+Không chỉ phân tích hoặc đề xuất. Phải triển khai thực tế theo kiến trúc hiện có.

@@ -101,10 +101,10 @@ public class RsvpService {
     }
 
     private void validateDeadline(JsonNode settings) {
-        String deadline = settings.path("rsvpDeadline").asText("");
+        String deadline = settings.path("rsvpDeadline").asString("");
         if (deadline.isBlank()) return;
         try {
-            ZoneId zone = ZoneId.of(settings.path("sharedData").path("timezone").asText("Asia/Ho_Chi_Minh"));
+            ZoneId zone = ZoneId.of(settings.path("sharedData").path("timezone").asString("Asia/Ho_Chi_Minh"));
             if (LocalDate.now(zone).isAfter(LocalDate.parse(deadline))) {
                 throw new BusinessValidationException("Đã qua hạn xác nhận. Vui lòng liên hệ người gửi thiệp.");
             }
@@ -167,7 +167,7 @@ public class RsvpService {
         if(invitation.getPublishedSnapshot()==null)return json.createObjectNode(); // Existing non-canvas invitations.
         try {
             var snapshot=json.readTree(invitation.getPublishedSnapshot());
-            var editor=snapshot.path("editorData").asText("");
+            var editor=snapshot.path("editorData").asString("");
             return editor.isBlank()?json.createObjectNode():json.readTree(editor).path("settings");
         }catch(RuntimeException invalid){throw new BusinessValidationException("Cấu hình thiệp công khai chưa sẵn sàng.");}
     }

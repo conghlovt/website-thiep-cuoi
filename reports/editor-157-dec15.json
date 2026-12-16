@@ -1,0 +1,9508 @@
+{
+  "summary": {
+    "views": 314,
+    "passed": 314,
+    "templates": 157,
+    "images": 9280,
+    "previewImages": 9280,
+    "matrix": 157,
+    "layers": 9762,
+    "checks": 1233114,
+    "errors": 0
+  },
+  "views": [
+    {
+      "slug": "cl-thiep-cuoi-44",
+      "code": "C44",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 73,
+        "missing": [],
+        "images": 28,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 73,
+        "missing": [],
+        "images": 28,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C44"
+    },
+    {
+      "slug": "cl-thiep-cuoi-44",
+      "code": "C44",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 73,
+        "missing": [],
+        "images": 28,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 73,
+        "missing": [],
+        "images": 28,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C44"
+    },
+    {
+      "slug": "cl-thiep-cuoi-42",
+      "code": "C42",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 102,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 102,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C42"
+    },
+    {
+      "slug": "cl-thiep-cuoi-42",
+      "code": "C42",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 102,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 102,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C42"
+    },
+    {
+      "slug": "cl-thiep-cuoi-47",
+      "code": "C47",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 78,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 78,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C47"
+    },
+    {
+      "slug": "cl-thiep-cuoi-47",
+      "code": "C47",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 78,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 78,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C47"
+    },
+    {
+      "slug": "cl-thiep-cuoi-39",
+      "code": "C39",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 56,
+        "missing": [],
+        "images": 19,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 56,
+        "missing": [],
+        "images": 19,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C39"
+    },
+    {
+      "slug": "cl-thiep-cuoi-39",
+      "code": "C39",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 56,
+        "missing": [],
+        "images": 19,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 56,
+        "missing": [],
+        "images": 19,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C39"
+    },
+    {
+      "slug": "cl-thiep-cuoi-46",
+      "code": "C46",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 81,
+        "missing": [],
+        "images": 30,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 81,
+        "missing": [],
+        "images": 30,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C46"
+    },
+    {
+      "slug": "cl-thiep-cuoi-46",
+      "code": "C46",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 81,
+        "missing": [],
+        "images": 30,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 81,
+        "missing": [],
+        "images": 30,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C46"
+    },
+    {
+      "slug": "cl-thiep-cuoi-2",
+      "code": "C2",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 80,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 80,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C2"
+    },
+    {
+      "slug": "cl-thiep-cuoi-2",
+      "code": "C2",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 80,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 80,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C2"
+    },
+    {
+      "slug": "cl-thiep-cuoi-157",
+      "code": "C157",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 45,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 45,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C157"
+    },
+    {
+      "slug": "cl-thiep-cuoi-38",
+      "code": "C38",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 58,
+        "missing": [],
+        "images": 28,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 58,
+        "missing": [],
+        "images": 28,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C38"
+    },
+    {
+      "slug": "cl-thiep-cuoi-157",
+      "code": "C157",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 45,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 45,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C157"
+    },
+    {
+      "slug": "cl-thiep-cuoi-38",
+      "code": "C38",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 58,
+        "missing": [],
+        "images": 28,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 58,
+        "missing": [],
+        "images": 28,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C38"
+    },
+    {
+      "slug": "cl-thiep-cuoi-163",
+      "code": "C163",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 21,
+        "missing": [],
+        "images": 14,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 21,
+        "missing": [],
+        "images": 14,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C163"
+    },
+    {
+      "slug": "cl-thiep-cuoi-36",
+      "code": "C36",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 77,
+        "missing": [],
+        "images": 44,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 77,
+        "missing": [],
+        "images": 44,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C36"
+    },
+    {
+      "slug": "cl-thiep-cuoi-36",
+      "code": "C36",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 77,
+        "missing": [],
+        "images": 44,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 77,
+        "missing": [],
+        "images": 44,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C36"
+    },
+    {
+      "slug": "cl-thiep-cuoi-163",
+      "code": "C163",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 21,
+        "missing": [],
+        "images": 14,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 21,
+        "missing": [],
+        "images": 14,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C163"
+    },
+    {
+      "slug": "cl-thiep-cuoi-61",
+      "code": "C61",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 58,
+        "missing": [],
+        "images": 21,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 58,
+        "missing": [],
+        "images": 21,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C61"
+    },
+    {
+      "slug": "cl-thiep-cuoi-48",
+      "code": "C48",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 91,
+        "missing": [],
+        "images": 40,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 91,
+        "missing": [],
+        "images": 40,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C48"
+    },
+    {
+      "slug": "cl-thiep-cuoi-61",
+      "code": "C61",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 58,
+        "missing": [],
+        "images": 21,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 58,
+        "missing": [],
+        "images": 21,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C61"
+    },
+    {
+      "slug": "cl-thiep-cuoi-48",
+      "code": "C48",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 91,
+        "missing": [],
+        "images": 40,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 91,
+        "missing": [],
+        "images": 40,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C48"
+    },
+    {
+      "slug": "cl-thiep-cuoi-40",
+      "code": "C40",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 59,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 59,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C40"
+    },
+    {
+      "slug": "cl-thiep-cuoi-40",
+      "code": "C40",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 59,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 59,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C40"
+    },
+    {
+      "slug": "cl-thiep-cuoi-53",
+      "code": "C53",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 85,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 85,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C53"
+    },
+    {
+      "slug": "cl-thiep-cuoi-53",
+      "code": "C53",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 85,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 85,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C53"
+    },
+    {
+      "slug": "cl-thiep-cuoi-19",
+      "code": "C19",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 47,
+        "missing": [],
+        "images": 22,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 47,
+        "missing": [],
+        "images": 22,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C19"
+    },
+    {
+      "slug": "cl-thiep-cuoi-1",
+      "code": "C1",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 67,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 67,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C1"
+    },
+    {
+      "slug": "cl-thiep-cuoi-19",
+      "code": "C19",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 47,
+        "missing": [],
+        "images": 22,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 47,
+        "missing": [],
+        "images": 22,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C19"
+    },
+    {
+      "slug": "cl-thiep-cuoi-1",
+      "code": "C1",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 67,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 67,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C1"
+    },
+    {
+      "slug": "cl-thiep-cuoi-56",
+      "code": "C56",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 50,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 50,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C56"
+    },
+    {
+      "slug": "cl-thiep-cuoi-16",
+      "code": "C16",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 46,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 46,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C16"
+    },
+    {
+      "slug": "cl-thiep-cuoi-56",
+      "code": "C56",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 50,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 50,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C56"
+    },
+    {
+      "slug": "cl-thiep-cuoi-16",
+      "code": "C16",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 46,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 46,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C16"
+    },
+    {
+      "slug": "cl-thiep-cuoi-5",
+      "code": "C5",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 54,
+        "missing": [],
+        "images": 35,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 54,
+        "missing": [],
+        "images": 35,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C5"
+    },
+    {
+      "slug": "cl-thiep-cuoi-5",
+      "code": "C5",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 54,
+        "missing": [],
+        "images": 35,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 54,
+        "missing": [],
+        "images": 35,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C5"
+    },
+    {
+      "slug": "cl-thiep-cuoi-52",
+      "code": "C52",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 81,
+        "missing": [],
+        "images": 34,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 81,
+        "missing": [],
+        "images": 34,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C52"
+    },
+    {
+      "slug": "cl-thiep-cuoi-49",
+      "code": "C49",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 68,
+        "missing": [],
+        "images": 37,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 68,
+        "missing": [],
+        "images": 37,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C49"
+    },
+    {
+      "slug": "cl-thiep-cuoi-52",
+      "code": "C52",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 81,
+        "missing": [],
+        "images": 34,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 81,
+        "missing": [],
+        "images": 34,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C52"
+    },
+    {
+      "slug": "cl-thiep-cuoi-23",
+      "code": "C23",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 49,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 49,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C23"
+    },
+    {
+      "slug": "cl-thiep-cuoi-49",
+      "code": "C49",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 68,
+        "missing": [],
+        "images": 37,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 68,
+        "missing": [],
+        "images": 37,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C49"
+    },
+    {
+      "slug": "cl-thiep-cuoi-tone-xanh",
+      "code": "C-XANH",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 79,
+        "missing": [],
+        "images": 37,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 79,
+        "missing": [],
+        "images": 37,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C-XANH"
+    },
+    {
+      "slug": "cl-thiep-cuoi-23",
+      "code": "C23",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 49,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 49,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C23"
+    },
+    {
+      "slug": "cl-thiep-cuoi-tone-xanh",
+      "code": "C-XANH",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 79,
+        "missing": [],
+        "images": 37,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 79,
+        "missing": [],
+        "images": 37,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C-XANH"
+    },
+    {
+      "slug": "cl-thiep-cuoi-8",
+      "code": "C8",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 110,
+        "missing": [],
+        "images": 62,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 110,
+        "missing": [],
+        "images": 62,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C8"
+    },
+    {
+      "slug": "cl-thiep-cuoi-28",
+      "code": "C28",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 52,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 52,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C28"
+    },
+    {
+      "slug": "cl-thiep-cuoi-8",
+      "code": "C8",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 110,
+        "missing": [],
+        "images": 62,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 110,
+        "missing": [],
+        "images": 62,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C8"
+    },
+    {
+      "slug": "cl-thiep-cuoi-28",
+      "code": "C28",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 52,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 52,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C28"
+    },
+    {
+      "slug": "cl-thiep-cuoi-60",
+      "code": "C60",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 74,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 74,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C60"
+    },
+    {
+      "slug": "cl-thiep-cuoi-57",
+      "code": "C57",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 79,
+        "missing": [],
+        "images": 30,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 79,
+        "missing": [],
+        "images": 30,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C57"
+    },
+    {
+      "slug": "cl-thiep-cuoi-11",
+      "code": "C11",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 55,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 55,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C11"
+    },
+    {
+      "slug": "cl-thiep-cuoi-57",
+      "code": "C57",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 79,
+        "missing": [],
+        "images": 30,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 79,
+        "missing": [],
+        "images": 30,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C57"
+    },
+    {
+      "slug": "cl-thiep-cuoi-60",
+      "code": "C60",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 74,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 74,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C60"
+    },
+    {
+      "slug": "cl-thiep-cuoi-17",
+      "code": "C17",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 67,
+        "missing": [],
+        "images": 45,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 67,
+        "missing": [],
+        "images": 45,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [
+        {
+          "id": "vqjtpFIrdA",
+          "valid": true,
+          "reset": true,
+          "gift": true
+        },
+        {
+          "id": "TJLTwKSqfN",
+          "valid": true,
+          "reset": true,
+          "gift": true
+        }
+      ],
+      "manifestCode": "C17"
+    },
+    {
+      "slug": "cl-thiep-cuoi-12",
+      "code": "C12",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 69,
+        "missing": [],
+        "images": 28,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 69,
+        "missing": [],
+        "images": 28,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C12"
+    },
+    {
+      "slug": "cl-thiep-cuoi-11",
+      "code": "C11",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 55,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 55,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C11"
+    },
+    {
+      "slug": "cl-thiep-cuoi-7",
+      "code": "C7",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 70,
+        "missing": [],
+        "images": 32,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 70,
+        "missing": [],
+        "images": 32,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C7"
+    },
+    {
+      "slug": "cl-thiep-cuoi-17",
+      "code": "C17",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 67,
+        "missing": [],
+        "images": 45,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 67,
+        "missing": [],
+        "images": 45,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [
+        {
+          "id": "vqjtpFIrdA",
+          "valid": true,
+          "reset": true,
+          "gift": true
+        },
+        {
+          "id": "TJLTwKSqfN",
+          "valid": true,
+          "reset": true,
+          "gift": true
+        }
+      ],
+      "manifestCode": "C17"
+    },
+    {
+      "slug": "cl-thiep-cuoi-55",
+      "code": "C55",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 59,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 59,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C55"
+    },
+    {
+      "slug": "cl-thiep-cuoi-30",
+      "code": "C30",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 54,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 54,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C30"
+    },
+    {
+      "slug": "cl-thiep-cuoi-12",
+      "code": "C12",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 69,
+        "missing": [],
+        "images": 28,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 69,
+        "missing": [],
+        "images": 28,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C12"
+    },
+    {
+      "slug": "cl-thiep-cuoi-7",
+      "code": "C7",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 70,
+        "missing": [],
+        "images": 32,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 70,
+        "missing": [],
+        "images": 32,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C7"
+    },
+    {
+      "slug": "cl-thiep-cuoi-21",
+      "code": "C21",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 74,
+        "missing": [],
+        "images": 34,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 74,
+        "missing": [],
+        "images": 34,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C21"
+    },
+    {
+      "slug": "cl-thiep-cuoi-4",
+      "code": "C4",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 57,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 57,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C4"
+    },
+    {
+      "slug": "cl-thiep-cuoi-55",
+      "code": "C55",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 59,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 59,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C55"
+    },
+    {
+      "slug": "cl-thiep-cuoi-30",
+      "code": "C30",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 54,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 54,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C30"
+    },
+    {
+      "slug": "cl-thiep-bw-1",
+      "code": "BW1",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 28,
+        "missing": [],
+        "images": 19,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 28,
+        "missing": [],
+        "images": 19,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "BW1"
+    },
+    {
+      "slug": "cl-thiep-cuoi-4",
+      "code": "C4",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 57,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 57,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C4"
+    },
+    {
+      "slug": "cl-thiep-cuoi-21",
+      "code": "C21",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 74,
+        "missing": [],
+        "images": 34,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 74,
+        "missing": [],
+        "images": 34,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C21"
+    },
+    {
+      "slug": "cl-thiep-cuoi-41",
+      "code": "C41",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 57,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 57,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C41"
+    },
+    {
+      "slug": "cl-thiep-bw-1",
+      "code": "BW1",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 28,
+        "missing": [],
+        "images": 19,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 28,
+        "missing": [],
+        "images": 19,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "BW1"
+    },
+    {
+      "slug": "cl-thiep-cuoi-43",
+      "code": "C43",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 89,
+        "missing": [],
+        "images": 32,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 89,
+        "missing": [],
+        "images": 32,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C43"
+    },
+    {
+      "slug": "cl-thiep-cuoi-14",
+      "code": "C14",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 68,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 68,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C14"
+    },
+    {
+      "slug": "cl-thiep-cuoi-41",
+      "code": "C41",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 57,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 57,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C41"
+    },
+    {
+      "slug": "cl-thiep-cuoi-31",
+      "code": "C31",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 25,
+        "missing": [],
+        "images": 16,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 25,
+        "missing": [],
+        "images": 16,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C31"
+    },
+    {
+      "slug": "cl-thiep-cuoi-43",
+      "code": "C43",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 89,
+        "missing": [],
+        "images": 32,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 89,
+        "missing": [],
+        "images": 32,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C43"
+    },
+    {
+      "slug": "cl-thiep-cuoi-6",
+      "code": "C6",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 66,
+        "missing": [],
+        "images": 43,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 66,
+        "missing": [],
+        "images": 43,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C6"
+    },
+    {
+      "slug": "cl-thiep-cuoi-14",
+      "code": "C14",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 68,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 68,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C14"
+    },
+    {
+      "slug": "cl-thiep-cuoi-18",
+      "code": "C18",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 63,
+        "missing": [],
+        "images": 24,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 63,
+        "missing": [],
+        "images": 24,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C18"
+    },
+    {
+      "slug": "cl-thiep-cuoi-31",
+      "code": "C31",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 25,
+        "missing": [],
+        "images": 16,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 25,
+        "missing": [],
+        "images": 16,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C31"
+    },
+    {
+      "slug": "cl-thiep-cuoi-10",
+      "code": "C10",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 58,
+        "missing": [],
+        "images": 35,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 58,
+        "missing": [],
+        "images": 35,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C10"
+    },
+    {
+      "slug": "cl-thiep-cuoi-6",
+      "code": "C6",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 66,
+        "missing": [],
+        "images": 43,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 66,
+        "missing": [],
+        "images": 43,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C6"
+    },
+    {
+      "slug": "cl-thiep-cuoi-18",
+      "code": "C18",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 63,
+        "missing": [],
+        "images": 24,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 63,
+        "missing": [],
+        "images": 24,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C18"
+    },
+    {
+      "slug": "cl-thiep-cuoi-20",
+      "code": "C20",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 69,
+        "missing": [],
+        "images": 41,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 69,
+        "missing": [],
+        "images": 41,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C20"
+    },
+    {
+      "slug": "cl-thiep-cuoi-3",
+      "code": "C3",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 78,
+        "missing": [],
+        "images": 38,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 78,
+        "missing": [],
+        "images": 38,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C3"
+    },
+    {
+      "slug": "cl-thiep-cuoi-10",
+      "code": "C10",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 58,
+        "missing": [],
+        "images": 35,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 58,
+        "missing": [],
+        "images": 35,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C10"
+    },
+    {
+      "slug": "cl-thiep-cuoi-50",
+      "code": "C50",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 77,
+        "missing": [],
+        "images": 35,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 77,
+        "missing": [],
+        "images": 35,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C50"
+    },
+    {
+      "slug": "cl-thiep-cuoi-20",
+      "code": "C20",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 69,
+        "missing": [],
+        "images": 41,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 69,
+        "missing": [],
+        "images": 41,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C20"
+    },
+    {
+      "slug": "cl-thiep-cuoi-15",
+      "code": "C15",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 45,
+        "missing": [],
+        "images": 24,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 45,
+        "missing": [],
+        "images": 24,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C15"
+    },
+    {
+      "slug": "cl-thiep-cuoi-24",
+      "code": "C24",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 53,
+        "missing": [],
+        "images": 30,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 53,
+        "missing": [],
+        "images": 30,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C24"
+    },
+    {
+      "slug": "cl-thiep-cuoi-3",
+      "code": "C3",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 78,
+        "missing": [],
+        "images": 38,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 78,
+        "missing": [],
+        "images": 38,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C3"
+    },
+    {
+      "slug": "cl-thiep-cuoi-50",
+      "code": "C50",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 77,
+        "missing": [],
+        "images": 35,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 77,
+        "missing": [],
+        "images": 35,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C50"
+    },
+    {
+      "slug": "cl-thiep-cuoi-34",
+      "code": "C34",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 49,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 49,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C34"
+    },
+    {
+      "slug": "cl-thiep-cuoi-54",
+      "code": "C54",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 66,
+        "missing": [],
+        "images": 25,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 66,
+        "missing": [],
+        "images": 25,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C54"
+    },
+    {
+      "slug": "cl-thiep-cuoi-15",
+      "code": "C15",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 45,
+        "missing": [],
+        "images": 24,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 45,
+        "missing": [],
+        "images": 24,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C15"
+    },
+    {
+      "slug": "cl-thiep-cuoi-24",
+      "code": "C24",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 53,
+        "missing": [],
+        "images": 30,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 53,
+        "missing": [],
+        "images": 30,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C24"
+    },
+    {
+      "slug": "cl-thiep-cuoi-9",
+      "code": "C9",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 64,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 64,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C9"
+    },
+    {
+      "slug": "cl-thiep-cuoi-32",
+      "code": "C32",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 57,
+        "missing": [],
+        "images": 32,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 57,
+        "missing": [],
+        "images": 32,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C32"
+    },
+    {
+      "slug": "cl-thiep-cuoi-34",
+      "code": "C34",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 49,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 49,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C34"
+    },
+    {
+      "slug": "cl-thiep-cuoi-54",
+      "code": "C54",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 66,
+        "missing": [],
+        "images": 25,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 66,
+        "missing": [],
+        "images": 25,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C54"
+    },
+    {
+      "slug": "cl-thiep-cuoi-37",
+      "code": "C37",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 50,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 50,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C37"
+    },
+    {
+      "slug": "cl-thiep-cuoi-33",
+      "code": "C33",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 71,
+        "missing": [],
+        "images": 35,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 71,
+        "missing": [],
+        "images": 35,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C33"
+    },
+    {
+      "slug": "cl-thiep-cuoi-9",
+      "code": "C9",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 64,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 64,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C9"
+    },
+    {
+      "slug": "cl-thiep-cuoi-32",
+      "code": "C32",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 57,
+        "missing": [],
+        "images": 32,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 57,
+        "missing": [],
+        "images": 32,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C32"
+    },
+    {
+      "slug": "cl-thiep-cuoi-114",
+      "code": "C114",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 84,
+        "missing": [],
+        "images": 43,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 84,
+        "missing": [],
+        "images": 43,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C114"
+    },
+    {
+      "slug": "cl-thiep-cuoi-37",
+      "code": "C37",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 50,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 50,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C37"
+    },
+    {
+      "slug": "cl-thiep-cuoi-29",
+      "code": "C29",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 62,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 62,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C29"
+    },
+    {
+      "slug": "cl-thiep-cuoi-33",
+      "code": "C33",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 71,
+        "missing": [],
+        "images": 35,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 71,
+        "missing": [],
+        "images": 35,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C33"
+    },
+    {
+      "slug": "cl-thiep-cuoi-22",
+      "code": "C22",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 104,
+        "missing": [],
+        "images": 35,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 104,
+        "missing": [],
+        "images": 35,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C22"
+    },
+    {
+      "slug": "cl-thiep-cuoi-26",
+      "code": "C26",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 61,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 61,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C26"
+    },
+    {
+      "slug": "cl-thiep-cuoi-114",
+      "code": "C114",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 84,
+        "missing": [],
+        "images": 43,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 84,
+        "missing": [],
+        "images": 43,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C114"
+    },
+    {
+      "slug": "cl-thiep-cuoi-35",
+      "code": "C35",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 74,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 74,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C35"
+    },
+    {
+      "slug": "cl-thiep-cuoi-29",
+      "code": "C29",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 62,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 62,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C29"
+    },
+    {
+      "slug": "cl-thiep-cuoi-27",
+      "code": "C27",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 75,
+        "missing": [],
+        "images": 41,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 75,
+        "missing": [],
+        "images": 41,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C27"
+    },
+    {
+      "slug": "cl-thiep-cuoi-22",
+      "code": "C22",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 104,
+        "missing": [],
+        "images": 35,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 104,
+        "missing": [],
+        "images": 35,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C22"
+    },
+    {
+      "slug": "cl-thiep-cuoi-26",
+      "code": "C26",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 61,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 61,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C26"
+    },
+    {
+      "slug": "cl-thiep-cuoi-13",
+      "code": "C13",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 78,
+        "missing": [],
+        "images": 44,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 78,
+        "missing": [],
+        "images": 44,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [
+        {
+          "id": "E_VdUvsRie",
+          "valid": true,
+          "reset": true,
+          "gift": true
+        }
+      ],
+      "manifestCode": "C13"
+    },
+    {
+      "slug": "cl-thiep-cuoi-69",
+      "code": "C69",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 31,
+        "missing": [],
+        "images": 21,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 31,
+        "missing": [],
+        "images": 21,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C69"
+    },
+    {
+      "slug": "cl-thiep-cuoi-35",
+      "code": "C35",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 74,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 74,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C35"
+    },
+    {
+      "slug": "cl-thiep-cuoi-13",
+      "code": "C13",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 78,
+        "missing": [],
+        "images": 44,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 78,
+        "missing": [],
+        "images": 44,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [
+        {
+          "id": "E_VdUvsRie",
+          "valid": true,
+          "reset": true,
+          "gift": true
+        }
+      ],
+      "manifestCode": "C13"
+    },
+    {
+      "slug": "cl-thiep-cuoi-79",
+      "code": "C79",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 75,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 75,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C79"
+    },
+    {
+      "slug": "cl-thiep-cuoi-81",
+      "code": "C81",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 22,
+        "missing": [],
+        "images": 15,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 22,
+        "missing": [],
+        "images": 15,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C81"
+    },
+    {
+      "slug": "cl-thiep-cuoi-27",
+      "code": "C27",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 75,
+        "missing": [],
+        "images": 41,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 75,
+        "missing": [],
+        "images": 41,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C27"
+    },
+    {
+      "slug": "cl-thiep-cuoi-81",
+      "code": "C81",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 22,
+        "missing": [],
+        "images": 15,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 22,
+        "missing": [],
+        "images": 15,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C81"
+    },
+    {
+      "slug": "cl-thiep-cuoi-75",
+      "code": "C75",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 34,
+        "missing": [],
+        "images": 25,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 34,
+        "missing": [],
+        "images": 25,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C75"
+    },
+    {
+      "slug": "cl-thiep-cuoi-69",
+      "code": "C69",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 31,
+        "missing": [],
+        "images": 21,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 31,
+        "missing": [],
+        "images": 21,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C69"
+    },
+    {
+      "slug": "cl-thiep-cuoi-101",
+      "code": "C101",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 62,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 62,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C101"
+    },
+    {
+      "slug": "cl-thiep-cuoi-106",
+      "code": "C106",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 59,
+        "missing": [],
+        "images": 37,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 59,
+        "missing": [],
+        "images": 37,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C106"
+    },
+    {
+      "slug": "cl-thiep-cuoi-101",
+      "code": "C101",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 62,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 62,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C101"
+    },
+    {
+      "slug": "cl-thiep-cuoi-25",
+      "code": "C25",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 50,
+        "missing": [],
+        "images": 25,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 50,
+        "missing": [],
+        "images": 25,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C25"
+    },
+    {
+      "slug": "cl-thiep-cuoi-79",
+      "code": "C79",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 75,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 75,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C79"
+    },
+    {
+      "slug": "cl-thiep-cuoi-73",
+      "code": "C73",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 68,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 68,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C73"
+    },
+    {
+      "slug": "cl-thiep-cuoi-25",
+      "code": "C25",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 50,
+        "missing": [],
+        "images": 25,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 50,
+        "missing": [],
+        "images": 25,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C25"
+    },
+    {
+      "slug": "cl-thiep-cuoi-75",
+      "code": "C75",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 34,
+        "missing": [],
+        "images": 25,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 34,
+        "missing": [],
+        "images": 25,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C75"
+    },
+    {
+      "slug": "cl-thiep-cuoi-70",
+      "code": "C70",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 48,
+        "missing": [],
+        "images": 36,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 48,
+        "missing": [],
+        "images": 36,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C70"
+    },
+    {
+      "slug": "cl-thiep-cuoi-92",
+      "code": "C92",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 55,
+        "missing": [],
+        "images": 33,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 55,
+        "missing": [],
+        "images": 33,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C92"
+    },
+    {
+      "slug": "cl-thiep-cuoi-70",
+      "code": "C70",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 48,
+        "missing": [],
+        "images": 36,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 48,
+        "missing": [],
+        "images": 36,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C70"
+    },
+    {
+      "slug": "cl-thiep-cuoi-106",
+      "code": "C106",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 59,
+        "missing": [],
+        "images": 37,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 59,
+        "missing": [],
+        "images": 37,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C106"
+    },
+    {
+      "slug": "cl-thiep-cuoi-66",
+      "code": "C66",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 83,
+        "missing": [],
+        "images": 44,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 83,
+        "missing": [],
+        "images": 44,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C66"
+    },
+    {
+      "slug": "cl-thiep-cuoi-63",
+      "code": "C63",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 90,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 90,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [
+        {
+          "id": "hIuYp-Hsru",
+          "valid": true,
+          "reset": true,
+          "gift": true
+        },
+        {
+          "id": "sf25a1L_R2",
+          "valid": true,
+          "reset": true,
+          "gift": true
+        }
+      ],
+      "manifestCode": "C63"
+    },
+    {
+      "slug": "cl-thiep-cuoi-66",
+      "code": "C66",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 83,
+        "missing": [],
+        "images": 44,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 83,
+        "missing": [],
+        "images": 44,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C66"
+    },
+    {
+      "slug": "cl-thiep-cuoi-73",
+      "code": "C73",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 68,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 68,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C73"
+    },
+    {
+      "slug": "cl-thiep-cuoi-74",
+      "code": "C74",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 61,
+        "missing": [],
+        "images": 34,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 61,
+        "missing": [],
+        "images": 34,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C74"
+    },
+    {
+      "slug": "cl-thiep-cuoi-91",
+      "code": "C91",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 47,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 47,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C91"
+    },
+    {
+      "slug": "cl-thiep-cuoi-74",
+      "code": "C74",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 61,
+        "missing": [],
+        "images": 34,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 61,
+        "missing": [],
+        "images": 34,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C74"
+    },
+    {
+      "slug": "cl-thiep-cuoi-102",
+      "code": "C102",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 46,
+        "missing": [],
+        "images": 14,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 46,
+        "missing": [],
+        "images": 14,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [
+        {
+          "id": "0i_tp_R5fr",
+          "valid": true,
+          "reset": true,
+          "gift": true
+        },
+        {
+          "id": "E1jKy9P2zo",
+          "valid": true,
+          "reset": true,
+          "gift": true
+        }
+      ],
+      "manifestCode": "C102"
+    },
+    {
+      "slug": "cl-thiep-cuoi-92",
+      "code": "C92",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 55,
+        "missing": [],
+        "images": 33,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 55,
+        "missing": [],
+        "images": 33,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C92"
+    },
+    {
+      "slug": "cl-thiep-cuoi-100",
+      "code": "C100",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 36,
+        "missing": [],
+        "images": 16,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 36,
+        "missing": [],
+        "images": 16,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C100"
+    },
+    {
+      "slug": "cl-thiep-cuoi-102",
+      "code": "C102",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 46,
+        "missing": [],
+        "images": 14,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 46,
+        "missing": [],
+        "images": 14,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [
+        {
+          "id": "0i_tp_R5fr",
+          "valid": true,
+          "reset": true,
+          "gift": true
+        },
+        {
+          "id": "E1jKy9P2zo",
+          "valid": true,
+          "reset": true,
+          "gift": true
+        }
+      ],
+      "manifestCode": "C102"
+    },
+    {
+      "slug": "cl-thiep-cuoi-71",
+      "code": "C71",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 61,
+        "missing": [],
+        "images": 21,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 61,
+        "missing": [],
+        "images": 21,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C71"
+    },
+    {
+      "slug": "cl-thiep-cuoi-68",
+      "code": "C68",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 52,
+        "missing": [],
+        "images": 32,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 52,
+        "missing": [],
+        "images": 32,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C68"
+    },
+    {
+      "slug": "cl-thiep-cuoi-63",
+      "code": "C63",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 90,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 90,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [
+        {
+          "id": "hIuYp-Hsru",
+          "valid": true,
+          "reset": true,
+          "gift": true
+        },
+        {
+          "id": "sf25a1L_R2",
+          "valid": true,
+          "reset": true,
+          "gift": true
+        }
+      ],
+      "manifestCode": "C63"
+    },
+    {
+      "slug": "cl-thiep-cuoi-71",
+      "code": "C71",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 61,
+        "missing": [],
+        "images": 21,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 61,
+        "missing": [],
+        "images": 21,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C71"
+    },
+    {
+      "slug": "cl-thiep-cuoi-88",
+      "code": "C88",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 50,
+        "missing": [],
+        "images": 19,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 50,
+        "missing": [],
+        "images": 19,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C88"
+    },
+    {
+      "slug": "cl-thiep-cuoi-95",
+      "code": "C95",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 48,
+        "missing": [],
+        "images": 22,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 48,
+        "missing": [],
+        "images": 22,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C95"
+    },
+    {
+      "slug": "cl-thiep-cuoi-91",
+      "code": "C91",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 47,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 47,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C91"
+    },
+    {
+      "slug": "cl-thiep-cuoi-88",
+      "code": "C88",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 50,
+        "missing": [],
+        "images": 19,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 50,
+        "missing": [],
+        "images": 19,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C88"
+    },
+    {
+      "slug": "cl-thiep-cuoi-85",
+      "code": "C85",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 80,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 80,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C85"
+    },
+    {
+      "slug": "cl-thiep-cuoi-100",
+      "code": "C100",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 36,
+        "missing": [],
+        "images": 16,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 36,
+        "missing": [],
+        "images": 16,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C100"
+    },
+    {
+      "slug": "cl-thiep-cuoi-62",
+      "code": "C62",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 96,
+        "missing": [],
+        "images": 37,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 96,
+        "missing": [],
+        "images": 37,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [
+        {
+          "id": "z1C6BWjtU-",
+          "valid": true,
+          "reset": true,
+          "gift": true
+        },
+        {
+          "id": "45gEYJf1Cs",
+          "valid": true,
+          "reset": true,
+          "gift": true
+        }
+      ],
+      "manifestCode": "C62"
+    },
+    {
+      "slug": "cl-thiep-cuoi-85",
+      "code": "C85",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 80,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 80,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C85"
+    },
+    {
+      "slug": "cl-thiep-cuoi-72",
+      "code": "C72",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 53,
+        "missing": [],
+        "images": 25,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 53,
+        "missing": [],
+        "images": 25,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C72"
+    },
+    {
+      "slug": "cl-thiep-cuoi-68",
+      "code": "C68",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 52,
+        "missing": [],
+        "images": 32,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 52,
+        "missing": [],
+        "images": 32,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C68"
+    },
+    {
+      "slug": "cl-thiep-cuoi-87",
+      "code": "C87",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 48,
+        "missing": [],
+        "images": 24,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 48,
+        "missing": [],
+        "images": 24,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C87"
+    },
+    {
+      "slug": "cl-thiep-cuoi-72",
+      "code": "C72",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 53,
+        "missing": [],
+        "images": 25,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 53,
+        "missing": [],
+        "images": 25,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C72"
+    },
+    {
+      "slug": "cl-thiep-cuoi-103",
+      "code": "C103",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 54,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 54,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C103"
+    },
+    {
+      "slug": "cl-thiep-cuoi-95",
+      "code": "C95",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 48,
+        "missing": [],
+        "images": 22,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 48,
+        "missing": [],
+        "images": 22,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C95"
+    },
+    {
+      "slug": "cl-thiep-cuoi-80",
+      "code": "C80",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 66,
+        "missing": [],
+        "images": 37,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 66,
+        "missing": [],
+        "images": 37,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C80"
+    },
+    {
+      "slug": "cl-thiep-cuoi-103",
+      "code": "C103",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 54,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 54,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C103"
+    },
+    {
+      "slug": "cl-thiep-cuoi-107",
+      "code": "C107",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 45,
+        "missing": [],
+        "images": 34,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 45,
+        "missing": [],
+        "images": 34,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C107"
+    },
+    {
+      "slug": "cl-thiep-cuoi-62",
+      "code": "C62",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 96,
+        "missing": [],
+        "images": 37,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 96,
+        "missing": [],
+        "images": 37,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [
+        {
+          "id": "z1C6BWjtU-",
+          "valid": true,
+          "reset": true,
+          "gift": true
+        },
+        {
+          "id": "45gEYJf1Cs",
+          "valid": true,
+          "reset": true,
+          "gift": true
+        }
+      ],
+      "manifestCode": "C62"
+    },
+    {
+      "slug": "cl-thiep-cuoi-58",
+      "code": "C58",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 86,
+        "missing": [],
+        "images": 44,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 86,
+        "missing": [],
+        "images": 44,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C58"
+    },
+    {
+      "slug": "cl-thiep-cuoi-84",
+      "code": "C84",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 51,
+        "missing": [],
+        "images": 30,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 51,
+        "missing": [],
+        "images": 30,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C84"
+    },
+    {
+      "slug": "cl-thiep-cuoi-87",
+      "code": "C87",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 48,
+        "missing": [],
+        "images": 24,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 48,
+        "missing": [],
+        "images": 24,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C87"
+    },
+    {
+      "slug": "cl-thiep-cuoi-76",
+      "code": "C76",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 62,
+        "missing": [],
+        "images": 33,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 62,
+        "missing": [],
+        "images": 33,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C76"
+    },
+    {
+      "slug": "cl-thiep-cuoi-58",
+      "code": "C58",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 86,
+        "missing": [],
+        "images": 44,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 86,
+        "missing": [],
+        "images": 44,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C58"
+    },
+    {
+      "slug": "cl-thiep-cuoi-80",
+      "code": "C80",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 66,
+        "missing": [],
+        "images": 37,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 66,
+        "missing": [],
+        "images": 37,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C80"
+    },
+    {
+      "slug": "cl-thiep-cuoi-64",
+      "code": "C64",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 74,
+        "missing": [],
+        "images": 42,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 74,
+        "missing": [],
+        "images": 42,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C64"
+    },
+    {
+      "slug": "cl-thiep-cuoi-76",
+      "code": "C76",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 62,
+        "missing": [],
+        "images": 33,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 62,
+        "missing": [],
+        "images": 33,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C76"
+    },
+    {
+      "slug": "cl-thiep-cuoi-67",
+      "code": "C67",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 68,
+        "missing": [],
+        "images": 44,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 68,
+        "missing": [],
+        "images": 44,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C67"
+    },
+    {
+      "slug": "cl-thiep-cuoi-107",
+      "code": "C107",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 45,
+        "missing": [],
+        "images": 34,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 45,
+        "missing": [],
+        "images": 34,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C107"
+    },
+    {
+      "slug": "cl-thiep-cuoi-67",
+      "code": "C67",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 68,
+        "missing": [],
+        "images": 44,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 68,
+        "missing": [],
+        "images": 44,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C67"
+    },
+    {
+      "slug": "cl-thiep-cuoi-108",
+      "code": "C108",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 69,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 69,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C108"
+    },
+    {
+      "slug": "cl-thiep-cuoi-104",
+      "code": "C104",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 86,
+        "missing": [],
+        "images": 60,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 86,
+        "missing": [],
+        "images": 60,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C104"
+    },
+    {
+      "slug": "cl-thiep-cuoi-84",
+      "code": "C84",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 51,
+        "missing": [],
+        "images": 30,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 51,
+        "missing": [],
+        "images": 30,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C84"
+    },
+    {
+      "slug": "cl-thiep-cuoi-77",
+      "code": "C77",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 31,
+        "missing": [],
+        "images": 19,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 31,
+        "missing": [],
+        "images": 19,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C77"
+    },
+    {
+      "slug": "cl-thiep-cuoi-98",
+      "code": "C98",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 41,
+        "missing": [],
+        "images": 18,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 41,
+        "missing": [],
+        "images": 18,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C98"
+    },
+    {
+      "slug": "cl-thiep-cuoi-104",
+      "code": "C104",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 86,
+        "missing": [],
+        "images": 60,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 86,
+        "missing": [],
+        "images": 60,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C104"
+    },
+    {
+      "slug": "cl-thiep-cuoi-83",
+      "code": "C83",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 56,
+        "missing": [],
+        "images": 24,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 56,
+        "missing": [],
+        "images": 24,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C83"
+    },
+    {
+      "slug": "cl-thiep-cuoi-98",
+      "code": "C98",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 41,
+        "missing": [],
+        "images": 18,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 41,
+        "missing": [],
+        "images": 18,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C98"
+    },
+    {
+      "slug": "cl-thiep-cuoi-64",
+      "code": "C64",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 74,
+        "missing": [],
+        "images": 42,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 74,
+        "missing": [],
+        "images": 42,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C64"
+    },
+    {
+      "slug": "cl-thiep-cuoi-94",
+      "code": "C94",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 70,
+        "missing": [],
+        "images": 39,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 70,
+        "missing": [],
+        "images": 39,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C94"
+    },
+    {
+      "slug": "cl-thiep-cuoi-82",
+      "code": "C82",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 27,
+        "missing": [],
+        "images": 22,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 27,
+        "missing": [],
+        "images": 22,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C82"
+    },
+    {
+      "slug": "cl-thiep-cuoi-83",
+      "code": "C83",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 56,
+        "missing": [],
+        "images": 24,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 56,
+        "missing": [],
+        "images": 24,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C83"
+    },
+    {
+      "slug": "cl-thiep-cuoi-108",
+      "code": "C108",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 69,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 69,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C108"
+    },
+    {
+      "slug": "cl-thiep-cuoi-99",
+      "code": "C99",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 63,
+        "missing": [],
+        "images": 25,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 63,
+        "missing": [],
+        "images": 25,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C99"
+    },
+    {
+      "slug": "cl-thiep-cuoi-93",
+      "code": "C93",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 50,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 50,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C93"
+    },
+    {
+      "slug": "cl-thiep-cuoi-77",
+      "code": "C77",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 31,
+        "missing": [],
+        "images": 19,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 31,
+        "missing": [],
+        "images": 19,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C77"
+    },
+    {
+      "slug": "cl-thiep-cuoi-82",
+      "code": "C82",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 27,
+        "missing": [],
+        "images": 22,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 27,
+        "missing": [],
+        "images": 22,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C82"
+    },
+    {
+      "slug": "cl-thiep-cuoi-65",
+      "code": "C65",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 107,
+        "missing": [],
+        "images": 54,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 107,
+        "missing": [],
+        "images": 54,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C65"
+    },
+    {
+      "slug": "cl-thiep-cuoi-105",
+      "code": "C105",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 82,
+        "missing": [],
+        "images": 46,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 82,
+        "missing": [],
+        "images": 46,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C105"
+    },
+    {
+      "slug": "cl-thiep-cuoi-93",
+      "code": "C93",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 50,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 50,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C93"
+    },
+    {
+      "slug": "cl-thiep-cuoi-94",
+      "code": "C94",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 70,
+        "missing": [],
+        "images": 39,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 70,
+        "missing": [],
+        "images": 39,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C94"
+    },
+    {
+      "slug": "cl-thiep-cuoi-59",
+      "code": "C59",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 91,
+        "missing": [],
+        "images": 30,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 91,
+        "missing": [],
+        "images": 30,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C59"
+    },
+    {
+      "slug": "cl-thiep-cuoi-78",
+      "code": "C78",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 73,
+        "missing": [],
+        "images": 39,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 73,
+        "missing": [],
+        "images": 39,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C78"
+    },
+    {
+      "slug": "cl-thiep-cuoi-105",
+      "code": "C105",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 82,
+        "missing": [],
+        "images": 46,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 82,
+        "missing": [],
+        "images": 46,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C105"
+    },
+    {
+      "slug": "cl-thiep-cuoi-90",
+      "code": "C90",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 64,
+        "missing": [],
+        "images": 28,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 64,
+        "missing": [],
+        "images": 28,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C90"
+    },
+    {
+      "slug": "cl-thiep-cuoi-99",
+      "code": "C99",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 63,
+        "missing": [],
+        "images": 25,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 63,
+        "missing": [],
+        "images": 25,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C99"
+    },
+    {
+      "slug": "cl-thiep-cuoi-89",
+      "code": "C89",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 66,
+        "missing": [],
+        "images": 35,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 66,
+        "missing": [],
+        "images": 35,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C89"
+    },
+    {
+      "slug": "cl-thiep-cuoi-117",
+      "code": "C117",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 54,
+        "missing": [],
+        "images": 17,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 54,
+        "missing": [],
+        "images": 17,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C117"
+    },
+    {
+      "slug": "cl-thiep-cuoi-78",
+      "code": "C78",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 73,
+        "missing": [],
+        "images": 39,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 73,
+        "missing": [],
+        "images": 39,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C78"
+    },
+    {
+      "slug": "cl-thiep-cuoi-65",
+      "code": "C65",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 107,
+        "missing": [],
+        "images": 54,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 107,
+        "missing": [],
+        "images": 54,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C65"
+    },
+    {
+      "slug": "cl-thiep-cuoi-96",
+      "code": "C96",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 39,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 39,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C96"
+    },
+    {
+      "slug": "cl-thiep-cuoi-165",
+      "code": "C165",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 38,
+        "missing": [],
+        "images": 22,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 38,
+        "missing": [],
+        "images": 22,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C165"
+    },
+    {
+      "slug": "cl-thiep-cuoi-89",
+      "code": "C89",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 66,
+        "missing": [],
+        "images": 35,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 66,
+        "missing": [],
+        "images": 35,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C89"
+    },
+    {
+      "slug": "cl-thiep-cuoi-59",
+      "code": "C59",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 91,
+        "missing": [],
+        "images": 30,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 91,
+        "missing": [],
+        "images": 30,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C59"
+    },
+    {
+      "slug": "cl-thiep-cuoi-97",
+      "code": "C97",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 38,
+        "missing": [],
+        "images": 16,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 38,
+        "missing": [],
+        "images": 16,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C97"
+    },
+    {
+      "slug": "cl-thiep-cuoi-147",
+      "code": "C147",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 65,
+        "missing": [],
+        "images": 22,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 65,
+        "missing": [],
+        "images": 22,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C147"
+    },
+    {
+      "slug": "cl-thiep-cuoi-96",
+      "code": "C96",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 39,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 39,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C96"
+    },
+    {
+      "slug": "cl-thiep-cuoi-90",
+      "code": "C90",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 64,
+        "missing": [],
+        "images": 28,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 64,
+        "missing": [],
+        "images": 28,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C90"
+    },
+    {
+      "slug": "cl-thiep-cuoi-86",
+      "code": "C86",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 63,
+        "missing": [],
+        "images": 41,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 63,
+        "missing": [],
+        "images": 41,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C86"
+    },
+    {
+      "slug": "cl-thiep-cuoi-123",
+      "code": "C123",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 62,
+        "missing": [],
+        "images": 24,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 62,
+        "missing": [],
+        "images": 24,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C123"
+    },
+    {
+      "slug": "cl-thiep-cuoi-97",
+      "code": "C97",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 38,
+        "missing": [],
+        "images": 16,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 38,
+        "missing": [],
+        "images": 16,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C97"
+    },
+    {
+      "slug": "cl-thiep-cuoi-148",
+      "code": "C148",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 75,
+        "missing": [],
+        "images": 32,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 75,
+        "missing": [],
+        "images": 32,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C148"
+    },
+    {
+      "slug": "cl-thiep-cuoi-117",
+      "code": "C117",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 54,
+        "missing": [],
+        "images": 17,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 54,
+        "missing": [],
+        "images": 17,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C117"
+    },
+    {
+      "slug": "cl-thiep-cuoi-136",
+      "code": "C136",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 65,
+        "missing": [],
+        "images": 24,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 65,
+        "missing": [],
+        "images": 24,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C136"
+    },
+    {
+      "slug": "cl-thiep-cuoi-86",
+      "code": "C86",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 63,
+        "missing": [],
+        "images": 41,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 63,
+        "missing": [],
+        "images": 41,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C86"
+    },
+    {
+      "slug": "cl-thiep-cuoi-165",
+      "code": "C165",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 38,
+        "missing": [],
+        "images": 22,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 38,
+        "missing": [],
+        "images": 22,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C165"
+    },
+    {
+      "slug": "cl-phong-bi-do",
+      "code": "CL-2",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 74,
+        "missing": [],
+        "images": 33,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 74,
+        "missing": [],
+        "images": 33,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "M2"
+    },
+    {
+      "slug": "cl-thiep-cuoi-122",
+      "code": "C122",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 84,
+        "missing": [],
+        "images": 45,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 84,
+        "missing": [],
+        "images": 45,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C122"
+    },
+    {
+      "slug": "cl-thiep-cuoi-160",
+      "code": "C160",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 51,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 51,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C160"
+    },
+    {
+      "slug": "cl-thiep-cuoi-148",
+      "code": "C148",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 75,
+        "missing": [],
+        "images": 32,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 75,
+        "missing": [],
+        "images": 32,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C148"
+    },
+    {
+      "slug": "cl-thiep-cuoi-139",
+      "code": "C139",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 63,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 63,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C139"
+    },
+    {
+      "slug": "cl-thiep-cuoi-128",
+      "code": "C128",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 83,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 83,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C128"
+    },
+    {
+      "slug": "cl-thiep-cuoi-147",
+      "code": "C147",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 65,
+        "missing": [],
+        "images": 22,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 65,
+        "missing": [],
+        "images": 22,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C147"
+    },
+    {
+      "slug": "cl-phong-bi-do",
+      "code": "CL-2",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 74,
+        "missing": [],
+        "images": 33,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 74,
+        "missing": [],
+        "images": 33,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "M2"
+    },
+    {
+      "slug": "cl-thiep-cuoi-140",
+      "code": "C140",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 52,
+        "missing": [],
+        "images": 28,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 52,
+        "missing": [],
+        "images": 28,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C140"
+    },
+    {
+      "slug": "cl-thiep-cuoi-127",
+      "code": "C127",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 85,
+        "missing": [],
+        "images": 21,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 85,
+        "missing": [],
+        "images": 21,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C127"
+    },
+    {
+      "slug": "cl-thiep-cuoi-123",
+      "code": "C123",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 62,
+        "missing": [],
+        "images": 24,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 62,
+        "missing": [],
+        "images": 24,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C123"
+    },
+    {
+      "slug": "cl-thiep-cuoi-160",
+      "code": "C160",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 51,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 51,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C160"
+    },
+    {
+      "slug": "cl-thiep-cuoi-149",
+      "code": "C149",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 68,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 68,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C149"
+    },
+    {
+      "slug": "cl-thiep-cuoi-144",
+      "code": "C144",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 54,
+        "missing": [],
+        "images": 21,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 54,
+        "missing": [],
+        "images": 21,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C144"
+    },
+    {
+      "slug": "cl-thiep-cuoi-136",
+      "code": "C136",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 65,
+        "missing": [],
+        "images": 24,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 65,
+        "missing": [],
+        "images": 24,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C136"
+    },
+    {
+      "slug": "cl-thiep-cuoi-128",
+      "code": "C128",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 83,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 83,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C128"
+    },
+    {
+      "slug": "cl-thiep-cuoi-151",
+      "code": "C151",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 66,
+        "missing": [],
+        "images": 33,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 66,
+        "missing": [],
+        "images": 33,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C151"
+    },
+    {
+      "slug": "cl-thiep-cuoi-158",
+      "code": "C158",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 83,
+        "missing": [],
+        "images": 38,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 83,
+        "missing": [],
+        "images": 38,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C158"
+    },
+    {
+      "slug": "cl-thiep-cuoi-122",
+      "code": "C122",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 84,
+        "missing": [],
+        "images": 45,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 84,
+        "missing": [],
+        "images": 45,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C122"
+    },
+    {
+      "slug": "cl-thiep-cuoi-139",
+      "code": "C139",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 63,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 63,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C139"
+    },
+    {
+      "slug": "cl-thiep-cuoi-164",
+      "code": "C164",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 68,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 68,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C164"
+    },
+    {
+      "slug": "cl-mau-den-trang",
+      "code": "CL-1",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 55,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 55,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "M1"
+    },
+    {
+      "slug": "cl-thiep-cuoi-140",
+      "code": "C140",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 52,
+        "missing": [],
+        "images": 28,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 52,
+        "missing": [],
+        "images": 28,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C140"
+    },
+    {
+      "slug": "cl-thiep-cuoi-127",
+      "code": "C127",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 85,
+        "missing": [],
+        "images": 21,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 85,
+        "missing": [],
+        "images": 21,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C127"
+    },
+    {
+      "slug": "cl-thiep-cuoi-116",
+      "code": "C116",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 60,
+        "missing": [],
+        "images": 22,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 60,
+        "missing": [],
+        "images": 22,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C116"
+    },
+    {
+      "slug": "cl-thiep-cuoi-119",
+      "code": "C119",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 60,
+        "missing": [],
+        "images": 20,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 60,
+        "missing": [],
+        "images": 20,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C119"
+    },
+    {
+      "slug": "cl-thiep-cuoi-149",
+      "code": "C149",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 68,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 68,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C149"
+    },
+    {
+      "slug": "cl-thiep-cuoi-125",
+      "code": "C125",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 44,
+        "missing": [],
+        "images": 37,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 44,
+        "missing": [],
+        "images": 37,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C125"
+    },
+    {
+      "slug": "cl-thiep-cuoi-144",
+      "code": "C144",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 54,
+        "missing": [],
+        "images": 21,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 54,
+        "missing": [],
+        "images": 21,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C144"
+    },
+    {
+      "slug": "cl-thiep-cuoi-120",
+      "code": "C120",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 61,
+        "missing": [],
+        "images": 37,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 61,
+        "missing": [],
+        "images": 37,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C120"
+    },
+    {
+      "slug": "cl-thiep-cuoi-158",
+      "code": "C158",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 83,
+        "missing": [],
+        "images": 38,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 83,
+        "missing": [],
+        "images": 38,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C158"
+    },
+    {
+      "slug": "cl-thiep-cuoi-132",
+      "code": "C132",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 61,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 61,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C132"
+    },
+    {
+      "slug": "cl-thiep-cuoi-126",
+      "code": "C126",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 17,
+        "missing": [],
+        "images": 16,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 17,
+        "missing": [],
+        "images": 16,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C126"
+    },
+    {
+      "slug": "cl-thiep-cuoi-151",
+      "code": "C151",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 66,
+        "missing": [],
+        "images": 33,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 66,
+        "missing": [],
+        "images": 33,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C151"
+    },
+    {
+      "slug": "cl-thiep-cuoi-137",
+      "code": "C137",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 46,
+        "missing": [],
+        "images": 16,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 46,
+        "missing": [],
+        "images": 16,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C137"
+    },
+    {
+      "slug": "cl-mau-den-trang",
+      "code": "CL-1",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 55,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 55,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "M1"
+    },
+    {
+      "slug": "cl-thiep-cuoi-133",
+      "code": "C133",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 60,
+        "missing": [],
+        "images": 47,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 60,
+        "missing": [],
+        "images": 47,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C133"
+    },
+    {
+      "slug": "cl-thiep-cuoi-164",
+      "code": "C164",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 68,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 68,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C164"
+    },
+    {
+      "slug": "cl-thiep-cuoi-146",
+      "code": "C146",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 68,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 68,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C146"
+    },
+    {
+      "slug": "cl-thiep-cuoi-119",
+      "code": "C119",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 60,
+        "missing": [],
+        "images": 20,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 60,
+        "missing": [],
+        "images": 20,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C119"
+    },
+    {
+      "slug": "cl-thiep-cuoi-143",
+      "code": "C143",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 63,
+        "missing": [],
+        "images": 21,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 63,
+        "missing": [],
+        "images": 21,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C143"
+    },
+    {
+      "slug": "cl-thiep-cuoi-159",
+      "code": "C159",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 43,
+        "missing": [],
+        "images": 10,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 43,
+        "missing": [],
+        "images": 10,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C159"
+    },
+    {
+      "slug": "cl-thiep-cuoi-116",
+      "code": "C116",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 60,
+        "missing": [],
+        "images": 22,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 60,
+        "missing": [],
+        "images": 22,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C116"
+    },
+    {
+      "slug": "cl-thiep-cuoi-125",
+      "code": "C125",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 44,
+        "missing": [],
+        "images": 37,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 44,
+        "missing": [],
+        "images": 37,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C125"
+    },
+    {
+      "slug": "cl-thiep-cuoi-150",
+      "code": "C150",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 73,
+        "missing": [],
+        "images": 32,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 73,
+        "missing": [],
+        "images": 32,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C150"
+    },
+    {
+      "slug": "cl-thiep-cuoi-118",
+      "code": "C118",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 55,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 55,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C118"
+    },
+    {
+      "slug": "cl-thiep-cuoi-120",
+      "code": "C120",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 61,
+        "missing": [],
+        "images": 37,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 61,
+        "missing": [],
+        "images": 37,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C120"
+    },
+    {
+      "slug": "cl-thiep-cuoi-132",
+      "code": "C132",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 61,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 61,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C132"
+    },
+    {
+      "slug": "cl-thiep-cuoi-115",
+      "code": "C115",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 61,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 61,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C115"
+    },
+    {
+      "slug": "cl-thiep-cuoi-129",
+      "code": "C129",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 58,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 58,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C129"
+    },
+    {
+      "slug": "cl-thiep-cuoi-126",
+      "code": "C126",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 17,
+        "missing": [],
+        "images": 16,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 17,
+        "missing": [],
+        "images": 16,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C126"
+    },
+    {
+      "slug": "cl-thiep-cuoi-137",
+      "code": "C137",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 46,
+        "missing": [],
+        "images": 16,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 46,
+        "missing": [],
+        "images": 16,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C137"
+    },
+    {
+      "slug": "cl-thiep-cuoi-131",
+      "code": "C131",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 32,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 32,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C131"
+    },
+    {
+      "slug": "cl-thiep-cuoi-124",
+      "code": "C124",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 68,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 68,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C124"
+    },
+    {
+      "slug": "cl-thiep-cuoi-133",
+      "code": "C133",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 60,
+        "missing": [],
+        "images": 47,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 60,
+        "missing": [],
+        "images": 47,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C133"
+    },
+    {
+      "slug": "cl-thiep-cuoi-138",
+      "code": "C138",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 40,
+        "missing": [],
+        "images": 13,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 40,
+        "missing": [],
+        "images": 13,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C138"
+    },
+    {
+      "slug": "cl-thiep-cuoi-146",
+      "code": "C146",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 68,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 68,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C146"
+    },
+    {
+      "slug": "cl-thiep-cuoi-130",
+      "code": "C130",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 49,
+        "missing": [],
+        "images": 36,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 49,
+        "missing": [],
+        "images": 36,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C130"
+    },
+    {
+      "slug": "cl-thiep-cuoi-143",
+      "code": "C143",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 63,
+        "missing": [],
+        "images": 21,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 63,
+        "missing": [],
+        "images": 21,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C143"
+    },
+    {
+      "slug": "cl-thiep-cuoi-142",
+      "code": "C142",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 56,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 56,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C142"
+    },
+    {
+      "slug": "cl-thiep-cuoi-134",
+      "code": "C134",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 79,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 79,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C134"
+    },
+    {
+      "slug": "cl-thiep-cuoi-159",
+      "code": "C159",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 43,
+        "missing": [],
+        "images": 10,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 43,
+        "missing": [],
+        "images": 10,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C159"
+    },
+    {
+      "slug": "cl-thiep-cuoi-150",
+      "code": "C150",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 73,
+        "missing": [],
+        "images": 32,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 73,
+        "missing": [],
+        "images": 32,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C150"
+    },
+    {
+      "slug": "cl-thiep-cuoi-152",
+      "code": "C152",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 74,
+        "missing": [],
+        "images": 13,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 74,
+        "missing": [],
+        "images": 13,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C152"
+    },
+    {
+      "slug": "cl-thiep-cuoi-141",
+      "code": "C141",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 55,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 55,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C141"
+    },
+    {
+      "slug": "cl-thiep-cuoi-118",
+      "code": "C118",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 55,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 55,
+        "missing": [],
+        "images": 27,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C118"
+    },
+    {
+      "slug": "cl-thiep-cuoi-115",
+      "code": "C115",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 61,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 61,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C115"
+    },
+    {
+      "slug": "cl-thiep-cuoi-129",
+      "code": "C129",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 58,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 58,
+        "missing": [],
+        "images": 26,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C129"
+    },
+    {
+      "slug": "cl-thiep-cuoi-145",
+      "code": "C145",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 61,
+        "missing": [],
+        "images": 24,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 61,
+        "missing": [],
+        "images": 24,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C145"
+    },
+    {
+      "slug": "cl-thiep-cuoi-161",
+      "code": "C161",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 71,
+        "missing": [],
+        "images": 32,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 71,
+        "missing": [],
+        "images": 32,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C161"
+    },
+    {
+      "slug": "cl-thiep-cuoi-131",
+      "code": "C131",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 32,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 32,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C131"
+    },
+    {
+      "slug": "cl-thiep-cuoi-124",
+      "code": "C124",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 68,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 68,
+        "missing": [],
+        "images": 31,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C124"
+    },
+    {
+      "slug": "cl-thiep-cuoi-153",
+      "code": "C153",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 59,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 59,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C153"
+    },
+    {
+      "slug": "cl-thiep-cuoi-138",
+      "code": "C138",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 40,
+        "missing": [],
+        "images": 13,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 40,
+        "missing": [],
+        "images": 13,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C138"
+    },
+    {
+      "slug": "cl-thiep-cuoi-130",
+      "code": "C130",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 49,
+        "missing": [],
+        "images": 36,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 49,
+        "missing": [],
+        "images": 36,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C130"
+    },
+    {
+      "slug": "cl-thiep-cuoi-162",
+      "code": "C162",
+      "width": 1440,
+      "ok": true,
+      "before": {
+        "total": 70,
+        "missing": [],
+        "images": 44,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 70,
+        "missing": [],
+        "images": 44,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C162"
+    },
+    {
+      "slug": "cl-thiep-cuoi-142",
+      "code": "C142",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 56,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 56,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C142"
+    },
+    {
+      "slug": "cl-thiep-cuoi-134",
+      "code": "C134",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 79,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 79,
+        "missing": [],
+        "images": 29,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C134"
+    },
+    {
+      "slug": "cl-thiep-cuoi-141",
+      "code": "C141",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 55,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 55,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C141"
+    },
+    {
+      "slug": "cl-thiep-cuoi-152",
+      "code": "C152",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 74,
+        "missing": [],
+        "images": 13,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 74,
+        "missing": [],
+        "images": 13,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C152"
+    },
+    {
+      "slug": "cl-thiep-cuoi-145",
+      "code": "C145",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 61,
+        "missing": [],
+        "images": 24,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 61,
+        "missing": [],
+        "images": 24,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C145"
+    },
+    {
+      "slug": "cl-thiep-cuoi-161",
+      "code": "C161",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 71,
+        "missing": [],
+        "images": 32,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 71,
+        "missing": [],
+        "images": 32,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C161"
+    },
+    {
+      "slug": "cl-thiep-cuoi-153",
+      "code": "C153",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 59,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 59,
+        "missing": [],
+        "images": 23,
+        "broken": [],
+        "edited": true
+      },
+      "replacement": [],
+      "manifestCode": "C153"
+    },
+    {
+      "slug": "cl-thiep-cuoi-162",
+      "code": "C162",
+      "width": 390,
+      "ok": true,
+      "before": {
+        "total": 70,
+        "missing": [],
+        "images": 44,
+        "broken": [],
+        "edited": false
+      },
+      "preview": {
+        "total": 70,
+        "missing": [],
+        "images": 44,
+        "broken": [],
+        "edited": true
+      },
+      "manifestCode": "C162"
+    }
+  ],
+  "matrix": [
+    {
+      "code": "M1",
+      "layers": 55,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3457,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3457,
+          "errors": []
+        }
+      ],
+      "slug": "cl-mau-den-trang"
+    },
+    {
+      "code": "M2",
+      "layers": 74,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4673,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4673,
+          "errors": []
+        }
+      ],
+      "slug": "cl-phong-bi-do"
+    },
+    {
+      "code": "BW1",
+      "layers": 28,
+      "results": [
+        {
+          "width": 390,
+          "checks": 1761,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 1761,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-bw-1"
+    },
+    {
+      "code": "C1",
+      "layers": 67,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4241,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4241,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-1"
+    },
+    {
+      "code": "C10",
+      "layers": 58,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3649,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3649,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-10"
+    },
+    {
+      "code": "C100",
+      "layers": 36,
+      "results": [
+        {
+          "width": 390,
+          "checks": 2273,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 2273,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-100"
+    },
+    {
+      "code": "C101",
+      "layers": 62,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3953,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3953,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-101"
+    },
+    {
+      "code": "C102",
+      "layers": 46,
+      "results": [
+        {
+          "width": 390,
+          "checks": 2929,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 2929,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-102"
+    },
+    {
+      "code": "C103",
+      "layers": 54,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3361,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3361,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-103"
+    },
+    {
+      "code": "C104",
+      "layers": 86,
+      "results": [
+        {
+          "width": 390,
+          "checks": 5473,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 5473,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-104"
+    },
+    {
+      "code": "C105",
+      "layers": 82,
+      "results": [
+        {
+          "width": 390,
+          "checks": 5201,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 5201,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-105"
+    },
+    {
+      "code": "C106",
+      "layers": 59,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3729,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3729,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-106"
+    },
+    {
+      "code": "C107",
+      "layers": 45,
+      "results": [
+        {
+          "width": 390,
+          "checks": 2817,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 2817,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-107"
+    },
+    {
+      "code": "C108",
+      "layers": 69,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4353,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4353,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-108"
+    },
+    {
+      "code": "C11",
+      "layers": 55,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3457,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3457,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-11"
+    },
+    {
+      "code": "C114",
+      "layers": 84,
+      "results": [
+        {
+          "width": 390,
+          "checks": 5297,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 5297,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-114"
+    },
+    {
+      "code": "C115",
+      "layers": 61,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3889,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3889,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-115"
+    },
+    {
+      "code": "C116",
+      "layers": 60,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3825,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3825,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-116"
+    },
+    {
+      "code": "C117",
+      "layers": 54,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3393,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3393,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-117"
+    },
+    {
+      "code": "C118",
+      "layers": 55,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3473,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3473,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-118"
+    },
+    {
+      "code": "C119",
+      "layers": 60,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3825,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3825,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-119"
+    },
+    {
+      "code": "C12",
+      "layers": 69,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4353,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4353,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-12"
+    },
+    {
+      "code": "C120",
+      "layers": 61,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3857,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3857,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-120"
+    },
+    {
+      "code": "C122",
+      "layers": 84,
+      "results": [
+        {
+          "width": 390,
+          "checks": 5329,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 5329,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-122"
+    },
+    {
+      "code": "C123",
+      "layers": 62,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3905,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3905,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-123"
+    },
+    {
+      "code": "C124",
+      "layers": 68,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4305,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4305,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-124"
+    },
+    {
+      "code": "C125",
+      "layers": 44,
+      "results": [
+        {
+          "width": 390,
+          "checks": 2801,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 2801,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-125"
+    },
+    {
+      "code": "C126",
+      "layers": 17,
+      "results": [
+        {
+          "width": 390,
+          "checks": 1073,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 1073,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-126"
+    },
+    {
+      "code": "C127",
+      "layers": 85,
+      "results": [
+        {
+          "width": 390,
+          "checks": 5361,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 5361,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-127"
+    },
+    {
+      "code": "C128",
+      "layers": 83,
+      "results": [
+        {
+          "width": 390,
+          "checks": 5281,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 5281,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-128"
+    },
+    {
+      "code": "C129",
+      "layers": 58,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3681,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3681,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-129"
+    },
+    {
+      "code": "C13",
+      "layers": 78,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4945,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4945,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-13"
+    },
+    {
+      "code": "C130",
+      "layers": 49,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3089,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3089,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-130"
+    },
+    {
+      "code": "C131",
+      "layers": 32,
+      "results": [
+        {
+          "width": 390,
+          "checks": 2017,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 2017,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-131"
+    },
+    {
+      "code": "C132",
+      "layers": 61,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3873,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3873,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-132"
+    },
+    {
+      "code": "C133",
+      "layers": 60,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3809,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3809,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-133"
+    },
+    {
+      "code": "C134",
+      "layers": 79,
+      "results": [
+        {
+          "width": 390,
+          "checks": 5009,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 5009,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-134"
+    },
+    {
+      "code": "C136",
+      "layers": 65,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4113,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4113,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-136"
+    },
+    {
+      "code": "C137",
+      "layers": 46,
+      "results": [
+        {
+          "width": 390,
+          "checks": 2929,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 2929,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-137"
+    },
+    {
+      "code": "C138",
+      "layers": 40,
+      "results": [
+        {
+          "width": 390,
+          "checks": 2545,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 2545,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-138"
+    },
+    {
+      "code": "C139",
+      "layers": 63,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4017,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4017,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-139"
+    },
+    {
+      "code": "C14",
+      "layers": 68,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4289,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4289,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-14"
+    },
+    {
+      "code": "C140",
+      "layers": 52,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3313,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3313,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-140"
+    },
+    {
+      "code": "C141",
+      "layers": 55,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3473,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3473,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-141"
+    },
+    {
+      "code": "C142",
+      "layers": 56,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3569,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3569,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-142"
+    },
+    {
+      "code": "C143",
+      "layers": 63,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4017,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4017,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-143"
+    },
+    {
+      "code": "C144",
+      "layers": 54,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3441,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3441,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-144"
+    },
+    {
+      "code": "C145",
+      "layers": 61,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3889,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3889,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-145"
+    },
+    {
+      "code": "C146",
+      "layers": 68,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4321,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4321,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-146"
+    },
+    {
+      "code": "C147",
+      "layers": 65,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4145,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4145,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-147"
+    },
+    {
+      "code": "C148",
+      "layers": 75,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4769,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4769,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-148"
+    },
+    {
+      "code": "C149",
+      "layers": 68,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4321,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4321,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-149"
+    },
+    {
+      "code": "C15",
+      "layers": 45,
+      "results": [
+        {
+          "width": 390,
+          "checks": 2817,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 2817,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-15"
+    },
+    {
+      "code": "C150",
+      "layers": 73,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4625,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4625,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-150"
+    },
+    {
+      "code": "C151",
+      "layers": 66,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4193,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4193,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-151"
+    },
+    {
+      "code": "C152",
+      "layers": 74,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4689,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4689,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-152"
+    },
+    {
+      "code": "C153",
+      "layers": 59,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3761,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3761,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-153"
+    },
+    {
+      "code": "C157",
+      "layers": 45,
+      "results": [
+        {
+          "width": 390,
+          "checks": 2817,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 2817,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-157"
+    },
+    {
+      "code": "C158",
+      "layers": 83,
+      "results": [
+        {
+          "width": 390,
+          "checks": 5281,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 5281,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-158"
+    },
+    {
+      "code": "C159",
+      "layers": 43,
+      "results": [
+        {
+          "width": 390,
+          "checks": 2705,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 2705,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-159"
+    },
+    {
+      "code": "C16",
+      "layers": 46,
+      "results": [
+        {
+          "width": 390,
+          "checks": 2881,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 2881,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-16"
+    },
+    {
+      "code": "C160",
+      "layers": 51,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3217,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3217,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-160"
+    },
+    {
+      "code": "C161",
+      "layers": 71,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4497,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4497,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-161"
+    },
+    {
+      "code": "C162",
+      "layers": 70,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4449,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4449,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-162"
+    },
+    {
+      "code": "C163",
+      "layers": 21,
+      "results": [
+        {
+          "width": 390,
+          "checks": 1297,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 1297,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-163"
+    },
+    {
+      "code": "C164",
+      "layers": 68,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4305,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4305,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-164"
+    },
+    {
+      "code": "C165",
+      "layers": 38,
+      "results": [
+        {
+          "width": 390,
+          "checks": 2385,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 2385,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-165"
+    },
+    {
+      "code": "C17",
+      "layers": 67,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4225,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4225,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-17"
+    },
+    {
+      "code": "C18",
+      "layers": 63,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3969,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3969,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-18"
+    },
+    {
+      "code": "C19",
+      "layers": 47,
+      "results": [
+        {
+          "width": 390,
+          "checks": 2961,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 2961,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-19"
+    },
+    {
+      "code": "C2",
+      "layers": 80,
+      "results": [
+        {
+          "width": 390,
+          "checks": 5057,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 5057,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-2"
+    },
+    {
+      "code": "C20",
+      "layers": 69,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4369,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4369,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-20"
+    },
+    {
+      "code": "C21",
+      "layers": 74,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4673,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4673,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-21"
+    },
+    {
+      "code": "C22",
+      "layers": 104,
+      "results": [
+        {
+          "width": 390,
+          "checks": 6625,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 6625,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-22"
+    },
+    {
+      "code": "C23",
+      "layers": 49,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3089,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3089,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-23"
+    },
+    {
+      "code": "C24",
+      "layers": 53,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3329,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3329,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-24"
+    },
+    {
+      "code": "C25",
+      "layers": 50,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3153,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3153,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-25"
+    },
+    {
+      "code": "C26",
+      "layers": 61,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3841,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3841,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-26"
+    },
+    {
+      "code": "C27",
+      "layers": 75,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4737,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4737,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-27"
+    },
+    {
+      "code": "C28",
+      "layers": 52,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3265,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3265,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-28"
+    },
+    {
+      "code": "C29",
+      "layers": 62,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3921,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3921,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-29"
+    },
+    {
+      "code": "C3",
+      "layers": 78,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4945,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4945,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-3"
+    },
+    {
+      "code": "C30",
+      "layers": 54,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3393,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3393,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-30"
+    },
+    {
+      "code": "C31",
+      "layers": 25,
+      "results": [
+        {
+          "width": 390,
+          "checks": 1553,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 1553,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-31"
+    },
+    {
+      "code": "C32",
+      "layers": 57,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3585,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3585,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-32"
+    },
+    {
+      "code": "C33",
+      "layers": 71,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4481,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4481,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-33"
+    },
+    {
+      "code": "C34",
+      "layers": 49,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3105,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3105,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-34"
+    },
+    {
+      "code": "C35",
+      "layers": 74,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4673,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4673,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-35"
+    },
+    {
+      "code": "C36",
+      "layers": 77,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4865,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4865,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-36"
+    },
+    {
+      "code": "C37",
+      "layers": 50,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3137,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3137,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-37"
+    },
+    {
+      "code": "C38",
+      "layers": 58,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3649,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3649,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-38"
+    },
+    {
+      "code": "C39",
+      "layers": 56,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3505,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3505,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-39"
+    },
+    {
+      "code": "C4",
+      "layers": 57,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3617,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3617,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-4"
+    },
+    {
+      "code": "C40",
+      "layers": 59,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3713,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3713,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-40"
+    },
+    {
+      "code": "C41",
+      "layers": 57,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3553,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3553,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-41"
+    },
+    {
+      "code": "C42",
+      "layers": 102,
+      "results": [
+        {
+          "width": 390,
+          "checks": 6449,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 6449,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-42"
+    },
+    {
+      "code": "C43",
+      "layers": 89,
+      "results": [
+        {
+          "width": 390,
+          "checks": 5601,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 5601,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-43"
+    },
+    {
+      "code": "C44",
+      "layers": 73,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4593,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4593,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-44"
+    },
+    {
+      "code": "C46",
+      "layers": 81,
+      "results": [
+        {
+          "width": 390,
+          "checks": 5121,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 5121,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-46"
+    },
+    {
+      "code": "C47",
+      "layers": 78,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4929,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4929,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-47"
+    },
+    {
+      "code": "C48",
+      "layers": 91,
+      "results": [
+        {
+          "width": 390,
+          "checks": 5745,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 5745,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-48"
+    },
+    {
+      "code": "C49",
+      "layers": 68,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4289,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4289,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-49"
+    },
+    {
+      "code": "C5",
+      "layers": 54,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3425,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3425,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-5"
+    },
+    {
+      "code": "C50",
+      "layers": 77,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4881,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4881,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-50"
+    },
+    {
+      "code": "C52",
+      "layers": 81,
+      "results": [
+        {
+          "width": 390,
+          "checks": 5121,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 5121,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-52"
+    },
+    {
+      "code": "C53",
+      "layers": 85,
+      "results": [
+        {
+          "width": 390,
+          "checks": 5361,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 5361,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-53"
+    },
+    {
+      "code": "C54",
+      "layers": 66,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4177,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4177,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-54"
+    },
+    {
+      "code": "C55",
+      "layers": 59,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3729,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3729,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-55"
+    },
+    {
+      "code": "C56",
+      "layers": 50,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3121,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3121,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-56"
+    },
+    {
+      "code": "C57",
+      "layers": 79,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4945,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4945,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-57"
+    },
+    {
+      "code": "C58",
+      "layers": 86,
+      "results": [
+        {
+          "width": 390,
+          "checks": 5425,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 5425,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-58"
+    },
+    {
+      "code": "C59",
+      "layers": 91,
+      "results": [
+        {
+          "width": 390,
+          "checks": 5697,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 5697,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-59"
+    },
+    {
+      "code": "C6",
+      "layers": 66,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4193,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4193,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-6"
+    },
+    {
+      "code": "C60",
+      "layers": 74,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4689,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4689,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-60"
+    },
+    {
+      "code": "C61",
+      "layers": 58,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3649,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3649,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-61"
+    },
+    {
+      "code": "C62",
+      "layers": 96,
+      "results": [
+        {
+          "width": 390,
+          "checks": 6049,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 6049,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-62"
+    },
+    {
+      "code": "C63",
+      "layers": 90,
+      "results": [
+        {
+          "width": 390,
+          "checks": 5697,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 5697,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-63"
+    },
+    {
+      "code": "C64",
+      "layers": 74,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4673,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4673,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-64"
+    },
+    {
+      "code": "C65",
+      "layers": 107,
+      "results": [
+        {
+          "width": 390,
+          "checks": 6801,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 6801,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-65"
+    },
+    {
+      "code": "C66",
+      "layers": 83,
+      "results": [
+        {
+          "width": 390,
+          "checks": 5265,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 5265,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-66"
+    },
+    {
+      "code": "C67",
+      "layers": 68,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4289,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4289,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-67"
+    },
+    {
+      "code": "C68",
+      "layers": 52,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3265,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3265,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-68"
+    },
+    {
+      "code": "C69",
+      "layers": 31,
+      "results": [
+        {
+          "width": 390,
+          "checks": 1921,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 1921,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-69"
+    },
+    {
+      "code": "C7",
+      "layers": 70,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4433,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4433,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-7"
+    },
+    {
+      "code": "C70",
+      "layers": 48,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3009,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3009,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-70"
+    },
+    {
+      "code": "C71",
+      "layers": 61,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3873,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3873,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-71"
+    },
+    {
+      "code": "C72",
+      "layers": 53,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3313,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3313,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-72"
+    },
+    {
+      "code": "C73",
+      "layers": 68,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4289,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4289,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-73"
+    },
+    {
+      "code": "C74",
+      "layers": 61,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3841,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3841,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-74"
+    },
+    {
+      "code": "C75",
+      "layers": 34,
+      "results": [
+        {
+          "width": 390,
+          "checks": 2113,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 2113,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-75"
+    },
+    {
+      "code": "C76",
+      "layers": 62,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3905,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3905,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-76"
+    },
+    {
+      "code": "C77",
+      "layers": 31,
+      "results": [
+        {
+          "width": 390,
+          "checks": 1905,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 1905,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-77"
+    },
+    {
+      "code": "C78",
+      "layers": 73,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4609,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4609,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-78"
+    },
+    {
+      "code": "C79",
+      "layers": 75,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4721,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4721,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-79"
+    },
+    {
+      "code": "C8",
+      "layers": 110,
+      "results": [
+        {
+          "width": 390,
+          "checks": 6977,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 6977,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-8"
+    },
+    {
+      "code": "C80",
+      "layers": 66,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4161,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4161,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-80"
+    },
+    {
+      "code": "C81",
+      "layers": 22,
+      "results": [
+        {
+          "width": 390,
+          "checks": 1393,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 1393,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-81"
+    },
+    {
+      "code": "C82",
+      "layers": 27,
+      "results": [
+        {
+          "width": 390,
+          "checks": 1681,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 1681,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-82"
+    },
+    {
+      "code": "C83",
+      "layers": 56,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3521,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3521,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-83"
+    },
+    {
+      "code": "C84",
+      "layers": 51,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3201,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3201,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-84"
+    },
+    {
+      "code": "C85",
+      "layers": 80,
+      "results": [
+        {
+          "width": 390,
+          "checks": 5073,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 5073,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-85"
+    },
+    {
+      "code": "C86",
+      "layers": 63,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3969,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3969,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-86"
+    },
+    {
+      "code": "C87",
+      "layers": 48,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3025,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3025,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-87"
+    },
+    {
+      "code": "C88",
+      "layers": 50,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3137,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3137,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-88"
+    },
+    {
+      "code": "C89",
+      "layers": 66,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4161,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4161,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-89"
+    },
+    {
+      "code": "C9",
+      "layers": 64,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4033,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4033,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-9"
+    },
+    {
+      "code": "C90",
+      "layers": 64,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4049,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4049,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-90"
+    },
+    {
+      "code": "C91",
+      "layers": 47,
+      "results": [
+        {
+          "width": 390,
+          "checks": 2929,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 2929,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-91"
+    },
+    {
+      "code": "C92",
+      "layers": 55,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3457,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3457,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-92"
+    },
+    {
+      "code": "C93",
+      "layers": 50,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3137,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3137,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-93"
+    },
+    {
+      "code": "C94",
+      "layers": 70,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4417,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4417,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-94"
+    },
+    {
+      "code": "C95",
+      "layers": 48,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3041,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3041,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-95"
+    },
+    {
+      "code": "C96",
+      "layers": 39,
+      "results": [
+        {
+          "width": 390,
+          "checks": 2417,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 2417,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-96"
+    },
+    {
+      "code": "C97",
+      "layers": 38,
+      "results": [
+        {
+          "width": 390,
+          "checks": 2401,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 2401,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-97"
+    },
+    {
+      "code": "C98",
+      "layers": 41,
+      "results": [
+        {
+          "width": 390,
+          "checks": 2561,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 2561,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-98"
+    },
+    {
+      "code": "C99",
+      "layers": 63,
+      "results": [
+        {
+          "width": 390,
+          "checks": 3953,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 3953,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-99"
+    },
+    {
+      "code": "C-XANH",
+      "layers": 79,
+      "results": [
+        {
+          "width": 390,
+          "checks": 4977,
+          "errors": []
+        },
+        {
+          "width": 1440,
+          "checks": 4977,
+          "errors": []
+        }
+      ],
+      "slug": "cl-thiep-cuoi-tone-xanh"
+    }
+  ],
+  "scope": {
+    "browser": "Chromium 1440x900 and mobile emulation 390x844. Final checks include retries.",
+    "account": "Local PostgreSQL copy, test user with benefits copied from active VIP grant via SQL, real /account/package response. No payment flow.",
+    "views": "Edit groom and bride names, check groom text in preview. Match manifest IDs and decode unique img and CSS background URLs per view. Counts include repeated assets across views.",
+    "matrix": "Separate isolated canvas DOM checks. 16 masks for visibility, opacity, position, and color or background position. Photo URL assertions check styles only. No entitlement checks in isolated matrix.",
+    "limitations": "C13 slot 38 is empty and replaceable. Original image unavailable. C17 uses two regions of the local thumbnail. No exhaustive action sequences or physical device testing.",
+    "backend": "LOVEA_DB_QA=true, 269 tests passed, 0 skipped."
+  }
+}

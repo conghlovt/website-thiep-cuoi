@@ -1,0 +1,57 @@
+{
+    "passed":  true,
+    "schemaVersion":  23,
+    "tables":  [
+                   {
+                       "table":  "media",
+                       "count":  0,
+                       "preserved":  true
+                   },
+                   {
+                       "table":  "users",
+                       "count":  5,
+                       "preserved":  true
+                   },
+                   {
+                       "table":  "guests",
+                       "count":  0,
+                       "preserved":  true
+                   },
+                   {
+                       "table":  "orders",
+                       "count":  2,
+                       "preserved":  true
+                   },
+                   {
+                       "table":  "owner_mfa",
+                       "count":  1,
+                       "preserved":  true
+                   },
+                   {
+                       "table":  "responses",
+                       "count":  1,
+                       "preserved":  true
+                   },
+                   {
+                       "table":  "revisions",
+                       "count":  11,
+                       "preserved":  true
+                   },
+                   {
+                       "table":  "templates",
+                       "count":  157,
+                       "preserved":  true
+                   },
+                   {
+                       "table":  "invitations",
+                       "count":  87,
+                       "preserved":  true
+                   },
+                   {
+                       "table":  "owner_recovery",
+                       "count":  10,
+                       "preserved":  true
+                   }
+               ],
+    "method":  "Before/after canonical hashes of preexisting business columns; no private values exported"
+}

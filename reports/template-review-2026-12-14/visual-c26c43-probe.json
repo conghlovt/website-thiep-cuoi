@@ -1,0 +1,75 @@
+{
+  "method": "Playwright glyph-center hit testing in editor, mocked account and blocked writes; overlays/animation can hide content, so results require visual confirmation.",
+  "rows": [
+    {
+      "code": "C43",
+      "results": [
+        {
+          "name": "qIIt9TOXTj",
+          "photo": "E6ZV3xaVPU",
+          "status": "measured",
+          "all": 33,
+          "covered": 33,
+          "hit": [
+            "DIV",
+            "DIV",
+            "DIV"
+          ]
+        },
+        {
+          "name": "a4FcmC9IT0",
+          "photo": "E6ZV3xaVPU",
+          "status": "measured",
+          "all": 30,
+          "covered": 30,
+          "hit": [
+            "DIV",
+            "DIV",
+            "DIV"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "C26",
+      "results": [
+        {
+          "name": "BHawahqt3t",
+          "photo": "Cps46J1Mvx",
+          "status": "measured",
+          "all": 64,
+          "covered": 64,
+          "hit": [
+            "DIV",
+            "DIV",
+            "DIV"
+          ]
+        },
+        {
+          "name": "TRoIHsDuf7",
+          "photo": "ONeI-dW6ug",
+          "status": "measured",
+          "all": 30,
+          "covered": 14,
+          "hit": [
+            "DIV",
+            "DIV",
+            "DIV"
+          ]
+        },
+        {
+          "name": "qACTwLXMIQ",
+          "photo": "ONeI-dW6ug",
+          "status": "measured",
+          "all": 33,
+          "covered": 15,
+          "hit": [
+            "DIV",
+            "DIV",
+            "DIV"
+          ]
+        }
+      ]
+    }
+  ]
+}

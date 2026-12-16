@@ -211,6 +211,8 @@ export function OrderDetailPage() {
                 Phí thanh toán thực tế đã ghi nhận
               </dt>
               <dd className="mt-1 text-base font-semibold tabular-nums">{formatVnd(order.paymentFeeVnd)}</dd>
+              {order.estimatedFeeVnd != null && <><dt className="mt-2 text-xs">Phí cổng ước tính khi tạo đơn</dt>
+                <dd className="tabular-nums">{formatVnd(order.estimatedFeeVnd)}</dd></>}
             </div>
             <div>
               <dt className="text-xs" style={{ color: 'var(--lg-ink-muted)' }}>

@@ -1,0 +1,11 @@
+{
+  "checks": [
+    "load error exposes retry without navigation",
+    "retry reloads the original document",
+    "detail reads verified photos, music and motion from actual source",
+    "quick preview opens its original cover",
+    "guest bookmark requests login; preview stays public",
+    "both infinite marquee rows retain their animation"
+  ],
+  "exceptions": []
+}

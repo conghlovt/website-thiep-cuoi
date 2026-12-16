@@ -15,7 +15,7 @@ function PlanAction({ plan, currentCode, expired, authenticated }: {plan:PublicP
   const [quote,setQuote]=useState<UpgradeQuote|null>(null),[error,setError]=useState('');
   const current=currentCode===plan.code&&!expired;
   const downgrade=(currentCode==='VIP'&&plan.code!=='VIP')||(currentCode==='BASIC'&&plan.code==='FREE');
-  useEffect(()=>{let active=true;setQuote(null);setError('');if(!authenticated||current||downgrade||plan.code==='FREE'||!plan.active)return;
+  useEffect(()=>{let active=true;if(!authenticated||current||downgrade||plan.code==='FREE'||!plan.active)return;
     billingService.quote(plan.code).then(value=>{if(active)setQuote(value)}).catch(reason=>{if(active)setError(reason instanceof Error?reason.message:'Chưa có báo giá.');});return()=>{active=false};
   },[authenticated,current,downgrade,plan.code,plan.active]);
   const choose=()=>{rememberPlan(plan.code);if(!authenticated){navigate('/dang-nhap');return;}if(plan.code==='FREE'){clearSelectedPlan();navigate('/mau-thiep');return;}navigate(`/thanh-toan?plan=${plan.code}`);};
@@ -45,8 +45,8 @@ export function PlansPage() {
       <div className="lovea-full-plan-grid">{plans.map(plan=>{const Icon=plan.code==='VIP'?Crown:plan.code==='BASIC'?Heart:Sparkles;return <article key={plan.code} className={`lovea-full-plan${plan.recommended?' is-featured':''}`}>
         <div className="billing-plan-title"><Icon size={26} aria-hidden="true"/><h3>{plan.name}</h3>{plan.recommended&&<span className="billing-recommended">Khuyên dùng</span>}</div>
         <strong>{formatVnd(plan.priceVnd)}</strong><p>{plan.subtitle}</p><p className="billing-frequency">{plan.priceVnd>0?'Thanh toán một lần':'Không cần thanh toán'}</p>
-        <ul>{plan.publicFeatures.map(feature=><li key={feature}><Check size={16} aria-hidden="true"/>{feature}</li>)}</ul>
-        <PlanAction plan={plan} currentCode={account.package?.planCode} expired={expired} authenticated={!!user&&status==='ready'}/>
+        <ul>{plan.publicFeatures.map(feature=><li key={feature}><Check size={16} aria-hidden="true"/>{feature.replace(/(\d+)\s+thiệp cưới online\b/i,'$1 thiệp cưới được xuất bản')}</li>)}</ul>
+        <PlanAction key={JSON.stringify([user?.id,status,account.package?.planCode,expired,plan.code,plan.active])} plan={plan} currentCode={account.package?.planCode} expired={expired} authenticated={!!user&&status==='ready'}/>
       </article>})}</div>
       <p className="lovea-plan-note">Thời hạn không giới hạn của VIP áp dụng trong thời gian Lovea duy trì dịch vụ. Gói đã mua được giữ quyền lợi theo điều kiện tại thời điểm kích hoạt.</p>
     </section>

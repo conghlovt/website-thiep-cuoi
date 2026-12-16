@@ -24,7 +24,7 @@ for fg,bg in [('ink','ivory'),('muted-wine','ivory'),('muted-wine','blush'),('pa
 hash_path=base/'baseline-hashes.json';raw=hash_path.read_bytes();baseline=json.loads(raw.decode('utf-16') if raw.startswith(b'\xff\xfe') else raw.decode('utf-8-sig'))
 protected=[row for row in baseline if pathlib.Path(row['Path']).parent==root]
 for row in protected:assert hashlib.sha256(pathlib.Path(row['Path']).read_bytes()).hexdigest().upper()==row['Hash'],row['Path']
-assets=['/images/covers/v5/'+code+'/preview.jpg' for code in ['CL122','CL66','CL74','CL149']]+['/images/covers/v5/CL122/photo.webp']
+assets=['/images/covers/v5/'+code+'/preview.jpg' for code in ['CL122','CL66','CL74','CL149']]+['/images/covers/v5/L122/photo.webp']
 for asset in assets:assert (fe/web/'public'/asset.lstrip('/')).exists(),asset
 for variant in ['normal','italic']:
  for subset in ['vietnamese','latin','latin-ext']:assert (fe/web/'public/fonts/covers'/f'noto-serif-display-400-{variant}-{subset}.woff2').exists() or (variant=='normal' and (fe/web/'public/fonts/covers'/f'noto-serif-display-400-{subset}.woff2').exists())

@@ -1,3 +1,4 @@
+import { ContactLinks } from '../common/ContactLinks';
 import { Link, useLocation } from "react-router-dom";
 import { ArrowUp, ArrowUpRight } from "lucide-react";
 import { LoveaBrand } from "../../features/marketing/LoveaBrand";
@@ -12,7 +13,7 @@ export function Footer({ variant = "default" }: { variant?: "default" | "about" 
   const { data: settings } = usePublicSettings();
   if (location.pathname === "/") return <HomeReferenceFooter settings={settings} />;
   if (variant === "account") return <AccountFooter />;
-  if (variant === "about") return <AboutFooter />;
+  if (variant === "about") return <AboutFooter settings={settings} />;
   const top = () =>
     window.scrollTo({
       top: 0,
@@ -48,9 +49,7 @@ export function Footer({ variant = "default" }: { variant?: "default" | "about" 
             <Link to="/huong-dan">Hướng dẫn sử dụng</Link>
             <Link to="/ho-tro">Trung tâm hỗ trợ</Link>
             <Link to="/phap-ly">Điều khoản & chính sách</Link>
-            {settings?.supportPhone && <a href={`tel:${settings.supportPhone.replace(/[^\d+]/g, '')}`}>{settings.supportPhone}</a>}
-            {settings?.supportEmail && <a href={`mailto:${settings.supportEmail}`}>{settings.supportEmail}</a>}
-            {settings?.zaloOaUrl && <a href={settings.zaloOaUrl} target="_blank" rel="noopener noreferrer">Zalo hỗ trợ</a>}
+            <ContactLinks settings={settings} />
           </div>
           <div className="lovea-footer-start">
             <h2>Bắt đầu cùng Lovea</h2>

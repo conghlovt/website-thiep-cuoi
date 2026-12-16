@@ -1,0 +1,61 @@
+{
+  "method": "Playwright glyph-center hit testing in editor, mocked account and blocked writes; overlays/animation can hide content, so results require visual confirmation.",
+  "rows": [
+    {
+      "code": "C55",
+      "results": [
+        {
+          "name": "27m6dHNm-_",
+          "photo": "4uFnBy_I7S",
+          "status": "measured",
+          "all": 64,
+          "covered": 35,
+          "hit": [
+            "DIV",
+            "DIV",
+            "DIV"
+          ],
+          "rect": {
+            "w": 198.203125,
+            "h": 60
+          },
+          "font": "12px",
+          "outerStyle": "position:absolute;top:399.535px;left:271.1px;width:199px;height:auto;z-index:15;cursor:default;transform:rotate(0deg)",
+          "photoStyle": "position:absolute;top:429.214px;left:280.45px;width:182.6px;height:163.064px;z-index:16;cursor:default;transform:rotate(0deg)",
+          "width": 199,
+          "scrollWidth": 199,
+          "scroll": 60,
+          "html": "<div style=\"height: auto; width: 100%; min-width: 20px; color: rgb(92, 79, 79); font-size: 12px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: bold; font-family: Mallong; text-align: center; line-height: normal; letter-spacing: 0px; text-transform: none; text-decoration: none; font-style: normal; pointer-events: auto; overflow: hidden; word-break: normal; white-space: normal; overflow-wrap: anywhere;\" contenteditable=\"false\" data-cl-orig-style=\"height: auto; width: 100%; min-width: 20px; color: rgb(92, 79, 79); font-size: 15px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: bold; font-family: Mallong; text-align: center; line-height: normal; letter-spacing: 0px; text-transform: none; text-decoration: none; font-style: normal; pointer-events: none; overflow: hidden; word-break: break-word; white-space: pre-wrap;\" data-cl-orig-text=\"Minh Quân&nbsp; - Ánh Dương\">Nguyen Duc Chien Cong Nguyen Hoang Minh&nbsp; - Nguyen Thi Bao Ngoc Khanh Phuong Anh</div>"
+        }
+      ]
+    },
+    {
+      "code": "C23",
+      "results": [
+        {
+          "name": "FuZOaq8kuY",
+          "photo": "CZrJ_P7T-R",
+          "status": "measured",
+          "all": 64,
+          "covered": 64,
+          "hit": [
+            "DIV",
+            "DIV",
+            "DIV"
+          ],
+          "rect": {
+            "w": 110.625,
+            "h": 60
+          },
+          "font": "12px",
+          "outerStyle": "position: absolute; top: 910.439px; left: 52.933px; width: 110.639px; height: auto; z-index: 12; cursor: default; transform: rotate(0deg);",
+          "photoStyle": "position: absolute; top: 937.998px; left: 9.761px; width: 193.629px; height: 125.859px; z-index: 13; cursor: default; transform: rotate(0deg);",
+          "width": 111,
+          "scrollWidth": 111,
+          "scroll": 60,
+          "html": "<div style=\"height: auto; width: 100%; min-width: 20px; color: rgb(0, 0, 0); font-size: 12px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: normal; font-family: Signora; text-align: center; line-height: normal; letter-spacing: 0px; text-transform: none; text-decoration: none; font-style: normal; pointer-events: auto; overflow: hidden; word-break: normal; white-space: normal; overflow-wrap: anywhere;\" contenteditable=\"false\" data-cl-orig-style=\"height: auto; width: 100%; min-width: 20px; color: rgb(0, 0, 0); font-size: 11.18px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: normal; font-family: Signora; text-align: center; line-height: normal; letter-spacing: 0px; text-transform: none; text-decoration: none; font-style: normal; pointer-events: none; overflow: hidden; word-break: break-word; white-space: pre-wrap;\" data-cl-orig-text=\"Hải Đăng &amp; Minh Nguyệt\">Nguyen Duc Chien Cong Nguyen Hoang Minh &amp; Nguyen Thi Bao Ngoc Khanh Phuong Anh</div>"
+        }
+      ]
+    }
+  ]
+}

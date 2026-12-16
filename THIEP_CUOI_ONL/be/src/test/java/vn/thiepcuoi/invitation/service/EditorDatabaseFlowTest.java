@@ -47,7 +47,7 @@ class EditorDatabaseFlowTest {
         UUID owner = UUID.randomUUID(), other = UUID.randomUUID(), template = UUID.randomUUID(), legacy = UUID.randomUUID();
         try (var connection = DriverManager.getConnection(url, user, password); var sql = connection.createStatement()) {
             sql.execute("INSERT INTO users(id,email,password_hash,full_name,plan_tier) VALUES ('" + owner + "','editor-owner@example.invalid','qa-only','Editor QA','PREMIUM'),('" + other + "','editor-other@example.invalid','qa-only','Other QA','FREE')");
-            sql.execute("INSERT INTO wedding_templates(id,slug,name,description,style_category,color_code,color_label,tier,thumbnail_url,preview_url) VALUES ('" + template + "','editor-qa-template','Editor QA','QA','ROMANTIC','#800020','Burgundy','PREMIUM','/qa.jpg','/qa.html')");
+            sql.execute("INSERT INTO wedding_templates(id,slug,name,description,style_category,color_code,color_label,thumbnail_url,preview_url) VALUES ('" + template + "','editor-qa-template','Editor QA','QA','ROMANTIC','#800020','Burgundy','/qa.jpg','/qa.html')");
             sql.execute("INSERT INTO wedding_invitations(id,user_id,template_id,slug,groom_name,bride_name,wedding_date,venue_name,venue_address,invitation_message,is_published,editor_data) VALUES ('" + legacy + "','" + owner + "','" + template + "','editor-legacy','Legacy Groom','Legacy Bride','2027-12-28T03:00:00Z','Venue','Address','Welcome',true,'{\"revision\":7,\"legacy\":\"preserve-me\"}'::jsonb)");
         }
         Class<?> application = Class.forName("vn.thiepcuoi.WeddingInvitationApplication");
@@ -59,11 +59,15 @@ class EditorDatabaseFlowTest {
                 "--app.oauth.google.client-id=", "--app.oauth.google.client-secret=", "--logging.level.root=WARN", "--logging.level.org.springframework.web=INFO", "--debug=false")) {
             base = "http://127.0.0.1:" + ((WebServerApplicationContext) context).getWebServer().getPort() + "/api/v1";
             var jwt = context.getBean(JwtService.class);
+            // This fixture represents verified historical Premium terms, not a paid label alone.
+            var qaJdbc=context.getBean(org.springframework.jdbc.core.JdbcTemplate.class);UUID verifiedGrant=UUID.randomUUID();
+            qaJdbc.update("INSERT INTO entitlement_grants(id,user_id,plan_code,benefits,status,activated_at,expires_at,legacy_terms) SELECT ?,?,'PREMIUM',configuration,'ACTIVE',CURRENT_TIMESTAMP,CURRENT_TIMESTAMP+INTERVAL '60 months',true FROM pricing_plan_versions WHERE plan_code='PREMIUM' ORDER BY version LIMIT 1",verifiedGrant,owner);
+            qaJdbc.update("UPDATE users SET current_entitlement_id=? WHERE id=?",verifiedGrant,owner);
             String ownerToken = jwt.generateToken(owner, "editor-owner@example.invalid", "USER");
             String otherToken = jwt.generateToken(other, "editor-other@example.invalid", "USER");
             var legacyPublic = call("GET", "/invitations/public/editor-legacy", null, null).path("data");
-            assertEquals(200, status); assertEquals("Legacy Groom", legacyPublic.path("groomName").asText());
-            assertTrue(legacyPublic.path("editorData").asText().contains("preserve-me"));
+            assertEquals(200, status); assertEquals("Legacy Groom", legacyPublic.path("groomName").asString());
+            assertTrue(legacyPublic.path("editorData").asString().contains("preserve-me"));
             assertEquals(7, legacyPublic.path("publishedRevision").asLong());
             assertTrue(legacyPublic.path("userId").isNull() || legacyPublic.path("userId").isMissingNode());
             call("GET", "/invitations/" + legacy, null, null); assertEquals(401, status);
@@ -79,7 +83,7 @@ class EditorDatabaseFlowTest {
             String editorData = json.writeValueAsString(Map.of("engine", "CINELOVE_CANVAS_V1", "schemaVersion", 2, "manifestVersion", "qa-source-v2", "sourceTemplateId", "editor-qa-template", "revision", 1, "settings", settings, "designState", Map.of("photo", Map.of("type", "photo", "imageUrl", "/qa-image.jpg"))));
             var create = Map.of("templateId", template.toString(), "slug", "editor-flow-qa", "groomName", "Owner Groom", "brideName", "Owner Bride", "weddingDate", "2027-12-28T03:00:00Z", "editorData", editorData);
             JsonNode created = call("POST", "/invitations/drafts", ownerToken, create).path("data");
-            assertEquals(201, status); String id = created.path("id").asText();
+            assertEquals(201, status); String id = created.path("id").asString();
             assertEquals(1, created.path("draftRevision").asLong()); assertFalse(created.path("isPublished").asBoolean());
             call("GET", "/invitations/public/editor-flow-qa", null, null); assertEquals(404, status);
             call("PUT", "/invitations/" + UUID.randomUUID(), ownerToken, Map.of("expectedRevision", 0)); assertEquals(404, status);
@@ -89,28 +93,28 @@ class EditorDatabaseFlowTest {
             call("POST", "/invitations/" + id + "/publish", otherToken, Map.of("expectedRevision", 1, "confirmWarnings", true)); assertEquals(404, status);
             call("POST", "/invitations/" + id + "/publish", ownerToken, Map.of("expectedRevision", 0, "confirmWarnings", true)); assertEquals(409, status);
             call("POST", "/invitations/" + id + "/publish", ownerToken, Map.of("expectedRevision", 1, "confirmWarnings", true)); assertEquals(200, status);
-            var before = call("GET", "/invitations/public/editor-flow-qa", null, null).path("data"); assertEquals("Owner Groom", before.path("groomName").asText());
+            var before = call("GET", "/invitations/public/editor-flow-qa", null, null).path("data"); assertEquals("Owner Groom", before.path("groomName").asString());
             call("PUT", "/invitations/" + id, ownerToken, Map.of("expectedRevision", 1, "groomName", "Private New Groom", "editorData", editorData.replace("Owner Groom", "Private New Groom"))); assertEquals(200, status);
             call("PUT", "/invitations/" + id, ownerToken, Map.of("expectedRevision", 1, "groomName", "Stale Overwrite")); assertEquals(409, status);
-            var current = call("GET", "/invitations/" + id, ownerToken, null).path("data"); assertEquals("Private New Groom", current.path("groomName").asText()); assertEquals(2, current.path("draftRevision").asLong());
-            var frozen = call("GET", "/invitations/public/editor-flow-qa", null, null).path("data"); assertEquals("Owner Groom", frozen.path("groomName").asText()); assertEquals(1, frozen.path("draftRevision").asLong());
+            var current = call("GET", "/invitations/" + id, ownerToken, null).path("data"); assertEquals("Private New Groom", current.path("groomName").asString()); assertEquals(2, current.path("draftRevision").asLong());
+            var frozen = call("GET", "/invitations/public/editor-flow-qa", null, null).path("data"); assertEquals("Owner Groom", frozen.path("groomName").asString()); assertEquals(1, frozen.path("draftRevision").asLong());
             call("PUT", "/invitations/" + id, ownerToken, Map.of("expectedRevision", 2, "slug", "new-public-link")); assertEquals(400, status);
             call("POST", "/invitations/" + id + "/publish", ownerToken, Map.of("expectedRevision", 2, "confirmWarnings", true)); assertEquals(200, status);
-            var republished = call("GET", "/invitations/public/editor-flow-qa", null, null).path("data"); assertEquals("Private New Groom", republished.path("groomName").asText());
+            var republished = call("GET", "/invitations/public/editor-flow-qa", null, null).path("data"); assertEquals("Private New Groom", republished.path("groomName").asString());
             call("POST", "/invitations/" + id + "/unpublish", ownerToken, Map.of("expectedRevision", 2)); assertEquals(200, status);
             call("GET", "/invitations/public/editor-flow-qa", null, null); assertEquals(404, status);
             var restored = call("GET", "/invitations/" + id, ownerToken, null).path("data"); assertNotNull(restored.get("publishedSnapshot")); assertEquals(2, restored.path("draftRevision").asLong());
             var history=call("GET","/invitations/"+id+"/revisions",ownerToken,null).path("data");assertEquals(200,status);assertEquals(2,history.size());
-            String originalRevision=history.get(1).path("id").asText();
+            String originalRevision=history.get(1).path("id").asString();
             call("GET","/invitations/"+id+"/revisions",null,null);assertEquals(401,status);
             call("GET","/invitations/"+id+"/revisions",otherToken,null);assertEquals(404,status);
             call("GET","/invitations/"+id+"/revisions/"+originalRevision,otherToken,null);assertEquals(404,status);
             call("GET","/invitations/"+legacy+"/revisions/"+originalRevision,ownerToken,null);assertEquals(404,status);
-            var original=call("GET","/invitations/"+id+"/revisions/"+originalRevision,ownerToken,null).path("data");assertEquals(200,status);assertEquals("Owner Groom",original.path("groomName").asText());
+            var original=call("GET","/invitations/"+id+"/revisions/"+originalRevision,ownerToken,null).path("data");assertEquals(200,status);assertEquals("Owner Groom",original.path("groomName").asString());
             call("POST","/invitations/"+id+"/revisions/"+originalRevision+"/restore",ownerToken,Map.of("expectedRevision",1));assertEquals(409,status);
             var recovered=call("POST","/invitations/"+id+"/revisions/"+originalRevision+"/restore",ownerToken,Map.of("expectedRevision",2)).path("data");
-            assertEquals(200,status);assertEquals(3,recovered.path("draftRevision").asLong());assertEquals("Owner Groom",recovered.path("groomName").asText());assertFalse(recovered.path("isPublished").asBoolean());
-            assertEquals(restored.path("publishedSnapshot").asText(),recovered.path("publishedSnapshot").asText());
+            assertEquals(200,status);assertEquals(3,recovered.path("draftRevision").asLong());assertEquals("Owner Groom",recovered.path("groomName").asString());assertFalse(recovered.path("isPublished").asBoolean());
+            assertEquals(restored.path("publishedSnapshot").asString(),recovered.path("publishedSnapshot").asString());
             call("GET","/invitations/public/editor-flow-qa",null,null);assertEquals(404,status);
             var noPhoto=(tools.jackson.databind.node.ObjectNode)json.readTree(editorData);noPhoto.set("designState",json.createObjectNode());
             call("PUT","/invitations/"+id,ownerToken,Map.of("expectedRevision",3,"editorData",json.writeValueAsString(noPhoto)));assertEquals(200,status);

@@ -16,11 +16,11 @@ import static org.mockito.Mockito.*;
 class WeddingTemplatePaginationTest {
     @Test void equallyPopularTemplatesHaveStableUniqueOrderAndBoundedPages() {
         var repository = mock(WeddingTemplateRepository.class);
-        when(repository.searchTemplates(any(),any(),any(),any(),any(),any(),any())).thenReturn(Page.empty());
+        when(repository.searchTemplates(any(),any(),any(),any(),any(),any())).thenReturn(Page.empty());
         var service = new WeddingTemplateService(repository, mock(WeddingTemplateMapper.class));
-        service.getTemplates(null,"WEDDING",null,null,null,null,2,500);
+        service.getTemplates(null,"WEDDING",null,null,null,2,500);
         var captured = ArgumentCaptor.forClass(Pageable.class);
-        verify(repository).searchTemplates(isNull(),eq("WEDDING"),isNull(),isNull(),isNull(),isNull(),captured.capture());
+        verify(repository).searchTemplates(isNull(),eq("WEDDING"),isNull(),isNull(),isNull(),captured.capture());
         var page = captured.getValue();
         assertEquals(2,page.getPageNumber()); assertEquals(50,page.getPageSize());
         assertEquals(Sort.Direction.DESC,page.getSort().getOrderFor("usageCount").getDirection());

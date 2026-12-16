@@ -21,6 +21,13 @@ import static org.junit.jupiter.api.Assertions.*;
 import static org.mockito.Mockito.*;
 
 class CanvasEngineCompatibilityTest {
+    @Test void advancedGeometryCannotBypassAuthorizationByOmittingModeFlag() {
+        String old="{\"settings\":{},\"designState\":{\"title\":{\"text\":\"Old\",\"left\":10}}}";
+        assertFalse(versions.requiresAdvancedCustomization("{\"settings\":{},\"designState\":{\"title\":{\"text\":\"New\",\"left\":10}}}",old));
+        assertTrue(versions.requiresAdvancedCustomization("{\"settings\":{},\"designState\":{\"title\":{\"left\":11}}}",old));
+        assertTrue(versions.requiresAdvancedCustomization("{\"settings\":{},\"designState\":{\"title\":{\"hidden\":true}}}",null));
+        assertFalse(versions.requiresAdvancedCustomization("{\"settings\":{},\"designState\":{\"title\":{\"text\":\"New\",\"imageUrl\":\"/media/test.jpg\"}}}",null));
+    }
     private final ObjectMapper json = new ObjectMapper();
     private final WeddingTemplateRepository templates = mock(WeddingTemplateRepository.class);
     private final UserRepository users = mock(UserRepository.class);
@@ -32,7 +39,7 @@ class CanvasEngineCompatibilityTest {
         invitation.setUserId(UUID.randomUUID()); invitation.setTemplateId(UUID.randomUUID());
         invitation.setGroomName("QA Groom"); invitation.setBrideName("QA Bride");
         invitation.setWeddingDate(Instant.parse("2030-06-08T03:00:00Z")); invitation.setDocumentSchemaVersion(2);
-        var template = new WeddingTemplateEntity(); template.setTier("BASIC");
+        var template = new WeddingTemplateEntity();
         template.setEditorManifestVersion("qa-brand-v1");
         template.setEditorManifest("{\"templateId\":\"cl-qa-brand\",\"nodes\":[]}");
         when(templates.findById(invitation.getTemplateId())).thenReturn(Optional.of(template));
@@ -59,11 +66,10 @@ class CanvasEngineCompatibilityTest {
         }
     }
 
-    @Test void neitherEngineCanBypassGiftValidation() {
+    @Test void retiredGiftSettingsDoNotBlockPublicationOfSavedDocuments() {
         for (String engine : List.of(CanvasDocumentEngine.CURRENT, "CINELOVE_CANVAS_V1")) {
             invitation.setEditorData(document(engine, true));
-            var failure = assertThrows(BusinessValidationException.class, () -> versions.validatePublish(invitation, true));
-            assertTrue(failure.getMessage().contains("Thêm tài khoản"));
+            assertDoesNotThrow(() -> versions.validatePublish(invitation, true));
         }
     }
 

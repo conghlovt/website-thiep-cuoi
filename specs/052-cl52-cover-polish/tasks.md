@@ -8,5 +8,5 @@
 - [x] Verify keyboard opening, replay, reduced motion and underlying content visibility at 360/390/1440 widths in Chromium.
 - [x] TypeScript check passes before final box-only refinement.
 
-Evidence: `.impeccable/review/cl52-polish/`; verification script `tmp/check-cl60.cjs 52` (shared diagnostic, filenames retain cl60 prefix).
+Evidence: `.impeccable/review/l52-polish/`; verification script `tmp/check-cl60.cjs 52` (shared diagnostic, filenames retain cl60 prefix).
 Limits: no physical mobile device or Safari verification. Existing motion sequence unchanged.

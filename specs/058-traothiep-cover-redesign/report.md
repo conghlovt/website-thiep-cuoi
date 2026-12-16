@@ -29,7 +29,7 @@ Tên cô dâu, chú rể, ngày và ảnh giữ các nguồn node đã ghi trong
 | Responsive | 20 trường hợp: năm mẫu × 360×800, 390×844, 1440×900, 844×390; vùng mở trong viewport, vùng nhấn ≥44px, không tràn ngang, ảnh tải được. [verification.json](verification.json) |
 | Dữ liệu động | Tên đôi dài, tên khách dài và ngày thay đổi qua `v5:data`; nội dung cập nhật đúng và nằm trong vùng chữ. [verification.json](verification.json) |
 | Luồng mở | Cả năm trang xem mẫu mở bằng một thao tác, nội dung hiện và vùng cuộn thực tế dịch chuyển được. [website-report.json](website-report.json) |
-| Bàn phím và focus | Enter trong lượt responsive; Space trong kiểm tra trạng thái. Đã sửa lỗi mất focus của cánh giấy CL02/CL23; cả năm trả focus về nội dung sau khi mở. [states-report.json](states-report.json) |
+| Bàn phím và focus | Enter trong lượt responsive; Space trong kiểm tra trạng thái. Đã sửa lỗi mất focus của cánh giấy L02/CL23; cả năm trả focus về nội dung sau khi mở. [states-report.json](states-report.json) |
 | Nhấn lặp | Nhấn thêm khi đang mở chỉ phát một sự kiện mở; không tạo lớp mở thứ hai. [states-report.json](states-report.json) |
 | Phát lại | Cả năm mở lại bìa và vào nội dung lần nữa; các cánh/bản in tạm được dọn. [verification.json](verification.json) |
 | Ảnh lỗi | Ảnh tùy chỉnh tải lỗi quay về ảnh nguồn; chặn ảnh mặc định bằng trình duyệt dẫn đến vùng dự phòng, chữ và nút vẫn hoạt động. [states-report.json](states-report.json) |
@@ -45,7 +45,7 @@ Tên cô dâu, chú rể, ngày và ảnh giữ các nguồn node đã ghi trong
 
 Công cụ đo dùng viewport cố định 1000×760; đây là bằng chứng theo các khung lấy mẫu, không phải đo FPS trên thiết bị thật. Các cảnh báo tự động về phần tử đổi trạng thái được đánh giá qua chuỗi ảnh; không xem số cảnh báo là kết luận đạt/trượt tự động.
 
-Chưa kiểm tra trọn vòng chỉnh sửa → lưu → xuất bản trên một thiệp thực tế, chưa kiểm tra trên thiết bị iOS/Android thật. CL01/CL02 vẫn giữ sự không thống nhất ngày vốn có giữa hero và phần lịch; bìa lấy ngày từ hero. Ảnh thu nhỏ danh mục chưa đổi.
+Chưa kiểm tra trọn vòng chỉnh sửa → lưu → xuất bản trên một thiệp thực tế, chưa kiểm tra trên thiết bị iOS/Android thật. L01/L02 vẫn giữ sự không thống nhất ngày vốn có giữa hero và phần lịch; bìa lấy ngày từ hero. Ảnh thu nhỏ danh mục chưa đổi.
 
 Graphify đã được cập nhật và xuất HTML. Công cụ vẫn cảnh báo `.gitignore` ở frontend dùng bảng mã cp1252; không tự sửa tệp ngoài phạm vi.
 

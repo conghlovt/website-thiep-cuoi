@@ -1,3 +1,5 @@
+import { getScrollSpeed } from '../features/invitation/scrollSpeed';
+import '../features/invitation/invitation-reading-frame.css';
 import { createDefaultPageSettings } from '../features/lovea-editor/loveaAutosave';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useParams, useSearchParams } from 'react-router-dom';
@@ -278,8 +280,8 @@ export function InvitationViewPage() {
             false,
             {
               isAnimationPaused: false,
-              animationPreset: activeSettings.animationPreset,
-              reduceMotionOnLowEnd: activeSettings.reduceMotionOnLowEnd,
+              animationPreset: 'default',
+              reduceMotionOnLowEnd: false,
             },
             activeState
           );
@@ -305,9 +307,7 @@ export function InvitationViewPage() {
         // Gắn sự kiện mở thiệp: mở cánh cổng & phong bì mượt mà, kích hoạt ảnh nở nhẹ
         disposers.push(bindOpeningAndAutoScroll(doc, () => {
           triggerOpenEnvelope(doc);
-          if (activeSettings.autoScroll || params.get('demo') === '1' || params.get('autoscroll') === '1' || params.get('play') === 'true') {
-            startMotionDemo(doc, { speed: 34, delayAfterOpenMs: 0 });
-          }
+          startMotionDemo(doc, { speed: 34 * getScrollSpeed(activeSettings.scrollSpeed), delayAfterOpenMs: 0 });
         }));
 
         // Đợi DOM & ảnh tiệc cưới gán xong ổn định trước khi mở màn hình, chống hiện tượng nhảy ảnh cũ
@@ -317,9 +317,7 @@ export function InvitationViewPage() {
           setupLoveaCinematicReveals(doc, false, template?.slug || template?.id);
           if (skipCover || activeSettings.openingEffect === 'direct') {
             triggerOpenEnvelope(doc);
-            if (activeSettings.autoScroll || params.get('demo') === '1' || params.get('autoscroll') === '1' || params.get('play') === 'true') {
-              startMotionDemo(doc, { speed: 34, delayAfterOpenMs: 0 });
-            }
+            startMotionDemo(doc, { speed: 34 * getScrollSpeed(activeSettings.scrollSpeed), delayAfterOpenMs: 0 });
           }
         }, 120);
 
@@ -341,18 +339,14 @@ export function InvitationViewPage() {
 
         disposers.push(bindOpeningAndAutoScroll(doc, () => {
           triggerOpenEnvelope(doc);
-          if (params.get('demo') === '1' || params.get('autoscroll') === '1' || params.get('play') === 'true') {
-            startMotionDemo(doc, { speed: 34, delayAfterOpenMs: 0 });
-          }
+          startMotionDemo(doc, { speed: 34, delayAfterOpenMs: 0 });
         }));
         setupLoveaCinematicReveals(doc, false, template?.slug || template?.id);
         applySurround();
         setReadyCanvasKey(canvasReadinessKey);
         if (skipCover) {
           triggerOpenEnvelope(doc);
-          if (params.get('demo') === '1' || params.get('autoscroll') === '1' || params.get('play') === 'true') {
-            startMotionDemo(doc, { speed: 34, delayAfterOpenMs: 0 });
-          }
+          startMotionDemo(doc, { speed: 34, delayAfterOpenMs: 0 });
         }
       }
     } catch {
@@ -394,7 +388,7 @@ export function InvitationViewPage() {
     const iframeSrc = iframeQuery ? `${activeDemoUrl}?${iframeQuery}` : activeDemoUrl;
 
     return (
-      <div className="fixed inset-0 h-screen w-screen overflow-hidden bg-[#1f0b0e]">
+      <div className="fixed inset-0 h-dvh w-full overflow-hidden bg-[#1f0b0e]">
         {!isIframeReady && (
           <div className="absolute inset-0 z-20 flex flex-col items-center justify-center bg-[#1f0b0e] text-white">
             <div className="relative mb-4 flex items-center justify-center">
@@ -408,21 +402,23 @@ export function InvitationViewPage() {
           </div>
         )}
 
-        <iframe
-          ref={iframeRef}
-          key={`${dto?.id || template?.id}-${skipCover ? 'open' : 'cover'}:${retryRevision}`}
-          src={iframeSrc}
-          title={`Thiệp cưới - ${template?.name}`}
-          style={{
-            opacity: isIframeReady ? 1 : 0,
-            transition: 'opacity 0.35s ease',
-          }}
-          className="h-full w-full border-0 bg-white"
-          allow="autoplay; fullscreen"
-          onLoad={handleIframeLoad}
-          onError={() => setCanvasErrorKey(canvasReadinessKey)}
-        />
-        {<PublicInvitationEngagement key={`${dto?.id || template?.id}:${retryRevision}`} settings={publishedCanvas?.settings || { ...createDefaultPageSettings(template!), rsvpEnabled: data.showRsvp, wishesEnabled: data.showGuestbook }} invitationId={dto?.id} demo={!dto} guestToken={guestToken || undefined} recipient={guestName} iframe={iframeRef} ready={isIframeReady} />}
+        <div className="invitation-reading-frame h-full">
+          <iframe
+            ref={iframeRef}
+            key={`${dto?.id || template?.id}-${skipCover ? 'open' : 'cover'}:${retryRevision}`}
+            src={iframeSrc}
+            title={`Thiệp cưới - ${template?.name}`}
+            style={{
+              opacity: isIframeReady ? 1 : 0,
+              transition: 'opacity 0.35s ease',
+            }}
+            className="h-full w-full border-0 bg-white"
+            allow="autoplay; fullscreen"
+            onLoad={handleIframeLoad}
+            onError={() => setCanvasErrorKey(canvasReadinessKey)}
+          />
+          {<PublicInvitationEngagement key={`${dto?.id || template?.id}:${retryRevision}`} settings={publishedCanvas?.settings || { ...createDefaultPageSettings(template!), rsvpEnabled: data.showRsvp, wishesEnabled: data.showGuestbook }} invitationId={dto?.id} demo={!dto} guestToken={guestToken || undefined} recipient={guestName} iframe={iframeRef} ready={isIframeReady} />}
+        </div>
       </div>
     );
   }

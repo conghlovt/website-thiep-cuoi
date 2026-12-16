@@ -1,0 +1,154 @@
+{
+  "method": "Playwright glyph-center hit testing in editor, mocked account and blocked writes; overlays/animation can hide content, so results require visual confirmation.",
+  "rows": [
+    {
+      "code": "C101",
+      "results": [
+        {
+          "name": "XDTQBNkalD",
+          "photo": "4fpDG4i8IB",
+          "status": "measured",
+          "all": 33,
+          "covered": 2,
+          "hit": [
+            "DIV",
+            "DIV"
+          ],
+          "rect": {
+            "w": 473.09375,
+            "h": 27.90625
+          },
+          "font": "16.4922px",
+          "outerStyle": "position:absolute;top:264.594px;left:12px;width:475px;height:auto;z-index:3;cursor:default;transform:rotate(0deg)",
+          "photoStyle": "position: absolute; top: 219.899px; left: -41.5435px; width: 92px; height: 150.058px; z-index: 7; cursor: default; transform: rotate(63.7977deg);",
+          "width": 475,
+          "scrollWidth": 475,
+          "scroll": 28,
+          "html": "<div style=\"height: auto; width: 100%; min-width: 20px; color: rgb(83, 96, 65); font-size: 16.4922px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: normal; font-family: Beezle; text-align: center; line-height: 1.7; letter-spacing: 3px; text-transform: uppercase; text-decoration: none; font-style: normal; pointer-events: auto; overflow: hidden; word-break: normal; white-space: normal; overflow-wrap: anywhere;\" contenteditable=\"false\" data-cl-orig-style=\"height: auto; width: 100%; min-width: 20px; color: rgb(83, 96, 65); font-size: 58px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: normal; font-family: Beezle; text-align: center; line-height: 1.7; letter-spacing: 3px; text-transform: uppercase; text-decoration: none; font-style: normal; pointer-events: none; overflow: hidden; word-break: break-word; white-space: pre-wrap;\" data-cl-orig-text=\"HẢI ĐĂNG\">NGUYEN DUC CHIEN CONG NGUYEN HOANG MINH</div>"
+        },
+        {
+          "name": "XDTQBNkalD",
+          "photo": "Yt5XbewpJh",
+          "status": "measured",
+          "all": 33,
+          "covered": 3,
+          "hit": [
+            "DIV",
+            "DIV",
+            "DIV"
+          ],
+          "rect": {
+            "w": 473.09375,
+            "h": 27.90625
+          },
+          "font": "16.4922px",
+          "outerStyle": "position:absolute;top:264.594px;left:12px;width:475px;height:auto;z-index:3;cursor:default;transform:rotate(0deg)",
+          "photoStyle": "position: absolute; top: 176.6px; left: -33.5px; width: 92px; height: 150.058px; z-index: 7; cursor: default; transform: rotate(29.3417deg);",
+          "width": 475,
+          "scrollWidth": 475,
+          "scroll": 28,
+          "html": "<div style=\"height: auto; width: 100%; min-width: 20px; color: rgb(83, 96, 65); font-size: 16.4922px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: normal; font-family: Beezle; text-align: center; line-height: 1.7; letter-spacing: 3px; text-transform: uppercase; text-decoration: none; font-style: normal; pointer-events: auto; overflow: hidden; word-break: normal; white-space: normal; overflow-wrap: anywhere;\" contenteditable=\"false\" data-cl-orig-style=\"height: auto; width: 100%; min-width: 20px; color: rgb(83, 96, 65); font-size: 58px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: normal; font-family: Beezle; text-align: center; line-height: 1.7; letter-spacing: 3px; text-transform: uppercase; text-decoration: none; font-style: normal; pointer-events: none; overflow: hidden; word-break: break-word; white-space: pre-wrap;\" data-cl-orig-text=\"HẢI ĐĂNG\">NGUYEN DUC CHIEN CONG NGUYEN HOANG MINH</div>"
+        },
+        {
+          "name": "XDTQBNkalD",
+          "photo": "4F9ZuIA4mM",
+          "status": "measured",
+          "all": 33,
+          "covered": 0,
+          "hit": [],
+          "rect": {
+            "w": 473.09375,
+            "h": 27.90625
+          },
+          "font": "16.4922px",
+          "outerStyle": "position:absolute;top:264.594px;left:12px;width:475px;height:auto;z-index:3;cursor:default;transform:rotate(0deg)",
+          "photoStyle": "position: absolute; top: 363.2px; left: -0.5px; width: 500px; height: 681.001px; z-index: 9; cursor: default; transform: rotate(0deg);",
+          "width": 475,
+          "scrollWidth": 475,
+          "scroll": 28,
+          "html": "<div style=\"height: auto; width: 100%; min-width: 20px; color: rgb(83, 96, 65); font-size: 16.4922px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: normal; font-family: Beezle; text-align: center; line-height: 1.7; letter-spacing: 3px; text-transform: uppercase; text-decoration: none; font-style: normal; pointer-events: auto; overflow: hidden; word-break: normal; white-space: normal; overflow-wrap: anywhere;\" contenteditable=\"false\" data-cl-orig-style=\"height: auto; width: 100%; min-width: 20px; color: rgb(83, 96, 65); font-size: 58px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: normal; font-family: Beezle; text-align: center; line-height: 1.7; letter-spacing: 3px; text-transform: uppercase; text-decoration: none; font-style: normal; pointer-events: none; overflow: hidden; word-break: break-word; white-space: pre-wrap;\" data-cl-orig-text=\"HẢI ĐĂNG\">NGUYEN DUC CHIEN CONG NGUYEN HOANG MINH</div>"
+        },
+        {
+          "name": "jYfOdrlVWk",
+          "photo": "4fpDG4i8IB",
+          "status": "measured",
+          "all": 30,
+          "covered": 0,
+          "hit": [],
+          "rect": {
+            "w": 473.09375,
+            "h": 30.640625
+          },
+          "font": "18.1094px",
+          "outerStyle": "position:absolute;top:128px;left:12px;width:475px;height:auto;z-index:3;cursor:default;transform:rotate(0deg)",
+          "photoStyle": "position: absolute; top: 219.899px; left: -41.5435px; width: 92px; height: 150.058px; z-index: 7; cursor: default; transform: rotate(63.7977deg);",
+          "width": 475,
+          "scrollWidth": 475,
+          "scroll": 31,
+          "html": "<div style=\"height: auto; width: 100%; min-width: 20px; color: rgb(83, 96, 65); font-size: 18.1094px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: normal; font-family: Beezle; text-align: center; line-height: 1.7; letter-spacing: 3px; text-transform: uppercase; text-decoration: none; font-style: normal; pointer-events: auto; overflow: hidden; word-break: normal; white-space: normal; overflow-wrap: anywhere;\" contenteditable=\"false\" data-cl-orig-style=\"height: auto; width: 100%; min-width: 20px; color: rgb(83, 96, 65); font-size: 58px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: normal; font-family: Beezle; text-align: center; line-height: 1.7; letter-spacing: 3px; text-transform: uppercase; text-decoration: none; font-style: normal; pointer-events: none; overflow: hidden; word-break: break-word; white-space: pre-wrap;\" data-cl-orig-text=\"YẾN NHI\">NGUYEN THI BAO NGOC KHANH PHUONG ANH</div>"
+        },
+        {
+          "name": "jYfOdrlVWk",
+          "photo": "Yt5XbewpJh",
+          "status": "measured",
+          "all": 30,
+          "covered": 0,
+          "hit": [],
+          "rect": {
+            "w": 473.09375,
+            "h": 30.640625
+          },
+          "font": "18.1094px",
+          "outerStyle": "position:absolute;top:128px;left:12px;width:475px;height:auto;z-index:3;cursor:default;transform:rotate(0deg)",
+          "photoStyle": "position: absolute; top: 176.6px; left: -33.5px; width: 92px; height: 150.058px; z-index: 7; cursor: default; transform: rotate(29.3417deg);",
+          "width": 475,
+          "scrollWidth": 475,
+          "scroll": 31,
+          "html": "<div style=\"height: auto; width: 100%; min-width: 20px; color: rgb(83, 96, 65); font-size: 18.1094px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: normal; font-family: Beezle; text-align: center; line-height: 1.7; letter-spacing: 3px; text-transform: uppercase; text-decoration: none; font-style: normal; pointer-events: auto; overflow: hidden; word-break: normal; white-space: normal; overflow-wrap: anywhere;\" contenteditable=\"false\" data-cl-orig-style=\"height: auto; width: 100%; min-width: 20px; color: rgb(83, 96, 65); font-size: 58px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: normal; font-family: Beezle; text-align: center; line-height: 1.7; letter-spacing: 3px; text-transform: uppercase; text-decoration: none; font-style: normal; pointer-events: none; overflow: hidden; word-break: break-word; white-space: pre-wrap;\" data-cl-orig-text=\"YẾN NHI\">NGUYEN THI BAO NGOC KHANH PHUONG ANH</div>"
+        },
+        {
+          "name": "jYfOdrlVWk",
+          "photo": "utfka63Ul9",
+          "status": "measured",
+          "all": 30,
+          "covered": 3,
+          "hit": [
+            "DIV",
+            "DIV",
+            "DIV"
+          ],
+          "rect": {
+            "w": 473.09375,
+            "h": 30.640625
+          },
+          "font": "18.1094px",
+          "outerStyle": "position:absolute;top:128px;left:12px;width:475px;height:auto;z-index:3;cursor:default;transform:rotate(0deg)",
+          "photoStyle": "position: absolute; top: 71px; left: 441px; width: 92px; height: 150.058px; z-index: 7; cursor: default; transform: rotate(327.47deg);",
+          "width": 475,
+          "scrollWidth": 475,
+          "scroll": 31,
+          "html": "<div style=\"height: auto; width: 100%; min-width: 20px; color: rgb(83, 96, 65); font-size: 18.1094px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: normal; font-family: Beezle; text-align: center; line-height: 1.7; letter-spacing: 3px; text-transform: uppercase; text-decoration: none; font-style: normal; pointer-events: auto; overflow: hidden; word-break: normal; white-space: normal; overflow-wrap: anywhere;\" contenteditable=\"false\" data-cl-orig-style=\"height: auto; width: 100%; min-width: 20px; color: rgb(83, 96, 65); font-size: 58px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: normal; font-family: Beezle; text-align: center; line-height: 1.7; letter-spacing: 3px; text-transform: uppercase; text-decoration: none; font-style: normal; pointer-events: none; overflow: hidden; word-break: break-word; white-space: pre-wrap;\" data-cl-orig-text=\"YẾN NHI\">NGUYEN THI BAO NGOC KHANH PHUONG ANH</div>"
+        },
+        {
+          "name": "jYfOdrlVWk",
+          "photo": "4F9ZuIA4mM",
+          "status": "measured",
+          "all": 30,
+          "covered": 0,
+          "hit": [],
+          "rect": {
+            "w": 473.09375,
+            "h": 30.640625
+          },
+          "font": "18.1094px",
+          "outerStyle": "position:absolute;top:128px;left:12px;width:475px;height:auto;z-index:3;cursor:default;transform:rotate(0deg)",
+          "photoStyle": "position: absolute; top: 363.2px; left: -0.5px; width: 500px; height: 681.001px; z-index: 9; cursor: default; transform: rotate(0deg);",
+          "width": 475,
+          "scrollWidth": 475,
+          "scroll": 31,
+          "html": "<div style=\"height: auto; width: 100%; min-width: 20px; color: rgb(83, 96, 65); font-size: 18.1094px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: normal; font-family: Beezle; text-align: center; line-height: 1.7; letter-spacing: 3px; text-transform: uppercase; text-decoration: none; font-style: normal; pointer-events: auto; overflow: hidden; word-break: normal; white-space: normal; overflow-wrap: anywhere;\" contenteditable=\"false\" data-cl-orig-style=\"height: auto; width: 100%; min-width: 20px; color: rgb(83, 96, 65); font-size: 58px; text-shadow: rgba(0, 0, 0, 0) 0px 0px 2px; font-weight: normal; font-family: Beezle; text-align: center; line-height: 1.7; letter-spacing: 3px; text-transform: uppercase; text-decoration: none; font-style: normal; pointer-events: none; overflow: hidden; word-break: break-word; white-space: pre-wrap;\" data-cl-orig-text=\"YẾN NHI\">NGUYEN THI BAO NGOC KHANH PHUONG ANH</div>"
+        }
+      ]
+    }
+  ]
+}

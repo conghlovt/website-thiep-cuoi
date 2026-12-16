@@ -30,7 +30,7 @@
 @media (hover: none), (pointer: coarse) { .card-preview-actions { opacity: 1; visibility: visible; } }
 
 .card-live-detail { pointer-events: auto; }
-.card-live-detail .card-interior-frame { pointer-events: auto; }
+.card-live-detail .card-interior-frame { pointer-events: auto; transition: none; }
 .card-live-transport { position: absolute; z-index: 6; top: 12px; left: 12px; display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 50%; background: #790c24; color: #fff8ef; cursor: pointer; }
 .card-live-transport:focus-visible { outline: 3px solid #790c24; outline-offset: 3px; }
 .card-preview-status button { display: block; margin: 8px auto 0; min-height: 44px; padding: 8px 16px; }

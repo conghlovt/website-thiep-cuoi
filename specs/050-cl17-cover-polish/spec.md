@@ -62,5 +62,5 @@ Khách có thể nhấn nút hoặc vuốt mở hai cánh bìa.
 ## Verification
 
 - Inspected rendered screenshots at 390×844 and 1440×900: no overlapping text; source names and date visible; button stays within paper.
-- Screenshots: `.impeccable/review/cl17-polish/`.
+- Screenshots: `.impeccable/review/l17-polish/`.
 - Existing opening logic was preserved. Physical mobile device and opening animation were not re-tested in this refinement pass.

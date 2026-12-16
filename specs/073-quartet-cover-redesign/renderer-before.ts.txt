@@ -261,7 +261,7 @@ export function installWeddingCoverV5(doc: Document, profile?: Profile): void {
     return node;
   };
 
-  const assetUrl = (file: string) => `/images/covers/v5/${profile.code}/${file}`;
+  const assetUrl = (file: string) => `/images/covers/v5/${profile.code.replace(/^CL(?=\d)/, 'L')}/${file}`;
 
   // Preserve original V5 layer stacking: background (1) -> frame (2) -> photoWrap (3) -> decoration (4) -> buttonLayer (5) -> text (6/7)
   const background = makeImage(assetUrl(profile.paper_background), '', [0, 0, width, height], 1);

@@ -124,6 +124,7 @@ export interface AdminOrder {
   planCode: Exclude<PlanCode, 'FREE'>;
   amountVnd: number;
   paymentFeeVnd: number;
+  estimatedFeeVnd?: number | null;
   refundedAmountVnd: number;
   paymentStatus: OrderStatus;
   channel: PaymentChannel;

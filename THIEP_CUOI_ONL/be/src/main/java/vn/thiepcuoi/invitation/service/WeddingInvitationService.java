@@ -167,6 +167,7 @@ public class WeddingInvitationService {
             entity.setUserId(currentUserId);
         }
         versions.validateDraft(request.editorData());
+        plans.requireDraftCapacity(currentUserId,invitationId,request.editorData());
         if(versions.requiresExternalMusic(request.editorData()))plans.requireFeature(currentUserId,"media.music.external");
         if(versions.requiresAdvancedCustomization(request.editorData(),entity.getEditorData()))plans.requireFeature(currentUserId,"invitation.customization.advanced");
         if (versions.isCanvas(request.editorData()) && entity.getEditorData() == null) entity.setDocumentSchemaVersion(2);
@@ -239,7 +240,8 @@ public class WeddingInvitationService {
         versions.checkRevision(entity, request.expectedRevision());
         versions.validatePublish(entity, Boolean.TRUE.equals(request.confirmWarnings()));
         if(versions.requiresExternalMusic(entity.getEditorData()))plans.requireFeature(currentUserId,"media.music.external");
-        plans.firstPublish(currentUserId);
+        plans.requirePublishSlot(currentUserId, invitationId);
+        if (!entity.isPublished()) plans.firstPublish(currentUserId);
         entity.setAdminArchived(false);
         entity.setPublished(true);
         entity.setPublishedRevision(entity.getDraftRevision());

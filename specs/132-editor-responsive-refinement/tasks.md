@@ -1,0 +1,5 @@
+- [x] Inspect actual editor/preview and record baseline.
+- [x] Refine toolbar, steps and inspector visibility.
+- [x] Refine responsive tools, panels and preview shell.
+- [x] Verify editing, undo, media access, save/publication guards, preview and responsive layout.
+- [x] Build, lint, refresh graph and document final UI.

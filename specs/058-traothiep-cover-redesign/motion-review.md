@@ -7,10 +7,10 @@
 ## continuity
 
 - **CL39:** nắp tam giác thay đổi trước; giấy ảnh đi lên, túi đỏ đi xuống, sau đó nội dung thật hiện ra. Quan hệ lớp và hướng chuyển động đọc được qua filmstrip; không thấy đảo vị trí đột ngột ở các mẫu ảnh.
-- **CL02:** bản in đi cùng hai cánh, đường chia giữa được giữ. Tuy nhiên khoảng mở chỉ lộ nền xanh đặc. `cl02-normal/frame-05.png` tại **666,66ms** gần như trống hoàn toàn; nội dung thật chỉ bắt đầu hiện ở ảnh sau. Cánh mở chưa giải thích trực tiếp việc đi vào thiệp.
+- **CL02:** bản in đi cùng hai cánh, đường chia giữa được giữ. Tuy nhiên khoảng mở chỉ lộ nền xanh đặc. `l02-normal/frame-05.png` tại **666,66ms** gần như trống hoàn toàn; nội dung thật chỉ bắt đầu hiện ở ảnh sau. Cánh mở chưa giải thích trực tiếp việc đi vào thiệp.
 - **CL01:** ảnh nâng/phóng nhẹ, phần ngày và lời mời rời xuống rồi mờ; ảnh biển giữ mối liên hệ với nội dung thật. Có chồng ảnh trong nhịp hòa chuyển nhưng không có khung mất nội dung hoàn toàn.
 - **CL16:** viền giấy can đi lên khỏi ảnh cửa vòm, ảnh rõ hơn, tên dịch nhẹ rồi bàn giao. Chất giấy can khá kín đáo nhưng vẫn có dấu hiệu vật liệu. Tám cờ `mid-step` tại 539,995ms là các dòng tên và span con cùng dịch khoảng 19,93px trong đoạn animation có delay; filmstrip cho thấy chuyển tiếp theo cùng hướng, chưa có bằng chứng cú giật độc lập cần sửa.
-- **CL23:** đai hồng được tháo trước, hai cánh mang bản in gập lệch nhịp rõ ràng. Nhưng `cl23-normal/frame-05.png` tại **906,66ms** là toàn màn hình màu hồng nhạt trống, trong khi fade của lớp phủ bắt đầu ở 1040ms. Đây là khoảng ngắt thị giác thực, đã kiểm tra ảnh riêng, không phải chỉ cảnh báo định danh DOM.
+- **CL23:** đai hồng được tháo trước, hai cánh mang bản in gập lệch nhịp rõ ràng. Nhưng `l23-normal/frame-05.png` tại **906,66ms** là toàn màn hình màu hồng nhạt trống, trong khi fade của lớp phủ bắt đầu ở 1040ms. Đây là khoảng ngắt thị giác thực, đã kiểm tra ảnh riêng, không phải chỉ cảnh báo định danh DOM.
 
 Các cờ `start-jump` (CL02: 71; CL23: 77) và `content-swap` được đối chiếu với ảnh đầu/filmstrip: bản in thay thế khớp hình nhìn thấy trước khi cánh chuyển động; không thấy cú đổi thiết kế tại lúc bắt đầu. Mỗi capture có một `end-jump` ở nút thứ bảy của body; ảnh settled cho thấy nút “Xem lại bìa” xuất hiện ngoài vùng nội dung. Có thể giữ phản hồi trạng thái này; nó không giải thích hoặc xóa lỗi nền trống ở giữa chuỗi.
 
@@ -27,11 +27,11 @@ Mỗi mẫu có một khoảnh khắc mở riêng từ cấu trúc giấy, khôn
 1. **CL23 — bắt buộc:** để nội dung thật hoặc lớp giấy trong có nội dung xuất hiện phía sau ngay khi cánh gập; bỏ khoảng toàn màn hình hồng trống tại 906,66ms. Giữ thứ tự đai → cánh trái/phải và bản in đi cùng giấy. Không thay bằng một lượt nhấn mở thứ hai.
 2. **CL02 — bắt buộc:** cho khoảng giữa hai cánh mở trực tiếp ra nội dung/giấy trong thay vì nền xanh đặc đến gần hết chuỗi. Giữ chuyển động hai cánh và bố cục bản in ban đầu.
 
-Sau một đợt sửa, chụp lại normal và reduced cùng URL, thao tác, viewport và region cho CL02/CL23; gửi tiếp reviewer để đánh dấu từng mục resolved/partial/unresolved. Không cần mở rộng hiệu ứng ở ba mẫu còn lại.
+Sau một đợt sửa, chụp lại normal và reduced cùng URL, thao tác, viewport và region cho L02/CL23; gửi tiếp reviewer để đánh dấu từng mục resolved/partial/unresolved. Không cần mở rộng hiệu ứng ở ba mẫu còn lại.
 
 ## keep
 
-Giữ nắp và túi độc lập của CL39; ảnh biển chuyển nhẹ của CL01; giấy can và ảnh cửa vòm CL16; bản in gắn vào cánh CL02/CL23; đai mở trước cánh CL23; fade reduced 160ms; cơ chế một thao tác vào nội dung và không hover tilt theo brief.
+Giữ nắp và túi độc lập của CL39; ảnh biển chuyển nhẹ của CL01; giấy can và ảnh cửa vòm CL16; bản in gắn vào cánh L02/CL23; đai mở trước cánh CL23; fade reduced 160ms; cơ chế một thao tác vào nội dung và không hover tilt theo brief.
 
 ## Phạm vi và giới hạn bằng chứng
 
@@ -47,12 +47,12 @@ Giới hạn chung trong report: timer JavaScript không được scrub; animati
 
 | Mục sửa | Điểm | Bằng chứng sau sửa |
 |---|---|---|
-| 1 — CL23: bỏ nhịp toàn màn hình hồng trống | **resolved** | Filmstrip cho thấy nội dung thật hiện sau cánh đang gập; ảnh riêng `cl23-normal/frame-05.png` tại 906,66ms đã chứa ảnh cưới, chữ và nội dung thiệp. Không còn khung toàn màu hồng ở mốc lỗi. |
-| 2 — CL02: mở hai cánh trực tiếp vào nội dung | **resolved** | Nội dung xuất hiện ngay trong khoảng giữa hai cánh từ khung giữa đầu tiên. Ảnh riêng `cl02-normal/frame-05.png` tại 666,66ms đã có ảnh cưới và chữ rõ, thay cho nền xanh gần trống. |
+| 1 — CL23: bỏ nhịp toàn màn hình hồng trống | **resolved** | Filmstrip cho thấy nội dung thật hiện sau cánh đang gập; ảnh riêng `l23-normal/frame-05.png` tại 906,66ms đã chứa ảnh cưới, chữ và nội dung thiệp. Không còn khung toàn màu hồng ở mốc lỗi. |
+| 2 — CL02: mở hai cánh trực tiếp vào nội dung | **resolved** | Nội dung xuất hiện ngay trong khoảng giữa hai cánh từ khung giữa đầu tiên. Ảnh riêng `l02-normal/frame-05.png` tại 666,66ms đã có ảnh cưới và chữ rõ, thay cho nền xanh gần trống. |
 
 ## continuity
 
-Đã xem lại đủ bốn filmstrip và bốn report cập nhật của CL02/CL23, thường và reduced, cùng hai ảnh frame-05 riêng. Hai chuỗi thường giữ bản in gắn với cánh; CL23 vẫn tháo đai trước khi gập lần lượt. Nội dung thật tồn tại phía sau trong lúc giấy rời đi, nên không còn phải chờ một lần fade mới thấy đích đến. Report ghi thêm `backgroundColor` 260ms từ đầu, còn timing cánh và tổng chuỗi giữ CL02 1000ms, CL23 1360ms.
+Đã xem lại đủ bốn filmstrip và bốn report cập nhật của L02/L23, thường và reduced, cùng hai ảnh frame-05 riêng. Hai chuỗi thường giữ bản in gắn với cánh; CL23 vẫn tháo đai trước khi gập lần lượt. Nội dung thật tồn tại phía sau trong lúc giấy rời đi, nên không còn phải chờ một lần fade mới thấy đích đến. Report ghi thêm `backgroundColor` 260ms từ đầu, còn timing cánh và tổng chuỗi giữ CL02 1000ms, CL23 1360ms.
 
 Các cờ tự động vẫn gồm CL02 71 start-jump, CL23 77 start-jump, mỗi mẫu một content-swap và một end-jump. Đối chiếu ảnh cho thấy cơ chế bản in và nút replay giữ cách thể hiện đã chấp nhận ở vòng 1; các cờ này không phủ nhận việc hai khoảng trống đã được sửa.
 
@@ -70,6 +70,6 @@ Không còn mục partial hoặc unresolved trong **hai mục được giao đ�
 
 ## keep
 
-Giữ bản in trên cánh, thứ tự đai → cánh của CL23, timing mở hiện tại và fade reduced. Kết luận chấp nhận CL39/CL01/CL16 và các đường reduced khác của vòng 1 tiếp tục giữ ở phạm vi bằng chứng ban đầu; vòng 2 không tái đo ba mẫu đó.
+Giữ bản in trên cánh, thứ tự đai → cánh của CL23, timing mở hiện tại và fade reduced. Kết luận chấp nhận L39/L01/L16 và các đường reduced khác của vòng 1 tiếp tục giữ ở phạm vi bằng chứng ban đầu; vòng 2 không tái đo ba mẫu đó.
 
-Giới hạn còn nguyên: proxy phát triển cô lập animation ngoài cover; viewport/region cố định `[0,0,1000,760]`, click `.v5-open`, chín khung mỗi capture. Chưa có video liên tục, frame-time/FPS, mobile profiling hoặc kiểm chứng trực tiếp keyboard/focus/replay/toàn trang từ reviewer. Các đường dẫn CL02/CL23 đã được ghi đè bằng capture mới, nên mô tả ảnh cũ trong vòng 1 là lịch sử phát hiện. Không thay mã nguồn trong review.
+Giới hạn còn nguyên: proxy phát triển cô lập animation ngoài cover; viewport/region cố định `[0,0,1000,760]`, click `.v5-open`, chín khung mỗi capture. Chưa có video liên tục, frame-time/FPS, mobile profiling hoặc kiểm chứng trực tiếp keyboard/focus/replay/toàn trang từ reviewer. Các đường dẫn L02/L23 đã được ghi đè bằng capture mới, nên mô tả ảnh cũ trong vòng 1 là lịch sử phát hiện. Không thay mã nguồn trong review.

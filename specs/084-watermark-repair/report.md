@@ -10,7 +10,7 @@ Xác minh: mở lại 157/157 preview không lỗi; không còn đường dẫn 
 
 Build và lint đạt; lint còn cảnh báo sẵn có ngoài các file sửa. Kiểm thử 2.615+ ánh xạ ảnh, hash ảnh gốc và 2.486 tài nguyên phục hồi; kiểm thử 157 dữ liệu nguồn/nodes và 51 media alias runtime đạt. Graphify đã cập nhật và xuất HTML.
 
-Giới hạn: 3 ảnh nguồn CL13/CL17 trả 404 từ lượt rà trước, chưa có dữ liệu để đối chiếu. Chưa quét mọi frame video/GIF, mọi thiệp khách hàng đã lưu hoặc bản đang triển khai trên hosting. OCR có thể bỏ sót logo thuần hình/chữ quá mờ; không tuyên bố mọi file lưu trữ cũ đều sạch. Báo cáo trước/sau cố ý giữ ảnh có watermark làm chứng cứ.
+Giới hạn: 3 ảnh nguồn L13/L17 trả 404 từ lượt rà trước, chưa có dữ liệu để đối chiếu. Chưa quét mọi frame video/GIF, mọi thiệp khách hàng đã lưu hoặc bản đang triển khai trên hosting. OCR có thể bỏ sót logo thuần hình/chữ quá mờ; không tuyên bố mọi file lưu trữ cũ đều sạch. Báo cáo trước/sau cố ý giữ ảnh có watermark làm chứng cứ.
 
 Ảnh AI được tạo bằng built-in image_gen; chỉ ghép vào vùng chữ trên nền ảnh gốc, các phần ngoài vùng vá được giữ nguyên. Prompt và đường dẫn nằm trong generated.json, generated-extra.json, generated-skirt.json; vùng vá và phương pháp nằm trong patches.json. Tài nguyên sản phẩm: frontend/public/images/covers/cleaned/batch084/. Ảnh trung gian không được dùng đã chuyển sang support-assets trong hồ sơ này.
 

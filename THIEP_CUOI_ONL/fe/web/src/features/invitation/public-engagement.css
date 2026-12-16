@@ -1,3 +1,67 @@
 .lovea-floating-wish{position:fixed;z-index:99;right:16px;top:max(16px,env(safe-area-inset-top));display:flex;align-items:center;gap:12px;width:min(360px,calc(100% - 32px));padding:12px 4px 12px 16px;border-radius:12px;background:#fffaf5;box-shadow:0 6px 24px #38221c21;color:#38221c;font:14px/1.5 Inter,system-ui,sans-serif}
 .lovea-floating-wish>svg{flex-shrink:0;color:var(--guest-accent,#790c24)}.lovea-floating-wish>div{min-width:0;flex:1}.lovea-floating-wish strong{font-weight:600}.lovea-floating-wish small{font-size:11px;font-weight:400;color:#73645e}.lovea-floating-wish p{margin:3px 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}.lovea-floating-wish button{display:grid;place-items:center;align-self:flex-start;min-width:44px;min-height:44px;border:0;background:transparent;color:#73645e;cursor:pointer}.lovea-floating-wish button:focus-visible{outline:2px solid #790c24;outline-offset:-4px}
 @media(max-width:600px){.lovea-floating-wish{top:auto;right:12px;bottom:max(12px,env(safe-area-inset-bottom));width:min(320px,calc(100% - 24px));font-size:13px;padding:10px 2px 10px 12px}.lovea-floating-wish p{-webkit-line-clamp:1}}
+
+/* Keep guest wishes beside the invitation when there is enough room. */
+.lovea-floating-wish {
+  align-items: flex-start;
+  gap: 10px;
+  width: min(320px, calc(100% - 32px));
+  padding: 14px 8px 14px 14px;
+  border: 1px solid color-mix(in srgb, var(--guest-accent, #790c24) 16%, white);
+  border-radius: 12px;
+  background: #fffdfa;
+  box-shadow: 0 10px 30px #1b0a1029;
+}
+.lovea-floating-wish[data-side=true] {
+  width: min(320px, calc(var(--guest-gutter, 360px) - 32px));
+  right: max(16px, calc((var(--guest-gutter, 360px) - min(320px, var(--guest-gutter, 360px) - 32px)) / 2));
+  top: max(16px, var(--guest-anchor-top, 16px));
+}
+.floating-wish-icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  color: var(--guest-accent, #790c24);
+  background: color-mix(in srgb, var(--guest-accent, #790c24) 8%, white);
+}
+.lovea-floating-wish strong { display: block; color: #38221c; line-height: 1.4; overflow-wrap: anywhere; }
+.lovea-floating-wish p { color: #65554f; line-height: 1.5; -webkit-line-clamp: 3; }
+.lovea-floating-wish button { margin: -6px -2px 0 0; border-radius: 8px; }
+.lovea-floating-wish button:hover { background: #f5eee8; }
+@media(max-width: 600px) {
+  .lovea-floating-wish, .lovea-floating-wish[data-side=true] { top: auto; right: 12px; bottom: max(12px, env(safe-area-inset-bottom)); width: min(320px, calc(100% - 24px)); }
+  .lovea-floating-wish p { -webkit-line-clamp: 2; }
+}
+@media(min-width: 601px) {
+  .lovea-floating-wish[data-side=false] { top: auto; bottom: 16px; right: 16px; }
+}
+
+/* A small note stays in place while its message quietly changes. */
+.lovea-floating-wish { width: min(280px, calc(100% - 24px)); gap: 8px; padding: 10px 5px 10px 10px; font-size: 13px; }
+.lovea-floating-wish[data-side=true] { width: min(280px, calc(var(--guest-gutter, 360px) - 24px)); right: max(12px, calc((var(--guest-gutter, 360px) - min(280px, var(--guest-gutter, 360px) - 24px)) / 2)); }
+.floating-wish-icon { width: 30px; height: 30px; border-radius: 8px; }
+.lovea-floating-wish .floating-wish-content { transition: opacity 240ms cubic-bezier(.16, 1, .3, 1), transform 240ms cubic-bezier(.16, 1, .3, 1); }
+.lovea-floating-wish .floating-wish-content[data-changing=true] { opacity: 0; transform: translateY(-4px); transition-duration: 180ms; }
+.lovea-floating-wish p { -webkit-line-clamp: 2; line-height: 1.4; }
+.lovea-floating-wish button { margin: -7px -3px 0 0; }
+@media(max-width: 600px) { .lovea-floating-wish, .lovea-floating-wish[data-side=true] { width: min(280px, calc(100% - 24px)); } }
+@media(prefers-reduced-motion: reduce) { .lovea-floating-wish .floating-wish-content { transition: none; } }
+
+.lovea-floating-wish { gap: 8px; width: min(260px, calc(100% - 24px)); padding: 9px 36px 9px 10px; border: 0; border-radius: 12px; box-shadow: 0 6px 24px #1b0a1026; }
+.lovea-floating-wish[data-side=true] { width: min(260px, calc(var(--guest-gutter, 360px) - 24px)); right: max(12px, calc((var(--guest-gutter, 360px) - min(260px, var(--guest-gutter, 360px) - 24px)) / 2)); }
+.floating-wish-icon { width: 28px; height: 28px; border-radius: 50%; }
+.lovea-floating-wish strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12px; }
+.lovea-floating-wish small { font-size: 10px; }
+.lovea-floating-wish p { margin-top: 2px; font-size: 12px; -webkit-line-clamp: 1; }
+.lovea-floating-wish button { position: absolute; top: 0; right: 0; margin: 0; min-width: 40px; min-height: 40px; }
+.lovea-floating-wish button svg { width: 15px; height: 15px; }
+@media(max-width: 600px) { .lovea-floating-wish, .lovea-floating-wish[data-side=true] { width: min(250px, calc(100% - 24px)); } }
+
+.floating-wish-timer { position: absolute; right: 10px; bottom: 3px; left: 10px; height: 2px; overflow: hidden; border-radius: 2px; background: color-mix(in srgb, var(--guest-accent, #790c24) 12%, transparent); }
+.floating-wish-timer > span { display: block; width: 100%; height: 100%; border-radius: inherit; background: var(--guest-accent, #790c24); transform-origin: right; animation: wish-countdown 7s linear forwards; }
+@keyframes wish-countdown { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+@media (prefers-reduced-motion: reduce) { .floating-wish-timer { display: none; } }

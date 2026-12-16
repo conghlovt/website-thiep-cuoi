@@ -1,0 +1,280 @@
+{
+  "method": "Playwright glyph-center hit testing in editor, mocked account and blocked writes; overlays/animation can hide content, so results require visual confirmation.",
+  "rows": [
+    {
+      "code": "C101",
+      "results": [
+        {
+          "name": "jYfOdrlVWk",
+          "photo": "utfka63Ul9",
+          "status": "measured",
+          "all": 30,
+          "covered": 1,
+          "hit": [
+            "DIV"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "C88",
+      "results": [
+        {
+          "name": "sAiq-IkG6g",
+          "photo": "-ov5a95FDO",
+          "status": "measured",
+          "all": 30,
+          "covered": 5,
+          "hit": [
+            "DIV",
+            "DIV",
+            "DIV"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "C43",
+      "results": [
+        {
+          "name": "qIIt9TOXTj",
+          "photo": "E6ZV3xaVPU",
+          "status": "measured",
+          "all": 33,
+          "covered": 33,
+          "hit": [
+            "DIV",
+            "DIV",
+            "DIV"
+          ]
+        },
+        {
+          "name": "a4FcmC9IT0",
+          "photo": "E6ZV3xaVPU",
+          "status": "measured",
+          "all": 30,
+          "covered": 30,
+          "hit": [
+            "DIV",
+            "DIV",
+            "DIV"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "C26",
+      "results": [
+        {
+          "name": "BHawahqt3t",
+          "photo": "Cps46J1Mvx",
+          "status": "measured",
+          "all": 64,
+          "covered": 64,
+          "hit": [
+            "DIV",
+            "DIV",
+            "DIV"
+          ]
+        },
+        {
+          "name": "TRoIHsDuf7",
+          "photo": "ONeI-dW6ug",
+          "status": "measured",
+          "all": 30,
+          "covered": 14,
+          "hit": [
+            "DIV",
+            "DIV",
+            "DIV"
+          ]
+        },
+        {
+          "name": "qACTwLXMIQ",
+          "photo": "ONeI-dW6ug",
+          "status": "measured",
+          "all": 33,
+          "covered": 15,
+          "hit": [
+            "DIV",
+            "DIV",
+            "DIV"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "C85",
+      "results": [
+        {
+          "name": "cge1zZ_xLd",
+          "photo": "1JV8sDHp99",
+          "status": "measured",
+          "all": 33,
+          "covered": 0,
+          "hit": []
+        }
+      ]
+    },
+    {
+      "code": "C63",
+      "results": [
+        {
+          "name": "WhHb_jgS9G",
+          "photo": "WsM-kv-wqO",
+          "status": "measured",
+          "all": 30,
+          "covered": 0,
+          "hit": []
+        },
+        {
+          "name": "WhHb_jgS9G",
+          "photo": "EcBgCnBbZ0",
+          "status": "measured",
+          "all": 30,
+          "covered": 0,
+          "hit": []
+        }
+      ]
+    },
+    {
+      "code": "C59",
+      "results": [
+        {
+          "name": "FB9fusYAlw",
+          "photo": "nkPbH1xGJv",
+          "status": "measured",
+          "all": 30,
+          "covered": 0,
+          "hit": []
+        }
+      ]
+    },
+    {
+      "code": "C58",
+      "results": [
+        {
+          "name": "VcbrtV6dX-",
+          "photo": "A-tgLVD6qB",
+          "status": "measured",
+          "all": 30,
+          "covered": 9,
+          "hit": [
+            "DIV",
+            "DIV",
+            "DIV"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "C151",
+      "results": [
+        {
+          "name": "YF3WotFzpb",
+          "photo": "JqloZ__dW4",
+          "status": "measured",
+          "all": 33,
+          "covered": 6,
+          "hit": [
+            "DIV",
+            "DIV",
+            "DIV"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "C150",
+      "results": [
+        {
+          "name": "DI8Awyb49E",
+          "photo": "P659mRU5aH",
+          "status": "measured",
+          "all": 33,
+          "covered": 6,
+          "hit": [
+            "DIV",
+            "DIV",
+            "DIV"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "C122",
+      "results": [
+        {
+          "name": "QZkDGxi4Jw",
+          "photo": "lloojEpatD",
+          "status": "measured",
+          "all": 33,
+          "covered": 33,
+          "hit": [
+            "DIV",
+            "DIV",
+            "DIV"
+          ]
+        },
+        {
+          "name": "vFlbIwbvQF",
+          "photo": "lloojEpatD",
+          "status": "measured",
+          "all": 30,
+          "covered": 30,
+          "hit": [
+            "DIV",
+            "DIV",
+            "DIV"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "C118",
+      "results": [
+        {
+          "name": "XmujO2p3NY",
+          "photo": "Ywkz63zr2R",
+          "status": "measured",
+          "all": 64,
+          "covered": 4,
+          "hit": [
+            "DIV",
+            "DIV",
+            "DIV"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "C123",
+      "results": [
+        {
+          "name": "B7QU-HwZut",
+          "photo": "e4QSrs4aaR",
+          "status": "measured",
+          "all": 64,
+          "covered": 0,
+          "hit": []
+        },
+        {
+          "name": "B7QU-HwZut",
+          "photo": "i050wevGfF",
+          "status": "measured",
+          "all": 64,
+          "covered": 0,
+          "hit": []
+        },
+        {
+          "name": "B7QU-HwZut",
+          "photo": "nqN8R0mWLf",
+          "status": "measured",
+          "all": 64,
+          "covered": 0,
+          "hit": []
+        }
+      ]
+    }
+  ]
+}

@@ -10,6 +10,19 @@ const workspace = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..
 const publicDir = path.join(workspace, 'THIEP_CUOI_ONL/fe/web/public');
 const manifest = JSON.parse(fs.readFileSync(path.join(workspace, 'THIEP_CUOI_ONL/fe/web/src/features/invitation/cleanedTemplateAssets.json'), 'utf8'));
 const restored = JSON.parse(fs.readFileSync(path.join(workspace, 'THIEP_CUOI_ONL/fe/web/src/features/invitation/restoredTemplateAssets.json'), 'utf8'));
+const retired = JSON.parse(fs.readFileSync(path.join(workspace, 'THIEP_CUOI_ONL/reports/retired-template-images.json'), 'utf8')).removed;
+function verifySourceHash(file, expected) {
+  if (fs.existsSync(file)) {
+    assert.equal(createHash('sha256').update(fs.readFileSync(file)).digest('hex'), expected, file);
+    return;
+  }
+  const url = '/' + path.relative(publicDir, file).replaceAll('\\', '/');
+  const record = retired.find(item => item.url === url);
+  assert.ok(record?.replacement, 'Missing source without a recorded replacement: ' + file);
+  assert.equal(record.sha256, expected, 'Retired source digest: ' + file);
+  assert.equal(resolveCleanTemplateImageUrl(url), record.replacement);
+  assert.ok(fs.existsSync(path.join(publicDir, record.replacement)), record.replacement);
+}
 let checked = 0;
 for (const [key, item] of Object.entries(manifest)) {
   assert.ok(fs.existsSync(path.join(publicDir, item.url)), item.url);
@@ -45,16 +58,14 @@ const restorationAll = fs.existsSync(restorationPath) ? JSON.parse(fs.readFileSy
 const restoration = policy.mode === 'originals' ? restorationAll : null;
 for (const item of reviews) {
   if (restorationAll?.derivedAliasesFromOriginal.some(entry => entry.missingResizedCache === item.source)) continue;
-  const original = fs.readFileSync(resolveRecordedPath(item.source));
-  assert.equal(createHash('sha256').update(original).digest('hex'), item.sourceSha256);
+  verifySourceHash(resolveRecordedPath(item.source), item.sourceSha256);
 }
-console.log(`Clean image URL checks passed: ${checked} entries, source originals preserved`);
+console.log(`Clean image URL checks passed: ${checked} entries, retained sources or audited replacements verified`);
 const originals = JSON.parse(fs.readFileSync(path.join(workspace, 'specs/005-template-footer-clean-images/restored-image-sources.json'), 'utf8'));
 let restoredCount = 0;
 for (const item of originals) {
   if (item.status === 'unavailable') continue;
-  const file = fs.readFileSync(path.join(publicDir, item.url));
-  assert.equal(createHash('sha256').update(file).digest('hex'), item.sha256, item.path);
+  verifySourceHash(path.join(publicDir, item.url), item.sha256);
   const resolved = resolveCleanTemplateImageUrl(`https://assets.cinelove.me/${item.path}`, restored);
   assert.ok(resolved.startsWith('/legacy/cinelove/') || resolved.startsWith('/images/covers/'), item.path);
   assert.ok(fs.existsSync(path.join(publicDir, resolved)), resolved);

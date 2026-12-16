@@ -35,12 +35,12 @@ public class AdminTemplatePublicController {
             String snapshot=result.getString("published_config");
             if(snapshot!=null) {
                 JsonNode config=json.readTree(snapshot);if(config instanceof tools.jackson.databind.node.ObjectNode object)object.remove("tier");row.put("config",config);
-                for(String name:List.of("name","slug","code"))row.put(name,config.path(name).asText());
-                row.put("style_category",config.path("styleLabel").asText());
-                row.put("color_code",config.path("cover").path("primaryColor").asText(result.getString("color_code")));
+                for(String name:List.of("name","slug","code"))row.put(name,config.path(name).asString());
+                row.put("style_category",config.path("styleLabel").asString());
+                row.put("color_code",config.path("cover").path("primaryColor").asString(result.getString("color_code")));
                 row.put("is_featured",config.path("isFeatured").asBoolean());
                 if(!config.path("demoImages").isEmpty())
-                    row.put("thumbnail_url",config.path("demoImages").get(0).path("url").asText(result.getString("thumbnail_url")));
+                    row.put("thumbnail_url",config.path("demoImages").get(0).path("url").asString(result.getString("thumbnail_url")));
                 if(result.getBoolean("admin_generated"))
                     row.put("preview_url","/api/v1/templates/"+result.getObject("id")+"/document?version="+result.getLong("admin_published_version"));
             }

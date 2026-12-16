@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "checks": [
+    "Working API, both frontend proxies, anonymous protection and current DB pricing/catalog pass after migration",
+    "Working Admin login renders at1440/390 without touching the existing Owner password/MFA",
+    "Working public pricing renders299000 from the migrated database",
+    "Explicit visual-only contact fixture confirms fixed footer line spacing at1440/390; no working settings were changed"
+  ],
+  "actualApi": "Working localhost8093/5184/5183, anonymous only, no data mutation",
+  "visualFixture": "Only public configuration response for post-fix footer spacing is fulfilled; not counted as a real API test",
+  "errors": []
+}

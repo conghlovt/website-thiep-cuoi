@@ -35,7 +35,7 @@ All four use a 160ms opacity-only opening when reduced motion is requested.
   Opening, scrolling, absence of old opening overlays, and keyboard reopening
   checked. One concurrent-tab CL52 reduced-motion reopening sample failed;
   an isolated rerun passed. Evidence retained rather than overwritten.
-- CL96/77 traces now record zero `cl-opening-hero` animations after opening.
+- L96/77 traces now record zero `cl-opening-hero` animations after opening.
 - All 13 templates opened correctly through `/template/thiep-cuoi-N/preview`
   in the React website, including all nine unaffected templates:
   CL164, CL49, CL03, CL015, CL75, CL87, CL17, CL19 and CL60.

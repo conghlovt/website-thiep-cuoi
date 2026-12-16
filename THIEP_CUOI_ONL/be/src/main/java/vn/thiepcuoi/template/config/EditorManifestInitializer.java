@@ -24,9 +24,9 @@ public class EditorManifestInitializer {
             try(var input=resource.getInputStream()){
                 var manifest=json.readTree(input);
                 if(manifest.path("schemaVersion").asInt()!=2 || !manifest.path("nodes").isArray())continue;
-                var found=templates.findByOriginalSlug(manifest.path("originalSlug").asText());
+                var found=templates.findByOriginalSlug(manifest.path("originalSlug").asString());
                 if(found.isEmpty())continue;
-                var template=found.get();String version=manifest.path("version").asText();
+                var template=found.get();String version=manifest.path("version").asString();
                 if(!version.equals(template.getEditorManifestVersion())) {
                     template.setEditorManifest(json.writeValueAsString(manifest));template.setEditorManifestVersion(version);templates.save(template);
                 }

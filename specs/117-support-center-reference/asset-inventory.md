@@ -31,7 +31,7 @@ Các đường dẫn sau tính từ `THIEP_CUOI_ONL/fe/web/public/`; không sao 
 | `media/lovea/about-reference/hero-silk.webp` | 1800×600 | Có, 0–255 | 67.808 | Lớp lụa chuyển từ Hero tối xuống Ivory. |
 | `media/lovea/about-reference/editor-decor.webp` | 1800×600 | Không | 62.998 | Hoa Ivory, lụa và nền sạch cho quy trình/Final CTA. Ảnh này không chứa laptop. |
 | `media/lovea/ivory-stationery.webp` | 1774×887 | Không | 64.410 | Minh họa phong thư và hoa cạnh FAQ. |
-| `images/covers/v5/CL122/photo.webp` | 1024×1536 | Không | 1.578.184 | Thumbnail bài hướng dẫn đổi/cá nhân hóa mẫu; ảnh cưới có sẵn của CL122. |
+| `images/covers/v5/L122/photo.webp` | 1024×1536 | Không | 1.578.184 | Thumbnail bài hướng dẫn đổi/cá nhân hóa mẫu; ảnh cưới có sẵn của CL122. |
 | `media/lovea/about-reference/audience-couple.webp` | 960×540 | Không | 62.774 | Ảnh bài hướng dẫn chia sẻ/chỉ đường; ảnh cưới mang tính minh họa, không phải ảnh giao diện bản đồ. |
 | `media/lovea/about-reference/audience-creator.webp` | 960×540 | Không | 81.876 | Ảnh bài viết nội dung thiệp; giấy và bàn tay viết, không dùng làm bằng chứng tính năng editor. |
 

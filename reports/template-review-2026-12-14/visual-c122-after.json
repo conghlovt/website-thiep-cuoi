@@ -1,0 +1,34 @@
+{
+  "method": "Playwright glyph-center hit testing in editor, mocked account and blocked writes; overlays/animation can hide content, so results require visual confirmation.",
+  "rows": [
+    {
+      "code": "C122",
+      "results": [
+        {
+          "name": "QZkDGxi4Jw",
+          "photo": "lloojEpatD",
+          "status": "measured",
+          "all": 33,
+          "covered": 33,
+          "hit": [
+            "DIV",
+            "DIV",
+            "DIV"
+          ]
+        },
+        {
+          "name": "vFlbIwbvQF",
+          "photo": "lloojEpatD",
+          "status": "measured",
+          "all": 30,
+          "covered": 30,
+          "hit": [
+            "DIV",
+            "DIV",
+            "DIV"
+          ]
+        }
+      ]
+    }
+  ]
+}

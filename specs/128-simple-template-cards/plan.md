@@ -1,0 +1,1 @@
+Use a lightweight catalog-specific card visual with cleaned thumbnail resolver, one detail action and labeled demo metrics. Reuse existing SaveTemplateButton in details, and synchronize favorites through its existing event. Centralize display-only code formatting, retain legacy search aliases. Verify desktop/mobile, details saving and pagination.

@@ -1,3 +1,4 @@
+import { catalogChunks } from './tooling/catalogChunks.js'
 import { fileURLToPath } from 'node:url'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
@@ -12,7 +13,7 @@ export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, projectRoot, '')
   const publicOrigin = process.env.LOVEA_PUBLIC_ORIGIN || env.LOVEA_PUBLIC_ORIGIN || env.VITE_PUBLIC_ORIGIN || ''
   return {
-  plugins: [invitationSharePlugin(projectRoot, publicOrigin), legacyTemplatesMiddlewarePlugin(projectRoot), editorManifestPlugin(projectRoot), react(), tailwindcss()],
+  plugins: [catalogChunks(), invitationSharePlugin(projectRoot, publicOrigin), legacyTemplatesMiddlewarePlugin(projectRoot), editorManifestPlugin(projectRoot), react(), tailwindcss()],
   server: {
     host: true,
     port: 5183,

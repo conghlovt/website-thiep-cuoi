@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "network": "explicit authenticated frontend API contract mocks; no real account",
+  "checks": [
+    {
+      "width": 1440,
+      "designEntryAbsent": true,
+      "sampleNoticeAbsent": true,
+      "seededModuleLoads": [],
+      "originalEightSectionShell": true,
+      "themeSearchMenuLogout": true,
+      "noOverflow": true
+    },
+    {
+      "width": 390,
+      "designEntryAbsent": true,
+      "sampleNoticeAbsent": true,
+      "seededModuleLoads": [],
+      "originalEightSectionShell": true,
+      "themeSearchMenuLogout": true,
+      "noOverflow": true
+    }
+  ],
+  "runtimeErrors": []
+}

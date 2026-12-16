@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "isolatedComponent": true,
+  "network": "Synthetic recipient props and empty canvas; real public API evidence belongs to root live-flow test.",
+  "personalizedText": "Kính mời Chị Nguyễn Hương",
+  "noGenericGreeting": true,
+  "whitespaceRecipientHidden": true,
+  "toolbarOptOutPreserved": true,
+  "desktop": [
+    1440,
+    900
+  ],
+  "mobile": [
+    390,
+    844
+  ],
+  "noOverflow": true,
+  "longNameWrap": true,
+  "axeViolations": 0
+}

@@ -1,6 +1,6 @@
-import { useState } from 'react';
-import { isQuickWeddingPhoto } from './weddingPhotoRoles';
-import { ChevronDown, Image as ImageIcon } from 'lucide-react';
+import { useEffect, useId, useRef } from 'react';
+import { Image as ImageIcon } from 'lucide-react';
+import { compareWeddingPhotos, isQuickWeddingPhoto } from './weddingPhotoRoles';
 import type { LoveaNodeMeta, LoveaNodeOverride } from './loveaTypes';
 import { resolveEditorImageUrl } from './editorMedia';
 
@@ -11,78 +11,69 @@ interface EditorPhotoTrayProps {
   onSelectNode: (nodeId: string) => void;
 }
 
+function positionPhotoTray(card: HTMLElement) {
+  const workspace = card.closest('.editor-canvas-workspace');
+  const trigger = workspace?.querySelector('.editor-portrait-trigger');
+  if (!workspace || !trigger) return;
+  const bounds = workspace.getBoundingClientRect();
+  const anchor = trigger.getBoundingClientRect();
+  const left = Math.max(8, bounds.left + 8);
+  const right = Math.min(window.innerWidth - 8, bounds.right - 8);
+  const width = Math.min(320, Math.max(0, right - left));
+  Object.assign(card.style, {
+    boxSizing: 'border-box',
+    width: `${width}px`,
+    left: `${left + (right - left - width) / 2}px`,
+    right: 'auto',
+    bottom: `${Math.max(8, window.innerHeight - anchor.top + 6)}px`,
+  });
+}
+
 export function EditorPhotoTray({ nodes, designState, selectedNodeId, onSelectNode }: EditorPhotoTrayProps) {
-  const [hoveredSlotNodeId, setHoveredSlotNodeId] = useState<string | null>(null);
-  const photos = nodes.filter(isQuickWeddingPhoto);
-  if (photos.length === 0) return null;
+  const titleId = useId();
+  const popoverId = useId();
+  const popover = useRef<HTMLElement>(null);
+  useEffect(() => {
+    const update = () => { if (popover.current?.matches(':popover-open')) positionPhotoTray(popover.current); };
+    window.addEventListener('resize', update);
+    window.addEventListener('scroll', update, true);
+    return () => { window.removeEventListener('resize', update); window.removeEventListener('scroll', update, true); };
+  }, []);
+  const photos = nodes.filter(isQuickWeddingPhoto).sort(compareWeddingPhotos);
+  if (!photos.length) return null;
 
   return (
-    <details className="editor-photo-tray">
-      <summary>Vị trí ảnh <span>{photos.length}</span><ChevronDown size={15} aria-hidden="true" /></summary>
-      <div className="editor-photo-slots z-10 mb-2 flex max-w-[500px] w-full items-center gap-2 overflow-x-auto rounded-2xl border border-black/10 bg-white/95 px-3 py-1.5 shadow-sm backdrop-blur-md" role="group" aria-label="Chọn vị trí ảnh trên thiệp">
-        <span className="shrink-0 text-[10px] font-extrabold uppercase tracking-wider text-gray-500">
-          Vị trí ảnh:
-        </span>
-        <div className="flex items-center gap-1.5">
-          {photos
-            .map((photoNode, idx) => {
-              const slotNum = photoNode.photoSlotIndex || idx + 1;
-              const isCover = photoNode.photoRole === 'cover-couple';
-              const slotTitle = isCover ? 'Ảnh bìa' : photoNode.label || `Ảnh ${String(slotNum).padStart(2, '0')}`;
-              const isSelected = selectedNodeId === photoNode.nodeId;
-              const isHovered = hoveredSlotNodeId === photoNode.nodeId;
-              const overrideImg = designState[photoNode.nodeId]?.imageUrl;
-              const displayImg = overrideImg || photoNode.defaultImageUrl;
-
-              return (
-                <button
-                  key={photoNode.nodeId}
-                  type="button"
-                  aria-pressed={isSelected}
-                  aria-label={`Chỉnh ${slotTitle.toLowerCase()}: ${photoNode.label}`}
-                  onMouseEnter={() => setHoveredSlotNodeId(photoNode.nodeId)}
-                  onMouseLeave={() => setHoveredSlotNodeId(null)}
-                  onClick={() => {
-                    onSelectNode(photoNode.nodeId);
-                  }}
-                  className={`group relative flex shrink-0 cursor-pointer items-center gap-1.5 rounded-xl border p-1 transition ${
-                    isSelected
-                      ? 'border-[#e11d48] bg-rose-50 ring-2 ring-rose-200'
-                      : isHovered
-                      ? 'border-rose-300 bg-gray-50'
-                      : 'border-gray-200 bg-white hover:border-gray-300'
-                  }`}
-                  title={`${slotTitle}: ${photoNode.label} (${photoNode.width}×${photoNode.height}px) - Bấm để căn cúp`}
-                >
-                  <div className="relative h-7 w-7 shrink-0 overflow-hidden rounded-lg bg-gray-100">
-                    {displayImg ? (
-                      <img
-                        src={resolveEditorImageUrl(displayImg)}
-                        alt={slotTitle}
-                        className="h-full w-full object-cover"
-                      />
-                    ) : (
-                      <div className="flex h-full w-full items-center justify-center text-gray-400">
-                        <ImageIcon className="h-3.5 w-3.5" />
-                      </div>
-                    )}
-                    {overrideImg && (
-                      <span className="absolute bottom-0 right-0 h-2 w-2 rounded-full bg-emerald-500 ring-1 ring-white" />
-                    )}
-                  </div>
-                  <div className="pr-1 text-left">
-                    <p className="text-[10px] font-bold text-gray-800 leading-tight">
-                      {slotTitle}
-                    </p>
-                    <span className="text-[9px] text-gray-500">
-                      {overrideImg ? 'Đã đổi' : 'Mẫu'}
-                    </span>
-                  </div>
-                </button>
-              );
-            })}
-        </div>
-      </div>
-    </details>
+    <>
+    <button type="button" className="editor-portrait-trigger" popoverTarget={popoverId}>
+      <ImageIcon size={17} aria-hidden="true" /> Ảnh cưới
+    </button>
+    <section id={popoverId} ref={popover} popover="auto" className="editor-portrait-card" aria-labelledby={titleId}
+      onToggle={event => {
+        if (event.newState !== 'open') return;
+        positionPhotoTray(event.currentTarget);
+      }}>
+      <h3 id={titleId}>Ảnh cô dâu &amp; chú rể</h3>
+      <ul className="editor-portrait-slots" aria-label="Danh sách ảnh cưới" tabIndex={0}>
+        {photos.map(node => {
+          const src = designState[node.nodeId]?.imageUrl || node.defaultImageUrl;
+          return (
+            <li key={node.nodeId}>
+              <button
+                type="button"
+                aria-label={`Chỉnh ảnh: ${node.label}`}
+                aria-pressed={selectedNodeId === node.nodeId}
+                onClick={() => { popover.current?.hidePopover(); onSelectNode(node.nodeId); }}
+              >
+                <span className="editor-portrait-thumbnail">
+                  {src ? <img src={resolveEditorImageUrl(src)} alt="" /> : <ImageIcon size={18} aria-hidden="true" />}
+                </span>
+                <span>{node.label}</span>
+              </button>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+    </>
   );
 }

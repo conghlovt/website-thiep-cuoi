@@ -1,0 +1,20 @@
+[
+  {
+    "code": "FREE",
+    "priceVnd": 0,
+    "externalMusic": false,
+    "personalGuestLink": false
+  },
+  {
+    "code": "BASIC",
+    "priceVnd": 149000,
+    "externalMusic": false,
+    "personalGuestLink": false
+  },
+  {
+    "code": "VIP",
+    "priceVnd": 259000,
+    "externalMusic": true,
+    "personalGuestLink": true
+  }
+]

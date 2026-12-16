@@ -506,55 +506,6 @@ export function applyTemplateLayoutCorrections(doc: Document, slug: string): voi
       setCanvasHeight('7262px');
     }
   }
-  const qrPhoto = (id: string, rect: Record<string, string>, qrUrl: string, label: string, cardCss: string) => {
-    const el = clean(id);
-    if (!el) return;
-    place(id, rect);
-    el.classList.remove('text-box-component', 'qr-box-component', 'animation-wobble');
-    el.dataset.clQrPhoto = 'true';
-    el.dataset.clQrLabel = label;
-    el.setAttribute('aria-label', label);
-    el.style.removeProperty('animation-name');
-    el.style.setProperty('animation', 'none', 'important');
-    const host = el.querySelector<HTMLElement>('[data-transition-key]') || el;
-    el.querySelectorAll<HTMLElement>('[style*="animation"], .animation-wobble').forEach(animEl => {
-      animEl.classList.remove('animation-wobble');
-      animEl.style.removeProperty('animation-name');
-      animEl.style.setProperty('animation', 'none', 'important');
-    });
-    const existingWrap = host.querySelector<HTMLElement>('.photo-component .photo-bg-wrap');
-    const hasCustomBg = existingWrap && existingWrap.style.backgroundImage && !existingWrap.closest('.qr-box-component');
-    if (!hasCustomBg || host.querySelector('[contenteditable], .text-box-component, .qr-box-component')) {
-      const preservedBg = existingWrap && !existingWrap.closest('.qr-box-component') && existingWrap.style.backgroundImage
-        ? existingWrap.style.backgroundImage : `url("${qrUrl}")`;
-      const photo = doc.createElement('div');
-      photo.className = 'photo-component';
-      photo.style.cssText = 'width:100%;height:100%;box-sizing:border-box;overflow:hidden;';
-      const bgWrap = doc.createElement('div');
-      bgWrap.className = 'photo-bg-wrap';
-      bgWrap.style.cssText = 'width:100%;height:100%;background-size:contain;background-position:center;background-repeat:no-repeat;';
-      bgWrap.style.backgroundImage = preservedBg;
-      photo.append(bgWrap);
-      host.replaceChildren(photo);
-    }
-    style(`cl-qr-photo-${id}`, `
-      [data-node-id="${id}"]:not([data-cl-dirty]) > [data-transition-key],
-      [data-node-id="${id}"]:not([data-cl-dirty]) .photo-component {
-        width: 100% !important;
-        height: 100% !important;
-      }
-      [data-node-id="${id}"]:not([data-cl-dirty]) .photo-component {
-        ${cardCss}
-      }
-      [data-node-id="${id}"]:not([data-cl-dirty]) .photo-bg-wrap {
-        width: 100% !important;
-        height: 100% !important;
-        background-size: contain !important;
-        background-position: center !important;
-        background-repeat: no-repeat !important;
-      }
-    `);
-  };
   const countdownFrame = (
     id: string,
     rect: Record<string, string>,
@@ -636,171 +587,6 @@ export function applyTemplateLayoutCorrections(doc: Document, slug: string): voi
       frameHost.style.setProperty('height', '100%', 'important');
     }
   };
-  const luxuryGiftCard = (
-    id: string,
-    rect: Record<string, string>,
-    theme: { accent: string; accentDark: string; gold: string; softBg: string; },
-  ) => {
-    const el = clean(id);
-    if (!el) return;
-    place(id, rect);
-    el.dataset.clGiftStyled = 'true';
-    el.querySelectorAll<HTMLElement>('.animation-wobble, [style*="animation"]').forEach(animEl => {
-      animEl.classList.remove('animation-wobble');
-      animEl.style.setProperty('animation', 'none', 'important');
-    });
-    const qrBox = el.querySelector<HTMLElement>('.qr-box-component');
-    if (!qrBox) return;
-    if (!qrBox.querySelector('[data-cl-gift-card]')) {
-      const card = doc.createElement('div');
-      card.dataset.clGiftCard = 'true';
-      card.setAttribute('role', 'button');
-      card.tabIndex = 0;
-      card.setAttribute('aria-label', 'Mở hộp mừng cưới');
-      card.innerHTML = `
-        <div class="cl-gift-inner">
-          <svg class="cl-gift-icon" viewBox="0 0 64 46" width="54" height="39" aria-hidden="true">
-            <rect x="2" y="5" width="60" height="38" rx="6" fill="#fffaf3" stroke="${theme.accent}" stroke-width="2"/>
-            <path d="M4 9 L32 27 L60 9" fill="none" stroke="${theme.gold}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M4 40 L23 23 M60 40 L41 23" fill="none" stroke="${theme.gold}" stroke-width="1.4" stroke-opacity="0.7" stroke-linecap="round"/>
-            <circle cx="32" cy="24" r="9.5" fill="${theme.accent}" stroke="#fffaf3" stroke-width="1.6"/>
-            <path d="M32 28.5 C27.2 25.4 26.8 20.8 29.5 19.6 C31 19 32 20.3 32 20.3 C32 20.3 33 19 34.5 19.6 C37.2 20.8 36.8 25.4 32 28.5 Z" fill="#fffaf3"/>
-          </svg>
-          <div class="cl-gift-subtitle">Gửi lời chúc &amp; tấm lòng đến cô dâu chú rể</div>
-          <span class="cl-gift-cta">Mở hộp mừng cưới</span>
-        </div>
-      `;
-      qrBox.append(card);
-    }
-    style(`cl-luxury-gift-${id}`, `
-      @keyframes clGiftFloat {
-        0%, 100% { transform: translateY(0); }
-        50% { transform: translateY(-3px); }
-      }
-      [data-node-id="${id}"][data-cl-gift-styled]:not([data-cl-dirty]) .qr-box-component {
-        position: relative !important;
-        width: 100% !important;
-        height: 100% !important;
-        display: flex !important;
-        align-items: center !important;
-        justify-content: center !important;
-        background: transparent !important;
-      }
-      [data-node-id="${id}"][data-cl-gift-styled]:not([data-cl-dirty]) .qr-box-component > :not([data-cl-gift-card]) {
-        display: none !important;
-      }
-      [data-node-id="${id}"][data-cl-gift-styled]:not([data-cl-dirty]) [data-cl-gift-card] {
-        width: 100%;
-        height: 100%;
-        box-sizing: border-box;
-        padding: 8px;
-        border-radius: 16px;
-        background: linear-gradient(155deg, #fffdf9 0%, ${theme.softBg} 100%);
-        border: 1.5px solid ${theme.gold};
-        box-shadow: 0 10px 24px rgba(32, 20, 14, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.9);
-        cursor: pointer;
-        animation: clGiftFloat 3.6s ease-in-out infinite;
-        transition: transform 0.25s ease, box-shadow 0.25s ease;
-      }
-      [data-node-id="${id}"][data-cl-gift-styled]:not([data-cl-dirty]) [data-cl-gift-card]:hover {
-        box-shadow: 0 14px 28px rgba(32, 20, 14, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.95);
-      }
-      [data-node-id="${id}"][data-cl-gift-styled]:not([data-cl-dirty]) .cl-gift-inner {
-        width: 100%;
-        height: 100%;
-        box-sizing: border-box;
-        padding: 14px 16px;
-        border-radius: 11px;
-        border: 1px solid ${theme.gold};
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        gap: 10px;
-        text-align: center;
-      }
-      [data-node-id="${id}"][data-cl-gift-styled]:not([data-cl-dirty]) .cl-gift-subtitle {
-        font: 500 13.5px/1.45 "Be Vietnam Pro", Arial, sans-serif;
-        color: #4b3d38;
-        max-width: 240px;
-      }
-      [data-node-id="${id}"][data-cl-gift-styled]:not([data-cl-dirty]) .cl-gift-cta {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        padding: 9px 20px;
-        border-radius: 999px;
-        background: linear-gradient(135deg, ${theme.accent} 0%, ${theme.accentDark} 100%);
-        color: #fffaf5 !important;
-        font: 600 13px/1 "Be Vietnam Pro", Arial, sans-serif;
-        letter-spacing: 0.4px;
-        box-shadow: 0 4px 12px rgba(24, 14, 10, 0.22);
-      }
-      @media (prefers-reduced-motion: reduce) {
-        [data-node-id="${id}"] [data-cl-gift-card] { animation: none !important; transition: none !important; }
-      }
-    `);
-    const trigger = qrBox.querySelector<HTMLElement>('[data-cl-gift-card]');
-    if (trigger && trigger.dataset.clGiftBound !== 'true') {
-      trigger.dataset.clGiftBound = 'true';
-      const openFallbackModal = () => {
-        const isEditor = Boolean(
-          doc.body?.classList.contains('cl-editor-mode') ||
-          doc.getElementById('root-page-container')?.classList.contains('cl-editor-active') ||
-          doc.getElementById('lovea-studio-editor-styles')
-        );
-        if (isEditor || doc.getElementById('cinelove-gift-qr-modal') || doc.querySelector('[data-cl-gift-modal]')) return;
-        const overlay = doc.createElement('div');
-        overlay.dataset.clGiftModal = 'true';
-        overlay.setAttribute('role', 'dialog');
-        overlay.setAttribute('aria-modal', 'true');
-        overlay.setAttribute('aria-label', 'Hộp quà mừng cưới');
-        overlay.style.cssText = 'position:fixed;inset:0;z-index:999999;background:rgba(18,12,10,0.68);backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;padding:16px;font-family:"Be Vietnam Pro",Arial,sans-serif;';
-        overlay.innerHTML = `
-          <div style="width:100%;max-width:410px;background:#fffdf9;border:1.5px solid ${theme.gold};border-radius:18px;padding:20px 18px 18px;box-shadow:0 20px 48px rgba(0,0,0,0.28);position:relative;color:#2b2320;text-align:center;">
-            <button type="button" data-cl-gift-close="true" aria-label="Đóng hộp mừng cưới" style="position:absolute;top:12px;right:12px;width:30px;height:30px;border-radius:50%;border:1px solid #e2d8ce;background:#fff;color:#4a3f3a;font-size:16px;cursor:pointer;display:grid;place-items:center;">×</button>
-            <div style="font:700 17px/1.3 'Be Vietnam Pro',Arial,sans-serif;color:${theme.accent};margin-bottom:4px;">Hộp Quà Mừng Cưới</div>
-            <div style="font:400 12.5px/1.45 'Be Vietnam Pro',Arial,sans-serif;color:#6c5c55;margin-bottom:14px;">Quét mã QR để gửi lời chúc &amp; tấm lòng đến cô dâu chú rể</div>
-            <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
-              <div style="background:${theme.softBg};border:1px solid ${theme.gold};border-radius:12px;padding:10px 6px;">
-                <img src="/legacy/cinelove/assets/qr-demo-groom.svg" alt="QR Chú rể" style="width:100%;max-width:136px;aspect-ratio:1/1;background:#fff;padding:6px;border-radius:8px;box-sizing:border-box;display:block;margin:0 auto 8px;"/>
-                <div style="font:600 11.5px/1.3 'Be Vietnam Pro',Arial,sans-serif;color:${theme.accentDark};white-space:nowrap;">Mừng cưới Chú rể</div>
-              </div>
-              <div style="background:${theme.softBg};border:1px solid ${theme.gold};border-radius:12px;padding:10px 6px;">
-                <img src="/legacy/cinelove/assets/qr-demo-bride.svg" alt="QR Cô dâu" style="width:100%;max-width:136px;aspect-ratio:1/1;background:#fff;padding:6px;border-radius:8px;box-sizing:border-box;display:block;margin:0 auto 8px;"/>
-                <div style="font:600 11.5px/1.3 'Be Vietnam Pro',Arial,sans-serif;color:${theme.accentDark};white-space:nowrap;">Mừng cưới Cô dâu</div>
-              </div>
-            </div>
-          </div>
-        `;
-        const closeModal = () => {
-          doc.removeEventListener('keydown', onKeyDown);
-          overlay.remove();
-        };
-        const onKeyDown = (ke: KeyboardEvent) => {
-          if (ke.key === 'Escape') closeModal();
-        };
-        overlay.addEventListener('click', ev => {
-          const targetEl = ev.target && typeof (ev.target as HTMLElement).closest === 'function' ? (ev.target as HTMLElement) : null;
-          if (ev.target === overlay || targetEl?.closest('[data-cl-gift-close]')) {
-            closeModal();
-          }
-        });
-        doc.addEventListener('keydown', onKeyDown);
-        doc.body.append(overlay);
-      };
-      trigger.addEventListener('click', () => {
-        doc.defaultView?.setTimeout(openFallbackModal, 0);
-      });
-      trigger.addEventListener('keydown', ev => {
-        if (ev.key === 'Enter' || ev.key === ' ') {
-          ev.preventDefault();
-          trigger.click();
-        }
-      });
-    }
-  };
-
   if (slug === 'thiep-cuoi-9') {
     text('-vSC1QoDUj', { left: '292px', width: '188px', top: '1250px', height: 'auto' }, { 'font-size': '19px', 'line-height': '1.5', 'text-align': 'center' });
     text('aN5huGVD1o', { left: '292px', width: '188px', top: '1320px', height: 'auto' }, { 'font-size': '18px', 'line-height': '1.6', 'text-align': 'center' });
@@ -978,21 +764,6 @@ export function applyTemplateLayoutCorrections(doc: Document, slug: string): voi
     doc.body.append(cover);
   }
 
-  if (slug === 'thiep-cuoi-102') {
-    const cardCss = 'background:#ffffff!important;border-radius:6px!important;padding:8px!important;box-sizing:border-box!important;box-shadow:0 2px 8px rgba(104,14,14,0.18)!important;';
-    qrPhoto('0i_tp_R5fr', { left: '171px', top: '2871px', width: '152px', height: '152px', 'z-index': '64' }, '/legacy/cinelove/assets/qr-demo-groom.svg', '📱 Ảnh mã QR Chú rể (Anh Tuấn)', cardCss);
-    qrPhoto('E1jKy9P2zo', { left: '175px', top: '3177px', width: '152px', height: '152px', 'z-index': '64' }, '/legacy/cinelove/assets/qr-demo-bride.svg', '📱 Ảnh mã QR Cô dâu (Thu Trang)', cardCss);
-  }
-  if (slug === 'thiep-cuoi-63') {
-    const cardCss = 'background:#ffffff!important;border-radius:5px!important;padding:5px!important;box-sizing:border-box!important;box-shadow:0 2px 6px rgba(31,79,54,0.2)!important;';
-    qrPhoto('hIuYp-Hsru', { left: '103.5px', top: '4633px', width: '88px', height: '88px', 'z-index': '95' }, '/legacy/cinelove/assets/qr-demo-bride.svg', '📱 Ảnh mã QR Cô dâu (Minh Anh)', cardCss);
-    qrPhoto('sf25a1L_R2', { left: '328px', top: '4633px', width: '88px', height: '88px', 'z-index': '96' }, '/legacy/cinelove/assets/qr-demo-groom.svg', '📱 Ảnh mã QR Chú rể (Duy Nghĩa)', cardCss);
-  }
-  if (slug === 'thiep-cuoi-62') {
-    const cardCss = 'background:#ffffff!important;border-radius:8px!important;padding:5px!important;box-sizing:border-box!important;border:1.5px solid #d5c7e8!important;box-shadow:0 3px 10px rgba(84,62,118,0.14)!important;';
-    qrPhoto('z1C6BWjtU-', { left: '365px', top: '6601.5px', width: '96px', height: '96px', 'z-index': '89' }, '/legacy/cinelove/assets/qr-demo-bride.svg', '📱 Ảnh mã QR Cô dâu (Nguyễn Thị My)', cardCss);
-    qrPhoto('45gEYJf1Cs', { left: '35px', top: '6832.5px', width: '96px', height: '96px', 'z-index': '90' }, '/legacy/cinelove/assets/qr-demo-groom.svg', '📱 Ảnh mã QR Chú rể (Lê Trọng Nhân)', cardCss);
-  }
   if (slug === 'thiep-cuoi-92') {
     countdownFrame('rP6XbFWYif', { left: '42px', top: '4549px', width: '416px', height: '99px', 'z-index': '63' }, {
       cardBg: '#fffdf8',
@@ -1043,24 +814,6 @@ export function applyTemplateLayoutCorrections(doc: Document, slug: string): voi
       tileShadow: '0 3px 10px rgba(138, 2, 2, 0.22)',
       numColor: '#ffffff',
       unitColor: '#fde6c8',
-    });
-  }
-  if (slug === 'thiep-cuoi-100') {
-    clean('EyPxi2Q6me')?.style.setProperty('display', 'none', 'important');
-    luxuryGiftCard('voyA7xrMSf', { left: '95px', top: '2214px', width: '310px', height: '212px', 'z-index': '42' }, {
-      accent: '#882925',
-      accentDark: '#6d1e1b',
-      gold: 'rgba(200, 155, 83, 0.55)',
-      softBg: '#fdf6f0',
-    });
-  }
-  if (slug === 'thiep-cuoi-98') {
-    clean('EyPxi2Q6me')?.style.setProperty('display', 'none', 'important');
-    luxuryGiftCard('zW6MJT84-N', { left: '95px', top: '3000px', width: '310px', height: '212px', 'z-index': '42' }, {
-      accent: '#1f3a25',
-      accentDark: '#162b1b',
-      gold: 'rgba(196, 162, 89, 0.55)',
-      softBg: '#f4f8f4',
     });
   }
   if (slug === 'thiep-cuoi-72') {

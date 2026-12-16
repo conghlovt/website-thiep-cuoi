@@ -90,12 +90,40 @@
         </resources>
         <plugins>
             <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-toolchains-plugin</artifactId>
+                <version>3.2.0</version>
+                <executions>
+                    <execution>
+                        <goals><goal>select-jdk-toolchain</goal></goals>
+                        <configuration>
+                            <version>[${java.version},28)</version>
+                            <discoverToolchains>false</discoverToolchains>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+            <plugin>
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-maven-plugin</artifactId>
                 <configuration>
                     <systemPropertyVariables>
                         <!-- Maven local run only; no private config is packaged in the JAR. -->
                         <spring.config.additional-location>optional:file:${project.basedir}/.env[.properties]</spring.config.additional-location>
+                    </systemPropertyVariables>
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <configuration>
+                    <!-- Windows workspaces and the Maven repository can reside on different drives. -->
+                    <useManifestOnlyJar>false</useManifestOnlyJar>
+                    <!-- Mockito appends bootstrap classes, so CDS cannot be used in this test JVM. -->
+                    <argLine>-Xshare:off -javaagent:"${settings.localRepository}/org/mockito/mockito-core/${mockito.version}/mockito-core-${mockito.version}.jar"</argLine>
+                    <systemPropertyVariables>
+                        <springdoc.api-docs.enabled>false</springdoc.api-docs.enabled>
+                        <springdoc.swagger-ui.enabled>false</springdoc.swagger-ui.enabled>
                     </systemPropertyVariables>
                 </configuration>
             </plugin>

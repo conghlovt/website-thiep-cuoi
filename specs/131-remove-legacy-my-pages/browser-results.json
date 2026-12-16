@@ -1,0 +1,29 @@
+{
+  "results": [
+    {
+      "guestRedirectToLogin": true
+    },
+    {
+      "width": 1440,
+      "path": "/dashboard/invitations",
+      "title": "Thiệp của tôi",
+      "oldHero": false,
+      "oldLinks": 0,
+      "writes": 0,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "path": "/dashboard/invitations",
+      "title": "Thiệp của tôi",
+      "oldHero": false,
+      "oldLinks": 0,
+      "writes": 0,
+      "overflow": false
+    },
+    {
+      "footerUsesDashboard": true
+    }
+  ],
+  "exceptions": []
+}

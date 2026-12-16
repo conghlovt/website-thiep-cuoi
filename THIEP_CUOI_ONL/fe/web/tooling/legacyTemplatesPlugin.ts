@@ -317,29 +317,79 @@ export function legacyTemplatesMiddlewarePlugin(projectRoot: string): Plugin {
     }
   }
 
-  return {
-    name: 'legacy-templates-middleware',
-    writeBundle(options) {
-      const outputDir = path.resolve(projectRoot, options.dir || 'dist')
-      const templateDir = path.join(archivedRoot, 'template')
-      if (isPublicPath(templateDir) && fs.statSync(templateDir).isDirectory()) {
-        for (const entry of fs.readdirSync(templateDir, { withFileTypes: true })) {
-          if (!entry.isDirectory()) continue
-          const source = path.join(templateDir, entry.name, 'preview.html')
-          if (!isPublicFile(source)) continue
-          const destination = path.join(outputDir, 'legacy/cinelove/cinelove.me/template', entry.name, 'preview.html')
-          const canonicalDestination = path.join(outputDir, 'templates/lovea', entry.name, 'preview.html')
-          const canonicalDetail = path.join(outputDir, 'templates/lovea', entry.name + '.html')
-          const oldDetail = path.join(outputDir, 'legacy/cinelove/cinelove.me/template', entry.name + '.html')
-          const html = prepareLoveaPreviewHtml(fs.readFileSync(source, 'utf-8'), entry.name, readSourceTemplate(entry.name))
-          fs.mkdirSync(path.dirname(destination), { recursive: true })
-          fs.writeFileSync(destination, html)
-          fs.mkdirSync(path.dirname(canonicalDestination), { recursive: true })
-          fs.writeFileSync(canonicalDestination, withArchivedTemplateBase(html, entry.name))
-          fs.writeFileSync(canonicalDetail, createLoveaDetailRedirect(entry.name))
-          fs.writeFileSync(oldDetail, createLoveaDetailRedirect(entry.name, true))
+  function writePreviews(outputDir: string) {
+    const templateDir = path.join(archivedRoot, 'template')
+    if (isPublicPath(templateDir) && fs.statSync(templateDir).isDirectory()) {
+      for (const entry of fs.readdirSync(templateDir, { withFileTypes: true })) {
+        if (!entry.isDirectory()) continue
+        const source = path.join(templateDir, entry.name, 'preview.html')
+        if (!isPublicFile(source)) continue
+        const destination = path.join(outputDir, 'legacy/cinelove/cinelove.me/template', entry.name, 'preview.html')
+        const canonicalDestination = path.join(outputDir, 'templates/lovea', entry.name, 'preview.html')
+        const canonicalDetail = path.join(outputDir, 'templates/lovea', entry.name + '.html')
+        const oldDetail = path.join(outputDir, 'legacy/cinelove/cinelove.me/template', entry.name + '.html')
+        const html = prepareLoveaPreviewHtml(fs.readFileSync(source, 'utf-8'), entry.name, readSourceTemplate(entry.name))
+        fs.mkdirSync(path.dirname(destination), { recursive: true })
+        fs.writeFileSync(destination, html)
+        fs.mkdirSync(path.dirname(canonicalDestination), { recursive: true })
+        fs.writeFileSync(canonicalDestination, withArchivedTemplateBase(html, entry.name))
+        fs.writeFileSync(canonicalDetail, createLoveaDetailRedirect(entry.name))
+        fs.writeFileSync(oldDetail, createLoveaDetailRedirect(entry.name, true))
+      }
+    }
+  }
+
+  // Copy independent static files concurrently, outside the JS bundling pass.
+  // Avoid writing the raw previews that writePreviews immediately replaces.
+  async function copyPublicFiles(outputDir: string) {
+    const files: [string, string][] = []
+    async function copy(directory: string, target: string) {
+      await fs.promises.mkdir(target, { recursive: true })
+      for (const entry of await fs.promises.readdir(directory, { withFileTypes: true })) {
+        const source = path.join(directory, entry.name)
+        const destination = path.join(target, entry.name)
+        if (entry.isDirectory()) await copy(source, destination)
+        else if (entry.isFile() && !isGoogleCredentialsPath(source)) {
+          if (entry.name === 'preview.html' && path.dirname(directory) === path.join(archivedRoot, 'template')) continue
+          files.push([source, destination])
         }
       }
+    }
+    await copy(publicDir, outputDir)
+    for (let start = 0; start < files.length; start += 16) {
+      await Promise.all(files.slice(start, start + 16).map(([from, to]) => fs.promises.copyFile(from, to)))
+    }
+  }
+
+  let staged = false
+  return {
+    name: 'legacy-templates-middleware',
+    async buildApp(builder) {
+      const client = builder.environments.client
+      if (!client || !client.config.build.write || client.config.build.watch || !client.config.build.copyPublicDir) return
+      const output = path.resolve(projectRoot, client.config.build.outDir)
+      // Vite normally empties dist synchronously during renderStart. Clear the
+      // generated template copies first, only for the default clean build.
+      if (output === path.join(projectRoot, 'dist') && client.config.build.emptyOutDir !== false &&
+          !Array.isArray(client.config.build.rolldownOptions.output) && !client.config.build.rolldownOptions.output?.dir && fs.existsSync(output) &&
+          fs.realpathSync(output) === path.join(fs.realpathSync(projectRoot), 'dist')) {
+        await fs.promises.rm(path.join(output, 'legacy'), { recursive: true, force: true })
+      }
+      staged = true
+      client.config.build.copyPublicDir = false
+      try {
+        await builder.build(client)
+        console.time('Static assets and invitation previews')
+        await copyPublicFiles(output)
+        writePreviews(output)
+        console.timeEnd('Static assets and invitation previews')
+      } finally {
+        client.config.build.copyPublicDir = true
+        staged = false
+      }
+    },
+    writeBundle(options) {
+      if (!staged) writePreviews(path.resolve(projectRoot, options.dir || 'dist'))
     },
     configureServer(server) {
       server.middlewares.use(createLegacyMiddleware())

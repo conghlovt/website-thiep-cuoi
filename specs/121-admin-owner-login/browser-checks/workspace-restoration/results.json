@@ -1,0 +1,435 @@
+{
+  "passed": true,
+  "network": "explicit synthetic frontend contract mocks; no working database/customer data",
+  "origin": "http://localhost:5184",
+  "productionOrigin": "http://127.0.0.1:5384",
+  "productionChecked": true,
+  "viewports": [
+    1440,
+    390
+  ],
+  "checks": [
+    {
+      "name": "Default authenticated workspace uses original full eight-item Liquid Glass navigation and API counts, without mounting business seed",
+      "passed": true
+    },
+    {
+      "name": "Seven business navigation destinations stay inside real workspace and do not initialize simulated records",
+      "passed": true
+    },
+    {
+      "name": "Shared shell command search, Escape/focus restoration and Daylight/Dark Glass theme controls work",
+      "passed": true
+    },
+    {
+      "name": "Mobile390 shared shell fits; full navigation drawer opens and Escape returns keyboard focus",
+      "passed": true
+    },
+    {
+      "name": "Attempted preview/deep route is protected for anonymous and password-only MFA-pending sessions, without mounting business store",
+      "passed": true
+    },
+    {
+      "name": "Explicit DEV design entry mounts original sample workspace only after authenticated Owner, with simulation notice and return action",
+      "passed": true
+    },
+    {
+      "name": "All19 original business route entries render valid screens in authenticated DEV preview at1440 and390 without document overflow",
+      "passed": true
+    },
+    {
+      "name": "Return action exits sample workspace and restores real API overview",
+      "passed": true
+    },
+    {
+      "name": "Reload clears explicit in-memory DEV preview choice and returns to authenticated real-data workspace",
+      "passed": true
+    },
+    {
+      "name": "Preview logout preserves UI on server failure, then unmounts workspace after confirmed logout and remains protected on reload",
+      "passed": true
+    },
+    {
+      "name": "Focus revalidation of revoked session unmounts active DEV preview and prevents further business-store access",
+      "passed": true
+    },
+    {
+      "name": "Compiled production has no DEV preview entry and guessed URL flags cannot mount simulated records before or after Owner authentication",
+      "passed": true
+    }
+  ],
+  "routeChecks": [
+    {
+      "mode": "real",
+      "viewport": 1440,
+      "route": "/admin/templates",
+      "heading": "Mẫu thiệp",
+      "passed": true
+    },
+    {
+      "mode": "real",
+      "viewport": 1440,
+      "route": "/admin/invitations",
+      "heading": "Thiệp của khách",
+      "passed": true
+    },
+    {
+      "mode": "real",
+      "viewport": 1440,
+      "route": "/admin/orders",
+      "heading": "Đơn hàng",
+      "passed": true
+    },
+    {
+      "mode": "real",
+      "viewport": 1440,
+      "route": "/admin/customers",
+      "heading": "Khách hàng",
+      "passed": true
+    },
+    {
+      "mode": "real",
+      "viewport": 1440,
+      "route": "/admin/plans",
+      "heading": "Gói & giá",
+      "passed": true
+    },
+    {
+      "mode": "real",
+      "viewport": 1440,
+      "route": "/admin/finance",
+      "heading": "Tài chính",
+      "passed": true
+    },
+    {
+      "mode": "real",
+      "viewport": 1440,
+      "route": "/admin/settings/general",
+      "heading": "Cài đặt thương hiệu & Chung",
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 1440,
+      "route": "/admin",
+      "heading": "Tổng quan",
+      "page": 1440,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 1440,
+      "route": "/admin/templates",
+      "heading": "Mẫu thiệp",
+      "page": 1440,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 1440,
+      "route": "/admin/templates/new",
+      "heading": "Tạo mẫu thiệp mới",
+      "page": 1440,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 1440,
+      "route": "/admin/templates/tpl-song-hy-01",
+      "heading": "Song Hỷ Đỏ Son Cổ Điển",
+      "page": 1440,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 1440,
+      "route": "/admin/invitations",
+      "heading": "Thiệp của khách",
+      "page": 1440,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 1440,
+      "route": "/admin/invitations/inv-101",
+      "heading": "Nguyễn Minh Khôi & Trần Ngọc Lan",
+      "page": 1440,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 1440,
+      "route": "/admin/orders",
+      "heading": "Đơn hàng",
+      "page": 1440,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 1440,
+      "route": "/admin/orders/ord-001",
+      "heading": "ORD-2612-0842",
+      "page": 1440,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 1440,
+      "route": "/admin/customers",
+      "heading": "Khách hàng",
+      "page": 1440,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 1440,
+      "route": "/admin/customers/cus-01",
+      "heading": "Nguyễn Minh Khôi",
+      "page": 1440,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 1440,
+      "route": "/admin/plans",
+      "heading": "Gói & giá",
+      "page": 1440,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 1440,
+      "route": "/admin/plans/PREMIUM",
+      "heading": "Cấu hình Gói Cao Cấp",
+      "page": 1440,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 1440,
+      "route": "/admin/finance",
+      "heading": "Tài chính",
+      "page": 1440,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 1440,
+      "route": "/admin/finance/expenses",
+      "heading": "Chi phí vận hành",
+      "page": 1440,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 1440,
+      "route": "/admin/finance/funding",
+      "heading": "Vốn đưa vào dự án",
+      "page": 1440,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 1440,
+      "route": "/admin/settings",
+      "heading": "Cài đặt thương hiệu & Chung",
+      "page": 1440,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 1440,
+      "route": "/admin/settings/general",
+      "heading": "Cài đặt thương hiệu & Chung",
+      "page": 1440,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 1440,
+      "route": "/admin/settings/payments",
+      "heading": "Cài đặt kênh thanh toán",
+      "page": 1440,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 1440,
+      "route": "/admin/settings/security",
+      "heading": "Bảo mật tài khoản chủ sở hữu",
+      "page": 1440,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 390,
+      "route": "/admin",
+      "heading": "Tổng quan",
+      "page": 390,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 390,
+      "route": "/admin/templates",
+      "heading": "Mẫu thiệp",
+      "page": 390,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 390,
+      "route": "/admin/templates/new",
+      "heading": "Tạo mẫu thiệp mới",
+      "page": 390,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 390,
+      "route": "/admin/templates/tpl-song-hy-01",
+      "heading": "Song Hỷ Đỏ Son Cổ Điển",
+      "page": 390,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 390,
+      "route": "/admin/invitations",
+      "heading": "Thiệp của khách",
+      "page": 390,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 390,
+      "route": "/admin/invitations/inv-101",
+      "heading": "Nguyễn Minh Khôi & Trần Ngọc Lan",
+      "page": 390,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 390,
+      "route": "/admin/orders",
+      "heading": "Đơn hàng",
+      "page": 390,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 390,
+      "route": "/admin/orders/ord-001",
+      "heading": "ORD-2612-0842",
+      "page": 390,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 390,
+      "route": "/admin/customers",
+      "heading": "Khách hàng",
+      "page": 390,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 390,
+      "route": "/admin/customers/cus-01",
+      "heading": "Nguyễn Minh Khôi",
+      "page": 390,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 390,
+      "route": "/admin/plans",
+      "heading": "Gói & giá",
+      "page": 390,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 390,
+      "route": "/admin/plans/PREMIUM",
+      "heading": "Cấu hình Gói Cao Cấp",
+      "page": 390,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 390,
+      "route": "/admin/finance",
+      "heading": "Tài chính",
+      "page": 390,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 390,
+      "route": "/admin/finance/expenses",
+      "heading": "Chi phí vận hành",
+      "page": 390,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 390,
+      "route": "/admin/finance/funding",
+      "heading": "Vốn đưa vào dự án",
+      "page": 390,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 390,
+      "route": "/admin/settings",
+      "heading": "Cài đặt thương hiệu & Chung",
+      "page": 390,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 390,
+      "route": "/admin/settings/general",
+      "heading": "Cài đặt thương hiệu & Chung",
+      "page": 390,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 390,
+      "route": "/admin/settings/payments",
+      "heading": "Cài đặt kênh thanh toán",
+      "page": 390,
+      "passed": true
+    },
+    {
+      "mode": "DEV design preview",
+      "viewport": 390,
+      "route": "/admin/settings/security",
+      "heading": "Bảo mật tài khoản chủ sở hữu",
+      "page": 390,
+      "passed": true
+    }
+  ],
+  "axeChecks": [
+    {
+      "label": "real overview desktop",
+      "violations": []
+    },
+    {
+      "label": "real overview dark",
+      "violations": []
+    },
+    {
+      "label": "real overview mobile",
+      "violations": []
+    },
+    {
+      "label": "DEV design overview desktop",
+      "violations": []
+    }
+  ],
+  "runtimeErrors": []
+}

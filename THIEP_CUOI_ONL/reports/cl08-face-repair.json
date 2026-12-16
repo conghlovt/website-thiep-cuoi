@@ -1,0 +1,20 @@
+{
+  "template": "thiep-cuoi-8",
+  "method": "Imagegen edit from archived original photograph references; visual review of natural eye and face anatomy; existing scrapbook layout retained",
+  "assets": [
+    {
+      "url": "/images/repairs/l08/cover-face-v2.png",
+      "sha256": "2f8bb253c260a8ff143941dacb36bb121df995f792a717de914837699d1fb87b",
+      "bytes": 1477419,
+      "width": 1086,
+      "height": 1448
+    },
+    {
+      "url": "/images/repairs/l08/hero-face-v2.png",
+      "sha256": "ff7b607e3c34b07080c1c9a47ce224ffbac476862034fb18626ac3b0c50ae5f9",
+      "bytes": 1615351,
+      "width": 1065,
+      "height": 1477
+    }
+  ]
+}

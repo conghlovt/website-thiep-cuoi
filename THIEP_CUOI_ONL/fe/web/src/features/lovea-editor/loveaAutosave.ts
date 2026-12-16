@@ -85,7 +85,8 @@ export function createDefaultPageSettings(template: WeddingTemplate): LoveaPageS
     audioKey: 'template-default',
     audioTitle: 'Theo mẫu gốc',
     audioUrl: '',
-    autoScroll: false,
+    autoScroll: true,
+    scrollSpeed: 1,
     showBottomToolbar: true,
     openingEffect: 'envelope',
     snowflakeEffect: 'none',
@@ -417,6 +418,7 @@ async function saveSnapshot(snapshot: LoveaPageRecord, token: string | null, per
       ? Math.max(ownAck?.serverRevision ?? 0, snapshot.serverRevision ?? 0) : undefined;
     if (backendId && !Number.isSafeInteger(expectedRevision)) return failure('conflict', 'Cần tải phiên bản máy chủ trước khi lưu tiếp. Bản nháp trên thiết bị vẫn được giữ.');
     const entitlement=await accountPackageService.get();
+    if (!sameAccount()) return failure('unauthorized', 'Tài khoản đã thay đổi. Chưa đồng bộ bản nháp.');
     const payload = {
       templateId, expectedRevision,
       slug: canFeature(entitlement,'invitation.slug.custom')||backendId?snapshot.settings.customSlug:undefined,
@@ -452,7 +454,13 @@ async function saveSnapshot(snapshot: LoveaPageRecord, token: string | null, per
       ...(!savedLocally ? { failureReason: 'storage' as const, errorMessage: 'Đã lưu trên máy chủ; chưa ghi được bản sao trên thiết bị.' } : {}),
     };
   } catch (error) {
-    if (error instanceof ApiError && error.status === 409) return failure('conflict', 'Có phiên bản mới hơn trên máy chủ. Hãy đối chiếu trước khi lưu; bản nháp hiện tại được giữ nguyên.');
+    if (error instanceof ApiError && error.status === 409) {
+      if (error.details && typeof error.details === 'object' && 'code' in error.details &&
+          error.details.code === 'DRAFT_LIMIT_REACHED') {
+        return failure('server', error.message);
+      }
+      return failure('conflict', 'Có phiên bản mới hơn trên máy chủ. Hãy đối chiếu trước khi lưu; bản nháp hiện tại được giữ nguyên.');
+    }
     if (error instanceof ApiError && error.status === 401) return failure('unauthorized', 'Phiên đăng nhập đã hết hạn. Bản nháp trên thiết bị được giữ nguyên.');
     if (error instanceof SaveTemplateUnavailableError) return failure('template-unavailable', error.message);
     return failure('server', error instanceof Error ? error.message : 'Chưa thể đồng bộ. Vui lòng thử lưu lại.');

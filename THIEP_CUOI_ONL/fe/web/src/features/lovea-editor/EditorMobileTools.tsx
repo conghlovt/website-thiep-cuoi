@@ -16,8 +16,8 @@ const moreTools = [
   { id: 'templates', label: 'Đổi mẫu', icon: LayoutGrid },
 ] as const;
 
-export function EditorMobileTools({ active, panelOpen, onTool, onSettings, onPreview, advanced = false, history = false }: {
-  active: EditorTool; panelOpen: boolean; onTool: (tool: EditorTool) => void; onSettings: () => void; onPreview: () => void;
+export function EditorMobileTools({ active, panelOpen, onTool, onEdit, onPreview, advanced = false, history = false }: {
+  active: EditorTool; panelOpen: boolean; onTool: (tool: EditorTool) => void; onEdit: () => void; onPreview: () => void;
   advanced?: boolean; history?: boolean;
 }) {
   const menuId = useId(), menu = useRef<HTMLDivElement>(null);
@@ -33,7 +33,7 @@ export function EditorMobileTools({ active, panelOpen, onTool, onSettings, onPre
       {moreTools.map(({ id, label, icon: Icon }) => <button type="button" key={id} data-mobile-tool={id} onClick={() => choose(id)}><Icon size={18} aria-hidden="true" />{label}</button>)}
       {advanced && <button type="button" onClick={() => choose('layers')}><Layers size={18} aria-hidden="true" />Các lớp thiết kế</button>}
       {history && <button type="button" onClick={() => choose('backups')}><History size={18} aria-hidden="true" />Lịch sử phiên bản</button>}
-      <button type="button" onClick={() => { menu.current?.hidePopover(); onSettings(); }}><Settings size={18} aria-hidden="true" />Cài đặt & đường dẫn</button>
+      <button type="button" onClick={() => { menu.current?.hidePopover(); onEdit(); }}><Settings size={18} aria-hidden="true" />Chỉnh sửa</button>
       <button type="button" onClick={() => { menu.current?.hidePopover(); onPreview(); }}><Eye size={18} aria-hidden="true" />Xem trước thiệp</button>
     </div>
   </>;

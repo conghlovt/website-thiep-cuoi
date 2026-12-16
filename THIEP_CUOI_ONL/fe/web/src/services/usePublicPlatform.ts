@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useState, useSyncExternalStore } from 'react';
 import type { SalePlanCode } from './billingService';
 
 export interface PublicPlan {
@@ -8,6 +8,7 @@ export interface PublicPlan {
   comparison?: Record<string, boolean | string | null>;
 }
 export interface PublicSettings {
+  refundWindowDays?: number;
   brandName: string;
   tagline: string;
   publicDomain: string;
@@ -35,6 +36,16 @@ function usePublicResource<T>(path: string | null) {
     return () => controller.abort();
   }, [path, revision]);
   useEffect(() => { window.addEventListener('focus', reload); return () => window.removeEventListener('focus', reload); }, [reload]);
+  useEffect(() => {
+    if (!path?.endsWith('/branding')) return;
+    const refresh = () => { if (!document.hidden) reload(); };
+    const timer = window.setInterval(refresh, 30000);
+    document.addEventListener('visibilitychange', refresh);
+    return () => {
+      window.clearInterval(timer);
+      document.removeEventListener('visibilitychange', refresh);
+    };
+  }, [path, reload]);
   const completed = resource?.path === path && resource?.revision === revision;
   return { data: resource?.path === path ? resource.value : null, loading: !!path && !completed, error: completed ? resource?.error || '' : '', reload };
 }
@@ -48,7 +59,60 @@ export function usePublicPlans() {
   return { ...result, error: result.error || (!valid ? 'Bảng giá đang được cập nhật. Vui lòng thử lại sau.' : ''),
     plans: valid && Array.isArray(result.data) ? [...result.data].sort((a,b)=>a.displayOrder-b.displayOrder) : [] };
 }
-export function usePublicSettings() { return usePublicResource<PublicSettings>('/api/v1/platform/config'); }
+// Header, footer and contact sections share one public request per tab.
+const listeners = new Set<() => void>();
+let settings: { data: PublicSettings | null; loading: boolean; error: string } = {
+  data: null, loading: true, error: '',
+};
+const snapshot = () => settings;
+let pending: AbortController | undefined;
+let timer: number | undefined;
+
+async function reloadSettings() {
+  if (pending || document.hidden) return;
+  const controller = new AbortController();
+  pending = controller;
+  const timeout = window.setTimeout(() => controller.abort(), 10000);
+  try {
+    const response = await fetch('/api/v1/platform/config', {
+      signal: controller.signal, cache: 'no-store', credentials: 'omit',
+    });
+    const body = await response.json();
+    if (!response.ok || body.success !== true || !body.data) throw new Error();
+    if (pending !== controller) return;
+    settings = { data: body.data, loading: false, error: '' };
+  } catch {
+    if (pending !== controller) return;
+    settings = { data: settings.data, loading: false, error: 'Chưa tải được cấu hình hiện tại.' };
+  } finally {
+    window.clearTimeout(timeout);
+    if (pending === controller) pending = undefined;
+  }
+  listeners.forEach(notify => notify());
+}
+
+function subscribeSettings(notify: () => void) {
+  listeners.add(notify);
+  if (listeners.size === 1) {
+    void reloadSettings();
+    window.addEventListener('focus', reloadSettings);
+    document.addEventListener('visibilitychange', reloadSettings);
+    timer = window.setInterval(reloadSettings, 30000);
+  }
+  return () => {
+    listeners.delete(notify);
+    if (listeners.size) return;
+    window.clearInterval(timer);
+    window.removeEventListener('focus', reloadSettings);
+    document.removeEventListener('visibilitychange', reloadSettings);
+    pending?.abort();
+    pending = undefined;
+  };
+}
+
+export function usePublicSettings() {
+  return { ...useSyncExternalStore(subscribeSettings, snapshot, snapshot), reload: reloadSettings };
+}
 export function usePublicInvitationBranding(slug?: string) {
   return usePublicResource<{ watermarkText: string }>(slug ? `/api/v1/invitations/public/${encodeURIComponent(slug)}/branding` : null);
 }
@@ -56,7 +120,7 @@ export function usePublicInvitationBranding(slug?: string) {
 /** Comparison uses the same current server values as the offer cards. */
 export function currentPlanComparison(plans: PublicPlan[]): { label: string; values: (string | boolean)[] }[] {
   const rows = [
-    { label: 'Số lượng thiệp', values: plans.map(plan => `${plan.maxInvitations} thiệp`) },
+    { label: 'Thiệp được xuất bản', values: plans.map(plan => `${plan.maxInvitations} thiệp`) },
     { label: 'Thời gian sử dụng', values: plans.map(plan => plan.storageDuration) },
     { label: 'Số lượng khách mời', values: plans.map(plan => plan.maxGuests == null ? 'Không giới hạn' : `${plan.maxGuests} khách`) },
   ] as { label: string; values: (string | boolean)[] }[];

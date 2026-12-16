@@ -1,0 +1,5 @@
+- [x] Simplify cards and restore cleaned thumbnail artwork.
+- [x] Detail-only saving, including feed detail view.
+- [x] Display L codes; retain internal identifiers and search compatibility.
+- [x] Fixed12 pagination and no size selector.
+- [x] Build, browser verification and graph refresh.

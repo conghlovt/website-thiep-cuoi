@@ -36,13 +36,13 @@ Header chỉ thêm nhánh class Home và cân logo dùng chung; Footer mới ch�
 
 | Asset có sẵn, đã kiểm tra | Vị trí |
 |---|---|
-| `/images/covers/v5/CL122/photo.webp`,1024×1536 | Hero, ảnh vòm, poster FAQ; sạch, không chữ/logo nhìn thấy; hero eager, ảnh dưới lazy |
+| `/images/covers/v5/L122/photo.webp`,1024×1536 | Hero, ảnh vòm, poster FAQ; sạch, không chữ/logo nhìn thấy; hero eager, ảnh dưới lazy |
 | `/media/lovea/about-reference/editor-real.webp`,1600×1000 | Screenshot editor thật, provenance CDP spec098 |
-| `/images/covers/v5/CL122/preview.jpg` | Phone xem thiệp CL122 thật |
+| `/images/covers/v5/L122/preview.jpg` | Phone xem thiệp CL122 thật |
 | `/media/lovea/about-reference/story-envelope.webp`,900×507 | Banner sự kiện |
 | `/media/lovea/about-reference/editor-decor.webp`,1800×600 | Chất liệu lụa/hoa dưới thiết bị |
 | `/media/lovea/about-reference/final-cta.webp`,1800×600 | CTA kết thúc |
-| Thumbnail từ catalog |3 storycase CL122/CL66/CL149; dữ liệu mẫu giữ nguyên |
+| Thumbnail từ catalog |3 storycase L122/L66/CL149; dữ liệu mẫu giữ nguyên |
 
 Không dùng `editor-cl122.jpg` còn watermark AMSTUDIO hoặc lấy toàn bộ ảnh tham chiếu làm nền. Screenshot editor có ngày mẫu16/12/2025, phone CL122 là28/12/2026; đây là2 trạng thái minh họa khác nhau, không sửa dữ liệu gốc để đồng nhất ảnh. Ảnh hero hiện khoảng1,58MB; chưa tạo bản encode nhỏ hơn và chưa khẳng định LCP trên mạng di động. Ảnh tái sử dụng nguồn có sẵn; không tuyên bố xác minh lại quyền ảnh bên ngoài dự án.
 

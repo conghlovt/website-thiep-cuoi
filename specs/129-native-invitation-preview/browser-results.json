@@ -1,0 +1,110 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "form": true,
+      "hiddenEnvelope": "none",
+      "overflow": false,
+      "manualScroll": true
+    },
+    {
+      "width": 390,
+      "form": true,
+      "hiddenEnvelope": "none",
+      "overflow": false,
+      "manualScroll": true
+    },
+    {
+      "slug": "thiep-cuoi-53",
+      "payload": {
+        "needsShuttle": false,
+        "wishOnly": false,
+        "invitationId": "native-fixture",
+        "guestToken": "guest-token",
+        "respondentName": "Native API guest",
+        "attendanceStatus": "ATTENDING",
+        "attendeeCount": 2
+      }
+    },
+    {
+      "slug": "thiep-cuoi-42",
+      "payload": {
+        "needsShuttle": false,
+        "wishOnly": false,
+        "invitationId": "native-fixture",
+        "guestToken": "guest-token",
+        "respondentName": "Native API guest",
+        "attendanceStatus": "ATTENDING",
+        "attendeeCount": 2
+      }
+    },
+    {
+      "slug": "thiep-cuoi-44",
+      "payload": {
+        "needsShuttle": false,
+        "wishOnly": false,
+        "invitationId": "native-fixture",
+        "guestToken": "guest-token",
+        "respondentName": "Native API guest",
+        "attendanceStatus": "ATTENDING",
+        "attendeeCount": 2
+      }
+    },
+    {
+      "transportBeforeAttendanceMappedCorrectly": true
+    },
+    {
+      "slug": "thiep-cuoi-58",
+      "customNativePayload": {
+        "needsShuttle": false,
+        "wishOnly": true,
+        "invitationId": "native-fixture",
+        "guestToken": "guest-token",
+        "respondentName": "Custom native guest",
+        "wishMessage": "Native message",
+        "attendanceStatus": "NONE",
+        "attendeeCount": 0
+      }
+    },
+    {
+      "slug": "thiep-cuoi-63",
+      "customNativePayload": {
+        "needsShuttle": false,
+        "wishOnly": true,
+        "invitationId": "native-fixture",
+        "guestToken": "guest-token",
+        "respondentName": "Custom native guest",
+        "wishMessage": "Native message",
+        "attendanceStatus": "NONE",
+        "attendeeCount": 0
+      }
+    },
+    {
+      "slug": "thiep-cuoi-62",
+      "customNativePayload": {
+        "needsShuttle": false,
+        "wishOnly": false,
+        "invitationId": "native-fixture",
+        "guestToken": "guest-token",
+        "respondentName": "Custom native guest",
+        "wishMessage": "Native message",
+        "attendanceStatus": "ATTENDING",
+        "attendeeCount": 1
+      }
+    },
+    {
+      "slug": "mau-den-trang",
+      "customNativePayload": {
+        "needsShuttle": false,
+        "wishOnly": false,
+        "invitationId": "native-fixture",
+        "guestToken": "guest-token",
+        "respondentName": "Custom native guest",
+        "dietaryNote": "Native message",
+        "attendanceStatus": "ATTENDING",
+        "attendeeCount": 1
+      }
+    }
+  ],
+  "exceptions": []
+}

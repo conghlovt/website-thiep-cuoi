@@ -54,7 +54,11 @@ export function ModalSurface({ name, onDismiss, open = true, focusKey, className
         if (!doc || documents.has(doc)) return;
         const escape = (event: KeyboardEvent) => {
           if (event.key !== 'Escape' || event.defaultPrevented) return;
-          const nestedModal = Array.from(doc.querySelectorAll('dialog[open],[role="dialog"][aria-modal="true"]')).some(node => node.getClientRects().length > 0 && doc.defaultView?.getComputedStyle(node).visibility !== 'hidden');
+          const nestedModal = Array.from(doc.querySelectorAll('dialog[open],[role="dialog"][aria-modal="true"]')).some(node => {
+            // The invitation cover is the preview itself, not a separate popup.
+            if (frame.closest('.card-live-detail') && node.matches('[data-cl-entry-cover]')) return false;
+            return node.getClientRects().length > 0 && doc.defaultView?.getComputedStyle(node).visibility !== 'hidden';
+          });
           if (nestedModal) return;
           event.preventDefault(); event.stopPropagation(); dismiss.current();
         };

@@ -1,3 +1,6 @@
+<!-- Sync impact: 1.0.2 → 2.0.0. Principle III replaces demo persistence/payment
+behavior with production authority and consent. Adds governance and release gates.
+Historical frontend-only specs remain historical; no template edits required. -->
 # Lovea Constitution
 
 ## Core Principles
@@ -11,8 +14,14 @@ Administrative and operational surfaces prioritize scanability, deterministic st
 - Enforce `tabular-nums` (`font-variant-numeric: tabular-nums`) on all currency amounts (VND), order codes, timestamps, and metrics.
 - Provide complete keyboard navigation, visible focus rings, and full interaction states (default, hover, focus, active, disabled, loading, empty, error).
 
-### III. Contract-Driven State & Backend Readiness
-Even when running frontend-only with mock persistence (`localStorage`), all business entities, cross-entity state transitions (payment confirmation → ledger revenue/fee + invitation publish; refund → ledger refund; expense/funding mutations), and routes are strictly typed and backed by a single store contract so future REST API integration requires swapping only the persistence adapter.
+### III. Production Authority, Consent & Financial Integrity
+Production business state MUST come from the existing Spring Boot API and PostgreSQL,
+with explicit contracts and server-side object authorization. Browser storage MUST NOT
+be authoritative for business records, permissions or sessions. Mock data is restricted
+to isolated development or tests. Payment requires verified evidence, idempotent
+processing and immutable price/entitlement snapshots. Payment MUST NOT automatically
+publish an invitation without customer intent. Owner capital is never revenue.
+Sensitive operations MUST be authorized and audited without logging secrets.
 
 ### IV. Self-Contained Verification & Workspace Integrity
 Every frontend deliverable must pass TypeScript compilation (`tsc -b`), production bundling (`vite build`), visual inspection at desktop and mobile viewports, and repository integrity checks (`python scripts/verify-workspace.py`). Existing applications (`THIEP_CUOI_ONL/fe/web`, `THIEP_CUOI_ONL/be`) and canonical archives (`reference-assets/`) must remain intact with zero regressions.
@@ -29,7 +38,16 @@ Build only what the active specification requires. Avoid unnecessary dependencie
 - Follow Spec Kit phases: Constitution → Specify → Plan → Tasks → Implement → Verify.
 - For UI/UX work, comply with Impeccable craft-floor rules, mechanical design detection (`impeccable detect`), visual viewport capture checks, finish review, and `DESIGN.md` documentation.
 
-**Version**: 1.0.2 | **Ratified**: 2026-12-02 | **Last Amended**: 2026-12-06
+## Governance
+
+The constitution governs new work; historical demo acceptance criteria do not authorize
+production mock payments. Amendments require a recorded rationale, semantic version
+change and migration/regression assessment. Review each phase against its specification,
+database/API contract, tests and rollback plan. Preserve public routes, template assets,
+editor behavior and existing customer data. Do not edit applied migrations. Production
+merge/deploy requires explicit Owner approval and verified release gates.
+
+**Version**: 2.0.0 | **Ratified**: 2026-12-02 | **Last Amended**: 2026-12-06
 
 Path-only amendment: customer FE → `fe/web`, admin FE → `fe/admin`, API → `be`; admin port reflects the existing 5184 configuration. Governing principles remain unchanged.
 

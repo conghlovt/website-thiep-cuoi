@@ -1,0 +1,5 @@
+- [x] Verify the actual provided published URL and image.
+- [x] Unify configured public origin and share URL generation.
+- [x] Fix description fallback and public image HEAD checks.
+- [x] Verify tests and local read-only HTTP behavior.
+- [ ] Configure and verify the user-provided public address when available.

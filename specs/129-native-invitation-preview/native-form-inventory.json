@@ -1,0 +1,652 @@
+{
+  "templates": 157,
+  "forms": 141,
+  "withoutNativeRsvp": [
+    "thiep-cuoi-61",
+    "thiep-cuoi-1",
+    "thiep-cuoi-5",
+    "thiep-cuoi-7",
+    "thiep-cuoi-4",
+    "thiep-cuoi-31",
+    "thiep-cuoi-3",
+    "thiep-cuoi-13",
+    "thiep-cuoi-102",
+    "thiep-cuoi-63",
+    "thiep-cuoi-100",
+    "thiep-cuoi-58",
+    "thiep-cuoi-62",
+    "thiep-cuoi-105",
+    "thiep-cuoi-97",
+    "mau-den-trang"
+  ],
+  "items": [
+    {
+      "slug": "thiep-cuoi-42",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-44",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-39",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-47",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-2",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-46",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-38",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-157",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-163",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-36",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-48",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-61",
+      "forms": 0
+    },
+    {
+      "slug": "thiep-cuoi-53",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-40",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-1",
+      "forms": 0
+    },
+    {
+      "slug": "thiep-cuoi-19",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-16",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-56",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-52",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-5",
+      "forms": 0
+    },
+    {
+      "slug": "thiep-cuoi-23",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-49",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-8",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-tone-xanh",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-60",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-28",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-17",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-57",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-7",
+      "forms": 0
+    },
+    {
+      "slug": "thiep-cuoi-11",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-30",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-12",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-4",
+      "forms": 0
+    },
+    {
+      "slug": "thiep-cuoi-55",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-41",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-21",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-14",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-bw-1",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-6",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-43",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-10",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-31",
+      "forms": 0
+    },
+    {
+      "slug": "thiep-cuoi-3",
+      "forms": 0
+    },
+    {
+      "slug": "thiep-cuoi-18",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-15",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-20",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-34",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-50",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-9",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-24",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-37",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-54",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-114",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-32",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-22",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-33",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-35",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-29",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-13",
+      "forms": 0
+    },
+    {
+      "slug": "thiep-cuoi-26",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-81",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-27",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-101",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-69",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-25",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-79",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-70",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-75",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-66",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-106",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-74",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-73",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-102",
+      "forms": 0
+    },
+    {
+      "slug": "thiep-cuoi-92",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-71",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-63",
+      "forms": 0
+    },
+    {
+      "slug": "thiep-cuoi-88",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-91",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-85",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-100",
+      "forms": 0
+    },
+    {
+      "slug": "thiep-cuoi-72",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-68",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-103",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-95",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-58",
+      "forms": 0
+    },
+    {
+      "slug": "thiep-cuoi-62",
+      "forms": 0
+    },
+    {
+      "slug": "thiep-cuoi-76",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-87",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-67",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-80",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-104",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-107",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-98",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-84",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-83",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-64",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-82",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-108",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-93",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-77",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-105",
+      "forms": 0
+    },
+    {
+      "slug": "thiep-cuoi-94",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-78",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-99",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-89",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-65",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-96",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-59",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-97",
+      "forms": 0
+    },
+    {
+      "slug": "thiep-cuoi-90",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-86",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-117",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-148",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-165",
+      "forms": 1
+    },
+    {
+      "slug": "phong-bi-do",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-147",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-160",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-123",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-128",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-136",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-139",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-122",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-127",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-140",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-144",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-149",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-151",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-158",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-164",
+      "forms": 1
+    },
+    {
+      "slug": "mau-den-trang",
+      "forms": 0
+    },
+    {
+      "slug": "thiep-cuoi-116",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-119",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-120",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-125",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-126",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-132",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-133",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-137",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-143",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-146",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-150",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-159",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-115",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-118",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-124",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-129",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-130",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-131",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-134",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-138",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-141",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-142",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-145",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-152",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-153",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-161",
+      "forms": 1
+    },
+    {
+      "slug": "thiep-cuoi-162",
+      "forms": 1
+    }
+  ]
+}

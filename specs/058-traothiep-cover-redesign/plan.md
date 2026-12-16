@@ -10,4 +10,4 @@ CL23: ảnh polaroid và đai giấy hồng; đai tách sang bên rồi hai cán
 
 Reduced motion: bỏ các chuyển động không gian, mờ dần nhanh và bàn giao focus/cuộn. Giữ cơ chế chống mở lặp và dọn lớp tạm khi phát lại.
 
-Sau review chuy?n ??ng: CL02/CL23 ph?i l? n?i dung th?t ngay sau c?nh ?ang m?; kh?ng gi? n?n m?u ??c ??n cu?i chu?i. Gi? animation n?i dung ch? b?n giao, kh?ng k?ch ho?t autoscroll s?m.
+Sau review chuy?n ??ng: L02/L23 ph?i l? n?i dung th?t ngay sau c?nh ?ang m?; kh?ng gi? n?n m?u ??c ??n cu?i chu?i. Gi? animation n?i dung ch? b?n giao, kh?ng k?ch ho?t autoscroll s?m.

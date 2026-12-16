@@ -19,7 +19,6 @@ export function EditorGuidedPanels({ tool, page, semanticFields, onSettings, onT
       <button type="button" onClick={onCover}><MailOpen size={18} />Mở / đóng bìa</button>
       <button type="button" onClick={onPreview}><Eye size={18} />Xem hiệu ứng mở</button>
       <fieldset><legend>Cách mở thiệp</legend><label><input type="radio" name="guided-opening" checked={page.settings.openingEffect === 'envelope'} onChange={() => onSettings({ openingEffect: 'envelope' })} />Khách bấm mở bìa</label><label><input type="radio" name="guided-opening" checked={page.settings.openingEffect === 'direct'} onChange={() => onSettings({ openingEffect: 'direct' })} />Hiển thị nội dung ngay</label></fieldset>
-      <label><input type="checkbox" checked={page.settings.autoScroll} onChange={event => onSettings({ autoScroll: event.target.checked })} />Tự cuộn sau khi mở bìa xong</label>
       <button type="button" onClick={() => onTool('audio')}>Âm nhạc</button>
       <button type="button" onClick={() => onTool('photos')}>Thay ảnh</button>
     </> : <>

@@ -6,11 +6,11 @@
 
 | ID | Vị trí / quyết định | Tài nguyên cụ thể | Cách dùng và trạng thái |
 |---|---|---|---|
-| IMG-01 | Hero, thay mockup điện thoại cũ | `/images/covers/v5/CL122/preview.jpg` + `/template/thiep-cuoi-122/preview` | Đã xem: bìa phong bì đỏ, ảnh đôi dưới vòm hoa trắng, Hà Nhi & Mạnh Đạt, 28/12/2026. Chụp lại màn hình tablet/điện thoại từ cùng mẫu; không vẽ lại chữ/nút bằng AI |
-| IMG-02 | Giới thiệu Lovea / gợi ý màu vật liệu | `/images/covers/v5/CL122/photo.webp` | 1024×1536, ảnh đôi/vòm hoa đã xem. Có thể dùng crop 4:5 giữ cả hai mặt ở khoảng giữa, object-position khởi điểm 48% 38%; phải thử crop thật trước duyệt |
-| IMG-03 | Bộ sưu tập hiện đại | `/images/covers/v5/CL66/preview.jpg` | Bìa đỏ–kem, Thu Phương & Minh Hải, 28/11/2026; link `/template/thiep-cuoi-66/preview`. Giữ toàn bìa dọc, tên/mã ở HTML ngoài ảnh |
-| IMG-04 | Bộ sưu tập vintage | `/images/covers/v5/CL74/preview.jpg` | Bìa serif màu giấy, Lê Yến Kim & Nguyễn Hoàng Minh, 28/11/2026; link `/template/thiep-cuoi-74/preview` |
-| IMG-05 | Bộ sưu tập lãng mạn | `/images/covers/v5/CL149/preview.jpg` | Bìa đôi/vạt đỏ, Ngọc Nhi & Quang Hải, 29/12/2026; link `/template/thiep-cuoi-149/preview` |
+| IMG-01 | Hero, thay mockup điện thoại cũ | `/images/covers/v5/L122/preview.jpg` + `/template/thiep-cuoi-122/preview` | Đã xem: bìa phong bì đỏ, ảnh đôi dưới vòm hoa trắng, Hà Nhi & Mạnh Đạt, 28/12/2026. Chụp lại màn hình tablet/điện thoại từ cùng mẫu; không vẽ lại chữ/nút bằng AI |
+| IMG-02 | Giới thiệu Lovea / gợi ý màu vật liệu | `/images/covers/v5/L122/photo.webp` | 1024×1536, ảnh đôi/vòm hoa đã xem. Có thể dùng crop 4:5 giữ cả hai mặt ở khoảng giữa, object-position khởi điểm 48% 38%; phải thử crop thật trước duyệt |
+| IMG-03 | Bộ sưu tập hiện đại | `/images/covers/v5/L66/preview.jpg` | Bìa đỏ–kem, Thu Phương & Minh Hải, 28/11/2026; link `/template/thiep-cuoi-66/preview`. Giữ toàn bìa dọc, tên/mã ở HTML ngoài ảnh |
+| IMG-04 | Bộ sưu tập vintage | `/images/covers/v5/L74/preview.jpg` | Bìa serif màu giấy, Lê Yến Kim & Nguyễn Hoàng Minh, 28/11/2026; link `/template/thiep-cuoi-74/preview` |
+| IMG-05 | Bộ sưu tập lãng mạn | `/images/covers/v5/L149/preview.jpg` | Bìa đôi/vạt đỏ, Ngọc Nhi & Quang Hải, 29/12/2026; link `/template/thiep-cuoi-149/preview` |
 | IMG-06 | Ảnh editor | Chụp mới từ `/editor-template/` với **ID thật** của mẫu CL122 lấy qua luồng chọn mẫu | Chưa có screenshot editor Lovea được kiểm chứng. Đề nghị `/media/lovea/editor-cl122-1600.webp` 1600×1000 và bản PNG gốc; không tự ghép URL bằng số 122 nếu ID khác |
 | IMG-07 | CTA cuối | Đề nghị ảnh ngang mới `/media/lovea/couple-sunset-wide.webp` 2400×800 | Chưa có. Brief: đôi chụp từ sau/trái, hoàng hôn ấm, khoảng trống giữa 45–70%, hoa ở mép phải; tránh chữ/nhãn trong ảnh. Fallback nền giấy đỏ + nội dung HTML, không ép ảnh dọc IMG-02 thành banner |
 | IMG-08 | Cẩm nang “Cách ghi nội dung” | Dùng ảnh tĩnh bìa IMG-03 như minh họa hoặc chụp bàn giấy/thiệp thật | Tên/ngày giữ đúng mẫu; không coi là ảnh lời chứng thực. Alt: “Mẫu bố cục thông tin và lời mời trên thiệp cưới” |

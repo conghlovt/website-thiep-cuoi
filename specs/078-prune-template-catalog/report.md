@@ -18,7 +18,7 @@ Kho chưa có bìa: http://127.0.0.1:5173/mau-thiep/cinelove?opening=without
 
 ## Kiểm tra đạt
 
-- Hai nguồn danh mục đều còn 157 mục WEDDING; từng mục còn lại bằng nguyên bản snapshot trước khi sửa. Các file cấu hình/profile còn lại giữ hash, ba profile quartet CL122/129/153 giữ nguyên.
+- Hai nguồn danh mục đều còn 157 mục WEDDING; từng mục còn lại bằng nguyên bản snapshot trước khi sửa. Các file cấu hình/profile còn lại giữ hash, ba profile quartet L122/129/153 giữ nguyên.
 - DB xóa đúng 31 dòng, giữ nguyên toàn bộ 157 dòng còn lại. Hash/số lượng `wedding_invitations` không đổi; kiểm tra chạy lặp migration trong transaction rollback.
 - **31/31 API chi tiết trả 404**. API danh sách kiểm tra bốn trang trả tổng 157 mẫu, tất cả WEDDING.
 - **31/31 preview gốc trả HTTP 404**. Bản build không chứa preview/config của các mẫu bị gỡ và không còn thư mục ảnh bìa CL135.

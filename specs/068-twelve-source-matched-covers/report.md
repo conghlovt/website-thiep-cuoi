@@ -32,7 +32,7 @@
 - **CL128:** Đồng hồ đếm ngược ở phần Time, node TvhFDaX9It, đặt mốc 2028-06-04; cuối thiệp ở RSVP ghi 2050.05.20. Ưu tiên mốc ở phần thời gian buổi lễ, giữ cả hai giá trị gốc trong nội dung.
 - **CL136:** Lễ thành hôn ghi 29/01/2027, nhưng gọi là Chủ nhật; ngày này là thứ Sáu. Lịch đầu chọn 31/01/2027, đồng hồ đếm ngược cuối chọn 30/06/2028; tiệc riêng ghi 25/01/2027. Bìa dùng ngày lễ thành hôn.
 
-Bìa chỉ ghi ngày dương lịch; không tự sửa thứ, giờ, âm lịch hoặc năm tương lai trong nội dung thiệp. Các thứ dương lịch được kiểm tra bằng Python datetime. Chưa xác minh toàn bộ phép đổi ngày âm; các mẫu có cùng ngày 28/11/2026 đang ghi ngày âm khác nhau (CL81 10/10, CL71 11/10, CL74/93 22/10, CL90 16/10). Báo cáo giữ các giá trị này làm dữ liệu nguồn, không coi chúng là ngày đã xác thực. source-audit.json lưu node, tên, ngày chữ, lịch và bảng màu nguồn để đối chiếu.
+Bìa chỉ ghi ngày dương lịch; không tự sửa thứ, giờ, âm lịch hoặc năm tương lai trong nội dung thiệp. Các thứ dương lịch được kiểm tra bằng Python datetime. Chưa xác minh toàn bộ phép đổi ngày âm; các mẫu có cùng ngày 28/11/2026 đang ghi ngày âm khác nhau (CL81 10/10, CL71 11/10, L74/93 22/10, CL90 16/10). Báo cáo giữ các giá trị này làm dữ liệu nguồn, không coi chúng là ngày đã xác thực. source-audit.json lưu node, tên, ngày chữ, lịch và bảng màu nguồn để đối chiếu.
 
 ## Kiểm tra
 
@@ -41,7 +41,7 @@ Bìa chỉ ghi ngày dương lịch; không tự sửa thứ, giờ, âm lịch 
 - Ngày bìa được kiểm tra theo giá trị kỳ vọng của từng nguồn, gồm ngày tiếng Anh CL106 và mốc đếm ngược ở phần Time của CL128. Ngày/nút từ 16px, nút tối thiểu 44px; kiểm tra chữ không tràn.
 - Lấy trạng thái phần đầu ở 0/50/180/400ms sau mở: không bật cl-opening-hero lần nữa, các lớp đã chuẩn bị giữ opacity 1. Chỉ chuẩn bị phần đầu; giữ hiệu ứng cuộn phía dưới.
 - Chụp và xem khung hình 180/450/1050ms trong quá trình mở ở mobile; kiểm tra thêm 180/450ms ở desktop. Chuyển động mang theo bản in hoàn chỉnh, không tách hết ảnh rồi để lại tấm nền trắng.
-- Xem bìa render để kiểm tra mặt, chữ và nút. Sửa vùng cắt CL35, khoảng cách tên/khung CL128, tiêu đề CL71/136 sau vòng đầu. Chuẩn hóa khoảng trắng và biệt danh chỉ trên bìa mới, không sửa tên nguồn.
+- Xem bìa render để kiểm tra mặt, chữ và nút. Sửa vùng cắt CL35, khoảng cách tên/khung CL128, tiêu đề L71/136 sau vòng đầu. Chuẩn hóa khoảng trắng và biệt danh chỉ trên bìa mới, không sửa tên nguồn.
 - Thumbnail chụp sau khi ảnh/font và lớp tải hoàn tất. Hai danh mục frontend/backend đồng bộ đúng 12 dòng; các dòng khác và 12 cấu hình gốc giữ nguyên (scope-verification.json).
 - Build frontend và Graphify được kiểm tra sau lần sửa cuối. Cảnh báo chunk lớn của bundle và cảnh báo mã hóa cp1252 trong frontend/.gitignore được giữ nguyên ngoài phạm vi.
 

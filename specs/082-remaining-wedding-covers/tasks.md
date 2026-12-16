@@ -3,7 +3,7 @@
 - [x] Truy vấn Graphify, đọc hướng dẫn Impeccable và đối chiếu các bìa trước.
 - [x] Lập danh sách 19 mẫu chưa có bìa; render gốc, đối chiếu tên/ngày/phong cách/tài nguyên.
 - [x] Tạo 19 bìa có vùng khách mời, giữ nguyên dữ liệu bên trong và các năm tương lai.
-- [x] Kiểm tra tài nguyên sạch, vùng mặt và chữ; CL58/CL62 chỉ dùng ảnh tĩnh của cảnh gốc.
+- [x] Kiểm tra tài nguyên sạch, vùng mặt và chữ; L58/L62 chỉ dùng ảnh tĩnh của cảnh gốc.
 - [x] Mở theo thao tác, focus bàn phím, giảm chuyển động và chuẩn bị nội dung trước chuyển cảnh.
 - [x] Render 57 trường hợp kích thước; tên khách dài không tràn, nút chạm đủ lớn.
 - [x] Kiểm tra 38 trường hợp tương tác và 19 luồng demo cuộn sau mở.

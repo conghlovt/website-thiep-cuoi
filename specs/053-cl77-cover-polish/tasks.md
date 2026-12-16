@@ -9,7 +9,7 @@
 - [x] Test reduced motion at 390×844.
 - [x] TypeScript project check passes.
 
-Evidence: `.impeccable/review/cl77-polish/`; shared diagnostic `tmp/check-cl60.cjs 77` (output filenames retain cl60 prefix).
+Evidence: `.impeccable/review/l77-polish/`; shared diagnostic `tmp/check-cl60.cjs 77` (output filenames retain cl60 prefix).
 Limits: Chromium emulation, no physical-device/Safari/swipe verification. Existing opening motion unchanged.
 
 ## Follow-up after cover review
@@ -17,5 +17,5 @@ Limits: Chromium emulation, no physical-device/Safari/swipe verification. Existi
 - Reduced portrait height from 1010 to 825 design units, added an inset paper margin.
 - Reduced WEDDING size and increased couple-name size to restore hierarchy.
 - Increased supporting text to 44–48 design units; separated guest block and button.
-- Final desktop/mobile captures: `.impeccable/review/cl77-polished-final/`.
+- Final desktop/mobile captures: `.impeccable/review/l77-polished-final/`.
 - Re-ran shared diagnostic at 360, 390 and 1440 widths, keyboard/replay and reduced motion. TypeScript project check passed.

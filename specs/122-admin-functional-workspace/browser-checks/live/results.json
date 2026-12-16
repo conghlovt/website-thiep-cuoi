@@ -1,0 +1,1055 @@
+{
+  "passed": true,
+  "network": "real API and disposable PostgreSQL schema; no route mocks",
+  "checks": [
+    {
+      "name": "Real Owner password + TOTP + one-time recovery acknowledgement loads complete workspace",
+      "passed": true
+    },
+    {
+      "name": "Fixed-source templates keep metadata editable and disable unsupported source controls; studio tabs remain usable",
+      "passed": true
+    },
+    {
+      "name": "Template create/edit/upload PNG/publish actual public document/hide persist actual versions and media",
+      "passed": true
+    },
+    {
+      "name": "Template duplication creates a new server draft",
+      "passed": true
+    },
+    {
+      "name": "Customer notes persist after reload; lock/unlock are server-confirmed with reasons",
+      "passed": true
+    },
+    {
+      "name": "Actual payment evidence posts once without publishing invitation; bounded partial refund persists",
+      "passed": true
+    },
+    {
+      "name": "Reasoned invitation edit persists actual draft revision without implicit publication",
+      "passed": true
+    },
+    {
+      "name": "Expense with proof is persisted; confirmed reasoned reversal removes active entry and retains ledger correction",
+      "passed": true
+    },
+    {
+      "name": "Capital with evidence and reasoned reversal persists actual cash-direction ledger history",
+      "passed": true
+    },
+    {
+      "name": "Actual expired recent-MFA causes403; focused challenge verifies fresh TOTP and explicit retry confirms original plan mutation",
+      "passed": true
+    },
+    {
+      "name": "General settings survive reload; versioned plan content saves while Owner price299000 remains intact",
+      "passed": true
+    },
+    {
+      "name": "All19 existing route entries render actual workspace at 1440px without placeholders or page overflow",
+      "passed": true
+    },
+    {
+      "name": "All19 existing route entries render actual workspace at 390px without placeholders or page overflow",
+      "passed": true
+    },
+    {
+      "name": "Pagination and Excel-compatible CSV export operate on actual complete template records; axe0 desktop/mobile",
+      "passed": true
+    },
+    {
+      "name": "Owner profile fullname is server-confirmed; actual audit event renders and security controls axe0",
+      "passed": true
+    },
+    {
+      "name": "Recovery regeneration validates actual password + fresh TOTP; new codes shown once then explicitly hidden",
+      "passed": true
+    },
+    {
+      "name": "Password change returns204 and ends session; changed password plus regenerated recovery code opens real workspace",
+      "passed": true
+    },
+    {
+      "name": "Only theme preference is persisted in browser; actual mobile logout returns to login without runtime errors",
+      "passed": true
+    }
+  ],
+  "responses": [
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/login",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/mfa/enroll",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/mfa/verify",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/templates",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/templates/:id",
+      "method": "PUT",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/templates/media",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/templates/media/:id",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/templates/:id",
+      "method": "PUT",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/templates/:id",
+      "method": "PUT",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/templates/:id",
+      "method": "PUT",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/templates/:id/duplicate",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/customers/:id/notes",
+      "method": "PATCH",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/customers/:id/status",
+      "method": "PATCH",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/customers/:id/status",
+      "method": "PATCH",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/orders/:id/confirm",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/orders/:id/refund",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/invitations/:id",
+      "method": "PATCH",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/expenses",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/expenses/:id",
+      "method": "DELETE",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/fundings",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/fundings/:id",
+      "method": "DELETE",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/settings/general",
+      "method": "PUT",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/plans/PREMIUM",
+      "method": "PUT",
+      "status": 403
+    },
+    {
+      "path": "/api/v1/admin-auth/step-up",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/plans/PREMIUM",
+      "method": "PUT",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/templates/media/:id",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/audit",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/sessions",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/templates/media/:id",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/audit",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/sessions",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/sessions",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/audit",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/profile",
+      "method": "PATCH",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/sessions",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/audit",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/recovery-codes",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/audit",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/password",
+      "method": "POST",
+      "status": 204
+    },
+    {
+      "path": "/api/v1/admin-auth/session",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/login",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/mfa/recover",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/workspace",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/sessions",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin/audit",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/admin-auth/logout",
+      "method": "POST",
+      "status": 204
+    }
+  ]
+}

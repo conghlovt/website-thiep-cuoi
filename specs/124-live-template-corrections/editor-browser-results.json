@@ -1,0 +1,56 @@
+{
+  "fixture": "UI only; auth/package mocked; API writes disabled",
+  "results": [
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "nav": null,
+      "frame": 456.3200378417969
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "nav": "none",
+      "frame": 456.3200378417969
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "nav": "flex",
+      "frame": 355.1360168457031
+    },
+    {
+      "label": "Sửa chữ",
+      "top": 240,
+      "bottom": 1000,
+      "width": 390,
+      "height": 760,
+      "title": "Nội dung thiệp\n✍️ Tất cả dòng chữ trên thiệp (71)\n\nNhập nội dung mới bên dưới hoặc nhấp đúp trực tiếp vào chữ trên thiệp\n\nMục chữ #1\nChọn phông & màu →\nMục chữ "
+    },
+    {
+      "label": "Thay ảnh",
+      "top": 240,
+      "bottom": 1000,
+      "width": 390,
+      "height": 760,
+      "title": "Nội dung thiệp\n📸 Album & Khung ảnh (26 ảnh)\n\nẢnh tải lên sẽ tự động lồng khít vào khung & mặt nạ nghệ thuật của mẫu\n\nThay ảnh nhanh\n\nChọn tối đa 14 ảnh, kiểm t"
+    },
+    {
+      "label": "Hồ sơ cưới",
+      "top": 240,
+      "bottom": 1000,
+      "width": 390,
+      "height": 760,
+      "title": "Nội dung thiệp\nNội dung thiệp\n97 mục\n\nChỉnh thông tin chung hoặc mở từng phần bên dưới.\n\nThông tin chung\n\nMẫu này có ô tên chưa liên kết. Chọn đúng ô chữ trên t"
+    },
+    {
+      "label": "Cài đặt",
+      "top": 240,
+      "bottom": 1000,
+      "width": 390,
+      "height": 760,
+      "title": "Thuộc tính và cài đặt\nMục đang chọn\nCài đặt & Link\nTên trang thiệp cưới\nĐường dẫn gửi khách mời (Custom Link)\n/thiep/\n\nTrạng thái hiển thị\n\nBản nháp riêng tư\n\nK"
+    }
+  ],
+  "exceptions": []
+}

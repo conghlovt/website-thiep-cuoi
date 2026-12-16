@@ -24,7 +24,8 @@ class RsvpPolicyTest {
     final GuestResponseRepository responses=mock(GuestResponseRepository.class);
     final WeddingInvitationRepository invitations=mock(WeddingInvitationRepository.class);
     final GuestRepository guests=mock(GuestRepository.class);
-    final RsvpService service=new RsvpService(responses,invitations,guests,json);
+    final vn.thiepcuoi.plan.PlanEntitlementService plans=mock(vn.thiepcuoi.plan.PlanEntitlementService.class);
+    final RsvpService service=new RsvpService(responses,invitations,guests,json,plans);
     WeddingInvitationEntity invitation;
     @BeforeEach void setup() {
         invitation=new WeddingInvitationEntity();invitation.setUserId(owner);invitation.setPublished(true);
@@ -45,6 +46,29 @@ class RsvpPolicyTest {
         assertEquals("ATTENDING",service.submitRsvp(request("ATTENDING",2,null,null,false)).attendanceStatus());
         verify(responses).save(any());
     }
+    @Test void nativeFormPayloadPersistsAttendanceAndOptionalFields() {
+        var payload = new SubmitRsvpRequest(invitationId, null, "  Native guest  ", "ATTENDING", 3,
+                true, "  Vegetarian  ", "  Congratulations  ", "  First dance  ", null, null, false);
+        var result = service.submitRsvp(payload);
+        assertEquals("Native guest", result.respondentName());
+        assertEquals(3, result.attendeeCount());
+        assertTrue(result.needsShuttle());
+        assertEquals("Vegetarian", result.dietaryNote());
+        assertEquals("Congratulations", result.wishMessage());
+        assertEquals("First dance", result.songRequest());
+        assertEquals("RSVP", result.responseKind());
+    }
+    @Test void expiredPublicPackageRejectsRsvpAndPublicWishesBeforeAccessingResponses() {
+        doThrow(new org.springframework.security.access.AccessDeniedException("expired")).when(plans).requirePublic(owner);
+        assertThrows(org.springframework.security.access.AccessDeniedException.class,()->service.submitRsvp(request("ATTENDING",1,null,null,false)));
+        assertThrows(org.springframework.security.access.AccessDeniedException.class,()->service.getPublicWishes(invitationId));
+        verifyNoInteractions(responses);
+    }
+    @Test void personalRsvpTokenRequiresVipBeforeGuestLookup() {
+        doThrow(new org.springframework.security.access.AccessDeniedException("vip")).when(plans).requireFeature(owner,"guest.link.personal");
+        assertThrows(org.springframework.security.access.AccessDeniedException.class,()->service.submitRsvp(request("ATTENDING",1,"abcdefghijklmnop1234567890abcdef",null,false)));
+        verifyNoInteractions(guests,responses);
+    }
     @Test void disabledAndExpiredRsvpRejectWithoutCreatingRows() {
         policy(Map.of("rsvpEnabled",false));assertThrows(BusinessValidationException.class,()->service.submitRsvp(request("ATTENDING",1,null,null,false)));
         policy(Map.of("rsvpDeadline","2000-01-01"));assertThrows(BusinessValidationException.class,()->service.submitRsvp(request("ATTENDING",1,null,null,false)));
@@ -61,6 +85,13 @@ class RsvpPolicyTest {
     @Test void arbitraryGuestIdsCannotForgeARecipient() {
         var forged=new SubmitRsvpRequest(invitationId,guestId,"Guest QA","ATTENDING",1,false,null,null,null,null,null,false);
         assertThrows(BusinessValidationException.class,()->service.submitRsvp(forged));verifyNoInteractions(responses);
+    }
+    @Test void revokedGuestTokenCannotSubmitRsvpOrWishes() {
+        var guest = new GuestEntity(); guest.setInvitationId(invitationId); guest.setLinkRevokedAt(java.time.Instant.now());
+        when(guests.findByInviteToken("abcdefghijklmnop1234567890abcdef")).thenReturn(Optional.of(guest));
+        assertThrows(ResourceNotFoundException.class, () -> service.submitRsvp(request("ATTENDING", 1, "abcdefghijklmnop1234567890abcdef", null, false)));
+        assertThrows(ResourceNotFoundException.class, () -> service.submitRsvp(request("NONE", 0, "abcdefghijklmnop1234567890abcdef", null, true)));
+        verifyNoInteractions(responses);
     }
     @Test void eventsMustExistInThePublishedDocument() {
         policy(Map.of("sharedData",Map.of("events",List.of(Map.of("id","ceremony","title","Ceremony")))));

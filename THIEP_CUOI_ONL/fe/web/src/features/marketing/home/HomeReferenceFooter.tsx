@@ -1,3 +1,4 @@
+import { ContactLinks } from '../../../components/common/ContactLinks';
 import { ArrowRight, ArrowUp, BookOpen, MessageCircle } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { LoveaBrand } from '../LoveaBrand';
@@ -21,9 +22,7 @@ export function HomeReferenceFooter({ settings }: { settings?: PublicSettings | 
         <p>{settings?.tagline || 'Nền tảng tạo thiệp cưới online hiện đại, đơn giản và đầy cảm xúc.'}</p>
         <div className="flex flex-col items-start gap-2">
           <Link className="lovea-home-ref-footer-contact" to="/phap-ly?tab=contact"><MessageCircle size={16} aria-hidden="true" />Kết nối với Lovea</Link>
-          {settings?.supportPhone && <a className="lovea-home-ref-footer-contact" href={`tel:${settings.supportPhone.replace(/[^\d+]/g, '')}`}>{settings.supportPhone}</a>}
-          {settings?.supportEmail && <a className="lovea-home-ref-footer-contact break-all" href={`mailto:${settings.supportEmail}`}>{settings.supportEmail}</a>}
-          {settings?.zaloOaUrl && <a className="lovea-home-ref-footer-contact" href={settings.zaloOaUrl} target="_blank" rel="noopener noreferrer">Zalo hỗ trợ</a>}
+          <ContactLinks settings={settings} className="lovea-home-ref-footer-contact" />
         </div>
       </div>
       {groups.map((group, index) => <nav key={group.title} aria-labelledby={`home-footer-${index}`}><h2 id={`home-footer-${index}`}>{group.title}</h2><ul>{group.links.map(([label, to]) => <li key={label}><Link to={to}>{label}</Link></li>)}</ul></nav>)}

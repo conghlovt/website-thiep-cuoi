@@ -1,0 +1,4 @@
+- [x] Fix font and restore previous preview engine.
+- [x] Simplify detail layout and add mock usage stats.
+- [x] Remove superseded preview implementation.
+- [x] Verify desktop/mobile interactions, build, lint and graph.

@@ -106,7 +106,10 @@ public class AdminCommerceService {
     @Transactional(readOnly=true)
     public List<Map<String,Object>> publicCatalogPlans() { return list("SELECT configuration::text FROM pricing_plans WHERE code IN ('FREE','BASIC','VIP') AND COALESCE((configuration->>'active')::boolean,true) ORDER BY COALESCE((configuration->>'displayOrder')::integer,0),code").stream().map(packages::publicPlan).toList(); }
     @Transactional(readOnly=true)
-    public Map<String,Object> publicGeneral() { return settings("general",false); }
+    public Map<String,Object> publicGeneral() {
+        // Expose only the customer-facing policy from the private payment configuration.
+        return one("SELECT (general || jsonb_build_object('refundWindowDays', COALESCE(payments->'refundWindowDays','7'::jsonb)))::text FROM platform_settings WHERE id=1");
+    }
     @Transactional(readOnly=true)
     public List<PricingPlanResponse> publicPricingPlans() {
         return publicCatalogPlans().stream().map(p->new PricingPlanResponse((String)p.get("code"),(String)p.get("name"),money(p,"priceVnd",true),
@@ -123,6 +126,7 @@ public class AdminCommerceService {
                 SELECT jsonb_build_object(
                     'id',o.id,'orderCode',o.transaction_ref,'customerId',o.user_id,'invitationId',o.invitation_id,
                     'planCode',o.plan_code,'amountVnd',o.amount_vnd,'paymentFeeVnd',COALESCE(p.fee_vnd,0),
+                    'estimatedFeeVnd',round(o.amount_vnd * (o.receiver_snapshot->>'gatewayFeePercent')::numeric / 100),
                     'refundedAmountVnd',o.refunded_amount_vnd,'paymentStatus',o.payment_status,
                     'channel',COALESCE(p.channel,'VIETQR'),'transactionRef',COALESCE(p.transaction_ref,''),
                     'transferContent',o.transaction_ref,'bankName',COALESCE(o.receiver_snapshot->>'bankName',''),
@@ -313,7 +317,21 @@ public class AdminCommerceService {
         operations.actor();String reason=text(body,"reason",500,true);var next=new LinkedHashMap<String,Object>();
         for(String key:List.of("brandName","tagline","publicDomain","supportPhone","supportEmail","zaloOaUrl","freeWatermarkText"))next.put(key,text(body,key,key.equals("tagline")?500:255,key.equals("brandName")));
         String email=next.get("supportEmail").toString();if(!email.isEmpty() && !email.matches("[^\\s@]+@[^\\s@]+\\.[^\\s@]+"))throw bad("Email hỗ trợ không hợp lệ.");
-        validateUrl(next.get("zaloOaUrl").toString(),false);String domain=next.get("publicDomain").toString();if(!domain.isEmpty())validateUrl(domain.contains("://")?domain:"https://"+domain,true);
+        String zalo = next.get("zaloOaUrl").toString();
+        if (zalo.matches("0[0-9]{9}")) zalo = "https://zalo.me/" + zalo;
+        if (!zalo.isEmpty() && !zalo.matches("(?i)https://zalo\\.me/[a-z0-9._-]+/?(?:\\?[^#]*)?"))
+            throw bad("Nhập số Zalo 10 chữ số hoặc liên kết https://zalo.me/…");
+        validateUrl(zalo,false);
+        next.put("zaloOaUrl",zalo);
+        String domain = next.get("publicDomain").toString();
+        if (!domain.isEmpty()) {
+            String origin = domain.contains("://") ? domain : "https://" + domain;
+            validateUrl(origin,true);
+            var uri = URI.create(origin);
+            if (!Set.of("", "/").contains(uri.getRawPath()) || uri.getRawQuery()!=null || uri.getRawFragment()!=null
+                    || uri.getPort()==0 || uri.getPort()>65535)
+                throw bad("Chỉ nhập tên miền xuất bản, không kèm đường dẫn hoặc tham số.");
+        }
         next.put("maintenanceMode",bool(body,"maintenanceMode",false));settings("general",true);jdbc.update("UPDATE platform_settings SET general=?::jsonb,version=version+1,updated_at=CURRENT_TIMESTAMP WHERE id=1",write(next));operations.audit("GENERAL_SETTINGS_UPDATED","general",reason);
     }
     private static void validateUrl(String value,boolean allowLocal) {
@@ -374,7 +392,7 @@ public class AdminCommerceService {
             throw conflict("PAYMENT_PENDING: Hãy hoàn tất hoặc hủy đơn đang chờ thanh toán.");
         }
         BigDecimal amount=money(quote,"amountVnd",false);var receiver=settings("payments",false);
-        if(!receiverReady(receiver) || !(receiver.get("bankBin") instanceof String bin) || !bin.matches("[0-9]{6}") || !Boolean.TRUE.equals(receiver.get("sepayEnabled")))throw conflict("PAYMENT_VERIFICATION_FAILED: Kênh thanh toán chưa được cấu hình đầy đủ.");
+        if(!receiverReady(receiver) || !(receiver.get("bankBin") instanceof String bin) || !bin.matches("[0-9]{6}"))throw conflict("PAYMENT_VERIFICATION_FAILED: Cần đủ ngân hàng, mã BIN, số tài khoản và tên chủ tài khoản để tạo VietQR.");
         UUID id=UUID.randomUUID();String ref=Objects.toString(receiver.get("transferPrefix"),"TC")+id.toString().replace("-","").toUpperCase(Locale.ROOT);
         UUID version=jdbc.queryForObject("SELECT id FROM pricing_plan_versions WHERE plan_code=? AND version=?",UUID.class,code,((Number)selected.get("version")).longValue());
         selected.remove("version");Instant expires=Instant.now().plus(Duration.ofMinutes(Math.max(1,Math.min(120,orderExpirationMinutes))));
@@ -398,7 +416,9 @@ public class AdminCommerceService {
         Map<String,Object> receiver=row.get("receiver_snapshot") instanceof Map<?,?> map?read(write(map)):Map.of();
         boolean ready=receiverReady(receiver);String ref=Objects.toString(row.get("transaction_ref"),"");BigDecimal amount=money(row,"amount_vnd",true);
         String qr=null;if(ready && receiver.get("bankBin") instanceof String bin && bin.matches("[0-9]{6}") && amount.signum()>0 && row.get("payment_status").equals("PENDING"))qr="https://img.vietqr.io/image/"+bin+"-"+receiver.get("accountNumber")+"-compact2.png?amount="+amount.toPlainString()+"&addInfo="+encode(ref)+"&accountName="+encode(receiver.get("accountHolder").toString());
-        return new OrderResponse(id,UUID.fromString(row.get("user_id").toString()),row.get("invitation_id")==null?null:UUID.fromString(row.get("invitation_id").toString()),row.get("plan_code").toString(),amount,row.get("payment_status").toString(),ref,qr,ready?receiver.get("bankName").toString():null,ready?receiver.get("accountNumber").toString():null,ready?receiver.get("accountHolder").toString():null,ready?ref:null,instant(row.get("created_at")),instant(row.get("expires_at")),Objects.toString(row.get("order_type"),"PURCHASE"),Objects.toString(row.get("previous_plan"),null),Objects.toString(row.get("currency"),"VND"));
+        return new OrderResponse(id,UUID.fromString(row.get("user_id").toString()),row.get("invitation_id")==null?null:UUID.fromString(row.get("invitation_id").toString()),row.get("plan_code").toString(),amount,row.get("payment_status").toString(),ref,qr,ready?receiver.get("bankName").toString():null,ready?receiver.get("accountNumber").toString():null,ready?receiver.get("accountHolder").toString():null,ready?ref:null,instant(row.get("created_at")),instant(row.get("expires_at")),Objects.toString(row.get("order_type"),"PURCHASE"),Objects.toString(row.get("previous_plan"),null),Objects.toString(row.get("currency"),"VND"),
+                receiver.get("refundWindowDays") instanceof Number days ? days.intValue() : null,
+                Boolean.FALSE.equals(receiver.get("sepayEnabled")));
     }
     private static String encode(String value){return URLEncoder.encode(value,StandardCharsets.UTF_8);}
     private String staleTerms(Map<String,Object> order) {
@@ -438,6 +458,7 @@ public class AdminCommerceService {
             else if(!payment.isEmpty())outcome=ref.equals(payment.getFirst().get("transaction_ref"))?"DUPLICATE_PAYMENT":"ALREADY_PAID";
             else if(!"PENDING".equals(order.get("payment_status")))outcome="ORDER_NOT_PENDING";
             else if(instant(order.get("expires_at"))!=null && !instant(order.get("expires_at")).isAfter(Instant.now()))outcome="ORDER_EXPIRED";
+            else if(Boolean.FALSE.equals(target.get("sepayEnabled")))outcome="MANUAL_REVIEW";
             else if(staleTerms(order)!=null)outcome=staleTerms(order);
             else {
                 var confirmation=new LinkedHashMap<String,Object>();confirmation.put("transactionRef",ref);confirmation.put("receivedAmountVnd",amount);confirmation.put("receiverAccount",receiver);confirmation.put("evidence","SePay verified event "+event);confirmation.put("reason","SEPAY_VERIFIED_EVENT");

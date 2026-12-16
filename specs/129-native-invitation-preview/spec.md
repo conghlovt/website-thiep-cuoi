@@ -1,0 +1,1 @@
+Restore native invitation interactions: L53 blue envelope opens as a coherent cover; detail preview uses manual native interaction, replay and full preview. Remove injected RSVP/wish toolbar and replacement response modal from all shared guest routes. Bind existing native RSVP forms to the public API and retain guestbook and floating wishes. Preview forms never persist real data.

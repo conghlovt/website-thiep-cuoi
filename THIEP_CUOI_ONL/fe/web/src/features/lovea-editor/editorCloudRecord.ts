@@ -23,7 +23,7 @@ export function readCanvas(editorData?: string): CanvasSnapshot | null {
     if (!stringFields(settings, ['pageName', 'customSlug', 'audioKey', 'audioTitle', 'audioUrl', 'guestGreetingPlaceholder'])
       || !statuses.has(settings.status as LoveaPageStatus) || typeof settings.autoScroll !== 'boolean' || typeof settings.showBottomToolbar !== 'boolean'
       || !['envelope', 'direct'].includes(String(settings.openingEffect)) || !['none', 'hearts', 'petals', 'sparkles'].includes(String(settings.snowflakeEffect))
-      || !Array.isArray(settings.qrBankAccounts) || !settings.qrBankAccounts.every(bank => plain(bank) && stringFields(bank, ['id', 'bankName', 'accountNumber', 'accountHolder']) && ['groom', 'bride'].includes(String(bank.role)))) return null;
+      || !Array.isArray(settings.qrBankAccounts) || !settings.qrBankAccounts.every(bank => plain(bank) && stringFields(bank, ['id', 'bankName', 'accountNumber', 'accountHolder']) && (bank.bankBin === undefined || text(bank.bankBin)) && ['groom', 'bride'].includes(String(bank.role)))) return null;
     if (settings.sharedData !== undefined) {
       const shared = settings.sharedData;
       if (!plain(shared) || !stringFields(shared, ['groomName', 'brideName', 'weddingDate', 'ceremonyTime', 'receptionTime', 'venueName', 'venueAddress', 'mapUrl'])

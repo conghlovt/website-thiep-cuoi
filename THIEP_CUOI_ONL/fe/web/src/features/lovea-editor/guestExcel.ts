@@ -1,12 +1,37 @@
+import excelUrl from 'exceljs/dist/exceljs.min.js?url';
 import type { GuestInput } from '../../services/guestService';
 import { createGuestCsv, parseGuestCsv, MAX_GUEST_FILE_BYTES, MAX_GUEST_IMPORT_ROWS } from './guestCsv';
+
+type ExcelLibrary = typeof import('exceljs');
+let excel: Promise<ExcelLibrary> | undefined;
+
+// ExcelJS ships a standalone browser distribution. Load it only for XLSX operations.
+function loadExcel() {
+  if (!excel) {
+    excel = new Promise<ExcelLibrary>((resolve, reject) => {
+      const script = document.createElement('script');
+      script.src = excelUrl;
+      script.onload = () => {
+        const lib = (window as Window & { ExcelJS?: ExcelLibrary }).ExcelJS;
+        if (lib?.Workbook) resolve(lib);
+        else reject(new Error('Không khởi tạo được thư viện Excel.'));
+      };
+      script.onerror = () => reject(new Error('Không tải được thư viện Excel. Vui lòng thử lại.'));
+      document.head.append(script);
+    }).catch(error => {
+      excel = undefined;
+      throw error;
+    });
+  }
+  return excel;
+}
 
 /** Lazy, data-only spreadsheet I/O. Formulas and external hyperlinks are never evaluated. */
 export async function readGuestFile(file: File): Promise<GuestInput[]> {
   if(file.size>MAX_GUEST_FILE_BYTES)throw new Error('Tệp tối đa 2 MB; mỗi lần nhập tối đa 500 khách mời.');
   if(/\.csv$/i.test(file.name))return parseGuestCsv(await file.text());
   if(!/\.xlsx$/i.test(file.name))throw new Error('Chọn tệp Excel .xlsx hoặc CSV UTF-8.');
-  const {default:ExcelJS}=await import('exceljs');
+  const ExcelJS = await loadExcel();
   const book=new ExcelJS.Workbook();await book.xlsx.load(await file.arrayBuffer());
   const sheet=book.worksheets[0];if(!sheet)throw new Error('Tệp Excel không có trang dữ liệu.');
   if(sheet.rowCount>MAX_GUEST_IMPORT_ROWS+1||sheet.columnCount>20)throw new Error('Mỗi lần nhập tối đa 500 khách mời và 20 cột.');
@@ -25,7 +50,7 @@ export async function readGuestFile(file: File): Promise<GuestInput[]> {
   const csv=createGuestCsv(rows[0],rows.slice(1));return parseGuestCsv(csv);
 }
 export async function downloadGuestWorkbook(headers: string[],rows: (string|number|boolean|null)[][],name:string) {
-  const {default:ExcelJS}=await import('exceljs');const book=new ExcelJS.Workbook();
+  const ExcelJS = await loadExcel();const book=new ExcelJS.Workbook();
   const sheet=book.addWorksheet('Khách mời');sheet.addRow(headers);
   for(const row of rows)sheet.addRow(row.map(cell=>cell??''));
   sheet.getRow(1).font={bold:true};sheet.views=[{state:'frozen',ySplit:1}];

@@ -1,0 +1,582 @@
+{
+  "passed": true,
+  "network": "real public HTTP API + disposable PostgreSQL schema; no authenticated reads/writes and no fulfilled route mocks",
+  "origin": "http://127.0.0.1:5383",
+  "viewports": [
+    1440,
+    390
+  ],
+  "template": {
+    "id": "01520d37-7478-41e2-a2ec-56499376b09f",
+    "code": "LV-01520D37",
+    "slug": "kiem-thu-mau-thiep-du-lieu-that-1796661964187"
+  },
+  "checks": [
+    {
+      "name": "Unauthenticated public plans/config/catalog, generated HTML and uploaded image come from actual HTTP API and PostgreSQL fixture",
+      "passed": true
+    },
+    {
+      "name": "Pricing 1440 renders current 299000 VND Premium offer and server storage term",
+      "passed": true
+    },
+    {
+      "name": "Homepage 1440 reflects persisted brand, tagline and support contacts from public config",
+      "passed": true
+    },
+    {
+      "name": "Catalog/preview 1440 selects the newly published template and renders actual generated document nodes/image without overflow or authentication",
+      "passed": true
+    },
+    {
+      "name": "Pricing 390 renders current 299000 VND Premium offer and server storage term",
+      "passed": true
+    },
+    {
+      "name": "Homepage 390 reflects persisted brand, tagline and support contacts from public config",
+      "passed": true
+    },
+    {
+      "name": "Catalog/preview 390 selects the newly published template and renders actual generated document nodes/image without overflow or authentication",
+      "passed": true
+    },
+    {
+      "name": "Real successful catalog response with unmatched search shows truthful empty results",
+      "passed": true
+    }
+  ],
+  "transportChecks": [
+    {
+      "name": "Aborted pricing request displays error with zero fabricated offer cards; explicit retry loads real current plans",
+      "passed": true,
+      "mechanism": "Playwright route.abort only; retry uses the real server"
+    },
+    {
+      "name": "Aborted catalog request displays error with no seeded fallback cards; explicit retry loads the actual generated template",
+      "passed": true,
+      "mechanism": "Playwright route.abort only; retry uses the real server"
+    }
+  ],
+  "layouts": [
+    {
+      "label": "pricing 1440",
+      "viewport": 1440,
+      "width": 1440
+    },
+    {
+      "label": "homepage 1440",
+      "viewport": 1440,
+      "width": 1440
+    },
+    {
+      "label": "catalog 1440",
+      "viewport": 1440,
+      "width": 1440
+    },
+    {
+      "label": "generated iframe 1440",
+      "viewport": 450,
+      "width": 450
+    },
+    {
+      "label": "preview 1440",
+      "viewport": 1440,
+      "width": 1440
+    },
+    {
+      "label": "pricing 390",
+      "viewport": 390,
+      "width": 390
+    },
+    {
+      "label": "homepage 390",
+      "viewport": 390,
+      "width": 390
+    },
+    {
+      "label": "catalog 390",
+      "viewport": 390,
+      "width": 390
+    },
+    {
+      "label": "generated iframe 390",
+      "viewport": 318,
+      "width": 318
+    },
+    {
+      "label": "preview 390",
+      "viewport": 390,
+      "width": 390
+    },
+    {
+      "label": "real empty filtered catalog mobile",
+      "viewport": 390,
+      "width": 390
+    }
+  ],
+  "apiResponses": [
+    {
+      "phase": "real public API",
+      "path": "/api/v1/platform/plans",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real public API",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real public API",
+      "path": "/api/v1/templates/admin-catalog",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 1440",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 1440",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 1440",
+      "path": "/api/v1/templates/admin-catalog",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 1440",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 1440",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 1440",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 1440",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 1440",
+      "path": "/api/v1/platform/plans",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 1440",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 1440",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 1440",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 1440",
+      "path": "/api/v1/templates/admin-catalog",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 1440",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 1440",
+      "path": "/api/v1/platform/plans",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 1440",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 1440",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 1440",
+      "path": "/api/v1/templates/admin-catalog",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 1440",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 1440",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 1440",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 1440",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 1440",
+      "path": "/api/v1/templates/admin-catalog",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 1440",
+      "path": "/api/v1/templates/media/22d3a396-f5af-47cb-a280-1424eced35fd",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 1440",
+      "path": "/api/v1/templates/01520d37-7478-41e2-a2ec-56499376b09f/document",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 1440",
+      "path": "/api/v1/templates/media/22d3a396-f5af-47cb-a280-1424eced35fd",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 1440",
+      "path": "/api/v1/templates/admin-catalog",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 1440",
+      "path": "/api/v1/templates/media/22d3a396-f5af-47cb-a280-1424eced35fd",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 1440",
+      "path": "/api/v1/templates/01520d37-7478-41e2-a2ec-56499376b09f/document",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 1440",
+      "path": "/api/v1/templates/media/22d3a396-f5af-47cb-a280-1424eced35fd",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 390",
+      "path": "/api/v1/templates/admin-catalog",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 390",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 390",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 390",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 390",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 390",
+      "path": "/api/v1/platform/plans",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 390",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 390",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 390",
+      "path": "/api/v1/templates/admin-catalog",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 390",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 390",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 390",
+      "path": "/api/v1/platform/plans",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 390",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 390",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 390",
+      "path": "/api/v1/templates/admin-catalog",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 390",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 390",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 390",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 390",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 390",
+      "path": "/api/v1/templates/admin-catalog",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 390",
+      "path": "/api/v1/templates/media/22d3a396-f5af-47cb-a280-1424eced35fd",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 390",
+      "path": "/api/v1/templates/01520d37-7478-41e2-a2ec-56499376b09f/document",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 390",
+      "path": "/api/v1/templates/media/22d3a396-f5af-47cb-a280-1424eced35fd",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 390",
+      "path": "/api/v1/templates/admin-catalog",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 390",
+      "path": "/api/v1/templates/media/22d3a396-f5af-47cb-a280-1424eced35fd",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 390",
+      "path": "/api/v1/templates/01520d37-7478-41e2-a2ec-56499376b09f/document",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "real UI 390",
+      "path": "/api/v1/templates/media/22d3a396-f5af-47cb-a280-1424eced35fd",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "explicit transport abort",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "explicit transport abort",
+      "path": "/api/v1/templates/admin-catalog",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "explicit transport abort",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "explicit transport abort",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "explicit transport abort",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "explicit transport abort",
+      "path": "/api/v1/platform/plans",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "explicit transport abort",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "explicit transport abort",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "explicit transport abort",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "explicit transport abort",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "explicit transport abort",
+      "path": "/api/v1/templates/admin-catalog",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "explicit transport abort",
+      "path": "/api/v1/templates/media/22d3a396-f5af-47cb-a280-1424eced35fd",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "explicit transport abort",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "explicit transport abort",
+      "path": "/api/v1/templates/admin-catalog",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "explicit transport abort",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "explicit transport abort",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "explicit transport abort",
+      "path": "/api/v1/platform/config",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "phase": "explicit transport abort",
+      "path": "/api/v1/templates/admin-catalog",
+      "method": "GET",
+      "status": 200
+    }
+  ],
+  "runtimeErrors": []
+}

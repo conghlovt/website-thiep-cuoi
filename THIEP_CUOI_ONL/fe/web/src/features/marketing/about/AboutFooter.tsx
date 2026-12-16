@@ -1,3 +1,5 @@
+import type { PublicSettings } from '../../../services/usePublicPlatform';
+import { ContactLinks } from '../../../components/common/ContactLinks';
 import { Globe2, MessageCircle } from "lucide-react";
 import { Link } from "react-router-dom";
 import { LoveaBrand } from "../LoveaBrand";
@@ -32,7 +34,7 @@ const footerGroups = [
   },
 ];
 
-export function AboutFooter() {
+export function AboutFooter({ settings }: { settings?: PublicSettings | null }) {
   return (
     <footer className="lovea-footer lovea-about-footer" data-lovea-region="R13">
       <div className="lovea-about-footer-inner">
@@ -41,7 +43,7 @@ export function AboutFooter() {
             <LoveaBrand />
           </Link>
           <p>
-            Nền tảng tạo thiệp cưới online hiện đại, đơn giản và đầy cảm xúc.
+            {settings?.tagline || 'Nền tảng tạo thiệp cưới online hiện đại, đơn giản và đầy cảm xúc.'}
           </p>
           <small>© {copyrightYear} Lovea. All rights reserved.</small>
         </div>
@@ -72,6 +74,7 @@ export function AboutFooter() {
             <MessageCircle size={17} strokeWidth={1.65} aria-hidden="true" />
             Liên hệ Lovea
           </Link>
+          <div className="flex flex-col gap-2"><ContactLinks settings={settings} /></div>
           <p className="lovea-about-footer-language" lang="vi">
             <Globe2 size={15} strokeWidth={1.65} aria-hidden="true" />
             Tiếng Việt

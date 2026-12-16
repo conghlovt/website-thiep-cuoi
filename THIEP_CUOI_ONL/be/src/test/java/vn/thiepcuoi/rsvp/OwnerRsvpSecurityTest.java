@@ -25,6 +25,8 @@ import vn.thiepcuoi.rsvp.controller.RsvpController;
 import vn.thiepcuoi.rsvp.entity.GuestResponseEntity;
 import vn.thiepcuoi.rsvp.repository.GuestResponseRepository;
 import vn.thiepcuoi.rsvp.service.RsvpService;
+import vn.thiepcuoi.user.entity.UserEntity;
+import vn.thiepcuoi.user.repository.UserRepository;
 
 import java.util.List;
 import java.util.Map;
@@ -46,11 +48,12 @@ class OwnerRsvpSecurityTest {
     @Configuration @EnableWebMvc @Import({SecurityConfig.class, RsvpController.class, GlobalExceptionHandler.class})
     static class TestConfig {
         @Bean JwtService jwt() { return mock(JwtService.class); }
-        @Bean JwtAuthenticationFilter jwtFilter(JwtService jwt) { return new JwtAuthenticationFilter(jwt); }
+        @Bean UserRepository users() { return mock(UserRepository.class); }
+        @Bean JwtAuthenticationFilter jwtFilter(JwtService jwt, UserRepository users) { return new JwtAuthenticationFilter(jwt, users, org.mockito.Mockito.mock(vn.thiepcuoi.common.security.RevokedCustomerTokens.class)); }
         @Bean GuestResponseRepository responses() { return mock(GuestResponseRepository.class); }
         @Bean WeddingInvitationRepository invitations() { return mock(WeddingInvitationRepository.class); }
         @Bean RsvpService rsvp(GuestResponseRepository responses, WeddingInvitationRepository invitations) {
-            return new RsvpService(responses, invitations, mock(vn.thiepcuoi.guest.repository.GuestRepository.class), new tools.jackson.databind.ObjectMapper());
+            return new RsvpService(responses, invitations, mock(vn.thiepcuoi.guest.repository.GuestRepository.class), new tools.jackson.databind.ObjectMapper(), mock(vn.thiepcuoi.plan.PlanEntitlementService.class));
         }
     }
 
@@ -63,6 +66,10 @@ class OwnerRsvpSecurityTest {
         var jwt = context.getBean(JwtService.class);
         when(jwt.validateToken("owner-test-token")).thenReturn(true); when(jwt.extractUserId("owner-test-token")).thenReturn(OWNER);
         when(jwt.validateToken("other-test-token")).thenReturn(true); when(jwt.extractUserId("other-test-token")).thenReturn(OTHER);
+        for (UUID id : List.of(OWNER, OTHER)) {
+            var account = new UserEntity(); account.setId(id); account.setRole("USER");
+            when(context.getBean(UserRepository.class).findById(id)).thenReturn(Optional.of(account));
+        }
         var invitations = context.getBean(WeddingInvitationRepository.class);
         var invitation = new WeddingInvitationEntity(); invitation.setUserId(OWNER);
         invitation.setPublished(true);

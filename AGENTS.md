@@ -101,6 +101,13 @@ specify check
 specify integration list
 ```
 
+## Security audit
+
+- Tự động áp dụng skill [security-audit](.agents/skills/security-audit/SKILL.md) sau mỗi đợt viết hoặc sửa mã nguồn, trước khi báo hoàn thành; người dùng không cần gọi skill riêng.
+- Đọc hướng dẫn skill và dùng quy trình diff review trong `.agents/skills/security-audit/DIFF-REVIEW.md` để rà soát các thay đổi mã của nhiệm vụ, cùng ngữ cảnh cần thiết. Không coi đây là kiểm toán toàn bộ dự án; chỉ thực hiện kiểm toán toàn diện khi người dùng yêu cầu.
+- Xử lý các vấn đề bảo mật xác thực được trong phạm vi công việc, kiểm tra lại sau khi sửa, và báo rõ phát hiện, giới hạn kiểm tra hoặc lý do chưa thể hoàn tất rà soát. Không kết luận không có vấn đề nếu bước rà soát không chạy thành công.
+- Giữ nguyên các thay đổi có sẵn của người dùng và không tự gửi báo cáo ra dịch vụ bên ngoài. Các yêu cầu về kiểm thử, Graphify và Spec Kit vẫn áp dụng.
+
 ## graphify
 
 ### Quy tắc dùng bản đồ chung cho Codex và Gemini

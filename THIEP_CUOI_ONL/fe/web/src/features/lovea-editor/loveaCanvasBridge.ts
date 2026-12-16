@@ -1,10 +1,9 @@
 import { getLoveaSourceTemplateElement } from '../../utils/loveaIdentity';
-import { weddingPhotoRole } from './weddingPhotoRoles';
+import { weddingPhotoLabels, weddingPhotoRole } from './weddingPhotoRoles';
 import reviewedWeddingPhotos from './reviewedWeddingPhotos.json';
 import { resolveEditorImageUrl, resolveEditorDesignImages } from './editorMedia';
 import { eventBoundSharedData } from './editorBindings';
 import { syncEditorCountdown } from './editorCountdown';
-import { applyEditorNodeMotion } from './nodeMotionRuntime';
 import { googleWeddingCalendarUrl, isWeddingDate, weddingIcs, synchronizeEventDates, weddingLunarLabel, selectedWeddingEvent, weddingEventInstant } from './editorEvents';
 import {getWeddingCoverV5} from '../invitation/weddingCoverV5';
 import { sourceNameRole } from './editorFieldCatalog';
@@ -407,10 +406,11 @@ export function getNodeElements(doc: Document, nodeId: string): {
   mapContainerEl: HTMLElement | null;
   qrBoxEl: HTMLElement | null;
 } {
-  const matches = Array.from(
-    doc.querySelectorAll<HTMLElement>(`[data-node-id="${CSS.escape(nodeId)}"]`)
-  );
-  if (matches.length === 0) {
+  return readNodeElements(doc.querySelector<HTMLElement>(`[data-node-id="${CSS.escape(nodeId)}"]`));
+}
+
+function readNodeElements(element: HTMLElement | null) {
+  if (!element) {
     return {
       outerEl: null,
       componentEl: null,
@@ -422,7 +422,7 @@ export function getNodeElements(doc: Document, nodeId: string): {
     };
   }
 
-  let outerEl = matches[0];
+  let outerEl = element;
   // Trong một số mẫu (như simple-map-container), thẻ có position:absolute nằm ở parentElement của [data-transition-key][data-node-id]
   if (
     outerEl.style.position !== 'absolute' &&
@@ -598,6 +598,148 @@ export function resolveTextVerticalOverlaps(doc: Document): void {
   resolveAllTemplateCollisions(doc);
 }
 
+/** Keep C42's personalized names inside the clear space alongside its portraits. */
+function fitC42PersonalizedNames(doc: Document, overrides: Record<string, LoveaNodeOverride>): void {
+  const slots: Record<string, { left?: number; width?: number }> = {
+    gGIGEA6OsO: {}, qwGJp4zhBD: {}, nH7HtbJpq4: {}, JBgwRLwkbL: {},
+    Z5yYxBQgzB: { left: 2, width: 186 }, PKNdPfREuu: { left: 348, width: 148 },
+  };
+  for (const [id, slot] of Object.entries(slots)) {
+    const override = overrides[id];
+    if (!override?.text || override.hidden || override.left !== undefined || override.width !== undefined) continue;
+    const box = doc.querySelector<HTMLElement>(`.text-box-component[data-node-id="${id}"]`);
+    const text = box?.querySelector<HTMLElement>('[contenteditable]');
+    if (!box || !text) continue;
+    if (slot.left !== undefined) box.style.left = `${slot.left}px`;
+    if (slot.width !== undefined) box.style.width = `${slot.width}px`;
+    const original = doc.createElement('div');
+    original.setAttribute('style', text.getAttribute('data-cl-orig-style') || '');
+    const requestedSize = parseFloat(override.fontSize || original.style.fontSize || '');
+    const baseSize = Number.isFinite(requestedSize) ? Math.min(160, Math.max(12, requestedSize)) : 24;
+    text.style.whiteSpace = 'normal';
+    text.style.wordBreak = 'normal';
+    text.style.overflowWrap = 'anywhere';
+    text.style.fontSize = `${baseSize}px`;
+    if (text.scrollHeight > baseSize * 2.7) {
+      let low = 12, high = baseSize;
+      for (let i = 0; i < 9; i += 1) {
+        const size = (low + high) / 2;
+        text.style.fontSize = `${size}px`;
+        if (text.scrollHeight > size * 2.7) high = size;
+        else low = size;
+      }
+      text.style.fontSize = `${low}px`;
+    }
+  }
+}
+
+export function isLongSynchronizedName(value: string, names: string[]): boolean {
+  if (!value || value.length > 512) return false;
+  const normalized = value.trim().toLocaleLowerCase();
+  if (normalized.length > 30 && names.includes(normalized)) return true;
+  const isPair = (first: string, second: string) => {
+    if (!normalized.startsWith(first) || !normalized.endsWith(second) || normalized.length <= first.length + second.length) return false;
+    const separator = normalized.slice(first.length, normalized.length - second.length);
+    const token = separator.trim();
+    return token === '&' || token === '+' || token === '-' || (!token && separator.includes('\n'));
+  };
+  return names.length === 2 && names[0] !== names[1] && (isPair(names[0], names[1]) || isPair(names[1], names[0]));
+}
+
+/** Fit long synchronized couple names while leaving other text and artwork untouched. */
+function fitLongSynchronizedNames(doc: Document, overrides: Record<string, LoveaNodeOverride>, settings?: LoveaPageSettings, slug?: string): void {
+  const names = [settings?.sharedData?.groomName, settings?.sharedData?.brideName]
+    .map(name => name?.trim().toLocaleLowerCase()).filter((name): name is string => !!name);
+  if (!names.some(name => name.length > 30)) return;
+  for (const [id, override] of Object.entries(overrides)) {
+    if (override.hidden || !override.text || !isLongSynchronizedName(override.text, names)) continue;
+    const box = doc.querySelector<HTMLElement>(`.text-box-component[data-node-id="${CSS.escape(id)}"]`);
+    const text = box?.querySelector<HTMLElement>('[contenteditable]');
+    if (!box || !text) continue;
+    // C122 places the original short names on either side of the ampersand.
+    // Long replacements must stay within those two separate columns.
+    if (slug === 'thiep-cuoi-122' && override.left === undefined && override.width === undefined) {
+      if (id === 'vFlbIwbvQF') { box.style.left = '0px'; box.style.width = '205px'; }
+      if (id === 'QZkDGxi4Jw') { box.style.left = '280px'; box.style.width = '220px'; }
+    }
+    if (slug === 'thiep-cuoi-43' && override.left === undefined && override.width === undefined) {
+      if (id === 'qIIt9TOXTj') { box.style.left = '25px'; box.style.width = '178px'; }
+      if (id === 'a4FcmC9IT0') { box.style.left = '295px'; box.style.width = '178px'; }
+    }
+    if (slug === 'thiep-cuoi-52' && id === '8vY2cUil6y' && override.left === undefined && override.width === undefined) {
+      box.style.left = '4px'; box.style.width = '227px';
+    }
+    if (slug === 'thiep-cuoi-117' && id === 'wGk0GJqtnt' && override.left === undefined && override.width === undefined) {
+      box.style.width = '350px';
+    }
+    if (slug === 'thiep-cuoi-23' && id === 'FuZOaq8kuY' && override.left === undefined && override.width === undefined && override.top === undefined) {
+      box.style.left = '10px'; box.style.width = '194px'; box.style.top = '907px';
+    }
+    if (slug === 'thiep-cuoi-48' && id === 'ZJ2fiWLKI1' && override.left === undefined && override.width === undefined) {
+      box.style.width = '220px';
+    }
+    if (slug === 'thiep-cuoi-101' && ['XDTQBNkalD', 'jYfOdrlVWk'].includes(id) && override.left === undefined && override.width === undefined) {
+      box.style.left = '65px'; box.style.width = '370px';
+    }
+    if (slug === 'thiep-cuoi-46' && override.left === undefined && override.width === undefined) {
+      if (id === 'Mfku3HbDcr') box.style.width = '220px';
+      if (id === 'gn0hgVmVaD') { box.style.left = '260px'; box.style.width = '237px'; }
+    }
+    if (slug === 'thiep-cuoi-62' && id === 'ajyg5_dnWC' && override.left === undefined && override.width === undefined) {
+      box.style.left = '135px'; box.style.width = '168px';
+    }
+    if (slug === 'thiep-cuoi-85' && id === 'cge1zZ_xLd' && override.left === undefined && override.width === undefined) {
+      box.style.left = '86px'; box.style.width = '410px';
+    }
+    if (slug === 'thiep-cuoi-63' && id === 'WhHb_jgS9G' && override.left === undefined && override.width === undefined) {
+      box.style.left = '160px'; box.style.width = '140px';
+    }
+    if (slug === 'thiep-cuoi-123' && id === 'B7QU-HwZut' && override.left === undefined && override.width === undefined) {
+      box.style.left = '135px'; box.style.width = '185px';
+    }
+    if (slug === 'thiep-cuoi-138' && ['5z3UIndkmc', 'UIb3ADLSHK'].includes(id)) {
+      if (override.left === undefined && override.width === undefined) { box.style.left = '20px'; box.style.width = '460px'; }
+      if (override.lineHeight === undefined) text.style.lineHeight = '1.2';
+    }
+    if (slug === 'thiep-cuoi-61' && id === 'fHygYzN2B6' && override.top === undefined) {
+      box.style.top = '1868px';
+    }
+    const original = doc.createElement('div'); original.setAttribute('style', text.getAttribute('data-cl-orig-style') || '');
+    const requested = parseFloat(override.fontSize || original.style.fontSize || '');
+    const limit = slug === 'thiep-cuoi-50' && id === 'xCRtByonvb' ? 36
+      : slug === 'thiep-cuoi-59' && id === 'FB9fusYAlw' ? 24 : 160;
+    const base = Number.isFinite(requested) ? Math.min(limit, Math.max(12, requested)) : 24;
+    text.style.whiteSpace = 'normal'; text.style.wordBreak = 'normal'; text.style.overflowWrap = 'anywhere'; text.style.fontSize = `${base}px`;
+    if (text.scrollHeight <= base * 2.7) continue;
+    let low = 12, high = base;
+    for (let i = 0; i < 9; i += 1) {
+      const size = (low + high) / 2; text.style.fontSize = `${size}px`;
+      if (text.scrollHeight > size * 2.7) high = size; else low = size;
+    }
+    text.style.fontSize = `${low}px`;
+  }
+}
+
+const c55CalendarTop = new WeakMap<HTMLElement, string>();
+function fitC55Calendar(doc: Document, overrides: Record<string, LoveaNodeOverride>, settings?: LoveaPageSettings): void {
+  const calendar = doc.querySelector<HTMLElement>('[data-node-id="4uFnBy_I7S"][style*="position"]');
+  const name = doc.querySelector<HTMLElement>('.text-box-component[data-node-id="27m6dHNm-_"]');
+  const text = name?.querySelector<HTMLElement>('[contenteditable]');
+  if (!calendar || !name || !text || overrides['4uFnBy_I7S']?.top !== undefined) return;
+  if (!c55CalendarTop.has(calendar)) c55CalendarTop.set(calendar, calendar.style.top);
+  const originalTop = c55CalendarTop.get(calendar)!;
+  calendar.style.top = originalTop;
+  const names = [settings?.sharedData?.groomName, settings?.sharedData?.brideName]
+    .map(value => value?.trim().toLocaleLowerCase()).filter((value): value is string => !!value);
+  const override = overrides['27m6dHNm-_'];
+  if (!override?.text || !names.some(value => value.length > 30) || !isLongSynchronizedName(override.text, names)) return;
+  text.style.lineHeight = '1';
+  const start = parseFloat(originalTop);
+  if (!Number.isFinite(start)) return;
+  const shift = Math.max(0, name.offsetTop + name.offsetHeight + 3 - start);
+  if (shift <= 12) calendar.style.top = `${start + shift}px`;
+}
+
 /**
  * Trích xuất thông tin Tháng, Năm, Ngày cưới có gắn trái tim từ `.calendar.componentBOX`
  */
@@ -658,6 +800,12 @@ export function updateCalendarElementDOM(
   const safeMonth = month;
   const safeYear = year;
   const activeDays = selectedDays || [];
+  const heading = calendarBoxEl.querySelector<HTMLElement>('[data-cl-calendar-heading]');
+  if (heading) {
+    heading.textContent = `THÁNG ${safeMonth} · ${safeYear}`;
+    heading.closest('[data-cl-complete-calendar]')?.setAttribute('aria-label',
+      `Lịch tháng ${safeMonth} năm ${safeYear}${activeDays.length ? ', ngày cưới ' + activeDays.join(', ') : ''}`);
+  }
   const totalDays = new Date(safeYear, safeMonth, 0).getDate();
   const firstDayDow = new Date(safeYear, safeMonth - 1, 1).getDay();
   const sundayFirst = (calendarBoxEl.matches('.calendar') ? calendarBoxEl : calendarBoxEl.querySelector<HTMLElement>('.calendar'))?.dataset.clWeekStartsOn === 'sunday';
@@ -724,9 +872,33 @@ export function updateCalendarElementDOM(
 /**
  * Hiển thị Popup Hộp Quà Mừng Cưới (Mã QR Cô Dâu & Chú Rể) ngay bên trong thiệp
  */
-/** Legacy document compatibility: gifting is retired and never opens a modal. */
-export function openLoveaGiftQrModal(doc: Document, _settings?: LoveaPageSettings): void {
-  doc.querySelectorAll('.qr-box-component,[data-cl-gift-modal],#lovea-gift-qr-modal-overlay').forEach(node=>node.remove());
+/** Remove stale modal overlays without deleting the original gift element. */
+export function openLoveaGiftQrModal(doc: Document, settings?: LoveaPageSettings): void {
+  doc.querySelectorAll('[data-cl-gift-modal],#lovea-gift-qr-modal-overlay').forEach(node=>node.remove());
+  const previousFocus = doc.activeElement instanceof doc.defaultView!.HTMLElement ? doc.activeElement : null;
+  const overlay = doc.createElement('div');
+  overlay.id = GIFT_MODAL_ID;
+  overlay.dataset.clGiftModal = 'true';
+  overlay.setAttribute('role', 'dialog');
+  overlay.setAttribute('aria-modal', 'true');
+  overlay.setAttribute('aria-label', 'Hộp quà mừng cưới');
+  overlay.style.cssText = 'position:fixed;inset:0;z-index:2147483000;background:rgba(30,15,20,.7);display:flex;align-items:center;justify-content:center;padding:16px;font:14px system-ui,sans-serif;';
+  const panel = doc.createElement('div');
+  panel.style.cssText = 'background:#fffaf8;color:#38221c;border-radius:16px;padding:20px;width:min(100%,420px);max-height:90vh;overflow:auto;text-align:center;';
+  const heading = doc.createElement('h2'); heading.textContent = 'Hộp quà mừng cưới'; panel.append(heading);
+  const accounts = (settings?.qrBankAccounts || []).filter(account => /^\/api\/v1\/media\/[a-f0-9-]{36}\/content$/i.test(account.qrImageUrl || ''));
+  if (!accounts.length) { const empty = doc.createElement('p'); empty.textContent = 'Thiệp này chưa được cấu hình mã QR nhận mừng cưới.'; panel.append(empty); }
+  for (const account of accounts) {
+    const section = doc.createElement('section');
+    const label = doc.createElement('h3'); label.textContent = account.role === 'bride' ? 'Cô dâu' : 'Chú rể'; section.append(label);
+    const img = doc.createElement('img'); img.src = resolveEditorImageUrl(account.qrImageUrl!); img.alt = `Mã QR ${label.textContent}`; img.style.cssText = 'display:block;width:min(180px,100%);height:auto;margin:auto;'; section.append(img);
+    panel.append(section);
+  }
+  const dismiss = () => { overlay.remove(); if (previousFocus?.isConnected) previousFocus.focus(); };
+  const close = doc.createElement('button'); close.type = 'button'; close.textContent = 'Đóng'; close.style.cssText = 'margin-top:16px;padding:10px 24px;cursor:pointer;'; close.onclick = dismiss; panel.append(close);
+  overlay.append(panel); overlay.addEventListener('click', event => { if (event.target === overlay) dismiss(); });
+  overlay.addEventListener('keydown', event => { if (event.key === 'Escape') dismiss(); else if (event.key === 'Tab') { event.preventDefault(); close.focus(); } });
+  doc.body.append(overlay); close.focus();
 }
 
 export function injectLoveaEditorStyles(
@@ -744,8 +916,8 @@ export function injectLoveaEditorStyles(
   ensureLoveaWebfontsLoaded(doc);
 
   const isAnimationPaused = options?.isAnimationPaused ?? isEditorMode;
-  const animationPreset = options?.animationPreset || 'default';
-  const reduceMotion = Boolean(options?.reduceMotionOnLowEnd);
+  const animationPreset = 'default' as LoveaAnimationPreset;
+  const reduceMotion = false;
   const storedDesignState = options?.designState || designStateFallback;
   const effectiveDesignState = storedDesignState && resolveEditorDesignImages(storedDesignState);
 
@@ -837,7 +1009,7 @@ export function injectLoveaEditorStyles(
     }
     .text-box-component [contenteditable] {
       word-break: normal !important;
-      overflow-wrap: break-word !important;
+      overflow-wrap: normal !important;
     }
     .text-box-component[data-cl-autofit="1"] [contenteditable],
     .cl-name-nowrap {
@@ -972,6 +1144,7 @@ export function injectLoveaEditorStyles(
         scroll-behavior: smooth;
       }
       /* Trong lúc chỉnh sửa: vô hiệu hóa độ lệch chuyển động của transition-key để canvas không xô lệch */
+      ${isAnimationPaused ? `
       [data-transition-key] {
         opacity: 1 !important;
         transform: none !important;
@@ -987,6 +1160,7 @@ export function injectLoveaEditorStyles(
         visibility: visible !important;
         filter: none !important;
       }
+      ` : ''}
       `
         : `
       /* Chế độ xem trước / Demo Lovea: chuẩn đường cong gia tốc MeHappy */
@@ -1057,15 +1231,6 @@ export function injectLoveaEditorStyles(
     .cl-scroll-reveal-item.is-hero-item.is-revealed {
       opacity: 1 !important;
       transform: scale(1) !important;
-    }
-    body.cl-editor-mode .cl-scroll-reveal-item:not([data-node-id]),
-    body.cl-editor-mode [data-transition-key],
-    #root-page-container.cl-editor-active .cl-scroll-reveal-item:not([data-node-id]),
-    #root-page-container.cl-editor-active [data-transition-key] {
-      opacity: 1 !important;
-      transform: none !important;
-      transition: none !important;
-      filter: none !important;
     }
     ${
       isEditorMode
@@ -1173,6 +1338,11 @@ export function injectLoveaEditorStyles(
         position: relative;
         z-index: 10001;
       }
+      [data-lovea-movable]:not(.text-box-editing) {
+        cursor: grab !important;
+        touch-action: none;
+      }
+
     `
         : ''
     }
@@ -1344,7 +1514,7 @@ export function scanLoveaNodes(doc: Document): LoveaNodeMeta[] {
       calendarBoxEl,
       mapContainerEl,
       qrBoxEl,
-    } = getNodeElements(doc, nodeId);
+    } = readNodeElements(el);
     if (!outerEl || !componentEl) continue;
 
     // Lưu snapshot style gốc trước khi làm bất kỳ thao tác nào
@@ -1437,13 +1607,11 @@ export function scanLoveaNodes(doc: Document): LoveaNodeMeta[] {
       const props = source?.nodes[nodeId]?.props;
       const sourceSlug = source?.slug || detectTemplateSlugFromDoc(doc);
       const profile = getWeddingCoverV5(sourceSlug);
+      const computed = doc.defaultView?.getComputedStyle(photoBgEl);
+      meta.defaultImageUrl = extractUrlFromBgImage(photoBgEl.style.backgroundImage || computed?.backgroundImage);
       meta.photoRole = outerEl.hasAttribute('data-cl-qr-photo') ? 'decoration'
         : weddingPhotoRole(nodeId, outerEl.dataset.photoRole || props?.photoRole || props?.semanticRole
-          || (reviewedWeddingPhotos as Record<string, Record<string, string>>)[sourceSlug]?.[nodeId], profile?.photoNodes);
-      const computed = doc.defaultView?.getComputedStyle(photoBgEl);
-      meta.defaultImageUrl = extractUrlFromBgImage(
-        photoBgEl.style.backgroundImage || computed?.backgroundImage
-      );
+          || (reviewedWeddingPhotos as Record<string, Record<string, string>>)[sourceSlug]?.[nodeId], profile?.photoNodes, meta.defaultImageUrl);
       meta.defaultBgPosition =
         photoBgEl.style.backgroundPosition || computed?.backgroundPosition || '50% 50%';
       meta.defaultBgSize = outerEl.hasAttribute('data-cl-qr-photo')
@@ -1500,6 +1668,9 @@ function enrichNodesWithSemanticBindings(sortedNodes: LoveaNodeMeta[], reviewed?
 
   let photoCounter = 0;
   let foundVenueName = false;
+  const standaloneYears = sortedNodes.filter(n => /^-?20\d\d-?$/.test(n.defaultText?.trim() || ''));
+  const storyYears = new Set(standaloneYears.map(n => n.defaultText?.trim())).size > 1;
+  const hasMonthLabel = sortedNodes.some(n => /^tháng\s*\d{1,2}$/iu.test(n.defaultText?.normalize('NFC').trim() || ''));
 
   for (const node of sortedNodes) {
     const ratio = node.top / maxTop;
@@ -1515,16 +1686,15 @@ function enrichNodesWithSemanticBindings(sortedNodes: LoveaNodeMeta[], reviewed?
     if (node.type === 'photo') {
       photoCounter += 1;
       node.photoSlotIndex = photoCounter;
-      if (node.photoRole === 'cover-couple') {
-        node.label = 'Ảnh cặp đôi trên bìa';
-        node.sectionLabel = 'Bìa thiệp';
-        continue;
-      }
+      if (node.photoRole === 'cover-couple') node.sectionLabel = 'Bìa thiệp';
       if (!node.label.startsWith('📱 Ảnh mã QR')) {
-        node.label =
-          photoCounter === 1
-            ? 'Ảnh bìa'
-            : `Ảnh ${String(photoCounter).padStart(2, '0')}`;
+        const roleLabel = node.photoRole && weddingPhotoLabels[node.photoRole];
+        if (roleLabel && node.photoRole !== 'cover-couple') {
+          const matching = sortedNodes.filter(photo => photo.type === 'photo' && photo.photoRole === node.photoRole);
+          node.label = matching.length > 1 ? `${roleLabel} ${matching.indexOf(node) + 1}` : roleLabel;
+        } else {
+          node.label = roleLabel || `Ảnh ${String(photoCounter).padStart(2, '0')}`;
+        }
       }
       continue;
     }
@@ -1556,6 +1726,53 @@ function enrichNodesWithSemanticBindings(sortedNodes: LoveaNodeMeta[], reviewed?
         node.fieldBinding = 'weddingDate'; node.bindingOrigin = 'reviewed'; node.datePart = reviewed.dateParts.get(node.nodeId); continue;
       }
 
+      // Match invitation fields only. Keep biographies, story dates and RSVP deadlines independent.
+      const value = raw.normalize('NFC');
+      // Only the wedding milestone follows the couple's date in these story timelines.
+      if (['Z4U246wMHp', 'q6aa4ykLVJ', '9jULNjbEtU'].includes(node.nodeId)) {
+        node.fieldBinding = 'weddingDate';
+        node.datePart = 'year';
+        node.bindingOrigin = 'reviewed';
+        continue;
+      }
+      if (!storyYears && /^-?20\d\d-?$/.test(value)) {
+        node.fieldBinding = 'weddingDate';
+        node.datePart = 'year';
+        node.bindingOrigin = 'structure';
+        continue;
+      }
+      if (hasMonthLabel && /^(?:1[3-9]|2\d|3[01])$/.test(value)) {
+        node.fieldBinding = 'weddingDate';
+        node.datePart = 'day';
+        node.bindingOrigin = 'structure';
+        continue;
+      }
+      if (/^(?:tại\s+)?(?:trống đồng palace|(?:promes|adora) center|an lam retreats|happy banquet hall|(?:the )?(?:cinelove|lovea) (?:palace|hotel)|trung tâm văn hoá thể thao|(?:nhà\s+)?tư gia(?:\s|$)|nhà hàng\s|trung tâm (?:tiệc|hội nghị|sự kiện)|sảnh\s|khách sạn\s)|^[^,]{2,45}\s(?:palace|wedding center|hotel|wedding hall)$/iu.test(value) && value.length < 90) {
+        node.fieldBinding = 'venueName';
+        node.bindingOrigin = 'structure';
+        continue;
+      }
+      if (/^\(?(?:tức|nhằm|âm lịch)/iu.test(value) && /tháng|âm lịch/iu.test(value)) {
+        node.fieldBinding = 'lunarDate';
+        node.bindingOrigin = 'structure';
+        continue;
+      }
+      if (/^(?:tháng\s*\d{1,2}|năm\s*20\d\d)$/iu.test(value)) {
+        node.fieldBinding = 'weddingDate';
+        node.datePart = /^tháng/iu.test(value) ? 'month' : 'year';
+        node.bindingOrigin = 'structure';
+        continue;
+      }
+      const invitationSentence = /^(?:vui lòng giữ lịch cho ngày|vào ngày|"?chúng tôi đã quyết định ngày|vào lúc \d+ giờ \d+,)/iu.test(value)
+        && /\d+ tháng \d+ năm 20\d\d/iu.test(value);
+      if (invitationSentence || /^(?:[a-z]+\s*\.\s*20\d\d|20\d\d \d\d \d\d \||(?:tháng\s*)?\d{1,2}\s*[./]\s*20\d\d$|\d{1,2}\s+tháng\s+\d{1,2}\s+năm\s+20\d\d)/iu.test(value)
+        || value.length < 85 && !/rsvp|until|deadline|hẹn hò|quen nhau|sinh nhật|ngày sinh|kỷ niệm|lần đầu|cầu hôn/iu.test(value)
+        && (/\b(?:202[4-9]|20[3-9]\d)\b/.test(value) && /\d\s*[./-]\s*\d|\d\s*tháng|20\d\d\s*\/\s*[a-z]{3}$|(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\s+\d/iu.test(value)
+          || /(?:thứ\s+(?:hai|ba|tư|năm|sáu|bảy)|chủ nhật)/iu.test(value) && /\d[:h]|^thứ|^chủ nhật/iu.test(value))) {
+        node.fieldBinding = 'weddingDate';
+        node.bindingOrigin = 'structure';
+        continue;
+      }
       // 1. Kiểm tra dòng chữ chỉ chứa Thứ trong tuần (Trường dẫn xuất từ weddingDate)
       if (
         /^(vào\s+)?(thứ\s+(hai|ba|tư|năm|sáu|bảy|2|3|4|5|6|7)|chủ\s*nhật|monday|tuesday|wednesday|thursday|friday|saturday|sunday)$/i.test(
@@ -1742,7 +1959,21 @@ export function formatBoundTextForNode(
     }
 
     case 'weddingDate': {
-      let next = orig;
+      let next = orig.normalize('NFC');
+      if (/^[a-z]+\s*\.\s*20\d\d$/i.test(next.trim())) return derived.monthFullEn + ' . ' + derived.year;
+      if (/^(?:tháng\s*)?\d{1,2}\s*[./]\s*20\d\d$/iu.test(next.trim())) return next.replace(/\d{1,2}(\s*[./]\s*)20\d\d/, derived.monthPadded + '$1' + derived.year);
+      if (/^20\d\d \d\d \d\d \|/.test(next)) return next.replace(/^20\d\d \d\d \d\d \| [A-Z]{3}/, [derived.year, derived.monthPadded, derived.dayPadded].join(' ') + ' | ' + derived.dayOfWeekEn.slice(0,3).toUpperCase());
+      if (/^20\d\d\s*\/\s*[a-z]{3}$/i.test(next.trim())) return derived.year + ' / ' + derived.monthShortEn;
+      if (/^20\d\d([./-])\d{1,2}\1\d{1,2}\b/.test(next.trim())) return next.replace(/20\d\d([./-])\d{1,2}\1\d{1,2}/, (_, sep) => [derived.year, derived.monthPadded, derived.dayPadded].join(sep));
+      const lunar = weddingLunarLabel(sharedData.weddingDate);
+      if (lunar) {
+        next = next.replace(/\((?:tức ngày\s+|âm lịch:\s*)?\d{1,2}\s+tháng\s+\d{1,2}(?:\s+năm\s+[^)]*)?(?:\s+âm lịch)?\)/iu, () => '(Âm lịch: ' + lunar + ')');
+      }
+      if (lunar) next = next.replace(/(âm lịch:?\s*)\d{1,2}\/\d{1,2}/iu, (_, prefix) => prefix + lunar.split(' năm')[0])
+        .replace(/\d{1,2}\/\d{1,2}(?=\s*âm lịch)/iu, lunar.split(' năm')[0]);
+      next = next.replace(/(\d)\s*([./-])\s*(?=\d)/g, '$1$2');
+      next = next.replace(/(\d{1,2})\s+tháng\s+\d{1,2}\s+năm\s+20\d\d/giu, derived.dayPadded + ' tháng ' + derived.monthPadded + ' năm ' + derived.year);
+      next = next.replace(/\d{1,2}\s+tháng\s+\d{1,2}\s+20\d\d/giu, derived.dayPadded + ' Tháng ' + derived.monthPadded + ' ' + derived.year);
       // 1. Nếu có kèm Thứ trong cùng dòng chữ ngày, tự động đồng bộ luôn Thứ!
       next = next.replace(
         /(thứ\s+(?:hai|ba|tư|năm|sáu|bảy|2|3|4|5|6|7)|chủ\s*nhật)/gi,
@@ -1799,7 +2030,7 @@ export function formatBoundTextForNode(
         });
       }
 
-      return derived.dotFormat;
+      return next !== orig || /thứ|chủ nhật/iu.test(next) ? next : derived.dotFormat;
     }
 
     case 'ceremonyTime': {
@@ -1838,7 +2069,8 @@ export function synchronizeSharedDataToOverrides(
   nodes: LoveaNodeMeta[],
   currentOverrides: Record<string, LoveaNodeOverride>,
   sharedData: LoveaSharedData,
-  fieldsToSync?: LoveaFieldBinding[]
+  fieldsToSync?: LoveaFieldBinding[],
+  mode: 'edit' | 'render' = 'edit'
 ): Record<string, LoveaNodeOverride> {
   const nextOverrides: Record<string, LoveaNodeOverride> = { ...currentOverrides };
   const derived = deriveWeddingDateFields(
@@ -1872,6 +2104,46 @@ export function synchronizeSharedDataToOverrides(
         }
       }
       if (changed) nextOverrides[node.nodeId] = { ...nextOverrides[node.nodeId], nodeId: node.nodeId, type: 'text', text: parts.join('') };
+      continue;
+    }
+    // These source cards combine multiple fields in one text box. Preserve
+    // independent event bindings and explicit detachments.
+    const prior = nextOverrides[node.nodeId];
+    // Mounting or previewing a saved card is not a new calendar edit.
+    // Preserve unfinished input and manually edited derived date labels.
+    const field = prior?.binding === undefined ? node.fieldBinding : prior.binding;
+    if (mode === 'render' && prior?.text !== undefined &&
+        (prior.bindingError || field === 'lunarDate' || field === 'dayOfWeek')) continue;
+    if (prior?.binding === undefined && !prior?.eventId && node.type === 'text'
+      && ['NNzc25blWZ', 'ne2f2s4LXb', 'B5YqyOjZRx', 'C6t10yoFu_'].includes(node.nodeId)) {
+      const source = node.defaultText || '';
+      let text = prior?.text ?? source;
+      if (node.nodeId === 'NNzc25blWZ' && shouldSyncField('weddingDate') && derived.valid) {
+        text = formatBoundTextForNode(text, 'weddingDate', sharedData);
+      }
+      if (shouldSyncField('venueName')) {
+        text = text.replace(/(tại\s+)[\s\S]+$/iu, (_, prefix) => prefix + sharedData.venueName);
+      }
+      if (text !== (prior?.text ?? source)) nextOverrides[node.nodeId] = { ...prior, nodeId: node.nodeId, type: 'text', text };
+      continue;
+    }
+    if (prior?.binding === undefined && !prior?.eventId && node.type === 'text'
+      && ['5G_wr0Buhk', 'aFCfeXYl7_', 'PgIa1pbqS-'].includes(node.nodeId)) {
+      const source = node.defaultText || '';
+      let text = prior?.text ?? source;
+      if (node.nodeId === '5G_wr0Buhk') {
+        if (shouldSyncField('weddingDate') && derived.valid) {
+          const lunar = weddingLunarLabel(sharedData.weddingDate);
+          text = text.replace(/^.*?11h30[\s\S]*?(?=Tại\s)/iu,
+            () => derived.dayOfWeekVi + ' - 11h30\n' + derived.slashFormat + '\n' + (lunar ? 'Âm lịch ' + lunar + '\n' : ''));
+        }
+        if (shouldSyncField('venueName')) text = text.replace(/Tại\s+[\s\S]*$/iu, () => 'Tại ' + sharedData.venueName);
+      } else if (shouldSyncField('venueName') || shouldSyncField('venueAddress')) {
+        const suffix = node.nodeId === 'PgIa1pbqS-' ? ' vào lúc' : '';
+        const address = sharedData.personalizedFields?.includes('venueAddress') ? sharedData.venueAddress : source.replace(/ vào lúc$/i, '');
+        text = [sharedData.personalizedFields?.includes('venueName') && sharedData.venueName, address].filter(Boolean).join(' · ') + suffix;
+      }
+      if (text !== (prior?.text ?? source)) nextOverrides[node.nodeId] = { ...prior, nodeId: node.nodeId, type: 'text', text };
       continue;
     }
     const binding = nextOverrides[node.nodeId]?.binding === undefined ? node.fieldBinding : nextOverrides[node.nodeId]?.binding || undefined;
@@ -2198,9 +2470,14 @@ function syncMapContainerElement(
   // No map data in an untouched compatibility source means keep its real map.
   // Explicitly clearing a map is a different action and must not invent a venue.
   if (!explicitMap && !personalizedMap && !settings?.mapUrl?.trim() && !settings?.venueAddress?.replace(/[,\s]/g, '') && !sourceAddress) return;
+  const sourceQuery = !explicitMap && !personalizedMap && !settings?.mapUrl?.trim() && typeof sourceAddress === 'string'
+    ? sourceAddress : undefined;
+  const mapQuery = override?.mapQuery !== undefined
+    ? override.mapQuery
+    : personalizedMap ? settings?.venueAddress ?? '' : settings?.venueAddress?.trim() || sourceQuery;
   const { embedUrl, openUrl, queryLabel } = buildGoogleMapsUrls(
     override?.mapUrl ?? settings?.mapUrl,
-    override?.mapQuery ?? settings?.venueAddress ?? (typeof sourceAddress === 'string' ? sourceAddress : undefined)
+    mapQuery
   );
 
   const iframe = mapContainerEl.querySelector<HTMLIFrameElement>('iframe');
@@ -2249,6 +2526,26 @@ function syncMapContainerElement(
  * Tạo nút tiện ích nổi (Hộp quà mừng cưới QR & Mở bản đồ nhanh) ở góc dưới thiệp nếu mẫu chưa có sẵn hoặc khi khách xem thiệp
  */
 const originalQrDisplays = new WeakMap<HTMLElement, { value: string; priority: string }>();
+const giftSettingsByDocument = new WeakMap<Document, LoveaPageSettings | undefined>();
+const giftEditorModeByDocument = new WeakMap<Document, boolean>();
+const giftBoundDocuments = new WeakSet<Document>();
+/** Bind the same QR dialog behavior to template detail/demo documents and invitation canvases. */
+export function bindLoveaGiftQrInteractions(doc: Document, settings?: LoveaPageSettings, isEditorMode = false): void {
+  giftSettingsByDocument.set(doc, settings);
+  giftEditorModeByDocument.set(doc, isEditorMode);
+  if (giftBoundDocuments.has(doc)) return;
+  giftBoundDocuments.add(doc);
+  doc.addEventListener('click', event => {
+    const target = event.target;
+    if (!isDocumentElement(doc, target)) return;
+    if (giftEditorModeByDocument.get(doc)) return;
+    if (!target.closest('.qr-box-component,[data-cl-gift-card]')) return;
+    event.preventDefault(); event.stopImmediatePropagation();
+    const current = giftSettingsByDocument.get(doc);
+    openLoveaGiftQrModal(doc, current);
+  }, true);
+}
+
 function syncFloatingGuestWidgets(
   doc: Document,
   settings?: LoveaPageSettings,
@@ -2260,8 +2557,9 @@ function syncFloatingGuestWidgets(
 
   const showToolbar = isEditorMode || settings?.showBottomToolbar !== false;
 
-  // Luôn gắn sự kiện click vào mọi .qr-box-component có sẵn trên mẫu thiệp để mở Popup QR Cô Dâu Chú Rể
-  doc.querySelectorAll('.qr-box-component').forEach(box=>box.remove());
+  bindLoveaGiftQrInteractions(doc, settings, isEditorMode);
+
+  // Keep only gift boxes authored in the source template. Never synthesize or remove one here.
   void designState;
 
   const showAddCal =
@@ -2308,6 +2606,14 @@ function syncFloatingGuestWidgets(
   });
 }
 
+// C62, C63 and C102 declare photo slots over archived gift buttons or text.
+// Keep the original controls and their click handlers intact for reset.
+const archivedQrSlots = new Map<string, [number, number, number]>([
+  ['z1C6BWjtU-', [365, 6602, 96]], ['45gEYJf1Cs', [35, 6833, 96]],
+  ['hIuYp-Hsru', [104, 4633, 88]], ['sf25a1L_R2', [328, 4633, 88]],
+  ['0i_tp_R5fr', [171, 2871, 152]], ['E1jKy9P2zo', [175, 3177, 152]],
+]);
+
 /**
  * Áp dụng trạng thái `designState` (Content/Design Overrides) lên DOM của mẫu Lovea:
  * - TUYỆT ĐỐI KHÔNG ghi đè `top`, `left`, `width`, `height` của các node chưa chỉnh sửa (Ngăn chặn 100% lỗi làm tròn số lẻ gây xuống dòng và đè chữ).
@@ -2326,9 +2632,25 @@ export function applyDesignStateToCanvas(
   designState = resolveEditorDesignImages(designState);
   applySourceTemplate(doc);
   // Repair older drafts that saved the shared names before their source fields were linked.
-  const personalizedNames = settings?.sharedData?.personalizedFields?.filter(field => field === 'brideName' || field === 'groomName');
-  if (personalizedNames?.length && settings?.sharedData) {
-    designState = synchronizeSharedDataToOverrides(nodesMeta || scanLoveaNodes(doc), designState, settings.sharedData, personalizedNames);
+  const personalizedBindings = settings?.sharedData?.personalizedFields?.filter(field => ['brideName', 'groomName', 'weddingDate', 'venueName', 'venueAddress'].includes(field));
+  if (personalizedBindings?.length && settings?.sharedData) {
+    designState = synchronizeSharedDataToOverrides(nodesMeta || scanLoveaNodes(doc), designState, settings.sharedData, personalizedBindings, 'render');
+  }
+  // Deadline copy in the archived invitations is independent of the ceremony.
+  // Derive it from original text every time so clearing the deadline removes the date.
+  if (settings && nodesMeta) {
+    const iso = settings.rsvpDeadline || '';
+    const deadline = isWeddingDate(iso) ? deriveWeddingDateFields(iso) : null;
+    for (const node of nodesMeta) {
+      if (!['zx5bQxZQEV', 'kj1bgUvA11', '9fFmxnmTM5'].includes(node.nodeId)) continue;
+      const own = designState[node.nodeId];
+      if (own?.text !== undefined || own?.binding !== undefined || !node.defaultText) continue;
+      const text = node.defaultText
+        .replace(/\s+trước ngày\s+\d{1,2}\.\d{1,2}\.\d{4}/iu, deadline ? ' trước ngày ' + deadline.dotFormat : '')
+        .replace(/RSVP until \d{1,2} [a-z]+ \d{4}/i, deadline
+          ? ['RSVP until', deadline.day, deadline.monthFullEn, deadline.year].join(' ') : 'RSVP');
+      designState = { ...designState, [node.nodeId]: { ...own, nodeId: node.nodeId, type: 'text', text } };
+    }
   }
   // Archived inline envelopes keep their own structure and opening animation.
   // A reviewed cover photo slot updates only the photograph inside the letter.
@@ -2362,6 +2684,7 @@ export function applyDesignStateToCanvas(
     const { outerEl, textEditableEl, photoBgEl, calendarBoxEl } = getNodeElements(doc, nodeId);
     if (!outerEl) continue;
 
+    if (archivedQrSlots.has(nodeId)) outerEl.querySelector('[data-qr-replacement]')?.remove();
     const origOuterStyle = outerEl.getAttribute('data-cl-orig-style');
     if (origOuterStyle !== null) {
       outerEl.setAttribute('style', origOuterStyle);
@@ -2390,7 +2713,6 @@ export function applyDesignStateToCanvas(
       if(source!=null)video.setAttribute('src',source);else video.removeAttribute('src');
       delete video.dataset.loveaVideoOverride;video.load();
     }
-    applyEditorNodeMotion(outerEl);
     const countdown=outerEl.querySelector<HTMLElement>('.countdown.componentBOX');
     if(countdown && originalCountdownStyles.has(countdown)){
       const original=originalCountdownStyles.get(countdown);
@@ -2414,13 +2736,23 @@ export function applyDesignStateToCanvas(
       outerEl,
       componentEl,
       textEditableEl,
-      photoBgEl,
+      photoBgEl: originalPhoto,
       calendarBoxEl,
       mapContainerEl,
     } = getNodeElements(doc, nodeId);
     if (!outerEl || !componentEl) continue;
 
-    snapshotOriginalElementState(outerEl, textEditableEl, photoBgEl, calendarBoxEl);
+    snapshotOriginalElementState(outerEl, textEditableEl, originalPhoto, calendarBoxEl);
+    let photoBgEl = originalPhoto;
+    const slot = archivedQrSlots.get(nodeId);
+    if (slot && !originalPhoto && override.imageUrl && sanitizeCssImageUrl(override.imageUrl, doc)) {
+      const [left, top, size] = slot;
+      Object.assign(outerEl.style, { left: left + 'px', top: top + 'px', width: size + 'px', height: size + 'px' });
+      photoBgEl = doc.createElement('div');
+      photoBgEl.dataset.qrReplacement = 'true';
+      photoBgEl.style.cssText = 'position:absolute;inset:0;background:white center/contain no-repeat;pointer-events:none';
+      (outerEl.querySelector('.qr-box-component') || outerEl.firstElementChild || outerEl).append(photoBgEl);
+    }
     const semanticCounter=override.type==='countdown' && Object.keys(override).every(key=>['nodeId','type','binding','eventId','bindingError','countdownTargetIso'].includes(key));
     if(!semanticCounter || override.eventId)outerEl.setAttribute('data-cl-dirty','1');
 
@@ -2447,7 +2779,6 @@ export function applyDesignStateToCanvas(
     if (typeof override.opacity === 'number') {
       outerEl.style.opacity = String(override.opacity);
     }
-    applyEditorNodeMotion(outerEl, override.motion);
     const counter=outerEl.querySelector<HTMLElement>('.countdown.componentBOX');
     if(counter && override.countdownTargetIso!==undefined)counter.dataset.loveaCountdownTarget=override.countdownTargetIso;
     if(counter && override.color)counter.style.color=override.color;
@@ -2582,6 +2913,21 @@ export function applyDesignStateToCanvas(
 
   // 7. Chống đè chữ khi có đoạn văn bản dài xuống dòng
   resolveTextVerticalOverlaps(doc);
+  if (sourceSlug !== 'thiep-cuoi-42') {
+    fitLongSynchronizedNames(doc, designState, settings, sourceSlug);
+    for (const [nodeId, override] of Object.entries(designState)) {
+      if (sourceSlug === 'thiep-cuoi-43' && override.left === undefined && override.width === undefined) continue;
+      if (typeof override.left === 'number' && typeof override.width === 'number') {
+        const { outerEl } = getNodeElements(doc, nodeId);
+        if (outerEl) {
+          outerEl.style.left = `${override.left}px`;
+          outerEl.style.width = `${override.width}px`;
+        }
+      }
+    }
+  }
+  if (sourceSlug === 'thiep-cuoi-55') fitC55Calendar(doc, designState, settings);
+  if (sourceSlug === 'thiep-cuoi-42') fitC42PersonalizedNames(doc, designState);
 
   // 8. Bơm hiệu ứng khí quyển rơi lãng mạn (Cánh hoa đào, Tim hồng, Ánh sao)
   injectLoveaAtmosphericEffects(doc, settings?.snowflakeEffect || 'none');
@@ -2600,6 +2946,11 @@ export function applyDesignStateToCanvas(
   const groom = explicitFields.has('groomName') ? sd?.groomName : editedProfileNames ? editedSource?.groom : originalSource?.groom;
   const weddingDate = explicitFields.has('weddingDate') ? sd?.weddingDate : editedProfileDate ? editedSource?.weddingDate : originalSource?.weddingDate;
   const dateLabel = weddingDate?.split('-').reverse().join('/');
+  if (dateLabel && explicitFields.has('weddingDate') && sd?.syncDateEverywhere !== false) {
+    for (const label of doc.querySelectorAll<HTMLElement>('.slr-ui-date span, .photobooth-opening__date')) {
+      label.textContent = dateLabel;
+    }
+  }
   const coverFields = {
     ...(bride ? { bride } : {}),
     ...(groom ? { groom } : {}),
@@ -2661,7 +3012,7 @@ export function applyDesignStateToCanvas(
   }
 
   // 11. Kiến trúc Reveal Compositor-only + Lazy Loading Native (Tái tạo trọn vẹn cảm giác video thiệp cưới)
-  setupLoveaCinematicReveals(doc, isEditorMode);
+  setupLoveaCinematicReveals(doc, false);
   syncEditorCountdown(doc, settings);
 }
 
@@ -2674,6 +3025,7 @@ export function highlightSelectedNodeOnCanvas(doc: Document, selectedNodeId: str
   prev.forEach((el) => {
     el.removeAttribute('data-lovea-selected');
     el.removeAttribute('data-lovea-hint');
+    el.removeAttribute('data-lovea-movable');
   });
 
   if (!selectedNodeId) return;
@@ -2689,6 +3041,7 @@ export function highlightSelectedNodeOnCanvas(doc: Document, selectedNodeId: str
   const target = componentEl || outerEl;
   if (target) {
     target.setAttribute('data-lovea-selected', 'true');
+    if (textEditableEl || photoBgEl) target.setAttribute('data-lovea-movable', '');
     if (qrBoxEl) {
       target.setAttribute(
         'data-lovea-hint',
@@ -2808,6 +3161,7 @@ export function bindLoveaEditorEvents(
   callbacks: {
     canEditText?: (nodeId: string) => boolean;
     onSelectNode: (nodeId: string) => void;
+    onMoveNode?: (nodeId: string, position: { left: number; top: number }) => void;
     onInlineTextChange: (nodeId: string, newText: string) => void;
     onDoubleClickTextNode?: (
       nodeId: string,
@@ -2822,6 +3176,85 @@ export function bindLoveaEditorEvents(
   let hoveredEl: HTMLElement | null = null;
   let editingTextEl: HTMLElement | null = null;
   let editingWrapperEl: HTMLElement | null = null;
+
+  let drag: {
+    id: number;
+    nodeId: string;
+    element: HTMLElement;
+    startX: number;
+    startY: number;
+    left: number;
+    top: number;
+    originalLeft: string;
+    originalTop: string;
+    scaleX: number;
+    scaleY: number;
+    moved: boolean;
+  } | null = null;
+  let suppressClick = false;
+
+  const handlePointerDown = (event: PointerEvent) => {
+    if (!event.isPrimary || event.button !== 0) return;
+    suppressClick = false;
+    if (!callbacks.onMoveNode || !isDocumentElement(doc, event.target)) return;
+    if (event.target.closest('button, a, input, textarea, [contenteditable="true"], [data-cl-open-bound], .envelope-container.close, .card-opening-overlay, .photobooth-opening:not(.is-exiting), .canvas-sliding-door:not(.is-open), [data-cl-entry-cover]:not(.is-open)')) return;
+
+    const nodeId = findBestNodeAtPoint(doc, event.clientX, event.clientY, event.target);
+    if (!nodeId) return;
+    const { outerEl, componentEl, textEditableEl, photoBgEl } = getNodeElements(doc, nodeId);
+    if (!outerEl || (!textEditableEl && !photoBgEl)) return;
+    if (event.pointerType === 'touch' && !(componentEl || outerEl).hasAttribute('data-lovea-selected')) return;
+    const style = doc.defaultView?.getComputedStyle(outerEl);
+    if (style?.position !== 'absolute') return;
+    const parent = outerEl.offsetParent as HTMLElement | null;
+    const rect = parent?.getBoundingClientRect();
+    drag = {
+      id: event.pointerId, nodeId, element: outerEl,
+      startX: event.clientX, startY: event.clientY,
+      left: style.left === 'auto' ? outerEl.offsetLeft : Number.parseFloat(style.left),
+      top: style.top === 'auto' ? outerEl.offsetTop : Number.parseFloat(style.top),
+      originalLeft: outerEl.style.left, originalTop: outerEl.style.top,
+      scaleX: rect && parent?.offsetWidth ? rect.width / parent.offsetWidth || 1 : 1,
+      scaleY: rect && parent?.offsetHeight ? rect.height / parent.offsetHeight || 1 : 1,
+      moved: false,
+    };
+  };
+
+  const handlePointerMove = (event: PointerEvent) => {
+    if (!drag || event.pointerId !== drag.id) return;
+    const dx = event.clientX - drag.startX;
+    const dy = event.clientY - drag.startY;
+    if (!drag.moved && Math.hypot(dx, dy) < 5) return;
+    if (!drag.moved) {
+      drag.moved = true;
+      stopInlineEditing();
+      doc.documentElement.setPointerCapture(event.pointerId);
+    }
+    event.preventDefault();
+    drag.element.style.left = `${Math.round(drag.left + dx / drag.scaleX)}px`;
+    drag.element.style.top = `${Math.round(drag.top + dy / drag.scaleY)}px`;
+  };
+
+  const finishDrag = (event?: PointerEvent) => {
+    if (!drag || (event && event.pointerId !== drag.id)) return;
+    // Touch starts with implicit capture on the hit element before we take it over.
+    if (event?.type === 'lostpointercapture' && event.target !== doc.documentElement) return;
+    const current = drag;
+    drag = null;
+    if (!current.moved) return;
+    const left = Number.parseInt(current.element.style.left, 10);
+    const top = Number.parseInt(current.element.style.top, 10);
+    current.element.style.left = current.originalLeft;
+    current.element.style.top = current.originalTop;
+    if (event?.type !== 'pointerup') return;
+    suppressClick = true;
+    callbacks.onSelectNode(current.nodeId);
+    callbacks.onMoveNode?.(current.nodeId, { left, top });
+  };
+
+  const preventNativeDrag = (event: DragEvent) => {
+    if (drag) event.preventDefault();
+  };
 
   const handleMouseOver = (e: MouseEvent) => {
     const nodeId = findBestNodeAtPoint(doc, e.clientX, e.clientY, e.target, false);
@@ -2857,6 +3290,12 @@ export function bindLoveaEditorEvents(
   };
 
   const handleClick = (e: MouseEvent) => {
+    if (suppressClick) {
+      suppressClick = false;
+      e.preventDefault();
+      e.stopPropagation();
+      return;
+    }
     // Nếu bấm vào trong Popup Hộp quà QR đang mở hoặc nút Mở Google Maps thì để mặc định xử lý
     if (
       isDocumentElement(doc, e.target) &&
@@ -2988,12 +3427,25 @@ export function bindLoveaEditorEvents(
     textEditableEl.addEventListener('blur', handleBlur);
   };
 
+  doc.addEventListener('pointerdown', handlePointerDown, true);
+  doc.addEventListener('pointermove', handlePointerMove, { capture: true, passive: false });
+  doc.addEventListener('pointerup', finishDrag, true);
+  doc.addEventListener('pointercancel', finishDrag, true);
+  doc.addEventListener('lostpointercapture', finishDrag, true);
+  doc.addEventListener('dragstart', preventNativeDrag, true);
   doc.addEventListener('mouseover', handleMouseOver);
   doc.addEventListener('mouseout', handleMouseOut);
   doc.addEventListener('click', handleClick, true);
   doc.addEventListener('dblclick', handleDoubleClick, true);
 
   return () => {
+    finishDrag();
+    doc.removeEventListener('pointerdown', handlePointerDown, true);
+    doc.removeEventListener('pointermove', handlePointerMove, true);
+    doc.removeEventListener('pointerup', finishDrag, true);
+    doc.removeEventListener('pointercancel', finishDrag, true);
+    doc.removeEventListener('lostpointercapture', finishDrag, true);
+    doc.removeEventListener('dragstart', preventNativeDrag, true);
     stopInlineEditing();
     doc.removeEventListener('mouseover', handleMouseOver);
     doc.removeEventListener('mouseout', handleMouseOut);

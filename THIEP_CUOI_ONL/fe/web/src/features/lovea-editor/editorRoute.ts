@@ -13,9 +13,8 @@ export async function loadEditorRoute(templateId?: string, pageId?: string) {
     const template = resolveLoveaTemplate(templateId);
     const existing = loadAllLoveaPages().find(page => page.sourceTemplateId === template.id && page.backendId && page.settings.status === 'draft' && page.localRevision <= 1 && Object.keys(page.designState || {}).length === 0);
     if (existing) { clearSelectedTemplate(); return existing; }
-    const entitlement = await accountPackageService.get(true);
+    await accountPackageService.get(true);
     if (getStoredToken() !== token) throw new Error('Phiên đăng nhập đã thay đổi.');
-    if (entitlement.usage.remainingInvitations <= 0) throw new Error('Tài khoản đã đạt giới hạn số thiệp. Mở thiệp hiện có trong tài khoản để tiếp tục chỉnh sửa.');
     const draft = createOrGetDraftFromTemplate(templateId);
     clearSelectedTemplate();
     return draft;

@@ -1,0 +1,5 @@
+# Simple template cards
+
+The catalog shows only one action per card: “Xem mẫu”, opening template details. Remove all buttons below cards and move account-backed saving exclusively to the detail window. Show stable illustrative view/save counts, explicitly marked as illustrative. Use the existing cleaned template thumbnail assets, preserve live source opening behavior within details, and display template codes with L instead of CL throughout customer-facing views without changing stored identifiers or API routes. Fix pagination at12, removing24/36 controls.
+
+Follow-up: remove all captions below catalog cards. Hide view CTA and view/save metrics until hover or keyboard focus; expose a touch-friendly CTA on devices without hover. Remove the illustrative text label. Restore all 157 original archived poster artworks through existing reviewed image replacements, preserving live detail and saved-template actions. Catalog and collection routes use 12 results per page (last page and filtered results can contain fewer).
