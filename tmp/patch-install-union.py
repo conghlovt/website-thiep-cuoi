@@ -1,2 +1,0 @@
-﻿from pathlib import Path
-p=Path('specs/071-watermark-cleanup/install.py');s=p.read_text(encoding='utf-8-sig');s=s.replace("(out/'profile-changes.json').write_text(json.dumps(profile_changes,indent=2),encoding='utf-8')", "(out/'profile-changes.json').write_text(json.dumps(sorted(set(profile_changes+json.loads((out/'profile-changes.json').read_text()) if (out/'profile-changes.json').exists() else profile_changes)),indent=2),encoding='utf-8')");p.write_text(s,encoding='utf-8')

@@ -1,10 +1,32 @@
 **/node_modules/
 **/dist/
 **/target/
-**/__pycache__/
+# Local tool caches and compiler state
+__pycache__/
 *.pyc
-*.log
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.vite/
+.vite-temp/
+.eslintcache
+.stylelintcache
 *.tsbuildinfo
+
+# Runtime logs and local QA server output
+logs/
+*.log
+*.log.[0-9]*
+*.log-20*
+/specs/**/local-api*.err
+
+# Generated test output
+/THIEP_CUOI_ONL/fe/*/coverage/
+/THIEP_CUOI_ONL/fe/*/test-results/
+/THIEP_CUOI_ONL/fe/*/playwright-report/
+
 .env
 .env.*
 !.env.example
@@ -19,8 +41,10 @@ Thumbs.db
 .DS_Store
 
 # Temporary QA browser profiles and scratch tooling
-.tmp-*/
-**/.tmp-*/
+tmp/
+.tmp
+.tmp-*
+*.tmp
 **/template_bak_*/
 
 # Isolated QA browser state; keep screenshots and reports beside it reviewable.
@@ -28,8 +52,6 @@ specs/**/.chrome-profile/
 specs/**/.edge-profile/
 specs/**/.editor-chrome-profile/
 artifacts/screenshots/.fullpage-chrome-profile/
-tmp/cl60-browser/
-tmp/cover-browser-*/
 
 # Reproducible Graphify extraction cache; keep the shared graph and HTML.
 graphify-out/cache/
@@ -44,7 +66,3 @@ client_secret*.json
 THIEP_CUOI_ONL/be/.jwt-local-secret
 THIEP_CUOI_ONL/be/.admin-mfa-local-key
 THIEP_CUOI_ONL/be/.owner-local-login.json
-THIEP_CUOI_ONL/fe/web/.tmp-editor-v2-vite.mts
-
-# Spec Kit setup output is local scratch, not feature documentation.
-specs/**/.tmp-*-setup.json

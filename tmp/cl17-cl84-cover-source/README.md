@@ -1,2 +1,0 @@
-# CL17 / CL84
-Bìa vector tự dựng thay thế do Higgsfield từ chối tạo ảnh (yêu cầu Basic). Nguồn phong cách: fullTemplateCatalog.json, repo conghlovt/website-thiep-cuoi. Không truy cập được HTML demo/ảnh gốc; không dùng ảnh người. PNG 1800×2400, SVG chỉnh sửa; bản background không có chữ động. Chưa có animation hay tài nguyên chuyển động tách lớp hoàn chỉnh. CL17 đề xuất mở hai cánh, CL84 đề xuất lật trang. Không chỉnh sửa GitHub.

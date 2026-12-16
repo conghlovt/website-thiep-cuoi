@@ -1,1 +1,0 @@
-﻿const fs=require('fs');let s=fs.readFileSync('tmp/reset-twelve-tabs.cjs','utf8').replace('(46|38|36|57|11|4|14|31|18|37|32|33)','(35|81|106|74|71|93|90|86|165|51|128|136)').replaceAll('thiep-cuoi-46','thiep-cuoi-35');fs.writeFileSync('tmp/warm-heirloom.cjs',s);

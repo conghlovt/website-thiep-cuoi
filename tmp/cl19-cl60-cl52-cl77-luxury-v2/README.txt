@@ -1,1 +1,0 @@
-Bản thiết kế mới gồm bìa đóng không ảnh người; ảnh gốc của mỗi thiệp có URL trong manifest. Không dùng các concept AI có người. 3 nền sinh bằng AI, CL77 dựng đồ họa giấy xám. Nền là ảnh phẳng, chữ và nút riêng; chưa tách nơ, nắp hoặc cánh giấy thành lớp vật lý. Nền AI 1056×1408 được resize 1200×1600. Tên kiểm thử là giả lập. Chưa tích hợp GitHub, chưa kiểm thử trên điện thoại.
